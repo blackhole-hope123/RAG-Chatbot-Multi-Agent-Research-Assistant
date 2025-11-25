@@ -1,0 +1,17 @@
+langchain
+faiss-cpu
+sentence-transformers
+transformers
+tqdm
+pdfplumber
+python-multipart
+streamlit
+streamlit-aggrid
+flask
+uvicorn
+pydantic
+requests
+rank_bm25
+nltk
+python-dotenv
+bm25-okapi
