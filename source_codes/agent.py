@@ -1,8 +1,10 @@
 import os
 from openai import OpenAI
 from typing import List
+import streamlit as st
 
 client = OpenAI()
+openai_api_key = st.secrets["OPENAI_API_KEY"]
 
 PROMPT_TMPL = """
 You are an academic research assistant. Use ONLY the provided context to answer the question.
