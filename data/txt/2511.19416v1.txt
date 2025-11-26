@@ -1,0 +1,234 @@
+[PAGE 1]
+An Elementary Proof of a Minimax Theorem
+Jeff Calder
+School of Mathematics
+University of Minnesota∗
+November 25, 2025
+Abstract
+Here, we give a self-contained and elementary proof of a minimax theorem due to
+Fan [1] in a simplified setting that can be taught in an advanced undergraduate course.
+Our proof follows [2] with some simplifications.
+1 Introduction
+Let X ⊆ Rd, Y ⊆ Rk, and f : X ×Y → R. We always assume X and Y are nonempty.
+We are concerned here with minimax theorems, which give conditions under which it holds
+that
+(1) sup inf f(x,y) = inf supf(x,y).
+x∈Xy∈Y y∈Y x∈X
+The purpose of this note is to provide an elementary proof of a minimax theorem that is
+accessible to undergraduate students. Minimax theorems date back to von Neumann [4] in
+1928,whoestablishedthefirstminimaxtheoreminthespecialcasethatf(x,y) = xTAyand
+X andY arethespacesofprobabilityvectorsinRd andRk,respectively. Thisinitialsetting
+arose in two player zero sum games. Since then, many extensions to more general functions
+f(x,y) have been given (see, e.g., [3] and references therein), and minimax theorems have
+found powerful applications in primal dual optimization.
+One way to think about the difference between the two sides of (1) is in terms of two
+playergames,wherethefirstplayerischoosingx ∈ X tomaximizef(x,y),whilethesecond
+player is choosing y ∈ Y to minimize f(x,y). When the supremum is on the outside, like
+on the left hand side of (1), this amounts to the second player getting to observe the first
+player’s choice x before making their choice y. This confers an advantage to the second
+player. Vice versa, when the infimum is on the outside, like on the right hand side of (1),
+the first player gets to observe the second player’s choice y before making their choice of x,
+which confers an advantage to the first player. Thus, we expect to always see an inequality,
+which is verified in the following result.
+∗Email jwcalder@umn.edu
+1
+
+[PAGE 2]
+Lemma 1. Let X ⊆ Rd, Y ⊆ Rk, and f : X ×Y → R. Then
+(2) sup inf f(x,y) ≤ inf supf(x,y).
+x∈Xy∈Y y∈Y x∈X
+Proof. For any x ∈ X we have
+0
+inf f(x ,y) ≤ inf supf(x,y).
+0
+y∈Y y∈Y x∈X
+Taking the supremum over x ∈ X gives (2).
+0
+ByLemma1,toproveaminimaxtheorem,itissufficienttoshowtheoppositeinequality,
+namely that
+(3) inf supf(x,y) ≤ sup inf f(x,y).
+y∈Y x∈X x∈Xy∈Y
+However, this direction is much more difficult to prove, and does not always hold.
+Example 1. Let X = {−1,1} ⊆ R, Y = [−1,1] ⊆ R, and f(x,y) = xy. Then
+maxminf(x,y) = max(−1) = −1,
+x∈X y∈Y x∈X
+while
+minmaxf(x,y) = min|y| = 0.
+y∈Y x∈X y∈Y
+Asweshallseebelow,convexityofthesetsX andY playakeyroleinminimaxtheorems.
+Note that X = {−1,1} is not a convex set.
+2 Minimax and Saddle Points
+Wenowintroducesomenotation. Wesaythatx⋆ ∈ X isanouter max off ifthesupremum
+on the left hand side of (1) is attained at x⋆. Likewise, we say y⋆ ∈ Y is an outer min of f
+if the infimum on the right hand side of (1) is attained at y⋆. We also define the notion of
+a saddle point of f.
+Definition 2. A pair (x⋆,y⋆) ∈ X ×Y is called a saddle point of f if
+(4) f(x,y⋆) ≤ f(x⋆,y⋆) ≤ f(x⋆,y) for all (x,y) ∈ X ×Y.
+A saddle point (x⋆,y⋆) ∈ X ×Y of f clearly satisfies
+(5) maxf(x,y⋆) = f(x⋆,y⋆) = minf(x⋆,y).
+x∈X y∈Y
+In fact, (4) is equivalent to (5). In other words, (x⋆,y⋆) is a saddle point if x ↦→ f(x,y⋆) is
+maximized at x⋆, and y ↦→ f(x⋆,y) is minimized at y⋆.
+When the supremum and infimum are attained, minimax theorems are equivalent to the
+problem of finding a saddle point.
+2
+
+[PAGE 3]
+Proposition 3. Let f : X ×Y → R. If f has a saddle point (x⋆,y⋆) ∈ X ×Y, then (1)
+holds and x⋆ is an outer max of f, while y⋆ is an outer min of f. Conversely, if (1) holds,
+x⋆ ∈ X is an outer max of f, and y⋆ ∈ Y is an outer min of f, then (x⋆,y⋆) is a saddle
+point of f.
+Proof. If (x⋆,y⋆) ∈ X ×Y is a saddle point, so (4) holds, then we have
+inf supf(x,y) ≤ maxf(x,y⋆) = f(x⋆,y⋆),
+y∈Y x∈X x∈X
+and
+sup inf f(x,y) ≥ minf(x⋆,y) = f(x⋆,y⋆)
+x∈Xy∈Y y∈Y
+which yields (3). By Lemma 1 we have that (1) holds, and so
+inf supf(x,y) = f(x⋆,y⋆) = sup inf f(x,y).
+y∈Y x∈X x∈Xy∈Y
+It follows that x⋆ is an outer max of f, while y⋆ is an outer min.
+Conversely, suppose that (1) holds, and let x⋆ be an outer max of f and y⋆ an outer
+min. This means that
+sup inf f(x,y) = inf f(x⋆,y) ≤ f(x⋆,y⋆),
+x∈Xy∈Y y∈Y
+and
+inf supf(x,y) = supf(x,y⋆) ≥ f(x⋆,y⋆).
+y∈Y x∈X x∈X
+Since (1) holds we have
+supf(x,y⋆) = f(x⋆,y⋆) = inf f(x⋆,y),
+x∈X y∈Y
+which implies that (x⋆,y⋆) is a saddle point of f.
+3 A Minimax Theorem
+We now give our main result. The proof follows Nikaidˆo’s argument [2], with some modifi-
+cations.
+Theorem 4. Let X ⊆ Rd and Y ⊆ Rk be convex and compact sets with nonempty interiors.
+Let f : X ×Y → R be continuous, and assume x ↦→ f(x,y) is concave for all y ∈ Y and
+y ↦→ f(x,y) is convex for all x ∈ X. Then f has a saddle point (x⋆,y⋆) ∈ X ×Y.
+Proof. Let us define
+∫︂ ∫︂
+Φ(x,y) = (f(u,y)−f(x,v))2 dudv,
++
+Y X
+3
+
+[PAGE 4]
+where a = max(a,0).1 Since f is continuous on the compact set X × Y, so is Φ, and
++
+hence Φ attains its minimum at a point (x⋆,y⋆) ∈ X ×Y. The proof will be completed by
+showing that Φ(x⋆,y⋆) = 0, from which we obtain that (x⋆,y⋆) is a saddle point.
+To see that Φ(x⋆,y⋆) = 0, we will take a variation of Φ that remains inside our convex
+domain X ×Y. For any 0 < t < 1 and (x,y) ∈ X ×Y we use convexity/concavity of f to
+obtain
+Φ(x⋆,y⋆) ≤ Φ(x⋆+t(x−x⋆),y⋆+t(y−y⋆))
+∫︂ ∫︂
+= (f(u,(1−t)y⋆+ty)−f((1−t)x⋆+tx,v))2 dudv
++
+Y X
+∫︂ ∫︂
+≤ [(1−t)f(u,y⋆)+tf(u,y)−(1−t)f(x⋆,v)−tf(x,v)]2 dudv.
++
+Y X
+Writing g(u,v) = f(u,y⋆)−f(x⋆,v) and h(u,v;x,y) = f(u,y)−f(x,v) for notational
+convenience, we can rearrange the above to obtain
+∫︂ ∫︂
+(6) [g(u,v)+t(h(u,v;x,y)−g(u,v))]2 −g(u,v)2 dudv ≥ 0.
++ +
+Y X
+We now divide by t > 0, take the limit as t → 0+, and use that
+lim 1 [︁ (a+tb)2 −a2]︁ = 2a b
+t→0+ t + + +
+for all a,b ∈ R. This yields
+∫︂ ∫︂
+g(u,v) (h(u,v;x,y)−g(u,v))dudv ≥ 0,
++
+Y X
+which can be rearranged to read
+∫︂ ∫︂
+(7) Φ(x⋆,y⋆) ≤ g(u,v) h(u,v;x,y)dudv.
++
+Y X
+Multiply by g(x,y) on both sides and integrate over (x,y) ∈ X ×Y to obtain
++
+∫︂ ∫︂
+Φ(x⋆,y⋆) g(x,y) dxdy
++
+Y X
+∫︂ ∫︂ ∫︂ ∫︂
+≤ g(u,v) g(x,y) h(u,v;x,y)dudvdxdy = 0
++ +
+Y X Y X
+since h is skew-symmetric (i.e., h(u,v;x,y) = −h(x,y;u,v)). Therefore Φ(x⋆,y⋆) = 0.
+1Somecareshouldbetakenindefiningtheintegral. SinceX andY areconvex,theyaremeasurablesets.
+Sincetheyarecompactandconvexwithnonempty interiors,eachistheclosureofanopenandboundedset,
+whichhaspositiveLebesguemeasure. Thenwecanwrite ∫︁ f(x)dx= ∫︁ f(x)1 (x)dxforanycontinuous
+X Rd X
+f :X →R, where 1 is the indicator function of the set X. In particular, if f :X →R is continuous and
+X
+∫︁
+nonnegative and fdx=0, then f ≡0 on X.
+X
+4
+
+[PAGE 5]
+In many applications of minimax theorems, one of the sets X or Y is unbounded, and
+in particular, not compact, though f has more structure. The minimax theorem of Fan [1]
+applies in this setting, though the proof is rather involved. Here, we take the simpler route
+of extending Theorem 4 to the unbounded case when f has quadratic dependence on y and
+the mixed terms are linear. In particular, we assume now that f has the form
+1
+(8) f(x,y) = yTSy−yTAx−g(x),
+2
+for appropriate conditions on S, A, and g. In particular, we prove the following result.
+Theorem 5. Let X ⊆ Rd be convex and compact with nonempty interior and assume
+0 ∈ X. Let f : X ×Rk → R be given by (8), where g : X → R is continuous and convex,
+S = ST is a k×k symmetric and positive semidefinite matrix, and A is any k×d matrix.
+Then it holds that
+(9) inf maxf(x,y) = max inf f(x,y).
+y∈Rk x∈X x∈X y∈Rk
+Proof. For any fixed x ∈ X, y ↦→ f(x,y) is a quadratic function which has a global
+minimizer if and only if Ax ∈ imgS. This holds, for example, when x = 0. In the case
+Ax ∈ imgS,everyminimizerysatisfiesSy = Axandthereisauniqueminimizery ∈ imgS,
+which satisfies
+σ (S)∥y∥ ≤ ∥Sy∥ = ∥Ax∥ ≤ ∥A∥∥x∥ ≤ C∥A∥ where C = max∥x∥,
+min
+x∈X
+where σ (S) > 0 is the smallest (positive) singular value of S. Thus, when Ax ∈ imgS,
+min
+y ↦→ f(x,y) admits its minimum value over Rk on the closed ball B of radius R =
+R
+C∥A∥/σ (S). When Ax ̸∈ imgS we have inf f(x,y) = −∞, so the maximum over
+min y∈Rk
+x ∈ X will avoid such choices. It follows that the outer max of f is attained and we have
+max inf f(x,y) = max min f(x,y).
+x∈X y∈Rk x∈X y∈BR
+We can now apply Theorem 4 to find that
+max inf f(x,y) = min maxf(x,y) ≥ inf maxf(x,y),
+x∈X y∈Rk y∈BR x∈X y∈Rk x∈X
+which when combined with Lemma 1 completes the proof.
+Remark 6. By Theorem 5, f has an outer max x⋆ ∈ X, and Ax⋆ ∈ imgS. If f has an
+outer min y⋆ ∈ Rk as well, then by Proposition 3, the pair (x⋆,y⋆) ∈ X ×Rk is a saddle
+point, that is
+(10) min maxf(x,y) = maxf(x,y⋆) = f(x⋆,y⋆) = min f(x⋆,y) = max inf f(x,y).
+y∈Rk x∈X x∈X y∈Rk x∈X y∈Rk
+We also note that we can clearly restrict the outer max to the set
+X = {x ∈ X | Ax ∈ imgS},
+0
+in which case the inner infimum is a true minimum and we can write
+(11) min maxf(x,y) = maxf(x,y⋆) = f(x⋆,y⋆) = min f(x⋆,y) = max min f(x,y).
+y∈Rk x∈X x∈X y∈Rk x∈X0y∈Rk
+5
+
+[PAGE 6]
+Acknowledgements
+We thank Markus Schweighofer for discussions that led to this note.
+References
+[1] K. Fan. Minimax theorems. Proceedings of the National Academy of Sciences, 39(1):42–
+47, 1953.
+[2] H.Nikaidˆo. Onamethodofprooffortheminimaxtheorem. Proceedings of the American
+Mathematical Society, 10(2):205–212, 1959.
+[3] S. Simons. Minimax theorems and their proofs. In Minimax and Applications, pages
+1–23. Springer, 1995.
+[4] J. von Neumann. Zur theorie der gesellschaftsspiele. Mathematische Annalen,
+100(1):295–320, 1928.
+6

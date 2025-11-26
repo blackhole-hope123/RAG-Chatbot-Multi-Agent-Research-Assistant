@@ -1,0 +1,4335 @@
+[PAGE 1]
+The Willmore energy and curvature concentration
+Raz Kupferman*, Cy Maor* and David Padilla-Garza*
+Abstract
+We study isometric immersions of a Riemannian surface (
+Ω,g),
+where
+Ω ⊂ R2,
+into
+R3. We consider their bending energy, i.e., the square of the L2-norm of their second
+fundamentalform,whichisequivalenttotheWillmorefunctional. Weobtaintwonew
+lower bounds for this energy, one in terms of the Gaussian curvature of the surface,
+and the other in terms of a Burgers vector—a measure of non-flatness connected to
+torsion. These new estimates provide optimal blowup rates of the energy when the
+curvature is concentrated (e.g., in a conical geometry). In the more subtle case of
+dipoles of concentrated curvature, we use the Burgers vector estimates to obtain an
+optimal blowup rate in terms of the size of the system. Our motivation comes from
+non-Euclideanelasticity,inwhichconesandcurvature-dipolesplayacentralrole. The
+lower bounds derived in this work directly yield lower bounds for the elastic energy
+of thin elastic sheets. The derivation of the curvature-based lower bound involves
+an isoperimetric inequality for framed loops, which we believe to be of independent
+interest.
+Contents
+1 Introductionandmainresults 2
+1.1 Definitions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+1.2 Mainresults: curvatureestimates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+1.3 Mainresults: Burgerscircuitsestimates . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+1.4 Examples . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+1.5 Relatedwork . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+2
+H1/2-framedloops:
+extendabilityandBurgersvectors 16
+3 Isoperimetricinequalityforframedloops: ProofofTheorem1.8 22
+4 Curvatureestimate: ProofofTheorem1.7 25
+4.1 Thesmoothcase . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 25
+4.2 Lowerregularity. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 27
+5 Burgerscircuitestimate: ProofofTheorem1.11 32
+6 Examples 32
+*EinsteinInstituteofMathematics,HebrewUniversityofJerusalem
+1
+5202
+voN
+42
+]GD.htam[
+1v28981.1152:viXra
+
+[PAGE 2]
+6.1 Cones: proofofTheorem1.12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 32
+6.2 Conedipoles(dislocations): proofofTheorem1.13 . . . . . . . . . . . . . . . . . . . . . . . . 34
+A MultiplicationandcompositioninHs 37
+B Elliptictheory 39
+References 44
+1 Introduction and main results
+Thispaperisconcernedwithlowerboundsforthebendingenergyofanimmersedsurface
+S
+⊂ R3:
+(cid:90)
+E (S)
+= |
+d
+N|2
+dVol
+,
+(1.1)
+B g g
+S
+where N : S → S2 istheunitnormal(theGaussmap)ofS,gisitsinducedmetricanddVol
+g
+is the corresponding volume form. The integrand is also equal to the square of the norm
+ofthesecondfundamentalform. Since
+| d N|2 = 4H2 − 2K ,
+g
+where H is the mean curvature and K is the Gaussian curvature, this energy is equivalent
+totheWillmorefunctional,
+(cid:90)
+W(S)
+= |
+H
+|2
+dVol
+,
+g
+S
+when considering immersions of a given closed manifold (in which case the integral of K
+isatopologicalinvariant),orwhenconsideringisometricimmersionsofagiven(generally
+non-closed)Riemanniansurface(
+Ω,g).
+These energy functionals have been studied extensively in relation to the Willmore con-
+jecture[MN14],toitsgradientflow[KS02],andtoitscriticalpoints[Riv08],tonameafew
+directions. Ourinitialmotivationinstudyingthisfunctionalcomesfrommaterialscience,
+where the bending energy E plays a prominent role in the elastic theory of thin sheets;
+B
+seeSection1.5formoredetails.
+A natural problem is to establish lower bounds on the bending energy, which is extrinsic,
+i.e., immersion-dependent, in terms of the intrinsic geometric data of the surface. An
+elementary and well-known lower bound on the bending energy density of an immersed
+surfaceis
+|
+d
+N|2 ≥
+2
+|
+K
+|,
+g
+which is simply the arithmetic-geometric mean inequality for the principal curvatures.
+Integratingoverthesurface,thisimpliesthatforeveryisometricimmersionof(
+Ω,g),
+(cid:90)
+≥ | | = ∥ ∥ .
+E (S) 2 K dVol 2 K (1.2)
+B g L1(S)
+S
+2
+
+[PAGE 3]
+This somewhat trivial lower bound fails to detect two phenomena: concentration of cur-
+vature and energetic super-additivity. By concentration of curvature, we mean that it is
+more energetically costly to immerse isometrically a surface with a given total curvature
+∥ ∥
+K , when its curvature is concentrated; the example to have in mind is a cone versus a
+L1
+spherical cap having the same total curvature. By energetic super-additivity, we mean
+thattheinfimalenergyofanisometricimmersionofasurfaceisgenerallygreaterthanthe
+sum of the infimal energies of isometric immersions of a partition of that surface (in the
+physicsliterature,thisissometimesknownassuperextensiveenergy).
+The aim of this paper is to address the first phenomenon: obtaining a lower bound
+detecting curvature concentration. Since this is a local phenomenon, we assume that
+the surface can be covered by a single chart
+Ω ⊂ R2—that
+is, we consider immersions
+f : Ω → R3. WedenotebyLp( Ω,g)theLp normwithrespecttothemetricginducedbythe
+= Ω
+immersion. Withthisnotation,forS f( ),
+E (S)
+= ∥
+d
+N∥2 .
+B L2(Ω,g)
+Ourmainresultshowsthat,undersometechnicalassumptions(seeTheorem1.7),
+π−∥ ∥
+4 K
+∥ d N∥2 ≥
+L1
+MC
+(Ω,g)∥
+K ∥2 . (1.3)
+L2(Ω,g) ∥ K ∥ H−1 (Ω,g)
+L1 (Ω,g) MC
+MC
+For simply-connected surfaces, the L1 and H −1 subscripts denote the standard Sobolev
+norms. For multiply-connected surfaces (whence the subscript MC), they are defined
+such to encompass Gaussian curvature that may be “hidden in holes”; see below for
+exact definitions. As neither of the L1 and the H −1 norms control each other, this lower
+bound is neither stronger nor weaker than (1.2). However, it detects concentrations,
+and in particular, gives a sharp lower bound for the blowup of the bending energy of
+isometric immersions of cones (see Section 6). This bound extends results of Olbermann
+[Olb17, Olb18], whose works motivated our approach; see Section 1.5 for a more detailed
+comparison.
+Amaintoolinprovingthebound(1.3)istheestimationoftheL1 normofd N alongclosed
+curves on the surface. To this end, we derive an isoperimetric inequality pertinent to
+framedloops(Theorem1.8),whichwebelievetobeofindependentinterest.
+There is an other instance of curvature concentration that neither of the bounds (1.2) and
+(1.3)detect: thecaseofcurvaturedipoles,wherethecurvatureexhibitstwolociofopposite
+signs. The importance of this geometry stems from materials science, where curvature
+dipolesarisefromalatticedefectknownasanedge-dislocation. Inthiscase,thepresence
+ofthedefectisdetectedbyageometricmeasureknownasaBurgersvector.
+InSection6,weextendresultsof[Kup17]andderivelowerboundsforthebendingenergy
+basedontheBurgersvectorcontent,ratherthanoncurvature. Forconesingularities,this
+lowerbounddetectsthebendingenergyblowupsinawaythatiscomplementaryto(1.3)—
+the result is weaker for small total curvatures, but stronger for large ones (Theorem 1.12).
+Furthermore, and unlike (1.3), the lower bound based on the Burgers vector detects the
+blowupofthebendingenergyforcurvaturedipoles(Theorem1.13).
+3
+
+[PAGE 4]
+1.1 Definitions
+Inordertostateourmainresults,wefirstneedtointroduceseveraldefinitions:
+Immersions. Thisworkconcernsimmersions,whichmaybeofregularitylowerthanC1,
+orbeonlydefinedinopendomains:
+Definition1.1 Let
+Ω ⊂ R2
+be an open domain. We say that a di
+ff
+erentiable map f :
+Ω → R3
+is
+an immersion if its derivative df has full rank, and the eigenvalues of g = f ∗e, viewed as a map
+Ω →
+Hom(
+R2; R2),
+are bounded and bounded away from zero. I.e., the metric and its inverse
+ff
+are bounded. If f is a weakly di erentiable map, then we require the conditions to hold almost
+everywhere.
+∞ →
+Throughoutthiswork,wedenotebyC (X;Y)thespaceofsmoothimmersionsX Y,by
+Ck (X;Y) the space of Ck-immersions Im , m and by W m,p (X;Y) the space of Wm,p-immersions.
+Imm Imm
+For p = 2, we write Hs rather than Ws,2. Of particular importance will be the space
+H2 ( Ω ; R3). Inthiscase,theboundednessofthemetricanditsinverseimplythattheunit
+Imm
+normalisinH1( Ω ; S2).
+Framesalongloops. Muchoftheanalysisinthisworkconcernsso-calledframedloops,
+which are defined below. The analysis depends on whether a given frame along a closed
+curvecanbeobtainedasaDarbouxframealongtheboundaryofanimmerseddisc. Here
+weexplainthisnotion,andhowitgeneralizestotheregularityofH1/2
+frameswhicharise
+inourwork.
+We start with the smooth case. Let
+γ ∈
+C
+∞
+(
+S1; R3)
+be an immersed closed curve, and let
+Imm
+N ∈
+C
+∞
+(
+S1; S2)beamapsatisfying
+N ⊥ γ′.
+γ,N
+Wecallsuchapair( )aframedloop,asitdefinesamovingtrihedron
+(t,n,N
+)
+∈
+C
+∞
+(
+S1;SO(3)) ,
+with
+t = γ′/|γ′| and n = N×t. (1.4)
+NotethatnoteverymapinC
+∞
+(
+S1;SO(3))isinducedbyframedloops(forexample,constant
+mapsarenot).
+γ,N
+Definition1.2(Extendableframedloop) We say that a smooth framed loop ( ) is extend-
+ableifthereexistsanimmerseddisc f
+∈
+C
+∞
+Imm
+(D;
+R3),suchthat γ =
+f
+|
+∂D ,and
+N
+istherestriction
+to
+∂
+D
+≃ S1
+ofthenormalof f.
+Thus, a framed loop is extendable if its induced moving trihedron can be realized as a
+Darbouxframeattheboundaryofanimmerseddisc. Extendabilityhasamoretopological
+characterization(seeSection2foraproof):
+4
+
+[PAGE 5]
+γ,N
+Proposition1.3 Asmoothframedloop( )isextendableifandonlyifitisisotopictotheframed
+γ ,N
+loop( ),where
+0 0
+γ φ = φ, φ, N = , , .
+( ) (cos sin 0) (0 0 1) (1.5)
+0 0
+Here, isotopy means that the loops can be connected by a smooth homotopy preserving the orthog-
+γ′ N
+onalityof and .
+γ,N
+Theisotopyoftwoframedloops( i i ) i=1,2 impliestheisotopyoftheirassociatedtrihedra
+(t i ,n i ,N i ) i=1,2 . As the fundamental group of SO(3) is isomorphic to Z/ 2 Z , the topological
+space C ∞ ( S1, SO(3)) has two connected components. The trihedron (t ,n ,N ) associated
+0 0 0
+γ ,N Z/ Z
+with( )isagenerator(i.e.,anon-trivialelement)of 2 . Itturnsoutthatthespace
+0 0
+γ,N
+of framed loops also has two connected components, i.e., that ( i i ) i=1,2 are isotopic if
+andonlyif(t i ,n i ,N i ) i=1,2 belongtothesameconnectedcomponentofC ∞ ( S1, SO(3))[Nee16,
+Proposition3.2.4,Corollary3.2.5]. Thus,weconclude:
+γ,N
+Corollary1.4 A smooth framed loop ( ) is extendable if and only if its associated trihedron
+(t,n,N
+)isnon-trivial.
+The natural space for our work are frames for which the associated trihedra have
+H1/2-
+regularity, that is, framed loops (
+γ,N
+) where
+γ ∈ H3/2
+(
+S1; R3)
+and
+N ∈ H1/2( S1; S2),
+in
+Imm
+γ′ N
+which the orthogonality of and holds almost-everywhere; for brevity, we will refer
+to such framed loops as
+H1/2-framed
+loops. In Section 2 we show that the definition of
+extendabilityextendsnaturallytothisregularity. Thuswedefine:
+Definition1.5(ExtendableH1/2-loop)
+Let (
+γ,N
+) be a
+H1/2-framed
+loop. We say that it is
+extendable if its associated moving trihedron
+(t,n,N
+)
+∈ H1/2( S1;SO(3))
+is non-trivial, i.e., is in
+thesameconnectedcomponentofH1/2( S1;SO(3))as(t ,n ,N
+).
+0 0 0
+γ,N
+Aframedloop( )hasanassociatedgeodesiccurvature,
+κ = (cid:10) t′/|γ′|,n (cid:11)
+g
+andconsequentlyatotalgeodesiccurvature,
+(cid:90) (cid:90) 2π
+κ d ℓ = (cid:10) t′ ( φ ) ,n( φ ) (cid:11) d φ = t′ [n] , (1.6)
+g
+S1 0
+ℓ
+where d is the length element, and the last equality is understood as the action of the
+distribution represented by t′ on n. Thislast equalityshows that thetotal geodesiccurva-
+ture extends to (t,n,N ) ∈ H1/2( S1;SO(3)), since t′ ∈ H −1/2( S1; R3) and n ∈ H1/2( S1; S2). Note
+howeverthatitisonlytheintegralofthegeodesiccurvaturethatcanbeextended,andnot
+itspointvalues.
+Finally, the notion of extendability extends to immersions of 2-dimensional domains in
+thefollowingsense:
+Definition1.6(Extendableimmersedsurface) Let
+Ω ⊂ R2
+be an open bounded domain, and
+let f ∈ H2 ( Ω ; R3). Denoteby N ∈ H1( Ω ; S2)itsunitnormal. Wesaythat f isextendableiffor
+Imm
+everyC1,1
+simpleclosedcurve
+Γ ⊂ Ω
+,thetrace(f
+,N
+)
+|
+Γ isextendableaccordingtoDefinition1.5.
+5
+
+[PAGE 6]
+TheC1,1
+regularityintheabovedefinitionistheregularityneededforthetraceoperatorto
+mapHs( Ω )intoHs−1/2( Γ )fors = 1 , 2[Gri85,Theorem1.5.1.2].
+ffi ∈
+It follows from Lemma 2.5 below, that it is su cient to check the extendability of f
+H2 ( Ω ;R3) for C1,1 generators of the fundamental group of Ω . In particular, if Ω is
+Imm
+simply-connected then every f is extendable, and if
+Ω
+has a
+C1,1
+boundary, then it is
+ffi
+su cienttocheckextendabilityforeachconnectedcomponentoftheboundary.
+Curvature norms on finitely-connected domains. Let
+Ω ⊂ R2
+be an open Lipschitz
+domain homeomorphic to a disc D punctured by m (possibly zero) closed, disjoint discs
+Γ = ∂ Γ = ∂
+D. Such domains are called finitely-connected. Denote by D and D,
+i 0 i i
+i = 1 ,..., mtheouterandinnerboundaries. Let f ∈ C2 ( Ω ; R3),anddenotebyg = f ∗ethe
+Imm
+inducedmetric. Supposefirstthat Γ areC1-regular. Fori = 1 ,..., m,set
+i
+(cid:90)
+= π− κ = ,..., ,
+K
+i
+2
+g
+dVolι∗g i 1 m (1.7)
+Γ
+i
+κ Γ Γ
+where
+g
+is the geodesic curvature of
+i
+, and dVolι∗g is the induced length form on
+i
+. In
+conjunction with the Gauss-Bonnet theorem, the quantity K represent the total Gaussian
+i
+Γ
+curvature “enclosed in the i-th hole”. If has only Lipschitz regularity, we can define K
+i i
+bytakingasmoothsimplecurve
+Γ˜ ⊂ Ω
+homotopicto
+Γ
+,anddefine
+i i
+(cid:90) (cid:90)
+= π− κ − ,
+K
+i
+2
+g
+dVolι∗g K dVol
+g
+(1.8)
+Γ˜ Ω˜
+i
+where
+Ω˜
+is the annulus bounded by
+Γ
+and
+Γ˜
+. Similarly, K is well-defined for f
+∈
+i i i
+H2 ( Ω ; R3),asinthiscaseg ∈ H1∩ L ∞ ,henceonecanfind Γ˜ asabovesuchthat κ ∈ L2( Γ˜ ),
+Imm i g i
+and K ∈ L1( Ω ) by Gauss’ Theorema Egregium (see the proof of Lemma 4.1 for similar
+arguments).
+Ω×{ ,..., } → R
+With this definition, we think of the curvature K as a function K : 1 m and
+definetheL1 andH −1 normsasfollows: wedefinethetotalabsolutecurvatureenclosedin
+(
+Ω,g)by
+(cid:90) (cid:88)m
+∥ ∥ = | | + | |.
+K K dVol K (1.9)
+L1 (Ω,g) g i
+MC Ω i=1
+TodefinetheH
+−1
+(
+Ω,g)-norm,weletthespaceoftestfunctionsbethespaceH1
+(
+Ω,g)ofH1-
+MC MC
+Γ Γ = ,...,
+functionsvanishingon andconstanton ,i 1 m,endowedwiththehomogenous
+0 i
+norm ∥·∥ . WedefinethenormofK dualtoH1 ( Ω,g)by
+H˙1(Ω,g)
+MC
+(cid:82) (cid:80)
+∥ ∥ = Ω φ K dVol g + m i=1 K i φ| Γ i.
+K H−1 (Ω,g) sup ∥φ∥ (1.10)
+MC φ∈H1 (Ω,g) H˙1(Ω,g)
+MC
+As with the standard H −1 norm, this norm equals to the H˙1( Ω,g) of the solution u of
+K
+−∆ =
+the Poisson equation u K with appropriate boundary conditions (this is the “Riesz
+g
+representer” of K), see (4.1) below. In Appendix B we study this problem, prove the
+6
+
+[PAGE 7]
+existenceofasolutionandsomestandardestimates. Thisdualityprovidesanelectrostatics
+∥ ∥
+interpretationof K H−1 (Ω,g) : ViewingKhasadistributionofelectriccharge,thefunctionu K
+MC
+is the electric potential within that domain assuming that its outer boundary is grounded
+and that its inner boundaries are conductors loaded with a total charge K. From this
+i
+perspective,
+∥
+K
+∥2
+isthecorrespondingelectrostaticenergy.
+H−1 (Ω,g)
+MC
+1.2 Main results: curvature estimates
+Ourmainresultisthefollowing:
+Theorem1.7 Let
+Ω ⊂ R2
+be a finitely-connected, bounded, Lipschitz domain, and let f
+∈
+H2 ( Ω ; R3)beanextendableimmersionsatisfyingoneofthefollowingadditionalconditions:
+Imm
+1. f ∈ C1( Ω ; R3).
+2. g = f ∗e ∈ W2,p( Ω )forp > 1.
+Then
+π−∥ ∥
+4 K
+∥ d N∥2 ≥
+L1
+MC
+(Ω,g)∥
+K ∥2 .
+L2(Ω,g) ∥
+K
+∥ H−1(Ω,g)
+L1 (Ω,g) MC
+MC
+Comments:
+(a) For a simply-connected domain, a corollary is that K
+∈
+H
+−1,
+which is not immediate
+for f ∈ H2 ( Ω ; R3) ∩ C1( Ω ; R3). Indeed,if ∥ K ∥ < 4 π thisisimmediate,andotherwise
+Imm L1
+onecanpartitionthedomainintofinitely-manypartssatisfyingthisbound.
+∥ ∥ ≥
+(b) Forsimply-connecteddomains,thetrivialityoftheboundinTheorem1.7for K
+L1 (Ω,g)
+π MC
+4 canberelieved,asthebendingenergycanbeboundedfrombelowbythebending
+π
+energy of a submanifold having total absolute curvature less than 4 . It is however
+notclearhowtoexploitinanoptimalwayapartitionofthesurfaceintosubdomains.
+π−∥ ∥
+For multiply-connected domains, the prefactor 4 K is, in general, sharp;
+L1 (Ω,g)
+MC
+seecommentattheendofSection6.1.
+Ω
+(c) It is possible to extend our analysis to the non-extendable case. For example, if is
+an annulus and f is non-extendable, then the same bound holds, replacing K with
+1
+− π ∥ ∥ ∥ ∥
+K 1 2 inthedefinitionsof K L1 (Ω,g) and K H−1 (Ω,g) .
+MC MC
+(d) Neither of the two additional conditions implies the other: If f ∈ H2 ∩ C1 then its
+Imm
+metricisingeneralonlyinH1∩ C0. Ontheotherhand,aH2 mapmayfailtobeC1,
+Imm
+eveniftheinducedmetricissmooth,andafortioriifitisonlyW2,p
+(exceptinspecial
+cases such as flat [MP05] or elliptic [HV18, Theorem 2.1] metrics). We do not know
+whether the theorem can be extended to f ∈ H2 with a continuous metric, which
+Imm
+seemstobetheedgecaseinwhichthestatementisstillwell-defined.
+∥ ∥ ∥ ∥
+(e) The bending energy, as well as both the K L1 (Ω,g) and K H−1 (Ω,g) norms are dimen-
+MC MC
+sionless. Asaresultthereisnotwaytoinferthefunctionaldependenceofthelower
+boundonthosenormsbasedondimensionalarguments.
+7
+
+[PAGE 8]
+TheproofofTheorem1.7combinestwoparts: anisoperimetricinequalityandan“electro-
+statics” analysis. We derive an isoperimetric inequality pertinent to framed loops, which
+N
+yields a lower bound for the derivative of along the loop. The “electrostatics” part
+Ω
+involves the foliation of with level sets of the “electric potential” u discussed above
+K
+(the Riesz representer of K), and the application of the isoperimetric inequality on these
+levelsets. Thetwotogetheryieldthedesiredlowerboundforsmoothenoughimmersions.
+The extension to f ∈ H2 ∩ C1 is obtained by a direct approximation. The extension to
+Imm
+f ∈ H2 maps with W2,p metrics is obtained by approximating the metric by smooth
+Imm
+metrics, and using the level sets of a potential obtained by solving the Poisson equation
+usingtheapproximatemetric.
+We believe that the first part of the proof, which is the following isoperimetric inequality,
+isofindependentinterest:
+Theorem1.8 Let (
+γ,N
+) be an
+H1/2-framed
+loop. Denote by d
+ℓ = |γ′
+(
+φ
+)
+|
+d
+φ
+the arclength form
+N = N′/|γ′| N γ,N
+andbyD thearclengthderivativeof . If( )isextendable,then
+s
+(cid:32)(cid:90) (cid:33) 2 (cid:32) (cid:12) (cid:90) (cid:12)(cid:33)(cid:12) (cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+| N| ℓ ≥ π−(cid:12) π− κ ℓ(cid:12) (cid:12) π− κ ℓ(cid:12),
+D d 4 (cid:12)2 d (cid:12) (cid:12)2 d (cid:12) (1.11)
+s (cid:12) g (cid:12) (cid:12) g (cid:12)
+S1 S1 S1
+(cid:82)
+κ ℓ γ γ,N
+where d the total geodesic curvature of as defined in (1.6). Otherwise, if ( ) is non-
+S1 g
+extendable,then
+(cid:32)(cid:90) (cid:33) 2 (cid:32) (cid:12)(cid:90) (cid:12)(cid:33)(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+| N| ℓ ≥ π−(cid:12) κ ℓ(cid:12) (cid:12) κ ℓ(cid:12).
+D d 4 (cid:12) d (cid:12) (cid:12) d (cid:12) (1.12)
+s (cid:12) g (cid:12) (cid:12) g (cid:12)
+S1 S1 S1
+Comments:
+(a) Theleft-handsidesof(1.11)and(1.12)arefiniteifandonlyif
+N ∈ W1,1( S1; S2).
+γ,N
+(b) By Definition 1.2, if ( ) is extendable and smooth, then there exists an immersion
+f
+∈
+C
+∞
+Imm
+(D;
+R3)
+such that
+γ =
+f
+|
+∂D and
+N
+is the restriction of its Gauss map at the
+boundary. Let f beanysuchimmersion,anddenotebygtheinducedmetricandby
+K thecorrespondingGaussiancurvature. ItfollowsfromtheGauss-Bonnettheorem
+[Car76,p.264]that(1.11)canberewrittenintheform
+(cid:32)(cid:90) (cid:33) 2 (cid:32) (cid:12)(cid:90) (cid:12)(cid:33)(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+| N| ≥ π−(cid:12) (cid:12) (cid:12) (cid:12).
+d g dVolι∗g 4 (cid:12) K dVol g(cid:12) (cid:12) K dVol g(cid:12) (1.13)
+(cid:12) (cid:12) (cid:12) (cid:12)
+∂D D D
+In fact, we first prove (1.13), and the inequality (1.11) is obtained by interpreting
+γ,N
+themovingtrihedroninducedby( )astheDarbouxframeoftheboundaryofan
+immerseddisc. Interestingly,theextensionofthemovingtrihedronintoanimmersed
+disc is essential to the proof, even though the end result, (1.11), is oblivious to the
+extension.
+TheproofofTheorem1.8isobtainedbyfirstidentifyingtheleft-handsidein(1.11)asthe
+length of the image in
+S2
+of the Gauss map. Weiner’s isoperimetric inequality for non-
+simple closed curves on the sphere [Wei74] lower bounds the length of that curve by an
+8
+
+[PAGE 9]
+integralofanappropriatenotionofitswindingnumber;wethenconsideranimmersion f :
+D
+→ R3
+whoseboundaryisthegivenframedloop(assumingitisextendable),identifying
+the winding number of the boundary with the degree of the Gauss map, estimating the
+integral of the degree using Gauss’s theorem, and then using Gauss–Bonnet to obtain
+the final result. For non-extendable framed loops, we first make them extendable by
+γ ,N
+concatenatingthemwiththeextendableframedloop( )givenby(1.5)(inthelanguage
+0 0
+π
+of (SO(3)),weconcatenateatrivialloopwithagenerator).
+1
+1.3 Main results: Burgers circuits estimates
+Theorem 1.8 is vacuous when the integral of the geodesic curvature is too large; namely
+π π
+largerthan6 intheextendablecaseor4 inthenon-extendablecase. Evenmoreimpor-
+π
+tantly,itisvacuouswhentheintegralofthegeodesiccurvatureisexactly2 ,whichisthe
+case when the total signed curvature is zero, as in the presence of curvature dipoles, as
+appearinginmanyphysicalsystemsinvolvingdislocations(seeSection1.4). Totreatthese
+cases,wecomplementTheorem1.8byanotherlowerboundpertinenttoframedloops,one
+based on the detection of torsion, rather than the detection of curvature. Guided by the
+crystallographic theory of dislocations, this bound is based on a notion of Burgers vector
+(fortherelationbetweenBurgersvectorsandtorsionsee[KM15,KM16,EKM20,KO20]).
+γ,N N
+A smooth framed loop ( ) induces a parallel transport of vectors perpendicular to ,
+i.e.,inthespanoftandn. AvectorfieldX ∈ C ∞ ( S1; R3)oftheform
+X = at+ bn a , b ∈ C ∞ ( S1) ,
+isparallelwithrespecttotheinducedmovingtrihedronif
+′ = ⟨ ′,N⟩N = −⟨ ,N′⟩N,
+X X X (1.14)
+⟨ ,N⟩ =
+where the second equality follows from the fact that X 0. This defines a parallel
+transportoperator
+Πγ,N
+: span
+{t( φ
+)
+,n( φ
+)
+} →
+span
+{t( φ
+)
+,n( φ
+)
+}
+φ ,φ 1 1 2 2
+1 2
+transporting vectors normal to
+N
+from
+φ ∈ S1
+to
+φ ∈ S1
+according to (1.14) along the
+1 2
+shortest negatively-oriented path. That is, for v = a t( φ ) + b n( φ ), the vector Πγ,N v is
+0 1 0 1 φ ,φ
+φ 1 2
+the evaluation at of the solution to (1.14) with initial condition v. It can be shown that
+2
+κ γ,N
+the parallel transport depends, in fact, only on the geodesic curvature , and, if ( )
+g
+induces a Darboux frame at the boundary of an immersed surface, the parallel transport
+definedby(1.14)coincideswiththatofthesurface.
+With that, we assign a notion of a Burgers vector to framed loops, as the integral of the
+γ′
+velocity of the loop, which is parallel-transported from its point of evaluation to the
+φ
+basepoint (seeFigure1):
+0
+γ,N
+Definition1.9(Burgersvector) TheBurgersvectorassociatedwithasmoothframedloop( )
+relativetoabasepoint
+φ ∈ S1
+isavectorinspan
+{t( φ
+)
+,n( φ
+)
+} ⊂ R3
+givenby
+0 0 0
+(cid:90)
+= Πγ,N γ′ φ φ.
+Bγ,N,φ
+φ,φ
+( )d (1.15)
+0 0
+S1
+9
+
+[PAGE 10]
+φ
+3
+φ
+0 φ
+2
+φ
+1
+Figure 1: The Burgers vector of the curve is calculated by integrating its velocity parallel-
+transportedtoareferencepoint
+φ ∈ S1.
+0
+Since
+Πγ,N ◦Πγ,N = Πγ,N
+forevery
+φ,φ ,φ ∈ S1,itfollowsthat
+φ ,φ φ,φ φ,φ 0 1
+0 1 0 1
+= Πγ,N ,
+Bγ,N,φ
+φ ,φ
+Bγ,N,φ
+1 0 1 0
+hence, since parallel transport is norm preserving, the magnitude of the Burgers vector
+is independent of the base point. Moreover, it follows immediately from (1.15) that
+|
+Bγ,N,φ
+| ≤
+Length(
+γ
+(
+S1)).
+0
+Whiletheparalleltransportoperatorisnotwell-definedpointwiseforH1/2-framedloops,
+thenotionofaBurgersvectoris:
+Proposition1.10 An equivalent definition for the Burgers vector associated with a framed loop
+γ,N
+( )is
+(cid:90)
+= (cid:10)L φ ,N′ φ (cid:11)N φ φ = N′ L⊗N ,
+Bγ,N,0 ( ) ( ) ( )d [ ]
+S1
+where
+(cid:90) 2π
+L φ = Πγ,N γ′ φ′ φ′,
+( ) ( )d
+φ′,φ
+φ
+N′ L ⊗ N
+and is viewed as a distribution acting on the tensor-valued function . This definition
+extendstoH1/2-framedloops,as N ∈ H1/2
+and
+L ∈ H3/2.
+The proof is given in Section 2. The following theorem is an analog of Theorem 1.8, with
+theBurgersvectorratherthananenclosedcurvatureasasourceofnon-flatness:
+Theorem1.11 Let(
+γ,N )beanH1/2-framedloop.
+Then,
+(cid:90) | |
+Bγ,N,φ
+| D N| d ℓ ≥ 0 , (1.16)
+s
+Length(
+γ
+(
+S1))
+S1
+N ℓ
+whereD andd aredefinedasinTheorem1.8.
+s
+TheproofisgiveninSection5. Notetheabsenceofanytopologicalconstraintincompar-
+isonwithTheorem 1.8. Given aimmersion f ∈ H2 ( Ω ; R3) ∩ W1,∞ ( Ω ; R3),one canfoliate
+Imm
+Ω
+withsimple,closedcurves,andapply(1.16)toeachcurveinconjunctionwiththecoarea
+10
+
+[PAGE 11]
+formula,obtainingalowerboundfor
+∥
+d
+N∥2
+. UnlikeintheproofofTheorem1.7where
+L2(Ω,g)
+a specific foliation is constructed in order to obtain a negative Sobolev norm, we do not
+haveaprescribedprocedureforfoliatingthesurfacefortheBurgersvectorbasedbound.
+1.4 Examples
+/ α ∈ −∞, π >
+Cones. Consideraconewithangulardeficit excess ( 2 ),innerradiusr 0and
+0
+> α >
+outer radius R 0 (Figure 2 depicting the case of 0). See Section 6.1 for an explicit
+α
+definition. is also the total curvature enclosed in the hole as defined by (1.7). The limit
+→
+r 0 can be viewed as the prototypical case of curvature concentration, whose energy
+0
+blowup the trivial bound (1.2) does not detect. The following theorem exemplifies our
+mainresultsforthisgeometry:
+Γ
+0
+Γ
+1
+α
+r
+0
+R
+α >
+Figure 2: A cone geometry with inner radius r , outer radius R, and a deficit angle 0;
+0
+theedgesoftheremovedsectoraregluedtoeachother.
+Theorem1.12 Let (
+Ω,g)
+be a cone with total curvature
+α ∈
+(
+−∞,
+2
+π
+), inner radius r and outer
+0
+radiusR. Let f ∈ H2 ( Ω ; R3)beanisometricimmersionof( Ω,g). Then:
+Imm
+1. Assuming f isextendable,Theorem1.7yields
+|α|
+R
+∥
+d
+N∥2 ≥
+(4
+π−|α|
+) log
+.
+(1.17)
+L2(M)
+2
+π−α
+r
+0
+Ω
+2. ApplyingTheorem1.11onafoliationof yields
+4sin2( α/ 2) R
+∥
+d
+N∥2 ≥
+log
+.
+(1.18)
+L2(M) (2 π−α )3 r
+0
+/ / → ∞
+TheproofisgiveninSection6.1. Notethatbothboundsdivergelikelog(R r )asR r .
+0 0
+|α| |α|
+Forsmallvaluesof ,thebound(1.17)issuperiorto(1.18),asitgrowslike ,ratherthen
+|α|2.
+Thislineardependenceon
+|α|
+isalsotight. However,(1.17)breaksdownfor
+α ≤ −
+4
+π
+,
+11
+
+[PAGE 12]
+α = − π ∈ N α = − π
+whereas (1.18) does not, unless 2 k for some k . Indeed, for 2 k there
+/ |α|
+existssmoothimmersionswithzerobending. Thelog(R r )divergenceandthe growth
+0
+α >
+for small curvatures are both tight, as explicit constructions show (in the case of 0,
+the “standard” embedded cone); this will be detailed in an upcoming work. We discuss
+this, as well as consequences for the tightness of the pre-factors in Theorems 1.7–1.8, in
+Section6.1.
+Dislocations: cone dipoles. We proceed to consider isometric immersions of a sur-
+face with a conical dipole, which is a continuum analog of a lattice exhibiting an edge-
+dislocation. ThegeometryisdepictedinFigure3: TakeaEuclideandiscofradiusR,with
+at its center two circular holes of radius r at a distance r apart. With one of the holes as
+0 0
+α
+its center, remove a sector such to form a cone with angle deficit . Then, cut a straight
+segment from the outer boundary up to the boundary of the other hole, and insert that
+α
+samesectorsuchtoformanE-conewithexcessangle .
+Γ
+0
+σ
+2r
+0
+−α (cid:6) α
+Γ Γ
+2 1
+R
+Figure3: Thegeometryofanedge-dislocationasdescribedinthetext.
+Theresultisasurface Ω endowedwithalocally-Euclideanmetricg,enclosingtwosources
+ofcurvatureofoppositemagnitudes. Thissurfacecannotbeisometricallyimmersedinthe
+plane, even if one cuts out a region containing the two holes (e.g., cutting out the domain
+σ
+enclosedbythecurve inFigure3)[KMS15,KM25b]. Inthisgeometry,themagnitudeof
+theBurgersvectorofanysimplecurveenclosingbothholesisgivenby[KM15]
+ε = α/ .
+2r sin( 2)
+0
+A longstanding question in the physics literature has been the behavior of the infimal
+→ ∞ α
+bending energy as R with and r fixed. Work by Nelson and Peliti [NP87],
+0
+followed by a numerical study by Seung and Nelson [SN88], led to a conjecture whereby
+→ ∞
+theinfimalbendingenergyremainsboundedasR (thenumericalstudyallowedalso
+forstretchingdeformations,butledneverthelesstothestatedconjecture). Thisconjecture
+/
+wasprovedfalsein[Kup17],wherealog(R r )lowerboundwasproved.
+0
+12
+
+[PAGE 13]
+Theorem1.7isnotstrongenoughtodetectthislogarithmdivergence: Indeed,applyingit
+tothisgeometryyieldstheestimate
+π− α
+4 2
+∥
+d
+N∥2 ≥ ∥
+K
+∥2 .
+(1.19)
+L2(Ω,g) 2 α H−1 (Ω,g)
+MC
+∥ ∥
+Thenorm K H−1 (Ω,g) coincideswiththeelectrostaticenergyinadomainofdiameterO(R),
+MC
+having its outer boundary grounded, and a charge dipole at its center. As is well-known
+in the electrostatic context, the electric potential induced by a charge dipole decays like
+1 / r2,whichimpliesthat ∥ K ∥ H−1 (Ω,g) doesnotdivergeasR → ∞ . Evenworse,ifonecutsout
+MC
+a region containing the two holes, the total curvature inside the single hole is zero, hence
+inthiscaseTheorem1.7failstodetectanybendingenergy.
+Nevertheless,inSection6.2weshowthatTheorem1.11detectsthebendingenergyinthis
+case: we show that a naive application of Theorem 1.11 on a foliation of curves yields the
+bound
+ε2
+∥
+d
+N∥2 ≥
+C
+,
+(1.20)
+L2(Ω,g) r2
+0
+/ → ∞
+which does not diverge with R r . However, a more delicate analysis, based on
+0
+Theorem1.11,yettakingintoaccounttheenergeticsuper-additivityinthisgeometry,yields
+an optimal bound, and retrieves the divergence established in [Kup17] in a considerably
+moretransparentway,whichisalsobetteralignedwiththerestofthiswork:
+>
+Theorem1.13 There exists C 0 such that for the metric of the curvature dipole, as depicted in
+Figure3,thebendingenergysatisfies
+C
+ε2
+R
+∥
+d
+N∥2 ≥
+log
+.
+L2(Ω,g) r2 r
+0
+0
+ThisboundholdsevenifonecutsoutaregionorsizeO(r )containingthetwoholes,andisoptimal
+0
+/
+initsdependenceonR r .
+0
+Anupperboundwiththesamescalingcanbeobtainedbyconnectingtwohalf-disclinations
+ε/
+of opposite change by flat ridges [GHKM13]. The prefactor r is always bounded by
+0
+a universal constant [KM25b, Section 3.1], and in most application is also bounded from
+below.
+1.5 Related work
+ComparisonwithresultsofOlbermannoncones. Inequality(1.13)shouldbecompared
+withtheisoperimetricinequalityobtainedbyOlbermann[Olb17,Lemma1]:
+LetD ⊂ R2 betheunitdiscandletu ∈ C2(D). Then,
+(cid:32)(cid:90) (cid:33) 2 (cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12)
+| D2u | ds ≥ 4 π(cid:12) (cid:12) detD2udx (cid:12) (cid:12) . (1.21)
+(cid:12) (cid:12)
+∂D D
+13
+
+[PAGE 14]
+Inequality (1.21) can be interpreted as a linearization of (1.13). Specifically, consider an
+immersedsurface f
+∈
+C
+∞
+(D;
+R3)obtainedbythegraphofafunction
+Imm
+f(x
+,
+y)
+=
+(x
+,
+y
+,ε1/2u(x ,
+y))
+,
+wherewefixu ∈ C ∞ (D)andview ε > 0asasmallparameter. Denotebyg εthe ε -dependent
+ε ≥
+inducedmetricandbyKεthecorrespondingGaussiancurvature. By(1.13),forevery 0,
+(cid:32)(cid:90) (cid:33) 2 (cid:32) (cid:12)(cid:90) (cid:12)(cid:33)(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+| N | ≥ π−(cid:12) (cid:12) (cid:12) (cid:12).
+d ε gε dVolι∗gε 4 (cid:12)
+(cid:12)
+Kε dVol gε (cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+Kε dVol gε (cid:12)
+(cid:12)
+(1.22)
+∂D D D
+Adirectpowerexpansionyields,
+Kε dVol
+gε
+= ε detD2udx + O( ε2) ,
+and
+| d N ε | gε dVolι∗gε = ε1/2| D2u | ds + O( ε3/2) ,
+ff ε
+hence(1.21)isobtainedbydi erentiating(1.22)withrespectto atzero.
+ThetoolsintheproofofTheorem1.8and[Olb17,Lemma1]aresimilar,combiningdegree
+theory and an isoperimetric inequality. In our nonlinear setting, the analysis is carried
+out on the unit sphere, which is the codomain of the Gauss map. It requires the use of an
+isoperimetric inequality for non-simple closed curves on the sphere [Wei74], identifying
+theintegralof
+|
+d
+N|
+withthelengthof
+N
+(
+∂
+D)
+⊂ S2,andcombiningtheappropriatenotions
+g
+ofdegreewithGauss’stheoremaegregium.
+Our method of proof of Theorem 1.7 hinges on some of the ideas used by Olbermann
+ff
+[Olb17, Olb18], with the following major di erences: (i) Olbermann’s work focuses on
+one specific geometry—a cone of positive curvature—whereas our analysis applies to
+arbitrary surfaces. (ii) The foliation of the surface in [Olb17, Olb18] uses the level sets
+of a logarithmic function; as our work shows, this gives an optimal bound because this
+functionisthe”Rieszrepresenter”oftheH
+−1-normofthecurvatureofthetruncatedcone.
+This observation enables the identification of the bound with a negative Sobolev norm of
+the curvature, and consequently the generalization to general geometries, and multiply-
+connected domains. (iii) The bending energy functional used in [Olb17, Olb18], which is
+the L2-norm squared of the Laplacian of the configuration, is only a linearization of the
+true (geometric, nonlinear) bending energy. The bound obtained by Olbermann for this
+(linearized)energyissimilarto(1.17)—namely,hasalogarithmdivergence,andalinear
+α α
+dependenceon forsmall .
+On the other hand, [Olb17, Olb18] address a wider scope, in which one distinguishes
+betweena“reference”metricgandthe“actual”metric f ∗einducedbytheimmersion. The
+reference metric is the one with respect to which norms and the volume form are evalu-
+ated. The total energy consists ofthe bending energy supplementedby a penalization—a
+stretchingenergy—forthediscrepancybetweenthereferenceandactualmetrics. Extend-
+ingournonlinearanalysistoallowformetricdeformationsisleftforfuturework.
+14
+
+[PAGE 15]
+Relationstonon-Euclideanelasticity. Inabroadercontext,thisworkrelatestoafunda-
+mentalprobleminRiemanniangeometry: estimatingtheminimalamountofdeformation
+requiredtoimmerseoneRiemannianmanifoldintoanother. Thisproblemhasadirectap-
+plication to incompatible elasticity (also known as non-Euclidean elasticity), where the
+,G
+elastic body is a d-dimensional Riemannian manifold with boundary (M ), and the am-
+bientspaceisad-dimensionalRiemannianmanifoldwithoutboundary—Euclideanspace
+(
+Rd,e)
+in most applications. A configuration of the body is an immersion f : M
+→ Rd,
+and the elastic energy associated with a configuration f is a measure of metric discrep-
+ancy between the actual metric of the body, f
+∗e,
+and its intrinsic reference metric
+G
+(note
+that unlike above, here the codimension is zero). Heuristically, for orientation preserving
+maps,thisenergyisofthetype
+(cid:90)
+E (M,G) (f)
+= − |
+f
+∗e−G|2
+dVolG
+,
+M
+(cid:82)
+where− istheintegraldividedbythetotalvolume. Thefundamentalproblemistoestimate
+theinfimalelasticenergyintermsofthegeometryofthebody,notablyitscurvature.
+This problem as stated is widely open. A first attempt to address it is due to Kupferman
+andShamai[KS12],resultinginaratherobscurelowerboundapplicableonlyinthecaseof
+positivescalarcurvature. LewickaandMahadevanconjecturedin[LM22]thattheinfimal
+energyscalesliketheH
+−2
+normoftheRiemanncurvaturetensor,whereasKupfermanand
+Maor [KM25a] showed that this conjecture holds asymptotically in the limit of vanishing
+curvature.
+Anotherasymptoticregime,ofimportantphysicalrelevance,isthatofthinbodies,where
+M
+=
+M isat-tubularneighborhoodofak-dimensionalsubmanifold(S
+,g)(inapplications,
+t
+= = , ≪
+wetypicallyhaved 3andk 1 2). Inthiscase,itwasshownin[MS19]that,fort 1,
+infE (Mt ,g)
+≳ t4∥
+R
+G∥2
+L2(S)
+,
+G G = ,
+whereR istheRiemanncurvaturetensorof . Thisresultisoptimalinthecaseofk 0 1
+=
+(for k 0 it was generalized to general ambient space in [KM25b]), but not for higher k;
+indeed,itfollowsfromdimension-reductionresults[LP11,KS14]that,inthecasethatSis
+totally-geodesicinM(so-callednon-Euclideanplatetheory),wehavethat
+infE (Mt ,g) = t2infE B + o(t2) ,
+where E is as in (1.1) (or a higher dimensional analogue), restricted to isometric immer-
+B
+sions of (S
+,g).
+In this context, our work provides a new lower bound to the elastic energy
+ofthinplates.
+Relationstocompensatedcompactnessresults. AsK is,byGauss’theoremaegregium,
+theJacobiandeterminantofthenormal N ,ourresultshowsthattheH˙1 normof N controls
+an H
+−1
+norm of its Jacobian determinant. This is reminiscent of the fundamental result
+of Coifman et al. [CLMS93] for functions in
+W1,n( Rn; Rn),
+in which the n-th power of
+the W˙ 1,n norm controls the Hardy H1 norm of the Jacobian determinant; note that H1
+15
+
+[PAGE 16]
+controls both L1 and H −1 for n = 2 (interestingly, a precursor of this result [Mu¨l90] also
+uses an isoperimetric inequality to obtain higher regularity of the determinant). For
+sphere-valued maps, Mu¨ller and Sˇvera´k [MS95] has even more similar results, relating
+the H˙1 norm of a sphere-valued map to the H1-norm (Corollary 3.3.2) and the H −1-norm
+(Proposition 3.5.5, Theorem 3.5.6) of its Jacobian determinant; interestingly, a constant
+π−∥ ∥
+similartothe4 K prefactorin(1.3)appearsthereaswell. Despitethesestriking
+L1 (Ω,g)
+MC
+similarities, we were not able to identify a direct relation between these results and ours.
+Note,inparticular,thattheseestimatesin[MS95]donotdetectthecurvature“intheholes”
+whichisessentialtoouranalysis,andthattheirH˙1 andH −1 normsaresomewhatdi ff erent
+from ours, as they consider maps from the whole plane, with its Euclidean volume form,
+to the sphere, whereas in our case, both the volume form on the domain and the Gauss
+maptothespheredependontheunderlyingimmersion.
+Structureofpaper InSection2weprovetheauxiliaryresultsconcerningtheextendabil-
+ity of framed loops, and in particular, at the degree of regularity needed for this work. In
+Section 3 we prove Theorem 1.8. In Section 4 we prove Theorem 1.7, first in the smooth
+ff
+case,andtheninthetwodi erentregimesoflowerregularity. InSection5weproveThe-
+orem 1.11. In Section 6, we consider two examples—cones and curvature dipoles—and
+prove the lower energy bounds Theorem 1.12 and Theorem 1.13. Finally, we prove in
+the appendix technical results concerning the closure of Hs functions under products and
+composition, as well as elliptic estimates pertinent to finitely-connected domains; these
+arevariationsofstandardresults,butwewerenotabletolocateprecisereferences.
+Acknowledgments We are grateful to Dror Bar Natan, Yoel Groman, Or Hershkovits,
+Tom Needham, Tal Novik, Jake Solomon and Lior Yanovski for their useful advice. RK
+/ /
+was funded by ISF Grant 560 22, CM was funded by ISF grant 2304 24 and BSF grant
+2022076, and DPG was funded by the Zuckerman STEM Leadership Program. This work
+waswrittenwhileCMwasvisitingtheUniversityofTorontoandtheFieldsInstitute;CM
+isgratefulfortheirhospitality.
+/
+2 H1 2-framed loops: extendability and Burgers vectors
+We start by proving Proposition 1.3, i.e., that extendability of a framed loop is equivalent
+tonon-trivialityofthecorrespondingmovingtrihedroninthesmoothcase:
+ProofofProposition1.3: Theimmersion f
+∈
+C
+∞
+(D;
+R3)giveninpolarcoordinatesby
+0 Imm
+,φ = φ, φ,
+f (r ) r(cos sin 0)
+0
+γ ,N γ ,N ∼ γ ,N
+restrictsontheboundaryto( ). Inthefirstdirection,let( ) ( ). By[Hir59,
+0 0 1 1 0 0
+(cid:55)→ γ ,N γ ,N
+comment after Theorem 1.1], to every smooth isotopy t ( ) connecting ( ) and
+t t 0 0
+γ ,N (cid:55)→
+( ) there exists a corresponding variation of smooth immersions t f assuming
+1 1 t
+theseboundarydata(immersionsD
+→ R3
+aresaidtobeflexible). Thatis,theframedloop
+γ ,N
+( )isextendable.
+1 1
+16
+
+[PAGE 17]
+The reverse claim hinges on C
+∞
+(D;
+R3)
+being connected: indeed, suppose that (
+γ,N
+)
+Imm
+is extendable and let f
+∈
+C
+∞
+(D;
+R3)
+be a corresponding extension. First, using a
+ffi
+ne
+Imm
+= = ,
+transformations, modify f smoothly such that f(0) 0 and df (Id 0). Then, consider
+0
+thehomotopyofimmersions,
+,φ
+f(tr )
+,φ =
+H (r )
+t
+t
+= →
+startingatt 1. Ast 0,H tendsto f ,henceevery f isisotopicto f ,andconsequently,
+t 0 0
+■
+theboundarydataareisotopicaswell.
+Wenowturnourattentiontoframedloopsoflow-regularity:
+Lemma2.1 Let (
+γ,N
+) be an
+H1/2-framed
+loop. Then the moving trihedron
+(t,n,N
+) defined by
+(1.4)isinH1/2( S1;SO(3)) ∩
+L
+∞
+(
+S1;SO(3)).
+Moreover,themap(
+γ,N
+)
+(cid:55)→ (t,n,N
+)iscontinuousas
+a map
+H3/2
+(
+S1; R3) × H1/2( S1; S2) → H1/2( S1;SO(3)),
+where
+H3/2
+(
+S1; R3)
+are immersions
+Imm,c,C Imm,c,C
+γ ∈ H3/2
+(
+S1; R3)suchthat |γ′| ∈
+(c
+,
+C)forsomefixedC
+>
+c
+>
+0.
+Imm
+Proof: Fix C
+>
+c
+>
+0, and denote by B
+∈ R3
+the ball or radius r around the origin. Note
+r
+that the map F : B \ B → S2, F(v) = v is a Lipschitz map, whose Lipschitz constant
+C c |v|
+dependsonlyonc. Thus,LemmaA.1,concerningthecompositionofHs-maps,showsthe
+continuityofthemap
+d
+F
+◦
+:
+H3/2
+(
+S1; R3) → H1/2( S1; S2) , γ (cid:55)→ t.
+d
+φ Imm,c,C
+LemmaA.3,concerningthepointwisemultiplicationofHs-maps,provesthecontinuityof
+themap(t,N ) (cid:55)→ n,whichcompletestheproof. ■
+Lemma2.2 Let(
+γ,N )beanH1/2-framedloop.
+Thenthearclengthfunctions :
+S1 → S1
+(cid:82)
+t|γ′ θ | θ
+( ) d
+s(t) = 2 π 0
+(cid:82) 2π
+|γ′( θ
+)
+|
+d
+θ
+0
+is an
+H3/2-di ff
+eomorphism (i.e., a bijection having an
+H3/2
+inverse). Moreover, (
+γ,N
+)
+◦
+s
+−1
+is an
+H1/2-framedloop.
+Proof: Since
+γ ∈ H3/2
+(
+S1; R3),
+it follows that s is a bi-Lipschitz map, and therefore also
+Imm
+s
+−1.
+Since (s
+−1) ′
+(t)
+=
+1
+/
+s
+′
+(s
+−1(t)),
+it follows from Lemma A.1 (applied to the inversion map,
+noting that it is Lipschitz away from the origin) and Lemma A.2 that (s
+−1) ′ ∈ H1/2,
+thus
+s
+−1 ∈ H3/2.
+Similarly, it follows that
+γ◦
+s
+−1 ∈ H3/2
+(
+S1; R3)
+and
+N ◦
+s
+−1 ∈ H1/2( S1; S2),
+with
+Imm
+(
+γ◦
+s
+−1) ′ ⊥ N◦
+s
+−1. ■
+Withthesetwolemmas,wecannowjustifyDefinition1.5:
+Proposition2.3 The space of
+H1/2-framed
+loops (
+γ,N
+) has two connected components, corre-
+sponding to the two connected components of
+H1/2(S1;SO(3)).
+Namely, any two framed loops
+( γ i ,N i ) i=1,2 suchthattheirassociatedframes(t i ,n i ,N i ) i=1,2 areinthesameconnectedcomponentof
+17
+
+[PAGE 18]
+H1/2(S1;SO(3))
+are isotopic. Moreover, the isotopy can be chosen such that the framed loops are
+smooth except possibly at the endpoints. In particular, smooth framed loops are dense in the space
+of
+H1/2-framed
+loops, and the smooth approximating sequence can be chosen with uniform bounds
+fromaboveandbelowonthespeed.
+Proof: The fact that
+H1/2(S1;SO(3))
+has two connected components follows from [Sch19,
+Prop. 2.6], which also implies that if (t i ,n i ,N i ) i=1,2 are in the same connected component
+then they can be connected by a path (t τ ,n τ ,N τ)τ∈[1,2] such that (t τ ,n τ ,N τ) is smooth for
+τ ∈ ,
+every (1 2).
+The argument of [Nee16, Proposition 3.2.4] (which is based on the Smale-Hirsch theo-
+rem for the inclusion of framed loops into the space of “formal”, i.e., non-holonomic,
+γ,N
+framed loops) shows that if ( i i ) i=1,2 are framed loops of the same constant speed,
+then any isotopy (t τ ,n τ ,N τ)τ∈[1,2] of their corresponding trihedra can be adjusted such
+that (t τ ,n τ ,N τ)τ∈[1,2] are induced by constant speed framed loops ( γ τ ,N τ)τ∈[1,2] , forming an
+isotopy between the endpoints. This argument, while stated for smooth framed loops,
+works also in the regularity of the current proposition, i.e., for
+γ ∈ H3/2
+(
+S1; R3)
+and
+i Imm
+N ∈ H1/2( S1; S2),
+forming a continuous isotopy in this space, with smooth framed loops
+i
+τ ∈ ,
+for (1 2). This can be easily adjusted for the case of endpoints having constant speed
+ℓ γ ,N
+but not the same length (say, ( i ) i=1,2 ), by first constructing an isotopy between ( 1 1 )
+ℓ /ℓ γ ,N
+and (( ) ), and then multiplying the resulting loops by a smooth function that
+1 2 2 2
+ℓ /ℓ
+interpolatesbetween1and .
+2 1
+Itremainstoremovethe”constantspeed”assumption. Lets bethearc-lengthparametriza-
+i
+tionsof γ i . Thus,( γ ˜ i ,N˜ i ) i=1,2 : = ( γ i ◦ s − i 1,N i ◦ s − i 1) i=1,2 areapairofframedloopswithconstant
+γ,N
+speed, which by Lemma 2.2 are of the same regularity as ( i i ) i=1,2 . Thus, there exists an
+isotopy(
+γ
+˜τ
+,N˜
+τ)τ∈[1,2] connectingthem,wherefor
+τ ∈
+(1
+,
+2)theframedloopsaresmooth.
+ε
+Now, let (s i,ε) i=1,2,ε∈(0,ε 0) be an -mollification of s i . Since mollification only improves the
+′
+bi-Lipschitz constant (as it increases the minimum and decreases the maximum of s ),
+i
+(s i,ε) i=1,2,ε∈(0,ε 0) are uniformly bi-Lipschitz. Since the space of smooth, orientation preserv-
+ingdi
+ff
+eomorphismsof
+S1isconnected(givensuchdi ff
+eomorphisms,considertheisotopy
+φ = τ + −τ
+τ(t) t (1 )s(t) to the identity map), we can obtain a smooth path of uniformly bi-
+Lipschitz di
+ff
+eomorphisms (sτ)τ∈(1,2) , which converge in
+H3/2
+to s
+i
+when
+τ →
+i. It follows
+from Lemma A.2 that the composition (
+γ
+˜τ
+◦
+sτ
+,N˜
+τ
+◦
+sτ)τ∈[1,2] is a continuous isotopy con-
+γ,N ■
+necting( i i ) i=1,2 ,whichcompletestheproof.
+Remark: It might be that the extendability can be defined equivalently not through the
+connected components of the trihedron
+(t,n,N
+), but directly as in Definition 1.2, i.e., that
+a framed loop (
+γ,N
+) with
+γ ∈ H3/2
+(
+S1; R3)
+and
+N ∈ H1/2( S1; S2)
+is extendable if and only
+Imm
+if there exists f ∈ H2 (D; R3) such that the restriction of the immersion and its normal
+Imm
+γ,N
+to the boundary equals ( ). As this possible characterization was not needed for our
+purposes,wedidnotpursuethisdirection.
+N
+We will also need the following refinement of the density claim, in which has higher
+regularity:
+18
+
+[PAGE 19]
+Lemma2.4 Let (
+γ,N
+)
+∈ H3/2
+(
+S1; R3) × W1,1( S1; S2)
+be a framed loop. Then, there exists a
+Imm
+γ ,N γ,N
+sequence( )ofsmoothframedloopconvergingto( )inthattopology.
+n n
+|γ′|
+Proof: By Lemma 2.2, we may assume that has constant speed, noting that the
+reparametrized
+N
+retains the
+W1,1-regularity,
+as a composition of a
+W1,1
+map and an
+H3/2
+maponaone-dimensionalmanifold.
+Let
+ρ
+ε
+∈
+C
+∞
+(
+S1)beafamilyofmollifiers.
+Forn
+∈ N
+set
+ρ ∗N
+γ = ρ ∗γ N =
+1/n
+.
+n 1/n and n |ρ ∗N|
+1/n
+Since
+ρ
+1/n
+∗ N → N ∈ W1,1( S1; S2),
+it converges also uniformly (by the Poincare-Sobolev
+inequality),hence
+|ρ ∗N| → .
+1/n 1 uniformly
+Likewise,
+γ → γ inH3/2;bythepropertyofmollifiers,
+n
+γ′
+n
+= ρ
+1/n
+∗γ′ → γ′ inH1/2( S1; R3) .
+Wenextshowthat
+γ
+isanimmersionfornlargeenough. Fix
+φ ∈ S1.
+Then,
+n
+(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12)
+|γ′ φ −γ′ | = (cid:12) ρ φ− γ′ −γ′ (cid:12)
+s
+i
+∈
+n
+S
+f
+1 n
+( ) (s)
+s
+i
+∈
+n
+S
+f
+1
+(cid:12)
+(cid:12) S1
+1/n ( z)( (z) (s))dz(cid:12)
+(cid:12)
+(cid:90)
+≤ ρ φ− |γ′ −γ′ |
+inf 1/n ( z) (z) (s) dz
+s∈S1 S1
+(cid:90) (cid:90)
+≤ − − |γ′ −γ′ | ,
+C (z) (s) dzds
+B 1/n(φ) B 1/n(φ)
+→ ∞
+forsomefixedconstantC. Theright-handsidetendstozeroasn bythefinitenessof
+theGagliardoseminormof
+γ′ andLebesguedominatedconvergence(functionsinH1/2( S1)
+areinVMO(
+S1);see[Sch19,Lemma2.4]).
+Thus,
+γ′
+convergesuniformlytotheset
+n
+γ
+Length( )
+γ′
+(
+S1) ⊂ S2,
+π
+2
+γ γ′
+and therefore is an immersion for n large enough (note that converges uniformly to
+n n
+γ′
+aset—notto ).
+(cid:10)γ′,N (cid:11)
+Considernexttheinner-product whichbyLemmaA.3satisfies
+n n
+(cid:10)γ′,N (cid:11) → (cid:10)γ′,N(cid:11) =
+0
+inH1/2( S1) .
+n n
+Forevery
+φ ∈ S1,
+(cid:90) (cid:90)
+(cid:10)γ′,N (cid:11) φ = 1 ρ ρ (cid:10)γ′ φ− ,N φ− (cid:11)
+n n ( ) |ρ 1/n ∗N| ( φ ) S1 S1 1/n (t) 1/n (s) ( t) ( s) dsdt
+(cid:90) (cid:90)
+= 1 ρ ρ (cid:10)γ′ φ− ,N φ− −N φ− (cid:11) .
+|ρ ∗N| φ 1/n (t) 1/n (s) ( t) ( s) ( t) dsdt
+1/n ( ) S1 S1
+19
+
+[PAGE 20]
+|γ′| ρ
+Taking absolute values, using the fact that is constant and that the support of 1/n has
+/
+lengthlessthan2 n,weobtain
+|(cid:10)γ′,N (cid:11) φ | ≤ Length( γ ) ω N(4 / n) ,
+( )
+n n 2 π |ρ 1/n ∗N| ( φ )
+ω N → ∞
+where N isthemodulusofcontinuityof . Lettingn ,weobtainthat
+(cid:10)γ′,N (cid:11) → .
+0 uniformly
+n n
+γ′ N
+The next step is to account for the fact that and are orthogonal only asymptot-
+n n
+γ ,N γ′
+ically, hence ( ) is not a framed loop. We project the velocities onto the plane
+n n n
+N
+perpendicularto ,
+n
+α = γ′ −(cid:10)γ′,N (cid:11)N ,
+n n n n n
+obtainingC
+∞
+(
+S1; R3)maps,convergingto γ′ inH1/2
+(onceagainbyLemmaA.3),bounded
+awayfromzerofornlargeenough,andsatisfying
+α ⊥ N .
+n n
+Consequently,
+(cid:90) φ
+σ φ = α
+( ) (s)ds
+n n
+0
+is a smooth immersion
+S1 \{
+0
+} → R3
+satisfying
+σ′ ⊥ N
+, and converging to
+γ
+in
+H3/2( S1 \
+n n
+{
+0
+}
+;
+R3).
+Wewouldbedoneif
+σ
+couldbeextendedtoaclosedloop,however,
+n
+(cid:90) (cid:90)
+∆ = σ π −σ = (cid:0)γ′ −(cid:10)γ′,N (cid:11)N (cid:1) = − (cid:10)γ′,N (cid:11)N
+(2 ) (0) ds ds
+n n n n n n n n n n
+S1 S1
+isgenerallynonzero. Yet,
+(cid:90)
+|∆ | ≤ |(cid:10)γ′,N (cid:11)| →
+ds 0
+n n n
+S1
+bytheuniformconvergenceoftheintegrand.
+Thus, we need to further approximated
+σ
+by a map
+σ
+˜
+∈
+C
+∞
+(
+S1; R3)
+that retains the
+n n Imm
+orthogonalitycondition. Wedoitbymodifyingitsvelocity
+α
+intoamap
+α
+˜
+∈
+C
+∞
+(
+S1; R3),
+n n
+satisfying
+(cid:90)
+α
+˜
+⊥ N α
+˜ (s)ds
+=
+0 and
+α
+˜
+−α →
+0
+uniformlyandinH1/2.
+n n n n n
+S1
+Suppose that the image of
+N
+spans
+R3.
+Then there exist smooth functions
+ψ1,ψ2,ψ3 ∈
+C
+∞
+(
+S1)suchthat
+(cid:90)
+vi = ψi(s) N (s)ds i = 1 , 2 , 3
+S1
+= , ,
+arelinearly-independent. Fori 1 2 3,
+(cid:90)
+vi = ψi(s) N (s)ds
+n n
+S1
+20
+
+[PAGE 21]
+converge to vi, and are linearly-independent for n large enough. Let c1, c2, c3 ∈ R3 be the
+n n n
+minimum-normsolutionsto
+(cid:88)3
+ci × vi = ∆ ,
+n n n
+i=1
+whichconvergetozero. then
+(cid:88)3
+α
+˜
+= α − ψi(ci ×N
+)
+.
+n n n n
+i=1
+N
+satisfies the required conditions. If the span of is two-dimensional, we adapt this
+N
+construction noting that the span of the image of is contained in the span of the image
+n
+N N N = N ∆ =
+of . Ifthespanof isone-dimensional,thenitisconstant,andthus and 0,
+n n
+σ ■
+sothereisnoneedtocorrect .
+n
+Finally,wewillneedthefollowing:
+Lemma2.5(Stabilityofextendabilityunderhomotopy) Let
+Ω ⊂ R2
+be a domain and let
+f ∈ H2 ( Ω ; R3) such that its normal N is in H1( Ω ; R3). If Γ ,Γ ⊂ Ω are two simple closed C1,1
+Imm 1 2
+Ω ,N | ,N |
+curveswhicharehomotopicin ,then(f )Γ isextendableifandonlyif(f )Γ is.
+1 2
+Proof: First, we note that since Γ i are C1,1, we have that f | Γ i ∈ H I 3 m /2 m ( Γ i ; R3) (cid:27) H I 3 m /2 m ( S1; R3)
+and
+N ∈ H1/2( Γ
+;
+S2) (cid:27) H1/2( S1; S2)
+[Gri85, Theorem 1.5.1.2]. Since
+Γ ,Γ ⊂ Ω
+are homotopic
+i 1 2
+in
+Ω ,theycanbeconnectedbyaC1,1
+homotopy(
+Γ
+t ) t∈[1,2] (forsmoothcurvesitisastandard
+ff
+result in di erential topology that a continuous homotopy can be upgraded to a smooth
+one, whereas in our case we need first to mollify the
+C1,1
+curve). By the continuity of the
+traces along the foliation (in local coordinates, this is equivalent to continuity of traces
+of
+R2
+maps along parallel lines, which is, in turn, equivalent to the continuity of the
+composition with a translation operator on
+R2),
+we have that t
+(cid:55)→
+(f
+,N
+)
+|
+Γ is a continuous
+t
+map to
+H3/2(S1; R3) × H1/2(S1; R3).
+Further, note that there exist C
+>
+c
+>
+0 such that
+f | Γ t ∈ H I 3 m /2 m,c,C ( S1; R3) for all t ∈ [1 , 2], where H I 3 m /2 m,c,C ( S1; R3) is defined in Lemma 2.1; this
+|
+holds because f Γ are restrictions of the samemap f. Thus, we conclude from Lemma 2.1
+t
+thattheassociatedtrihedra(t ,n ,N )and(t ,n ,N )lieinthesameconnectedcomponent
+1 1 1 2 2 2
+ofH1/2( S1;SO(3)),whichcompletestheproof. ■
+WefinishthissectionbyprovingProposition1.10,implyingthatthedefinitionofBurgers
+vectorsextendstothecaseofH1/2-framedloops.
+Proof of Proposition 1.10: Let (
+γ,N
+) be a smooth framed loop, and denote, for
+φ,φ′ ∈ S1,
+φ′ = Πγ,N γ′ φ
+vφ( )
+φ,φ′
+( ). By(1.14),wehavethat
+(cid:68) (cid:69)
+′ = − ,N′ N .
+v
+φ
+(t) vφ(t) (t) (t)
+hence
+(cid:90) φ
+(cid:68) (cid:69)
+= γ′ φ + ,N′ .
+vφ(0) ( ) vφ(t) (t) dt
+0
+21
+
+[PAGE 22]
+BythedefinitionoftheBurgersvector(1.15)andFubini’stheoremwethusobtain
+(cid:90) (cid:90) (cid:90) φ
+(cid:68) (cid:69)
+= γ′ φ φ+ ,N′ N φ
+Bγ,N,0 ( )d vφ(t) (t) (t)dtd
+S1 S1 0
+(cid:90) (cid:42)(cid:90) 2π (cid:43)
+= + φ,N′ N
+0 vφ(t)d (t) (t)dt
+(2.1)
+S1 t
+(cid:90)
+= ⟨L ,N′ ⟩N
+(t) (t) (t)dt
+S1
+= N′ L⊗N .
+[ ]
+This extends to
+H1/2-framed
+loops by density of smooth framed loops (Proposition 2.3),
+sinceinthiscase
+L⊗N ∈ H1/2
+byLemmaA.3,and
+N′ ∈
+H
+−1/2. ■
+3 Isoperimetric inequality for framed loops: Proof of The-
+orem 1.8
+We start by considering isoperimetric inequalities on the sphere. Weiner [Wei74] proved
+the following inequality, as a particular case of a broader theorem, based on techniques
+ff
+developedbyBancho andPohl[BP71]:
+Theorem3.1(Weiner,1974) Let γ ∈ C2 ( S1; S2) be an immersed loop on the sphere and let
+Imm
+Γ = γ
+(
+S1).
+ThetotallengthLof
+Γ
+satisfiestheisoperimetricinequality,
+(cid:90)
+1
+L2 ≥ w2
+Γ
+dVolS2 ∧ dVolS2 ,
+2
+S2×S2
+whereforp
+,
+q
+∈ S2,wΓ(p ,
+q)isthe(signed,ordirected)numberofintersectionsof
+Γ
+withageodesic
+segmentconnectingpandq,anddVolS2 isthevolumeelementofthesphere.
+p
+q
+Γ
+22
+
+[PAGE 23]
+,
+ForwΓ(p q),whichWeinerreferstoasawindingnumber,tobewell-defined,thegeodesic
+Γ
+from p to q has to intersect transversely. One can show that for rectifiable curves (and
+a fortiori for C2-immersions), wΓ is well-defined on S2 × S2, except possibly on a set of
+measure zero, and is furthermore integrable (being piecewise constant). Likewise, since
+antipodalpointshavemeasurezeroin
+S2×S2,wemaydefinewΓusingtheshortestgeodesic.
+Alternatively,wΓ(p
+,
+q)canbedefinedeverywhereon(
+S2 \Γ
+)
+×
+(
+S2 \Γ
+)byapproximating
+Γ
+uniformly by smooth curves nowhere tangent to the geodesic from p to q, using the fact
+thatwΓ ishomotopy-invariant.
+Theorem 3.1 also holds for maps γ ∈ C2( S1; S2) that are not necessarily immersions. In-
+deed, C2 ( S1; S2) is dense in C2( S1; S2) [Hir76, Thm. 2.12], hence the extension follows by
+Imm
+approximation.
+We proceed to use this isoperimetric inequality in the context of the Gauss map of a disc
+D
+⊂ R2
+immersed in
+R3.
+Let f
+∈
+C
+∞
+(D;
+R3)
+be an immersion with
+N ∈
+C
+∞
+(D;
+S2)
+the
+Imm
+corresponding Gauss map. The curve
+Γ = N
+(
+∂
+D) partitions
+S2 \Γ
+into a finite number of
+connected components
+{Λ
+i
+}
+i∈I . For p
+∈ S2 \Γ
+, we denote by
+Λ
+p the connected component
+containingp. Thetopologicaldegreeof
+N
+,denotedhereQ :
+S2\Γ → R
+,canbedefinedvia
+thepullbackofvolumeforms[Lee12,p.457],
+(cid:90)
+= N∗η,
+Q(p)
+D
+η Λ
+where isanysmoothnormalized2-formsupportedin ;itassumesintegervaluesand
+p
+Λ N, ,
+is constant on (the more standard notation for Q(p) is deg( D p)). If p is a regular
+p
+N N
+value of , then Q(p) coincides with the signed multiplicity of the image of at p [Lee12,
+Theorem.17.35].
+ThedegreeQandwindingnumberwΓ arerelated: forp
+,
+q
+∈ S2 \Γ
+,wehave
+− = , .
+Q(p) Q(q) wΓ(p q) (3.1)
+Fromthisweobtain:
+Lemma3.2 Let f
+∈
+C
+∞
+(D;
+R3).
+Then, the length L of
+Γ = N
+(
+∂
+D) satisfies the isoperimetric
+Imm
+inequality,
+(cid:90) (cid:32)(cid:90) (cid:33) 2
+L2 ≥ 4 π (Q ◦N )K dVol − K dVol .
+g g
+D D
+Proof: CombiningTheorem3.1and(3.1)andusingFubini,
+(cid:90)
+1
+L2 ≥ (Q(p) − Q(q))2 dVolS2 (p) ∧ dVolS2 (q)
+2
+S2×S2
+(cid:90) (cid:32)(cid:90) (cid:33) 2
+= 4 π Q2 dVolS2 − Q dVolS2 .
+S2×S2 S2
+Next,foreveryboundedmeasurablefunctionh :
+S2 → R
+,
+(cid:90) (cid:90) (cid:90)
+◦N = ◦N N∗ = ,
+(h )K dVol
+g
+(h ) dVolS2 Qh dVolS2 (3.2)
+D D S2
+23
+
+[PAGE 24]
+= N∗
+where in the first equality we used the Gauss theorema egregium, K dVol
+g
+dVolS2 ,
+andthesecondequalityfollowsfromthedefinitionofQbyapproximatinghasanL1 limit
+Λ
+of sums of functions, each supported on a single . The claim now follows by applying
+i
+= = ■
+(3.2),onceforh 1andonceforh Q.
+Lemma3.3 Thefollowinginequalityholds,
+(cid:90) (cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12)
+◦N ≥ (cid:12) (cid:12).
+(Q )K dVol g (cid:12) K dVol g(cid:12)
+(cid:12) (cid:12)
+D D
+(cid:80)
+= | 1
+Proof: WritingQ QΛ Λ yields
+i i i
+(cid:90) (cid:90)
+(cid:88)
+◦N = | .
+(Q )K dVol
+g
+QΛ K dVol
+g
+i
+D i∈I N−1(Λ i)
+= 1
+Substitutingh Λ in(3.2),
+i
+(cid:90)
+| |Λ| = .
+QΛ
+i i
+K dVol
+g
+(3.3)
+N−1(Λ i)
+|
+Since QΛ is an integer, whose sign coincides by (3.3) with the sign of the integral of K, it
+i
+followsthat
+(cid:90) D (Q ◦N )K dVol g ≥ (cid:88) i∈I (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:90) N−1(Λ i) K dVol g (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) ≥ (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:88) i∈I (cid:90) N−1(Λ i) K dVol g (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) = (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:90) D K dVol g (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) .
+■
+CombiningProposition3.2andLemma3.3weobtain:
+Proposition3.4 Let f
+∈
+C
+∞
+(D;
+R3).
+Then,
+Imm
+(cid:32) (cid:12)(cid:90) (cid:12)(cid:33)(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+L2 ≥ 4 π−(cid:12) (cid:12) K dVol g (cid:12) (cid:12) (cid:12) (cid:12) K dVol g (cid:12) (cid:12) ,
+(cid:12) (cid:12) (cid:12) (cid:12)
+D D
+Γ = N ∂
+whereListhelengthof ( D).
+With that, we proceed to prove Theorem 1.8. The idea is to extend the boundary data
+γ,N
+( )intoanimmersionofadisc,usingeventuallyProposition3.4.
+Proof of Theorem 1.8 Since the result is trivial unless
+N ∈ W1,1( S1; S2),
+we can assume
+ffi
+that. In view of Lemma 2.4, it su ces to prove the theorem for smooth framed loops, as
+theresultfollowsthenbyapproximation.
+First,assumethat(
+γ,N
+)isextendable,andlet f
+∈
+C
+∞
+(D;
+R3)beasmoothimmersionsuch
+Imm
+that(f ,N ) | ∂D coincideswiththegivenframedloop. Denotebygthesmoothinducedmetric
+onDandbyK thecorrespondingGaussiancurvature. BytheGauss-Bonnettheorem,
+(cid:90) (cid:90)
++ κ ℓ = π,
+K dVol d 2
+g g
+D ∂D
+24
+
+[PAGE 25]
+Thus,weneedtoprovethat
+(cid:32)(cid:90) (cid:33) 2 (cid:32) (cid:12)(cid:90) (cid:12)(cid:33)(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+| N| ℓ ≥ π−(cid:12) (cid:12) (cid:12) (cid:12).
+D
+s
+d 4 (cid:12)
+(cid:12)
+K dVol g(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+K dVol g(cid:12)
+(cid:12)
+∂D D D
+Γ = N ∂
+Notingthattheintegralontheleft-handsideisthelengthLof ( D),thisisprecisely
+Proposition3.4.
+γ,N
+Assume now that ( ) is non-extendable. Without loss of generality, assume that
+γ = , , N = , , γ,N γ ,N
+(0) (1 0 0) and (0) (0 0 1). We concatenate ( ) with ( ), as defined in
+0 0
+(1.5), to obtain a new, continuous piecewise smooth framed loop (
+γ
+˜
+,N˜);
+we denote by
+κ
+˜
+g
+andd
+ℓ˜thecorrespondinggeodesiccurvatureandlengthform.
+Sincethemovingtrihedron
+γ ,N Z/ Z
+corresponding to ( ) is a generator of the homotopy group 2 , so is the moving
+0 0
+trihedroncorrespondingto(
+γ
+˜
+,N˜),anditfollowsfromProposition2.3that( γ
+˜
+,N˜)isextend-
+able. Since we have already established the inequality (1.11) for non-smooth extendable
+frames(inthiscase,piecewise-smooth),weobtain
+(cid:32)(cid:90) (cid:33) 2 (cid:32) (cid:12) (cid:90) (cid:12)(cid:33)(cid:12) (cid:90) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+|
+D
+N˜|
+d
+ℓ˜ ≥
+4
+π−(cid:12)
+(cid:12)2
+π− κ
+˜ d
+ℓ˜(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)2
+π− κ
+˜ d
+ℓ˜(cid:12)
+(cid:12)
+.
+s (cid:12) g (cid:12) (cid:12) g (cid:12)
+S1 S1 S1
+Togetherwith
+(cid:90) (cid:90) (cid:90) (cid:90)
+|
+D
+N˜|
+d
+ℓ˜= |
+D
+N|
+d
+ℓ
+and
+κ
+˜ d
+ℓ˜=
+2
+π+ κ
+d
+ℓ,
+s s g g
+S1 S1 S1 S1
+■
+theproofiscomplete.
+4 Curvature estimate: Proof of Theorem 1.7
+Ω
+We start by showing that we may assume without loss of generality that the domain
+is smooth, and replace Condition 1 in Theorem 1.7 by f ∈ C1( Ω ; R3). Indeed, suppose
+Ω
+that the theorem holds under this extra-regularity condition, and let be Lipschitz.
+Approximating Ω fromtheinsidebysmoothsubdomainsU ⋐ Ω withthesametopology1
+(in which case f ∈ C1( Ω ; R3) implies that f ∈ C1(U; R3)), the lower bound for the domains
+Ω
+U impliesviadominatedconvergencethelowerboundforthedomain .
+4.1 The smooth case
+Westartbyprovingthetheoremforsmoothimmersions,namely:
+Let
+Ω ⊂ R2
+be a finitely-connected, bounded, Lipschitz domain, and let f
+∈
+C
+∞
+(
+Ω
+;
+R3).
+Ifforeveryconnectedcomponent
+Γ ⊂ ∂Ω
+,theframedloop(f
+,N
+)
+|
+Γ
+Imm
+1Thisisalwayspossibleforfinitely-connecteddomainsintheplaneduetoKoebe’scircledomaintheorem
+(see[Bis07]).
+25
+
+[PAGE 26]
+isextendable,then
+π−∥ ∥
+4 K
+∥ d N∥2 ≥
+L1
+MC
+(Ω,g)∥
+K ∥2 .
+L2(Ω,g) ∥ K ∥ H−1 (Ω,g)
+L1 (Ω,g) MC
+MC
+∥ ∥ ∥ ∥
+Here, K L1 (Ω,g) and K H−1 (Ω,g) areasdefinedin(1.9)and(1.10).
+MC MC
+∂Ω Γ
+The Riesz representer u Recall that we denote the connected components of by ,
+K i
+i
+=
+0
+,...,
+m, with
+Γ
+being the outer boundary. Let f
+∈
+C
+∞
+(
+Ω
+;
+R3)
+and denote, as above,
+0 Imm
+bygandK thepullbackmetricandthecorrespondingGaussiancurvature. Form > 0,Let
+K bethecurvaturesenclosed“intheholes”asgivenby(1.7). AssumingthatK andK are
+i i
+not identically zero, there exists a unique test function u ∗ ∈ H1 ( Ω,g) maximizing (1.10),
+MC
+∥ ∗∥ = ∗ ∈ ∞ Ω
+and satisfying u 1. A multiple of u , denoted u C ( ) satisfies the elliptic
+H˙1(Ω,g) K
+boundary-valueproblem:
+
+   −∆ g u K = K in Ω
+
+  u = 0 on Γ
+ K 0
+(4.1)
+  u = constant on Γ, i = 1 ,..., m ,
+ K i
+    (cid:82)
+Γ
+∂
+∂
+u
+ν
+K dVolι∗g = K
+i
+on Γ
+i
+,
+i
+∆ ν
+where is the Laplace-Beltrami operator, and is the outward-pointing normal; see
+g
+AppendixB.Suchproblemsareknownasfloatingpotentialproblems. Itfollowsimmediately
+from(1.10)and(4.1)thatwehavethedualnormrelation
+∥ ∥ = ∥ ∥ .
+K H−1 (Ω,g) u K H˙1(Ω,g) (4.2)
+MC
+AsanimmediateconsequenceofSard’stheoremandthepreimagetheorem[GP74,p.21],
+for almost every λ in the range of u K , the level set Γ λ = u − K 1( λ ) is a one-dimensional
+Ω Ω Γ λ ∈ N
+submanifold of . Since is compact, λ is a finite disjoint union of I( ) closed
+smoothcurves,
+(cid:91)I(λ)
+Γ = Γj.
+λ λ
+j=1
+Ωj ⊂ Ω Γj λ
+Denoteby thedomainenclosedby . Foreveryregularvalue andevery j,
+λ λ
+(cid:12) (cid:12)
+(cid:90) Γj | du K | dVolι∗g = (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:90) Γj ∂ ∂ u ν K dVolι∗g (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) = (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:90) Ωj ∆ g u K dVol g − (cid:88) (cid:90) Γ ∂ ∂ u ν K dVolι∗g (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)
+λ λ (cid:12) λ Γ⊂∂Ωj i (cid:12)
+i λ
+(cid:12) (cid:12) (4.3)
+(cid:12) (cid:12)
+(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:88) (cid:12)
+= (cid:12) + (cid:12) ≤ ∥ ∥ .
+(cid:12) (cid:12) K dVol g K i (cid:12) (cid:12) K L1 (Ω,g)
+(cid:12) Ωj (cid:12) MC
+(cid:12) λ Γ⊂∂Ωj (cid:12)
+i λ
+Γj
+The first equality follows from being a level set of u , and the fact that the normal
+λ K
+Γj
+derivative of u on has constant sign. The second equality follows from Green’s
+K λ
+theorem. Thethirdequalityfollowsfrom(4.1)andthelastinequalityisimmediate.
+26
+
+[PAGE 27]
+Completingtheproof WecompletetheproofofTheorem1.7forsmoothimmersions:
+ 
+∥ K ∥ L1 MC (Ω,g) ∥ d N∥2 L2(Ω) (= ∗) ∥ K ∥ L1 MC (Ω,g) (cid:90) R        (cid:88)I j ( = λ 1 ) (cid:90) Γ λ j | | d d N u K |2 | dVolι∗g        d λ
+(4.3)
+(cid:90) (cid:88)I(λ) 
+
+(cid:90) 
+
+
+
+(cid:90)
+|
+d
+N|2
+
+
+≥ R j=1     Γ λ j | du K | dVolι∗g         Γ λ j | du K | dVolι∗g     d λ
+(∗∗)
+(cid:90) (cid:88)I(λ) 
+
+(cid:90) 
+
+2
+≥   
+
+| d N| dVolι∗g   
+
+d λ
+R j=1 Γ λ j
+ (cid:12) (cid:12)(cid:12) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+(∗∗∗)
+(cid:90) (cid:88)I(λ) 
+ 
+
+ 
+(cid:12)
+(cid:12)
+(cid:90)
+(cid:88)
+(cid:12)
+(cid:12)
+
+ 
+(cid:12)
+(cid:12)
+(cid:90)
+(cid:88)
+(cid:12)
+(cid:12)
+
+ 
+≥ R j=1             4 π−(cid:12) (cid:12) (cid:12) (cid:12) (cid:12) Ω λ j K dVol g + Γ⊂∂Ωj K i (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)       (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) Ω λ j K dVol g + Γ⊂∂Ωj K i (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)       d λ
+i λ i λ
+ 
+(4.3) (cid:16) (cid:17)
+(cid:90)
+ 
+(cid:88)I(λ) (cid:90)
+ 
+≥ 4 π−∥ K ∥ L1 (Ω,g)     | du K | dVolι∗g     d λ
+MC R j=1 Γ λ j 
+(= ∗) (cid:16)
+4
+π−∥
+K
+∥ (cid:17) ∥
+du
+∥2
+L1 (Ω,g) K L2(Ω)
+MC
+(cid:16) (cid:17)
+(4=.2)
+4
+π−∥
+K
+∥ ∥
+K
+∥2 .
+L1 MC (Ω,g) H M −1 C (Ω,g)
+The passages marked by (*) follow from the coarea formula [EG15, Sec. 3.4], and (**)
+followsfromtheCauchy-Schwarzinequality.
+Itremainstojustifytransition(***),thatis,theinequality
+ (cid:12) (cid:12)(cid:12) (cid:12)
+(cid:90)  2  (cid:12) (cid:12)(cid:90) (cid:12) (cid:12) (cid:12) (cid:12)(cid:90) (cid:12) (cid:12)
+    (cid:12) (cid:88) (cid:12) (cid:12) (cid:88) (cid:12)
+    Γj | d N| dVolι∗g     ≥       4 π−(cid:12) (cid:12) (cid:12) (cid:12) Ωj K dVol g + K i (cid:12) (cid:12) (cid:12) (cid:12)       (cid:12) (cid:12) (cid:12) (cid:12) Ωj K dVol g + K i (cid:12) (cid:12) (cid:12) (cid:12) (4.4)
+λ (cid:12) λ Γ⊂∂Ωj (cid:12) (cid:12) λ Γ⊂∂Ωj (cid:12)
+i λ i λ
+for almost every
+λ
+in the range of u and every j. Let (
+γ
+˜
+,N˜)
+denote the restrictions of f
+K
+N Γj κ
+and to andby ˜ thecorrespondinggeodesiccurvature. Then,
+λ g
+|
+d
+N|
+dVolι∗g
+≥ |
+D
+s
+N˜|
+d
+ℓ
+on
+Γ
+λ
+j,
+andbytheGauss-BonnettheoremandthedefinitionofK,
+i
+(cid:90) (cid:90)
+(cid:88)
+π− κ = + .
+2 ˜
+g
+dVolι∗g K dVol
+g
+K
+i
+Γj Ωj
+λ λ Γ⊂∂Ωj
+i λ
+Eq. (4.4) follows then from Theorem 1.8, along with the assumption that f extendable,
+which by definition implies the extensibility of its restriction to every regular enough
+simpleclosedcurve.
+4.2 Lower regularity
+Wenowextendtheresultoftheprevioussectiontoimmersionsoflowerregularity.
+27
+
+[PAGE 28]
+Case1: f ∈ H2 ( Ω ; R3) ∩ C1( Ω ; R3) Forthiscase,weneedthefollowingLemma:
+Imm
+Lemma4.1 Let f ∈ H2 ( Ω ; R3) ∩ C1( Ω ; R3) be an extendable immersion. Let f ∈ C ∞ ( Ω ; R3)
+Imm n
+beasequenceconvergingto f bothinH2( Ω ; R3)andinC1( Ω ; R3). Denotebygandg thepullback
+n
+N N
+metrics induced by f and f , respectively, and by and the corresponding Gauss maps. Then
+n n
+thefollowingholds:
+(a) Immersionproperty: f
+∈
+C
+∞
+(
+Ω
+;
+R3)fornlargeenough.
+n Imm
+(b) Metricconvergence: g → gandg−1 → g−1 inH1( Ω ; R2 ⊗R2)andinC0( Ω ; R2 ⊗R2).
+n n
+(c) Gaussmapconvergence: N → N inH1( Ω ; S2)andinC0( Ω ; S2).
+n
+(d) Gaussiancurvatureconvergence: K n → K inL1( Ω )andK n,i → K i foreachi ∈ I.
+(e) Extendability: f isextendablefornlargeenough.
+n
+Note that the Lp convergence on tensor fields is metric dependent, both via the pointwise
+norms and via the volume forms. There is however no ambiguity as to whether we use
+themetricsg ofg,duetotheuniformconvergenceofg anditsinverseg−1 guaranteedby
+n n n
+Item(b).
+Proof: Byassumptiondf → df inH1( Ω ; R3)andinC0( Ω ; R3).
+n
+(b) Sinceintwodimensions,thespaceH1( Ω ) ∩ C0( Ω )isanalgebra(closedunderpoint-
+wise multiplication, and the multiplication is continuous), we obtain that g → g in
+n
+H1( Ω ; R2 ⊗R2)andinC0( Ω ; R2 ⊗R2). Itfollowsthatg−1 isboundedinC0 fornlarge
+n
+enoughandthatg−1 → g−1
+uniformly.
+Since,incoordinates,Dg−1 = −g−1(Dg)g−1,and
+n
+likewiseforg ,itfollowsthatg−1 → g−1 alsoinH1( Ω ; R2 ⊗R2).
+n n
+(a) Thepropertiesofg andg−1implythat f areimmersionsinthesenseofDefinition1.1
+n n n
+fornlargeenough.
+(c) The coordinate expression for the normal
+N = det(g−1) ∂
+f
+× ∂
+f is a product of
+1 2
+functionsinH1( Ω ; R3) ∩ C0( Ω ; R3)(andlikewisefor N ),hence N → N inH1( Ω ; R3)
+n n
+andinC0( Ω ; R3)bythesameargumentasforg .
+n
+(d) Since the Gauss equation holds for immersions in H2 ( Ω ; R3) ∩ C1( Ω ; R3), i.e., the
+Imm
+Gaussian curvature is the Jacobian determinant of the Gauss map (see, e.g., [MM,
+Proposition 5.2]2), we obtain that K → K in L1( Ω ), as products of the L2-converging
+n
+N
+derivatives of . It remains to prove the convergence of the curvature enclosed
+n
+in the holes. Let
+Ω˜ ⊂ Ω
+be an annulus bounded by
+Γ
+and a smooth curve
+Γ˜
+.
+i i i
+Without loss of generality, by Fubini’s theorem, we can choose
+Ω˜
+such that f
+→
+f
+i n
+in H2( Γ˜ ; R3) and in C1( Γ˜ ; R3). This implies that the geodesic curvature of Γ˜ with
+i i i
+respect to g converges in L2( Γ˜ ) to the geodesic curvature with respect to g. The
+n i
+convergenceK n,i → K i followsfrom(1.8)andtheL1( Ω )convergenceK n → K.
+2Theproofof[MM,Proposition5.2]assumesthatthemetricissmooth,yetitissufficienttoassumethat
+g,g−1 ∈ H1∩L ∞ ,whichfollowsfrom f ∈ H2 (Ω;R3),asthisimpliesthattheChristoffelsymbolsareinL2,
+Imm
+beingproductsofDgandg−1.
+28
+
+[PAGE 29]
+(e) The extendability of the frames at the boundary follows from the corresponding
+assumptionon f,theC1( Ω ; R3)convergenceof f → f andtheC0( Ω ; S2)convergence
+n
+N → N N
+. Since the restrictions of f and to all the boundary components are
+n n n
+extendable for n large enough, then f is extendable by the comment following
+n
+Definition1.6.
+■
+∈
+Equipped with Lemma 4.1, we prove Theorem 1.7 for an extendable immersion f
+H2 ( Ω ; R3) ∩ C1( Ω ; R3) by approximation: Let f ∈ C ∞ ( Ω ; R3) converge to f in H2( Ω ; R3)
+Imm n
+and in C1( Ω ; R3). Applying the smooth version of Theorem 1.7 to f (which is possible by
+n
+clauses(a)and(e)inLemma4.1),weobtain
+π−∥ ∥
+4 K
+∥ d N ∥2 ≥ n L1 MC (Ω,g n)∥ K ∥2 .
+n L2(Ω,g n) ∥ K
+n
+∥
+L1
+MC
+(Ω,g n)
+n H
+M
+−1
+C
+(Ω,g n)
+∥ ∥ < π
+Assume that K 4 , otherwise Theorem 1.7 holds trivially. Taking the limit
+L1 (Ω,g)
+→ ∞ MC
+n andusingclauses(b),(c)and(d)inLemma4.1,weobtainthat
+π−∥ ∥
+4 K
+∥ d N∥2 ≥
+L1
+MC
+(Ω,g)
+limsup ∥ K ∥2 , (4.5)
+L2(Ω,g) ∥ K ∥
+L1 (Ω,g) n→∞
+n H
+M
+−1
+C
+(Ω,g n)
+MC
+∥ ∥
+where the need to take a superior limit of K n H
+M
+−1
+C
+(Ω,g n) as we do not a-priori know that it
+c
+∞
+o
+.
+n
+B
+v
+y
+er
+L
+g
+e
+e
+m
+s.
+m
+Si
+a
+nc
+4
+e
+.1
+N
+,g
+∈
+n →
+H1(
+g
+Ω
+u
+;
+n
+S
+i
+2
+f
+)
+o
+,
+r
+t
+m
+he
+ly
+l
+,
+e
+a
+ft
+n
+-h
+d
+a
+K
+n
+n
+d
+,i
+s
+→
+ide
+K
+i
+i
+s
+,a
+fi
+n
+n
+d
+ite
+th
+,h
+u
+e
+s
+n
+K
+c
+n
+e
+a
+li
+r
+m
+eu
+s
+n
+u
+i
+p
+fo
+n→
+rm
+∞
+l
+∥
+y
+K
+b
+n ∥
+o
+H
+u M
+−
+n
+1
+C d
+(Ω
+e
+,g
+d
+n)
+i
+<
+n
+H −1 withrespecttoafixedmetricgandfixedvaluesK. ItfollowsthatK weaklyconverge
+MC i n
+inthisspace,andsinceK → KinL1,itfollowsthatK ⇀ KinH −1 ( Ω,g). Wefurtherhave
+n n MC
+thatforevery φ ∈ H1 ( Ω,g),
+MC
+(cid:82) (cid:80) (cid:82) (cid:80)
+φ + φ| φ + φ|
+Ω K dVol g i K i Γ i = Ω K n dVol g n i K n,i Γ i ≤ ∥ ∥ ,
+∥φ∥ H˙1(Ω,g) n l → im ∞ ∥φ∥ H˙1(Ω,g n) lim n→ i ∞ nf K n H M −1 C (Ω,g n)
+fromwhichweobtainthat
+∥ ∥ ≤ ∥ ∥ ,
+K H M −1 C (Ω,g) lim n→ i ∞ nf K n H M −1 C (Ω,g n)
+whichtogetherwith(4.5)completestheproof.
+Case2: f ∈ H2 ( Ω ; R3)andg ∈ W2,p( Ω )forp > 1 Here,weneedthefollowinglemma:
+Imm
+Lemma4.2 Let f ∈ H2 ( Ω ; R3) be such that g ∈ W2,p( Ω ) for p ≥ 1, and let g ∈ C ∞ ( Ω ) be a
+Imm n
+sequenceofmetricsconverginginW2,p tog. DenotetheGaussiancurvaturesofgandg byK and
+n
+K ,respectively. Then,thefollowingholds:
+n
+(a)
+g−1 → g−1 inW2,p( Ω );inparticular,g−1 ∈ W2,p( Ω
+).
+n
+29
+
+[PAGE 30]
+(b) K → K inLp( Ω ).
+n
+Furthermore,foranysmoothcurve Γ ⊂ Ω ,thegeodesiccurvatures κ withrespecttog converge
+g n n
+to κ inLp( Γ ).
+g
+=
+Proof: We prove the result for p 1. The general case is similar (and easier). Since
+W2,1( Ω ) (cid:44)→ C0( Ω ),weobtainthatg → guniformly. BytheDefinition1.1ofanimmersion
+n
+and the uniform convergence, the eigenvalues of g are bounded away from zero, hence
+n
+g−1 → g−1
+uniformlyaswell. Combiningtheformulas
+n
+D(g−1) = −g−1(Dg)g−1
+D2(g−1) = −g−1(D2g)g−1 + 2g−1(Dg)g−1(Dg)g−1
+withtheembeddingW2,1( Ω ) (cid:44)→ H1( Ω ) ∩ C0( Ω ),itfollowsthatg−1 → g−1 inW2,1.
+n
+Denoteby Γ and Γ theChristo ff elsymbolsofthesecondkindofgandg . Sincetheentries
+n n
+of Γ are product of components of g−1 and Dg, it follows that Γ → Γ in W1,1, using again
+n
+the embedding W2,1( Ω ) (cid:44)→ H1( Ω ) ∩ C0( Ω ). Finally, since K ∼ D Γ+Γ∗Γ (i.e., K is a sum of
+derivativesof Γ andofproductsof Γ withitself),itfollowsthatK → K inL1( Ω ).
+n
+Γ ⊂ Ω γ , → Ω
+Finally,let beasmoothcurve,parametrizedby : [0 1] . Bythetracetheorem,
+g → g in W1,1( Γ ), hence uniformly, and thus |γ′| → |γ′| in W1,1(0 , 1), and the normals to
+n g n g
+Γ with respect to g converge to the normal with respect to g uniformly. Thus κ → κ in
+n g n g
+L1. ■
+Lemma4.3 Let f, g and g by as in Lemma 4.2 for p > 1. Let u be solutions of equation (4.1)
+n n
+withrespecttothemetricsg ,curvaturesK ,andenclosedcurvaturesK (independentofn). Then
+n n i
+∞ Ω
+u areuniformlyboundedinL ( ).
+n
+∈ ,
+Proof: Withoutlossofgenerality,wecanassumethatp (1 2). AsprovedinAppendixB,
+ 
+(cid:88)m
+ 
+∥ u n ∥ L∞(Ω) ≤ C     ∥ K n ∥ Lp(Ω,g n) + | K i |    ,
+i=1
+with a constant C depending only on the W2,p norms of g and its inverse. By Lemma 4.2,
+n
+■
+theright-handsideisuniformlybounded.
+WecannowcompletetheproofofTheorem1.7: Let f ∈ H2 ( Ω ; R3)suchthatg ∈ W2,p( Ω )
+Imm
+forp > 1,andletg n asinLemma4.2. Assume,withoutlossofgeneralitythat ∥g n −g∥ W2,p <
+1 / n. Since g ∈ W2,p( Ω ) is a C0 metric up to the boundary, we have that N ∈ H1( Ω ; S2) (by
+{Γj}
+thesameargumentasintheproofofLemma4.1). Forafixedn,let λ λ∈R;i≤I(λ) bethelevel
+setsofthefunctionu asdefinedinLemma4.3.
+n
+30
+
+[PAGE 31]
+Followingessentiallythesamestepsasinthesmoothcase,
+ 
+∥ K n ∥ L1(Ω,g n) ∥| d N| g ∥2 L2(Ω,g n) = ∥ K n ∥ L1(Ω,g n) (cid:90) R        (cid:88)I j ( = λ 1 ) (cid:90) Γ λ j | d | d u N n | | g 2 g n dVolι∗g n        d λ
+≥ (cid:90) R (cid:88)I j ( = λ 1 )       (cid:90) Γ λ j | du n | g n dVolι∗g n             (cid:90) Γ λ j | d | d u N n | | g 2 g n dVolι∗g n       d λ
+ 
+(cid:90) (cid:88)I(λ) (cid:90)
+
+2
+ 
+≥ R      j=1 Γ λ j | d N| g dVolι∗g n      d λ
+ 
+(cid:90) (cid:88)I(λ) (cid:90)
+
+2
+ 
+≥ β n     | d N| g dVolι∗g     d λ
+R j=1 Γ λ j 
+ (cid:12) (cid:12)(cid:12) (cid:12) 
+(cid:12) (cid:12) (cid:12) (cid:12)
+(∗)
+(cid:90) (cid:88)I(λ) 
+ 
+
+ 
+(cid:12)
+(cid:12)
+(cid:90)
+(cid:88)
+(cid:12)
+(cid:12)
+
+ 
+(cid:12)
+(cid:12)
+(cid:90)
+(cid:88)
+(cid:12)
+(cid:12)
+
+ 
+≥ β n R j=1             4 π−(cid:12) (cid:12) (cid:12) (cid:12) (cid:12) Ω λ j K dVol g + Γ⊂∂Ωj K i (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)       (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) Ω λ j K dVol g + Γ⊂∂Ωj K i (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) d λ     
+i λ i λ
+(cid:12) (cid:12)
+(cid:12) (cid:12)
+(cid:16) (cid:17)
+(cid:90) (cid:88)I(λ) (cid:12)
+(cid:12)
+(cid:90)
+(cid:88)
+(cid:12)
+(cid:12)
+≥ β π−∥ ∥ (cid:12) + (cid:12) λ
+n 4 K L1(Ω,g) (cid:12) (cid:12) K dVol g K i (cid:12) (cid:12) d
+R j=1 (cid:12) (cid:12) Ω λ j Γ⊂∂Ωj (cid:12) (cid:12)
+i λ
+(cid:12) (cid:12)
+(cid:12) (cid:12)
+(∗∗) (cid:16) (cid:17)
+(cid:90) (cid:88)I(λ) (cid:12)
+(cid:12)
+(cid:90)
+(cid:88)
+(cid:12)
+(cid:12)
+≥ β π−∥ ∥ (cid:12) + (cid:12) λ+α
+n 4 K L1(Ω,g) (cid:12) (cid:12) K n dVol g n K i (cid:12) (cid:12) d n
+R j=1 (cid:12) (cid:12) Ω λ j Γ⊂∂Ωj (cid:12) (cid:12)
+i λ
+ 
+(cid:16) (cid:17)
+(cid:90)
+ 
+(cid:88)I(λ) (cid:90)
+ 
+≥ β n 4 π−∥ K ∥ L1(Ω,g) R      j=1 Γ λ j | du n | g n dVol g n      d λ+α n
+(cid:16) (cid:17)
+= β
+n 4
+π−∥
+K
+∥
+L1(Ω,g)
+∥
+du n
+∥2
+L2(Ω,g n)
++α
+n
+(cid:16) (cid:17)
+= β
+n 4
+π−∥
+K
+∥
+L1(Ω,g)
+∥
+K n
+∥2
+H
+M
+−1
+C
+(Ω,g n)
++α
+n
+,
+where
+α
+n
+=
+O(n
+−1)and β
+n
+=
+1
+−
+O(n
+−1).
+Here,
+∥
+K n
+∥
+H
+M
+−1
+C
+(g n) referstotheH
+−1-no
+ff
+rmwithrespect
+to the n-independent enclosed curvatures K. The arguments for the di erent passages
+i
+ff
+are similar to the ones in the proof of the smooth case, with the following di erences:
+λ Γj
+In the passage (*), we use that (a) for almost every , are smooth closed curves (this
+λ
+was a primary reason for smoothing g), and the restrictions of f and N to Γj are in H2
+λ
+and H1, respectively, and (b) that the Gauss–Bonnet theorem holds for an immersion f of
+κ
+this regularity (as follows, e.g., by approximation, using the convergence of K and in
+n g n
+Lemma 4.2). In (**), we use the uniform boundedness of range of u , Lemma 4.3, and the
+n
+assumptionontherateofdecayof
+∥g
+n
+−g∥
+W2,p ,whichimpliesthat
+∥
+K n
+−
+K
+∥
+L1(Ω,g)
+=
+O(1
+/
+n).
+→ ∞
+Takingn andusingLemma4.2,weobtain
+π−∥ ∥
+∥ N∥ ≥
+4 K L1(Ω,g)
+∥ ∥ .
+d L2(Ω,g) ∥ K ∥ L1(Ω,g) lim n→ s ∞ up K n H M −1 C (Ω,g n)
+31
+
+[PAGE 32]
+Thecompletionoftheprooffollowsthesameargumentasinthefirstcase.
+5 Burgers circuit estimate: Proof of Theorem 1.11
+ffi
+Like for Theorem 1.8, it su ces to prove the assertion for smooth smooth framed loops,
+obtaining the Sobolev version via approximation (hinging on Lemma 2.4). By the third
+linein(2.1),
+(cid:90) (cid:90)
+|
+Bγ,N,φ 0
+| ≤ ∥L∥
+L∞(S1)
+|N′
+(
+φ
+)
+|
+d
+φ ≤
+Length(
+γ
+(
+S1)) |
+D s
+N|
+d
+ℓ,
+S1 S1
+N ℓ
+whereinthelastpassageweusedthedefinitionsofD andd ,andthefactthatforevery
+s
+φ′ ∈ S1,sinceparalleltransportisnorm-preserving,
+(cid:90) (cid:90)
+|L
+(
+φ′
+)
+| ≤ |Πγ,N γ′
+(
+φ
+)
+|
+d
+φ = |γ′
+(
+φ
+)
+|
+d
+φ =
+Length(
+γ
+(
+S1)) .
+φ,φ′
+S1 S1
+6 Examples
+6.1 Cones: proof of Theorem 1.12
+A cone is a locally-flat surface whose curvature is concentrated at a single point—the
+apex. The curvature may be positive or negative; cones having positive curvature can be
+embeddedin
+R3
+assurfacesofrevolution,unlikeconeshavingnegativecurvature,which
+areknowninthephysicsliteratureasE-cones(theEstandsforexcess)[MAG08].
+Conesofeithertypecanbeparametrizedusingpolarcoordinates,
+(r
+,φ
+)
+∈
+(0
+,∞
+)
+×S1,
+alongwithametricoftheform
+g = dr ⊗ dr + (cαr)2d φ⊗ d φ,
+where α
+= − .
+cα 1
+π
+2
+α / , π
+The parameter is the angular deficit excess of the cone; it is in the range (0 2 ) for
+ff
+positively-curved cones, and negative for E-cones. A direct calculation via the Christo el
+= Γ
+symbols shows that, as expected, K 0. On the other hand, let be any generator of the
+fundamentalgroup,then
+(cid:90)
+κ = π−α,
+g
+dVolι∗g 2
+Γ
+δ α
+whichshowsthatthecurvatureis -measuredattheorigin,withintensity .
+32
+
+[PAGE 33]
+∈ ,
+We truncate the cone into a frustum by letting r (r R). Thus, we obtain a locally-
+0
+Euclidean annulus, Ω , endowed with a locally-Euclidean metric g. As before, we denote
+Γ Γ
+the outer boundary by and the inner boundary by . The curvature enclosed in the
+0 1
+= α
+holeisK .
+1
+We proceed to solve the elliptic boundary-value problem (4.1) for this geometry. Since
+the geometry is radially-symmetric, so is the solution u . The Laplace-Beltrami equation
+K
+α
+turnsoutnottodependon ,andreads
+(cid:32) (cid:33)
+∂ ∂
+1 u
+K = ,
+r 0
+∂ ∂
+r r r
+withboundaryconditions
+(cid:12)
+∂ u (cid:12)
+| = | = π K(cid:12) = −α.
+u K Γ 0 0 u K Γ 1 const and 2 cαr 0 ∂ r (cid:12) (cid:12)
+Γ
+1
+Thesolutioncanbewrittendownexplicitly,
+α
+r
+= − .
+u log
+K π
+2 cα R
+TherelevantnormsofK are
+∥ ∥ = |α|
+K
+L1 (Ω,g)
+MC
+and
+(cid:90) 2π(cid:90) R(cid:18) α (cid:19) 2 α2 R
+∥
+K
+∥2
+H
+M
+−1
+C
+(Ω,g)
+= ∥
+u
+K
+∥2
+H˙1(Ω,g)
+=
+0 r0
+2 π cαr
+cαrdrd
+φ =
+2 π cα
+log
+r
+0
+.
+We can now apply Theorem 1.7 to any extendable isometric immersion of (
+Ω,g)
+and
+completetheproofofthefirstpartofTheorem1.12.
+γ , π → Ω
+We proceed to prove the second part of Theorem 1.12. Consider the loop : [0 2 ] ,
+givenincoordinatesby
+γ = , ,
+(t) (r t)
+∈ , ,
+forsomer (r R). Letitsbasepointbe(r 0). Usingthat
+0
+e 1
+=
+cos(cα
+φ
+)
+∂
+r
++
+sin(cα
+φ
+)(cαr)
+−1∂
+φ
+e 2
+= −
+sin(cα
+φ
+)
+∂
+r
++
+cos(cα
+φ
+)(cαr)
+−1∂
+φ
+{φ (cid:44) }
+areparallelorthonormalfieldsin 0 ,adirectcalculationshowsthat
+Πγ,N∂ | = ∂ | + ∂ | .
+t,0 φ (r,t) (cαr)sin(cαt) r (r,0) cos(cαt) φ (r,0)
+ThecorrespondingBurgersvectorisgivenby
+(cid:90) 2π
+= Πγ,Nγ′
+Bγ,N,0
+t,0
+(t)dt
+0
+(cid:90) 2π
+= Πγ,N∂ |
+t,0 φ (r,t) dt
+0
+1
+= − π ∂ | + π ∂ | .
+r(1 cos(2 cα)) r (r,0) sin(2 cα) φ (r,0)
+cα
+33
+
+[PAGE 34]
+Therefore,
+| | = | π |,
+Bγ,N,0 2r sin( cα)
+andthus,byTheorem1.11,
+(cid:90)
+| π | | π |
+| N| ℓ ≥
+2r sin( cα)
+=
+sin( cα)
+.
+D d
+s π π
+S1
+2 cαr cα
+Thus,foranyisometricimmersion f :
+Ω → R3,
+(cid:90) R (cid:32)(cid:90) (cid:33) (cid:90) R (cid:32)(cid:90) (cid:33) 2
+1
+∥
+d
+N∥2 ≥ |
+D
+N|2d ℓ
+dr
+≥ |
+D
+N|
+d
+ℓ
+dr
+L2(Ω,g)
+r0 S1
+s g
+r0
+2
+π
+cαr
+S1
+s g
+(6.1)
+(cid:90)
+≥
+R 1 sin2( π cα)
+=
+sin2( π cα) R
+,
+dr log
+r0 2 π cαr ( π cα)2 2 π3c3 α r 0
+whichcompletestheproofofthesecondpartofTheorem1.12.
+α = − π ∈ N
+Comment: Whenever 2 k for some k , there exists an isometric immersion with
+zerobending:
+,φ = + φ, + φ, .
+f(r ) r(cos(k 1) sin(k 1) 0)
+Thisimmersionisextendableforevenk,butnotforoddk. Thisshowsthattheextendability
+assumptioninTheorem1.7isessential,otherwisewewouldhaveobtainedacontradiction
+= = π−∥ ∥
+to(1.17)fork 1. Italsoshows,fork 2,thatthe4 K prefactorinTheorem1.7
+L1 (Ω,g)
+MC
+cannotberelieved. Thesameexample,restrictedtoafixedr,showssimilarlythetightness
+ofTheorem1.8intheextendableandnon-extendablecases.
+6.2 Cone dipoles (dislocations): proof of Theorem 1.13
+Considernowaconedipole. AsdiscussedinSection1.4,Theorem1.7yieldsasignificantly
+sub-optimal lower bound in this case. The body we consider here is as in Figure 3, after
+cutting out a region of diameter O(r ) containing the two holes (i.e., the domain enclosed
+0
+σ
+bythecurve inFigure3).
+As proved in [KM25b, Sec. 3.1], the magnitude of the dislocation and the dimensions r
+0
+and R essentially determine a unique geometry, modulo the precise shape of the inner
+and outer boundaries, which are immaterial for the scaling of the lower bound with r
+0
+and R. Hence, we adopt a parametrization that is the easiest to perform calculation with.
+ε ∈ ,
+Specifically,wefix (0 r ),andlet
+0
+Ω = \ ,
+B B
+R r0
+endowedwiththemetric
+(cid:18) ε (cid:19) 2
+g rr = 1 g rφ = 0 and g φφ = r + π cos φ (6.2)
+,φ
+where(r )arethepolarcoordinates.
+34
+
+[PAGE 35]
+A direct calculation, similar to [Kup17, Appendix A] shows that the magnitude of the
+ε γ
+Burgers vector of this body is , for every generator of the fundamental group of the
+annulus, and in particular, for every constant-r curve. Since from (6.2), the perimeter of a
+σ π
+constant-rcurve is2 r,itfollowsfromTheorem1.11that
+r
+(cid:90)
+ε
+| N| ℓ ≥
+D d (6.3)
+s π
+2 r
+σ
+r
+(cf., [Kup17, Eq. 8]). Foliating the domain with constant r-curves and using this lower
+/ → ∞
+boundasinSection6.1onlyyieldsthebound(1.20)thatdoesnotdivergewithR r .
+0
+This failure is due to fact that the infimal bending energy of this manifold is significantly
+higher than the sum of the infimal bending energies of each leaf in the foliation. This is
+a manifestation of the super-additivity property mentioned in the introduction, which in
+practicemanifestsinthefollowingmanner: ifasurfacewithadislocationhavingminimal
+bending energy is dissected into annuli, each annulus will relax into a lower-energy
+configuration. WenowovercomethisissueandproveTheorem1.13.
+First we note that we are considering H2-isometric immersions of a smooth, flat metric.
+SincesmoothisometricimmersionsofflatmetricsaredenseintheH2-isometricimmersions
+ffi
+[Hor11],itissu cienttoconsidersmoothimmersions.
+Every smooth, locally-Euclidean submanifold of
+R3
+is developable [Mas62]: It can be
+partitioned into flat points, at which the mean curvature H equals zero, and non-flat
+points, the latter constituting an open set. Through every non-flat point passes a unique
+asymptoticline,whichisageodesic(inthesurface)whoseimagein
+R3isastraightline(i.e.,
+a geodesic in the ambient space). Asymptotic lines do not intersect and do not terminate
+untilhittingtheboundary[Mas62,TheoremII].Furthermore,sincetheGaussiancurvature
+| | = | N|
+isidenticallyzero,2H d .
+Ω
+Since the inner boundary in our case is geodesically convex, asymptotic lines in either
+Γ Γ
+connect the inner boundary to the outer boundary , or, connect the outer boundary
+1 0
+to itself. Asymptotic lines that connect the outer boundary to itself create folds that can
+ff
+be flattened out without a ecting the rest of the surface, thus reducing the bending en-
+ergy. Hence, for the sake of finding lower bounds, we may assume that every asymptotic
+line emanating from the outer boundary intersects eventually the inner boundary. Fur-
+thermore, consider the marginal case where an asymptotic line emanates from the inner
+{ = } { = }
+boundary, r r , tangentially. This asymptotic line will intersect the set r 2r at an
+0 0
+π/ ∈ ,
+angle of 6. Thus, by restricting our attention to r (2r R), we may assume that all the
+0
+π/
+asymptoticlinesintersectconstant-rcurvesatananglethatisatleast 6.
+Ω
+Let X be a unit vector field in , whose flow is from the inner boundary to the outer
+boundary,andisparalleltoasymptoticlinesinnon-flatpoints.
+Lemma6.1 Themeancurvaturefluxisconserved:
+= ,
+div(HX) 0
+fromwhichfollowsthat
+ι = .
+d (H dVol ) 0 (6.4)
+X g
+35
+
+[PAGE 36]
+{ , }
+Proof: LetYbeavectorfieldsuchthat X Y isanorthonormalframe. Bythedefinitionof
+theasymptoticlinesandthedefinitionofthemeancurvatureashalfthetraceoftheshape
+operatorS,wehave
+= = .
+S(X) 0 and S(Y) 2HY
+ThedivergenceofX isgivenby
+= ⟨∇ , ⟩+⟨∇ , ⟩ = ⟨∇ , ⟩,
+divX X X X Y X Y (6.5)
+X Y Y
+wherethefirsttermvanishesbecauseX isaunitvectorfield.
+TheCodazziequationsare
+∇ = ∇ ,
+( S)(Y) ( S)(X)
+X Y
+orequivalently,
+∇ − ∇ = ∇ − ∇ ,
+(S(Y)) S( Y) (S(X)) S( X)
+X X Y Y
+whichreducesto
++ ∇ − ∇ + ∇ = .
+2X(H)Y 2H Y S( Y) S( X) 0
+X X Y
+TakeaninnerproductwithY,usingthefactthatSissymmetricandonceagaintheidentity
+=
+S(Y) 2HY,
++ ⟨∇ , ⟩ = .
+2X(H) 2H X Y 0
+Y
+Combiningwith(6.5),
+= + = .
+div(HX) X(H) H div(X) 0
+Finally[Lee18,p. 32],
+= = ι = ι .
+0 div(HX) dVol d dVol ) d (H dVol )
+g HX g X g
+■
+Using the fact that H does not change sign along asymptotic lines, as well as the identity
+| | = | N|
+2H d ,itfollowsfrom(6.4)that
+ι | N| = .
+d (d dVol ) 0 (6.6)
+X g
+σ ⊂ Ω Γ Γ
+Let be any loop homotopic to . Integrating (6.6) over the domain bounded by
+1 1
+σ
+and ,weobtainbyStokes’theorem
+(cid:90) (cid:90)
+| N| ⟨ ,ν⟩ = | N| ⟨ ,ν⟩ ,
+d X dVolι∗g d X dVolι∗g (6.7)
+σ Γ
+1
+ν
+where isthenormaltothecurve.
+σ
+Denoteby theconstant-rloops. Bytheabovediscussionoftheintersectionofasymptotic
+r
+linewithconstant-rcurves,wealwayshave
+π
+1
+⟨ X ,ν⟩ ≥ cos = √ ,
+6 2
+36
+
+[PAGE 37]
+∈ ,
+henceforeveryr (2r R),
+0
+(cid:90) (cid:90) (cid:90) (cid:90)
+1
+| d N| dVolι∗g ≥ | d N| ⟨ X ,n⟩ dVolι∗g (6=.7) | d N| ⟨ X ,n⟩ dVolι∗g ≥ √ | d N| dVolι∗g
+σ σ σ 2 σ
+r r 2r0 2r0
+ε
+(6.3) 1
+≥ √ .
+πr
+4 2 0
+(6.8)
+Notetheimprovementofthisboundover(6.3),asitdoesnotdeterioratewithr.
+Weproceednowasin(6.1):
+(cid:90) R (cid:32)(cid:90) (cid:33) (cid:90) R
+1
+(cid:32)(cid:90) (cid:33) 2
+(6.8) 1
+ε2
+R
+∥
+d
+N∥2 ≥ |
+d
+N|2d ℓ
+dr
+≥ |
+d
+N|
+d
+ℓ
+dr
+≥
+log
+.
+L2(Ω,g)
+2r0 S1
+g
+2r0
+2 π r
+S1
+g 64 π3 r2
+0
+r
+0
+ThiscompletestheproofofTheorem1.13.
+A Multiplication and composition in Hs
+Inthisappendix,weprovesometechnicalresultsconcerningfunctionswithHs regularity,
+used in Section 2. We begin by proving that the composition of an Hs function with a
+Lipschitzfunctioniswell-behaved.
+LemmaA.1 LetF :
+Rk → Rm
+beaLipschitzmap,andlet
+Ω ⊂ Rd
+beaboundedLipschitzdomain
+∈ , (cid:55)→ ◦
+(or a compact manifold). Then, for any s (0 1), the map f F f is a continuous map from
+Hs( Ω ; Rk)toHs( Ω ; Rm).
+∥ ∥
+Proof: Step 1: Uniform bounds and weak convergence. Let F denotes the Lipschitz
+Lip
+constant of F. From the definition of the Gagliardo Hs seminorm, it is immediate that
+∥
+F
+◦
+f
+∥2 ≤ ∥
+F
+∥2 ∥
+f
+∥2
+, hence the composition is well-defined. To prove continuity, let f
+H˙s Lip H˙s n
+beasequenceinHs( Ω ; Rk)suchthat f → f strongly. ThenF ◦ f isuniformlyboundedin
+n n
+Hs( Ω ; Rk),andbyuniquenessoflimitsconvergestoF ◦ f weaklyinHs( Ω ; Rk).
+Step 2: Strong convergence. To prove that this convergence is in fact strong, we will
+provethatlim n→∞ ∥ F ◦ f n ∥ Hs = ∥ F ◦ f ∥ Hs . AstheweakHs convergenceF ◦ f n ⇀ F ◦ f implies
+strongL2 convergence,itremainstoproveconvergenceoftheH˙s-seminorm. Toprovethis
+ϵ >
+claim we will split the domain into points that are close together and far apart. Let 0,
+37
+
+[PAGE 38]
+thenthereholds
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)F(f (x)) F(f (y))(cid:12)
+limsup
+∥
+F
+◦
+f
+∥2 =
+limsup
+n n
+dxdy
+n→∞ n H˙s n→∞ |x−y|>ϵ | x − y |d+2s
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)F(f (x)) F(f (y))(cid:12)
++ n n
+dxdy
+|
+x
+−
+y
+|d+2s
+|x−y|≤ϵ
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)F(f (x)) F(f (y))(cid:12)
+≤ n n
+limsup dxdy
+n→∞ |x−y|>ϵ
+|
+x
+−
+y
+|d+2s
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)f (x) f (y)(cid:12)
++ limsup ∥ F ∥ n n dxdy (A.1)
+n→∞
+Lip
+|x−y|≤ϵ
+|
+x
+−
+y
+|d+2s
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)F(f(x)) F(f(y))(cid:12)
+=
+dxdy
+|
+x
+−
+y
+|d+2s
+|x−y|>ϵ
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)f(x) f(y)(cid:12)
++∥ ∥
+F dxdy
+Lip |
+x
+−
+y
+|d+2s
+|x−y|≤ϵ
+(cid:34) (cid:12) (cid:12)
+(cid:12) − (cid:12)2
+(cid:12)f(x) f(y)(cid:12)
+≤ ∥
+F
+◦
+f
+∥2 +∥
+F
+∥
+dxdy
+,
+H˙s Lip | x − y |d+2s
+|x−y|≤ϵ
+where in the third passage, the limit of the first addend follows from the L2 convergence
+F ◦ f → F ◦ f, and in the second addend from the strong Hs convergence f → f. Letting
+n n
+ϵ →
+0weobtainthat
+limsup
+∥
+F
+◦
+f
+∥2 ≤ ∥
+F
+◦
+f
+∥2 .
+n H˙s H˙s
+n→∞
+AlongwithweaklowersemicontinuityoftheHs norm,thisconcludestheproof. ■
+We move on to the second lemma of this section, which concerns the composition of Hs
+functions.
+Ω,Ω′
+LemmaA.2 Let be bounded Lipschitz domains (or compact Riemannian manifolds) and
+Ω′ → Ω ∈ , (cid:55)→ ◦
+let F : be a bi-Lipschitz map. Then, for any s (0 1), the map f f F is a
+continuous linear map from Hs( Ω ; Rd) to Hs( Ω′ ; Rd). Moreover, for any constant L > 0, let
+σ Ω′ Ω = { ∈ σ Ω′ Ω }
+H ( ; ) : F H ( ; ) : FisL-bi-Lipschitz . Thentheaction
+L
+Hs( Ω ; Rd) × H σ ( Ω′ ; Ω ) → Hs( Ω′ ; Rd) , (f , F) (cid:55)→ f ◦ F
+L
+∈ , σ ≥
+iscontinuousforanys (0 1)and 1.
+Proof: Changingvariables,
+(cid:34)
+(cid:12) (cid:12)
+∥
+f
+◦
+F
+∥2 = (cid:12)
+(cid:12)f(x)
+−
+f(y)
+(cid:12)
+(cid:12)
+2
+K (x
+,
+y)dxdy
+,
+H˙s F
+Ω×Ω
+38
+
+[PAGE 39]
+where
+(cid:12)
+(cid:12)
+(cid:12)det
+∇
+F(F
+−1(x))
+(cid:12)
+(cid:12)
+(cid:12)
+−1 (cid:12)
+(cid:12)
+(cid:12)det
+∇
+F(F
+−1(y))
+(cid:12)
+(cid:12)
+(cid:12)
+−1
+, = .
+K (x y)
+F | F−1(x) − F−1(y) |d+2s
+ForanL-biLipschitzmap,theseexistsaconstantC(L),suchthat
+C(L)
+, ≤ ,
+K (x y) (A.2)
+F |
+x
+−
+y
+|d+2s
+Thus
+∥
+f
+◦
+F
+∥2 ≤
+C
+∥
+f
+∥2
+and the map f
+(cid:55)→
+f
+◦
+F is well-defined. Furthermore, as in
+H˙s H˙s
+Lemma A.1, it is continuous with respect to weak convergence, noting that weak con-
+vergence F
+→
+F in H
+σ
+(
+Ω′
+;
+Ω
+) implies uniform convergence of F and F
+−1
+by the uniform
+n L n n
+bi-Lipschitzbound.
+Tocompletetheproof,itsu ffi cestoshow,asbefore,thatfor f → f inHs andF → FinH σ
+n n
+∥ ◦ ∥ ≤ ∥ ◦ ∥ → σ σ ≥
+we have that limsup f F f F . Since F F in H and 1, we can assume
+n n H˙s H˙s n
+that
+∇
+F
+→ ∇
+F almost everywhere; since we already know that F
+−1 →
+F
+−1
+uniformly, we
+n n
+→ ∥ ◦ ∥ → ∥ ◦ ∥
+have that K K almost everywhere. Thus we obtain that f F f F by the
+Fn F n H˙s H˙s
+dominatedconvergencetheorem,using(A.2),andthus
+∥ ◦ ∥ ≤ ∥ ◦ ∥ +∥ − ∥ ≤ ∥ ◦ ∥ + ∥ − ∥ → ∥ ◦ ∥ ,
+f F f F (f f)F f F C f f f F
+n n H˙s n H˙s n n H˙s n H˙s n H˙s H˙s
+■
+whichcompletestheproof.
+ThelastlemmainthissectionshowsthatthemultiplicationofHsfunctionsiswell-behaved:
+LemmaA.3 FixB
+>
+0,s
+∈
+(0
+,
+1)and
+Ω ⊂ Rd
+beaboundedLipschitzdomain. Thenthepointwise
+multiplication map (f , f ) (cid:55)→ f f is a continuous map Hs( Ω ) × Hs( Ω ) → Hs( Ω ) with respect to
+1 2 1 2 B B
+theHs topology,whereH
+B
+s( Ω ) = { f ∈ Hs( Ω ) : ∥ f ∥ L∞ ≤ B } .
+Proof: Step1: Uniformboundsandweakconvergence. Itfollowsimmediatelyfromthe
+∥ ∥ ≤ (cid:0)∥ ∥ ∥ ∥ +∥ ∥ ∥ ∥ (cid:1)
+definitionoftheGagliardoseminormthat f 1 f 2 H˙s C f 1 L∞ f 2 H˙s f 2 L∞ f 1 H˙s forsome
+uniformconstantC > 0,andsimilarlyfortheL2 partofthenorm. Thusthemultiplication
+iswell-defined.
+In order to prove continuity, we proceed as in Lemma A.1. Let fn, fn be two sequences in
+1 2
+Hs( Ω ) such that fn → f and fn → f strongly in Hs. Then fnfn is uniformly bounded in
+B 1 1 2 2 1 2
+theHs norm,andbyuniquenessoflimitsconvergesto f f weaklyinHs( Ω ).
+1 2 B
+Step2: Strongconvergence. AsinLemmaA.1,itissu ffi cienttoprovethatlim n→∞ ∥ f
+1
+nf
+2
+n∥ H˙s =
+∥ ∥ {| − | > ε} {| − | < ε}
+f f . Theproofproceedsimilarly,splittingtheintegralinto x y and x y
+1 2 H˙s
+for some ε > 0, where the convergence away from the diagonal follows from the L2 con-
+vergence fnfn → f f , and the integrand close to the boundary is estimated similarly and
+1 2 1 2
+ε → ■
+showntovanishas 0.
+B Elliptic theory
+In this appendix, we present some results regarding the elliptic equation (4.1). We begin
+by proving existence and uniqueness of an optimal test function in the definition of the
+H
+−1
+(
+Ω,g)norm.
+MC
+39
+
+[PAGE 40]
+LemmaB.1 Let
+Ω ⊂ R2
+be a finitely-connected, Lipschitz domain. Denote by
+Γ = ∂
+D and
+0
+Γ = ∂ D, i = 1 ,..., m the outer and inner boundaries. Let g be a bounded Riemannian metric on
+i i
+Ω with bounded inverse. Let K ∈ Lp and K ∈ R for i = 1 ,..., m, not all of them zero. Consider
+i
+thefunctional E : H1 ( Ω,g) → R definedas
+MC
+(cid:90) (cid:88)m
+E = + | .
+(u) : uK dVol
+g
+K
+i
+uΓ
+i
+Ω i=1
+Thenthereexistsauniqueu ∗ ∈ H1 ( Ω,g)suchthat ∥ u ∗∥ = 1and
+MC
+H˙1(Ω,g)
+E ∗ = E .
+(u ) sup (u)
+∥u∥
+H˙1(Ω,g)
+=1
+Proof: Existencefollowsbystandarduseofthedirectmethod,andtheuniquenessfollows
+from the strict convexity of the unit ball in the H1 ( Ω,g) norm. The assumption that not
+MC
+■
+allthecurvaturesarezeroisusedintheuniqueness.
+Remark: For su ffi ciently regular g, the Euler-Lagrange equations of E are given by (4.1),
+∗
+whosesolutionyieldsamultipleofthenorm-1maximizeru satisfying(4.2).
+≲
+Throughout this appendix we denote by inequalities modulo a constant that only de-
+pends on Ω and on the W2,p norms of g and its inverse. Lemma 4.3 requires the following
+estimate: letubeasolutionoftheboundary-valueproblem
+(cid:73)
+∂
+u
+−∆ = | = | = =
+g
+u K uΓ
+0
+0 uΓ
+i
+constant
+∂ν
+dVolι∗g K
+i
+(B.1)
+Γ
+i
+forg ∈ W2,p,p ∈ (1 , 2). Then,
+(cid:88)m
+∥ ∥ ≲ ∥ ∥ + | |.
+u L∞(Ω) K Lp(Ω,g) K i (B.2)
+i=1
+Throughoutthisappendix,wewillusethenotation
+(cid:88)m
+K = ∥ ∥ + | |.
+p : K Lp(Ω,g) K i
+i=1
+The rest of this appendix is dedicated to proving equation (B.2), which is the content of
+PropositionB.8,buildinguponsomepreliminarylemmas. Throughoutbelow,denoteby
+= | = ,...,
+c
+i
+uΓ
+i
+i 1 m
+theconstantvaluesofuontheinnerboundaries.
+∞
+Since the L -norm is oblivious to the Riemannian metric, and since most of the literature
+concerns Euclidean domains, we carry out most of the analysis in a Euclidean setting,
+40
+
+[PAGE 41]
+denoting the Euclidean metric by e. In particular, the Hessian ∇2 denotes the matrix
+of second derivatives with respect to Euclidean coordinates, rather than the covariant
+Hessian
+∇gd.
+The Sobolev spaces with respect to the two metrics are identical and their
+correspondingnormsareequivalent:
+∥·∥ ≲ ∥·∥ ≲ ∥·∥ ,
+Wk,p(Ω,e) Wk,p(Ω,g) Wk,p(Ω,e) (B.3)
+∂Ω
+andsimilarlyfornormson . Weuserepeatedlythefollowinginequalities:
+(a) Poincare´ inequality: forevery φ ∈ H1 ( Ω,g):
+MC
+(B.3) (B.3)
+∥φ∥ ≲ ∥φ∥ ≲ ∥∇φ∥ ≲ ∥∇φ∥ .
+L2(Ω,g) L2(Ω,e) L2(Ω,e) L2(Ω,g) (B.4)
+Inparticular,
+∥φ∥ ≲ ∥φ∥ .
+H1(Ω,g) H˙1(Ω,g) (B.5)
+(b) Sobolevembeddingtheorem: foreveryq > 1,andforevery φ ∈ H1 ( Ω,g):
+MC
+(B.3) (B.3) (B.5)
+∥φ∥ ≲ ∥φ∥ ≲ ∥φ∥ ≲ ∥φ∥ ≲ ∥φ∥ .
+Lq(Ω,g) Lq(Ω,e) H1(Ω,e) H1(Ω,g) H˙1(Ω,g) (B.6)
+(c) Traceinequality: foreveryfunction φ ∈ H1 ( Ω,g):
+MC
+(B.3) (B.6)
+∥φ| ∥ ≲ ∥φ| ∥ ≲ ∥φ∥ ≲ ∥φ∥ .
+∂Ω L2(∂Ω,g) ∂Ω L2(∂Ω,e) H1(Ω,e) H˙1(Ω,g) (B.7)
+In the following (with the exception of Lemma B.4), we consider the following setting:
+Ω ⊂ R2
+is a finitely-connected, Lipschitz domain, whose outer and inner boundaries are
+denoted by Γ = ∂ D and Γ = ∂ D, i = 1 ,..., m, respectively. g is a Riemannian metric
+0 i i
+on Ω such that g ∈ W2,p( Ω,g) for some p > 1. Furthermore we fix K ∈ Lp and K ∈ R for
+i
+= ,...,
+i 1 m.
+LemmaB.2
+∥ ∥ ≲ K .
+K H−1(Ω,g) p (B.8)
+MC
+Proof: Bydefinition(1.10),
+∥ K ∥ H−1 (Ω,g) = sup (cid:82) Ω K φ d ∥ V φ o ∥ l g + (cid:80) m i=1 K i φ| Γ i ≤ sup (cid:82) Ω ∥φ K ∥ φ dVol g + sup (cid:80) ∥φ m i= ∥ 1 K i φ| Γ i.
+MC φ∈H1 (Ω,g) H˙1(Ω,g) φ∈H1 (Ω,g) H˙1(Ω,g) φ∈H1 (Ω,g) H˙1(Ω,g)
+MC MC MC
+∥ ∥
+The first addend is bounded by K Lp(Ω,g) using Ho¨lder inequality and (B.6), whereas the
+(cid:80)
+secondaddendisboundedby m | K | usingCauchy–Schwarzinequalityand(B.7). ■
+i=1 i
+LemmaB.3
+(cid:88)m
+(B.8)
+| | ≲ ∥ ∥ ≲ K .
+c i K H−1(Ω,g) p (B.9)
+MC
+i=1
+41
+
+[PAGE 42]
+Proof: Wehave
+(cid:88)m
+(B.7)
+| | ≲ ∥ | ∥ ≲ ∥ ∥ = ∥ ∥ ,
+c i u∂Ω L2(Ω,g) u H˙1(Ω,g) K H−1 (Ω,g)
+MC
+i=1
+■
+wherethefinalequalityisthedualnormrelation(4.2).
+Inthefollowing,wewillneedthefollowingclassicalellipticregularityresult:
+LemmaB.4 Let Ω ⊂ R2 beaboundedLipschitzdomain,andletusolvethesystem
+
+(cid:80) (cid:80)
+   − i,j aij∂ ij u + i bi∂ i u + cu = f in Ω,
+  u = 0 in ∂Ω.
+∈ , ffi
+Letp (1 2)andassumethatthecoe cientssatisfy:
+(a) aij isuniformlycontinuous,symmetricanduniformlyelliptic,withellipticityconstant Λ .
+(b) b ∈ Lq( Ω,e)forq = 2p / (2 − p).
+i
+∈ ∞ Ω
+(c) c L ( ).
+Then.
+(cid:16) (cid:17)
+∥∇2u ∥
+Lp(Ω,e)
+≲
+C
+∥
+u
+∥
+Lp(Ω,e)
++∥
+f
+∥
+Lp(Ω,e)
+.
+(B.10)
+Ω Λ, ∥ ∥ ,∥ ∥
+where C depends on , max i b i Lq(Ω,e) c L∞(Ω) , and the maximum of the moduli of continuity
+ofaij.
+Proof: If the coe ffi cients bi in Lemma B.4 were assumed to be bounded, then this result is
+classical and can be found, e.g., in [CW98]. The proof in our setting requires only minor
+modificationsoftheproofin[CW98,Chapters3.4–3.5]: inplaceswhereHo¨lder’sinequality
+∥ ∥ ≤ ∥ ∥ ∥ ∥ ∥ ∥ ≤ ∥ ∥ ∥ ∥
+fg Lp C f Lp g L∞ is used, we need to use fg Lp C f L2 g Lq , and subsequently use
+Gagliardo-Nirenberg interpolation to control the L2 term of the function with Lp norm of
+■
+itsderivative.
+Henceforth,wedenotebyuc thesolutiontotheDirichletboundaryvalueproblem
+K
+−∆ g uc K = K uc K | Γ 0 = 0 uc K | Γ i = c i ,
+thatis,u = uc isthesolutionto(B.1). Denotebyvc thesolutiontotheauxiliarysystem
+K 0
+−∆ e vc 0 = 0 vc 0 | Γ 0 = 0 vc 0 | Γ i = c i ,
+with the Laplace-Beltrami operator replaced with the Euclidean laplacian. By standard
+ellipticestimatesforharmonicfunctions,
+(cid:88)m
+∥ vc 0 ∥ Wk,p(Ω,g) ≃ ∥ vc 0 ∥ Wk,p(Ω,e) ≤ | c i | (B.11)
+i=1
+for every integer k and p > 1. Noting that uc = uc + u0, we start by estimating the first
+K 0 K
+term.
+42
+
+[PAGE 43]
+LemmaB.5
+(cid:88)m
+(B.9)
+∥∇ uc 0 ∥ L2(Ω,e) +∥∇2uc 0 ∥ Lp(Ω,e) ≲ | c i | ≲ K p . (B.12)
+i=1
+Proof: WestartwiththefollowingsequenceofL2-inequalitiesandprovetheinequalityfor
+thefirstaddend.
+(cid:88)m
+(B.3) (B.3) (B.11)
+∥∇ uc 0 ∥ L2(Ω,e) ≲ ∥∇ uc 0 ∥ L2(Ω,g) ≤ ∥∇ vc 0 ∥ L2(Ω,g) ≲ ∥∇ vc 0 ∥ L2(Ω,e) ≲ | c i |, (B.13)
+i=1
+where the second inequality (no constant involved) follows from uc being the minimizer
+0
+oftheDirichletfunctionalamongallfunctionssatisfyingthesameboundaryconditions.
+Bythedefinitionofuc andvc,
+0 0
+∆ g (uc 0 − vc 0 ) = −∆ g vc 0 (uc 0 − vc 0 ) | ∂Ω = 0 .
+ApplyingLemmaB.4:
+∥∇2(uc 0 − vc 0 ) ∥ Lp(Ω,e) ≲ ∥ uc 0 − vc 0 ∥ Lp(Ω,e) +∥∆ g vc 0 ∥ Lp(Ω,e)
+(cid:88)m
+(B.11)
+≲ ∥ uc 0 − vc 0 ∥ Lp(Ω,e) + | c i |.
+i=1
+BythePoincare´ inequalityandthetriangleinequality:
+∥ uc
+0
+− vc
+0
+∥ Lp(Ω,e) ≲ ∥∇ (uc
+0
+− vc
+0
+) ∥ Lp(Ω,e) ≤ ∥∇ uc
+0
+∥ Lp(Ω,e) +∥∇ vc
+0
+∥ Lp(Ω,e)
+(cid:88)m
+(B.11)
+≲ ∥∇ uc∥ + |
+c
+|.
+0 L2(Ω,e) i
+i=1
+Combiningwith(B.13),
+(cid:88)m
+∥∇2(uc 0 − vc 0 ) ∥ Lp(Ω,e) ≲ | c i |.
+i=1
+One last application of the triangle inequality, using (B.11) once again gives the desired
+■
+result.
+Weproceedtoestimateu0:
+K
+LemmaB.6
+(cid:88)m
+(B.9),(B.8)
+∥ u0 K ∥ Lp(Ω,g) ≲ ∥ K ∥ H−1(Ω,g) + | c i | ≲ K p . (B.14)
+MC
+i=1
+Proof: Wehave
+(B.3) (B.4)
+∥ u0
+K
+∥ Lp(Ω,g) ≲ ∥ u0
+K
+∥ L2(Ω,g) ≲ ∥ u0
+K
+∥ L2(Ω,e) ≲ ∥∇ u0
+K
+∥ L2(Ω,e) = ∥∇ (uc
+K
+− uc
+0
+) ∥ L2(Ω,e)
+(B.3)
+≲ ∥∇ uc∥ +∥∇ uc∥ ≲ ∥∇ uc∥ +∥∇ uc∥
+K
+L2(Ω,e)
+0
+L2(Ω,e)
+K
+L2(Ω,g)
+0
+L2(Ω,e)
+(cid:88)m
+(B.12)
+≲ ∥ ∥ + | |,
+K H−1 (Ω,g) c i
+MC
+i=1
+■
+wherethelastinequalityhingesalsoonthedualnormrelation(4.2).
+43
+
+[PAGE 44]
+LemmaB.7
+(B.14)
+∥∇2u0 K ∥ Lp(Ω,e) ≲ ∥ u0 K ∥ Lp(Ω,g) +∥ K ∥ Lp(Ω,g) ≲ K p . (B.15)
+Proof: Writingtheinteriorequationforu0 incoordinates:
+K
+gij∂ u0 −gijΓk∂ u0 = K ,
+ij K ij k K
+we apply Lemma B.4 noting that the matrix gij is symmetric, uniformly continuous and
+uniformlyelliptic,whereas
+∥gijΓk∥ ≲ ∥g−1∥ ∥∇g∥
+ij
+Lq(Ω,e) L∞(Ω) Lq(Ω,e)
+iscontrolledbytheW2,p normsofganditsinverse. ■
+Wefinallyprovethemainresultofthisappendix.
+PropositionB.8 Letu = uc bethesolutionto(B.1),then
+K
+∥ ∥ ≲ K .
+u L∞(Ω) p
+Γ
+Proof: Sinceuvanisheson ,itfollowsfromSobolevembeddingtheoremthat
+0
+(B.12),(B.15)
+∥
+u
+∥
+L∞(Ω)
+≲ ∥∇2u ∥
+Lp(Ω,e)
+≤ ∥∇2u0
+K
+∥
+Lp(Ω,e)
++∥∇2uc
+0
+∥
+Lp(Ω,e)
+≲ K
+p
+.
+■
+References
+[Bis07] C.J.Bishop,ConformalweldingandKoebe’stheorem,AnnalsMath.166(2007),613–656. 25
+[BP71] T.F.BanchoffandW.F.Pohl,Ageneralizationoftheisoperimetricinequality,J.Diff.Geom.6(1971),
+175–192. 22
+[Car76] M.P.DoCarmo,Differentialgeometryofcurvesandsurfaces,PrenticeHall,1976. 8
+[CLMS93] R.Coifman, P.L.Lions, Y.Meyer, andS.Semmes, CompensatedcompactnessandHardyspaces, J.
+Math.PuresAppl.72(1993),247–286. 15
+[CW98] Y.-Z.ChenandL.-C.Wu,Secondorderellipticequationsandellipticsystems,TranslationsofMath-
+ematicalMonographs,vol.174,Amer.Math.Soc.,1998. 42
+[EG15] L.C. Evans and R.F. Gariepy, Measure theory and fine properties of functions, revised edition ed.,
+CRCPress,2015. 27
+[EKM20] M.Epstein,R.Kupferman,andC.Maor,Limitofdistributeddislocationsingeometricandconstitutive
+paradigms,GeometricContinuumMechanics(R.SegevandM.Epstein(eds),eds.),Advancesin
+MechanicsandMathematics,vol.42,Birkhauser,2020,arXiv:1902.02410. 9
+[GHKM13] J. Guven, J.A. Hanna, O. Kahraman, and M.M.Mu¨ller, Dipoles inthin sheets, Eur. Phys.J. E36
+(2013),106. 13
+[GP74] V.GuilleminandA.Pollack,Differentialtopology,PrenticeHall,1974. 26
+44
+
+[PAGE 45]
+[Gri85] P. Grisvard, Elliptic problems in nonsmooth domains, Monographs and Studies in Mathematics,
+vol.24,Pitman,1985. 6,21
+[Hir59] M.W.Hirsch,Immersionsofmanifolds,Trans.Amer.Math.Soc.93(1959),242–276. 16
+[Hir76] ,Differentialtopology,Springer,1976. 23
+[Hor11]
+P.Hornung,Approximationofflatw2,2
+isometricimmersionsbysmoothone,Arch.Rat.Mech.Anal.
+199(2011),015—1067. 35
+[HV18] P. Hornung and I. Velcic´, Regularity of intrinsically convex
+W2,2
+surfaces and a derivation of a
+homogenizedbendingtheoryofconvexshells,J.Math.PuresAppl.115(2018),1–23. 7
+[KM15] R.KupfermanandC.Maor,Theemergenceoftorsioninthecontinuumlimitofdistributeddislocations,
+J.Geom.Mech.7(2015),361–387. 9,12
+[KM16] ,Riemanniansurfaceswithtorsionashomogenizationlimitsoflocally-Euclideansurfaceswith
+dislocation-typesingularities,Proc.Roy.Soc.Edinburgh146A(2016),741–768. 9
+[KM25a] ,Elasticitybetweenmanifolds: theweakly-incompatiblelimit,SIAMJ.Math.Anal.(2025),in
+press. 15
+[KM25b] ,FromVolterradislocationstostrain-gradientplasticity,Calc.Var.PDEs(2025),inpress. 12,
+13,15,34
+[KMS15] R. Kupferman, M.Moshe, andJ.P. Solomon, Metricdescription of defects in amorphousmaterials,
+Arch.Rat.Mech.Anal216(2015),1009–1047. 12
+[KO20] R.KupfermanandE.Olami,Homogenizationofedge-dislocationsasaweaklimitofde-rhamcurrents,,
+GeometricContinuumMechanics(R.SegevandM.Epstein,eds.),AdvancesinMechanicsand
+Mathematics,vol.42,Birkhauser,2020. 9
+[KS02] E. Kuwert and R. Scha¨ztle, Gradient flow for the Willmore functional, Comm. Anal. Geom. 10
+(2002),307–339. 2
+[KS12] R. Kupferman and Y. Shamai, Incompatible elasticity and the immersion of non-flat Riemannian
+manifoldsinEuclideanspace,IsraelJ.Math.190(2012),135–156. 15
+[KS14] R.KupfermanandJ.P.Solomon,ARiemannianapproachtoreducedplate,shell,androdtheories,J.
+Func.Anal.266(2014),2989–3039. 15
+[Kup17] R.Kupferman,Onthebendingenergyofbucklededge-dislocations,Phys.Rev.E96(2017),063002.
+3,12,13,35
+[Lee12] J.M.Lee,Introductiontosmoothmanifolds,secondeditioned.,Springer,2012. 23
+[Lee18] ,IntroductiontoRiemannianmanifolds,secondeditioned.,GraduateTextsinMathematics,
+Springer,2018. 36
+[LM22] M.LewickaandL.Mahadevan,Geometry,analysisandmorphogenesis: Problemsandprospect,Bull.
+Amer.Math.Soc.59(2022),331–369. 15
+[LP11]
+M.LewickaandM.R.Pakzad,Scalinglawsfornon-EuclideanplatesandtheW2,2isometricimmersions
+ofRiemannianmetrics,ESAIM:Control,OptimisationandCalculusofVariations17(2011),1158–
+1173. 15
+[MAG08] M.M Mu¨ller, M.Ben Amar, and J.Guven, Conical defects ingrowing sheets, Phys. Rev.Lett. 101
+(2008),156104. 32
+[Mas62] W.S. Massey, Surfaces of Gaussian curvature zero in Euclidean space, Tohoku Math. J. 14 (1962),
+73–79. 35
+[MM] C.MaorandM.G.Mora,Rigorousanalysisofshapetransitionsinfrustratedelasticribbons,Preprint.
+https://arxiv.org/abs/2503.11779 28
+45
+
+[PAGE 46]
+[MN14] F.C.MarquezandA.Neves,Min-maxtheoryandtheWillmoreconjecture,Ann.Math.179(2014),
+683–782. 2
+[Mu¨l90] Mu¨ller,S.,HigherintegrabilityofdeterminantsandweakconvergenceinL1,J.ReineAngew.Math.
+412(1990),20–34. 16
+[MP05] Mu¨ller, S. and M.R. Pakzad, Regularity properties of isometric immersions, Math. Z. 251 (2005),
+313–331. 7
+[MS95] S.Mu¨llerandV.Sverak,Onsurfacesoffinitetotalcurvature,J.Diff.Geom.42(1995),229–258. 16
+[MS19] C.MaorandA.Shachar,Ontheroleofcurvatureintheelasticenergyofnon-Euclideanthinbodies,J.
+Elasticity134(2019),149–173. 15
+[Nee16] T.R.Needham,Grassmanniangeometryofframedcurvespaces,Ph.D.thesis,U.Georgia,2016. 5,
+18
+[NP87] D.R.NelsonandL.Peliti,Fluctuationsinmembraneswithcrystallineandhexaticorder,J.dePhysique
+48(1987),1085–1092. 12
+[Olb17] H.Olbermann, Energyscalinglawforasingledisclinationinathinelasticsheet, Arch.Rat.Mech.
+Anal.224(2017),985–1019. 3,13,14
+[Olb18] ,Theshapeoflowenergyconfigurationsofathinelasticsheetwithasingledisclination,Anal.
+PDE11(2018),1285–1302. 3,14
+[Riv08] T.Rivie`re,AnalysisaspectsofWillmoresurfaces,Invent.Math.174(2008),1–45. 2
+[Sch19] J.VanSchaftingen,Sobolevmappingsintomanifolds: nonlinearmethodsforapproximation,extension
+andliftingproblems,Lecturenotes,2019. 18,19
+[SN88] H.S.SeungandD.R.Nelson,Defectsinflexiblemembraneswithcrystallineorder,Phys.Rev.A38
+(1988),1005–1018. 12
+[Wei74] J.L.Weiner,Ageneralizationoftheisoperimetricinequalityonthe2-sphere,IndianaUniv.Math.J.24
+(1974),243–248. 8,14,22
+46

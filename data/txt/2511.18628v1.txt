@@ -1,0 +1,2372 @@
+[PAGE 1]
+A DIRECT APPROACH TO SOFT AND HARD EDGE
+UNIVERSALITY FOR RANDOM NORMAL MATRICES
+JOAKIM CRONVALL AND ARON WENNMAN
+Abstract. We develop a unified approach to universality of local scaling limits for
+eigenvalues of random normal matrices, or equivalently for planar Coulomb gases at
+inverse temperature β =2. The approach is direct in that it does not rely on expressing
+thekernelsintermsoforthogonalpolynomials. Therearethreemainresults. Thefirstisa
+proofofuniversalityathardedgeswithnosymmetryassumptionsoneitherthepotential
+or the hard edge. We also prove local universality at regular soft edges for droplets with
+severalcomponents,andlastlyforsoft/hardedgeswhereahardedgeperfectlyalignswith
+the droplet boundary. The main ingredients are Paley-Wiener type spectral embeddings
+for the Hilbert space associated with a limiting kernel, and the construction of weighted
+polynomials peaking near a given boundary point.
+1. Introduction
+A central theme in random matrix theory, going back to the work of Wigner [53],
+is the universality of local eigenvalue statistics. For unitary Hermitian ensembles this
+phenomenon is well understood: local scaling limits in the bulk, at soft edges and at hard
+edges are governed respectively by the sine, Airy and Bessel kernels, see [18,20,51,52].
+This holds independently of the choice of potential, provided that some mild regularity
+and non-criticality assumptions are met. The sine and Airy kernels appear also for
+Hermitian Wigner matrices with i.i.d. entries, see e.g. [25,26,46,47]. We refer to the
+surveys [19,24,36] for additional background and perspectives.
+This paper concerns the universality of local eigenvalue statistics for a class of
+non-Hermitian random matrices, specifically for the normal matrix ensembles. These
+ensembles are natural non-Hermitian analogues of the classical unitary matrix ensembles,
+and just like in the Hermitian case the eigenvalues form Coulomb gases of charged
+particles. Universality of local scaling limits has been established in the bulk [5,13]
+and at regular soft edges [33]. The roles of the sine and Airy kernels are played by the
+Ginibre kernel
+(1.1) G(ζ,η) =
+eζη¯−1
+2
+(|ζ|2+|η|2)
+and the Faddeeva kernel, defined in terms of the complementary error function erfc(z) by
+1 (cid:16)ζ +η¯(cid:17)
+(1.2) H(ζ,η) = erfc √ eζη¯− 2 1(|ζ|2+|η|2).
+2 2
+To the best of our knowledge, these kernels first appeared as random matrix scaling
+limits in [29] and [27], respectively. We note in passing that the very same kernels (1.1)
+and (1.2) govern the local eigenvalue statistics of non-Hermitian Wigner-type random
+matrices as well [15,17,48].
+2020 Mathematics Subject Classification. 60B20, 30E15, 41A10, 47B32.
+Key words and phrases. Edge universality, random normal matrices, planar Coulomb gases.
+5202
+voN
+32
+]RP.htam[
+1v82681.1152:viXra
+
+[PAGE 2]
+2 JOAKIMCRONVALLANDARONWENNMAN
+The geometry of the support of the associated equilibrium measure (the “droplet”)
+is richer in two dimensions than in one, making the edge behavior rather more involved.
+Apartfromafewcasestudies, thegeneraltheoryissofarlimitedtoconnecteddropletswith
+analytic boundary, and only soft edges have been explored in generality. Edge universality
+has therefore remained open at hard edges, and also at soft edges for disconnected (“multi-
+cut”) droplets. The goal of this paper is to develop a unified approach that resolves these
+problems. A key feature of our approach is that it is direct: it altogether avoids orthogonal
+polynomials, which have proven difficult to analyze in these regimes. In the case of the
+real line, several powerful direct approaches have appeared, see, e.g., [9,22,23,39,41] and
+the references therein. However, these rely essentially on the self-adjoint nature of the
+problem or apply only to fixed measures. In particular, the limiting kernels that arise in
+these settings are reproducing kernels for de Branges spaces, see e.g. [40].
+Our main results (Theorems A, B and C below) settle the question of universality
+of local eigenvalue statistics at regular interfaces in the random normal matrix model,
+including the previously inaccessible hard edges. The proofs moreover give a conceptual
+description of the limiting kernels in terms of Hilbert spaces of entire functions. We assume
+throughout that the weights and the interfaces are real-analytic, but impose no symmetry
+conditions on either the potential or the interface.
+1.1. Interface transitions in the random normal matrix model. We proceed to
+introduce the normal matrix model and explain how the various edge regimes arise. Fix a
+real-analytic function Q : C → R (the “potential”) subject to the growth bound
+Q(z)
+(1.3) liminf > 1,
+|z|→+∞
+log|z|2
+and consider the random n×n-matrix M picked from the probability measure
+1
+e−nTr(Q(M))dM,
+Z
+n
+where dM is the Riemannian volume form on the (non-singular part of the) manifold of
+normal n×n-matrices and Z is a normalizing constant. A remarkable but well-known
+n
+fact is that the eigenvalues of M follow a Coulomb gas law on the complex plane with
+external field Q(z) and inverse temperature β = 2. That is, the joint eigenvalue density
+with respect to Lebesgue measure on Cn is given by
+n
+1 (cid:89) (cid:89)
+(1.4) |z −z |2 e−nQ(zj)
+j k
+Z
+n
+1≤j<k≤n j=1
+where Z is a (different) normalizing constant. As n tends to infinity, the internal
+n
+repulsiveforcesbetweentheeigenvalues(or“particles”)arecounterbalancedbytheexternal
+confinement and as a result the gas condensates to a compact set called the droplet. To see
+what this set is, consider the weighted logarithmic energy functional
+(cid:90) (cid:90)
+1
+(1.5) I (µ) = log dµ(z)dµ(w)+ Q(z)dµ(z).
+Q
+|z−w|
+C2 C
+
+[PAGE 3]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 3
+The functional I (µ) admits a unique minimizer σ = σ among all probability measures on
+Q Q
+C, which we refer to as the (weighted) equilibrium measure. By classical potential theory,
+the equilibrium measure is absolutely continuous with respect to normalized area measure
+dA(z) = 1dxdy and its density is given by ∆Q(z)1 for some compact set S, see [31,43]
+π S
+(our Laplacian ∆ = ∂∂¯ is a quarter of the usual one). We then have that
+n (cid:90)
+1 (cid:88)
+lim f(z ) = f(z)∆Q(z)dA(z)
+j
+n→∞ n
+S
+j=1
+in probability for any bounded continuous function f. In fact, much stronger estimates of
+large deviation type are known, see e.g. [11,28,31,37].
+A key feature of the eigenvalue process (1.4) is that it forms a determinantal point
+process. Its correlation kernel, denoted K (z,w), is the reproducing kernel for the space of
+n
+weighted polynomials
+(cid:110) (cid:111)
+W = p(z)e−nQ(z)/2 : p ∈ C[z], degp ≤ n−1
+n
+endowed with the Hilbert space structure of L2(C,dA). Denoting by P ,P ,...,P
+0,n 1,n n−1,n
+the first n normalized orthogonal polynomials in L2(C,e−nQdA) the kernel is given by
+n−1
+K n (z,w) = (cid:88) P j,n (z)P j,n (w)e−n 2 (Q(z)+Q(w)).
+j=0
+The condensation of the eigenvalues to the droplet is reflected by the weak convergence of
+the one-point function
+1
+K (z,z)dA → dσ.
+n
+n
+The interface ∂S is not prescribed, but emerges naturally as a free boundary in the
+associated weighted potential theory problem. When Q is strictly subharmonic near the
+droplet boundary, there is a sharp density transition across the interface ∂S which is
+smooth if we blow up at scale n−1/2. Such interfaces are referred to as soft edges. By
+now it is well understood that this soft-edge transition is governed by a universal scaling
+limit involving the complementary Gaussian error function. More precisely, if z ∈ ∂S is a
+0
+regular boundary point with outward unit normal eiθ, then for some cocycles c it should
+n
+hold that
+(cid:32) (cid:33)
+1 eiθζ eiθη
+K z + ,z + c (ζ,η) → H(ζ,η),
+n 0 (cid:112) 0 (cid:112) n
+n∆Q(z 0 ) n∆Q(z 0 ) n∆Q(z 0 )
+where H is the kernel in (1.2). This was initially observed for the Ginibre ensemble [27],
+then for other special potentials for which the orthogonal polynomials can be analyzed
+using e.g. Riemann-Hilbert methods [10,38] and under an priori translation-invariance
+assumption on the limiting kernel [6]. A first general universality result for soft edges was
+obtained in [33] assuming that ∂S is a single, regular Jordan curve. This made use of a
+detailed asymptotic expansion of the associated orthogonal polynomials obtained in the
+same paper.
+
+[PAGE 4]
+4 JOAKIMCRONVALLANDARONWENNMAN
+Figure 1. Illustration of the Ginibre ensemble (n = 2000) with a hard
+edge along an interior “hole” Ω. The outer edge is a regular soft edge.
+Hard edges are interfaces that arise when the eigenvalues are forbidden from occupying
+a given region Ω, see Figure 1 for an illustration. The hard-edge constraint corresponds
+to orthogonal polynomials and reproducing kernels with respect to the truncated area
+measure 1 e−nQdA. This type of interface transition is less understood, and approaching
+C\Ω
+it via orthogonal polynomials seems considerably more difficult than in the soft-edge case.
+Indeed, the localhard-edge scaling limits are known onlyunderradialsymmetryconstraints
+[3,44,45,54] or for Coulomb gases associated with classical Bergman spaces with fixed
+weights[42,50]. Thereasonforthedifficultiesappearstobethattheorthogonalpolynomials
+can have a very complicated behavior in the presence of hard edges. In particular this is so
+for varying exponential weights and degrees k = τn such that ∂Ω intersects the boundary
+of the associated τ-droplet S (cf. [33, p. 316]). Contrary to the bulk and soft-edge cases
+τ
+the natural scaling near a hard edge is n−1. The kernel appearing in [42] is
+(cid:90) 1
+(1.6) B(ζ,η) = te−t(ζ+η¯)dt,
+0
+and this should be a natural candidate for a universal hard-edge kernel.
+1.2. Main results. We make the following standing assumptions. Let Q be a real-analytic
+potential subject to the logarithmic growth bound (1.3) and denote by S = suppσ the
+Q
+associateddroplet. WeassumethroughoutthatQisstrictlysubharmonicinaneighborhood
+of S, and that S consists of a finite number of finitely connected domains with analytic
+boundaries. Standard potential theoretic considerations imply that there exists a constant
+F for which we have Q+2Uσ ≥ F with equality on S = supp(σ). We assume that strict
+σ σ
+inequality holds away from the droplet.
+
+[PAGE 5]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 5
+Denote byΩ a Jordan domain withreal-analytic boundary, andcondition the Coulomb
+gas of eigenvalues (1.4) on the event that no particle lies in Ω. In this way, we obtain a new
+determinantal point process whose correlation kernel KΩ(z,w) is the reproducing kernel
+n
+for the space W of weighted polynomials with the inner product of L2(C\Ω,dA). See
+n
+Figure 1 for an illustration.
+Macroscopically, the gas is governed by a constrained equilibrium measure which
+minimizes the weighted logarithmic energy I (µ) from (1.5) over all probability measures
+Q
+with µ(Ω) = 0. The constrained equilibrium measure is known to take the form
+σ = σ| +Bal(σ| ,∂Ω)
+Ω S\Ω Ω
+whereσ = σ istheunconstrainedequilibriummeasureandBal(ν,∂Ω)denotesthebalayage
+Q
+of a measure ν on Ω to ∂Ω, see Section 2 below and [1,8,16] for details. The balayage
+measure is absolutely continuous with respect to arc-length on ∂Ω, and we denote its
+density by ρ = ρ . For a point z ∈ ∂Ω, we denote by eiθ the outer unit normal to ∂Ω at
+Ω 0
+z , pointing into S.
+0
+Theorem A (Hard edges). Assume that ∂Ω is a real-analytic Jordan curve, compactly
+contained in Int(S) and let z ∈ ∂Ω. Then there exists a cocycle c(ζ,η) such that, locally
+0
+uniformly for ζ,η ∈ C,
+1 (cid:18) eiθζ eiθη (cid:19)
+lim KΩ z + ,z + c(ζ,η) = B(ζ,η),
+n→∞ ρ(z 0 )2n2 n 0 ρ(z 0 )n 0 ρ(z 0 )n
+where B is the Hermitian-entire kernel
+(cid:90) 1
+B(ζ,η) = te−t(ζ+η¯)dt.
+0
+In other words, the hard-edge kernels that appeared in [42] for classical Bergman
+spaces are universal also for hard-edge scaling limits in the normal matrix model, i.e., for
+varying exponential weights. The locally uniform convergence of the rescaled kernels shows
+that the corresponding rescaled determinantal point processes converge in law to the unique
+determinantal point field governed by the kernel B(ζ,η). The fact that the kernel depends
+only on ζ +η¯ shows that the limiting point process at the edge is translation-invariant in
+the vertical (tangential) direction.
+The kernel B is the reproducing kernel for a rather curious space A of entire functions.
+It is the closed subspace of the Bergman space on the right half-plane consisting of entire
+functions subject to the growth constraint
+|f(ζ)| ≤ Ce|Reζ|, Re(ζ) ≤ 0.
+The Bergman space on the right half-plane coincides with the image of L2(R , dt) under
++ t
+the Laplace transform L. In fact, L is an isometric isomorphism between the two spaces.
+The subspace A instead consists of all functions L[F] with F ∈ L2([0,1], dt).
+t
+The direct framework allows us to analyze a wide range of boundary confinements in
+a unified way. We also prove the following strengthening of the universality result in [33]
+which allows for droplets with several components.
+
+[PAGE 6]
+6 JOAKIMCRONVALLANDARONWENNMAN
+Theorem B (Soft edges). Assume that ∂S consists of finitely many real-analytic Jordan
+curves, and let z ∈ ∂S with outer unit normal eiθ. Then there exist cocycles c (ζ,η) such
+0 n
+that, locally uniformly for ζ,η ∈ C, we have
+(cid:32) (cid:33)
+1 eiθζ eiθη
+lim K z + ,z + c (ζ,η) = H(ζ,η)
+n 0 (cid:112) 0 (cid:112) n
+n→∞ n∆Q(z 0 ) n∆Q(z 0 ) n∆Q(z 0 )
+where H is the Faddeeva kernel Φ(ζ +η¯)G(ζ,η), where
+1 (cid:16) z (cid:17) 1 (cid:90) ∞
+(1.7) Φ(z) = erfc √ = √
+e−t2/2dt.
+2 2 2π
+z
+The holomorphic Faddeeva kernel H(ζ,η) = Φ(ζ +η¯)eζη¯ is the reproducing kernel for
+a subspace H = HC of the Fock space consisting of functions f(ζ) subject to the growth
+bound
+|f(ζ)eζ2/2|
+≤ C, Re(ζ) ≥ 0,
+see [6,30]. The Fock space is the isometric image of L2(R) under the Bargmann transform
+B and, in analogy with the hard-edge space, the subspace H consists of functions with
+restricted Fourier support. More precisely we have that H = B(L2(R ,dt)).
+−
+We return to the Coulomb gas conditioned on the event that no particle lies in Ω.
+The case when Ω is precisely aligned with the droplet, i.e., Ω = Sc, is a critical case which
+sits between the soft and the hard-edge cases. We refer to this regime as the soft/hard
+edge regime. This appears to have been introduced by Jancovici [35], and several results on
+this model have appeared recently, see [2,3,7,44]. However, all results to date have either
+relied on radial symmetry or an a priori assumption of tangential translation-invariance of
+the limiting kernel.
+Theorem C (Soft/hard edges). Assume that ∂S consists of finitely many real-analytic
+Jordan curves, let Ω = Sc, and fix z ∈ ∂S. Then there exist cocycles c (ζ,η) such that,
+0 n
+locally uniformly for ζ,η ∈ C, we have
+(cid:32) (cid:33)
+1 eiθζ eiθη
+n
+l
+→
+im
+∞ n∆Q(z 0 )
+K
+n
+Ω z
+0
++
+(cid:112) n∆Q(z 0 )
+,z
+0
++
+(cid:112) n∆Q(z 0 )
+c
+n
+(ζ,η) = HL(ζ,η),
+where HL is the kernel Ψ(ζ +η¯)G(ζ,η), where
+1 (cid:90) 0 e−(t−z)2/2
+(1.8) Ψ(z) = √ dt,
+2π Φ(t)
+−∞
+and Φ(t) is the free boundary function (1.7).
+The limiting kernel is reproducing for a Hilbert space HL of entire functions, which
+coincides with the Faddeeva kernel space H ⊂ F2(C) as sets but with the norm restricted
+to the left half-plane L.
+
+[PAGE 7]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 7
+1.3. Outline of the main idea. We illustrate the main new ideas in the soft-edge case.
+The overall approach remains the same in the three cases, but the exact arguments differ
+between them. Fix a point z ∈ ∂S and denote by eiθ the outward unit normal to S. Put
+0
+(cid:32) (cid:33)
+1 eiθζ eiθη
+k (ζ,η) = K z + ,z + .
+n n 0 (cid:112) 0 (cid:112)
+n∆Q(z 0 ) n∆Q(z 0 ) n∆Q(z 0 )
+It was shown in [6] that there exist cocycles {c (ζ,η)} such that {c ·k } is a normal
+n n n n n
+family. Any (subsequential) limit point has the structure
+K(ζ,η)e−1
+2
+(|ζ|2+|η|2)
+where K(ζ,η) is a Hermitian-entire kernel function belonging to the Fock space F2(C) of
+square-integrable entire functions with respect to the standard Gaussian measure on C.
+What remains is to establish that K is the Faddeeva kernel
+H(ζ,η) = Φ(ζ +η¯)eζη¯.
+Since Hermitian-entire kernels are determined by their diagonal restriction by polariza-
+tion, it is enough to verify that K(ζ,ζ) = H(ζ,ζ), which will be done by verifying the
+complementary inequalities K(ζ,ζ) ≥ H(ζ,ζ) and K(ζ,ζ) ≤ H(ζ,ζ).
+Step 1. (Spectral embedding) A version of the Bernstein-Walsh inequality asserts that
+K (z,z) ≤
+Cne−n(Q−Qˇ)(z),
+n
+where Qˇ(z) = −2Uσ(z)+F for some constant F , chosen such that Qˇ = Q on the droplet
+σ σ
+S. ThisshowsinparticularthatK (z,z)decaysrapidlyoutsidethedroplet. Byconsidering
+n
+the local behavior of Q−Qˇ near the boundary of S, one gathers that
+(1.9)
+|K(ζ,η)eζ2/2|
+≤ C, Re(ζ) ≥ 0.
+The key observation here is that (1.9) together with the Paley-Wiener-Schwartz theorem
+(Theorem2.6)impliesthattheentirefunctionK(ζ,η)eζ2/2 istheFourier-Laplacetransform
+of a distribution supported on the negative half-line.
+The Fock space is known to be the isometric image of L2(R,dt) under the Bargmann
+transform, defined by
+(cid:90)
+1
+B[F](ζ) =
+eζte−ζ2/2e−t2/4F(t)dt.
+(2π)1/4
+R
+Moreover, the Faddeeva kernel H(ζ,η) is the reproducing kernel for the subspace
+H = B(L2(R ,dt))
+−
+of F2(C), see [30, Proposition 5.4]. An inspection reveals that the Bargmann transform
+is a Fourier-Laplace transform followed by multiplication by e−ζ2/2. We thus have two
+representations of K(ζ,η)eζ2/2 as Fourier transforms, and by Fourier inversion they have
+to agree. We may thus conclude that F is in fact supported on the negative half-line, and
+hence K(·,η) ∈ H. This is what we refer to as the spectral embedding.
+
+[PAGE 8]
+8 JOAKIMCRONVALLANDARONWENNMAN
+An argument combining the reproducing property of K (z,w) with Fatou’s lemma
+n
+shows that the limiting kernel K(·,η) satisfies the norm-bound
+(cid:90)
+(1.10)
+|K(ζ,η)|2e−|ζ|2
+dA(ζ) ≤ K(η,η).
+C
+Now, the reproducing kernel H of H is extremal in the sense that
+|f(η)|2
+H(η,η) ≥ , f ∈ H.
+(cid:82) |f(ζ)|2e−|ζ|2dA(ζ)
+C
+Applying this with f = K(·,η) ∈ H together with the norm-bound (1.10), we obtain the
+desired inequality
+K(η,η)2
+H(η,η) ≥ ≥ K(η,η).
+(cid:82) |K(ζ,η)|2e−|ζ|2dA(ζ)
+C
+Step 1 shares some similarities with the approach of Levin and Lubinsky in [39].
+However, the function theory is quite different without the symmetries of the real line. The
+compactness argument and the bound (1.10) are taken from [6] in the soft-edge case.
+Step 2. (Construction of boundary peak functions) The complementary lower bound will
+again be based on the extremal property of the reproducing kernel, but this time applied
+for finite n. That is, we will use that
+|p(z)|2e−nQ(z)
+K (z,z) ≥
+n (cid:82)
+|p(w)|2e−nQ(w)dA(w)
+C
+whenever p is a polynomial of degree at most n−1. We will show how to construct good
+trial kernels K♯(·,w) lying exponentially close to W , satisfying the following properties:
+n n
+(i) The trial kernel approximates the desired error function kernel H: for ζ fixed,
+(cid:32) (cid:33)
+1 eiθζ eiθζ
+K♯ z + ,z + = H(ζ,ζ)e−|ζ|2 +o(1).
+n∆Q(z 0 ) n 0 (cid:112) n∆Q(z 0 ) 0 (cid:112) n∆Q(z 0 )
+(cid:112)
+(ii) With w = z +eiθη/ n∆Q(z ) and η fixed,
+0 0
+(cid:90)
+1
+limsup |K♯(z,w)|2dA(w) ≤ H(ζ,ζ)e−|ζ|2 .
+n∆Q(z ) n
+n→∞ 0 C
+Together with the extremal property of K , these properties imply that
+n
+1 H(ζ,ζ)2e−2|ζ|2
+K (z,z) ≥ (1+o(1))
+n∆Q(z 0 ) n n∆Q 1 (z0) (cid:82) C |K n ♯(z,w)|2dA(w)
+≥
+(1+o(1))H(ζ,ζ)e−|ζ|2
+.
+Combining this with the convergence of 1 K (z,z) to K(ζ,ζ)e−|ζ|2 the inequality
+n∆Q(z0) n
+K(ζ,ζ) ≥ H(ζ,ζ)
+follows.
+
+[PAGE 9]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 9
+We comment briefly on a problem that arises in the construction of K♯(z,w), cf.
+n
+Section 2.2 and Section 3.3 below. Property (ii) requires the kernels to be concentrated
+close to the point w, making them boundary analogues of Tian’s classical peak sections, cf.
+[49]. The construction of peak sections typically uses localization with ∂¯-estimates, which
+break down at boundary points. We instead construct the trial kernels as sums
+K n ♯(z,w) = (cid:88)
+Mn
+q j,n (z)q j,n (w)e−n 2 (Q(z)+Q(w)),
+j=mn
+where the individual wave functions q e−nQ(z)/2 peak along certain curves close to the
+j,n
+interface and have rapidly oscillating arguments. The oscillations cause cancellations in
+the sum for z ≠ w, resulting in the off-diagonal decay of |K♯(z,w)|2 needed for Property
+n
+(ii). This type of cancellation was observed in [4] for the actual kernel K (z,w), where it
+n
+was used to derive off-diagonal asymptotics for z,w near ∂S.
+One recurring problem in our construction of the polynomials q is the following.
+k,n
+We are given a domain Ω, either bounded or unbounded, whose boundary is a real-analytic
+Jordan curve in S. For definiteness, let’s consider the unbounded case. To carry out our
+construction, one would naively like to find a function u of prescribed logarithmic growth
+such that
+(1.11) ∆u = 0 on Ω and (u−Q) = ∇(u−H) = 0 on ∂Ω,
+where H is a given real-analytic function. The function u would play a role similar to the
+function Q˘ in the construction of the “quasipolynomials” in [33, Section 4.1]. However,
+τ
+(1.11) is over-determined and can only be solved for very particular choices of Ω and H.
+(For instance, if H = Q and Ω is the complement of a τ-droplet then we get that u = Q˘ .)
+τ
+To overcome this, we can give ourselves some additional freedom by instead considering
+∆u = ν on Ω, (u−Q) = ∇(u−H) = 0 on ∂Ω,
+where ν is an absolutely continuous measure with smooth positive density on a Jordan
+curve Λ ⊂ Ω. Choosing Λ and ν appropriately, the problem admits a solution u. This
+subharmonic function is no longer the real part of a holomorphic function in Ω, but by
+discretizing its Riesz mass we can still find a holomorphic function f, having a “necklace”
+of tightly packed zeros along Λ, such that |f|2e−nQ ∼ e−n(Q−u) with acceptable error.
+In the hard-edge case the construction is used to find weighted polynomials which
+peak along ∂Ω with a prescribed decay rate in the normal direction into S. In the soft and
+soft/hard-edge cases, we use the same construction to find weighted polynomials which
+peak only along one of the components of ∂S.
+We stress thatthe polynomials usedin the construction ofK♯(z,w) have nothing to do
+n
+with the orthogonal polynomials1, and in fact do not satisfy any orthogonality conditions.
+1A somewhat similar flexibility was used in [14,32].
+
+[PAGE 10]
+10 JOAKIMCRONVALLANDARONWENNMAN
+2. Hard edges
+Let Q be a real-analytic potential with droplet S, subject to the standing assumptions of
+Section 1.2. We take a simply connected domain Ω ⊂ C (cid:98) (bounded or unbounded) with
+real-analytic boundary Γ = ∂Ω compactly contained in Int(S). We consider the restricted
+Coulomb gas where the particles are forbidden from being in the domain Ω. There are
+two cases: either Ω is bounded and compactly contained in S, or Ω is unbounded and the
+complement Sc is contained in Ω. We will give the proof of Theorem A in the case when Ω
+is bounded with Ω ⊂ S. The modifications needed for the unbounded case will hopefully
+be clear from the soft-edge discussion which deals with that setting explicitly.
+The correlation kernel KΩ(z,w) is given by
+n
+n−1
+K n Ω(z,w) = (cid:88) P j Ω ,n (z)P j Ω ,n (w)e−n 2 (Q(z)+Q(w)),
+j=0
+where{PΩ }n−1 aretheorthonormalpolynomialswithrespecttotheweightedareameasure
+k,n k=0
+1 (z)e−nQ(z)dA(z). In other words KΩ is the reproducing kernel of the space W of
+C\Ω n n
+weighted polynomials as a subspace of L2(C\Ω,dA). When no confusion should arise, we
+sometimes omit the superscript Ω and write K (z,w) for the kernel.
+n
+The following result about the restricted equilibrium potential is well known from
+potential theory.
+Theorem 2.1. The equilibrium measure σ in potential Q restricted to C\Ω is given by
+Ω
+dσ (z) = ∆Q(z)1 (z)dA(z)+dµ(z),
+Ω S\Ω
+where µ is the Balayage measure of ∆Q(z)1 (z)dA(z) onto Γ. Moreover, µ is absolutely
+Ω
+continuous with respect to arc-length measure on Γ with strictly positive density ρ.
+Proof. Since σ is the equilibrium measure on C in the potential Q we have
+2Uσ(z)+Q(z) = F , z ∈ suppσ,
+σ
+2Uσ(z)+Q(z) ≥ F , z ∈ C,
+σ
+for a constant F . From the definition of the Balayage measure we have
+σ
+Uσ(z) = UσΩ(z), z ∈ C\Ω,
+and
+Uσ(z) ≥ UσΩ(z), z ∈ C.
+We get that
+2UσΩ(z)+Q(z) = F , z ∈ suppσ\Ω,
+σ
+2UσΩ(z)+Q(z) ≥ F , z ∈ C,
+σ
+which by [43, Theorem 3.3] implies that σ is the restricted equilibrium measure in the
+Ω
+potential Q on C\Ω.
+
+[PAGE 11]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 11
+To prove that the density ρ is strictly positive we use a representation of the Balayage
+measure in terms of the Green’s function g (z,ζ) on Ω. The Green’s function on Ω is the
+Ω
+harmonicfunctioninΩ\{ζ}suchthatg (z,ζ) = 0forz ∈ ∂Ωandg (z,ζ) = log 1 +O(1)
+Ω Ω |z−ζ|
+as z → ζ.
+For a measure ν on Ω we can represent the Balayage measure ν of ν onto Γ as
+(cid:98)
+(cid:90)
+dν
+(cid:98)(z) = − ∂ g (z,ζ)dν(ζ),
+n Ω
+ds
+where n is the outward unit normal of Ω and ds denotes the arc-length measure on Γ
+normalized by 1 .
+2π
+The curve Γ is real-analytic so by the Hopf lemma the normal derivative of the Green’s
+function is strictly negative on Γ. In our case dν = 1 ∆QdA. By assumption Q is strictly
+Ω
+subharmonic on Ω and we get that the density ρ is also strictly positive. □
+There is a constant F such that the function
+σΩ
+Qˇ(z) = F −2UσΩ(z),
+σΩ
+is the largest subharmonic minorant of Q on C\Ω with growth at most log|z|2+O(1) as
+|z| → ∞. The function Qˇ is harmonic in Ω and we write V for the harmonic extension of
+Qˇ across Γ and V for the analytic function with real part V which can also be defined in a
+neighborhood of Ω. The imaginary part is uniquely defined up to a constant, which will
+not play any role for us.
+We can recover the density ρ from the function V.
+Lemma 2.2. Let ∂ denote the normal derivative in the outward direction of Ω. We have
+n
+that
+∂ (V(z)−Q(z)) = −2ρ(z), z ∈ Γ.
+n
+Proof. From basic potential theory it follows that
+(cid:16)∂UσΩ ∂UσΩ (cid:17)
+ρ(z) = − (z)+ (z) ,
+∂n ∂n
+e i
+where n and n are the exterior and interior unit normals of Ω, respectively. The lemma
+e i
+now follows from the identities
+∂UσΩ 1 ∂V ∂UσΩ 1 ∂Q
+(z) = − (z), (z) = − (z). □
+∂n 2∂n ∂n 2∂n
+i i e e
+2.1. Limitingkernelsandtheupperbound. Weneedsomepropertiesofthecorrelation
+kernel K (z,w) = KΩ(z,w).
+n n
+Lemma 2.3. For z ∈ C we have
+(2.1) K (z,z) ≤
+Cn2en(Qˇ(z)−Q(z)).
+n
+In particular, the kernel K (z,z) satisfies
+n
+K (z,z) ≤ Cn2,
+n
+for z ∈ C\Ω.
+
+[PAGE 12]
+12 JOAKIMCRONVALLANDARONWENNMAN
+Remark 2.4. The lemma only gives a good estimate close to the domain Ω. In fact for any
+interior point of C\Ω with d(z,Ω) ≥ δn−1/2logn, δ > 0, we have the stronger estimate
+K (z,z) ≤ Cn,
+n
+with possibly a different constant.
+Proof. Take a curve Γ(cid:101) in C\Ω at distance 1 from Γ. Around any point on Γ(cid:101) we can then
+n
+take a disc of radius proportional to 1 in C\Ω. A standard subharmonicity estimate (cf.
+n
+[6, Lemma 3.1]) then gives that K
+n
+(z,z) ≤ Cn2 on Γ(cid:101).
+Replace Q by Q
+h
+, the harmonic function on the domain Int(Γ(cid:101)) interior to Γ(cid:101) which
+equals Q on Γ(cid:101). We then have that
+logK (z,z)+nQ(z)−nQ (z),
+n h
+is a subharmonic function bounded by log(Cn2) on the curve Γ(cid:101). From the maximum
+principle we get that the same bound holds on Int(Γ(cid:101)) and in particular on Γ. It only
+remains to estimate n(Q−Q ). Since the distance between the two curves is only 1 and
+h n
+since Q−Q is smooth, this will only contribute with a constant.
+h
+The second part of the theorem is a direct consequence of the definition of Qˇ. □
+We consider the rescaled kernel
+1
+k (ζ,η) = K (z ,w ),
+n n2ρ(z )2 n n n
+0
+where the points z and w are defined by
+n n
+eiθζ eiθη
+z = z + , w = z + .
+n 0 n 0
+nρ(z ) nρ(z )
+0 0
+As in the statement of Theorem A we let eiθ denote the outer unit normal to Ω at z .
+0
+Lemma 2.3 contains all the information we need about K (z,w) to prove the following
+n
+compactness result for the sequence of rescaled kernels. It gives direct hard-edge analogues
+of the compactness, mass-one inequality and a priori estimates from [6].
+Theorem 2.5. Thereexistsacocyclecsuchthat(c·k )∞ isanormalfamily. Furthermore,
+n n=0
+any limit point K(ζ,η) is a Hermitian-entire function satisfying the “mass-one inequality”
+(cid:90)
+|K(ζ,η)|2dA(η) ≤ K(ζ,ζ)
+H
+and
+|K(ζ,η)| ≤ C e|Reζ|, Reζ ≤ 0.
+η
+Proof. Define the function A (ζ,η) by
+n
+A n (ζ,η) = e n 2 (V(zn)+V(wn))e−n 2 (Q(zn)+Q(wn)),
+
+[PAGE 13]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 13
+where V is the holomorphic function defined above whose real part equals V on a neighbor-
+hood of Ω. Recall from Lemma 2.2 that we have
+∂ (V −Q)(z ) = −2ρ(z ),
+n 0 0
+and hence
+n (cid:16)∥(ζ,η)∥2(cid:17)
+(V(z )+V(w )−Q(z )−Q(w )) = −(ζ +η¯)+ig(ζ,η)+O ,
+2 n n n n n2
+where g is the cocycle given by
+Re(ζ −η) Im(ζ −η)
+g(ζ,η) = ∂ Im(V(z )) +∂ Q(z ) .
+n 0 n 0
+2ρ(z ) 2ρ(z )
+0 0
+It follows that, with c(ζ,η) = e−ig(ζ,η), we have
+c(ζ,η)A (ζ,η) → e−(ζ+η¯),
+n
+locally uniformly as n → ∞. Define the Hermitian-analytic function
+k (ζ,η)
+n
+Ψ (ζ,η) = .
+n
+A (ζ,η)
+n
+We want to prove that {Ψ } is a normal family from which the first part of the theorem
+n
+would follow. From the reproducing property of K we have |k (ζ,η)|2 ≤ k (ζ,ζ)k (η,η).
+n n n n
+We obtain
+k (ζ,ζ)k (η,η)
+|Ψ (ζ,η)|2 ≤ C n n ,
+n
+|e−(ζ+η¯)|2
+fornbigenough. Usingthebound(2.1)fromLemma2.3wegetthatΨ islocallyuniformly
+n
+bounded and hence a normal family. This proves the first part of the theorem and we see
+that the cocycle is given by c(ζ,η) = e−ig(ζ,η).
+In order to prove the properties of the limiting kernel we consider a subsequence n
+k
+along which Ψ → Ψ for some Hermitian-entire function Ψ. It follows that along the same
+n
+k
+subsequence c(ζ,η)·k (ζ,η) converges locally uniformly to K(ζ,η).
+n
+The reproducing property of K (z,w) gives that for any z ∈ C
+n
+(cid:90)
+|K (z,w)|2dA(w) = K (z,z).
+n n
+k k
+C\Ω
+We choose z = z and make the change of variables w = z +
+eiθη
+. We get
+n k 0 n k ρ(z0)
+(cid:90)
+1
+|k (ζ,η)|2dA(η) ≤ K (z ,z ),
+n k (n ρ(z ))2 n k n k n k
+k 0
+Hnk
+where H is the image of C \ Ω under the rescaling. The indicator function of H
+n n
+k k
+converges to the indicator function of H, hence from Fatou’s lemma we have
+(cid:90)
+|K(ζ,η)|2dA(η) ≤ K(ζ,ζ).
+H
+
+[PAGE 14]
+14 JOAKIMCRONVALLANDARONWENNMAN
+This proves the mass-one inequality. In order to prove the exponential growth bound
+on the limiting kernel we make a Taylor expansion for Reζ < 0,
+(cid:16)1(cid:17)
+n(Qˇ −Q)(z ) = −2Reζ +O .
+n
+n
+From (2.1) we then get
+1
+K (z ,z ) ≤
+Ce−2Reζ(cid:0)
+1+o(1)
+(cid:1)
+, Reζ ≤ 0,
+ρ(z )2n2 n n n
+0
+as n → ∞. From Cauchy-Schwarz we see that any limiting kernel K must satisfy
+|K(ζ,η)| ≤ Ce−Reζ, Reζ ≤ 0,
+which completes the proof. □
+Theorem 2.5 leads us to consider the subspace A of the Bergman space on the right
+half-plane consisting of entire functions with the growth restriction
+|f(ζ)| ≤ Ce|Reζ|, Re(ζ) ≤ 0.
+This space has a clear interpretation in terms of the Fourier transform, and for this we will
+need a version of the classical Paley-Wiener-Schwartz theorem. For a distribution u ∈ D′
+such that etIm(ζ)u(t) ∈ S′, we define the Fourier-Laplace transform at ζ to be
+u(ζ) = F[u](ζ) = u (e−ixζ).
+(cid:98) x
+The following result is a special case of Theorems 7.4.2 and 7.4.3 in [34].
+Theorem 2.6. If U is an entire function that for some c ≥ 0 satisfies
+|U(t+iη)| ≤ Cecη, η ≥ 0,
+then there exists a distribution u such that etηu(t) ∈ S′ for every η ≥ 0 and such that u
+has Fourier-Laplace transform U(t+iη) for every η ≥ 0. In addition, the distribution u is
+supported on (−∞,c].
+We now have the following result. Recall the definition of the kernel B from (1.6).
+Theorem 2.7. The function B (ζ) = B(ζ,η) is the reproducing kernel of the the space A.
+η
+Proof. Denote by A2(H) the Bergman space on the right half-plane, that is, the space of
+holomorphic functions in H with finite norm
+(cid:90)
+∥f∥2 = |f(ζ)|2dA(ζ) < ∞.
+A2(H)
+H
+The Laplace transform L
+∞
+(cid:90)
+L[F](ζ) = F(t)e−tζdt,
+0
+
+[PAGE 15]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 15
+is an isometric isomorphism L : L2(R , dt) → A2(H), cf. [21]. With the aid of Theorem 2.6
++ t
+applied in both the right and left half-planes, the growth restriction on the functions in A
+implies that any f ∈ A can be written as a Fourier-Laplace transform
+(cid:16) (cid:17)
+f(ζ) = u e−xζ
+x
+for some distribution u supported on [0,1] with e−Re(ζ)tu(t) ∈ S′ for ζ ∈ C. Moreover, we
+havetherepresentationf = L[F]forsomeF ∈ L2(R , dt), andweclaimthatF = usothat
++ t
+F isinfactsupportedon[0,1]. Indeed, sinceF ∈ L2(R , dt)itholdsthate−tRe(ζ)F(t) ∈ S′
++ t
+for Re(ζ) > 0 and hence the claim follows by Fourier inversion in S′.
+Since it is moreover clear that L[F] ∈ A for any F ∈ L2([0,1], dt), it follows that the
+t
+Laplace transform is an isometric isomorphism from L2([0,1], dt) onto the space A.
+t
+It remains to show that B is the reproducing kernel of A = L[L2([0,1], dt)]. Let L (ζ)
+t η
+be the reproducing kernel of A and consider F ∈ L2([0,1], dt). From the reproducing
+t
+property of L we get
+(cid:10) L[F],B (cid:11) = (cid:10) F,L−1[B ] (cid:11) ,
+η A2(H) η L2(R,dt)
+t
+from which we see that
+1 1
+(cid:90) (cid:90)
+dt
+F(t)e−tηdt = F(t)L−1[L ](t) ,
+η
+t
+0 0
+for all F ∈ L2([0,1], dt). We can conclude that L−1[L ](t) = 1 (t)te−tη¯. Applying the
+t η [0,1]
+transform L to both sides gives
+1
+(cid:90)
+L(ζ,η) = te−t(ζ+η¯)dt = B(ζ,η). □
+0
+From Theorem 2.5 we get the following corollary.
+Corollary 2.8. Any limiting kernel K (ζ) as in Theorem 2.5 belongs to the space A and
+η
+satisfies the inequality
+K(ζ,ζ) ≤ B(ζ,ζ).
+Proof. Since B is the reproducing kernel for A we have
+|f(ζ)|2
+(2.2) B(ζ,ζ) = sup
+∥f∥2
+f∈A\{0} A
+and since from Theorem 2.5 we have ∥K ∥2 ≤ K(ζ,ζ) we get the inequality by applying
+ζ A
+the extremal property (2.2) with f = K(·,ζ). □
+
+[PAGE 16]
+16 JOAKIMCRONVALLANDARONWENNMAN
+2.2. Approximate kernel and the lower bound. Thegoalofthissectionistoconstruct
+polynomial trial kernels K♯(z,w) with good off-diagonal decay, and whose rescalings
+n
+approximate B(ζ,η) locally. In order to do so we first need to define some functions which
+will be used in the construction.
+Recall that the constrained equilibrium measure σ takes the form
+Ω
+σ = σ| +µ,
+Ω C\Ω
+where µ = Bal(σ| ,∂Ω) is absolutely continuous with respect to arc-length measure on ∂Ω.
+Ω
+Its density, denoted by ρ, is real-analytic and strictly positive. We begin with an inverse
+Balayage construction which moves the measure µ into Ω. More precisely, we want to
+construct a measure ν on a real-analytic Jordan curve Λ inside Ω such that ν = µ. We
+(cid:98)
+have the following theorem.
+Lemma 2.9. There exists a real-analytic Jordan curve Λ inside Ω and a measure ν with a
+smooth density on Γ such that ν = µ.
+(cid:98)
+Proof. ThepotentialUµ isharmonicin theexteriorofΓandcontinuousuptotheboundary.
+We can extend it to a harmonic function H in a neighborhood of Ext(Γ). Now take a
+real-analytic Jordan curve Λ close enough to Γ so that H is defined there. Define a new
+function
+(cid:40)
+H(z), z ∈ Ext Λ,
+H(cid:101)(z) =
+P [H](z), z ∈ Int Λ,
+Λ
+where P [H] denotes the harmonic function with boundary values H on Λ.
+Λ
+Define a measure ν on Λ by
+(cid:104)∂H(cid:101) ∂H(cid:101) (cid:105)
+dν(z) = − (z)+ (z) ds(z).
+∂n ∂n
+e i
+By taking Λ close enough to Γ we can ensure that ν is a positive measure. Indeed, if we
+were to take Λ = Γ then we would have H(cid:101) = Uµ, which has a strictly positive Neumann
+jump −(∂
+ne
++∂
+n
+i
+)Uµ across Γ. If we move Λ slightly inside Ω, the Neumann jump of H(cid:101)
+clearly remains positive. The potential Uν = H(cid:101) will be equal to H on the exterior of Λ
+and hence equal to Uµ on the exterior of Γ. We get that ν = µ. □
+(cid:98)
+The function
+(cid:90)
+Uν(z) = g (z,ζ)dν(ζ),
+Ω Ω
+Λ
+is the so called Green’s potential in Ω of the measure ν.
+Lemma 2.10. The function Uν is zero on Γ and ∂ Uν(z) = ρ(z), for z ∈ Γ.
+Ω ni Ω
+Proof. That Uν is zero on Γ follows directly since g (z,ζ) is zero for z ∈ Γ. To get the
+Ω Ω
+expression for the normal derivative we first write
+Uν(z) = Uν(z)−Uν (cid:98)(z).
+Ω
+
+[PAGE 17]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 17
+We get that for z ∈ Γ
+∂ Uν(z) = ∂ Uν(z)−∂ Uµ(z)
+ni Ω ni ni
+= (cid:0) ∂ Uν(z)+∂ Uν(z) (cid:1) − (cid:0) ∂ Uµ(z)+∂ Uµ(z) (cid:1)
+ni ne ni ne
+= ρ(z),
+where we have used that Uν(z) = Uµ(z) in the exterior of Γ. □
+We define the probability measure λ = ν . We want to approximate j ·λ by j point
+ν(Λ)
+masses on Λ. More precisely, we want to approximate the function Uλ by a function of the
+Ω
+form
+j
+U
+λj(z)
+:=
+1 (cid:88)
+g (z,ζ ),
+Ω j Ω k,j
+k=1
+where {ζ }j are points on the curve Λ.
+k,j k=1
+Lemma 2.11. There exist points {ζ }j on Λ and a positive constant c > 0 such that
+k,j k=1
+Uλ(z)−U λj(z) = O(e−cj),
+Ω Ω
+as j → ∞, uniformly for z in a neighborhood of Γ.
+Proof. There exists a neighborhood N of Γ and a neighborhood N of Λ such that g (z,ζ)
+1 2 Ω
+is real-analytic on N ×N .
+1 2
+The curve Λ is real-analytic and the measure λ has a real-analytic density ϖ with
+respect to arc-length measure on Λ. Let γ denote a real-analytic (periodic) parametrization
+γ : T → Λ. It follows that we can write
+2π
+(cid:90) (cid:90)
+dθ
+g (z,ζ)dλ(ζ) = g (z,γ(eiθ))ϖ(γ(eiθ))|γ′(eiθ)| .
+Ω Ω
+2π
+Λ 0
+We now choose a particular parametrization γ satisfying the ODE ϖ(γ(eiθ))|γ′(eiθ)| = 1.
+This is possible to do with γ real-analytic, and corresponds to choosing an arc-length
+parametrization in the metric ϖds.
+We want to find points {ξ }j on T such that
+k,j k=1
+(cid:90) 2π j
+dθ 1 (cid:88)
+(2.3) g (z,γ(eiθ)) = g (z,γ(ξ ))+O(e−cj)
+Ω Ω k,j
+2π j
+0 k=1
+as j → ∞ for some constant c > 0 uniformly in z. The lemma then follows by putting
+ζ = γ(ξ ) for k = 1,...,j. To this end, we write g (z,γ(eiθ)) as a Fourier series
+k,j k,j Ω
+∞
+(cid:88)
+g (z,γ(eiθ)) = c (z)eiθn,
+Ω n
+n=−∞
+
+[PAGE 18]
+18 JOAKIMCRONVALLANDARONWENNMAN
+and we get that the left-hand side of (2.3) is equal to c (z). We now pick the points {ξ }
+0 k,j
+as the jth roots of unity. We get
+j j ∞
+1 (cid:88) 1 (cid:88) (cid:88) 2πikn
+g Ω (z,γ(ξ k,j )) = c n (z)e j .
+j j
+k=1 k=1n=−∞
+Changing the order of summation and using that
+j (cid:40)
+(cid:88) 1 2πikn 1, j|n
+e j =
+j 0, otherwise,
+k=1
+we get
+j
+1 (cid:88) (cid:88)
+g (z,γ(ξ )) = c (z)+ c (z).
+Ω k,j 0 nj
+j
+k=1 n∈Z\{0}
+Thefunctiong (z,γ(eiθ))isreal-analyticinaneighborhoodofT,henceitsFouriercoefficient
+Ω
+have exponential decay c (z) = O(e−cn) for some c > 0. This completes the proof. □
+n
+We define holomorphic functions e U λj (z) and eU λ (z) on a neighborhood of Γ, in such a
+way that
+e ReU λj (z) = eU Ω
+λj(z)
+and
+eReU λ (z) = eU Ω λ(z).
+These functions are defined only up to an imaginary constant, and we choose this so that
+e U λj (z) and eU λ (z) are all real at the fixed point z 0 ∈ Γ. Since λ is a probability measure in
+Ω, an application of Green’s formula shows that eU λ (z) and eUλj are single-valued on the
+neighborhood of Γ.
+U (z)
+Remark 2.12. Note that the only singularities of e λj are branch points of the form
+(z−ζ
+k,j
+)1/j at each of the atoms of λ
+j
+, and hence e jU λj (z) admits a holomorphic extension
+to a neighborhood of the entire domain Ω with simple zeros of ζ .
+k,j
+From the error estimate in Lemma 2.11 it follows that in a neighborhood of Γ we have
+(2.4) e−jU λ (z) = (cid:0) 1+O(e−cj) (cid:1) e −jU λj (z) .
+We can now define the approximate reproducing kernel K♯(z,w) by
+n
+K n ♯(z,w) = e n 2 (V(z)+V(w)−Q(z)−Q(w)) (cid:88)
+Mn
+h j,n e −j(U λj (z)+U λj (w)) ,
+j=mn
+where h are positive constants given by
+j,n
+ρ(z )2(cid:16) j (cid:17)
+0
+h = n− .
+j,n
+ν(Λ) ν(Λ)
+We have some freedom in choosing m and M . Let us say that
+n n
+(2.5) m = ⌊n1/2⌋, M = nν(Λ)(1−ϵ ),
+n n n
+
+[PAGE 19]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 19
+where ϵ is such that M is an integer and satisfies
+n n
+ϵ → 0, nδ ϵ → +∞,
+n n n
+as n → ∞, where δ = logn.
+n n
+The approximate kernel is defined and holomorphic in a neighborhood of Ω.
+Lemma 2.13. Locally uniformly for ζ,η ∈ H we have
+c(ζ,η)
+lim K♯(z ,w ) = B(ζ,η).
+n→∞ (nρ(z 0 ))2 n n n
+Furthermore, as n → ∞ we have
+(cid:90)
+1
+(2.6) |K♯(z ,w)|21 (w)dA(w) ≤ B(ζ,ζ)+o(1).
+(nρ(z ))2 n n C\Ω
+0
+D(z0,δn)
+Proof. From equation (2.4) we see that the approximate kernel can be written as
+K n ♯(z,w) = (cid:0) 1+O(e−cmn) (cid:1) e n 2 (V(z)+V(w)−Q(z)−Q(w)) (cid:88)
+Mn
+h j,n e−j(U λ (z)+U λ (w)).
+j=mn
+We assume that ζ,η ∈ H. It follows from the proof of Theorem 2.5 that
+(cid:16) (cid:16)∥(ζ,η)∥2(cid:17)(cid:17)
+c(ζ,η)e n 2 (V(zn)+V(wn)−Q(zn)−Q(wn)) = e−(ζ+η¯) 1+O .
+n2
+From Lemma 2.10 we get that
+(cid:16)|ζ|2(cid:17)
+U (z ) = U (z )+U′(z )(z −z )+O
+λ n λ 0 λ 0 n 0 n2
+ζ (cid:16)|ζ|2(cid:17)
+= ImU (z )− +O ,
+λ 0 ν(Λ)n n2
+and hence
+ζ +η¯ (cid:16)∥(ζ,η)∥2(cid:17)
+U (z )+U (w ) = − +O .
+λ n λ n ν(Λ)n n2
+From this it follows that
+c(ζ,η)e n 2 (V(zn)+V(wn)−Q(zn)−Q(wn))e−j(U λ (zn)+U λ (wn)) = e (ζ+η¯)( ν(Λ j )n −1) (cid:16) 1+O (cid:16)∥(ζ,η)∥2(cid:17)(cid:17) ,
+n
+and hence we may write
+K n ♯(z n ,w n )c(ζ,η) = (cid:88)
+Mn
+h j,n e (ζ+η¯)( ν(Λ j )n −1) +O (cid:0) n∥(ζ,η)∥2(cid:1) ,
+j=mn
+(ζ+η¯)( j −1)
+where we have used the fact that |e ν(Λ)n | ≤ 1 together with the crude bound
+h = O(n) to bound the error term. From the definition of h we get
+j,n j,n
+K n ♯(z n ,w n )c(ζ,η) = n2 ν ρ ( ( Λ z 0 ) )2 (cid:88) Mn n 1(cid:16) 1− ν(Λ j )n (cid:17) e (ζ+η¯)( ν(Λ j )n −1) +O (cid:0) n∥(ζ,η)∥2(cid:1) .
+j=mn
+
+[PAGE 20]
+20 JOAKIMCRONVALLANDARONWENNMAN
+A Riemann sum approximation gives
+Mn
+(cid:88)
+Mn
+1(cid:16) j (cid:17) (ζ+η)( j −1)
+(cid:90)n
+(cid:16) t (cid:17) (ζ+η¯)( t −1) (cid:16)nδ n (cid:17)
+1− e ν(Λ)n = 1− e ν(Λ) dt+O
+n ν(Λ)n ν(Λ) n
+j=mn mn
+n
+Mn
+ν(Λ)n
+(cid:90)
+= ν(Λ) (t−1)e(ζ+η¯)(t−1)dt+O (cid:0) δ (cid:1)
+n
+mn
+ν(Λ)n
+uniformly for ζ,η ∈ H. It is now clear that locally uniformly in ζ,η we have
+c(ζ,η)
+lim K♯(ζ,η) = B(ζ,η),
+n→∞ (nρ(z 0 ))2 n
+since mn → 0 and Mn → 1 as n → ∞.
+nν(Λ) nν(Λ)
+To estimate the norm in (2.6) we will begin by showing that the contribution from
+w = w(η) = z + η such that η ∈ L is negligible. First, note that |K♯(z,w)| ≤ Cn2 on
+0 nρ(z0) n
+C\Ω. It will suffice to estimate the integral
+(cid:90)
+1
+C\Ω
+(w)1L(η)dA(w).
+D(z0,δn)
+This is the area between the tangent line and the boundary in the disc D(z ,δ ) and is of
+0 n
+order O(δ3). We see that
+n
+(cid:90)
+1
+n2ρ(z )2
+|K
+n
+♯(z,w)|21
+C\Ω
+(w)1L(η)dA(w) = O(n2δ
+n
+3) = o(1),
+0
+D(z0,δn)
+as n → ∞.
+Itremainstoconsiderη ∈ Hforwhichwehavealreadyderivedanasymptoticexpression.
+Let f (η) be the function
+n,ζ
+Mn
+ν(Λ)n
+(cid:90)
+f (η) = (1−t)e(ζ+η¯)(t−1)dt.
+n,ζ
+mn
+ν(Λ)n
+We have that
+1 (cid:16)log2n(cid:17)
+K♯(z ,w)c(ζ,η) = f (η)+O ,
+(nρ(z ))2 n n n,ζ n
+0
+
+[PAGE 21]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 21
+as n → ∞, uniformly for η = O(nδ ). We obtain
+n
+(cid:90)
+1
+(nρ(z ))2
+|K
+n
+♯(z
+n
+,w)|21
+C\Ω
+(w)1H(η)dA(w)
+0
+D(z0,δn)
+(cid:90)
+1
+≤
+(nρ(z ))4
+|K
+n
+♯(z
+n
+,w(η))|21H(η)dA(η)+o(1)
+0
+D(0,nρ(z0)δn)
+(cid:90)
+≤ |f (η)|2dA(η)+o(1)
+n,ζ
+H
+(cid:90)
+≤ |B(ζ,η)|2dA(η)+o(1) = B(ζ,ζ)+o(1).
+H
+ThelastinequalityfollowsbyFatou’slemmasincef (η)convergespointwisetoB(ζ,η). □
+n,ζ
+The following lemma proves that the norm of the approximate reproducing kernel K♯
+n
+issmalloutsideofthediscD(z ,δ ). Wedefinethesmoothcut-offfunctionχ : C → Requal
+0 n
+to 1 on a neighborhood of Ω and zero outside a slightly larger neighborhood. The precise
+conditions on χ will be clarified below, but here we only require that the approximate
+kernel K♯(z,w) is well-defined wherever χ does not vanish.
+n
+Lemma 2.14. Let z = z +
+eiθζ
+with ζ in a compact set. We have
+n 0 ρ(z0)n
+(cid:90)
+1
+|K♯(z ,w)χ(w)|21 (w)dA(w) = o(1),
+(nρ(z ))2 n n C\Ω
+0
+C\D(z0,δn)
+as n → ∞.
+Proof. Because of the cut-off function χ we only have to consider a neighborhood of Γ
+where we know that
+K n ♯(z,w) = (1+o(1))e n 2 (V(z)+V(w))e−n 2 (Q(z)+Q(w)) (cid:88)
+Mn
+h j,n e−j(U λ (z)+U λ (w)).
+j=mn
+The sum has a simple structure and can be computed explicitly. For convenience we
+let Θ = e−(U λ (z)+U λ (w)). Using that |Θ| ≥ 1 on C\Ω we get the bound
+(cid:12) (cid:88) Mn (cid:12) |Θ|Mn |Θ|Mn
+(cid:12) h Θj(cid:12) ≲ n + .
+(cid:12) j,n (cid:12) |Θ−1| |Θ−1|2
+j=mn
+It remains to estimate the integral
+(cid:90)
+(2.7) |K♯(z,w)|2χ(w)1 (w)dA(w)
+n C\Ω
+C\D(z0,δn)
+(cid:90) (cid:16) |Θ|Mn |Θ|Mn (cid:17)2
+≲ n + en(V−Q)(z)+n(V−Q)(w)dA(w).
+|Θ−1| |Θ−1|2
+(C\Ω)\D(z0,δn)
+
+[PAGE 22]
+22 JOAKIMCRONVALLANDARONWENNMAN
+We claim that, as n → ∞,
+(2.8) |Θ|2nν(Λ)en(V−Q)(z)en(V−Q)(w) ≤ 1+o(1),
+for w in some one-sided neighborhood of Γ in S \Ω and ζ confined to a compact set. To
+see why, consider
+G(w) = −2ν(Λ)Uλ(w)+V(w)−Q(w).
+Ω
+Since G(w) = 0 on Γ and the normal derivative of G is zero on Γ we get ∇G(w) = 0 for
+z ∈ Γ. This implies that, ∂2G(w) = 0 and we get
+t
+(2.9) ∂2G(w) = 4∆G(w) = −4∆Q(w) < 0.
+n
+This shows that there is a one-sided neighborhood of Γ in which eG(w) ≤ 1 holds. An
+inspection shows that
+|Θ|2nν(Λ)en(V−Q)(z)en(V−Q)(w) = enG(z)+nG(w).
+For ζ confined to a compact set, a Taylor expansion of G shows that nG(z ) = O(1/n)
+n
+and hence (2.8) follows.
+We now get some simple estimates for the integrals by integrating over the level curves
+|Θ| = v. We make the change of variables Θ(w) = v(θ)e2θi. The Jacobian of the change of
+variable can be bounded by a constant. We also have the estimate
+|Θ−1| = |v(θ)e2θi−1| ≳ |e2θi−1| ≳ |θ|.
+We now get the estimates
+1 1
+(cid:90) |Θ|2Mn−2nν(Λ) (cid:90) 1 (cid:90)
+n2 dA(w) ≲ n2 dθ v2Mn−2nν(Λ)dv
+|Θ−1|2 |θ|2
+(C\Ω)\D(z0,δn) δn 0
+1 1
+≲ n2 ,
+δ ν(Λ)n−M
+n n
+and
+1 1
+(cid:90) |Θ|2Mn−2nν(Λ) (cid:90) 1 (cid:90)
+dA(w) ≲ dθ v2Mn−2nν(Λ)dv
+|Θ−1|4 |θ|4
+(C\Ω)\D(z0,δn) δn 0
+1 1
+≲ .
+δ3 ν(Λ)n−M
+n n
+Note that from the definition (2.5) of M we have
+n
+δ (ν(Λ)n−M ) = δ ϵ nν(Λ) → ∞,
+n n n n
+as n → ∞. This together with Cauchy-Schwarz’ inequality shows that the right-hand side
+in (2.7) is of order o(n2) as n → ∞, completing the proof. □
+
+[PAGE 23]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 23
+2.3. Correction to polynomial. In order to use the reproducing property of K , we will
+n
+show that K♯(·,w) can be corrected to a weighted polynomial in W at little cost.
+n n
+We will consider w = w , and try to find a function u such that
+n w
+(2.10) χ(z)K n ♯(z,w)e n 2 Q(z)−u w (z)
+is a polynomial of degree at most n−1. The correction u (z) should be small both in
+w
+norm and pointwise.
+If we can show that
+(cid:90) (cid:12) (cid:16) (cid:17)(cid:12)2
+(2.11) (cid:12) (cid:12) ∂¯ z χ(z)K n ♯(z,w)e n 2 Q(z) (cid:12) (cid:12) e−nQ(z)dA(z) = O(e−cn),
+C
+for some c > 0, a Ho¨rmander estimate (see [33, Proposition 2.6]) will give the existence of
+u such that
+w
+∥u ∥2 = O(e−c′n),
+w Wn
+for some c′ > 0 and u w (z) = O(zn−1) as |z| → ∞. Since χ(z)K n ♯(z,w)e n 2 Q(z) vanishes
+outside a fixed compact set, it will follow that (2.10) defines a polynomial of degree at
+most n−1.
+The derivative in (2.11) is non-zero only where ∂¯ χ(z) ̸= 0. It follows that it is enough
+z
+to estimate the integral
+(cid:90)
+|K♯(z,w)|2dA(z),
+n
+N
+where N = {z : ∂¯ χ(z) ̸= 0}. From the definition of K♯(z,w) we get the upper bound
+z n
+|K♯(z,w)|2 ≤ K♯(z,z)K♯(w,w) and from local estimates from before K♯(w ,w ) = O(n2).
+n n n n n n
+We consider the function
+F j,n (z) = e −jU λj (z) e n 2 V(z).
+From the definition F is analytic in a neighborhood of Ω. Recall that χ is a smooth
+j,n
+cut-off function equal to 1 on a neighborhood of Ω. We want to show that F j,n (z)e−n 2 Q(z)
+is small on the support of ∂¯χ. On a neighborhood of Γ we have
+|F j,n (z)|2e−nQ(z) = (1+O(e−cj))e−2jU Ω λ(z)enV(z)e−nQ(z).
+We want to say that the function
+−2jUλ(z)+nV(z)−nQ(z),
+Ω
+is large and negative outside a small neighborhood of Ω. To begin with note that the
+function (ν(Λ)n−j)Uλ is zero on Γ and has negative normal derivative. It suffices to study
+Ω
+the function
+G(z) = −2ν(Λ)Uλ(z)+V(z)−Q(z).
+Ω
+We have shown (see (2.9)) that
+∂2G(z) < 0,
+n
+
+[PAGE 24]
+24 JOAKIMCRONVALLANDARONWENNMAN
+and since it vanishes along the boundary together with its first normal derivative it follows
+that, on the set N,
+|F (z)|2e−nQ(z) = O(e−cn),
+j,n
+for some constant c > 0. From the definition of the approximate kernel it is clear that the
+same estimate applies for K♯(z,w).
+n
+The function u can also be estimated pointwise. On the set where χ(z) = 1 we can
+w
+use a subharmonicity estimate cf. [6, Lemma 3.3] and obtain that
+u w (z)e−n 2 Q(z) = O(e−cn),
+with possibly a smaller constant c > 0.
+2.4. Proof of Theorem A. Let n be a sequence along which we have convergence of
+k
+the rescaled kernel c(ζ,η)·k (ζ,η) locally uniformly to a limiting kernel K(ζ,η). From
+n
+Corollary 2.8 we have the upper bound K(ζ,ζ) ≤ B(ζ,ζ).
+We will now prove the opposite inequality, using the approximate reproducing kernel
+K♯. We have since K is the reproducing kernel of the space W that
+n n n
+|f(z)|2
+K (z,z) = sup .
+n ∥f∥2
+f∈Wn\{0} Wn
+We have proven that χK n ♯(·,z n )−u zn e−n 2 Q is a weighted polynomial of degree at most
+n−1. Since u zn e−n 2 Q is small both pointwise and in norm, we get
+K♯(z ,z )2
+n n n
+(2.12) K (z ,z ) ≥ (1+o(1)) .
+n n n ∥K♯(·,z )χ(·)∥2
+n n Wn
+From Theorem 2.5 and Lemma 2.13 we have that
+1
+lim K (z ,z ) = K(ζ,ζ)
+k→∞ (n k ρ(z 0 ))2 n k n k n k
+and
+1
+lim K♯ (z ,z ) = B(ζ,ζ).
+k→∞ (n k ρ(z 0 ))2 n k n k n k
+Lemma 2.13 and Lemma 2.14 gives that
+1
+lim ∥K♯ (·,z )χ(·)∥2 ≤ B(ζ,ζ).
+k→∞ (n k ρ(z 0 ))2 n k n k Wn
+Combining these three results with (2.12) we obtain the lower bound
+K(ζ,ζ) ≥ B(ζ,ζ).
+We have already proved the reversed inequality, which means that K(ζ,ζ) = B(ζ,ζ). Both
+functions are Hermitian-analyticso theyare equalnotonlyon the diagonal, buteverywhere.
+This proves that the limit point in Theorem 2.5 is unique, which completes the proof. □
+
+[PAGE 25]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 25
+3. Soft and Soft/hard edges
+In this section we will prove Theorems B and Theorem C. We recall that Q is a
+real-analytic potential with droplet S subject to the standing assumptions from Section 1.2.
+In particular, the boundary ∂S consists of finitely many real-analytic Jordan curves.
+The following lemma is well known, and plays the same role as as Lemma 2.3 did in
+the hard-edge case.
+Lemma 3.1. The kernel K (z,w) satisfies
+n
+K (z,z) ≤ Cnen(Qˇ(z)−Q(z)), z ∈ C.
+n
+3.1. Limiting kernel at soft edges. We define the rescaled kernel
+1
+k (ζ,η) = K (z ,w )
+n n n n
+n∆Q(z )
+0
+where z and w denote the rescaled variables
+n n
+eiθζ eiθη
+(3.1) z = z + and w = z + ,
+n 0 (cid:112) n 0 (cid:112)
+n∆Q(z ) n∆Q(z )
+0 0
+respectively. Here eiθ is the outer unit normal of S at z .
+0
+The following theorem is proven in [6, Theorem 3.5].
+Theorem 3.2. There exist cocycles c (ζ,η) such that (c ·k )∞ is a normal family. Any
+n n n n=0
+limit point takes the form K(ζ,η) =
+K(ζ,η)e−1
+2
+(|ζ|2+|η|2),
+where K(ζ,η) is Hermitian-entire
+and satisfies the “mass-one inequality”
+(cid:90)
+|K(ζ,η)|2e−|η|2
+dA(η) ≤ K(ζ,ζ)
+C
+as well as the exterior decay estimate
+|K
+(ζ)eζ2/2|
+≤ C , Reζ ≥ 0.
+η η
+Theorem 3.2 gives an embedding theorem in a similar way to what we saw in the Hard
+edge case. Let F2(C) be the Fock space of entire functions with finite norm
+(cid:90)
+∥f∥2 = |f(ζ)|2e−|ζ|2 dA(ζ) < +∞.
+F2(C)
+C
+The Fock space F2(C) is isometrically isomorphic to L2(R) via the Bargmann transform
+B : L2(R) → F2(C) given by
+(cid:90)
+1
+B[F](ζ) =
+eζte−ζ2/2e−t2/4F(t)dt.
+(2π)1/4
+R
+We consider the space H = HC of entire functions with finite Fock space norm
+(cid:90)
+∥f∥2 = |f(ζ)|2e−|ζ|2 dA(ζ) < +∞
+F2(C)
+C
+
+[PAGE 26]
+26 JOAKIMCRONVALLANDARONWENNMAN
+and with the growth restriction
+|f(ζ)eζ2/2|
+≤ C, Reζ ≥ 0.
+We recall the definition of the entire function
+1 (cid:18) z (cid:19) 1 (cid:90) ∞
+Φ(z) = erfc √ = √
+e−t2/2dt.
+2 2 2π
+z
+Theorem 3.3. We have that HC = B[L2(−∞,0)] and hence Hermitian-entire function
+H(ζ,η) = eζη¯Φ(ζ +η¯) is the reproducing kernel of the space HC.
+Proof. We have already that HC is a subspace of F2(C). Hence any f ∈ HC is given by
+f = B[F] with F ∈ L2(R ). From the Paley-Wiener-Schwartz theorem and the growth
+−
+constraint on functions in HC it follows that f is the Bargmann transform of a distribution
+u supported in R . The same argument as in the proof of Theorem 2.7 then shows that
+−
+u = F,sothatinfactHC = B[L2(R
+−
+)]. Itfollowsfrom[30,Proposition5.4]thateζη¯Φ(ζ+η¯)
+is the reproducing kernel of B[L2(R
+−
+)] and so also of HC. □
+By combining Theorems 3.2 and 3.3 we obtain the following corollary. The proof is
+directly parallel with the proof of Corollary 2.8 in the hard-edge case and we omit the
+details.
+Corollary 3.4. Any limiting kernel K
+ζ
+from Theorem 3.2 belongs to the space HC and
+satisfies K(ζ,ζ) ≤ H(ζ,ζ).
+3.2. Limiting kernel soft/hard edge. In [2, Lemma 2.4] it was proven that Lemma
+3.1 also holds in the soft/hard-edge setting. With some minor modifications, the proof of
+Theorem 3.2 then gives the following result. We omit the proof.
+Theorem 3.5. There exist cocycles c (ζ,η) such that (c · k )∞ is a normal family.
+n n n n=0
+Any limit point takes the form K(ζ,η) =
+K(ζ,η)e−1
+2
+(|ζ|2+|η|2),
+where the Hermitian-entire
+function K(ζ,η) satisfies the “mass-one inequality”
+(cid:90)
+|K(ζ,η)|2e−|η|2
+dA(η) ≤ K(ζ,ζ)
+L
+and the exterior decay estimate
+|K
+(ζ)eζ2/2|
+≤ C , Reζ ≥ 0.
+η η
+We denote by F2(L) the space of holomorphic functions on the left half-plane with
+finite norm
+(cid:90)
+|f(ζ)|2e−|ζ|2
+dA(ζ) < +∞,
+L
+and define the space HL as the subspace of F2(L) of entire functions satisfying
+|f(ζ)eζ2/2|
+≤ C, Reζ ≥ 0.
+We have the following characterization of HL.
+
+[PAGE 27]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 27
+Theorem 3.6. The space HL coincides with HC as sets. The reproducing kernel of HL is
+given by HL(ζ,η) = eζη¯Ψ(ζ +η¯), where Ψ is given by (1.8).
+Proof. We begin by showing that HL ⊂ F2(C). Let f be a function in H. From the Paley-
+Wiener-Schwartz theorem it follows that f is the Bargmann transform of a distribution u
+supported on R . It only remains to show that u ∈ L2(R). Since f ∈ F2(L) we get from
+−
+Fubini’s theorem that f(x+iy)e(x+iy)2/2 is in L2(R) as a function of y for a.e. x < 0. For
+such an x, we have that
+0
+(cid:90)
+f(x+iy)e(x+iy)2/2
+=
+exteiyte−t2/4u(t)dt,
+−∞
+with exte−t2/4u(t) ∈ L2(R) by Plancherel’s theorem. From the support of u we see that ext
+is decreasing in x. This gives the inequality
+(cid:90) ∞ (cid:90) ∞
+N(x) :=
+|f(x+iy)|2e−x2−y2
+dy =
+e−2x2 |f(x+iy)e(x+iy)2/2|2dy
+−∞ −∞
+(cid:90) 0
+=
+2πe−2x2 e2xte−t2/2e−t2/4|u(t)|2dt.
+−∞
+It follows N(x) < ∞ for a.e. x ∈ R, and that N(|x|) ≤ N(−|x|). In particular we obtain
+(cid:90) (cid:90)
+1 2
+∥f∥2 = N(x)dx ≤ N(x)dx = 2∥f∥2 < ∞.
+F2(C)
+π π
+F2(L)
+R R
+−
+Since f ∈ F2(C) we have f = B[F] for F in L2(R) and in the same way as above, we get
+that u = F.
+Next we show that B is an isometry
+B : L2(R ,Φ(t)dt) → F2(L).
+−
+We compute the norm of f = B[F] where F ∈ L2(R ,Φ(t)dt),
+−
+0 ∞
+(cid:90) (cid:90) (cid:90)
+dydx
+|f(ζ)|2e−|ζ|2
+dA(z) =
+|B[F](x+iy)|2e−x2−y2
+π
+L −∞−∞
+0 ∞ 0
+(cid:90) (cid:90) (cid:12) (cid:90) (cid:12)2 dydx
+= (cid:12)(2π)−1/4 F(t)ezte−z2/2e−t2/4dt(cid:12) e−x2−y2
+(cid:12) (cid:12) π
+−∞−∞ −∞
+0 ∞ 0
+(cid:90) (cid:90) (cid:12) (cid:90) (cid:12)2 dydx
+= (cid:12) F(t)ezte−t2/4dt(cid:12) e−2x2 √ .
+(cid:12) (cid:12)
+2ππ
+−∞−∞ −∞
+
+[PAGE 28]
+28 JOAKIMCRONVALLANDARONWENNMAN
+0
+Using that (cid:82) F(t)ezte−t2/4dt is the Fourier transform of the function 1R (t)F(t)exte−t2/4
+−
+−∞
+and Plancherel’s theorem we get
+0 ∞
+(cid:90) (cid:90) (cid:90)
+dydx
+|f(ζ)|2e−|ζ|2
+dA(z) = 1R
+(y)|F(y)exye−y2/4|2e−2x2
+2π√
+− 2ππ
+L −∞−∞
+0 0
+(cid:90) (cid:90)
+dxdy
+= |F(y)|2 e−2x2 e2xye−y2/22π√
+2ππ
+−∞ −∞
+0
+(cid:90)
+= |F(y)|2Φ(y)dy,
+−∞
+where the last step follows from a change of variables.
+Let L(ζ,η) = L (ζ) be the reproducing kernel of B[L2(R )] as a subset of F2(L) with
+η −
+norm and inner product from L2(L,e−|ζ|2dA). We get that
+⟨B[F],L ⟩ = ⟨F,B−1[L ]⟩ ,
+η F2(L) η L2(R,Φ(t)dt)
+for any function F ∈ L2(R ,Φ(t)dt). From the definition of the Bargmann transform,
+−
+1 1
+B−1[L
+η
+](t) =
+(2π)1/4
+1R
+−
+(t)etη¯−η¯2/2−t2/4
+Φ(t)
+.
+If we apply the Bargmann transform to both sides we obtain
+0
+(cid:90)
+L (ζ) = √
+1 et(ζ+η¯)e−ζ2/2−η¯2/2−t2/2 1
+dt
+η
+2π Φ(t)
+−∞
+0
+(cid:90)
+1 1
+= eζη¯√ e−(t−ζ−η¯)2/2 dt
+2π Φ(t)
+−∞
+= eζη¯Ψ(ζ +η¯) = HL(ζ,η),
+which is what we wanted to prove. □
+Similarly as in the soft-edge case, the following corollary follows by combining Theo-
+rems 3.5 and 3.6.
+Corollary 3.7. Any limiting kernel K
+η
+from Theorem 3.5 belongs to the space HL and
+satisfies K(ζ,ζ) ≤ HL(ζ,ζ).
+3.3. Approximate kernel and the lower bound. The construction of the approximate
+kernel will be almost the same in the soft and soft/hard edge cases and we will treat both
+cases simultaneously. Let U be the unbounded component of C\S. In the proof we will
+assume that z ∈ ∂U. The other cases can be treated in more or less the same way.
+0
+Let Γ denote the boundary component of U to which z belongs. By assumption Γ is
+0
+real-analytic. We let D denote the unbounded component of C\Γ.
+
+[PAGE 29]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 29
+Let Qˇ be the solution to the obstacle problem on C, that is the largest subharmonic
+function bounded above by Q on C with growth at most log|z|2+O(1) as |z| → ∞. It is
+wellknown thatthe function Qˇ is harmonicin U. We letV be the harmoniccontinuation of
+Qˇ across ∂U and define the holomorphic function eV whose modulus equals eV and which
+is real-valued at z . We can think of the function V as a multi-valued function defined in a
+0
+neighborhood of U with single-valued real part.
+There exists however harmonic functions ω (z) in U which vanish along Γ and are
+n
+equal to constants λ ∈ [0,1] on all the other boundary components of U, such that the
+j,n
+function Ω (z) = ω (z)+iω (z) has the opposite multi-valuedness of nV(z). That is,
+n n (cid:101)n 2
+eΩn(z)+n 2 V(z) can be realized as a single-valued holomorphic function in a neighborhood of
+U. The construction of such functions is standard and we refer to [12] for the details.
+In preparation for the construction of the approximate kernels, we want to construct
+√
+a subharmonic function which is zero on the boundary Γ and has normal derivative ∆Q
+on Γ. We mimic the construction in the hard-edge setting and introduce a measure
+√
+µ = ∆Qds, where ds is arc-length measure on Γ normalized by 1 .
+2π
+The following two lemmas are proven in the same way as Lemmas 2.9 and 2.10, and
+we omit the details.
+Lemma 3.8. There exists a real-analytic Jordan curve Λ in D and a measure ν with
+smooth density on Γ such that ν = µ, where ν denotes the balayage of ν onto C\D.
+(cid:98) (cid:98)
+(cid:112)
+Lemma 3.9. The Green’s potential Uν is zero on Γ and ∂ Uν = ∆Q(z ).
+D ni D 0
+In the same way as in the hard-edge case we define the probability measure λ = ν .
+ν(Λ)
+We can find atomic probability measures λ with atoms of equal size such that
+j
+ejU D λ(z) = ejU D λj(z)(1+O(e−cj)).
+As in Section 2.2, we define holomorphic functions e U λj and eU λ (z) on a neighborhood
+of Γ such that
+e ReU λj (z) = eU D
+λj(z),
+and
+eReU λ (z) = eU D λ(z).
+−jU (z)
+By Remark 2.12, the function e λj is holomorphic on a full neighborhood of D, and
+we moreover have that
+e−jU λ (z) = (1+O(e−cj))e −jU λj (z)
+on a neighborhood of Γ.
+We now have to distinguish between the soft and soft/hard edge. Define the approxi-
+mate kernel K♯(z,w) by
+n
+K n ♯(z,w) = eΩn(z)+Ωn(w)e n 2 (V(z)+V(w))e−n 2 (Q(z)+Q(w)) (cid:88)
+Mn
+h j,n e −j(U λj (z)+U λj (w)) .
+j=mn
+
+[PAGE 30]
+30 JOAKIMCRONVALLANDARONWENNMAN
+with h given by
+j,n
+(3.2) h j,n = (cid:114) n u(j/ √ n) ∆Q(z 0 ) e − 2nν j ( 2 Λ)2,
+2π ν(Λ)
+where
+(cid:40)
+u(t) = 1 (soft-edge case),
+u(t) = Φ(−t/ν(Λ))−1 (soft/hard edge case).
+Asinthehard-edgecasewehavesomefreedomwhenchoosingm andM . Letm = ⌊n1/4⌋.
+n n n
+We let δ = n−1/2logn and choose M as sequence of integers such that
+n n
+M M
+n n
+(3.3) √ → ∞, → 0,
+n δ n
+n
+as n → ∞.
+Lemma 3.10. In the soft-edge case, we have locally uniformly that
+c (ζ,η)
+lim n K♯(z ,w ) = H(ζ,η),
+n→∞ n∆Q(z 0 ) n n n
+where z and w are given by (3.1). Furthermore, for ζ fixed we have
+n n
+(cid:90)
+1
+|K♯(z ,w)|2dA(w) ≤ H(ζ,ζ)+o(1),
+n∆Q(z ) n n
+0
+D(z0,δn)
+as n → ∞.
+Proof. First we get that
+(cid:16)∥(ζ,η)∥(cid:17)
+Ω (z )+Ω (w ) = O √ .
+n n n n
+n
+Next, since ∇(V −Q) = 0 on Γ, Taylor’s formula gives the expansion
+n (cid:16)∥(ζ,η)∥3(cid:17)
+(V(z )+V(w )−Q(z )−Q(w )) = −(Reζ)2−(Reη)2+ig (ζ,η)+O √ ,
+n n n n n
+2 n
+where g
+n
+(ζ,η) is such that eign is a cocycle. Another application of Taylor’s formula to U
+λ
+around the point z gives
+0
+ζ +η¯ (cid:16)∥(ζ,η)∥2(cid:17)
+U (z )+U (w ) = √ +O .
+λ n λ n
+ν(Λ) n n
+Let w ∈ D(z ,δ ) and write w = z + eiθη . Using that |ζ|,|η| = O(logn) we get that
+0 n 0 nρ(z0)
+K n ♯(z n ,w) = eign(ζ,η) (cid:88) Mn h j,n e−(Reζ)2−(Reη)2 e − ν(Λ j ) √ n (ζ+η¯) (cid:16) 1+O (cid:16)lo √ g3 n n(cid:17)(cid:17)
+j=mn
+= eign(ζ,η) (cid:88) Mn h j,n e−(Reζ)2−(Reη)2 e − ν(Λ j ) √ n (ζ+η¯) +O (cid:0) √ nlog3n (cid:1) .
+j=mn
+
+[PAGE 31]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 31
+A Riemann sum approximation using the definition (3.2) of h gives that
+j,n
+1 (cid:88)
+Mn
+h j,n e−(Reζ)2−(Reη)2 e − ν(Λ j ) √ n (ζ+η¯)
+n∆Q(z )
+0
+j=mn
+M√n
+n
+= √ 1 1 (cid:90) e−(Reζ)2−(Reη)2 e −t( ν ζ ( + Λ η¯ ) ) e − 2ν( t Λ 2 )2dt+O(δ n )
+2πν(Λ)
+m√n
+n
+Mn√
+ν(Λ) n
+(cid:90)
+= √
+1 e−(Reζ)2−(Reη)2 e−t(ζ+η¯)e−t
+2
+2
+dt+O(δ n ),
+2π
+mn√
+ν(Λ) n
+where we have used that the derivative of
+e−(Reζ)2−(Reη)2 e−t(ζ+η¯)e−t2/2
+is uniformly bounded by O(η) for t ∈ I
+n
+= [
+ν(Λ
+m
+)
+n√
+n
+,
+ν(Λ
+M
+)
+n√
+n
+]. Rewriting the last integral
+gives that
+1 (cid:16)log3n(cid:17)
+K (z ,w)c (ζ,η) = f (η)+O √ ,
+n n n n,ζ
+n∆Q(z ) n
+0
+where the function f be given by
+n,ζ
+Mn√
+ν(Λ) n
+(cid:90)
+1
+f (η) = G(ζ,η)√
+e−(ζ+η¯+t)2/2dt.
+n,ζ
+2π
+mn√
+ν(Λ) n
+The first claim of the theorem is now obvious since M √n → ∞ and m √n → 0 as n → ∞.
+n n
+(cid:112)
+With the notation w(η) = z +eiθη/ n∆Q(z ), the second claim follows from
+0 0
+(cid:90) (cid:90)
+1 1
+|K♯(z ,w)|2dA(w) = |K♯(z ,w(η))|2dA(η)
+n∆Q(z ) n n (n∆Q(z ))2 n n
+0 0 √
+D(z0,δn) D(z0, ∆Q(z0)logn)
+(cid:90)
+= |f (η)|2dA(η)+o(1)
+ζ
+√
+D(z0, ∆Q(z0)logn)
+(cid:90)
+≤ |H(ζ,η)|2dA(η)+o(1) = H(ζ,ζ)+o(1),
+C
+as n → ∞, where the asymptotic inequality follows from Fatou’s lemma. □
+Lemma 3.11. In the soft/hard-edge case, we have locally uniformly in H that
+c (ζ,η)
+n
+l
+→
+im
+∞ n∆
+n
+Q(z 0 )
+K
+n
+♯(z
+n
+,w
+n
+) = HL(ζ,η)
+
+[PAGE 32]
+32 JOAKIMCRONVALLANDARONWENNMAN
+where z and w are given by (3.1). Furthermore, for ζ fixed we have that
+n n
+(cid:90)
+1
+n∆Q(z )
+|K
+n
+♯(z
+n
+,w)|21
+S
+(w)dA(w) ≤ HL(ζ,ζ)+o(1),
+0
+D(z0,δn)
+as n → ∞.
+Proof. Repeating the argument from Lemma 3.10 verbatim, but using the soft/hard-edge
+definition of h in (3.2), we obtain
+j,n
+Mn√
+ν(Λ) n
+n e− ∆ ig Q n( ( ζ z , 0 η ) ) K n ♯(z n ,w) = √ 1 2π (cid:90) Φ(−t)−1e−(Reζ)2−(Reη)2 e−t(ζ+η¯)e−t 2 2 dt+O (cid:16)lo √ g3 n n(cid:17) .
+mn√
+ν(Λ) n
+Rewriting the integral gives
+c (ζ,η) (cid:16)log3n(cid:17)
+n
+K (z ,w) = f (η)+O √ ,
+n n n,ζ
+n∆Q(z ) n
+0
+where the function f be given by
+n,ζ
+Mn√
+ν(Λ) n
+(cid:90)
+1
+f (η) = G(ζ,η)√
+Φ(−t)−1e−(ζ+η¯+t)2/2dt.
+n,ζ
+2π
+mn√
+ν(Λ) n
+The locally uniform convergence now follows since M √n → ∞ and m √n → 0 as n → ∞.
+n n
+We now turn to the norm estimate. Just as in the hard-edge case, the contribution
+from w = w(η) ∈ D(z ,δ ) such that η ∈ H is negligible. This follows since we have that
+0 n
+|K (z,w)|2 ≤ Cn2, so we get
+n
+(cid:90)
+1 1
+n∆Q(z )
+|K
+n
+♯(z
+n
+,w)|21
+S
+(w)1H(η)dA(w) ≲
+n
+n2δ
+n
+3 = o(1),
+0
+D(z0,δn)
+as n → ∞. The remaining part of the integral can be estimated as in the soft-edge case,
+and we get
+(cid:90) (cid:90)
+1
+n∆Q(z )
+|K
+n
+♯(z
+n
+,w)|21
+S
+(w)1L(η)dA(w) ≤ |f
+n,ζ
+(η)|2dA(η)+o(1)
+0
+D(z0,δn) L
+(cid:90)
+≤ |HL(ζ,η)|2dA(η)+o(1)
+L
+= HL(ζ,ζ)+o(1),
+as n → ∞. This completes the proof. □
+It remains to show that the approximate kernel is small outside the δ -neighborhood
+n
+of the boundary point z . We denote by χ a smooth cut-off function equal to 1 on a
+0
+neighborhood of the unbounded component of C\S. We require that this neighborhood is
+sufficiently small that the kernel K♯(z,w) is well-defined wherever χ does not vanish.
+n
+
+[PAGE 33]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 33
+The following lemma applies to both the soft and soft/hard-edge kernels. The proof is
+inspired by [4].
+Lemma 3.12. For fixed ζ ∈ C we have
+(cid:90)
+1
+|K♯(z ,w)χ(w)|2dA(w) = o(1),
+n∆Q(z ) n n
+0
+C\D(z0,δn)
+as n → ∞.
+Proof. Let z = z . Note that we can write
+n
+(cid:90) (cid:90)
+|K♯(z,w)χ(w)|2dA(w) = χ(w)|S (z,w)|2en(V−Q)(z)en(V−Q)(w)dA(w),
+n 1
+C\D(z0,δn) C\D(z0,δn)
+where S is given by
+1
+(cid:88)
+Mn
+S (z,w) = h e−j(U λ (z)+U λ (w)).
+1 j,n
+j=mn
+In order to estimate the above integral, we define
+a = h and b = b (z,w) = e−j(U λ (zn)+U λ (w)),
+j j,n j j
+where h is defined in (3.2). We now have
+j,n
+(cid:88)
+Mn
+S = a b ,
+1 j j
+j=mn
+and summation by parts gives
+M (cid:88)n−1
+(3.4) S = a B −a B − (a −a )B ,
+1 Mn Mn mn mn−1 j+1 j j
+j=mn
+j
+(cid:80)
+where B = b . The sum B can be written as
+j k j
+k=0
+1−Θj+1
+B = ,
+j
+1−Θ
+where Θ = Θ(z,w) = e−U λ (z)−U λ (w). To estimate the integralin the statementofthe lemma
+we will estimate the integral of each of the terms in (3.4). We will start by considering
+integrals of the form
+(cid:90)
+I = |B |2en(V−Q)(z)en(V−Q)(w)dA(w),
+j j
+Nn
+where N is the intersection of C \ D(z ,δ ) with a small fixed neighborhood N of Γ.
+n 0 n
+To estimate I we integrate over the level curves Γ where (V − Q)(w) = −t2/2 with
+j t
+
+[PAGE 34]
+34 JOAKIMCRONVALLANDARONWENNMAN
+t ∈ (−ϵ,ϵ). For w ∈ Γ with t small, there exists a unique closest point w ∈ ∂S to w, and
+t 0
+an application of Taylor’s formula shows that
+eiθt
+w = w + +O(t2), w ∈ Γ
+0 (cid:112) t
+2 ∆Q(z )
+0
+as t → 0. By Lemma 3.9 we thus find that
+t
+ReU (w) = − +O(t2), w ∈ Γ
+λ t
+2ν(Λ)
+as t → 0. From the local asymptotics of U λ we have that |e−jU λ (zn)| ≤ C ζ , and hence we
+obtain the bound
+|Θ|j ≤ C ζ e −j 2ν( t Λ) +Cjt2 , w ∈ Γ t .
+In addition, we have the elementary bound
+|Θ−1|2 ≳ |z−w|2,
+and combining this with the above we find that
+ϵ
+(cid:90) (cid:90)
+I j ≲ 1 {|z−w|>δn} (w)|z−w|−2ds t (w) e − ν( t Λ j ) +2Ct2j e−nt2/2dt,
+Γt −ϵ
+where ds denotes the arc-length measure on Γ . The first integral is of order O( 1 ). For
+t t δn
+the second integral we have
+√
+ϵ ϵ n
+(cid:90) (cid:90)
+e
+−
+ν(
+t
+Λ
+j
+)
++2Ct2j e−nt2/2dt
+= √
+1 e2Cjt2/ne −
+ν(Λ
+t
+)
+j√ ne−t2/2dt
+n
+√
+−ϵ −ϵ n
+√
+ϵ n
+≲ √ 1 (cid:90) e2ν( j Λ 2 )2ne −1 2 ( ν(Λ j ) √ n +t)2 dt
+n
+√
+−ϵ n
+1 j2
+≲ √ e2ν(Λ)2n.
+n
+Combining the two estimates we obtain I j ≲ δn 1√ n e2ν( j Λ 2 )2n. Using that a2 j ≲ ne − ν(Λ j2 )2n we
+find that
+√
+(cid:90) a2 j |B j |2en(V−Q)(z)en(V−Q)(w)dA(w) ≲ a2 j I j ≲ δ n e − 2ν( j Λ 2 )2n = o(n),
+n
+Nn
+which shows that the integral of the absolute value squared of the first two terms in (3.4)
+are of the right order. It remains to estimate the integral of the absolute value squared of
+the sum in (3.4). To begin with, from Cauchy-Schwarz we have
+(cid:12) (cid:12)2
+(cid:12)
+(cid:12) (cid:12)
+M (cid:88)n−1
+(a j+1 −a j )B j
+(cid:12)
+(cid:12) (cid:12) ≲ M n
+M (cid:88)n−1
+(a j+1 −a j )2|B j |2.
+(cid:12) (cid:12)
+(cid:12)j=mn (cid:12) j=mn
+
+[PAGE 35]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 35
+Using that |a
+j+1
+−a
+j
+| ≲ a
+j
+(
+n
+j + √1
+n
+), we get
+M (cid:88)n−1 M (cid:88)n−1
+(cid:16)j 1 (cid:17)2
+M (a −a )2I ≲ M + √ a2I
+n j+1 j j n n n j j
+j=mn j=mn
+∞
+≲ M n (cid:90) (1+s)2e − 2ν s ( 2 Λ)ds· 1
+δ
+n
+0
+M
+≲ n = o(n),
+δ
+n
+where the last step uses the definition (3.3) of M .
+n
+Outside the neighborhood N, the contribution to the norm of 1 K♯(z ,·) will
+C\D(0,δn) n n
+be small. This is somewhat non-trivial to show, as the approximate kernel may have
+some L2-mass distributed around distant boundary components of S, i.e., around ∂S \Γ.
+However, this mass will be of a lower order than O(n). To see this, we note that
+|e −jU λj (w) | = e−jU D
+λj(w).
+For w ∈ D outside some fixed neighborhood of Γ and ζ ∈ Λ, we have the uniform lower
+bound g (w,ζ) ≥ c > 0. It follows that
+D
+|e −jU λj (w) | = O(e−cj).
+√
+This gives that |S | = O( n), and hence
+1
+(cid:90) (cid:90)
+|χ(w)K♯(z ,w)|2dA(w) = |χ(w)S (z ,w)|2en(V−Q)(zn)+n(V−Q)(w)dA(w)
+n n 1 n
+C\N C\N
+(cid:90) √
+≲ n χ2(w)en(V−Q)(zn)+n(V−Q)(w)dA(w) = O( n).
+C\N
+This completes the proof. □
+3.4. Correction to polynomial. We want to show that the approximate kernel K♯(·,w)
+n
+can be approximated in a suitable way by weighted polynomials. We will consider points
+w = w , and try to find a function u such that
+n w
+(3.5) χ(z)K n ♯(z,w)e n 2 Q(z)−u w (z)
+is a polynomial of degree at most n−1. The correction u w e−n 2 Q should be small both in
+norm and pointwise near z .
+0
+If we can show that
+(cid:90) (cid:12) (cid:16) (cid:17)(cid:12)2
+(3.6) (cid:12) (cid:12) ∂¯ z K n ♯(z,w)e n 2 Q(z)χ(z) (cid:12) (cid:12) e−nQ(z)dA(z) = O(e−cn),
+C
+for some c > 0 a H¨ormander estimate will give the existence of u such that
+w
+∥u ∥2 = O(e−c′n),
+w Wn
+
+[PAGE 36]
+36 JOAKIMCRONVALLANDARONWENNMAN
+for some c′ > 0 and u w (z) = O(zn−1) as |z| → ∞. Since K n ♯(z,w)e n 2 Q(z) = O(zn−1) as
+|z| → ∞ it will follow that (3.5) defines a polynomial of degree at most n−1.
+The derivative in (3.6) is non-zero only where the complex gradient ∂¯ χ(z) ̸= 0. It
+z
+follows that it is enough to estimate the integral
+(cid:90)
+|K♯(z,w)|2dA(z),
+n
+N
+where N = {z : ∂¯ χ(z) ̸= 0}. From the definition of K♯(z,w) and Cauchy-Schwarz’s
+z n
+inequality (for sums) we get |K♯(z,w)|2 ≤ K♯(z,z)K♯(w,w) and from local estimates from
+n n n
+before K♯(w ,w ) = O(n2).
+n n n
+Let us first consider the part of N in the component of S to which z belongs. We use
+0
+the estimate
+K n ♯(z,z) ≲ M n max e−2jU D λ(z)en(V−Q)(z)
+mn≤j≤Mn
+First note that
+en(V−Q)(z) = O(e−cn),
+√
+uniformly on N. Since j < M = O( nlogn) we get that
+n
+K♯(z,z) = O(e−c′n)
+n
+for some other positive constant c′ > 0. On the other components of S the estimates are
+even simpler, since we have
+e−2jU D
+λj(z)
+= O(e−cj),
+uniformly for z ∈ D such that dist(z,∂D) > d > 0. This finalizes the proof of the estimate
+(3.6), and the existence of suitable corrections u follows.
+w
+3.5. Proof of Theorem B and Theorem C. The proofs will now be almost identical to
+the proof of Theorem A. We will outline the steps for Theorem B. The corresponding steps
+for the soft/hard edge are written in parenthesis. In the soft/hard-edge case, H should be
+replaced by HL.
+Let K(ζ,η) be a limit point of the rescaled kernel along the subsequence {n } . From
+k k
+Corollary 3.4 (Corollary 3.7) we get that K(ζ,ζ) ≤ H(ζ,ζ).
+Since K is the reproducing kernel of the space W , we have that
+n n
+|f(z)|2
+K (z,z) = sup .
+n ∥f∥2
+f∈Wn\{0} Wn
+We have proven that K n ♯χ−u zn is a polynomial of degree at most n−1. Since u zn e−n 2 Q is
+small both pointwise near z and in norm we get
+n
+K♯(z ,z )2
+n n n
+(3.7) K (z ,z ) ≥ (1+o(1)) .
+n n n ∥K♯(·,z )χ(·)∥2
+n n Wn
+From Theorem 3.2 (Theorem 3.5) and Lemma 3.10 (Lemma 3.11) we have that
+1
+lim K (z ,z ) = K(ζ,ζ)
+n n n
+k→∞ n k ∆Q(z 0 ) k k k
+
+[PAGE 37]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 37
+and
+1
+lim K♯ (z ,z ) = H(ζ,ζ).
+k→∞ n k ∆Q(z 0 ) n k n k n k
+Lemma 3.10 (Lemma 3.11) and Lemma 3.12 gives that
+1
+lim ∥K♯ (·,z )χ(·)∥2 ≤ H(ζ,ζ).
+k→∞ n k ∆Q(z 0 ) n k n k Wn
+Using these properties together with (3.7) gives the lower bound
+K(ζ,ζ) ≥ H(ζ,ζ).
+We get that any limiting kernel K(ζ,η) is equal to H(ζ,η), which completes the proof. □
+Acknowledgements. The research of Joakim Cronvall was supported by Grant No.
+2024.0309 from the Knut and Alice Wallenberg foundation, and Aron Wennman was
+supported by Odysseus Grant G0DDD23N from Research Foundation Flanders (FWO).
+References
+[1] K. Adhikari and N. K. Reddy, Hole probabilities for finite and infinite Ginibre ensembles, Int. Math.
+Res. Not. IMRN 21 (2017), 6694–6730. MR3719476
+[2] Y. Ameur, A note on normal matrix ensembles at the hard edge, preprint, arXiv:1808.06959 (2018).
+[3] Y. Ameur, C. Charlier, and J. Cronvall, Random Normal Matrices: Eigenvalue correlations near a
+hard wall, J. Stat. Phys. 191 (2024), no. 8, Paper No. 98, 49 pp. MR4783708
+[4] Y. Ameur and J. Cronvall, Szeg˝o type asymptotics for the reproducing kernel in spaces of full-plane
+weighted polynomials, Comm. Math. Phys. 48 (2022), 1–58.
+[5] Y. Ameur, H. Hedenmalm, and N. Makarov, Fluctuations of eigenvalues of random normal matrices,
+Duke Math. J. 159 (2011), no. 1, 31–81. MR2817648
+[6] Y. Ameur, N.-G. Kang, and N. Makarov, Rescaling Ward identities in the random normal matrix
+model, Constr. Approx. 50 (2019), no. 1, 63–127. MR3975882
+[7] Y. Ameur, N.-G. Kang, N. Makarov, and A. Wennman, Scaling limits of random normal matrix
+processes at singular boundary points, J. Funct. Anal. 278 (2020), no. 3, 108340, 46 pp. MR4030288
+[8] S. N. Armstrong, S. Serfaty, and O. Zeitouni, Remarks on a constrained optimization problem for the
+Ginibre ensemble, Potential Anal. 41 (2014), no. 3, 945–958. MR3264829
+[9] A. Avila, Y. Last, and B. Simon, Bulk universality and clock spacing of zeros for ergodic Jacobi
+matrices with absolutely continuous spectrum, Anal. PDE 3 (2010), no. 1, 81–108. MR2663412
+[10] F. Balogh, M. Bertola, S.-Y. Lee, and K. D. T-R McLaughlin, Strong asymptotics of the orthogonal
+polynomials with respect to a measure supported on the plane, Comm. Pure Appl. Math. 68 (2015),
+no. 1, 112–172. MR3280250
+[11] R. Bauerschmidt, P. Bourgade, M. Nikula, and H.-T. Yau, The two-dimensional Coulomb plasma:
+quasi-free approximation and central limit theorem, Adv. Theor. Math. Phys. 23 (2019), no. 4,
+841–1002. MR4063572
+[12] S. R. Bell, The Cauchy transform, potential theory and conformal mapping, Second, Chapman &
+Hall/CRC, Boca Raton, FL, 2016. MR3467031
+[13] R. J. Berman, Determinantal point processes and fermions on polarized complex manifolds: Bulk
+universality, In: Algebraic and analytic microlocal analysis. Springer Proc. Math. Stat., 2018.
+MR3903320
+[14] R. Butez, D. Garc´ıa-Zelada, A. Nishry, and A. Wennman, Universality of outliers in weakly confined
+Coulomb-type systems, Comm. Math. Phys. 406 (2025), no. 6, Paper No. 127, 34 pp. MR4902848
+
+[PAGE 38]
+38 JOAKIMCRONVALLANDARONWENNMAN
+[15] A. Campbell, G. Cipolloni, L. Erd˝os, and H. C. Ji, On the spectral edge of non-Hermitian random
+matrices, Ann. Probab. 53 (2025), no. 6, 2256–2308. MR4988276
+[16] C. Charlier, Hole probabilities and balayage of measures for planar Coulomb gases, preprint,
+arXiv:2311.15285 (2023).
+[17] G. Cipolloni, L. Erd˝os, and D. Schr¨oder, Edge universality for non-Hermitian random matrices,
+Probab. Theory Related Fields 179 (2021), no. 1-2, 1–28. MR4221653
+[18] P. Deift, T. Kriecherbauer, K. T.-R. McLaughlin, S. Venakides, and X. Zhou, Uniform asymptotics
+for polynomials orthogonal with respect to varying exponential weights and applications to universality
+questions in random matrix theory, Comm. Pure Appl. Math. 52 (1999), no. 11, 1335–1425.
+MR1702716
+[19] P. Deift,Universalityformathematicalandphysicalsystems,InternationalCongressofMathematicians.
+Vol. I., Eur. Math. Soc., Zu¨rich, 2007, pp. 125–152. MR2334189
+[20] P. Deift and D. Gioev, Universality at the edge of the spectrum for unitary, orthogonal and symplectic
+ensembles of random matrices, Comm. Pure Appl. Math. 60 (2007), no. 6, 867–910. MR2306224
+[21] P. Duren, E. A. Gallardo-Guti´errez, and A. Montes-Rodr´ıguez, A Paley-Wiener theorem for Bergman
+spaces with application to invariant subspaces, Bull. Lond. Math. Soc. 39 (2007), no. 3, 459–466.
+MR2331575
+[22] B. Eichinger, M. Lukic, and B. Simanek, An approach to universality limits using m-functions, Ann.
+of Math., to appear (2025).
+[23] B. Eichinger, M. Lukic, and H. Woracek, Necessary and sufficient conditions for universality limits,
+preprint, arXiv:2409.18045 (2024).
+[24] L. Erdo˝s, Universality of Wigner random matrices: a survey of recent results, Uspekhi Mat. Nauk 66
+(2011), no. 3(399), 67–198. MR2859190
+[25] L. Erd˝os, S. P´ech´e, J. Ram´ırez, B. Schlein, and H.-T. Yau, Bulk universality for Wigner matrices,
+Commun. Pure Appl. Math. 63 (2010), 895–925. MR2662426
+[26] L. Erdo˝s, H.-T. Yau, and J. Yin, Bulk universality for generalized Wigner matrices, Probab. Theory
+Related Fields 154 (2012), 341–407. MR2981427
+[27] P. J. Forresterand G. Honner, Exact statistical properties of the zeros of complex random polynomials,
+J. Phys. A 32 (1999), no. 16, 2961–2981. MR1690355
+[28] D. Garc´ıa-Zelada, A large deviation principle for empirical measures on Polish spaces: application
+to singular Gibbs measures on manifolds, Ann. Inst. Henri Poincar´e Probab. Stat. 55 (2019), no. 3,
+1377–1401. MR4010939
+[29] J. Ginibre, Statistical ensembles of complex, quaternion, and real matrices, J. Math. Phys. 6 (1965),
+440–449. MR173726
+[30] A. Haimi and H. Hedenmalm, The polyanalytic Ginibre ensembles, J. Stat. Phys. 153 (2013), no. 1,
+10–47. MR3100813
+[31] H. Hedenmalm and N. Makarov, Coulomb gas ensembles and Laplacian growth, Proc. Lond. Math.
+Soc. (3) 106 (2013), no. 4, 859–907. MR3056295
+[32] H. Hedenmalm and A. Wennman, Off-spectral analysis of Bergman kernels, Comm. Math. Phys. 373
+(2020), no. 3, 1049–1083. MR4061405
+[33] , Planar orthogonal polynomials and boundary universality in the random normal matrix model,
+Acta Math. 227 (2021), no. 2, 309–406. MR4366416
+[34] L. Ho¨rmander, The analysis of linear partial differential operators I, Grundlehren der mathematischen
+Wissenschaften, vol. 256, Springer Verlag, Berlin Heidelberg New York Tokyo, 1983. MR1996773
+[35] B. Jancovici, Classical Coulomb systems near a plane wall. I., J. Stat. Phys. 28 (1982), 43–65.
+MR0664124
+[36] A. B. J. Kuijlaars, Universality, The Oxford handbook of random matrix theory, Oxford Univ. Press,
+Oxford, 2011, pp. 103–134. MR2932626
+
+[PAGE 39]
+A DIRECT APPROACH TO EDGE UNIVERSALITY 39
+[37] T. Lebl´e and S. Serfaty, Large deviation principle for empirical fields of log and Riesz gases, Invent.
+Math. 210 (2017), no. 3, 645–757. MR3735628
+[38] S.-Y. Lee and R. Riser, Fine asymptotic behavior for eigenvalues of random normal matrices: ellipse
+case, J. Math. Phys. 57 (2016), no. 2, 023302, 29 pp. MR3450566
+[39] E. Levin and D. S. Lubinsky, Universality limits in the bulk for varying measures, Adv. Math. 219
+(2008), no. 3, 743–779. MR2442052
+[40] D. S. Lubinsky, Universality limits for random matrices and de Branges spaces of entire functions, J.
+Funct. Anal. 256 (2009), no. 11, 3688–3729. MR2514057
+[41] D.S. Lubinsky, A new approach to universality limits involving orthogonal polynomials, Ann. ofMath.
+(2) 170 (2009), no. 2, 915–939. MR2552113
+[42] ,UniversalitytypelimitsforBergmanorthogonalpolynomials,Comput. MethodsFunct. Theory
+10 (2010), 135–154. MR2676447
+[43] E. B. Saff and V. Totik, Logarithmic potentials with external fields, Grundlehren der mathematischen
+Wissenschaften, vol. 316, Springer-Verlag, Berlin, 1997. Appendix B by Thomas Bloom. MR1485778
+[44] S.-M. Seo, Edge behavior of two-dimensional Coulomb gases near a hard wall, Ann. HenriPoincar´e23
+(2022), no. 6, 2247–2275. MR4420573
+[45] T. Shirai, Ginibre-type point processes and their asymptotic behavior, J. Math. Soc. Japan 67 (2015),
+no. 2, 763–787. MR3340195
+[46] A. Soshnikov, Universality at the edge of the spectrum in Wigner random matrices, Comm. Math.
+Phys. 207 (1999), 697–733. MR1727234
+[47] T. Tao and V. Vu, Random matrices: universality of local eigenvalue statistics, Acta Math. 206
+(2011), no. 1, 127–204. MR2784665
+[48] , Random matrices: universality of local spectral statistics of non-Hermitian matrices, Ann.
+Probab. 43 (2015), no. 2, 782–874. MR3306005
+[49] G. Tian, On a set of polarized Ka¨hler metrics on algebraic manifolds, J. Differential Geom. 32 (1990),
+no. 1, 99–130. MR1064867
+[50] V. Totik, Christoffel functions on curves and domains, Trans. Amer. Math. Soc. 362 (2010), no. 4,
+2053–2087. MR2574887
+[51] C. A. Tracy and H. Widom, Level-spacing distributions and the Airy kernel, Comm. Math. Phys.
+159 (1994), no. 1, 151–174. MR1257246
+[52] , Level spacing distributions and the Bessel kernel, Comm. Math. Phys. 161 (1994), no. 2,
+289–309. MR1266485
+[53] E. P. Wigner, On the distribution of the roots of certain symmetric matrices, Ann. of Math. (2) 67
+(1958), 325–327. MR95527
+[54] K. Z˙yczkowski and H.-J. Sommers, Truncations of random unitary matrices, J. Phys. A 33 (2000),
+no. 10, 2045–2057. MR1748745
+Joakim Cronvall Aron Wennman
+Department of Mathematics Department of Mathematics
+KU Leuven, Belgium KU Leuven, Belgium
+joakim.cronvall@kuleuven.be aron.wennman@kuleuven.be

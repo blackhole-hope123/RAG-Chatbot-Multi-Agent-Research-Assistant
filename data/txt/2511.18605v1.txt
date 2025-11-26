@@ -1,0 +1,552 @@
+[PAGE 1]
+A NECESSARY AND SUFFICIENT CONDITION FOR HO¨LDER-CLASS
+SOLUTIONS TO THE COMPLEX MONGE–AMPE`RE EQUATION
+ANNAPURNA BANIK
+Abstract. We provide a necessary and sufficient condition for the existence of Ho¨lder con-
+tinuous solutions to the complex Monge–Amp`ere equation on bounded domains in Cn. This
+condition is motivated by a paper by S.-Y. Li. We also prove a result on the regularity of
+solutions to the complex Monge–Amp`ere equation on general B-regular domains in Cn.
+1. Introduction and statement of main results
+Let Ω ⊊ Cn, n ≥ 2, be a bounded domain. Given two functions ϕ ∈ C(∂Ω;R) and f ∈
+C(Ω), f ≥ 0, the Dirichlet problem for the complex Monge–Amp`ere equation is the non-linear
+boundary-value problem that seeks a function u ∈ C(Ω;R) such that
+(ddcu)n := ddcu∧···∧ddcu = fV , u ∈ psh(Ω)∩C(Ω), (1.1)
+n
+(cid:124) (cid:123)(cid:122) (cid:125)
+n factors
+u| = ϕ.
+∂Ω
+Here, d = (∂ +∂) is the exterior derivative, dc := i(∂ −∂), and V is defined as
+n
+V := (i/2)n(dz ∧dz )∧···∧(dz ∧dz ).
+n 1 1 n n
+When u| ∈/ C2(Ω;R), the left-hand side of (1.1) must be interpreted as a current of bidegree
+Ω
+(n,n). That this makes sense when u ∈ psh(Ω) ∩ C(Ω) was established by Bedford–Taylor
+in their seminal paper [3], where they established an existence and uniqueness theorem for
+(1.1) with continuous data (f,ϕ) for strongly pseudoconvex domains. Later, Bl(cid:32)ocki [5] showed
+that such a theorem holds true in a much larger class of domains, namely, B-regular domains
+(see Section 2.3 for the definition and further discussion). There is extensive literature on the
+complex Monge–Amp`ere equation (too numerous to discuss here) in complex analysis, and also
+in complex geometry; the reader is referred to [3, 6, 7, 17, 13] and the references therein.
+The regularity theory for the complex Monge–Amp`ere equation is of great interest. Loosely
+speaking, this concerns determining—assuming ∂Ω “nice” enough—when the solution to (1.1)
+has some regularity (e.g., H¨older continuity), for all sufficiently regular data (f,ϕ). The first
+such result was proved by Bedford–Taylor [3] for Ω strongly pseudoconvex. We refer the reader
+to [9, 18, 12, 8, 14, 2, 19, 20] for further work on this subject. There are many applications
+of the complex Monge–Amp`ere equation in complex geometry; see the survey [21]. There have
+been relatively fewer applications of the complex Monge–Amp`ere equation on domains Ω ⊊ Cn
+outside the realm of PDEs (for Ω not the unit ball in Cn). This is largely due to the need for
+regularity results for solutions to (1.1); see [18, 1, 4] for some applications on domains in Cn.
+An interesting advance in this subject was made by S.-Y. Li [18], who proved a H¨older-
+regularity result—in the spirit of the one by Bedford–Taylor [3]—for (1.1) on weakly pseudo-
+convex domains. He studied the Dirichlet problem (1.1) on domains that admit a uniformly
+strictly plurisubharmonic function ρ ∈ psh(Ω)∩C(Ω) (possibly non-smooth), which is the basis
+for a sufficient condition for the H¨older regularity of solutions to (1.1). In this paper, we show
+that such a condition is also necessary. With these words, we state
+2020 Mathematics Subject Classification. Primary: 32W20, 32U05 ; Secondary: 32U10, 32T40.
+Key words and phrases. Complex Monge–Amp`ere equation, Ho¨lder regular solution, B-regular domains.
+1
+5202
+voN
+32
+]VC.htam[
+1v50681.1152:viXra
+
+[PAGE 2]
+2 ANNAPURNABANIK
+Theorem 1.1. Let Ω ⊊ Cn be a bounded domain. The following are equivalent:
+(a) There exist ε ∈ (0,1] and a function ρ ∈ psh(Ω)∩C0,ε(Ω) such that Ω = ρ−1(−∞,0),
+∂Ω = ρ−1{0}, and ρ(·)−∥·∥2 ∈ psh(Ω).
+(b) There exists ε ∈ (0,1] such that Ω admits a (unique) solution u to the Dirichlet problem
+(1.1) of class C0,ε(Ω), for any ϕ ∈ C1,1(∂Ω;R) and for any f such that either f ≡ 0 or
+f > 0 with f ∈ C0,ε(Ω).
+The condition (a) is strongly motivated by Li [18] as alluded to above. In fact, the “harder”
+implication (a)⇒(b) in Theorem 1.1 is essentially [18, Corollary 2.2]. However, we shall prove
+a useful generalization of [18, Corollary 2.2]—see Theorem 3.2—from which this implication
+also follows. An essential discussion on these matters is deferred to Remark 3.3. Domains that
+satisfy condition (a) in Theorem 1.1 are abundant; this will be discussed in Section 4.
+We must mention that in order to prove this theorem, no assumptions on the regularity of
+∂Ω are required a priori. In what follows, ϕ ∈ C1,1(∂Ω) means that it is the restriction to ∂Ω of
+a C1,1-smooth function defined on an open neighbourhood of ∂Ω. Also note, condition (a) (and,
+equivalently, condition (b)) implies that Ω is pseudoconvex. Since Theorem 1.1 focuses on f ≡ 0
+or f > 0 and ϕ ∈ C1,1(∂Ω), two remarks are in order:
+Remark 1.2. We can establish a more general result than Theorem 1.1 by relaxing the condition
+onf,butdoingsoresultsinastatementinvolvingf1/n thatismoretechnical,whilewepreferthe
+more aesthetic result. Moreover, we are motivated by the applications of the regularity theory
+for the complex Monge–Amp`ere equation outside the realm of PDEs, where the conditions on
+f as stated in Theorem 1.1 are more frequently encountered (e.g., f ≡ 0 relates to the Perron–
+Bremermann envelope). Furthermore, the case when f ≥ 0 will be discussed in connection with
+a more general result as alluded to above—see Theorem 3.2 (and also Theorem 1.4).
+Remark 1.3. The choice for the regularity of the boundary data ϕ in Theorem 1.1 is natural.
+Firstly, one sees from the proofs in [18, 12] that the description for a class of boundary data that
+arestrictlylessregularthanC1,1(∂Ω),andforwhichthesolutiontotheDirichletproblem(1.1)is
+in H¨older class, would be quite technical. Secondly, in most applications of the regularity theory
+for the Dirichlet problem outside the realm of PDEs, one usually works with ϕ ∈ C∞(∂Ω)—see
+[18, 21, 1, 4], for instance.
+In addition to proving one of the implications of Theorem 1.1, Theorem 3.2 has an amusing
+consequence, which is our second main result. Suppose Ω ⊊ Cn is a B-regular domain. As
+mentionedearlierinthissection, Ωadmitsauniquesolutionto(1.1)foralladmissible(f,ϕ); see
+Result2.4. However,ingeneral,itwasnotknownwhetherthesesolutionsareH¨oldercontinuous,
+even when f, ϕ are very regular. Recently, Bharali–Masanta [4] provided a negative result in
+thisdirection. SeeSection4formoredetails, whichwillalsosuggestthatitismeaningfultoask:
+is there a (concave) modulus of continuity ω—that depends only on Ω—such that (1.1) has a
+solution in psh(Ω)∩C (Ω) for all admissible data (f,ϕ)? (See (3.1) for the definition of C (Ω).)
+ω ω
+Theorem 3.2 addresses this question and leads to an affirmative answer as stated below. To the
+best of our knowledge, no such regularity result for solutions to the complex Monge–Amp`ere
+equation on general B-regular domains is known in the literature.
+Theorem 1.4. Let Ω ⊊ Cn be a B-regular domain. Then, there exists a modulus of continuity
+ω such that Ω admits a solution u to (1.1) of class C (Ω) for any ϕ ∈ C1,1(∂Ω;R) and for any
+ω
+f ≥ 0 satisfying f1/n ∈ C (Ω).
+ω
+2. Analytical preliminaries
+In this section, we note some important definitions and facts that are relevant to our proofs.
+
+[PAGE 3]
+HO¨LDER SOLUTIONS TO THE COMPLEX MONGE–AMPE`RE EQUATION 3
+2.1. Common notations. We write down a list of recurring notations (some of which were
+used without comment in the previous section). In this list, Ω denotes a domain in Cn.
+(1) psh(Ω) denotes the class of all plurisubharmonic functions defined on Ω.
+(2) Given a C2-smooth function ψ : Ω → C, (H ψ)(z) is the complex Hessian of ψ at z ∈ Ω.
+C
+(3) For v ∈ Rd, ∥v∥ denotes the Euclidean norm. Given a set non-empty set S ⊂ Rd,
+diam(S) := sup{∥a−b∥ : a,b ∈ S}.
+(4) Let S(̸= ∅) ⊂ Cn. For fixed j ∈ N, β ∈ (0,1], Cj,β(S) is the class of all functions that are
+continuouslydifferentiabletoorderj andwhosej-thpartialderivativessatisfyauniform
+H¨older condition with exponent β. C(S) denotes the class of continuous functions. The
+subclasses Cj,β(S;R) ⊂ Cj,β(S) and C(S;R) ⊂ C(S) consist of R-valued functions.
+2.2. The complex Monge–Amp`ere operator. We briefly recall some basic facts about the
+complex Monge–Amp`ere operator (ddc(·))n, as featured in (1.1), which will be relevant to the
+proof of Theorem 3.2. Let Ω ⊂ Cn be a domain. Let M (Ω) denotes the class of currents on
+n
+Ω of bidegree (n,n) and of order 0, equipped with the usual topology of weak convergence. It
+is well known that elements of M (Ω) are identified with (n,n)-differential forms with measure
+n
+coefficients.
+Firstly, an easy computation yields, for any C2-smooth function U on Ω,
+(ddcU)n := ddcU ∧···∧ddcU = A (detH U)V , where A := 4nn!. (2.1)
+n C n n
+(cid:124) (cid:123)(cid:122) (cid:125)
+n factors
+Suppose U ∈ psh(Ω) ∩ C2(Ω), then detH U ≥ 0. Therefore, by (2.1), (ddcU)n is a positive
+C
+(n,n)-current and hence is in M (Ω). Bedford–Taylor [3, Proposition 2.3] showed that there
+n
+exists a unique continuous operator
+(ddc(·))n : psh(Ω)∩C(Ω) → M (Ω)
+n
+that extends (ddc(·))n| (which is to be understood in the usual sense as in (2.1)).
+psh(Ω)∩C2(Ω)
+As psh(Ω) ∩ C2(Ω) is dense in psh(Ω) ∩ C(Ω), (ddcu)n is a positive (n,n)-current for every
+u ∈ psh(Ω)∩C(Ω). For more details about (ddc(·))n, see, for instance, [3], [5], [13].
+2.3. The complex Monge–Amp`ere equation on B-regular domains. We begin this sec-
+tion with a result of Sibony [22] that encodes the definition of B-regular domains.
+Result 2.1 (paraphrasing[22, Th´eor`eme2.1]). Let Ω ⊊ Cn be a bounded domain. The following
+are equivalent.
+(a) For each ζ ∈ ∂Ω, Ω admits a strong plurisubharmonic barrier, i.e., there exists v ∈
+ζ
+psh(Ω) such that
+lim v (z) = 0 and limsupv | < 0.
+ζ ζ Ω\{ζ}
+Ω∋z→ζ
+(b) Ω admits an exhaustion ψ ∈ psh(Ω)∩C∞(Ω)∩C(Ω) with ψ| ≡ 0 such that
+∂Ω
+(cid:88)
+n ∂2ψ
+v v ≥ ∥v∥2, ∀v = (v ,··· ,v ) ∈ Cn.
+j k 1 n
+∂z ∂z
+j k
+j,k=1
+(c) For every function f ∈ C(Ω;R), there exists v ∈ psh(Ω)∩C(Ω) such that v| = f.
+∂Ω
+Definition 2.2. A bounded domain Ω ⊊ Cn is said to be B-regular if it satisfies any of the
+equivalent conditions stated in Result 2.1.
+
+[PAGE 4]
+4 ANNAPURNABANIK
+Remark 2.3. In [22], Sibony introduced the notion of B-regularity of the boundary ∂Ω of a
+bounded domain Ω ⊊ Cn. In fact, ∂Ω being B-regular, as defined in [22], is equivalent to each
+of the conditions stated in Result 2.1 under the assumption that ∂Ω is C1-smooth—see [22,
+Th´eor`eme 2.1]. However, we retain Definition 2.2 in its form as it will be useful for our proofs.
+In particular, some of our arguments rely on the results in [5], where B-regularity of Ω is defined
+as in Definition 2.2—see [5, p. 728].
+We shall now state the result by Bl(cid:32)ocki [5], as alluded to in Section 1, regarding the existence
+and uniqueness of solution to (1.1) on B-regular domains. To do so, we first define the following
+Perron–Bremermann family: given ϕ ∈ C(∂Ω;R), f ∈ C(Ω) with f ≥ 0,
+B (cid:98)(ϕ,f) := {v ∈ psh(Ω)∩C(Ω) : v|
+∂Ω
+= ϕ, (ddcv)n ≥ fV
+n
+}. (2.2)
+Result 2.4 (paraphrasing [5, Theorem 4.1]). Let Ω ⊊ Cn be a B-regular domain. Let ϕ ∈
+C(∂Ω;R) and f ∈ C(Ω) with f ≥ 0. Then, there exists a unique solution u ∈ psh(Ω)∩C(Ω) to
+the Dirichlet problem (1.1), where the solution can be taken of the form
+u(z) = sup{v(z) : v ∈ B (cid:98)(ϕ,f)}.
+The above result is strongly related to [3, Theorem 8.3]. We mention that certain other
+Perron–Bremermann families corresponding to continuous data (f,ϕ)—which are larger than
+the one defined by (2.2)—are also considered in the literature to describe the solution to (1.1);
+see, for example, [3, 18, 14]. We note a couple of such families that appear frequently:
+F(ϕ,f) := {v ∈ psh(Ω)∩C(Ω) : v| ≤ ϕ, (ddcv)n ≥ fV },
+∂Ω n
+B(ϕ,f) := {v ∈ psh(Ω)∩C(Ω) : limsupv| ≤ ϕ, (ddcv)n ≥ fV }. (2.3)
+∂Ω n
+The following proposition asserts that the upper envelopes of all Perron–Bremermann families
+defined above coincide in the case of B-regular domains. We conclude this section stating the
+result; the proof is straightforward and will be omitted.
+Proposition 2.5. Let Ω ⊊ Cn be a B-regular domain. Let ϕ ∈ C(∂Ω;R) and f ∈ C(Ω) with
+f ≥ 0. Then,
+sup{v(z) : v ∈ B (cid:98)(ϕ,f)} = sup{v(z) : v ∈ F(ϕ,f)} = sup{v(z) : v ∈ B(ϕ,f)} ∀z ∈ Ω.
+3. The proof of Theorem 3.2
+This section is devoted to proving Theorem 3.2, the more general as alluded to in Section 1.
+Among other things, this result provides the proof of one of the implications in Theorem 1.1.
+We need the following definitions before we state this result.
+Definition 3.1. A function ω : [0,∞) → [0,∞) is called a modulus of continuity if it is concave,
+monotone increasing, and such that lim ω(x) = ω(0) = 0.
+x→0+
+With ω as above, we define
+C (Ω) := {ψ ∈ C(Ω) : ∃C > 0 such that |ψ(x)−ψ(y)| ≤ Cω(∥x−y∥) ∀x,y ∈ Ω}. (3.1)
+ω
+Theorem 3.2. Let Ω ⊊ Cn be a bounded domain. Assume that there exists a modulus of
+continuity ω and a function ρ ∈ psh(Ω)∩C (Ω) such that Ω = ρ−1(−∞,0), ∂Ω = ρ−1{0}, and
+ω
+ρ(·)−∥·∥2 ∈ psh(Ω). Then, Ω admits a solution u to (1.1) of class C (Ω) for any ϕ ∈ C1,1(∂Ω;R)
+ω
+and for any f ≥ 0 satisfying f1/n ∈ C (Ω).
+ω
+Remark 3.3. As discussed in Section 1, the above theorem is strongly motivated by the work of
+Li [18]. In particular, our sufficient condition involving a function ρ ∈ psh(Ω)∩C(Ω) is inspired
+by [18, Corollary 2.2]. A careful reading of the proofs in [18] indicates that the proof of [18,
+Corollary 2.2] relies on [18, Proposition 2.1]. Despite the connection of Theorem 3.2 with [18]
+
+[PAGE 5]
+HO¨LDER SOLUTIONS TO THE COMPLEX MONGE–AMPE`RE EQUATION 5
+and a seeming similarity in the proofs, we feel that Theorem 3.2 requires a detailed proof. This
+is because there seems to be a slight lack of clarity in the proof of [18, Proposition 2.1]. For
+instance:
+(a) What is referred to as “v” in the statement of [18, Proposition 2.1] is not the function
+v defined at the beginning of the proof of this proposition; it is—per the discussion on
+[18, p. 122]—the upper-semicontinuous regularization of a certain function “u” defined
+on p. 122. However, as defined, this u is manifestly H¨older continuous and needs no
+regularization. For the same reason, furthermore, the subsequent long argument for
+why u is H¨older continuous on Ω is unnecessary.
+(b) The above-mentioned function u is given as the upper envelope of a certain family; see
+[18, p. 122]. It is not clear why (ddcu)n = fV , despite the reference to [3], because the
+n
+latter family seems too small for the intended purpose.
+Adapting the ideas of [18, Proposition 2.1] and [3, Theorem 6.2], we give a thorough proof of
+Theorem 3.2. The next two lemmas will be useful for the proof.
+Lemma 3.4. Let Ω ⊊ Cn be a bounded domain and let ψ ∈ C1,1(Ω;R). Suppose that Ω admits
+ρ ∈ psh(Ω)∩C(Ω) such that Ω = ρ−1(−∞,0), ∂Ω = ρ−1{0}, and ρ(·)−∥·∥2 ∈ psh(Ω). Then,
+there exists K > 0, large enough, such that ψ(·)+Kρ(·) ∈ psh(Ω)∩C(Ω).
+Lemma 3.5 (Ha–Khanh, [14, Lemma 3.4]). Let M ∈ M (C) be a non-negative, n×n Her-
+n×n
+mitian matrix and let β ≥ 0. Then,
+n
+det(M+βI n ) ≥ (cid:88) βk(detM) n− n k ,
+k=0
+where I ∈ M (C) denotes the identity matrix.
+n n×n
+The proof of Theorem 3.2. We fix a ϕ ∈ C1,1(∂Ω;R) and an f ≥ 0 satisfying f1/n ∈ C (Ω). As
+ω
+we recall from Section 2.3,
+B (cid:98)(ϕ,f) = {v ∈ psh(Ω)∩C(Ω) : v|
+∂Ω
+= ϕ, (ddcv)n ≥ fV
+n
+}. (3.2)
+Let u be the upper envelope of this Perron–Bremermann family, i.e.,
+u(z) = sup{v(z) : v ∈ B (cid:98)(ϕ,f)}, z ∈ Ω. (3.3)
+We shall present the proof in the following four steps. In the first step, we explain why the
+function u as defined in (3.3) solves (1.1). In the subsequent steps, we will show that u ∈ C (Ω).
+ω
+Step 1. Showing that u solves the Dirichlet problem (1.1)
+First, we note that for each ζ ∈ ∂Ω, Ω admits a strong plurisubharmonic barrier v . Define
+ζ
+v (z) := −∥z−ζ∥2+ρ(z), ∀z ∈ Ω.
+ζ
+Clearly, given the assumptions on ρ, v is a strong plurisubharmonic barrier for each ζ ∈ ∂Ω.
+ζ
+So, by Result 2.1, Ω is a B-regular domain. Thus, by Result 2.4, the function u ∈ psh(Ω)∩C(Ω)
+as defined by (3.3) solves the Dirichlet problem (1.1) with data (f,ϕ) as fixed above.
+Step 2. Showing that there exists K > 0 such that |u(z) − u(ζ)| ≤ Kω(∥z − ζ∥) for all
+(z,ζ) ∈ Ω×∂Ω
+We extend ϕ to a function in C1,1(Ω;R) and call it ϕ as well. By Lemma 3.4, there is K > 0
+such that both of the functions
+v(z) := ϕ(z)+Kρ(z) and v(z) := −ϕ(z)+Kρ(z)
+(cid:101)
+
+[PAGE 6]
+6 ANNAPURNABANIK
+are in psh(Ω)∩C(Ω). And moreover, we can choose K so large that (ddcv)n ≥ fV . Clearly,
+n
+v ∈ B (cid:98)(ϕ,f) and hence v ≤ u. Also, u+v
+(cid:101)
+∈ psh(Ω)∩C(Ω) and (u+v
+(cid:101)
+)|
+∂Ω
+= 0. Therefore,
+v ≤ u ≤ −v on Ω and u| = v| = −v| = ϕ, (3.4)
+(cid:101) ∂Ω ∂Ω (cid:101)∂Ω
+where the second inequality holds because of the maximum principle for plurisubharmonic func-
+tions. Now, as ω is concave and ω(0) = 0, there exists c > 0 such that
+ω(x) ≥ cx near 0 ∈ R.
+So, we must have ϕ ∈ C (Ω) and hence v,v ∈ C (Ω). Thus, using (3.4), there exists K > 0
+ω (cid:101) ω 1
+such that
+|u(z)−u(ζ)| ≤ K ω(∥z−ζ∥) ∀(z,ζ) ∈ Ω×∂Ω. (3.5)
+1
+Step 3. Constructing auxiliary functions V : Ω → R for τ ∈ Cn, ∥τ∥ small, such that
+τ
+V
+τ
+∈ B (cid:98)(ϕ,f)
+For τ ∈ Cn, ∥τ∥ small enough, we define
+v (z) := u(z+τ)+C ω(∥τ∥)∥z∥2−K ω(∥τ∥)−K′ω(∥τ∥) ∀z ∈ Ω−τ, (3.6)
+τ f 1
+where C > 0 is a constant (that depends only on f) to be determined later (see (3.10)), K > 0
+f 1
+is given by (3.5), and K′ > 0 is so chosen that K′ > C sup ∥z∥2.
+f z∈Ω
+Now, using (3.5) and (3.6), we get
+v (z) ≤ u(z)+(C ∥z∥2−K′)ω(∥τ∥) ≤ u(z) ∀z ∈ ∂(Ω−τ)∩Ω, (3.7)
+τ f
+where the second inequality is due to the choice of K′ as above.
+We now appeal to the following standard construction—which is due to Walsh [23]—to
+complete the proof. Define for τ ∈ Cn, ∥τ∥ small enough,
+(cid:40)
+u(z) if z ∈ Ω\(Ω−τ),
+V : Ω → R, V (z) :=
+τ τ
+max{u(z),v (z)} if z ∈ Ω∩Ω−τ.
+τ
+In view of (3.7), it is easy to see that V is well-defined and is in psh(Ω)∩C(Ω). We claim that
+τ
+V
+τ
+∈ B (cid:98)(ϕ,f).
+Note, by (3.5), we get v (ζ) ≤ u(ζ) for each ζ ∈ ∂Ω∩(Ω−τ). Therefore,
+τ
+V (ζ) = u(ζ) = ϕ(ζ) ∀ζ ∈ ∂Ω,
+τ
+by the definition of V . Thus, to establish the above claim, it remains to show that (ddcV )n ≥
+τ τ
+fV . In view of [3, Proposition 2.8], to establish the latter, it suffices to show that
+n
+(ddcv )n ≥ fV on Ω∩(Ω−τ). (3.8)
+τ n
+We shall now choose C > 0 as introduced in (3.6). Let c > 0 be such that
+f f
+|f1/n(x)−f1/n(y)| ≤ c ω(∥x−y∥) ∀x, y ∈ Ω. (3.9)
+f
+Let A > 0 be the constant as given by (2.1) so that (ddcU)n = A (detH U)V for any
+n n C n
+U ∈ C2(Ω). Let
+(cid:18)
+n
+(cid:19)1/k
+C > max A −1/nc (3.10)
+f n f
+k=1,···,n k
+This choice of C will ensure that (3.8) can be established, as we shall see below in this step.
+f
+Let u (·), ϵ > 0, be the standard regularization of u(·) (see, for instance, [16, Chapter 2]).
+ϵ
+Let us take a sequence {ϵ } that decreases to 0 and write u := u . Technically speaking, in
+ν ν ϵν
+order to deduce (3.13), we must now fix an arbitrary subsequence of {u } but, without loss of
+ν
+generality (and for simplicity of notation), we shall refer to the latter as {u }. It is a standard
+ν
+argumentfollowingfromthedefinitions(see,[15,ChaptersIII-IV],forinstance)thatthereexists
+
+[PAGE 7]
+HO¨LDER SOLUTIONS TO THE COMPLEX MONGE–AMPE`RE EQUATION 7
+a sequence {ν } ⊂ Z such that the right-hand side of the following equation (where the limit
+j +
+is stated is in the weak sense) is convergent a.e.
+(ddcv )n = lim (cid:0) ddc(cid:0) u (·+τ)+C ω(∥τ∥)∥·∥2(cid:1)(cid:1)n . (3.11)
+τ
+j→∞
+νj f
+Now, owing to convergence a.e. we have:
+lim
+(cid:0) ddc(cid:0)
+u (·+τ)+C
+ω(∥τ∥)∥·∥2(cid:1)(cid:1)n
+j→∞
+νj f
+(cid:0) (cid:1)
+= A lim det H u (·+τ)+C ω(∥τ∥)I
+n
+j→∞
+C νj f n
+n
+≥ A lim (cid:16)(cid:88) Ckω(∥τ∥)kdet (cid:0) H u (·+τ) (cid:1)n− n k(cid:17) (by Lemma 3.5)
+n
+j→∞
+f C νj
+k=0
+n
+= f(·+τ)+A n (cid:88) A n n k−1 C f kω(∥τ∥)kf n− n k (·+τ), (3.12)
+k=1
+wherethefirstequalityandthefirstinequalityholda.e. while(duetothedominatedconvergence
+theorem) in (3.12), the limits are taken in the weak sense. From (3.11) and (3.12) and the fact
+that {ϵ } was arbitrary, we have
+ν
+n
+(ddcv τ )n ≥ f(·+τ)+A n (cid:88) A n n k−1 C f kω(∥τ∥)kf n− n k (·+τ) (3.13)
+k=1
+(also see [14, inequality (3.10)]). Again, by (3.9) and (3.10) we have
+n (cid:18) (cid:19)
+f(z) ≤ f(z+τ)+ (cid:88) n k ck f ω(∥τ∥)kf n− n k (z+τ)
+k=1
+n
+≤ f(z+τ)+ (cid:88) A n n k C f kω(∥τ∥)kf n− n k (z+τ) ∀z ∈ Ω∩(Ω−τ). (3.14)
+k=1
+Combining (3.14) and (3.13), we can establish (3.8). This implies that (ddcV )n ≥ fV and
+τ n
+hence V
+τ
+∈ B (cid:98)(ϕ,f).
+Step 4. Showing that u ∈ C (Ω)
+ω
+Let z,z′ ∈ Ω, ∥z −z′∥ be small enough, and write τ := z′ −z. Now, V
+τ
+∈ B (cid:98)(ϕ,f) by Step 3.
+Note that z ∈ Ω∩Ω−τ. So we must get
+v (z) ≤ V (z) ≤ u(z).
+τ τ
+Then, in view of (3.6), the above inequality gives
+u(z′)−u(z) ≤ (K +K′)ω(∥τ∥)−C ω(∥τ∥)∥z∥2 ≤ (K +K′)ω(∥z−z′∥).
+1 f 1
+Reversingz andz′ andproceedingexactlyasabove,weconcludethatu ∈ C (Ω). Thiscompletes
+ω
+the proof. □
+4. The proofs of Theorem 1.1 and Theorem 1.4
+Before we prove Theorem 1.1, we must mention that domains that satisfy condition (a) in
+this theorem are abundant. Clearly, any bounded strongly pseudoconvex domain will satisfy
+this condition. Moreover, any smoothly bounded pseudoconvex domain of finite type in C2, or
+smoothly bounded convex domain of finite type in Cn, satisfies condition (a). This follows from
+[11, Theorem A] or [11, Theorem 4.1], as appropriate, combined with a construction presented
+in the proof of [11, Proposition 5.1]. (Also see [18, Remark 1].) The form that the consequences
+
+[PAGE 8]
+8 ANNAPURNABANIK
+of [11, Theorem A, Theorem 4.1] take allows one to add to the list of domains in Cn, n ≥ 3,
+that satisfy condition (a). The last point will be discussed in a forthcoming work.
+The proof of Theorem 1.1. The implication (a) ⇒ (b) follows from Theorem 3.2. To see this,
+take ω(t) := tε, t ≥ 0, and use the fact that whenever f ≡ 0 or f > 0,
+f ∈ C0,ε(Ω) ⇔ f1/n ∈ C0,ε(Ω).
+Conversely, assume that (b) holds. Define ϕ : ∂Ω → R as
+ϕ(z) := −∥z∥2.
+Clearly ϕ ∈ C1,1(∂Ω). Then, by (b), there exist ε ∈ (0,1], and u ∈ psh(Ω)∩C0,ε(Ω) that solves
+ϕ
+the Dirichlet problem (1.1) with ϕ as defined above, and with f ≡ 0 on Ω. Now, define
+ρ(z) := u (z)+∥z∥2 ∀z ∈ Ω. (4.1)
+ϕ
+Clearly, ρ ∈ psh(Ω) ∩ C0,ε(Ω) and ρ(·) − ∥ · ∥2 ∈ psh(Ω). Also, it follows from (4.1) that
+ρ| ≡ 0. By the maximum principle, ρ < 0 on Ω. This proves (a). □
+∂Ω
+Finally, we deduce the proof of Theorem 1.4 from Theorem 3.2. Before doing so, we discuss
+whetherH¨olderregularityofsolutionsto(1.1)canbeexpectedforalladmissibledataongeneral
+B-regular domains. The answer is in the negative, as shown by Bharali–Masanta [4]. They
+constructed a class of B-regular domains for which (1.1) cannot admit H¨older regular solutions
+for arbitrary data as prescribed by (1.1), even for ϕ that is highly regular. But their argu-
+ments suggest even more. The following statement is a combination of [4, Theorem 1.1] and [4,
+Example 2.4].
+Result 4.1 (Bharali–Masanta, [4]). There exist B-regular domains Ω ⊊ Cn,n ≥ 2, with C2-
+smooth boundary having the following property: there exist functions ϕ : ∂Ω → R that are
+restrictions of C∞-smooth functions defined on neighbourhoods of ∂Ω such that, for any f ∈
+C(Ω), f ≥ 0, the unique solution to the Dirichlet problem (1.1) does not belong to C0,ε(Ω) for
+any ε ∈ (0,1].
+In fact, the proof of [4, Theorem 1.1] reveals that, given any concave modulus of continuity
+ω, there exists a class of B-regular domains with C2-smooth boundary for which (1.1) cannot
+(cid:101)
+admit solutions in C (Ω) for arbitrary data (f,ϕ), even for ϕ highly regular. It is this that
+ω
+(cid:101)
+motivates the question raised in Section 1. Theorem 1.4 can be viewed as a counterpoint to the
+above discussion.
+The proof of Theorem 1.4. As Ω is B-regular, by Result 2.1, it admits an exhaustion ρ ∈
+psh(Ω)∩C∞(Ω)∩C(Ω) with ∂Ω = ρ−1{0} such that
+(cid:88)
+n ∂2ρ
+v v ≥ ∥v∥2, ∀v = (v ,··· ,v ) ∈ Cn.
+j k 1 n
+∂z ∂z
+j k
+j,k=1
+Clearly, ρ(·)−∥·∥2 ∈ psh(Ω). Also, by the maximum principle Ω = ρ−1(−∞,0).
+Now, define ω : [0,∞) → [0,∞) as
+ρ
+(cid:40) (cid:8) (cid:9)
+sup |ρ(x)−ρ(y)| : x,y ∈ Ω, ∥x−y∥ ≤ r , if 0 ≤ r ≤ diam(Ω),
+ω (r) :=
+ρ (cid:8) (cid:9)
+sup |ρ(x)−ρ(y)| : x,y ∈ Ω , if r ≥ diam(Ω).
+Let ω be the least concave majorant of ω —see [10, Chapter 2, Section 6] for details. It follows
+ρ
+from [10, Lemma 6.1] that ω is a (concave) modulus of continuity and ρ ∈ C (Ω). The result
+ω
+now follows immediately from Theorem 3.2. □
+
+[PAGE 9]
+HO¨LDER SOLUTIONS TO THE COMPLEX MONGE–AMPE`RE EQUATION 9
+Acknowledgements
+I am grateful to Prof. Gautam Bharali for introducing me to this subject and for suggesting
+oneoftheproblemsinthispaper. Ialsothankhimformanyvaluablediscussionsandforhishelp
+in improving the exposition of this article. This work is supported by a postdoctoral fellowship
+from Tata Institute of Fundamental Research, Centre for Applicable Mathematics.
+References
+[1] AnnapurnaBanikandGautamBharali,Unbounded visibility domains: metric estimates and an application.
+To appear in Ann. Scuola Norm. Super. Pisa Cl. Sci., arXiv reference: arXiv:2405.05704v3.
+[2] Luca Baracco, Tran Vu Khanh, Stefano Pinton, and Giuseppe Zampieri, Ho¨lder regularity of the solution to
+the complex Monge–Amp`ere equation with Lp density, Calc. Var. Partial Differential Equations 55 (2016),
+no. 4, Art. 74, 8 pp.
+[3] Eric Bedford and B.A. Taylor, The Dirichlet problem for a complex Monge–Amp`ere equation, Invent. Math.
+37 (1976), no. 1, 1-44.
+[4] GautamBharaliandRumpaMasanta,On some connections between Kobayashi geometry and pluripotential
+theory, preprint, arXiv reference: arXiv:2505.16949v2.
+[5] Zbigniew B(cid:32)locki, The complex Monge–Amp`ere operator in hyperconvex domains, Ann. Scuola Norm. Sup.
+Pisa Cl. Sci. 23 (1996), no. 4, 721-747.
+[6] L. Caffarelli, J.J. Kohn, L. Nirenberg, and J. Spruck, The Dirichlet problem for nonlinear second-order
+elliptic equations II: Complex Monge–Amp`ere, and uniformly elliptic, equations, Comm. Pure Appl. Math.
+38 (1985), no. 2, 209-252.
+[7] L.Caffarelli,L.Nirenberg,andJ.Spruck,TheDirichletproblemfornonlinearsecond-orderellipticequations
+III: Functions of the eigenvalues of the Hessian, Acta Math. 155 (1985), no. 3-4, 261-301.
+[8] MohamadCharabati,Ho¨lderregularityforsolutionstocomplexMonge–Amp`ereequations,Ann.Polon.Math.
+113 (2015), no. 2, 109-127.
+[9] DanComan,DomainsoffinitetypeandHo¨ldercontinuityofthePerron–Bremermannfunction,Proc.Amer.
+Math. Soc. 125 (1997), no. 12, 3569-3574.
+[10] Ronald A. DeVore and George G. Lorentz, Constructive approximation, Grundlehren der mathematischen
+Wissenschaften [Fundamental Principles of Mathematical Sciences], 303, Springer-Verlag, Berlin, 1993.
+[11] John Erik Fornæss and Nessim Sibony, Construction of P.S.H. functions on weakly pseudoconvex domains
+Duke Math. J. 58 (1989), no. 3, 633-655.
+[12] V.Guedj,S.Ko(cid:32)lodziej,andA.Zeriahi,Ho¨ldercontinuoussolutionstoMonge–Amp`ereequations,Bull.Lond.
+Math. Soc. 40 (2008), no. 6, 1070-1080.
+[13] Vincent Guedj and Ahmed Zeriahi, Degenerate complex Monge–Amp`ere equations, EMS Tracts in Mathe-
+matics, 26. European Mathematical Society (EMS), Zu¨rich, 2017.
+[14] LyKimHaandTranVuKhanh,BoundaryregularityofthesolutiontothecomplexMonge–Amp`ereequation
+on pseudoconvex domains of infinite type, Math. Res. Lett. 22 (2015), no. 2, 467-484.
+[15] Lars Ho¨rmander, The Analysis of Linear Partial Differential Operators I, Classics Math. Springer-Verlag,
+Berlin, 2003.
+[16] Maciej Klimek, Pluripotential theory, London Mathematical Society Monographs, New Series, 6, Oxford
+Science Publications, The Clarendon Press, Oxford University Press, New York, 1991.
+[17] Sl(cid:32)awomir Kol(cid:32)odziej, The complex Monge–Amp`ere equation, Acta Math. 180 (1998), no. 1, 69-117.
+[18] Song-Yin Li, On the existence and regularity of Dirichlet problem for complex Monge–Amp`ere equations on
+weakly pseudoconvex domains, Calc. Var. Partial Differential Equations 20 (2004), no. 2, 119-132.
+[19] NgocCuongNguyen,OntheHo¨ldercontinuoussubsolutionproblemforthecomplexMonge–Amp`ereequation,
+Calc. Var. Partial Differential Equations 57 (2018), no. 1, Paper No. 8, 15 pp.
+[20] NgocCuongNguyen,OntheH¨oldercontinuoussubsolutionproblemforthecomplexMonge–Amp`ereequation,
+II, Anal. PDE 13 (2020), no. 2, 435-453.
+[21] D.H. Phong, Jian Song, and Jacob Sturm, Complex Monge–Amp`ere equations, Surveys in differential geom-
+etry, Vol. XVII, 327-410, Surv. Differ. Geom., 17, Int. Press, Boston, MA, 2012.
+[22] Nessim Sibony, Une classe de domaines pseudoconvexes, Duke Math. J. 55 (1987), no. 2, 299-319.
+[23] J. B. Walsh, Continuity of envelopes of plurisubharmonic functions, J. Math. Mech. 18 (1968/69), 143-148.
+TataInstituteofFundamentalResearch,CentreforApplicableMathematics,Bengaluru560065,
+India
+Email address: banikannapurna01@gmail.com, annapurna25@tifrbng.res.in

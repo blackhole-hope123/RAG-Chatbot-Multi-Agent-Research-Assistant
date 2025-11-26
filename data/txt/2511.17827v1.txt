@@ -1,0 +1,1297 @@
+[PAGE 1]
+Non-homogeneous Linear Set-Valued Differential Equations
+with Variable Matrix Coefficients
+Uma Maheswara Rao Epuganti1 and Gnana Bhaskar Tenali2
+Department of Applied Mathematics and Systems Engineering
+Florida Institute of Technology
+∗Melbourne, FL 32901, USA
+November 20, 2025
+Abstract
+We investigate the initial value problems for non-homogeneous linear differential equations whose
+solutions are set-valued maps taking values in the space of nonempty compact convex subsets of R2,
+denotedbyK (R2). Thedifferentialformulationisbasedonthegeneralizedderivativethatincludesthe
+c
+Hukuharaderivative,aswellasitsextensions,Bede-Gal(BG),andPlotnikov-Skripnik(PS)derivatives,
+andweobtainsomegeneralaswellasconstructiveformulasforthesolutions. Severalillustrativeexamples
+are provided.
+Keywords: Set-valued differential equations, Hukuhara difference, centrally symmetric sets.
+1 Introduction
+The study of differential equations for (compact and convex) set-valued maps was initiated in [1], using the
+notion of Hukuhara derivative [2]. The monograph [3] summarizes the evolution of ideas in the study of set-
+valueddifferentialequations(SVDEs)indifferentdirections. Overthepastseveralyears,attemptshavebeen
+made to rectify the intrinsic disadvantage of using the Hukuhara derivative in the study of SVDEs, namely
+that any solution of such a SVDE has a nondecreasing diameter. In an effort to fix this issue in the context
+ofthestudyoffuzzydifferentialequations,[4,5]introducedthenotionofgeneralizeddifferentiability, thatis
+now known as Bede-Gal differentiability (BG-differentiability), and [6] introduced the notion of Plotnikov-
+Skripnik differentiability (PS-differentiability). Much work has been done to study the properties of these
+derivatives (see [7–12]). For an overview of the evolution of some of these ideas in the context of fuzzy
+differential equations and differential inclusions, we refer the reader to [13] and [14].
+Inrecentyears,significantattentionhasalsobeendirectedtowardsthequalitativeanalysisofSVDEswith
+theHukuharaderivative,towardsintroducingnoveltechniquesforanalyzingstability,constructingLyapunov
+functions, and controlling set-valued dynamical systems using geometric methods. Notable contributions
+includethegeneralizationoftheLiouvilleformula,impulsivestabilizationofensembles,andstabilityanalysis
+in both continuous and discrete settings (see [15–17]).
+Several fundamental results concerning linear homogeneous SVDEs are studied in a series of papers [7,9,
+10,12]. InordertostudysuchSVDEsfromacontroltheoryperspective,thereisaneedforasystematicstudy
+of non-homogeneous SVDEs under the notion of generalized differentiability. Following the approach taken
+in[10],westudiednon-homogeneouslinearSVDEswithmatrix-valuedcoefficients,involvingthegeneralized
+derivative that encompasses the Hukuhara, BG- and PS-derivatives. In the present work, we continue the
+study of non-homogeneous linear SVDEs with variable matrix-valued coefficients. The organization of the
+paper is as follows. In section 2, we present the basic notions required in our work and include other
+relevant results from [7,10,18]. Section 3 deals with the study of initial value problems associated with
+∗1 CorrespondingAuthor;e-mail: uepuganti2021@my.fit.edu
+2 e-mail: gtenali@fit.edu
+1
+
+[PAGE 2]
+non-homogeneous linear SVDEs with variable matrix-valued coefficients. Several illustrative examples are
+included.
+2 Main Definitions and Notations
+Let K (Rn) be a space of nonempty compact convex subsets of the Euclidean space Rn with the Hausdorff
+c
+metric
+h(A,B)=min{r ≥0:A⊂B+B (0),B ⊂A+B (0)}
+r r
+where A,B ∈K (Rn) and B (0)={x∈Rn :∥x∥≤r} is a closed ball of radius r ≥0 centered at 0∈Rn.
+c r
+For any A,B ∈ K (Rn), and λ ∈ R, the Minkowski addition and (scalar) multiplication are defined as
+c
+below:
+A+B ={a+b:a∈A,b∈B} and λA={λa:a∈A,λ∈R}.
+The following properties of these operations are well known and will be used throughout this paper.
+(see [3,19]).
+Proposition 2.1. For A,B,C,D ∈K (Rn),λ,µ∈R and β ∈R:
+c +
+(i) A+{0}=A;
+(ii) A+B =B+A;
+(iii) 1A=A,0A={0};
+(iv) (λ+µ)A=λA+µA;
+(v) β(A+B)=βA+βB;
+(vi) h(A+C,B+C)=h(A,B);
+(vii) h(βA,βB)=|β|h(A,B).
+(K (Rn),h) is a complete metric space. For A ∈ K (Rn), in general, A+(−1)A ̸= {0}. To avoid this
+c c
+inconvenience, the notion of Hukuhara difference [2] is used.
+Definition 2.1. ( [2]) For A,B ∈ K (Rn), if there exists an element C ∈ K (Rn) such that A = B +C,
+c c
+h h
+then the Hukuhara difference of A and B is said to exist and is denoted by A − B. i.e, A − B = C ⇐⇒
+A=B+C.
+Welist,below,somepropertiesoftheHukuharadifference[3,6,19]thatareusedintherestofthepaper.
+Proposition 2.2. ( [8])
+h
+(i) If the Hukuhara difference A−B of two sets A,B ∈K (Rn) exists, then it is unique;
+c
+h
+(ii) A−A={0} for all A∈K (Rn);
+c
+h h h h
+(iii) If A−B exits and λ∈R , then λA−λB exits and λ(A−B)=λA−λB;
++
+h
+(iv) (A+B)−B =A for all A,B ∈K (Rn);
+c
+h
+(v) If the Hukuhara difference A − B of two sets A,B ∈ K (Rn) exists, then one can find α ≥ 1 such
+c 0
+h
+that the Hukuhara difference A−αB exists for all α∈(0,α ];
+0
+h h h
+(vi) If the Hukuhara difference A−(B+C) exists, then the Hukuhara differences A−B and A−C also
+h h h h h
+exist and, moreover, A−(B+C)=A−B −C =A−C −B;
+h h
+(vii) If the Hukuhara differences A − B and A − C exist, then there is α > 0 such that the Hukuhara
+h
+difference A−α(B+C) exists.
+2
+
+[PAGE 3]
+Definition 2.2. ( [20])A set M ⊆Rn is said to be centrally symmetric with respect to an element q ∈Rn if
+for every x∈M, there exists x′ ∈M such that x+x′ =2q.
+We have the following additional properties involving Hukuhara differences of centrally symmetric sets.
+Lemma 2.1. ( [10,19])
+h
+(i) If the sets A and B are centrally symmetric and the Hukuhara difference A − B exists, then the
+h h h h h
+Hukuhara differences A−(−1)A,B −(−1)B, (−1)A−B,A−(−1)B, and (−1)A−(−1)B exist;
+h
+(ii) If the sets A and B are not centrally symmetric and the Hukuhara difference A − B exists, then
+h h h
+the Hukuhara difference (−1)A − (−1)B exists, whereas the Hukuhara differences A − (−1)A, B −
+h h
+(−1)B,(−1)A−B, and A−(−1)B do not exist;
+h
+(iii) If A,B ∈ K (Rn) and the Hukuhara difference A − B exists, then either both sets A and B are
+c
+centrally symmetric or neither is centrally symmetric;
+(iv) For X,Y ∈ K (Rn), if X +Y = B (0), then X = B (z ) and Y = B (z ) are such that µ+λ = 1
+c 1 µ 1 λ 2
+and z +z =0;
+1 2
+(v) B (z )+B (z )=B (z +z );
+r1 1 r2 2 r1+r2 1 2
+(vi) λB (0)=B (0).
+r |λ|r
+h
+Remark 2.1. [7] If the difference B (a) − X exists, then the set X is also a ball B (b) with radius r,
+R r
+where r ≤R.
+Let A ∈ L(Rn), the space of all linear operators on Rn. The action of the linear operator A can be
+naturally extended to the space K (Rn) (the space of all compact convex subsets of Rn) as follows:
+c
+AX ={Ax|x∈X}∈K (Rn). (2.1)
+c
+Proposition 2.3. ( [19]) If F,G∈K (Rn), and A,B ∈L(Rn) , then the following relations are true:
+c
+(i) A(F +G)=AF +AG;
+(ii) A(BF)=(AB)F;
+(iii) (A+B)F ⊆AF +BF;
+(iv) if F ⊆G then AF ⊆AF.
+We may consider for X ∈K (Rn) and a n×n matrix A, the ‘product’ AX as: AX ={Ax:x∈X}.
+c
+Remark 2.2. For X = B (0), AB (0) = {Ax:x∈B (0)} is an r-dimensional ellipsoid and its semi-axes
+1 1 1
+are equal to the corresponding singular values of the matrix A, where r =rank(A) (see [21]). Further, It is
+clear that if the n×n matrix A is orthogonal, then AB (0)=B (0).
+1 1
+Definition 2.3. ( [2]) Let X(·) : [0,T] → K (Rn) be the set-valued mapping. The Hukuhara derivative
+c
+(H-derivative)D X(t)∈K (Rn)att∈(0,T)isdefinedif,forallsufficientlysmall∆>0,thecorresponding
+H c
+H-differences exist such that
+h h
+lim ∆−1(X(t+∆)−X(t))= lim ∆−1(X(t)−X(t−∆))=D X(t).
+H
+∆→0+ ∆→0+
+Remark 2.3. If the mapping X(·) is H-differentiable on [0,T], then the diam(X(·)) is nondecreasing on
+[0,T]. The converse, however, is not true.
+3
+
+[PAGE 4]
+To address the shortcomings of the Hukuhara derivative, alternative notions of derivatives for set-valued
+mappings were introduced, such as the Huygens derivative, the π-derivative, and the T-derivative [22,23].
+Thesederivativeshavebeenextensivelystudied,withtheirpropertiesanalyzedinseveralworks[19,24]. How-
+ever, differential equations based on these derivatives tend to be highly complex, even at the formulation
+stage [19,22]. Building on these advancements, the following two generalizations, namely, the BG-derivative
+(BedeandGal)andthePS-derivatives(PlotnikovandSkripnik)werequitesuccessfulinaimingtoovercome
+the intrinsic challenges posed by the use of Hukuhara derivative, and are used throughout our work.
+Definition 2.4. ( [4,14]) Let X : [0,T] → K (Rn). The BG-derivative D X(t) ∈ K (Rn) at t ∈ (0,T) is
+c bg c
+definedif,forsufficientlysmall∆>0,thecorrespondingH-differencesexistandatleastoneofthefollowing
+equalities holds:
+h h
+(i) lim ∆−1(X(t+∆)−X(t))=lim ∆−1(X(t)−X(t−∆))=D X(t),
+∆→0 ∆→0 bg
+h h
+(ii) lim (−∆)−1(X(t)−X(t+∆))=lim (−∆)−1(X(t−∆)−X(t))=D X(t),
+∆→0 ∆→0 bg
+h h
+(iii) lim ∆−1(X(t+∆)−X(t))=lim (−∆)−1(X(t−∆)−X(t))=D X(t),
+∆→0 ∆→0 bg
+h h
+(iv) lim (−∆)−1(X(t)−X(t+∆))=lim ∆−1(X(t)−X(t−∆))=D X(t).
+∆→0 ∆→0 bg
+Definition 2.5. ( [6,9]) Let X : [0,T] → K (Rn). The PS-derivative D X(t) ∈ K (Rn) at t ∈ (0,T) is
+c ps c
+definedif,forsufficientlysmall∆>0,thecorrespondingH-differencesexistandatleastoneofthefollowing
+equalities holds:
+h h
+(i) lim ∆−1(X(t+∆)−X(t))=lim ∆−1(X(t)−X(t−∆))=D X(t),
+∆→0 ∆→0 ps
+h h
+(ii) lim ∆−1(X(t)−X(t+∆))=lim ∆−1(X(t−∆)−X(t))=D X(t),
+∆→0 ∆→0 ps
+h h
+(iii) lim ∆−1(X(t+∆)−X(t))=lim ∆−1(X(t−∆)−X(t))=D X(t),
+∆→0 ∆→0 ps
+h h
+(iv) lim ∆−1(X(t)−X(t+∆))=lim ∆−1(X(t)−X(t−∆))=D X(t).
+∆→0 ∆→0 ps
+Remark 2.4. ( [8]) If a set-valued mapping X(·) is H-differentiable on [0,T], then it is BG-differentiable
+and PS-differentiable on [0,T], and we have:
+D X(t)=D X(t)=D X(t)for allt∈[0,T].
+H ps bg
+Thereexistset-valuedmappingsthatareBG-differentiableandPS-differentiablebutnotH-differentiable.
+And there exist set-valued mappings X(·) such that D X(t)̸=D X(t) for all t. For more details, see [6].
+bg ps
+Definition 2.6. ( [2]) Let X :I =[t ,T]→K (Rn). The Hukuhara Integral of X over I is defined as
+0 c
+(cid:90) t (cid:26)(cid:90) t (cid:27)
+X(s)ds= x(s)ds:x is a measurable selector of X .
+t0 t0
+We list below some properties of the Hukuhara Integral:
+If X,Y :[t ,T]→K (Rn) are integrable, we have
+0 c
+(cid:90) t2 (cid:90) t1 (cid:90) t2
+X(s)ds= X(s)ds+ X(s)ds, t ≤t ≤t ≤T,
+0 1 2
+t0 t0 t1
+(cid:90) t (cid:90) t
+λX(s)ds=λ X(s)ds, λ∈R, t ≤t≤T,
+0
+t0 t0
+and,
+(cid:16)(cid:90) t (cid:90) t (cid:17) (cid:90) t (cid:16) (cid:17)
+h X(s)ds, Y(s)ds ≤ h X(s),Y(s) ds.
+t0 t0 t0
+4
+
+[PAGE 5]
+Theorem 2.1. ( [2,6,14]) Suppose that the set-valued mapping X : [t ,T] → K (Rn) is such that one of
+0 c
+D X(·),D X(·),orD X(·) exist on [t ,T].
+H ps bg 0
+(i) For all t∈[t ,T], if diam(X(t)) is nondecreasing, then:
+0
+(cid:90) t
+X(t)=X(t )+ DX(s)ds,
+0
+t0
+where DX(t) denotes one of the derivatives, D X(t), D X(t) or D X(t).
+H ps bg
+(ii) For all t∈[t ,T], if the function diam(X(t)) is decreasing, then:
+0
+(cid:90) t
+h
+X(t)=X(t )− D X(s)ds;
+0 ps
+t0
+(cid:90) t
+h
+X(t)=X(t )−(−1) D X(s)ds.
+0 bg
+t0
+From the results and discussions in [8,9], we can see that the solutions of linear SVDEs with PS- and
+BG-derivatives coincide when the initial set X and the set F are centrally symmetric and, if in addition,
+0
+X =(−1)X , F =(−1)F. If these conditions are not met, the solutions may be different.
+0 0
+The linear homogeneous SVDEs with matrix coefficients are studied in [10]. In such cases, while it is
+possibletoobtaingeneralformulasforthesolutionsofsuchproblems,itisnecessarytomakesomeadditional
+assumptions on the matrix coefficients in order to obtain explicit formulas that can be used to construct set
+valued solutions and to have an idea of the underlying geometry of the solutions. For example, it is shown
+in [10] that when all the singular values of the coefficient matrix A are equal, say to σ, two solutions of the
+initial value problem
+DX(t)=AX(t), X(0)=B (0)
+1
+are given by X(t)=eσtB (0),t≥0 and X(t)=e−σtB (0),t≥0. And, if the coefficient matrix has at least
+1 1
+twodifferentsingularvalues,thentheIVPhasasolutiononlywhenthegeneralizedderivativecoincideswith
+the Hukuhara derivative. Further, an explicit expression to the solution was given under the assumption
+that the coefficient matrix A is either symmetric or positive definite. It was also established (see [10]) via a
+constructive formula that the solution of the IVP is an ellipsoid.
+Following the work of Plotnikov, Skripnik and others in [10], we studied the initial value problems
+associated with non-homogeneous linear SVDEs, with (constant) matrix valued coefficients:
+DX(t)=AX(t)+B (0), X(0)=B (0) (2.2)
+r(t) 1
+and obtained the form of the basic solutions and mixed solutions in [18]. A brief summary of the results
+obtained in [18] is given below:
+(i) The initial value problem (2.2) with BG- and PS-derivatives admits infinitely many solutions. A
+solution is called a basic solution if the diameter of the (set-valued) solution is a monotone function,
+whereas the solutions whose diameters are not monotonic functions of time are referred to as mixed
+solutions. Specifically, the diameter diam(X (t)) of the first basic solution X (t) (corresponding to
+1 1
+option (i) in the definitions 2.4 and 2.5) is a nondecreasing function whereas the second basic solution
+X (t) (corresponding to option (ii) in the definitions 2.4 and 2.5) has a decreasing diam(X (t)).
+2 2
+(ii) InthespecialcasewherethesingularvaluesofthematrixA∈Rn×n areequal,i.e.,σ =···=σ =σ,
+1 n
+the differential equation (2.2) admits both basic solutions given by:
+(cid:18) (cid:90) t (cid:19)
+X (t)= eσt+ eσ(t−s)r(s)ds B (0), t≥0,
+1 1
+0
+(cid:18) (cid:90) t (cid:19)
+X (t)= e−σt− e−σ(t−s)r(s)ds B (0), 0≤t≤t ,
+2 1 0
+0
+5
+
+[PAGE 6]
+(cid:16) (cid:17)
+where t = 1 ln 1+ σ . However, in the general case when the singular values of A differ, the
+0 σ ∥r∥
+equation (2.2) possesses only the first basic solution X (t) i.e, the solution which coincides with the
+1
+Hukuhara (the diameter of X (t) is nondecreasing).
+1
+The linear homogeneous SVDEs with variable matrix-valued coefficients were investigated in [7] using
+the generalized derivative (PS-derivative). The authors established conditions for the existence of solutions
+and derived explicit analytic expressions for the shapes of cross sections at every time under the assumption
+that the coefficient matrix possesses equal singular values and the system satisfies the Lappo-Danilevskii
+condition.
+In this paper, continuing the study initiated in [18], we obtain the basic and mixed solutions for initial
+value problems associated non-homogeneous linear SVDEs, with variable matrix-valued coefficients. We
+present several insightful, illustrative examples. For convenience, we limit our study to mappings with
+values in K (R2).
+c
+3 Linear Non-homogeneous Set-Valued Differential Equations
+Consider the set-valued linear non-homogeneous differential equation of the form
+DX(t)=A(t)X(t)+B (0), X(t )=B (0) (3.1)
+r(t) 0 1
+where DX(·) is one of the derivatives D X(·),D X(·), or D X(·) of the set-valued mapping X :
+H ps bg
+[t ,T] → K (R2), A(t) ∈ R2×2 is a nondegenerate matrix for all t ≥ t ≥ 0, and, r(·) : R → R = [t ,∞) is
+0 c 0 + 0
+bounded continuous function.
+Let B (0)= (cid:8) x∈R2 :∥x∥≤r(t) (cid:9) . and, R(t)= (cid:82)t r(s)ds.
+r(t) t0
+The set-valued integral equation (SVIE) locally equivalent to the differential equation (3.1), depending
+on the type of derivative involved, is given below. For t∈(t ,T), if the term DX(t) on the left hand side of
+0
+(3.1) is
+(i) D X(t), then the SVIE is
+H
+(cid:90) t
+X(t)=B (0)+ A(s)X(s)ds+B (0), (3.2)
+1 R(t)
+t0
+(ii) D X(t) due to (ii) in the definition (2.5), then the SVIE is
+ps
+(cid:90) t
+X(t)+ A(s)X(s)ds+B (0)=B (0), (3.3)
+R(t) 1
+t0
+(iii) D X(t) due to (ii) in the definition (2.4), then the SVIE is
+bg
+(cid:90) t
+X(t)+(−1) A(s)X(s)ds+B (0)=B (0). (3.4)
+R(t) 1
+t0
+Definition 3.1. A set-valued mapping X :[t ,T]→K (R2) is called a solution of the differential equation
+0 c
+(3.1)withHukuhara, PS,orBG-derivativesifitiscontinuousandsatisfiesthedifferentialequation(3.1)(or
+a correspondent equivalent integral equation) on [t ,t ], for some t <T.
+0 1 1
+Let
+(cid:18) (cid:19)
+a(t) b(t)
+A(t)=
+c(t) d(t)
+where a(t),b(t),c(t), and d(t) are continuous functions such that det(A(t))̸=0 for all t≥t ≥0.
+0
+6
+
+[PAGE 7]
+For t≥t , the singular values of the matrix A(t) are given by:
+0
+(cid:115)
+(∥A(t)∥)2± (cid:112) δ(t)
+σ (t)= ,
+1,2 2
+where ∥A(t)∥ is Frobenius norm, and δ(t)=(∥A(t)∥)2−4(detA(t))2 ≥0.
+Remark 3.1. The singular values of A(t) are equal if and only if δ(t)≡0 or equivalently if and only if A(t)
+is either
+(cid:18) (cid:19) (cid:18) (cid:19)
+a(t) b(t) a(t) b(t)
+A(t)= or A(t)= .
+−b(t) a(t) b(t) −a(t)
+In this case, the singular values are given by
+∥A(t)∥
+σ (t)=σ (t)=σ(t)= √ .
+1 2
+2
+In the following theorem, we obtain an explicit form for the (two) basic solutions of the initial value
+problem (3.1), when the coefficient matrix A(t) has equal singular values.
+Theorem 3.1. If the matrix A(t) has two equal singular values, say, σ (t) = σ (t) = σ(t), then the IVP
+1 2
+(3.1) with BG- or PS-derivatives admits two basic solutions:
+(i) ThefirstbasicsolutionX (·)(correspondingtoHukuharaderivativeoroption(i)inthedefinitions2.4
+1
+and 2.5) is given by
+X 1 (t)=
+(cid:16)
+G(t 0 ,t)+
+(cid:90) t
+G(s,t)r(s)ds
+(cid:17)
+B 1 (0), G(s,t)=e
+(cid:82)
+s
+tσ(u)du,
+t≥s≥t 0 ≥0.
+t0
+(ii) The second basic solution X (·) (corresponding to option (ii) in the definitions 2.4 and 2.5) is given by
+2
+X 2 (t)=
+(cid:16)
+H(t 0 ,t)−
+(cid:90) t
+H(s,t)r(s)ds
+(cid:17)
+B 1 (0),
+H(s,t)=e−(cid:82)
+s
+tσ(u)du,
+0≤t 0 ≤s≤t<τ,
+t0
+where τ >0 is such that (cid:82)τ e (cid:82) t s 0 σ(u)dur(s)ds=1.
+t0
+Remark 3.2. Clearly, the interval of existence of the second basic solution is dependent on the nature of
+∥A(t)∥. For example, the solution exists on a larger interval if ∥A(t)∥ is a monotonically decreasing function
+and on a smaller interval if ∥A(t)∥ is a monotonically increasing function. Further, if r(t) = ∥A(t)∥, then
+(cid:82)τ
+the interval of the existence of the second basic solution is [t ,τ), where τ is determined by ∥A(u)∥du=
+√ (cid:16) (cid:17) 0 t0
+2ln 1+ √1 .
+2
+Proof: First, we prove that X (·) is a first basic solution of the IVP (3.1). To this end, we demonstrate
+1
+that the following identity holds:
+(cid:18)(cid:16) (cid:90) t (cid:17) (cid:19) (cid:18) (cid:90) t (cid:19)
+D G(t ,t)+ G(s,t)r(s)ds B (0) ≡A(t) G(t ,t)+ G(s,t)r(s)ds B (0)+ B (0).
+0 1 0 1 r(t)
+t0 t0
+(cid:82)t
+Since σ(t) > 0 for all t ≥ t , we conclude that ρ(t) = G(t ,t)+ G(s,t)r(s)ds is a nondecreasing
+0 0 t0
+function and, hence, the same is true for diam(X (·)). It is clear that
+1
+G(t ,t+∆)−G(t ,t)=G(t ,t)(G(t,t+∆)−1),
+0 0 0
+and,
+(cid:90) t+∆ (cid:90) t (cid:90) t (cid:16) (cid:17) (cid:90) t+∆
+G(s,t+∆)r(s)ds− G(s,t)r(s)ds= G(s,t)r(s)ds G(t,t+∆)−1 + G(s,t+∆)r(s)ds.
+t0 t0 t0 t
+7
+
+[PAGE 8]
+Thus, according to the Definition (2.3), and using the L’Hôpital’s rule, we have,
+(cid:18) (cid:19)
+h
+lim ∆−1 X (t+∆)−X (t)
+1 1
+∆→0+
+(cid:32) (cid:33)
+(cid:90) t+∆ (cid:90) t
+= lim ∆−1 G(t ,t+∆)−G(t ,t)+ G(s,t+∆)r(s)ds− G(s,t)r(s)ds B (0)
+0 0 1
+∆→0+ t0 t0
+(cid:32) (cid:33)
+(cid:16) (cid:90) t (cid:17)(cid:16) (cid:17) (cid:90) t+∆
+= lim ∆−1 G(t ,t)+ G(s,t)r(s)ds G(t,t+∆)−1 + G(s,t+∆)r(s)ds B (0)
+0 1
+∆→0+ t0 t
+(cid:18)(cid:16) (cid:90) t (cid:17) (cid:19)
+= lim G(t ,t)+ G(s,t)r(s)ds σ(t+∆)G(t,t+∆)+G(t+∆,t+∆)r(t+∆) B (0)
+0 1
+∆→0+ t0
+(cid:18) (cid:16) (cid:90) t (cid:17) (cid:19)
+= σ(t) G(t ,t)+ G(s,t)r(s)ds +r(t) B (0).
+0 1
+t0
+Similarly, it is clear that
+G(t ,t)−G(t ,t−∆)=G(t ,t)(1−G(t,t−∆)),
+0 0 0
+and,
+(cid:90) t (cid:90) t−∆ (cid:90) t (cid:16) (cid:17) (cid:90) t
+G(s,t)r(s)ds− G(s,t−∆)r(s)ds= G(s,t)r(s)ds 1−G(t,t−∆) + G(s,t−∆)r(s)ds.
+t0 t0 t0 t−∆
+Thus,
+(cid:18) (cid:19)
+h
+lim ∆−1 X (t)−X (t−∆)
+1 1
+∆→0+
+(cid:18) (cid:90) t (cid:90) t−∆ (cid:19)
+= lim ∆−1 G(t ,t)−G(t ,t−∆)+ G(s,t)r(s)ds− G(s,t−∆)r(s)ds B (0)
+0 0 1
+∆→0+ t0 t0
+(cid:32) (cid:33)
+(cid:16) (cid:90) t (cid:17)(cid:16) (cid:17) (cid:90) t
+= lim ∆−1 G(t ,t)+ G(s,t)r(s)ds 1−G(t,t−∆) + G(s,t−∆)r(s)ds B (0)
+0 1
+∆→0+ t0 t−∆
+(cid:18)(cid:16) (cid:90) t (cid:17)(cid:16) (cid:17) (cid:19)
+= lim G(t ,t)+ G(s,t)r(s)ds σ(t−∆)G(t,t−∆) +G(t−∆,t−∆)r(t−∆) B (0)
+0 1
+∆→0+ t0
+(cid:18) (cid:16) (cid:90) t (cid:17) (cid:19)
+= σ(t) G(t ,t)+ G(s,t)r(s)ds +r(t) B (0).
+0 1
+t0
+Therefore,
+(cid:18) (cid:16) (cid:90) t (cid:17) (cid:19)
+DX (t)= σ(t) G(t ,t)+ G(s,t)r(s)ds +r(t) B (0)
+1 0 1
+t0
+Since the matrix A(t) has equal singular values, i.e., σ (t) = σ (t) = σ(t), its singular value decomposition
+1 2
+at any time t≥t takes the form
+0
+A(t)=U(t)Σ(t)VT(t),
+where U(t) and V(t) are orthogonal matrices, and Σ(t) = σ(t)I, where I is the identity matrix. It is also
+known that VT(t)B (0)=B (0) and U(t)B (0)=B (0) for all t≥t and r ≥0.
+r r r r 0
+And we have,
+A(t)B (0)=U(t)Σ(t)VT(t)B (0)=σ(t)U(t)VT(t)B (0)=σ(t)U(t)B (0)=σ(t)B (0)
+1 1 1 1 1
+8
+
+[PAGE 9]
+Now consider the RHS of the equation (3.1),
+(cid:18) (cid:90) t (cid:19)
+A(t) G(t ,t)+ G(s,t)r(s)ds B (0)+B (0)=A(t)ρ(t)B (0)+B (0)
+0 1 r(t) 1 r(t)
+t0
+=σ(t)U(t)VT(t)B (0)+B (0)
+ρ(t) r(t)
+(cid:18) (cid:18) (cid:90) t (cid:19) (cid:19)
+= σ(t) G(t ,t)+ G(s,t)r(s)ds +r(t) B (0).
+0 1
+t0
+Therefore, it follows that X (t) is the first basic solution of the IVP (3.1).
+1
+Since both the initial set and forcing terms are centrally symmetric and are such that X(0)=(−1)X(0),
+and F = (−1)F, the second basic solution to the IVP (3.1) with PS-derivative coincides with the second
+basic solution to the IVP (3.1) with BG-derivative. Thus, it is sufficient to prove that the second basic
+solution isa solution ofthe IVP (3.1)withthe PS-derivative; the corresponding result forthe BG-derivative
+case then follows immediately.
+Now, to establishthat X (·) is asecond basicsolution ofthe IVP(3.1), we verifythat the belowidentity
+2
+holds with the generalized derivative corresponding to definition (2.5)(ii) of the PS-derivative.
+(cid:18)(cid:16) (cid:90) t (cid:17) (cid:19) (cid:18) (cid:90) t (cid:19)
+D H(t ,t)− H(s,t)r(s)ds B (0) ≡A(t) H(t ,t)− H(s,t)r(s)ds B (0)+B (0).
+0 1 0 1 r(t)
+t0 t0
+(cid:82)t
+Since σ(t)>0 for all t≥t , we conclude that ω(t)=H(t ,t)− H(s,t)r(s)ds is a decreasing function on
+[t 0 ,τ), where τ >0 is such
+0
+that (cid:82) t τ 0 e (cid:82) t s 0 σ(u)dur(s)ds=1.
+0 t0
+Similarly, it is clear that
+H(t ,t)−H(t ,t+∆)=H(t ,t)(1−H(t,t+∆)),
+0 0 0
+and,
+(cid:90) t+∆ (cid:90) t (cid:90) t+∆ (cid:90) t (cid:16) (cid:17)
+H(s,t+∆)r(s)ds− H(s,t)r(s)ds= H(s,t+∆)r(s)ds− H(s,t)r(s)ds 1−H(t,t+∆) .
+t0 t0 t t0
+Since the set B (0) is centrally symmetric, and (−1)B (0)=B (0), using the L’Hôpital’s rule we get,
+1 1 1
+(cid:18) (cid:19)
+h
+lim ∆−1 X (t)−X (t+∆)
+2 2
+∆→0+
+(cid:18) (cid:90) t (cid:90) t+∆ (cid:19)
+= lim ∆−1 H(t ,t)−H(t ,t+∆)− H(s,t)r(s)ds+ H(s,t+∆)r(s)ds B (0)
+0 0 1
+∆→0+ t0 t0
+(cid:32)(cid:18) (cid:90) t (cid:19)(cid:16) (cid:17) (cid:90) t+∆ (cid:33)
+= lim ∆−1 H(t ,t)− H(s,t)r(s)ds 1−H(t,t+∆) + H(s,t+∆)r(s)ds B (0)
+0 1
+∆→0+ t0 t
+(cid:18)(cid:16) (cid:90) t (cid:17) (cid:19)
+= lim H(t ,t)− H(s,t)r(s)ds σ(t+∆)H(t,t+∆)+H(t+∆,t+∆)r(t+∆) B (0)
+0 1
+∆→0+ t0
+(cid:18) (cid:16) (cid:90) t (cid:17) (cid:19)
+= σ(t) H(t ,t)− H(s,t)r(s)ds +r(t) B (0).
+0 1
+t0
+It is clear that
+H(t ,t−∆)−H(t ,t)=H(t ,t)(H(t,t−∆)−1),
+0 0 0
+and,
+(cid:90) t (cid:90) t−∆ (cid:90) t (cid:90) t (cid:16) (cid:17)
+H(s,t)r(s)ds− H(s,t−∆)r(s)ds= H(s,t−∆)r(s)ds− H(s,t)r(s)ds H(t,t−∆)−1 .
+t0 t0 t−∆ t0
+9
+
+[PAGE 10]
+Thus, we have,
+(cid:18) (cid:19)
+h
+lim ∆−1 X (t−∆)−X (t)
+2 2
+∆→0+
+(cid:18) (cid:90) t−∆ (cid:90) t (cid:19)
+= H(t ,t−∆)−H(t ,t)− H(s,t−∆)r(s)ds+ H(s,t)r(s)ds B (0)
+0 0 1
+t0 t0
+(cid:18)(cid:16) (cid:90) t (cid:17)(cid:16) (cid:17) (cid:90) t (cid:19)
+= H(t ,t)− H(s,t)r(s)ds H(t,t−∆)−1 + H(s,t−∆)r(s)ds B (0)
+0 1
+t0 t−∆
+(cid:18)(cid:16) (cid:90) t (cid:17) (cid:19)
+= lim H(t ,t)− H(s,t)r(s)ds H(t,t−∆)σ(t−∆)+H(t−∆,t−∆)r(t−∆) B (0)
+0 1
+∆→0+ t0
+(cid:18) (cid:16) (cid:90) t (cid:17) (cid:19)
+= σ(t) H(t ,t)− H(s,t)r(s)ds +r(t) B (0).
+0 1
+t0
+Therefore,
+(cid:18) (cid:16) (cid:90) t (cid:17) (cid:19)
+D X (t)= σ(t) H(t ,t)− H(s,t)r(s)ds +r(t) B (0)
+ps 2 0 1
+t0
+Now consider the RHS of the equation (3.1),
+(cid:18) (cid:90) t (cid:19)
+A(t) H(t ,t)− H(s,t)r(s)ds B (0)+B (0)=A(t)ω(t)B (0)+B (0)
+0 1 r(t) 1 r(t)
+t0
+=σ(t)U(t)VT(t)B (0)+B (0)
+ω(t) r(t)
+(cid:18) (cid:18) (cid:90) t (cid:19) (cid:19)
+= σ(t) H(t ,t)− H(s,t)r(s)ds +r(t) B (0)
+0 1
+t0
+Thus it follows that X (t) is the second basic solution of the IVP (3.1).
+2
+Example 3.1. Consider the initial value problem
+DX(t)=A(t)X(t)+B (0), X(1)=B (0)
+r(t) 1
+where DX(t) is one of the derivatives D X(t),D X(t),orD X(t) of the set-valued map X(t) : [1,T] →
+H ps bg
+K (R2), and
+c
+(cid:18) 1cos(t) 1sin(t) (cid:19)
+A(t)= t t
+−1sin(t) 1cos(t)
+t t
+Then the singular values σ (t) and σ (t) of the matrix A(t) are σ (t)≡σ (t)=σ(t)= 1.
+1 2 1 2 t
+(i) If r(t)=t, then the first and second basic solutions to the IVP (3.1) are
+X (t)=t2B (0), ∀t∈[1,+∞), (Fig. (1)),
+1 1
+and,
+(cid:18) 4−t3(cid:19)
+X (t)= B (0), ∀t∈[1,1.5874), (Fig. (2)).
+2 3t 1
+(ii) If r(t)= 1, then the first and second basic solutions to the IVP (3.1) are
+t
+X (t)=(2t−1)B (0), ∀t∈[1,+∞), (Fig. (3)),
+1 1
+and,
+(cid:18) (cid:19)
+2
+X (t)= −1 B (0), ∀t∈[1,2), (Fig. (4)).
+2 t 1
+10
+
+[PAGE 11]
+Figure 1: Solution X (t),t∈[1,+∞)
+1
+Figure 2: Solution X (t),t∈[1,1.5874)
+2
+11
+
+[PAGE 12]
+Figure 3: Solution X (t),t∈[1,+∞)
+1
+Figure 4: Solution X (t),t∈[1,2)
+2
+12
+
+[PAGE 13]
+Now, we consider the case where the matrix A(t) is such that δ(t) ̸= 0, i.e, the singular values of A(t)
+are not equal.
+Theorem 3.2. If the matrix A(t) is such that
+(cid:18) (cid:19)
+a(t) b(t)
+A(t)=
+c(t) d(t)
+and there exists t′ >t ≥0 for which δ(t′)̸=0, then the equation (3.1) with BG- or PS-derivatives has only
+0
+the first basic solution X (t), i.e the solution which coincides with the solution to the equation (3.1) with
+1
+Hukuhara derivative.
+Proof: It is known that the first basic solution of equation (3.1) coincides with the solution of the cor-
+responding differential equation involving the Hukuhara derivative. We prove by contradiction that the
+equation(3.1)doesnotpossessasecondbasicsolutionX (·). Assume,onthecontrarythatthesecondbasic
+2
+solution of the equation (3.1), X (·) exists.
+2
+Since there exists t′ >t ≥0 such that δ(t′)̸=0 and the function δ(t) is continuous on R , there exists
+0 +
+an interval (t ,t ) such that
+1 2
+(i) t >t and δ(t )=0 or t =t ;
+1 0 1 1 0
+(ii) t′ ∈(t ,t );
+1 2
+(iii) δ(t)>0 for all t∈(t ,t ).
+1 2
+For some t > t , suppose that δ(t) = 0 for all t ∈ [t ,t ]. (Note that if this is not the case, then there
+1 0 0 1
+exists t′′ ∈ (t ,t ) such that δ(t′′) > 0, in which case, we replace t′ by t′′ and proceed analogously.) Since
+0 1
+δ(t)=0 for all t∈[t ,t ], we get σ (t)=σ (t)=σ(t) and, by virtue of Theorem (3.1),
+0 1 1 2
+(cid:16) (cid:90) t1 (cid:17)
+X (t )= H(t ,t )− H(s,t )r(s)ds B (0)=B (0), t ≥s≥t ≥0.
+2 1 0 1 1 1 ω(t1) 1 0
+t0
+(cid:16) (cid:17)
+where ω(t )= H(t ,t )−
+(cid:82)t1H(s,t
+)r(s)ds <1. If t =t , then X (t )=B (0).
+1 0 1 t0 1 1 0 2 1 1
+By virtue of Definition 2.1 and Theorem 2.1, for all t∈[t ,t ],
+1 2
+(cid:90) t
+X (t)+ A(s)X (s)ds+B (0)=B (0).
+2 2 R(t) ω(t1)
+t1
+For a fixed but an arbitrary T ∈(t ,t ],
+1 2
+(cid:90) T
+X (T)+ A(s)X (s)ds+B (0)=B (0).
+2 2 R(T) ω(t1)
+t1
+Thus,
+(cid:90) T
+h
+X (T)+ A(s)X (s)ds=B (0)−B (0). (3.5)
+2 2 ω(t1) R(T)
+t1
+This yields
+(cid:90) T
+h
+B (0)−X (T)= A(s)X (s)ds.
+ω(t1)−R(T) 2 2
+t1
+h
+Since the Hukuhara difference B (0) − X (T) exists, by Lemma (2.1)(iv) and Remark (2.1),
+ω(t1)−R(T) 2
+it follows that X (T) is also a disk, i.e., X (T) = B (0), where 0 ≤ ρ(T) ≤ ω(t )−R(T). Since T is
+2 2 ρ(T) 1
+arbitrary, we have X (t)=B (0) for all t∈[t ,t ].
+2 ρ(t) 1 2
+13
+
+[PAGE 14]
+Since the matrix A(t) is such that δ(t) ̸= 0 for all t ∈ (t ,t ], we conclude that, the matrix A(t) has
+1 2
+singularvaluesσ
+1
+̸=σ
+2
+,andA(t)B
+ρ(t)
+(0)isanellipsewithsemiaxeseσ1t andeσ2t,fort∈(t
+1
+,t
+2
+]. Therefore,
+(cid:90) T (cid:90) T
+A(s)X (s)ds= A(s)B (0)ds
+2 ρ(s)
+t1 t1
+cannot be a disk. Hence,
+(cid:90) T
+B (0)+ A(s)X (s)ds
+ρ(T) 2
+t1
+is not a disk, and equality (3.5) is not true.
+Therefore,
+(i) if δ(t)>0 for all t∈(t ,t ), then the second basic solution of the differential equation (3.1) does not
+0 2
+exist for any t≥t ;
+0
+(ii) if δ(t) = 0 for all t ∈ [t ,t ] and δ(t) > 0 for all t ∈ (t ,t ), then the second basic solution of the
+0 1 1 2
+differential equation (3.1) exists on t∈[t ,t ] but does not exist for all t>t .
+0 1 1
+Hence, according to Definition (3.1), the second basic solution of the differential equation (3.1) does not
+exist. Theorem (3.2) is proved.
+Even though the coefficient matrix A(t) does not have equal singular values, it is possible to obtain
+an explicit form for the first basic solution of (3.1), when A(t) satifies Lappo-Danilevskii condition and is
+symmetric.
+Theorem 3.3. ( [25], p.24) A non-diagonal matrix A(t) satisfies the Lappo-Danilevskii condition
+(cid:90) t (cid:18)(cid:90) t (cid:19)
+A(t) A(s)ds= A(s)ds A(t)
+t0 t0
+for all t≥t ≥0 if and only if it has the form:
+0
+(cid:18) (cid:19)
+p(t)+γq(t) q(t)
+A(t)=
+µq(t) p(t)
+where p(t),q(t):R →R are continuous functions and µ,γ ∈R are constants.
++
+(cid:18) (cid:19)
+p(t)+γq(t) q(t)
+In what follows, we assume that the coefficient matrix A(t) = , where p(t),q(t)
+q(t) p(t)
+arecontinuousfunctionsandγ ∈Risaconstantsuchthatq(t)̸=0andp(t)+γq(t)̸=−p(t)forallt≥t ≥0.
+0
+We now proceed to derive the explicit form of the first basic solution of (3.1).
+Let
+(cid:90) t (cid:90) t 
+(p(w)+γq(w)) dw q(w)dw
+ 
+G(s,t)= s
+(cid:90) t (cid:90)
+s
+t
+.
+ 
+q(w)dw p(w)dw
+s s
+SincethematrixG(s,t)issymmetricforallt≥t ,atanytimet≥t ,ithasthefollowingrepresentation:
+0 0
+G(s,t)=U(s,t)Λ(s,t)UT(s,t),
+where U(s,t) is an orthogonal matrix at any time t≥t is such that
+0
+ √η(s,t) √ 2 
+U(s,t)=
+η2(s,t)+4 η2(s,t)+4
+, (3.6)
+√ 2 √−η(s,t)
+η2(s,t)+4 η2(s,t)+4
+14
+
+[PAGE 15]
+(cid:18) (cid:19)
+λ (s,t) 0
+and, Λ(s,t)= 1 , λ ,(·):R×R→R,i=1,2, |λ (s,t)|>|λ (s,t)| is such that
+0 λ (s,t) i 1 2
+2
+1 (cid:18)(cid:90) t (cid:112) (cid:12) (cid:12) (cid:90) t (cid:12) (cid:12) (cid:19)
+λ
+1,2
+(s,t)=
+2
+(2p(w)+γq(w))dw± (4+γ2)(cid:12)
+(cid:12)
+q(w)dw(cid:12)
+(cid:12)
+.
+s s
+(cid:40)
+Here, η(s,t)=γ+
+(cid:112)
+γ2+4 sgn
+(cid:16) (cid:82)t
+q(w)dw
+(cid:17)
+, and sgn(φ)=
+1, φ≥0
+.
+s −1, φ<0
+Since q(t) ̸= 0 for all t ≥ t , we conclude that q(t) > 0 for all t ≥ t or q(t) < 0 for all t ≥ t , and both
+0 0 0
+(cid:82)t (cid:82)t
+q(w)dw and q(w)dw have the same sign. Therefore, U(s,t)≡U(t ,t)≡U for all s,t≥t ≥0.
+t0 s 0 0
+(cid:82)t
+Further, using the notation: Σ (t) = |Λ(t ,t)|, Σ (t) = |Λ(s,t)|r(s)ds, |Λ(s,t)| = Λ(s,t)P(s,t)
+1 0 2 t0
+where the matrix
+(cid:18) (cid:19)
+sgn(λ (s,t)) 0
+P(s,t)= 1 ,
+0 sgn(λ (s,t))
+2
+the first basic solution of the differential equation (3.1) can be realized in a more useful form.
+Theorem 3.4. If the coefficient matrix
+(cid:18) (cid:19)
+p(t)+γq(t) q(t)
+A(t)=
+q(t) p(t)
+where p(t),q(t) are continuous functions such that q(t) ̸= 0 and p(t)+γq(t) ̸= −p(t) for all t ≥ t , and
+0
+γ ∈R, then the IVP (3.1) has only the first basic solution X (t), given by
+1
+(cid:16) (cid:17)
+X (t)=U eΣ1(t)B (0)+eΣ2(t)B (0) .
+1 1 1
+Proof: Since p(t),q(t), and γ are such that q(t)̸=0 and p(t)+γq(t)̸=−p(t) for all t≥t , we get δ(t)̸=0
+0
+and, by Theorem (3.2), the IVP (3.1) has only the first basic solution X (·).
+1
+We represent the solution X (·) of the differential equation (3.1) in the form
+1
+(G(t ,t))2 (G(t ,t))k (cid:90) t
+X (t)=B (0)+G(t ,t)B (0)+ 0 B (0)+...+ 0 B (0)+...+ B (0)ds
+1 1 0 1 2! 1 k! 1 r(s)
+t0
+(cid:90) t (cid:90) t (G(s,t))2 (cid:90) t (G(s,t))k
++ G(s,t)B (0)ds+ B (0)ds+...+ B (0)ds+...
+r(s) 2! r(s) k! r(s)
+0 t0 t0
+Since
+(G(t ,t))k (cid:90) t (G(s,t))k 1 1 (cid:90) t
+0 B (0)+ B (0)ds= UΛk(t ,t)UTB (0)+ UΛk(s,t)UTB (0)ds
+k! 1 k! r(s) k! 0 1 k! r(s)
+t0 t0
+1 1 (cid:90) t
+= UΛk(t ,t)B (0)+ UΛk(s,t)B (0)ds
+k! 0 1 k! r(s)
+t0
+1 1 (cid:90) t
+= U|Λ(t ,t)|kPk(0,t)B (0)+ U|Λk(s,t)|Pk(s,t)B (0)ds
+k! 0 1 k! r(s)
+t0
+1 1 (cid:90) t
+= U|Λ(t ,t)|kB (0)+ U |Λk(s,t)|B (0)ds
+k! 0 1 k! r(s)
+t0
+1 1
+= UΣk(t)B (0)+ UΣk(t)B (0).
+k! 1 1 k! 2 1
+We can now write the solution X (t) of (3.1) as follows:
+1
+(cid:88) ∞ (cid:18) 1 (cid:19) (cid:88) ∞ (cid:18) 1 (cid:19) (cid:16) (cid:17)
+X (t)=U Σk(t) B (0)+U Σk(t) B (0)=U eΣ1(t)B (0)+eΣ2(t)B (0)
+1 k! 1 1 k! 2 1 1 1
+k=0 k=0
+It is clear that the U specifies the rotation of eΣ1(t)B
+1
+(0)+eΣ2(t)B
+1
+(0).
+15
+
+[PAGE 16]
+Example 3.2. Let
+(cid:18) e−t+2e−t(4−cos(t)) e−t(4−cos(t)) (cid:19)
+A(t)= , ∀t≥t =0
+e−t(4−cos(t)) e−t 0
+We can see that the matrix A(t) is symmetric, δ(t) ̸= 0, and it satisfies the Lappo-Danilevskii condition
+p(t)=e−t,q(t)=e−t(4−cos(t)), and γ =2.
+(cid:82)t
+The eigenvalues of the matrix A(s)ds are
+s
+λ 1,2 (s,t)= 2 1 (cid:18)(cid:90) t (cid:0) 2e−w+2e−w(4−cos(w)) (cid:1) dw± √ 8 (cid:12) (cid:12) (cid:12) (cid:12) (cid:90) t e−w(4−cos(w))dw (cid:12) (cid:12) (cid:12) (cid:12) (cid:19)
+s s
+and the singular values are:
+(cid:12) (cid:32) √ (cid:33)
+σ (s,t)=|λ (s,t)|= (cid:12) (cid:12) (cid:16) 5+4 √ 2 (cid:17) (e−s−e−t)+ 1+ 2 (cid:0) e−ssin(s)−e−tsin(t) (cid:1)
+1 1 (cid:12) 2
+(cid:12)
+(cid:32) √ (cid:33) (cid:12)
++ 1+ 2 (cid:0) e−tcos(t)−e−scos(s) (cid:1) (cid:12) (cid:12),
+2 (cid:12)
+(cid:12)
+and,
+(cid:12) (cid:32) √ (cid:33)
+σ (s,t)=|λ (s,t)|= (cid:12) (cid:12) (cid:16) 5−4 √ 2 (cid:17) (e−s−e−t)+ 1− 2 (cid:0) e−ssin(s)−e−tsin(t) (cid:1)
+2 2 (cid:12) 2
+(cid:12)
+(cid:32) √ (cid:33) (cid:12)
++ 1− 2 (cid:0) e−tcos(t)−e−scos(s) (cid:1) (cid:12) (cid:12).
+2 (cid:12)
+(cid:12)
+Figure 5: Solution X (t),t∈[0,1]
+1
+16
+
+[PAGE 17]
+Letr(t)=et,thenthedifferentialequation(3.1)possessesthesolutionX
+1
+(t)=U (cid:0) eΣ1(t)B
+1
+(0)+eΣ2(t)B
+1
+(0) (cid:1)
+(Fig. (5)) and rotated by an angle θ ≈22.5◦ specified by the matrix U given by relation (3.6) as follows:
+(cid:18) (cid:19)
+0.9239 0.3827
+U =
+0.3827 −0.9239
+Remark 3.3. For the initial set X , and the forcing set F, the following statements hold:
+0
+h
+(i) If X =(−1)X , then X −(−1)X exists and equals {0}.
+0 0 0 0
+h
+(ii) If X =(−1)X and AX =σX , then there exists an α>0 such that H-differences X −αAX and
+0 0 0 0 0 0
+h
+X −α(−1)AX both exist.
+0 0
+(iii) If F ∈ K (Rn) is such that F = (−1)F and AF = σF, then there exists an α > 0 such that H-
+c
+h h
+differences F −αAF and F −α(−1)AF exist.
+Moreover,undertheseconditions,thesolutionsofdifferentialequationswithPS-derivativewillalsobe
+solutions of the differential equation with BG-derivative and vice versa.
+We use the facts stated in remark (3.3) in the example below, wherein we discuss in detail about the
+mixed solutions of an SVDE.
+Example 3.3. Consider the initial value problem (IVP)
+DX(t)=A(t)X(t)+B (0), X(0)=B (0), t∈[0,1] (3.7)
+r(t) 1
+where A(t)∈R2×2 is given by
+(cid:18) (cid:19)
+a(t)cos(φ) −a(t)sin(φ)
+A= ,
+a(t)sin(φ) a(t)cos(φ)
+with a(t) is continuous function for all t≥0, and φ∈[0,2π). The derivative DX(t) is one of the previously
+considered derivatives (D X(t),D X(t),D X(t)) of the set-valued mapping X(t) : [0,1] → K
+(cid:0) R2(cid:1)
+, and
+H ps bg c
+B (0)={x∈R2 :∥x∥≤r(t)} is a closed ball of radius r(t) for all t≥0 centered at 0∈R2.
+r(t)
+SincethematrixA(t)canbeexpressedasA(t)=a(t)R(φ),whereR(φ)isarotationmatrix,thesingular
+values of A(t) are equal for any a(t) and φ, namely
+σ (t)=σ (t)=|a(t)|.
+1 2
+We have (see [21])
+A(t)B (0)=a(t)R(φ)B (0)=|a(t)|B (0)=B (0).
+1 1 1 |a(t)|
+By theorem (3.1), the first and the second basic solutions to the IVP (3.7) are given, respectively, by:
+(cid:18) (cid:90) t (cid:19)
+X 1 (t)= e
+(cid:82)
+0
+t|a(u)|du+
+e
+(cid:82)
+s
+t|a(u)|dur(s)ds
+B 1 (0),
+0
+(cid:18) (cid:90) t (cid:19)
+X 2 (t)=
+e−(cid:82)
+0
+t|a(u)|du− e−(cid:82)
+s
+t|a(u)|dur(s)ds
+B 1 (0).
+0
+In particular, if A(t) = tR(φ), the singular values of A(t) are σ = σ = |t|, and with r(t) = t, the first
+1 1
+and the second basic solutions to the IVP (3.7) are given, respectively, by:
+X 1 (t)= (cid:16) 2et 2 2 −1 (cid:17) B 1 (0), (Fig. (6)), X 2 (t)= (cid:16) 2e−t 2 2 −1 (cid:17) B 1 (0), (Fig. (7)).
+Forfurtherdiscussionregardingmixedsolutions,forsimplicity,weconsiderthecasewherethecoefficient
+matrix A(t) ≡ A is constant. Then the matrix A = aR(φ), and the singular values of A are σ = σ = |a|,
+1 2
+17
+
+[PAGE 18]
+Figure 6: Solution X (t),t∈[0,1]
+1
+Figure 7: Solution X (t),t∈[0,1]
+2
+18
+
+[PAGE 19]
+Figure 8: a=2, r =1, X (t),t∈[0,1]
+1
+and let r(t)=r, also be a constant. The first and the second basic solutions in this case (see [18]), are given
+by:
+(cid:18)(cid:18) (cid:19) (cid:19)
+r r
+X (t)= 1+ e|a|t− B (0), (Fig. (8)),
+1 |a| |a| 1
+(cid:18)(cid:18) (cid:19) (cid:19) (cid:18) (cid:19)
+r r 1 |a|
+X (t)= 1+ e−|a|t− B (0), t≤ ln 1+ , (Fig. (9)).
+2 |a| |a| 1 |a| r
+By [18], the second basic solution X (·) is also a solution of the corresponding integral equation:
+2
+(cid:90) t (cid:90) t
+h h h h
+Xps(t)=X −A Xps(s)ds−tB (0) or Xbg(t)=X −(−1)A Xbg(s)ds−(−1)tB (0)
+2 0 2 r 2 0 2 r
+0 0
+Using the basic solutions, we can now construct mixed solutions to this IVP (3.7) with PS-derivative (BG-
+derivative).
+The set-valued mappings
+(cid:18)(cid:16) (cid:17) (cid:19)
+ 1+
+|a
+r
+|
+e|a|t−
+|a
+r
+|
+B
+1
+(0), t∈[0,0.5];
+Y 1 (t)= (cid:18)(cid:16) (cid:17) (cid:19)
+ 1+
+|a
+r
+|
+e|a|(1−t)−
+|a
+r
+|
+B
+1
+(0), t∈[0.5,1]
+and,
+(cid:18)(cid:16) (cid:17) (cid:19)
+ 1+
+|a
+r
+|
+e−|a|t−
+|a
+r
+|
+B
+1
+(0), t∈[0,0.5];
+Y 2 (t)= (cid:18)(cid:16) (cid:17) (cid:19)
+ 1+
+|a
+r
+|
+e|a|(t−1)−
+|a
+r
+|
+B
+1
+(0), t∈[0.5,1]
+19
+
+[PAGE 20]
+Figure 9: a=2, r =1, X (t),t∈[0,1]
+2
+Figure 10: a=2, r =1, Y (t),t∈[0,1]
+1
+20
+
+[PAGE 21]
+Figure 11: a=2, r =1, Y (t),t∈[0,1]
+2
+are the solutions of the IVP (3.7) with the PS-derivative and also with the BG-derivative (Figs. (10) &
+(11)). Note that we can construct infinitely many such mixed solutions using the basic solutions. For these
+mixed solutions Y(·), the diameter function diam (Y(·)) is not monotonically increasing or monotonically
+decreasing in the entire considered interval (or on the interval where they exist).
+Also we note that the solution Y (·) is a solution of the integral equations:
+1
+(cid:90) u(t)(cid:16) (cid:17) h (cid:90) v(t)
+Yps(t)=X + AYps(s)+B (0) ds−U(t−0.5) (AYps(s)+B (0))ds,
+1 0 1 r 1 r
+0 0.5
+and,
+(cid:90) u(t)(cid:16) (cid:17) h (cid:90) v(t)(cid:16) (cid:17)
+Ybg(t)=X + AYbg(s)+B (0) ds−(−1)U(t−0.5) AYbg(s)+B (0) ds,
+1 0 1 r 1 r
+0 0.5
+where t∈[0,1],u(t)=min{t,0.5},v(t)=max{t,0.5}, U(t) is the Heaviside (unit) step function.
+Similarly, the solution Y (·) is a solution of the integral equations:
+2
+h (cid:90) u(t)(cid:16) (cid:17) (cid:90) v(t)(cid:16) (cid:17)
+Yps(t)=X − AYps(s)+B (0) ds+U(t−0.5) AYps(s)+B (0) ds,
+2 0 2 r 2 r
+0 0.5
+and,
+h (cid:90) u(t)(cid:16) (cid:17) (cid:90) v(t)(cid:16) (cid:17)
+Ybg(t)=X −(−1) AYbg(s)+B (0) ds+U(t−0.5) AYbg(s)+B (0) ds.
+2 0 2 r 2 r
+0 0.5
+Remark 3.4. It is also worth noting that, in this example (3.3), the shape of the cross-section of the solu-
+tion corresponds to the shape of the initial set, and the diameter of each section remains independent of the
+21
+
+[PAGE 22]
+parameter φ.
+(cid:18) (cid:19)
+acos(φ) −bsin(φ)
+However, if we take A = , where a,b ∈ R, and φ ∈ [0,2π), then the singular
+bsin(φ) acos(φ)
+values of the matrix A are equal to each other for any a,b and φ and σ (a,b,φ)=σ (a,b,φ)=σ(a,b,φ)=
+1 2
+(cid:113) (cid:16) (cid:17)
+a2cos2(φ)+b2sin2(φ). Therefore, the matrix A=σ(a,b,φ)R(ψ), where ψ =arccos acos(φ) . Further-
+σ1(a,b,φ)
+more, the set-valued mappings
+(cid:18)(cid:18) (cid:19) (cid:19)
+r r
+X (t)= 1+ eσ(a,b,φ)t− B (0),
+1 σ(a,b,φ) σ(a,b,φ) 1
+and,
+(cid:18)(cid:18) (cid:19) (cid:19)
+r r
+X (t)= 1+ e−σ(a,b,φ)t− B (0)
+2 σ(a,b,φ) σ(a,b,φ) 1
+are basic solutions of the IVP (3.7) with the PS-derivative and with the BG-derivative. In this case, the size
+of the section of the solutions will depend on a,b and φ.
+4 Conclusion
+Inthispaper,westudiedthesolutionsofnon-homogeneouslinearSVDEswithvariablematrix-valuedcoeffi-
+cients in the space of compact convex subsets of R2, with the generalized derivative that includes Hukuhara,
+BG- and PS-derivatives. We obtained explicit analytical formulas for the basic and mixed solutions under
+suitable assumptions on the time-varying coefficient matrix. These results highlight that, to ensure the
+existence of solutions to such problems, the initial set and the forcing term must be chosen appropriately.
+We utilize the central symmetry and the property (−1)B (0) = B (0) of the balls centered at the origin,
+1 1
+to obtain our results. Additional restrictions come into play while formulating such problems with arbitrary
+elements of K (Rn) and will require a separate study.
+c
+Statements and Declarations
+Competing Interests: Theauthorshavenocompetingintereststodeclarethatarerelevanttothecontent
+of this article.
+Funding Information: No funding was received during the preparation of this manuscript.
+Author Contribution: Both authors contributed equally to the established results, read, and approved
+the final manuscript.
+Data Availability: There is no data associated with this manuscript.
+References
+[1] F. S. De Blasi and F. Iervolino, “Equazioni differenziali con soluzioni a valore compatto convesso,”
+Bollettino della Unione Matematica Italiana. Series IV, vol. 2, pp. 491–501, 1969.
+[2] M. Hukuhara, “Intégration des applications mesurables dont la valeur est un compact convexe,” Funk-
+cialaj Ekvacioj. Serio Internacia, vol. 10, pp. 205–223, 1967.
+[3] V. Lakshmikantham, T. G. Bhaskar, and J. V. Devi, Theory of set differential equations in metric
+spaces. Cottenham, Cambridge: CSP, Cambridge Scientific Publ, 2006.
+[4] B. Bede and S. G. Gal, “Generalizations of the differentiability of fuzzy-number-valued functions with
+applications to fuzzy differential equations,” Fuzzy Sets and Systems, vol. 151, pp. 581–599, May 2005.
+22
+
+[PAGE 23]
+[5] L.StefaniniandB.Bede,“GeneralizedHukuharadifferentiabilityofinterval-valuedfunctionsandinter-
+valdifferentialequations,” NonlinearAnalysis: Theory,Methods&Applications,vol.71,pp.1311–1328,
+Aug. 2009.
+[6] Plotnikov,“Set-valueddifferentialequationswithgeneralizedderivative,” JournalofAdvancedResearch
+in Pure Mathematics, vol. 3, pp. 144–160, Jan. 2011.
+[7] T. Komleva, A. Plotnikov, and N. Skripnik, “Some properties of the solutions of a linear set-valued
+differential equation in the space conv(R2),” Journal of Mathematical Sciences, vol. 279, pp. 363–383,
+Feb. 2024.
+[8] T. A. Komleva, A. V. Plotnikov, L. I. Plotnikova, and N. V. Skripnik, “Conditions for the existence of
+basic solutions of linear multivalued differential equations,” 2021, vol. 73, May 2021.
+[9] T.Komleva,L.Plotnikova,N.Skripnik,andA.Plotnikov,“Someremarksonlinearset-valueddifferential
+equations,” Studia Universitatis Babes-Bolyai Mathematica, vol. 65, pp. 411–427, Sept. 2020. Number:
+,
+3.
+[10] T.Komleva,A.Plotnikov,andN.Skripnik,“Existenceofsolutionsoflinearset-valuedintegralequations
+and their properties,” Journal of Mathematical Sciences, vol. 277, pp. 1–13, Dec. 2023.
+[11] A. Plotnikov and N. Skripnik, “Existence and Uniqueness Theorems for Generalized Set Differential
+Equations,” International Journal of Control Science and Engineering, vol. 2, no. 1, pp. 1–6, 2012.
+Publisher: Scientific & Academic Publishing.
+[12] A. V. Plotnikov, T. A. Komleva, and N. V. Skripnik, “Existence of basic solutions of first order linear
+homogeneous set-valued differential equations,” Matematychni Studii, vol. 61, pp. 61–78, Mar. 2024.
+Number: 1.
+[13] N. A. Gasilov, “Solving a system of linear differential equations with interval coefficients,” Discrete &
+Continuous Dynamical Systems - B, vol. 26, no. 5, p. 2739, 2021.
+[14] E. Amrahov, A. Khastan, N. Gasilov, and A. G. Fatullayev, “Relationship between bede–gal differen-
+tiable set-valued functions and their associated support functions,” Fuzzy Sets and Systems, vol. 295,
+pp. 57–71, July 2016.
+[15] I.AtamasandV.Slyn’ko,“Liouvilleformulaforsomeclassesofdifferentialequationswiththehukuhara
+derivative,” Differential Equations, vol. 55, pp. 1407–1419, Nov. 2019.
+[16] I. V. Atamas’ and V. I. Slyn’ko, “Stability of Fixed Points for a Class of Quasilinear Cascades in the
+Spaceconv n,” UkrainianMathematicalJournal,vol.69,pp.1354–1369,Feb.2018. Company: Springer
+Distributor: Springer Institution: Springer Label: Springer Number: 9 Publisher: Springer US.
+[17] I. Atamas, S. Dashkovskiy, and V. Slynko, “Impulsive Input-to-State Stabilization of an Ensemble,”
+Set-Valued and Variational Analysis, vol. 31, p. 25, Aug. 2023.
+[18] U. M. R. Epuganti and G. B. Tenali, “Solutions of non-homogeneous linear set-valued differential equa-
+tions,” Nonlinear Analysis: Real World Applications, vol. 87, p. 104411, Feb. 2026.
+[19] N.A.Perestyuk,V.A.Plotnikov,A.M.Samoilenko,andN.V.Skripnik,“Differentialequationswithim-
+pulse effects: Multivalued right-hand sides with discontinuities,” in Differential Equations with Impulse
+Effects, De Gruyter, July 2011.
+[20] V.G.BoltyanskiandJ.JerónimoCastro,“Centrallysymmetricconvexsets,” JournalofConvexAnalysis,
+vol. 14, no. 2, pp. 345–351, 2007.
+[21] G. E. Forsythe and C. B. Moler, Computer Solution of Linear Algebraic Systems. Prentice-Hall, Inc.,
+first edition ed., Jan. 1967.
+23
+
+[PAGE 24]
+[22] A.V.Plotnikov,“DifferentiationofMultivaluedMappings.T-Derivative,” UkrainianMathematicalJour-
+nal, vol. 52, pp. 1282–1291, Aug. 2000.
+[23] H. T. Banks and M. Q. Jacobs, “A differential calculus for multifunctions,” Journal of Mathematical
+Analysis and Applications, vol. 29, pp. 246–272, Feb. 1970.
+[24] Y.Chalco-Cano,H.Román-Flores,andM.D.Jiménez-Gamero,“Generalizedderivativeandπ-derivative
+for set-valued functions,” Information Sciences, vol. 181, pp. 2177–2188, June 2011.
+[25] N. Erougin, “Reducible systems,” Trav. Inst. Math. Stekloff, vol. 13, p. 95, 1946.
+24

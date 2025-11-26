@@ -1,0 +1,1608 @@
+[PAGE 1]
+ON THE FUJITA PHENOMENON FOR A FORCED SPATIO-TEMPORAL
+FRACTIONAL DIFFUSION EQUATION
+RIHAB BEN BELGACEM AND MOHAMED MAJDOUB ID
+Abstract. We study the Cauchy problem for a semilinear fractional diffusion equation with a
+time-dependent forcing term:
+∂αu+(−∆)su=|u|p+tσw(x), (t,x)∈(0,∞)×RN,
+t
+with parameters α,s∈(0,1), σ >−α, and a continuous function w. The operator ∂α denotes
+t
+the Caputo fractional derivative. Our main contributions are threefold. First, we prove the
+local existence of mild solutions and demonstrate a finite-time blow-up in the subcritical regime,
+(cid:82)
+provided w(x)dx > 0. Second, for the supercritical case with −α < σ < 0, we establish
+RN
+the global existence for sufficiently small initial data and a forcing term, and we determine the
+critical exponent to be
+Nα−2sσ
+p = .
+F Nα−2s(α+σ)
+Finally, for this supercritical range, we prove a more robust global existence result under assump-
+tions requiring only local smallness and controlled growth of the data.
+Contents
+1. Introduction and main results 2
+2. Useful tools & Auxiliary results 8
+3. Proofs of the main results 17
+References 25
+Date: November 25, 2025.
+2020 Mathematics Subject Classification. 35K58, 35R11, 35K15, 35C15, 35B44, 35B33, 35A01, 35B60.
+Key words and phrases. Fractional diffusion equation, local/global existence, blow-up, Fujita exponent.
+1
+5202
+voN
+42
+]PA.htam[
+1v42491.1152:viXra
+
+[PAGE 2]
+2 R. BEN BELGACEM AND M. MAJDOUB
+1. Introduction and main results
+In this paper, we study the Cauchy problem for a spatio-temporal fractional diffusion equation
+with a forcing term:
+
+∂αu+(−∆)su = |u|p +tσw(x) in RN ×(0,∞),
+t (1.1)
+u(x,0) = u (x) in RN,
+0
+where α,s ∈ (0,1), σ > −1, p > 1, and w is a given continuous function. In what follows, ∂α for
+t
+α ∈ (0,1) is the Caputo fractional derivative,
+1 (cid:90) t
+∂αu(t,x) = (t−τ)−α∂ u(τ,x)dτ,
+t Γ(1−α) τ
+0
+(cid:0) (cid:1)
+and(−∆)s fors ∈ (0,1)isthefractionalLaplacian,definedspectrallyas(−∆)su := F−1 |ξ|2sF(u)
+with F denoting the Fourier transform [1, 30, 37, 38].
+Equations that are fully nonlocal, featuring both fractional time derivatives and fractional spatial
+operators, provide an effective framework for modeling phenomena with long-range interactions
+and memory effects. Such models naturally occur in a variety of physical settings, including plasma
+physics and turbulent transport—where anomalous diffusion arises from long-range correlations
+in space and time [9, 10]—geophysical flows and atmospheric dynamics, where memory and
+large-scale interactions play a fundamental role [34], as well as in financial mathematics for asset
+price dynamics incorporating long-term memory and jump processes [8].
+From the analytical perspective, a central theme is the study of the critical exponent that delineates
+global existence from finite-time blow-up. The classical starting point is the seminal work of
+Fujita [17, 18] on the semilinear heat equation (corresponding to α = 1, s = 1 and w ≡ 0 in our
+setting). Fujita proved that for 1 < p < 1+ 2 and nontrivial initial data u ̸≡ 0, every solution
+N 0
+blows up in finite time, while for p > 1+ 2 global solutions exist for sufficiently small initial data.
+N
+The critical value p = 1+ 2 was later also shown to lie in the blow-up regime [22, 27]. These
+F N
+foundational results are thoroughly reviewed in Levine’s survey [13].
+The Fujita phenomenon has been widely extended beyond the classical setting. Zhang and Sun
+[39] studied Problem (1.1) without a forcing term (w = 0) in the case s = 1 and 0 < α < 1, and
+established an analogous critical exponent p = 1+ 2. For the fully fractional situation, Kirane
+F N
+et al. [21] analyzed the more general equation
+∂αu+(−∆)su = h(x,t)|u|p, (1.2)
+t
+under the assumption h(x,t) ≥ C |x|σtρ. They showed that no global solutions exist whenever
+h
+α(2s+σ)+2sρ
+1 < p ≤ 1+ ,
+αN +2s(1−α)
+thereby extending the Fujita-type blow-up mechanism to equations involving both time-fractional
+and space-fractional operators.
+
+[PAGE 3]
+FUJITA PHENOMENON 3
+This direction of research fits within a broad program aimed at characterizing critical exponents
+for nonlinear evolution equations. In particular, Guedda and Kirane [19, 20] developed a unified
+methodology for proving nonexistence of global solutions across a wide class of problems. Their
+framework includes the case α = 1 in (1.2), and clarifies how the interplay between the coefficient
+h, the parameters p, s, and the spatial dimension N determines the critical threshold. Their
+approach, relying on carefully chosen scaled test functions, yields a powerful and flexible tool for
+identifying critical exponents influenced by both the diffusion operator and the growth of the
+nonlinearity.
+For the unforced version of our main problem (1.1) (that is, w = 0), the critical exponent can be
+inferred from the scaling properties of the equation. If u(t,x) is a solution, then for any λ > 0
+the rescaled function
+(cid:16) (cid:17)
+2s 2s
+u
+λ
+(t,x) := λp−1u λ
+α
+t, λx
+is again a solution. The corresponding scale-invariant Lebesgue space for the initial data is
+Lpc(RN), where
+N(p−1)
+p = . (1.3)
+c
+2s
+This leads to the Fujita-type critical exponent
+2s
+p := 1+ ,
+F
+N
+which reduces to the classical value when α = s = 1; see [16].
+It is, however, well understood that critical exponents are highly sensitive to the structure of the
+problem. The addition of a forcing term may substantially alter the threshold between global
+existence and blow-up. For the classical heat equation, for example, forcing terms can shift the
+Fujita exponent [5]. Likewise, geometric effects may change the critical value, as demonstrated by
+Bandle and Levine [4] for conical domains.
+Motivated by these considerations, and drawing on the general criticality framework developed in
+[19], we examine how the forcing term tσw(x) affects the Fujita exponent in the fully fractional
+setting of equation (1.1). Our objective is to determine whether, and in what manner, the critical
+exponent
+2α
+p = 1+
+F
+Nα+2(1−α)
+obtained for the homogeneous case is modified in the presence of an external source. Our main
+result establishes a sharp critical exponent for the forced equation, precisely characterizing the
+transition between global existence and finite-time blow-up.
+We begin by establishing local well-posedness in the Lebesgue space Lq under appropriate
+assumptions.
+
+[PAGE 4]
+4 R. BEN BELGACEM AND M. MAJDOUB
+Theorem 1.1. Let p > 1, α,s ∈ (0,1), σ > −α, and q ∈ (p ,∞] with q ≥ p, where the critical
+c
+exponent p is given by (1.3). Assume that the initial data u and the forcing term w both belong
+c 0
+to Lq(RN). Then, there exists a time T > 0 such that Problem (1.1) admits a unique solution
+u ∈ L∞(0,T;Lq(RN)).
+Remark 1.1.
+(i) Local existence may also be obtained via semigroup methods. More precisely, one
+can introduce the solution operators P (t) and S (t) through the subordination
+α,s α,s
+principle, following [3]:
+(cid:90) ∞
+P (t)u = ϕ (θ)T (tαθ)u dθ,
+α,s 0 α s 0
+0
+(cid:90) ∞
+S (t)φ = α θϕ (θ)T (tαθ)φdθ,
+α,s α s
+0
+where T (t) = e−t(−∆)s denotes the fractional heat semigroup and ϕ is the Wright-type
+s α
+function (see [31]). This approach yields mild solutions in C([0,T],Lq(RN)). In the
+present work, however, we rely on the Duhamel representation involving the kernels
+Z and Y, which is better adapted to capturing spatial decay and regularity effects.
+(ii) In the case s = 1 and w = 0, Zhang and Sun [39] established local well-posedness
+for initial data in C (RN) and provided a complete characterization of the critical
+0
+exponent governing the transition between finite-time blow-up and global existence.
+(iii) The classical situation α = s = 1 was previously studied in [23] under the assumptions
+σ > −1 and σ ≠ 0. In that setting, both local well-posedness and the corresponding
+critical exponent were rigorously derived.
+Our next result addresses the nonexistence of global solutions to (1.1). The precise statement is
+as follows:
+Theorem 1.2. Let N ⩾ 1 and α,s ∈ (0,1). Assume further that w ∈ C (RN)∩L1(RN) satisfies
+0
+(cid:90)
+w(x)dx > 0. (1.4)
+RN
+(i) If −α < σ ≤ 0, 2s < N, and
+Nα−2sσ
+1 < p < p∗ := , (1.5)
+Nα−2s(α+σ)
+then problem (1.1) admits no global weak solution.
+(ii) If σ > 0, then the same conclusion holds for every p > 1.
+
+[PAGE 5]
+FUJITA PHENOMENON 5
+Remark 1.2.
+(i) The special case α = 1 with σ = 0 was recently analyzed in [29]. A broader framework
+for the case α = 1 is developed in [7].
+(ii) For additional nonlocal settings, we refer the reader to [6].
+(iii) The condition N > 2s ensures that the exponent p∗ defined in (1.5) satisfies p∗ > 1.
+(iv) For related contributions in the setting α = s = 1, we refer the reader to [2, 5, 23, 33].
+In particular, when σ ∈ (−1,0), one has
+N −2σ
+p∗ = ,
+N −2σ −2
+which is consistent with [23, Theorem 1.1, (1.8)].
+(v) The special case α = 1 with integer s ≥ 1 was previously analyzed in [32].
+(vi) Our results show that the presence of the external forcing term tσw(x) accelerates
+finite-time blow-up compared to the dynamics observed in the unforced case.
+(vii) More specifically, the analysis indicates that the space-time dependent forcing term
+counteracts the regularizing effects of the spatio-temporal diffusion governed by the
+fractional operators ∂α and (−∆)s.
+t
+(viii) A crucial factor for blow-up is the positivity of the total mass of w. In particular,
+when σ > 0, the temporal amplification enhances the effect of the forcing, thereby
+lowering the critical exponent p∗ beyond which solutions necessarily blow up.
+(ix) These results emphasize the delicate balance between dissipation due to fractional
+diffusion and amplification induced by external forcing, highlighting the significant
+role of the temporal factor tσ in governing blow-up.
+We now turn to the analysis of the global theory. Global existence is established under the
+assumption that the initial data is sufficiently small in the critical norm, and that the forcing term
+is suitably small in an appropriate functional norm. The main result in this setting is stated as
+follows:
+Theorem 1.3. Let N ≥ 1, α,s ∈ (0,1), and −α < σ ≤ 0. Assume that p ≥ Nα−2sσ , where
+Nα−2s(α+σ)
+N > 2s. Let us define r = Nα(p−1) and recall that p is given by (1.3). Then, for any initial
+c 2sσ(p−1)+2sαp c
+data u
+0
+∈ Lpc(RN) and w ∈ Lrc(RN), with the property that ∥u
+0
+∥
+Lpc
++∥w∥
+Lrc
+is sufficiently
+small, the equation (1.1) admits a global solution u in time.
+
+[PAGE 6]
+6 R. BEN BELGACEM AND M. MAJDOUB
+Remark 1.3.
+(i) When σ = 0, the scaling properties imply that Lpc(RN) is the unique Lebesgue space
+with the following feature: if the initial data are small in this space and the forcing
+term w is small in L p p c (RN), then a global solution exists in Lq.
+(ii) In the absence of a forcing term (i.e., w = 0), the problem is addressed in [11]. There,
+global existence is established either under a strong condition, requiring the smallness
+of ∥u ∥ , or under a weaker condition, relying on smallness of local averages of
+0 Lpc(RN)
+u .
+0
+(iii) The global existence result can be extended to Lq spaces outside the distinguished
+range, provided additional integrability conditions are imposed on u . In the critical
+0
+case p∗ = 1+ 2s, the existence of global solutions depends on α: for α ∈ (0,1), global
+N
+solutions exist, whereas for α = 1, every nonnegative nontrivial solution blows up in
+finite time.
+When a forcing term depends on both time and space, a weaker criterion for the global existence
+of Lq-solutions can be formulated by imposing smallness conditions on the local averages of the
+initial data u and the forcing term w over balls of suitable radius.
+0
+Theorem 1.4. Let α,s ∈ (0,1), −α < σ < 0, and 2s < N. Assume
+Nα−2sσ Nα−2sqσ
+≤ p <
+Nα−2s(α+σ) Nα−2sq(α+σ)
+and let q satisfy
+p < q ≤ pp , q ≥ p,
+c c
+where p is given by (1.3). Let u ,w ∈ Lpc(RN)∩Lq(RN), with u ,w ≥ 0. Assume the scaling
+c 0 0
+condition
+α Nα 1
+−(σ +α) < 0 ≤ β := − < .
+p−1 2sq p
+(cid:26) (cid:16) (cid:17)1 (cid:16) (cid:17) 1 (cid:27)
+Let R = min M β , M β+α+σ with M from Lemma 2.6, and choose M ≥ 0,
+0 2∥u0∥ Lq 2C∥w∥ Lq
+δ > 0 such that
+M
+∥u ∥ ≤ , (1.6)
+0 Lpc(|x|>MRα/2s)
+4∥F∥
+0 Lr
+M
+∥w∥ ≤ , (1.7)
+Lpc(|x|>MRα/2s)
+4∥F∥
+0 Lr
+M
+∥F∥ ≤ , (1.8)
+Lr(|ξ|<δ)
+max(∥u ∥ ,∥w∥ )
+0 Lpc Lpc
+
+[PAGE 7]
+FUJITA PHENOMENON 7
+1 1 1
+with 1− = − , If the local averages satisfy
+r p q
+c
+sup Rp−
+α
+1
+−N
+2s
+α
+(cid:90)
+u 0 (y)dy <
+MMp 2
+−
+s
+1
+−N
+, (1.9)
+8∥F∥
+R>MR0 Lq(|ξ|>δ)
+α
+|y|<R2s
+sup Rp−
+α
+1
+−N
+2s
+α+σ+α
+(cid:90)
+w(y)dy <
+MMp 2
+−
+s
+1
+−N
+, (1.10)
+8∥F∥
+R>MR0 Lq(|ξ|>δ)
+α
+|y|<R2s
+then the maximal Lq-solution exists globally in time.
+The two global existence results, Theorem 1.3 and Theorem 1.4, are established under distinct
+sets of assumptions. In Theorem 1.3, global existence is ensured by imposing smallness conditions
+on the norms of the initial data u and the forcing term w. Specifically, these smallness conditions
+0
+are formulated in terms of norms associated with the critical exponent p and the exponent r
+c c
+introduced in the proof.
+By contrast, Theorem 1.4 does not require smallness in any norm. Instead, it relies on assumptions
+concerning the behavior and decay of local averages of u and w over balls. This approach
+0
+emphasizes the spatial distribution and asymptotic properties of the data rather than their global
+magnitude.
+Therefore, while Theorem 1.3 is grounded in quantitative smallness within specific functional
+spaces, Theorem 1.4 provides an alternative existence criterion based on qualitative spatial decay
+and distribution properties.
+Outline of the paper. The paper is organized as follows. Section 2 collects preliminary material.
+We begin by reviewing essential concepts related to fractional derivatives and then introduce the
+fundamental kernels used to construct mild solutions via the Duhamel formula. The key properties
+of these kernels—self-similarity, integrability, and regularity—form the basis of our analysis of
+the existence and qualitative behavior of solutions. This section also establishes several technical
+lemmas that will serve as crucial tools for the subsequent estimates. In Section 3, we provide the
+proofs of the main results. We first establish a local existence result as stated in Theorem 1.1.
+Next, we address the nonexistence of global solutions by proving Theorem 1.2. We then prove the
+global existence result in Theorem 1.3, which relies on the smallness of the initial data u in the
+0
+critical norm and the smallness of the forcing term w in a suitable Lrc norm. Finally, we present
+Theorem 1.4, establishing global existence under significantly weaker local smallness conditions.
+Unlike Theorem 1.3, this result allows u and w to be large in a global norm, provided they satisfy
+0
+appropriate local smallness and decay assumptions.
+Throughout the remainder of the article, the constant C may denote different values in different
+contexts.
+
+[PAGE 8]
+8 R. BEN BELGACEM AND M. MAJDOUB
+2. Useful tools & Auxiliary results
+In this section, we introduce the notation used throughout the paper and present several auxiliary
+results and estimates.
+We begin with a brief introduction to the Caputo fractional derivative. For a comprehensive
+treatment of fractional calculus, we refer the reader to [14, 25, 35, 36]. The Riemann–Liouville
+fractional integral of order α ∈ (0,1) is defined by
+t
+(cid:90)
+1
+Iαu(t) = (t−s)α−1u(s)ds, (2.1)
+Γ(α)
+0
+where Γ denotes the Gamma function, given by
+∞
+(cid:90)
+Γ(z) = sz−1e−sds, for ℜ(z) > 0.
+0
+The Riemann–Liouville fractional derivative of order α ∈ (0,1) is then defined as
+ 
+t
+(cid:90)
+d 1 d
+Dαu(t) = (cid:0) I1−αu(t) (cid:1) =  (t−s)−αu(s)ds, (2.2)
+dt Γ(1−α)dt
+0
+provided that t (cid:55)→ I1−αu(t) is absolutely continuous.
+The Caputo fractional derivative of order α ∈ (0,1) is defined by
+∂αu(t) = Dα(u(t)−u(0)), (2.3)
+t
+where u(0) exists and t (cid:55)→ I1−αu(t) is absolutely continuous.
+Under the stronger assumption that u is absolutely continuous on [0,T], the Caputo derivative
+admits the following equivalent representation (see [25, Theorem 2.1, p. 92]):
+t
+(cid:90)
+1 du
+∂αu(t) = (t−s)−α (s)ds. (2.4)
+t Γ(1−α) ds
+0
+We now state the following integration-by-parts formula holds for the Caputo derivative:
+Lemma 2.1 (Integration by parts). Let ∂αu ∈ L1(0,T), v ∈ C([0,T]), and v(T) = 0. Then,
+t
+T T
+(cid:90) (cid:90)
+v(t)∂αu(t),dt = (u(t)−u(0))Dα v(t)dt, (2.5)
+t t|T
+0 0
+where Dα is the right-sided Riemann-Liouville fractional derivative of order α, defined by
+t|T
+T
+(cid:90)
+1 d
+Dα v(t) = (t−s)−αv(s)ds. (2.6)
+t|T Γ(1−α)dt
+t
+
+[PAGE 9]
+FUJITA PHENOMENON 9
+Proof. Using the definition of the Caputo derivative, we write
+ 
+T T t
+(cid:90) (cid:90) (cid:90)
+1
+v(t)∂αu(t)dt = v(t) (t−s)−αu′(s)dsdt.
+t Γ(1−α)
+0 0 0
+By Fubini’s theorem, we interchange the order of integration:
+ 
+T T T
+(cid:90) (cid:90) (cid:90)
+1
+= u′(s) (t−s)−αv(t)dtds = u′(s)I1−αv(s)ds,
+Γ(1−α) s|T
+0 s 0
+T
+(cid:82)
+where I1−αv(s) = 1 (t−s)−αv(t)dt.
+s|T Γ(1−α)
+s
+We now integrate by parts, noting that d I1−αv(s) = −Dα v(s), and use the fact that v(T) = 0:
+ds s|T s|T
+T T
+(cid:90) (cid:90)
+(cid:104) (cid:105)T
+u′(s)I1−αv(s)ds = − u(s)Dα v(s)ds+ u(s)I1−αv(s) .
+s|T s|T s|T
+0
+0 0
+Since I1−αv(T) = 0, we obtain
+T|T
+T T
+(cid:90) (cid:90)
+v(t)∂αu(t)dt = − u(t)Dα v(t)dt+u(0)I1−αv(0).
+t t|T 0|T
+0 0
+It remains to compute the integral of the right-sided Riemann–Liouville derivative:
+ 
+T T T
+(cid:90) (cid:90) (cid:90)
+1 d
+Dα v(t)dt =  (s−t)−αv(s)dsdt.
+t|T Γ(1−α) dt
+0 0 t
+Using Fubini again, we obtain
+T
+(cid:90)
+1
+= − s−αv(s)ds = −I1−αv(0),
+Γ(1−α) 0|T
+0
+and thus
+T
+(cid:90)
+u(0) Dα v(t)dt = −u(0)I1−αv(0).
+t|T 0|T
+0
+Substituting back, we find
+T T
+(cid:90) (cid:90)
+v(t)∂αu(t)dt = (u(t)−u(0))Dα v(t)dt,
+t t|T
+0 0
+which proves the result. □
+
+[PAGE 10]
+10 R. BEN BELGACEM AND M. MAJDOUB
+2.1. Fundamental solution and Duhamel’s formula. A sufficiently smooth solution u to
+(1.1) can be represented via Duhamel’s formula:
+(cid:90) (cid:90) t(cid:90)
+u(t,x) = u (y)Z(t,x−y)dy+ |u(τ,y)|pY(t−τ,x−y)dydτ
+0
+RN 0 RN
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+Lu0 (t,x) Nu(t,x)
+(2.7)
+(cid:90) t(cid:90)
++ τσw(y)Y(t−τ,x−y)dydτ := Gu(t,x).
+0 RN
+(cid:124) (cid:123)(cid:122) (cid:125)
+Sw(t,x)
+Here Z denotes the fundamental solution of the homogeneous equation
+∂αu+(−∆)su = 0,
+t
+while Y = Z when α = 1, and Y = ∂αZ for α ∈ (0,1); see [11, 24].
+t
+More precisely, both Z and Y admit self-similar representations of the form
+Z(t,x) =
+t−αN
+F
+(cid:0) xt−α(cid:1)
+, Y(t,x) =
+t−αN
+G
+(cid:0) xt−α(cid:1)
+,
+2s 2s 2s 2s
+where F and G are the associated spatial profiles.
+We next recall several fundamental properties of the kernels Z and Y. The following key lemma
+gathers the main estimates and structural features that will be crucial in our analysis. For proofs
+and additional details, we refer to [15, 24, 26, 28, 11].
+Lemma 2.2. Let Z and Y be the spatial kernels associated with the linear part of equation (1.1),
+as defined in the integral formulation (2.7). The following properties hold
+(i) Both kernels exhibit the scaling forms
+Z(t,x) = t−N 2s α F (cid:0) xt− 2 α s (cid:1) , Y(t,x) = t−(1−α+N 2s α) G (cid:0) xt− 2 α s (cid:1) ,
+where F,G are positive, radially decreasing functions, smooth away from the origin.
+(ii) ∥Z(t,·)∥ = 1 for all t > 0.
+L1(RN)
+(iii) Let q := N if N > 2s, and ∞ if N ≤ 2s. For any q ∈ [1,q ), F ∈ Lq(RN) and
+c N−2s c
+∥Z(t,·)∥ Lq(RN) = t−N 2s α(1−1 q )∥F∥ Lq(RN) , t > 0. (2.8)
+(iv) For t ≥ t > 0,
+0
+−1−Nα(1−1)
+∥Z(t,·)−Z(t ,·)∥ ≤ C(t−t )t 2s q ,
+0 Lq(RN) 0 0
+where the constant depending only on α,s,N, and q.
+(v) For any λ > 0 and q ∈ [1,∞],
+∥Z(t,·)∥ Lq(|x|>λt2 α s) = t−N 2s α(1−1 q )∥F∥ Lq(|x|>λ) .
+
+[PAGE 11]
+FUJITA PHENOMENON 11
+(vi) For every q ∈ [1,q ), the function G belongs to Lq(RN), and the following identity holds:
+c
+∥Y(t,·)∥ Lq(RN) =
+t−(1−α+N
+2s
+α(1−1
+q
+))∥G∥
+Lq , t > 0. (2.9)
+(vii) For 0 ≤ τ < t ≤ t,
+0
+∥Y(t−τ,·)−Y(t 0 −τ,·)∥ Lq(RN) ≤ C(t−t 0 )(t 0 −τ)α−N 2s α(1−1 q )−2. (2.10)
+Remark 2.1. It is straightforward to verify that
+(cid:18) (cid:19)
+Nα 1
+1−α+ 1− < 1 ⇐⇒ q < q ,
+c
+2s q
+which implies that
+Y(t,·) ∈ L1 (0,∞;Lq) if and only if 1 ≤ q < q .
+loc c
+A straightforward consequence of the kernel estimates (2.9) and (2.10) is the following estimate.
+Lemma 2.3. Let α ∈ (0,1) and γ ∈ (0,1). There exists a constant C > 0 such that for all
+0 < t ≤ t, the following Hölder-type estimate holds:
+0
+∥Y(t,·)−Y(t ,·)∥ ≤ C(t−t )γtα−1−γ.
+0 L1(RN) 0 0
+Proof. Let 0 < t ≤ t and γ ∈ (0,1). From the time continuity estimate (2.10) with τ = 0 and
+0
+q = 1, we have
+∥Y(t,·)−Y(t ,·)∥ ≤ C(t−t )tα−2.
+0 L1(RN) 0 0
+Moreover, by the bound (2.9) with q = 1, we get
+∥Y(t,·)−Y(t ,·)∥ ≤ ∥Y(t,·)∥ +∥Y(t ,·)∥ ≤ C(tα−1 +tα−1) ≤ Ctα−1,
+0 L1(RN) L1 0 L1 0 0
+where we used t ≥ t > 0 and α−1 < 0. Interpolating between these two estimates yields
+0
+∥Y(t,·)−Y(t ,·)∥ ≤ C (cid:2) (t−t )tα−2 (cid:3)γ(cid:2) tα−1 (cid:3)1−γ = C(t−t )γtα−1−γ.
+0 L1(RN) 0 0 0 0 0
+□
+For a parameter s ∈ (0,1) and a function u : RN → R, an equivalent definition of the fractional
+Laplacian of order s at a point x ∈ RN is given by
+(cid:90)
+u(x)−u(y)
+(−∆)su(x) = C lim dy,
+N,s ε→0+ RN\Bε(x) |x−y|N+2s
+whenever the limit exists. Here B (x) denotes the ball of radius ε centered at x, and
+ε
+(cid:0) (cid:1)
+22s−1Γ N +s
+C = 2
+N,s πN/2Γ(1−s)
+is the normalization constant ensuring that (−∆)s converges to the classical Laplacian as s → 1−.
+Further equivalent formulations and additional properties of the fractional Laplacian can be found
+in [1, 30, 37].
+
+[PAGE 12]
+12 R. BEN BELGACEM AND M. MAJDOUB
+We now recall a fundamental symmetry property that plays a central role in fractional integration
+by parts.
+Lemma 2.4. Let s ∈ (0,1). For any functions u,v ∈ C2(RN)∩L∞(RN), the fractional Laplacian
+satisfies the identity
+(cid:90) (cid:90)
+u(x)(−∆)sv(x)dx = v(x)(−∆)su(x)dx.
+RN RN
+We also recall the following form of the singular Gronwall inequality.
+Lemma 2.5. Let T > 0, γ > −1, and K > 0. Assume that φ ∈ C([0,T];R ) satisfies
++
+(cid:90) t
+φ(t) ≤ K (t−τ)γφ(τ)dτ, for all t ∈ [0,T].
+0
+Then φ(t) = 0 for all t ∈ [0,T].
+We now establish global existence in Lebesgue spaces Lq under suitable assumptions on the
+parameters p,q, together with a smallness condition.
+Lemma 2.6. Assume α,s ∈ (0,1), −α < σ < 0, and 2s < N. Suppose
+Nα−2sσ Nα−2sqσ
+≤ p < , (2.11)
+Nα−2s(α+σ) Nα−2sq(α+σ)
+and let q belong to the admissible range
+p < q ≤ pp , q ≥ p,
+c c
+where p is given in (1.3). Let u be a maximal Lq-solution of (1.1) corresponding to initial data
+c
+u ∈ Lq(RN), and assume w ∈ Lq(RN).
+0
+Then there exists a constant M > 0, depending only on p,q,α,s,N, and σ, such that if
+(cid:16) (cid:17)
+tp− α 1 −N 2s α q ∥L u0 (t,·)∥ Lq +∥S w ∥ Lq ≤ M, ∀t > 0, (2.12)
+then the following a apriori bound holds:
+sup τ p− α 1 −N 2s α q∥u(τ,·)∥ Lq ≤ 2M, ∀t ∈ (0,T max ), (2.13)
+τ∈(0,t)
+where T ∈ (0,∞] denotes the maximal existence time. In particular, u is a global Lq-solution
+max
+of (1.1).
+Proof of Lemma 2.6. First, we establish the existence of a maximum time T > 0 and a maximal
+max
+solution u ∈ C (cid:0) [0,T );Lq(RN) (cid:1) satisfying the integral equation (2.7). From the results of [11],
+max
+we already know that L ,N ∈ C([0,T];Lq). To conclude that the full solution u belongs to
+u0 u
+C([0,T];Lq), it remains to prove the continuity of the term S (t). We analyze the continuity at
+w
+t = 0 and for t > 0 separately.
+
+[PAGE 13]
+FUJITA PHENOMENON 13
+Let α ∈ (0,1), σ +α > 0, and w ∈ Lq(RN). Using (2.9) and Young’s inequality, we get
+t t
+(cid:90) (cid:90)
+∥S (t)∥ ≤ ∥w∥ τσ∥Y(t−τ)∥ ds ≤ C∥w∥ τσ(t−τ)α−1dτ. (2.14)
+w Lq Lq L1 Lq
+0 0
+The integral is equal to tσ+αB(σ +1,α). Since σ +α > 0, we have
+∥S (t)∥ ≤ C∥w∥ tσ+α → 0 as t → 0+.
+w Lq Lq
+On the other hand, let 0 ≤ t < t ≤ T. We decompose
+1 2
+(cid:90)
+t2
+(cid:90)
+t1
+S (t )−S (t ) = τσ(Y(t −τ)∗w)dτ + τσ(Y(t −τ)−Y(t −τ))∗wdτ.
+w 2 w 1 2 2 1
+t1 0
+For the first term, an application of Minkowski’s inequality together with the kernel estimate from
+Lemma 2.2, while taking into account that τ ∈ [t ,t ] ⊂ [0,T], yields
+1 2
+(cid:13) (cid:13)
+(cid:13)(cid:90)
+t2
+(cid:13) (cid:90)
+t2
+(cid:13) (cid:13)
+(cid:13) τσY(t 2 −τ)∗wdτ(cid:13) ≤ ∥w∥ Lq τσ∥Y(t 2 −τ)∥ L1 dτ (2.15)
+(cid:13) (cid:13)
+(cid:13) (cid:13)
+t1 Lq t1
+(cid:90)
+t2
+Ctσ
+≤ C∥w∥ τσ(t −τ)α−1dτ ≤ 1∥w∥ (t −t )α. (2.16)
+Lq 2 Lq 2 1
+α
+t1
+We now turn to the second term. By applying Lemma 2.3 with the choices t = t −τ, t = t −τ,
+0 1 2
+and with γ restricted to (0,α+σ), we obtain
+(cid:13) (cid:13)
+(cid:13)(cid:90)
+t1
+(cid:13) (cid:90)
+t1
+(cid:13) (cid:13)
+(cid:13) τσ[Y(t 2 −τ,.)−Y(t 1 −τ,.)]∗wdτ(cid:13) ≤ C γ ∥w∥ Lq (t 2 −t 1 )γ τσ(t 1 −τ)α−1−γdτ
+(cid:13) (cid:13)
+(cid:13) (cid:13)
+0 Lq 0
+(2.17)
+≤ C Tα+σ−γB(σ +1,α−γ)∥w∥ (t −t )γ
+γ Lq 2 1
+Combining (2.15) and (2.17), we conclude that
+∥S (t )−S (t )∥ ≤ C∥w∥ (tσ|t −t |α +|t −t |γ).
+w 2 w 1 Lq Lq 1 2 1 2 1
+where C depends on γ, α, and T. This bound tends to zero as |t −t | → 0, which establishes
+2 1
+that S ∈ C([0,T];Lq). Since we have shown that u ∈ C([0,T );Lq), it follows that the limit
+w max
+u(·,T ) := lim u(·,t) exists in the Lq(RN) .
+max t↗Tmax
+Subsequently, we prove that if T < ∞, then limsup ∥u(·,t)∥ = +∞. We proceed by
+max t↗Tmax Lq
+contradiction, assuming that T := T < ∞ but that limsup ∥u(·,t)∥ < +∞, then we
+max t↗T Lq
+need to prove first an extension result that will characterize the behavior of the maximal solution
+at the boundary of it’s existence interval.
+
+[PAGE 14]
+14 R. BEN BELGACEM AND M. MAJDOUB
+Let h be such that 0 < h < T /2. For any t ∈ (T −h,T +h), we define
+max max max
+(cid:90)
+Tm(cid:90)ax−h
+(cid:90)
+Hv(t,x) = u (y)Z(t,x−y)dy+ |u(τ,y)|pY(t−τ,x−y)dydτ
+0
+RN 0 RN
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+Lu0 (t,x) Nu(t,x)
+t t
+(cid:90) (cid:90) (cid:90) (cid:90)
++ |v(τ,y)|pY(t−τ,x−y)dydτ + τσw(y)Y(t−τ,x−y)dydτ .
+Tmax−hRN 0 RN
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+Fv(t,x) Sw(t,x)
+We establish a refined decomposition of S (t) that depends on the position of the parameter t
+w
+S (t) = S +S (t)+S (t)+S (t), (2.18)
+w 1,w 2,w 3,w 4,w
+where
+Tm(cid:90)ax−h
+S = τσ(Y(T −τ,.)∗w)dτ,
+1,w max
+0
+Tm(cid:90)ax−h
+S (t) = τσ(Y(t−τ,.)−Y(T −τ,.))∗wdτ,
+2,w max
+0
+min(
+(cid:90)
+t,Tmax)
+S (t) = τσ(Y(t−τ,.)∗w)dτ,
+3,w
+Tmax−h
+t
+(cid:90)
+S (t) = τσ(Y(t−τ,.)∗w)dτ,for t > T .
+4,w max
+Tmax
+We construct a solution v that coincides with (2.1) on the interval [0,T − h), where τ ∈
+max
+(0,T /2) is sufficiently small. For positive parameters h > 0 and δ > 0, we work in the space
+max
+(cid:40) (cid:41)
+X = v ∈ L∞ (cid:0) (T −h,T +h);Lq(RN) (cid:1) : sup ∥v(t,·)∥ ≤ δ .
+h,δ max max Lq
+t∈[Tmax−h,Tmax+h]
+Under the assumptions on σ and α, applying the kernel estimates (2.9), (2.10), for Y and Z
+together with Young’s inequality and the γ- Hölder regularity estimate (2.3) yields
+Tm(cid:90)ax−h
+∥S ∥ ≤ ∥w∥ τσ∥Y(T −τ,.)∥ dτ (2.19)
+1,w Lq Lq max L1
+0
+Tm(cid:90)ax−h
+≤ C∥w∥ τσ(T −τ)α−1dτ ≤ C∥w∥ Tσ+αB(σ +1,α) =: K .
+Lq max Lq max 1
+0
+
+[PAGE 15]
+FUJITA PHENOMENON 15
+The estimate for S follows using analogous techniques. Under the hypothesis 0 < γ < α,
+2,w
+Lemma 2.3 gives
+Tm(cid:90)ax−h
+∥S ∥ ≤ ∥w∥ τσ∥Y(t−τ,.)−Y(.,T −τ)∥ dτ (2.20)
+2,w Lq Lq max L1
+0
+Tm(cid:90)ax−h
+≤ C ∥w∥ hγ τσ(T −τ)α−1−γdτ (2.21)
+γ Lq max
+0
+≤ C ∥w∥ hγTσ+α−γB(σ +1,α−γ) =: K hγ. (2.22)
+γ Lq max 2
+For τ ∈ [T −h,min(t,T )], we have τ ≥ T −h ≥ T /2, so τσ ≤ (T /2)σ
+max max max max max
+min(
+(cid:90)
+t,Tmax)
+∥S ∥ ≤ ∥w∥ τσ∥Y(t−τ,.)∥ dτ (2.23)
+3,w Lq Lq L1
+Tmax−h
+min(
+(cid:90)
+t,Tmax)
+≤ C∥w∥ τσ(t−τ)α−1dτ (2.24)
+Lq
+Tmax−h
+C∥w∥ Tσ hα =: K hα. (2.25)
+Lq max 3
+Similarly, for t > T and τ ∈ [T ,t], we have τ ≥ T ≥ T /2 ⇒ τσ ≤ (T /2)σ, and
+max max max max max
+t
+(cid:90)
+∥S ∥ ≤ ∥w∥ τσ∥Y(t−τ,.)∥ dτ (2.26)
+4,w Lq Lq L1
+Tmax
+t
+(cid:90)
+≤ C∥w∥ τσ(t−τ)α−1dτ ≤ CTσ hα∥w∥ =: K hα.
+Lq max Lq 4
+Tmax
+We combine the estimates (2.19), (2.20), (2.24), and (2.26). By choosing h small enough so that
+K
+K hγ +(K +K )hα ≤ 1 .
+2 3 4
+2
+Based on the estimates for L , N , and F obtained in [11], there exists, for all sufficiently small
+u0 u v
+K , a constant such that
+∥Hv∥ ≤ ∥L (t)+N (t)+F (t)∥ +∥S ∥ ≤ K .
+Lq u0 u v Lq w Lq
+
+[PAGE 16]
+16 R. BEN BELGACEM AND M. MAJDOUB
+Next, we establish the contractivity of G on X for sufficiently small h. Specifically, for any
+h,δ
+u,v ∈ X and t ∈ [T −h,T +h],
+h,δ max max
+t
+(cid:90)
+(cid:13) (cid:13)
+∥G(u)(t)−G(v)(t)∥
+Lq
+≤ (cid:13)|u(τ)|p−1u(τ)−|v(τ)|p−1v(τ)(cid:13)
+Lq/p
+∥Y(t−τ,·)∥
+Lr
+dτ
+Tmax−h
+t
+(cid:90)
+≤ C ∥u(τ)−v(τ)∥ Lq (cid:0) ∥u(τ)∥p L − q 1 +∥v(τ)∥p L − q 1(cid:1) (t−τ)α−1−α 2 N s (1− r 1) dτ
+Tmax−h
+t
+(cid:90)
+≤ 2Cδp−1∥u−v∥ L∞(Tmax−h,Tmax+h;Lq) (t−τ)α−1−α 2 N s (1− r 1) dτ
+Tmax−h
+≤
+Cδp−1hα−α
+2
+N
+s
+(p−
+q
+1)
+∥u−v∥ L∞(Tmax−h,Tmax+h;Lq) ,
+Choosing h small enough such that
+1
+Cδp−1hα−α
+2
+N
+s
+(p−
+q
+1)
+≤ .
+2
+Hence, G is a contraction on X , and therefore admits a unique fixed point v ∈ X . Moreover,
+h,δ h,δ
+since v(T ) = G(v)(T ) = u(T ), the function v defines the desired extension:
+max max max
+
+u(t,x), t ∈ [0,T −h),
+max
+v(t,x) =
+u˜(t,x), t ∈ [T −h,T +h).
+max max
+Since at this stage ∥u∥ remains bounded, we can extend the solution to the interval [0,T +h).
+Lq max
+Assume, by contradiction, that T < ∞ and
+max
+sup ∥u(t)∥ ≤ M < ∞.
+Lq
+t∈[0,Tmax)
+From the continuity result established earlier, the mapping t (cid:55)→ u(·,t) is continuous in Lq(RN)
+on [0,T ). Therefore, the limit
+max
+u(T ,·) := lim u(t,·)
+max
+t→Tm − ax
+exists in Lq(RN), and in particular, u(·,T ) ∈ Lq(RN).
+max
+By the local existence and extension result for mild solutions, if the solution u belongs to Lq(RN)
+at time T , then it can be extended to a larger time interval [0,T +h), for some h > 0,
+max max
+while remaining a solution in the same class. This contradicts the maximality of T . Hence, the
+max
+initial assumption is false, and we must have:
+If T < ∞, then limsup∥u(t)∥ = +∞. (2.27)
+max Lq
+t→Tm − ax
+
+[PAGE 17]
+FUJITA PHENOMENON 17
+On the other hand, we have
+sup τβ∥u(τ,·)∥ ≤ sup τβ∥L ∥ + sup τβ∥N ∥ +M sup τβ+σ+α
+Lq u0 Lq u Lq 2
+τ∈(0,t) τ∈(0,t) τ∈(0,t) τ∈(0,t)
+(cid:32) (cid:33)p
+≤ M +M sup ∥τβu(τ,·)∥ +M tβ+σ+α
+0 1 Lq 2
+τ∈(0,t)
+1
+where M 1 = ∥G∥ Lr (cid:82) τ−βp(1−τ)−(1−α+N 2s α q (p−1))dτ, and M 2 = ∥w∥ Lq ∥G∥ L1 B(σ +1,α).
+0
+Under the conditions (2.11) and 0 < β < 1, which ensure the convergence of the integral M ,
+p 1
+and under the hypothesis σ > −α, we obtain a result that, through a bootstrap argument, yields
+sup ∥τβu(τ,·)∥ ≤ 2M for all t ∈ (0,T).
+Lq
+τ∈(0,t)
+Therefore, we deduce that
+∥u(t,·)∥ ≤ 2Mt−β for all t ∈ (0,T).
+Lq(RN)
+In particular, for any τ ∈ (0,T)
+(cid:40) (cid:41)
+sup ∥u(t,·)∥ ≤ max ∥u ∥ , sup 2Mτ−β < ∞,
+Lq(RN) 0 Lq(RN)
+t∈[0,τ] τ∈(0,T)
+which contradicts (2.27). Therefore, T = ∞, completing the proof. □
+max
+3. Proofs of the main results
+3.1. Proof of Theorem 1.1. For given T > 0, and u ,w ∈ Lq(RN), and let δ be a sufficiently
+0
+small positive constant. We define the function space
+(cid:110) (cid:111)
+Y = u ∈ C (cid:0) (0,T),Lq(RN) (cid:1) ,∥u∥ ≤ δ ,
+L∞((0,T),Lq(RN)
+equipped with the metric d(u,v) = sup ∥u − v∥ , for u,v ∈ Y. Since (Y,d) is a
+t∈[0,T] Lq(RN)
+complete metric space.
+Let α,s ∈ (0,1), p > 1, σ > −1, suppose u ,w ∈ Lq(RN) satisfy ∥u ∥ +∥w∥ < ε for some
+0 0 Lq Lq
+ε > 0. We define the operator G on Y by
+t
+(cid:90) (cid:90) (cid:90)
+Gu(t,x) = u (y)Z(t,x−y)dy + |u(τ,y)|pY(t−τ,x−y)dydτ
+0
+RN 0 RN
+(3.1)
+t
+(cid:90) (cid:90)
++ τσw(y)Y(t−τ,x−y)dydτ.
+0 RN
+Suppose that u ∈ C([0,T],Lq(RN)) with q > p . It is then straightforward to verify that (3.1)
+c
+also belongs to C([0,T],Lq(RN)).
+
+[PAGE 18]
+18 R. BEN BELGACEM AND M. MAJDOUB
+Let u ,w ∈ Lq(RN). Using the estimates for the kernels Z and Y from Lemma 2.2, for t ∈ [0,T],
+0
+we obtain
+(cid:13) (cid:13)
+(cid:13)(cid:90) t (cid:90) (cid:13)
+(cid:13) (cid:13)
+∥Gu(t)∥
+Lq
+≤ ∥u
+0
+∥
+Lq(RN)
++(cid:13) Y(t−τ,x−y)|u(τ,y)|pdydτ(cid:13)
+(cid:13) (cid:13)
+(cid:13) (cid:13)
+0 RN Lq(RN)
+(cid:13) (cid:13)
+(cid:13)(cid:90) t (cid:90) (cid:13)
+(cid:13) (cid:13)
++(cid:13) τσY(t−τ,x−y)w(y)dydτ(cid:13)
+(cid:13) (cid:13)
+(cid:13) (cid:13)
+0 RN Lq(RN)
+t t
+(cid:90) (cid:90)
+≤ ∥u 0 ∥ Lq +Cδp (t−τ)−α 2 N s (p− q 1)+α−1dτ +C∥w∥ Lq(RN) τσ(t−τ)α−1dτ.
+0 0
+(cid:16) (cid:17)
+When N ≥ 2s, the condition q > p ensures that the exponent satisfies α− αN p−1 −1 > −1,
+c 2s q
+which guarantees the convergence of the time integral. For N < 2s, this condition is automatically
+satisfied for q ≥ p. For t ∈ (0,T), the change of variable τ = tθ gives
+1
+(cid:90)
+∥Gu(t)∥ Lq(RN) ≤ ∥u 0 ∥ Lq(RN)
++Cδptα−α
+2
+N
+s
+(p−
+q
+1) (1−θ)α−α
+2
+N
+s
+(p−
+q
+1)−1dθ
+0
+1
+(cid:90)
++Ctα+σ∥w∥ θσ(1−θ)α−1dθ
+Lq(RN)
+0
+≤ ∥u 0 ∥ Lq(RN) +CδpTα−α 2 N s (p− q 1) +CTα+σB(σ +1,α)∥w∥ Lq(RN) .
+Hence, we can choose T small enough such that
+CδpTα−α 2 N s (p− q 1) +CTα+σB(σ +1,α)∥w∥ Lq(RN) ≤ δ −∥u 0 ∥ Lq
+This shows that G is a mapping from Y into itself. It remains to demonstrate that the self-mapping
+G : Y → Y is a contraction to complete the proof. Applying similar arguments as mentioned
+above, we can establish that for functions u and v in Y
+t
+(cid:90)
+∥G(u)−G(v)∥ Lq(RN) ≤ C (t−τ)α−1−α 2 N s (p− q 1) ∥|u|p −|v|p∥ Lq/p(RN) ds
+0
+t
+(cid:90)
+≤ C (t−τ)α−1−α 2 N s (p− q 1)(cid:0) ∥u∥p L − q 1 +∥v∥p L − q 1(cid:1) ∥u−v∥ Lq(RN) dτ.
+0
+where, for p > 1, we have used the inequality
+(cid:0) (cid:1)
+||u|p −|v|p| ≤ C|u−v| |u|p−1 +|v|p−1 .
+
+[PAGE 19]
+FUJITA PHENOMENON 19
+It follows that,
+t
+(cid:90)
+∥G(u)−G(v)∥ Lq(RN) ≤ Cδp−1 (t−τ)α−1−α 2 N s (p− q 1) dτ∥u−v∥ Y
+0
+1
+(cid:90)
+=
+Cδp−1Tα−α
+2
+N
+s
+(p−
+q
+1) (1−τ)α−1−α
+2
+N
+s
+(p−
+r
+1)
+dτ∥u−v∥ Y .
+0
+By the Banach fixed point theorem, there exists a unique u ∈ Y such that u = Gu, which is the
+desired solution. The uniqueness is proven using a standard Gronwall argument. Consider two
+mild solutions u,v ∈ C([0,T],Lq(RN)) of (1.1). Under the parameter constraints q > p and
+c
+q ≥ p, the following key estimate holds:
+∥Gu(t)−Gv(t)∥ = ∥u(t)−v(t)∥
+Lq(RN) Lq(RN)
+t
+(cid:90)
+≤ CM
+(t−τ)α−1−αN
+2
+(
+s
+p
+q
+−1)
+∥u(τ)−v(τ)∥ Lq(RN) dτ,
+0
+where M = sup (cid:0) ∥u(t)∥p−1 +∥v(t)∥p−1(cid:1) is a finite constant. Since the exponent
+t∈[0,T] Lq Lq
+αN(p−1)
+α−1− > −1,
+2sq
+the conditions for the fractional Gronwall inequality (2.5) are satisfied , from which we conclude
+u ≡ v on [0,T].
+3.2. Proof of Theorem 1.2. Let u be a global weak solution to problem (1.1), so that
+u ∈ (0,∞). For given positive numbers T and R satisfying TR2s/α < ∞, we can choose
+T∗ > TR2s/α.
+To establish a contradiction, we proceed with a carefully chosen test function argument. We begin
+by introducing a smooth cutoff function ψ ∈ C2(RN) with the following properties
+
+1 if |z| ≤ 1,
+0 ⩽ ψ ⩽ 1 and ψ(z) =
+0 if |z| ≥ 2.
+The core of our argument relies on the rescaled test function
+(cid:18) (cid:19) (cid:18) (cid:19)
+t |x|
+ψ (t,x) = ψ ψ , R > 0.
+R R2s/α R
+
+[PAGE 20]
+20 R. BEN BELGACEM AND M. MAJDOUB
+By multiplying problem (1.1) by ψ , applying the integration by parts formula from Lemmas (2.5)
+R
+and (2.4), we exploiting the properties of ψ, we derive the desired contradiction.
+T T T
+(cid:90) (cid:90) (cid:90) (cid:90) (cid:90) (cid:90)
+u (x)Dα ψ (t,x)dxdt+ |u|pψ (t,x)dxdt+ tσwψ (t,x)dxdt (3.2)
+0 t|T R R R
+0 RN 0 RN 0 RN
+T T
+(cid:90) (cid:90) (cid:90) (cid:90)
+= u(−∆)sψ (t,x)dxdt+ uDα ψ (t,x)dxdt
+R t|T R
+0 RN 0 RN
+T
+(cid:82) (cid:82)
+For our analysis, we define the following key integral quantities I = |u||(−∆)sψ (t,x)|dxdt,
+R
+0 RN
+T
+and J = (cid:82) (cid:82) |u||Dα ψ (t,x)|dxdt. To derive suitable bounds for both I and J, we apply the
+t|T R
+0 RN
+ε-Young inequality and obtain the estimates
+2s
+1 (cid:90) T (cid:90) T (cid:90) Rα (cid:18) t (cid:19) (cid:90) (cid:12) (cid:12) (cid:18) |x| (cid:19)(cid:12) (cid:12)p− p 1 (cid:12) (cid:12) (cid:18) |x| (cid:19)(cid:12) (cid:12) − p− 1 1
+I ≤ |u|pψ (t,x)dxdt+C ψ dt (cid:12)(−∆)sψ (cid:12) (cid:12)ψ (cid:12) dx
+2 R R2s/α (cid:12) R (cid:12) (cid:12) R (cid:12)
+0 RN 0 RN
+T
+(cid:90) (cid:90)
+1
+≤ |u|pψ R (t,x)dxdt+CRN+2 α s− p 2 − sp 1.
+2
+0 RN
+Parallel reasoning applied to the second integral, using the Riemann-Liouville fractional derivative
+definition (2.2), produces
+2s
+J ≤ 1 2
+(cid:90) T (cid:90)
+|u|pψ R (t,x)dxdt+
+T (cid:90) Rα(cid:12)
+(cid:12) (cid:12) (cid:12) D t α |TRα s ψ
+(cid:18)
+R t 2s
+(cid:19)(cid:12)
+(cid:12) (cid:12) (cid:12) p−
+p
+1 ψ
+(cid:18)
+R2 t s/α
+(cid:19)−
+p−
+1
+1 dt
+(cid:90)
+ψ
+(cid:18)
+| R x|
+(cid:19)
+dx
+α
+0 RN 0 RN
+T
+(cid:90) (cid:90)
+1
+≤ |u|pψ R (t,x)dxdt+CRN+2 α s− p 2 − sp 1.
+2
+0 RN
+Since ψ is decreasing, the function t (cid:55)→ ψ (cid:0) t (cid:1) is decreasing in t, hence Dα ψ (t,x) ≥ 0 for
+R2s/α t|T R
+T sufficiently large. With u (x) ≥ 0, the integrand is nonnegative, so
+0
+T
+(cid:90) (cid:90)
+u (x)D ψ (t,x)dxdt ≥ 0,
+0 t|T R
+0 RN
+together with the previously established estimates, implies that
+2s
+T
+(cid:90)
+Rα
+(cid:18) (cid:19) (cid:90) (cid:18) (cid:19)
+t |x|
+tσψ dt w(x)ψ dx ⩽ CRN+2 α s− p 2 − sp 1
+R2s R
+α
+0 RN
+
+[PAGE 21]
+FUJITA PHENOMENON 21
+On the other hand, we take into account that w is in L1. Then, for R sufficiently large, we obtain
+(cid:16) (cid:17)
+by the Dominated Convergence Theorem that (cid:82) w(x)ψ |x| dx −→ (cid:82) w(x)dx ≥ 0 Moreover,
+R
+RN RN
+we can bound the second term on the right-hand side of (3.2) from below as follows
+2s 2s
+T
+(cid:90)
+Rα
+(cid:90)
+T
+(cid:90)
+Rα
+(cid:18) (cid:19) (cid:90) (cid:18) (cid:19)
+t |x|
+w(x)ψ (t,x)dxdt ⩾ tσψ dt ψ w(x)dx
+R R2s R
+α
+0 RN 2s RN
+TRα
+2
+1
+(cid:90) (cid:90) (cid:18) (cid:19)
+|x|
+≥ R 2s(σ+1) τσψ(τ)dτ ψ w(x)dx.
+α
+R
+1 RN
+2
+We then have the estimate,
+(cid:90)
+2sp 2sσ
+w(x)dx ≤ CRγ,where γ = N − − .
+p−1 α
+RN
+(cid:82)
+Observing that 1 < p < Nα−2sσ and letting R → ∞, we obtain w(x)dx ≤ 0, which is
+Nα−2s(α+σ) RN
+clearly a contradiction. This completes the proof.
+3.3. Proof of Theorem 1.3. The global existence result of the theorem in the case without
+a forcing term has been studied in [21]. In that setting, the authors establish their result by
+employing a contradiction argument combined with suitable test functions and scaling techniques,
+through which they identify the critical exponents governing global existence.
+In this section, we extend the analysis to include the presence of a forcing term. The critical
+exponent p defined in (1.3), together with the exponent r appearing in Theorem 1.3, plays a
+c c
+fundamental role in the development of the global existence analysis presented here.
+We can select a positive constant q that satisfies:
+(cid:18) (cid:19) (cid:18) (cid:19)
+2s 2sα+2sσ(p−1) 1 2s Nα−2s(α+σ)
+max , < < min , , q ≥ p
+Np(p−1) Nα(p−1) q N(p−1) Nα−2sσ
+(3.3)
+Moreover,theassumptionsα ∈ (0,1),p > p∗ = Nα−2sσ and−α < σ < 0implythatp ,r > 1.
+Nα−2s(α+σ) c c
+We now establish a sufficient condition for the existence of a global solution. Specifically, we
+prove that there exists a constant ϵ > 0, depending solely on p,q,α,σ, and N, such that for any
+initial data u
+0
+∈ Lpc and w ∈ Lrc satisfying the smallness condition ∥u
+0
+∥
+Lpc
++∥w∥
+Lrc
+< ϵ, a
+global solution exists. Here, q is considered a fixed parameter, and we define
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+Nα 1 1 αN p−1 Nα 1 1
+β − − = α−β(p−1)− = β +α− − +σ = 0
+2s p q 2s q 2s r q
+c c
+α αN
+β = −
+p−1 2qs
+
+[PAGE 22]
+22 R. BEN BELGACEM AND M. MAJDOUB
+It is straightforward to verify from condition (3.3) that 0 < βp ≤ α < 1, where the last inequality
+is strict when α ∈ (0,1). Since q ≥ p, this further implies 0 < β ≤ 1, which is the required bound.
+q
+Now, let δ be a sufficiently small positive constant. We define the function space Y as follows
+(cid:26) (cid:27)
+Y = u ∈ L∞ ((0,∞),Lq(RN)) ; suptβ∥u(t)∥ ⩽ δ
+Loc Lq
+t>0
+with the distance defined as d(u,v) = sup tβ∥u − v∥ , it is evident that (Y,d) forms a
+t>0 Lq
+complete metric space. We will demonstrate that the equation
+t
+(cid:90) (cid:90) (cid:90)
+Gu(t,x) = u (y)Z(t,x−y)dy + |u(y,τ)|pY(t−τ,x−y)dydτ
+0
+RN 0 RN
+t
+(cid:90) (cid:90)
++ τσw(y)Y(t−τ,x−y)dydτ.
+0 RN
+has a unique fixed point in Y. Assuming u ∈ Lpc and using Lemma 2.2, we select r satisfying
+0
+(cid:0) (cid:1)
+1− 1 = 1 − 1. From condition (3.3), we observe that 1− 1 ∈ 0, 2s , which implies
+r pc q r N
+tβ∥L (t,·)∥ ≤ ∥u ∥ ∥Z(t,·)∥
+u0 Lq(RN) 0 Lpc(RN) Lr(RN)
+≤
+tβ−N
+2s
+α(1−
+r
+1)
+∥u 0 ∥ Lpc ∥F∥ Lr := η∥F∥ Lr .
+In the same manner, we choose m such that 1 = 1− p + 1. Since p ≥ 1 and q > Nα ,
+m q q Nα−2s(α+σ)
+we have 0 ≤ 1− 1 < 2s, or equivalently, m ∈ [1, N ). Hence, (2.2) applies and yields the
+m N N−2ss
+(cid:0) (cid:1)
+estimate 1−α+ Nα 1− 1 < 1. Thus, for 0 ≤ t ≤ t ,
+2s m 0
+t
+(cid:90)
+∥N(u)(t,·)∥ = ∥|u(s,·)|p∥ ∥Y(t−τ,·)∥ dτ
+Lq(RN) Lp q (RN) Lm(RN)
+0
+t
+(cid:90)
+≤ ∥G∥ Lm(RN) supτβp∥u(τ,·)∥p Lq(RN) τ−βp(t−τ)−(1−α+N 2s α q (p−1))dτ
+τ>0
+0
+1
+(cid:90)
+= δptα−N 2s α q (p−1)−βp τ−βp(1−τ)−(1−α+N 2s α q (p−1))dτ ∥G∥ Lm(RN)
+0
+(cid:18) (cid:18) (cid:19)(cid:19)
+αN p−1
+= δpt−βB 1−βp,α− ∥G∥
+2s q
+Lm(RN)
+Here, B represents the beta function. We observe that by (3.3) and the fact that βp ⩽ βq < 1,
+B is well-defined.
+
+[PAGE 23]
+FUJITA PHENOMENON 23
+Proceeding similarly, we define 1+ 1 = 1 + 1. The condition on q given in (3.3) ensures that
+q rc ϱ
+1− 1 ∈ (0, 2s). Given that σ > −1, we may use lemma (2.2) to obtain
+ϱ N
+t
+(cid:90)
+∥S w (t,·)∥ Lq(RN) ≤ ∥w∥ Lrc(RN) ∥G∥ Lϱ
+τσ(t−τ)−(1−α+N
+2s
+α(1−
+ϱ
+1))dτ
+0
+1
+(cid:90)
+≤
+tα−N
+2s
+α(1−
+ϱ
+1)+σ∥w∥
+Lrc(RN) ∥G∥ Lϱ
+τσ(1−τ)α−1−N
+2s
+α(1−
+ϱ
+1)dτ
+0
+(cid:18) (cid:19)
+Nα 1
+= t−βB σ +1,α− (1− ) ∥w∥ ∥G∥ .
+2s ϱ
+Lrc(RN) Lϱ(RN)
+Therefore, based on the estimates above, choosing sufficiently small ϵ and δ > 0 leads to the
+conclusion that
+suptβ∥(Gu)(t)∥ ≤ C(∥u ∥ +δp +∥w∥ ) ⩽ Cϵ
+Lr 0 Lpc Lrc
+t>0
+This shows that G is a mapping from Y into itself. It remains to demonstrate that the self-mapping
+G : Y → Y is a contraction to complete the proof. By applying similar arguments as mentioned
+above, we can establish that for functions u and v in L∞ ((0,∞),Lq(RN))
+Loc
+t
+(cid:90)
+tβ∥G(u)−G(v)∥ Lq(RN) ≤ Ctβ∥G∥ Lr (t−τ)α−1−α 2 N s (p− q 1) ∥up −vp∥
+Lp
+q
+(RN)
+dτ
+0
+t
+(cid:90)
+≤ C∥G∥ Lr tβ (t−τ)α−1−α 2 N s (p− q 1)(cid:0) ∥u∥p L − q 1 +∥v∥p L − q 1(cid:1) ∥u−v∥ Lq(RN) dτ
+0
+t
+(cid:90)
+≤ Ctβ∥G∥ Lr δp−1 (t−τ)α−1−α 2 N s (p− q 1) τ−pβdτ∥u−v∥ Y
+0
+1
+(cid:90)
+= Cδp−1tβ−pβ−α−α 2 N s (p− q 1) (1−τ)α−1−α 2 N s (p− q 1) τ−pβdτ∥u−v∥ Y
+0
+(cid:18) (cid:18) (cid:19)(cid:19)
+αN p−1
+= Cδp−1B 1−pβ,α− ∥u−v∥ .
+Y
+2s q
+Hence, G is clearly a contraction on Y. Thus, by the contraction mapping principle, G has a
+unique fixed point u in Y which is the desired solution.
+3.4. Proof of Theorem 1.4. The proof consists of verifying that the following inequality from
+Lemma 2.6 holds:
+tβ(∥L (t,·)∥ +∥S (t,·)∥ ) ≤ M for all t > 0,
+u0 Lq w Lq
+where β = α − Nα. We proceed considering cases t > R and t ≤ R separately. For
+p−1 2sq 0 0
+t ≤ R , we exploit the contraction properties of the kernels Z and Y given in Lemma 2.2
+0
+
+[PAGE 24]
+24 R. BEN BELGACEM AND M. MAJDOUB
+to obtain ∥L (t,·)∥ ≤ ∥u ∥ . For the source term, Young’s inequality and the bound
+u0 Lq 0 Lq
+∥Y(t,·)∥ ≤ Ctα−1 yield
+L1
+t
+(cid:90)
+∥S (t,·)∥ ≤ ∥w∥ τσ∥Y(t−τ,·)∥ dτ ≤ C∥w∥ tα+σ.
+w Lq Lq L1 Lq
+0
+Choosing
+(cid:40) (cid:41)
+(cid:18) M (cid:19)1/β (cid:18) M (cid:19)1/(β+α+σ)
+R = min , ,
+0
+2∥u ∥ 2C∥w∥
+0 Lq Lq
+we find that
+M M
+tβ∥L (t,·)∥ ≤ Rβ∥u ∥ ≤ , and tβ∥S (t,·)∥ ≤ CRβ+α+σ∥w∥ ≤ .
+u0 Lq 0 0 Lq 2 w Lq 0 Lq 2
+This establishes the desired bound on the interval [0,R ]. For t > R , we analyze the behavior by
+0 0
+decomposing the spatial domain into three regions:
+E = {y ∈ RN : |y| > Mt α },
+1 2s
+E = {y ∈ RN : |y| < Mt α , |x−y| < δt α },
+2 2s 2s
+E = {y ∈ RN : |y| < Mt α , |x−y| > δt α }.
+3 2s 2s
+We decompose the linear part as L = L +L +L , where each term corresponds to
+u0 u0,1 u0,2 u0,3
+integration over E , E , E respectively. Similarly, we write S = S +S +S , with
+1 2 3 w w,1 w,2 w,3
+t
+(cid:90) (cid:90)
+S (t,x) = τσ w(y)Y(t−τ,x−y)dydτ, j = 1,2,3.
+w,j
+0 Ej
+Wenowestimateeachtermseparately. ForL , using (1.6)andthekernelestimate∥Z(t,·)∥ =
+u0,1 Lr
+∥F∥ t−Nα(1−1), we obtain
+Lr 2s r
+M
+tβ∥L (t,·)∥ ≤ tβ∥u ∥ ∥Z(t,·)∥ ≤ .
+u0,1 Lq 0 Lpc(E1) Lr
+6
+For S , condition (1.7) and the bound ∥Y(t,·)∥ ≤ Ct1−α−Nα(1−1) give
+w,1 Lr 2s r
+t
+(cid:90) M
+tβ∥S (t,·)∥ ≤ tβ∥w∥ τσ∥Y(t−τ,·)∥ dτ ≤ .
+w,1 Lq Lpc(E1) Lr
+6
+0
+The local terms L and S are controlled via (1.8) and the local boundedness of F and G:
+u0,2 w,2
+M M
+tβ∥L (t,·)∥ ≤ , tβ∥S (·,t)∥ ≤ .
+u0,2 Lq
+6
+w,2 Lq
+6
+Finally, the nonlocal terms L and S are estimated using (1.9) and (1.10), which exploit the
+u0,3 w,3
+tail behavior of F and the averaged smallness of u and w:
+0
+M M
+tβ∥L (t,·)∥ ≤ , tβ∥S (t,·)∥ ≤ .
+u0,3 Lq
+6
+w,3 Lq
+6
+
+[PAGE 25]
+FUJITA PHENOMENON 25
+Summing these bounds yields
+tβ(∥L ∥ +∥S ∥ ) ≤ M for t > R .
+u0 Lq w Lq 0
+The global existence of the solution follows from Lemma 2.6, which concludes the proof.
+Declarations. On behalf of all authors, the corresponding author states that there is no
+conflict of interest. No data-sets were generated or analyzed during the current study.
+References
+[1] N. Abatangelo, S. Dipierro, E. Valdinoci, A Gentle Invitation to the Fractional World, UNITEXT, Springer
+Cham, 2025. https://doi.org/10.1007/978-3-032-02952-2
+[2] A. Alshehri, N. Aljaber, H. Altamimi, R. Alessa and M. Majdoub, Nonexistence of global solutions for a
+nonlinear parabolic equation with a forcing term, Opuscula Math., 43 (2023), 741–758.
+[3] E. G. Bazhlekova, Subordination principle for fractional evolution equations, Fract. Calc. Appl. Anal., 3
+(2000), 213–230.
+[4] C. Bandle and H. A. Levine, On the existence and nonexistence of global solutions of reaction-diffusion
+equations in sectorial domains, Trans. Amer. Math. Soc., 655 (1989), 595–624.
+[5] C. Bandle, H. A. Levine and Q. S. Zhang, Critical Exponents of Fujita Type for Inhomogeneous Parabolic
+Equations and Systems, J. Math. Anal. Appl., 251 (2000), 624–648.
+[6] R. Ben Belgacem and M. Majdoub, On the nonexistence of global solutions for nonlocal parabolic equations
+with forcing terms, Discrete and Continuous Dynamical Systems - S, 19 (2026), 252–270.
+[7] R. Ben Belgacem and M. Majdoub,Blow-up for a Nonlocal Diffusion Equation with Time Regularly Varying
+Nonlinearity and Forcing, preprint, https://arxiv.org/abs/2509.07405
+[8] Á. Cartea and D. del Castillo-Negrete, Fractional diffusion models of option prices in markets with jumps,
+Physica A, 374 (2007), 749–763.
+[9] D. del Castillo-Negrete, B. A. Carreras, and V. E. Lynch, Fractional diffusion in plasma turbulence, Phys.
+Plasmas, 11 (2004), 3854–3864.
+[10] D. del Castillo-Negrete, B. A. Carreras, and V. E. Lynch, Nondiffusive transport in plasma turbulence: a
+fractional diffusion approach, Phys. Rev. Lett., 94 (2005), 065003.
+[11] C. Cortázar, F. Quirós and N. Wolanski, A semilinear problem associated to the space-time fractional heat
+equation in RN, Calc. Var. Partial Differential Equations, 63 (2024), Paper No. 229, 29.
+[12] M. D’Abbicco, Critical exponents for differential inequalities with Riemann–Liouville and Caputo fractional
+derivatives, New tools for nonlinear PDEs and application, Trends Math., 49–95, Birkhäuser/Springer, Cham,
+2019.
+[13] K. Deng and H. A. Levine, The role of critical exponents in blow-up theorems: the sequel, J. Math. Anal.
+Appl., 243 (2000), 85–126.
+[14] K. Diethelm, The analysis of fractional differential equations: an application-oriented exposition using
+differential operators of Caputo type, Lecture Notes in Math., 2004, Springer-Verlag, Berlin, 2010.
+[15] S. D. Eidelman and A. N. Kochubei, Cauchy problem for fractional diffusion equations, J. Differential
+Equations, 199 (2004), 211–255.
+[16] A. Fino and G. Karch, Decay of mass for nonlinear equation with fractional Laplacian, Monatsh. Math., 160
+(2010), 375–384.
+
+[PAGE 26]
+26 R. BEN BELGACEM AND M. MAJDOUB
+[17] H. Fujita, On the blowing up of solutions of the Cauchy problem for u = ∆u+u1+α, J. Fac. Sci. Univ.
+t
+Tokyo Sec. IA Math., 13 (1966), 109–124.
+[18] H.Fujita,Onsomenonexistenceandnonuniquenesstheoremsfornonlinearparabolicequations,Proc.Sympos.
+Pure Math., 18 (1969), 105–113.
+[19] M. Guedda and M. Kirane, Criticality for some evolution equations, Differ. Uravn., 37 (2001), 511–520,
+574–575.
+[20] M. Guedda and M. Kirane, A note on nonexistence of global solutions to a nonlinear integral equation, Bull.
+Belgian Math. Soc. Simon Stevin, 6 (1999), 491–497.
+[21] M. Kirane, Y. Laskri and N.-e. Tatar, Critical exponents of Fujita type for certain evolution equations and
+systems with spatio-temporal fractional derivatives, J. Math. Anal. Appl., 312 (2005), 488–501.
+[22] K. Hayakawa, On nonexistence of global solutions of some semilinear parabolic differential equations, Proc.
+Japan Acad., 49 (1973), 503–505.
+[23] M. Jleli, T. Kawakami and B. Samet, Critical behavior for a semilinear parabolic equation with forcing term
+depending on time and space, J. Math. Anal. Appl., 486 (2020), 123931.
+[24] J. Kemppainen, J. Siljander and R. Zacher, Representation of solutions and large-time behavior for fully
+nonlocal diffusion equations, J. Differential Equations, 263 (2017), 149–201.
+[25] A. A. Kilbas, H. M. Srivastava and J. J. Trujillo, Theory and applications of fractional differential equations,
+North-Holland Mathematics Studies 204, Elsevier Science B.V., Amsterdam, 2006.
+[26] K.-H. Kim and S. Lim, Asymptotic behaviors of fundamental solution and its derivatives to fractional
+diffusion-wave equations, J. Korean Math. Soc., 53 (2016), 929–967.
+[27] K. Kobayashi, T. Siaro, and H. Tanaka, On the blowing up problem for semilinear heat equations, J. Math.
+Soc. Japan, 29 (1977), 407–424.
+[28] A.N.Kochubei,Diffusionoffractionalorder,DifferentialEquations(Russian),26(1990),660–670;translation
+in Differential Equations, 26 (1990), 485–492.
+[29] V.KumarandB.T.Torebek,Fujita-typeresultsforthesemilinearheatequationsdrivenbymixedlocal-nonlocal
+operators, preprint, https://arxiv.org/abs/2502.21273.
+[30] M. Kwaśnicki, Ten equivalent definitions of the fractional Laplace operator, Fract. Calc. Appl. Anal., 20
+(2017), 7–51.
+[31] F. Mainardi, The fundamental solutions for the fractional diffusion-wave equation, Appl. Math. Lett., 9
+(1996), 23–28.
+[32] M. Majdoub, On the Fujita Exponent for a Hardy–Hénon Equation with a Spatial–Temporal Forcing Term,
+La Matematica, 2 (2023), 340–361.
+[33] M. Majdoub, Well-posedness and blow-up for an inhomogeneous semilinear parabolic equation, Differ. Equ.
+Appl., 13 (2021), 85–100.
+[34] R. Metzler and J. Klafter, The random walk’s guide to anomalous diffusion: a fractional dynamics approach,
+Phys. Rep., 339 (2000), 1–77.
+[35] I. Podlubny, Fractional Differential Equations, Academic Press, New York, 1999.
+[36] S. G. Samko, A. A. Kilbas, and O. I. Marichev, Fractional integrals and derivatives: theory and applications,
+Gordon and Breach, Yverdon, Switzerland, 1993.
+[37] P.-R. Stinga, User’s guide to the fractional Laplacian and the method of semigroups, Handbook of fractional
+calculus with applications, Vol. 2, 235–265, De Gruyter, Berlin, 2019.
+[38] E. Valdinoci, From the long jump random walk to the fractional Laplacian, Bol. Soc. Esp. Mat. Apl. SeMA,
+49 (2009), 33–44.
+[39] Q.-G. Zhang and H.-R. Sun, The blow-up and global existence of solutions of Cauchy problems for a time
+fractional diffusion equation, Topol. Methods Nonlinear Anal., 46 (1) (2015), 69–92.
+
+[PAGE 27]
+FUJITA PHENOMENON 27
+(R. Ben Belgacem) Université de Tunis El Manar, Faculté des Sciences de Tunis, Département
+de mathématiques, Laboratoire équations aux dérivées partielles (LR03ES04), 2092 Tunis,
+Tunisie.
+Email address: rihabbenbelgacem662@gmail.com
+(M. Majdoub) Department of Mathematics, College of Science, Imam Abdulrahman Bin Faisal
+University, P. O. Box 1982, Dammam, Saudi Arabia.
+(M. Majdoub) Basic and Applied Scientific Research Center, Imam Abdulrahman Bin Faisal
+University, P.O. Box 1982, 31441, Dammam, Saudi Arabia.
+Email address: mmajdoub@iau.edu.sa
+Email address: med.majdoub@gmail.com
+Email address: mohamed.majdoub@fst.rnu.tn

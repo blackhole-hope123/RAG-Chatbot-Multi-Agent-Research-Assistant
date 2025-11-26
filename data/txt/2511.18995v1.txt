@@ -1,0 +1,1271 @@
+[PAGE 1]
+GROWTH ESTIMATES FOR SOLUTIONS TO
+THE WAVE EQUATION ON DAMEK–RICCI SPACES
+YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+Abstract. Let L be the left-invariant distinguished Laplacian, and let dρ denote the
+right Haar measure on a Damek–Ricci space S. Let u(t,x) denote the solution to the wave
+equation ∂2u−Lu = 0 with initial data (u,∂ u)| = (f,g). In this paper, we establish
+t t t=0
+the sharp-in-regularity Lp bounds
+∥u(t,·)∥ Lp(S,dρ) ≲ p (1+|t|)2| p 1−1 2 |∥(Id+L) α 2 0f∥ Lp(S,dρ) +(1+|t|)∥(Id+L) α 2 1g∥ Lp(S,dρ)
+for all t ∈ R∗ and 1 < p < ∞, where the exponents α = n|1/p−1/2| and α =
+0 1
+n|1/p−1/2| − 1 attain their critical values. This result settles, in full generality, the
+conjecture raised by Mu¨ller, Thiele, and Vallarino.
+1. Introduction
+The wave equation has long played a central role in analysis and partial differential equa-
+tions on manifolds, where the non-flat geometry strongly influences wave propagation. In
+particular, on negatively curved manifolds, the long-time dispersive estimates for the wave
+equation differ significantly from the classical results in the Euclidean setting. This phe-
+nomenon has been observed in various contexts, for instance, in [2, 22, 30] on real hyperbolic
+spaces, in [5, 33] on their higher-rank generalizations, that is, on noncompact symmetric
+spaces, in [27] on non-trapping asymptotically hyperbolic manifolds, and in [4] on the so-
+called Damek–Ricci spaces.
+Damek–Ricci spaces are solvable extensions S = N ⋊ R+ of Heisenberg-type groups
+N, endowed with a left-invariant Riemannian structure. As Riemannian manifolds, these
+solvable Lie groups include important examples such as real hyperbolic spaces and all other
+noncompactrank-onesymmetricspaces. Mostofthem, however, arenotsymmetric, thereby
+providing counterexamples to the Lichnerowicz conjecture [15]. We refer to Section 2 for
+more details on the structure of S and the analysis carried out on it.
+The dispersive effect of the wave equation, manifested through the Lp′-Lp estimates of
+the propagator, describes how the solution spreads out over time. In contrast, the Lp
+(p ̸= 2) norm estimates for solutions to the wave equation may not exhibit decay but instead
+show growth in time. The following Sobolev estimate was first established by Mu¨ller and
+Thiele [24] on the group model of the real hyperbolic space, namely the ax + b group,
+which corresponds to the case where the nilpotent part N is abelian and thus represents
+the simplest instance of a Damek–Ricci space. It was later extended to the full class of
+Damek–Ricci spaces by Mu¨ller and Vallarino [25].
+Theorem 1.1 (Mu¨ller&Vallarino [25]). Let S be a Damek–Ricci space of dimension n, and
+let L denote the left-invariant distinguished Laplacian and dρ the right Haar measure on S.
+2020 Mathematics Subject Classification. 43A85, 22E30, 42B15, 35L20.
+Key words and phrases. Wave equation, Damek–Ricci space, sharp Lp-estimate, Hardy space, Fourier
+integral operators.
+1
+5202
+voN
+42
+]AC.htam[
+1v59981.1152:viXra
+
+[PAGE 2]
+2 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+Then, for all 1 < p < ∞, there exists C > 0 such that the solution to the Cauchy problem
+p
+(cid:40)
+∂2u(t,x)−Lu(t,x) = 0, t ∈ R, x ∈ S,
+t (1.1)
+u(0,t) = f(x), ∂ u(t,x)| = g(x),
+t t=0
+satisfies the estimate
+(cid:16) (cid:17)
+∥u(t,·)∥ Lp(S,dρ) ≤ C p (1+|t|)2| p 1−1 2 |∥(Id+L) α 2 0f∥ Lp(S,dρ) +(1+|t|)∥(Id+L) α 2 1g∥ Lp(S,dρ) ,
+(1.2)
+for all t ∈ R∗, provided that
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)1 1(cid:12) (cid:12)1 1(cid:12)
+α > (n−1)(cid:12) − (cid:12) and α > (n−1)(cid:12) − (cid:12)−1.
+0 1
+(cid:12)p 2(cid:12) (cid:12)p 2(cid:12)
+Mu¨ller and Thiele on the ax + b group [24, Remark 8.1], and Mu¨ller and Vallarino on
+Damek–Ricci spaces [25, Remark 2], conjectured that estimate (1.2) should remain valid at
+the endpoint cases α = (n−1)|1/p−1/2| and α = (n−1)|1/p−1/2|−1. This conjecture
+0 1
+was recently confirmed on the ax + b group by Wang and Yan [32]. The following result
+extends this conclusion to the entire class of Damek–Ricci spaces.
+Theorem 1.2. Theorem 1.1 remains valid at the endpoint cases
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)1 1(cid:12) (cid:12)1 1(cid:12)
+α = (n−1)(cid:12) − (cid:12) and α = (n−1)(cid:12) − (cid:12)−1,
+0 1
+(cid:12)p 2(cid:12) (cid:12)p 2(cid:12)
+and these regularity conditions are sharp.
+Let us briefly comment on Theorem 1.2. This endpoint result represents a strengthening
+of Theorem 1.1. In fact, we now know that estimate (1.2) holds if and only if α ≥ (n −
+0
+1)|1/p−1/2| and α ≥ (n − 1)|1/p−1/2| − 1, which corresponds to the analogue of the
+1
+related results in the Euclidean setting, see [23, 26].
+However, as pointed out by Mu¨ller and Thiele [24, p. 147], the exponent 2|1/p−1/2| of
+(1+|t|) in estimate (1.2) is independent of the topological dimension n. This contrasts with
+the corresponding estimates of Miyachi [23] and Peral [26] in the Euclidean case, where the
+exponent is (n−1)|1/p−1/2|. We observe here that the corresponding exponent could be
+(ν − 1)|1/p − 1/2|, where ν denotes the pseudo-dimension (or dimension at infinity), and
+ν = 3 when S is a Damek–Ricci space. This natural conjecture is motivated by previously
+known results on dispersive estimates in similar settings, such as real hyperbolic spaces,
+Damek–Ricci spaces, and general noncompact symmetric spaces, where the long-time dis-
+persive decay rate depends on the dimension at infinity rather than on the topological
+dimension, see, for instance, [2, 4, 5]. Establishing estimate (1.2) under sharp regularity
+conditions for higher rank groups would therefore be an interesting direction for further
+investigation on this point.
+It is noteworthy that Ionescu proved in [19] a sharp result analogous to estimate (1.2) for
+thewaveequationassociatedwiththeLaplace–Beltramioperatoronnoncompactsymmetric
+spaces of rank one. In that case, the time growth on the right-hand side of the estimate is
+exponential rather than polynomial as in our setting. See also [25, Remark 3]. Although
+Damek–Riccispacesalsohaveexponentialvolumegrowth, westillobtainpolynomialgrowth
+with respect to |t| in estimate (1.2). This reflects the difference between the Laplace–
+Beltrami operator and the distinguished Laplacian.
+
+[PAGE 3]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 3
+Theorem 1.2 follows from an interpolation argument based on the following improved
+L1-norm estimate. We denote by h1(S) the local Hardy space on S, and ∥ · ∥ the
+h1(S)
+corresponding norm (see Subsection 2.3 for more details).
+Theorem 1.3. Following the notation of Theorem 1.1, there exists C > 0 such that the
+solution to the Cauchy problem (1.1) satisfies, for all t ∈ R∗,
+∥u(t,·)∥ ≤ C(1+|t|)
+(cid:0)
+∥(Id+L)
+α0f∥
++∥(Id+L)
+α1g∥ (cid:1)
+.
+L1(S,dρ) 2 h1(S) 2 h1(S)
+if and only if
+n−1 n−1
+α ≥ and α ≥ −1.
+0 1
+2 2
+The proof of Theorem 1.3 is based on a careful study of the corresponding multipliers
+of the wave propagators. It combines refined spherical analysis with techniques inspired
+by Peral [26] and Tao [29], and the argument relies crucially on the explicit asymptotic
+expansions of the spherical function and its derivatives. It is well known that extending
+results from the ax+b group to the full class of Damek–Ricci spaces is far from automatic.
+The nilpotent part of the group is no longer abelian but an H-type group endowed with a
+moreintricatealgebraicstructure. Moreover, suchageneralizationprovidesthefirstinsights
+into the study of the higher rank situations mentioned above.
+Before presenting the detailed proofs of the main theorems in Section 3, we review in
+Section 2 the structure of the Damek–Ricci space S and the analysis on it, where we also
+recall the definition of the local Hardy space on S. Throughout this paper, the notation A ≲
+B between two positive quantities means that there exists a constant C > 0, independent
+of all possible variables, such that A ≤ CB.
+2. Preliminaries
+In this section, we begin by reviewing the structure of the Damek–Ricci space, followed
+by a summary of the analysis on it. Most of these materials have already appeared in the
+literature. See, for instance, [1, 3, 10, 11, 13, 14, 15, 16, 21]. For the reader’s convenience,
+we recall here some basic facts. In the last part of this section, we review the theory of the
+local Hardy space on S (see [25] for further details).
+2.1. Damek-Ricci spaces. We first define a Heisenberg-type group, and then its solvable
+extension, the Damek–Ricci space.
+Heisenberg-type groups. Let n be a real Lie algebra equipped with an inner product ⟨·,·⟩
+and corresponding norm |·|. Let v and z be complementary orthogonal subspaces of n such
+that [n,z] = {0} and [v,v] ⊆ z. Assume that n is of Heisenberg-type (or H-type for short),
+meaning that for every z in z, the linear map J : v → v defined by
+z
+⟨J v,v′⟩ = ⟨z,[v,v′]⟩ for all v,v′ ∈ v
+z
+is orthogonal. The connected and simply connected Lie group N whose Lie algebra is n is
+called an H-type group. Via the exponential map, we identify N with n and write
+v×z → N
+(v,z) (cid:55)→ exp(v +z).
+
+[PAGE 4]
+4 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+The multiplication in N is thus given by
+(cid:18) (cid:19)
+1
+(v,z)(v′,z′) = v +v′,z +z′ + [v,v′] ∀v, v′ ∈ v, ∀z, z′ ∈ z.
+2
+Although our definitions and subsequent analysis can, with minor modifications, also be
+applied to the case where N is abelian, since this case has essentially already been treated
+in[32], weshallinthispaperfocusonthecasewhereN isnonabelian. ThegroupN isatwo-
+stepnilpotentgroupwiththeunimodularHaarmeasuredvdz. WedenotebyQ = m +m /2
+z v
+the homogeneous dimension of N, where m and m are dimensions of z and v, respectively.
+z v
+Damek–Ricci spaces. LetH betheunitvectorgeneratingtheone-dimensionalsubalgebra
+a, and define its adjoint action on n = v⊕z by
+1
+ad(H)v = v ∀v ∈ v and ad(H)z = z ∀z ∈ z.
+2
+We extend the inner product on n to the direct sum s = n⊕a by requiring a to be orthogonal
+to n. Then s is a solvable Lie algebra, and the corresponding simply connected Lie group
+S = N ⋊A is called the Damek–Ricci space, where A = R acts on N by the dilation
++
+δ (v,z) = (a 1 v,az) ∀(v,z) ∈ N, ∀a ∈ R .
+a 2 +
+The product in S is then defined by the rule
+(cid:18) (cid:19)
+1
+(v,z,a)(v′,z′,a′) = v +a 1 v′,z +az′ + a 1 [v,v′],aa′ ∀(v,z,a), (v′,z′,a′) ∈ S.
+2 2
+2
+Wedenotebyn = m +m +1thedimensionofS. RecallthatthegroupS isnonunimodular,
+v z
+the right and left Haar measures on S are given, respectively, by
+dρ(v,z,a) = a−1dvdzda and dλ(v,z,a) = a−(Q+1)dvdzda
+The modular function is thus given by δ(v,z,a) = a−Q. Hereafter, all function spaces on S
+are defined with respect to the right Haar measure dρ, unless specified otherwise.
+We equip S with the left-invariant Riemannian metric d induced by the inner product
+⟨(v,z,a),(v′,z′,a′)⟩ = ⟨v,v′⟩+⟨z,z′⟩+aa′
+on s. It is known that, for all (v,z,a) ∈ S,
+(cid:18) d((v,z,a),e) (cid:19) (cid:18) a1/2 +a−1/2 a−1/2|v|2(cid:19)2 a−1|z|2
+cosh2 = + + (2.1)
+2 2 8 4
+(cid:16) (cid:17)2
+1+a+ |v|2 +|z|2
+4
+= , (2.2)
+4a
+where e denotes the identity of the group S, see, for instance, [1, (2.18)]. We shall later use
+the notation R(x) to denote the distance between the point x ∈ S and the identity e. Let
+B denote the ball in S centered at e with radius r. We know from [1, (1.18)] that
+r
+(cid:40)
+rn if 0 < r ≤ 1,
+ρ(B ) ∼
+r eQr if r > 1,
+which implies that the group S, equipped with the right Haar measure dρ, is of exponential
+growth.
+
+[PAGE 5]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 5
+2.2. Analysis on Damek–Ricci spaces. Inthissection, wereviewtheessentialanalytical
+tools on the Damek–Ricci space S. We first introduce the spherical harmonic analysis on
+S, which serves as a key ingredient in our arguments. Then we recall the polar coordinates
+and differential operators on S.
+Spherical harmonic analysis. A radial function on S is a function that depends only on
+the distance from the identity. According to [1, (1.16)], if κ is radial, then
+(cid:90) (cid:90) ∞
+κdλ = κ(r)A(r)dr, (2.3)
+S 0
+where
+r r
+A(r) = 2mv+mzsinhmv+mz coshmz ∀r ≥ 0. (2.4)
+2 2
+One easily checks that
+(cid:18)
+r
+(cid:19)n−1
+A(r) ≲ eQr ∀r ≥ 0. (2.5)
+1+r
+For a suitable radial function κ, one can define the spherical Fourier transform by
+(cid:90) ∞
+F(κ)(λ) = ν κ(r)φ (r)A(r)dr, (2.6)
+n λ
+0
+where ν = 2πn/2Γ(n/2)−1 is the surface area of the unit sphere Sn−1 and φ denotes the
+n λ
+elementary spherical function, which can be expressed as hypergeometric functions via the
+formula
+(cid:18) (cid:19)
+Q Q n r
+φ (r) = F −iλ, +iλ; ;−sinh2 , (2.7)
+λ 2 1
+2 2 2 2
+according to [6, (3)], with F (a,b;c;z) being the classical hypergeometric function given by
+2 1
+Γ(c) (cid:90) 1
+F (a,b;c;z) = tb−1(1−t)c−b−1(1−tz)−adt. (2.8)
+2 1
+Γ(b)Γ(c−b)
+0
+The spherical function satisfies the estimate
+|φ (r)| ≤ φ (r) ≲ (1+r)e−Qr ∀λ ∈ C, ∀r ≥ 0. (2.9)
+λ 0 2
+It also satisfies an explicit asymptotic expansion, known as the Harish–Chandra expansion,
+which plays a crucial role in our argument. A detailed explanation is provided in Section 3.
+Using the ground spherical function, we obtain the following integration formula, which
+was already mentioned in [25, Lemma 2.1].
+Lemma 2.1. For every radial function κ ∈ C∞(S),
+c
+(cid:90) (cid:90) ∞ (cid:90) ∞
+1
+δ(x) κ(x)dρ(x) = φ (r)κ(r)A(r)dr = κ(r)V(r)dr,
+2 0
+S 0 0
+where
+(cid:40)
+Rn−1 if 0 < R ≤ 1,
+V(R) ≲
+Re
+QR
+if R ≥ 1.
+2
+
+[PAGE 6]
+6 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+For suitable radial functions κ on S, we also have the inversion formula of the above
+Fourier transform:
+2mz−2Γ(n) (cid:90) ∞
+κ(r) = 2 F(κ)(λ)φ (r)|c(λ)|−2dλ,
+πn+1 λ
+2 0
+where c denotes the Harish-Chandra c-function given by
+2Q−i2λΓ(i2λ) Γ(n)
+c(λ) = 2 , (2.10)
+Γ(Q +iλ) Γ(mv + 1 +iλ)
+2 4 2
+see [1, p. 648]. It is well known that the c-function satisfies
+∂kc(λ)±1 = O(|λ|∓n−1−k) ∀k ∈ N, ∀|λ| ≥ 1. (2.11)
+2
+λ
+In fact, we have the following asymptotic expansion of the c-function as |λ| → ∞:
+(cid:16)n(cid:17)(cid:16) (cid:17)
+c(λ) =
+2Q−1π−1
+Γ
+(iλ)−n−1 +O(λ−n+1
+) . (2.12)
+2 2 2
+2
+Polar coordinates. According to [16, Section 4], the group S can be identified with the
+open unit ball B := {(V,Z,b) ∈ v×z×R : |V|2+|Z|2+b2 < 1} in s via the map F : S → B
+defined by
+(cid:32) (cid:33)
+1 (cid:18) |v|2 (cid:19) (cid:18) |v|2(cid:19)2
+F(v,z,a) := 1+a+ −J v,2z,−1+ a+ +|z|2 .
+(cid:16) (cid:17)2 4 z 4
+1+a+ |v|2 +|z|2
+4
+The inverse map F−1 : B → S is given by
+1
+(cid:0) (cid:1)
+F−1(V,Z,b) = 2(1−b+J )V,2Z,1−r2 , (2.13)
+(1−b)2 +|Z|2 Z
+where r2 = |V|2 +|Z|2 +b2. It follows from (2.1) that
+4a R(v,z,a)
+|F(v,z,a)|2 = 1− = tanh2 ,
+(cid:16) (cid:17)2 2
+1+a+ |v|2 +|z|2
+4
+where R(v,z,a) denotes the distance between the point (v,z,a) ∈ S and the identity. The
+polar coordinates on S are induced by those on B via the map F−1 and are therefore given
+by
+(cid:18)(cid:18) (cid:19) (cid:19)
+R
+x(R,ω) = F−1 tanh ω , (R,ω) ∈ R ×Sn−1. (2.14)
++
+2
+Under the polar coordinates, one has the following integration formula:
+(cid:90) (cid:90) ∞(cid:18)(cid:90) (cid:19)
+f(x)dλ(x) = f(x(r,ω)dω A(r)dr, (2.15)
+S 0 Sn−1
+where A(r) is the volume element given by (2.4). The spherical function given by (2.7) is
+of the form
+(cid:90)
+1
+φ λ (r) = δ(x(r,ω))i Q λ−1 2 dω. (2.16)
+ν
+n Sn−1
+The next lemma is vital to the proof of our main result.
+
+[PAGE 7]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 7
+Lemma 2.2. Let ℓ = 0,1. Then, we have,
+(cid:40)
+(cid:90) (cid:12) (cid:104) (cid:105)(cid:12) 1 if 0 < R ≤ 1,
+(cid:12)∂ℓ δ(x(R,ω))−1 (cid:12)dω ≲
+(cid:12) R 2 (cid:12) Re−QR if R > 1.
+Sn−1 2
+Proof. It follows from (2.16) and (2.9) that
+(cid:90)
+δ(x(R,ω))−1 dω = φ (R) ≲ (1+R)e−QR, (2.17)
+2 0 2
+Sn−1
+which proves the lemma for ℓ = 0.
+Now, let us show that
+(cid:90) (cid:12) (cid:104) (cid:105)(cid:12)
+I(R) := (cid:12)∂ δ(x(R,ω))−1 (cid:12)dω ≲ (1+R)e−QR. (2.18)
+(cid:12) R 2 (cid:12) 2
+Sn−1
+In view of (2.13), if ω = (V,Z,b) ∈ Sn−1, then
+(cid:12) 
+(cid:32)
+(cid:33)Q(cid:12)
+(cid:12) (cid:104) (cid:105)(cid:12) (cid:12) 1−tanh2 R 2 (cid:12)
+(cid:12) (cid:12) ∂ R δ(x(R,ω))−1 2 (cid:12) (cid:12) = (cid:12) (cid:12) (cid:12) ∂ R (cid:0) 1−btanh R (cid:1)2 +|Z 2 |2tanh2 R  (cid:12) (cid:12) (cid:12)
+(cid:12) 2 2 (cid:12)
+(cid:18) R (cid:19) cosh−Q−2 R
+≲ tanh δ(x(R,ω))−1 + 2 .
+2
+2 (cid:16) (cid:17)Q+1
+(cid:0) 1−btanh R (cid:1)2 +|Z|2tanh2 R 2
+2 2
+Hence
+(cid:90) (cid:90) cosh−Q−2 R
+I(R) ≲ δ(x(R,ω))−1 dω+ 2 dω.
+2
+(cid:16) (cid:17)Q+1
+Sn−1 Sn−1 (cid:0) 1−btanh R (cid:1)2 +|Z|2tanh2 R 2
+2 2
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+I1(R) I2(R)
+Clearly by (2.17),
+I (R) ≲ (1+R)e−QR.
+1 2
+Therefore it remains to show that I (R) satisfies the same estimate as above. If 0 < R ≤ 1,
+2
+the integrand inside I (R) is uniformly bounded. Otherwise, by the same change-of-variable
+2
+argument in the proof of [16, Theorem 5.12], we have
+(cid:34)
+R (cid:90) (cid:18) R |v|2 (cid:18) R (cid:19)(cid:18) |v|4 (cid:19)(cid:19)2
+I (R) = cosh−Q−2 1+tanh + + 1−tanh +|z|2
+2
+2 2 2 2 16
+N
+R
+(cid:35)−Q
+2
++1 (cid:32)
+(cid:18) |v|2(cid:19)2
+(cid:33)
++ 4|z|2tanh2 1+ +|z|2 dvdz
+2 4
+(cid:90)
+≲ e−Q+2R (cid:0) 1+|v|2 +|z|+e−2R(|v|4 +|z|2) (cid:1)−(Q+1) (1+|v|4 +|z|2)dvdz.
+2
+N
+Since there exists a constant C > 0 such that the last integral is bounded by CeR for all
+R > 1, the proof is therefore completed. □
+
+[PAGE 8]
+8 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+DistinguishedLaplacianandspectralmultipliers. Let{X ,...,X }beanorthonor-
+0 n−1
+mal basis of the Lie algebra s, where X = H, the vectors X ,...,X form an orthonormal
+0 1 mv
+basis of v and X ,...,X form an orthonormal basis of z. As usual, we shall identify
+mv+1 n−1
+an element X ∈ s with the corresponding left-invariant differential operator on S given
+(cid:12)
+by the Lie derivative Xf(x) = df(xexptX)(cid:12) . Viewing X ,X ,...,X in this way as
+dt t=0 0 1 n−1
+left-invariant vector fields, the Riemannian gradient ∇ on S is defined by
+n−1
+(cid:88)
+∇f = (X f)X , (2.19)
+i i
+i=0
+for any function f in C∞(S). Its Riemannian norm, denoted by |∇f| , is given by
+g
+(cid:32) (cid:33)1
+n−1 2
+(cid:88)
+|∇f| = |X f|2 .
+g i
+i=0
+The distinguished Laplacian is the left-invariant operator L defined by
+n−1
+(cid:88)
+L = − X2. (2.20)
+i
+i=0
+It is self-adjoint on C∞(S) ⊂ L2(S). Let ∆ be the Laplace–Beltrami operator on S, and
+c S
+denote by ∆ the shifted Laplacian −∆ −Q2/4. Recall that the spectra of ∆ on L2(S,dλ)
+Q S Q
+and L on L2(S,dρ) are both [0,∞). In particular, we know from [7, Proposition 2] that
+Lf = δ
+1
+∆
+(δ−1
+f),
+2 Q 2
+for smooth radial functions f on S. It follows from the spectral theorem that, for each
+√
+bounded Borel measurable function ψ on R , both operators ψ( (cid:112) ∆ ) and ψ( L) are
++ Q
+L2-bounded, and satisfy
+√
+ψ( L)f = δ
+1
+ψ(
+(cid:112)
+∆
+)(δ−1
+f),
+2 Q 2
+for all radial functions f in C∞(S).
+c √
+(cid:112)
+Let k and κ be the convolution kernel of ψ( L) and ψ( ∆ ), respectively, that is
+ψ ψ Q
+√
+(cid:112)
+ψ( L)(f) = f ∗k and ψ( ∆ )(f) = f ∗κ ,
+ψ Q ψ
+where “∗” denotes the convolution on S defined by
+(cid:90)
+(f ∗g)(x) = f(xy)g(y−1)dλ(y), (2.21)
+S
+for all functions f and g in C (S). According to [25, Proposition 3.1], the kernel κ is radial
+c ψ
+and given by
+2mz−2Γ(n) (cid:90) ∞
+κ (x) = 2 ψ(λ)φ (R(x))|c(λ)|−2dλ. (2.22)
+ψ πn+1 λ
+2 0
+Recall that R(x) denotes the distance between the point x ∈ S and the identity. We deduce
+from [25, Proposition 3.1] that
+2mz−2Γ(n) (cid:90) ∞
+k (x) = δ(x) 1 κ (x) = 2 δ(x) 1 ψ(λ)φ (R(x))|c(λ)|−2dλ. (2.23)
+ψ 2 ψ πn+1 2 λ
+2 0
+
+[PAGE 9]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 9
+2.3. The local Hardy space. We recall in the section the definition of the local atomic
+Hardy space h1(S), which can be viewed as the analogue, in the setting of Damek–Ricci
+spaces, of the local Hardy space introduced by Goldberg in the Euclidean case [18]. The
+local Hardy space was further developed and studied by Meda and Volpi [21] and by Taylor
+[31] in more general contexts. It is straightforward to verify that Damek–Ricci spaces satisfy
+the geometric assumptions of [21] and [31], so that the corresponding theory applies to our
+setting.
+A function a in L1(S) is called a standard h1-atom if a is supported in a ball B of radius
+less than 1, and satisfies
+(i) size condition: ∥a∥ ≤ ρ(B)−1/2;
+L2(S)
+(cid:82)
+(ii) cancellation condition: adρ = 0.
+A global h1-atom is a function a in L1(S) supported in a ball B of radius 1 such that
+∥a∥ ≤ ρ(B)−1/2. Standard and global h1-atoms will be referred to as admissible atoms.
+L2(S)
+The Hardy space h1(S) is the space of functions f in L1(S) such that f = (cid:80) c a , where
+j j j
+(cid:80)
+|c | < ∞ and a are admissible atoms. The norm ∥f∥ is defined as the infimum
+j j j h1(S)
+(cid:80)
+of |c | < ∞ over all atomic decompositions of f. We now introduce several technical
+j j
+lemmas that will be useful in the subsequent analysis.
+Lemma 2.3. Let T be a bounded linear operator on L2(S) with Schwartz kernel K , which
+T
+satisfies the following two conditions:
+(i) The local H¨ormonder condition:
+(cid:90)
+sup sup |K (x,y)−K (x,y′)|dρ(x) < ∞,
+T T
+B y,y′∈B (2B)c
+where the first supremum is taken over all balls B of radii at most 1;
+(ii) The size condition:
+(cid:90)
+sup |K (x,y)|dρ(x) < ∞.
+T
+y∈S (B(y,2))c
+Then, the operator T is bounded from h1(S) to L1(S).
+Proof. The proof is a combination of [9, Theorem 8.2] and [8, Proposition 4.5 (ii)]. □
+Recall that the symbol class is defined by
+(cid:26) (cid:27)
+Sσ = m ∈ C∞(R) : ∥m∥ := sup(1+λ2)−σ−k |m(k)(λ)| ≤ C for all k ∈ N .
+Sσ,k 2 α,k
+λ∈R
+Lemma 2.4. Suppose that m ∈ Sσ is an even symbol. Then the following statements hold.
+(i) If σ = 0, then the multiplier m(L) is bounded from h1(S) to L1(S), and is bounded
+on Lp(S) for all 1 < p < ∞.
+(ii) If σ = −1, then the operator |∇m(L)·| , where ∇ denotes the Riemannian gradient
+g
+on S, is bounded from h1(S) to L1(S), and from Lp(S) to Lp(S) for all 1 < p < ∞.
+Proof. We briefly outline the proof of this lemma. Following the argument of [32, Lemma
+A.1], we obtain that the Schwartz kernel K of any operator in (i) or (ii) satisfies
+|K(x,y)|+|(∇K(x,·))(y)| ≲ δ(xy) 1 (d(x,y))−N if d(x,y) ≥ 1,
+g 2
+for any N ∈ N∗, and
+|(∇K(x,·))(y)| ≲ δ(xy) 1 (d(x,y))−n−1 if 0 < d(x,y) ≤ 1.
+g 2
+
+[PAGE 10]
+10 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+Using Lemma 2.1 and reasoning as in the proof of [32, Lemma 2.11], we verify that both
+the local Ho¨rmander condition and the size condition are satisfied. Finally, a standard
+interpolation argument yields the Lp-boundedness. □
+We conclude this section by recalling the following analytic interpolation property.
+Lemma 2.5. Denote by Σ the closed strip {ζ ∈ C : Reζ ∈ [0,1]}. Suppose that {T }
+ζ ζ∈Σ
+(cid:82)
+is a family of uniformly bounded operators on L2(S) such that the map ζ (cid:55)→ T (f)gdρ
+G ζ
+is continuous on Σ and analytic in the interior of Σ, whenever f,g ∈ L2(S). Moreover,
+assume that
+∥T f∥ ≤ A ∥f∥ for all f ∈ L2(S)∩h1(S) and Reζ = 0,
+ζ L1(S) 1 h1(S)
+and
+∥T f∥ ≤ A ∥f∥ for all f ∈ L2(S) and Reζ = 1,
+ζ L2(S) 2 L2(S)
+where A and A are positive constants independent of Imζ ∈ R. Then for every ϑ ∈ (0,1)
+1 2
+the operator T is bounded on Lq ϑ with 1/q = 1−ϑ/2 and
+ϑ ϑ
+∥T
+ϑ
+f∥
+Lqϑ(S)
+≤ CA1
+1
+−ϑAϑ
+2
+∥f∥
+Lqϑ(S)
+for all f ∈ L2(S)∩Lq ϑ(S).
+Proof. This follows from [21, Theorem 5 (ii)] and [12, Theorem 1]. □
+3. Proof of the main theorems
+We prove our main theorems in this section, focusing on Theorem 1.3, since Theorem 1.2
+follows from an interpolation argument. The proof of the necessity part of Theorem 1.3 is
+a straightforward adaptation of the argument for the ax + b group given in [32], and will
+therefore be omitted. The sufficiency part of Theorem 1.3 follows from the results below
+concerning the corresponding multipliers.
+Proposition 3.1. Let m be an even symbol. Then, for all t ∈ R∗, the following results hold.
+(a) If m ∈ S−(n−1)/2, then
+√ √
+∥m( L) cos(t L)∥ ≲ 1+|t|.
+h1(S)→L1(S)
+(b) If m ∈ S−(n−1)/2+1, then
+(cid:13) √ (cid:13)
+(cid:13) √ sin(t L)(cid:13)
+(cid:13)m( L) √ (cid:13) ≲ 1+|t|.
+(cid:13) (cid:13)
+(cid:13) L (cid:13)
+h1(S)→L1(S)
+The proof of Proposition 3.1 relies on the idea, originating from the critical case on
+Euclidean space, of relating the wave propagator to the spherical measure. See, for instance,
+[26, 29]. In our setting, the spherical measure is closely related to the spherical function
+given by (2.7), which therefore requires a detailed analysis. The following expression will
+be useful later on.
+Lemma 3.2. Let f be a suitable function on S. Then, for all t > 0 and z ∈ S, we have
+(cid:90)
+1
+φ√ (t)(f)(z) =
+δ(x(t,ω))−1
+f(z ·x(t,ω))dω, (3.1)
+2
+L ν
+n Sn−1
+where ν is the surface area of the unit sphere Sn−1, δ is the modular function on S, and
+n
+x(t,ω) is the polar coordinate given by (2.14).
+
+[PAGE 11]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 11
+Proof. Let A(t) be the volume element given by (2.4), and µ be the Dirac mass on R
+t
+centered at t. We denote by dσ (r) = ν−1A(t)−1µ (r) the normalized spherical measure on
+t n t
+S. Note that F(dσ ) = φ (t). It follows from (2.23) that
+t λ
+(cid:0) 1 (cid:1)
+φ√ (t)(f)(z) = f ∗(δ dσ ) (z).
+L 2 t
+Combining with (2.21), (2.15) and the fact that the modular function δ defines a group
+homomorphism from S to R∗, we obtain
++
+(cid:90)
+1 1
+φ√ (t)(f)(z) = f(z ·x)δ(x−1) 1 µ (R(x−1))dλ(x)
+L ν A(t) 2 t
+n S
+1 1
+(cid:90) ∞(cid:18)(cid:90) (cid:19)
+=
+δ(x(r,ω))−1
+f(z ·x(r,ω))dω µ (r)A(r)dr
+2 t
+ν A(t)
+n 0 Sn−1
+(cid:90)
+1
+=
+δ(x(t,ω))−1
+f(z ·x(t,ω))dω,
+2
+ν
+n Sn−1
+as expected. □
+We now proceed to the proof of Proposition 3.1. The argument is divided into two parts,
+corresponding to the short-time and long-time cases. Both require explicit asymptotic ex-
+pansions of the spherical function and its derivative. We begin with the large-time analysis,
+for which the following lemma will be needed.
+Lemma 3.3. Let A(t) be the volume element given by (2.4). Suppose that t > 1 and λ ≥ 1.
+Then the following results hold.
+(a) There exist symbols a ∈ S−(n+1)/2, uniformly in t > 1, such that
+t
+(cid:18) (cid:19)
+n−1
+φ (t) = c
+A(t)−1 λ−n−1
+cos λt− π + r (λ),
+λ n 2 2 t
+4
+where c = 2(n−1)/2π−1/2Γ(n/2) and
+n
+r (λ) = A(t)−1 (cid:0) eiλta (λ)+e−iλta (−λ) (cid:1) .
+t 2 t t
+(b) There exist symbols b ∈ S−(n−1)/2, uniformly in t > 1, such that
+t
+(cid:18) (cid:19)
+n−1
+φ′ (t) = −c A(t)−1 λ−n−3 sin λt− π + s (λ),
+λ n 2 2 4 t
+where
+s (λ) = A(t)−1 (cid:0) eiλtb (λ)+e−iλtb (−λ) (cid:1) .
+t 2 t t
+Proof. This lemma is a consequence of the well-known Harish-Chandra expansion of the
+spherical function. It follows from [3, pp. 735–736] that
+(cid:32) (cid:33)
+∞ ∞
+φ (t) = 2− mz A(t)−1 eiλtc(λ) (cid:88) Γ (λ)e−ℓt +e−iλtc(−λ) (cid:88) Γ (−λ)e−ℓt , (3.2)
+λ 2 2 ℓ ℓ
+ℓ=0 ℓ=0
+where the c-function is given by (2.10). The coefficients Γ satisfy Γ ≡ 1, and for each
+ℓ 0
+ℓ ∈ N∗ and k ∈ N,
+|∂kΓ (λ)| ≤ Cℓd(1+|λ|)−k−1 ∀λ ∈ R∗, (3.3)
+λ ℓ
+for some constants C > 0 and d ≥ 1, see [3, Lemma 1]. We rewrite (3.2) as
+φ (t) = 2− mz A(t)−1 (cid:0) eiλtc(λ)+e−iλtc(−λ) (cid:1) +A(t)−1 (cid:0) eiλta (λ)+e−iλta (−λ) (cid:1) , (3.4)
+λ 2 2 2 t t
+
+[PAGE 12]
+12 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+where
+∞
+a (λ) = 2−
+mz
+c(λ)
+(cid:88)
+Γ (λ)e−ℓt (3.5)
+t 2 ℓ
+ℓ=1
+is a symbol in S−(n+1)/2, according to (2.11) and (3.3). We then prove (a) by substituting
+(2.12) into (3.4).
+To prove (b), we differentiate both sides of (3.4) with respect to t, which yields
+φ′ (t) = iλ2− mz A(t)−1 (cid:0) eiλtc(λ)−e−iλtc(−λ) (cid:1)
+2 2
+λ
+A′(t)
+−2−
+mz−1A(t)−1 (cid:0)
+eiλtc(λ)+e−iλtc(−λ)+eiλta (λ)+e−iλta (−λ)
+(cid:1)
+2 2 t t
+A(t)
++2− mz A(t)−1 (cid:0) eiλt∂ (a )(λ)+e−iλt∂ (a )(−λ) (cid:1) .
+2 2 t t t t
+The middle term is easily handled, since A′(t)/A(t) remains bounded for all t > 1. By (3.5)
+and (3.3), the last term satisfies
+∞
+∂ (a )(λ) = −2− mz c(λ) (cid:88) ℓΓ (λ)e−ℓt = O(λ−n−1 ) ∀λ > 1.
+t t 2 ℓ 2
+ℓ=1
+Therefore, there exist some symbols b ∈ S−(n−1)/2, uniformly in t > 1, such that
+t
+φ′ (t) = iλ2− mz A(t)−1 (cid:0) eiλtc(λ)−e−iλtc(−λ) (cid:1) +A(t)−1 (cid:0) eiλtb (λ)+e−iλtb (−λ) (cid:1) . (3.6)
+λ 2 2 2 t t
+We conclude the proof by substituting (2.11) into (3.6). □
+Let us now turn to the proof of Theorem 3.1 in the large-time case.
+Proof of Proposition 3.1 for |t| > 1. Without loss of generality, we may assume that t > 1.
+Let η ∈ C∞(R) be an even cut-off function such that η ≡ 1 on [−1,1]. To prove part (a),
+c
+let us assume that m is an even symbol in S−(n−1)/2. It follows from [25, Theorem 6.1 (i)]
+that
+√ √ √
+∥η( L)m( L) cos(t L)∥ ≤ Ct,
+L1(S)→L1(S)
+for some constant C > 0 independent of t. Therefore, it remains to show that
+√ √ √
+∥(1−η( L))m( L) cos(t L)∥ ≤ Ct. (3.7)
+h1(S)→L1(S)
+To prove (3.7), we combine the elementary identity
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+n−1 n−1 n−1 n−1
+cos(λt) = cos λt− π cos π −sin λt− π sin π (3.8)
+4 4 4 4
+with Lemma 3.3 to obtain the following crucial observation: there exist constants c , c > 0,
+1 2
+independent of t > 1, and symbols a (λ), a (λ) ∈ S−1, uniformly in t > 1, such that for
+1,t 2,t
+all λ ∈ supp(1−η),
+cos(λt) = c A(t) 1 λ n−1 φ (t)+c A(t) 1 λ n−3 φ′ (t)+eiλta (λ)+e−iλta (λ),
+1 2 2 λ 2 2 2 λ 1,t 2,t
+where A(r) is the volume element given by (2.4). Therefore, for such λ, we have
+m(λ)cos(λt) = c A(t) 1 m (λ)φ (t)+c A(t) 1 m (λ)φ′ (t)+eiλtb (λ)+e−iλtb (λ) (3.9)
+1 2 1 λ 2 2 2 λ 1,t 2,t
+
+[PAGE 13]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 13
+with m ∈ S0, m ∈ S−1, and b (λ),b (λ) ∈ S−1 uniformly in t > 1. Note that, on
+1 2 1,t 2,t
+supp(1−η), we can rewrite the remainder terms as
+sin(λt)
+B (λ) = eiλtb (λ)+e−iλtb (λ) =(cid:101)b (λ)cos(λt)+(cid:101)b (λ) ,
+t 1,t 2,t 1,t 2,t
+λ
+with (cid:101)b ∈ S−(n+1)/2 and (cid:101)b ∈ S−(n−1)/2 uniformly in t > 1. We then deduce from [25,
+1,t 2,t
+Theorem 6.1] that
+√ √
+∥(1−η( L))B ( L)∥ ≤ Ct.
+t L1(S)→L1(S)
+We now consider the principal terms in (3.9). Let us set
+M (λ) := A(t) 1 φ (t)m (λ) and M (λ) := A(t) 1 φ′ (t)m (λ),
+1,t 2 λ (cid:101)1 2,t 2 λ (cid:101)2
+with
+m (λ) := (1−η(λ))m (λ) ∈ S0 and m (λ) := (1−η(λ))m (λ) ∈ S−1.
+(cid:101)1 1 (cid:101)2 2
+Therefore, the proof of (3.7) reduces to showing that
+√
+∥M ( L)∥ ≤ Ct, j = 1,2. (3.10)
+j,t h1(S)→L1(S)
+In the case where j = 1, we know, on the one hand, from Lemma 2.4 (i) that the operator
+√
+m ( L) is bounded from h1(S) to L1(S). On the other hand, combining (3.1) with Lemma
+(cid:101)1
+2.2, we have
+(cid:90)
+∥A(t)
+1
+φ√ (t)∥ ≤ Ce
+Qt δ(x(t,ω))−1
+dω ≤ Ct,
+2 L L1(S)→L1(S) 2 2
+Sn−1
+from where we obtain
+√ √
+1
+∥M ( L)∥ ≤ ∥A(t) φ√ (t)∥ ∥m ( L)∥ ≤ Ct.
+1,t h1(S)→L1(S) 2 L L1(S)→L1(S) (cid:101)1 h1(S)→L1(S)
+For j = 2, we apply (3.1) to write
+√ (cid:104) √ (cid:105)
+1
+M ( L)(f)(z) = A(t) ∂ φ√ (t)m ( L)(f)(z)
+2,t 2 t L (cid:101)2
+1 (cid:20)(cid:90) √ (cid:21)
+= A(t)
+1
+∂
+δ(x(t,ω))−1
+m ( L)(f)(z ·x(t,ω))dω .
+2 t 2 (cid:101)2
+ν
+n Sn−1
+√
+We then have M ( L)(f)(z) = T (f)(z)+T (f)(z), with
+2,t 1,t 2,t
+1 (cid:90) √
+T (f)(z) = A(t)
+1
+∂
+[δ(x(t,ω))−1
+]m ( L)(f)(z ·x(t,ω))dω,
+1,t 2 t 2 (cid:101)2
+ν
+n Sn−1
+and
+1 (cid:90) √
+T (f)(z) = A(t)
+1 δ(x(t,ω))−1
+⟨∇m ( L)(f)(z ·x(t,ω)),∂ [z ·x(t,ω)]⟩ dω.
+2,t 2 2 (cid:101)2 t g
+ν
+n Sn−1
+Here ⟨·,·⟩ denotes the Riemannian metric on S and ∇ is the gradient given by (2.19).
+g
+On the one hand, we deduce from Lemmas 2.2 and 2.4 (i) that
+(cid:18) (cid:90) (cid:19) √
+∥T ∥ ≤ C e
+Qt
+|∂
+[δ(x(t,ω))−1
+]|dω ∥m ( L)∥ ≤ Ct,
+1,t h1(S)→L1(S) 2 t 2 (cid:101)2 h1(S)→L1(S)
+Sn−1
+
+[PAGE 14]
+14 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+that is, T is bounded from h1(S) to L1(S). On the other hand, we know that the factor
+1,t
+|∂ [z ·x(t,ω)]| ≡ 1, since z ·x(·,ω) is a geodesic on S. Therefore, by successively applying
+t g
+the Cauchy–Schwarz inequality, and Lemmas 2.2 and 2.4(ii), we obtain
+(cid:18) (cid:90) (cid:19) √
+∥T (f)∥ ≤ C e
+Qt δ(x(t,ω))−1
+dω ∥|∇m ( L)(f)| ∥ ≤ Ct∥f∥ .
+2,t L1(S) 2 2 (cid:101)2 g L1(S) h1(S)
+Sn−1
+In conclusion, we have proved that (3.10) holds for j = 1, 2. The proof of part (a) of
+Proposition 3.1 in the long-time case is thus completed. We omit the proof of part (b), as
+it follows from a similar argument. □
+For the short-time case, we need the following lemma, which is similar to Lemma 3.3
+but involves different remainder terms. The proof relies on an expansion in terms of Bessel
+functions, rather than on the Harish-Chandra expansion used in the large-time case.
+Lemma 3.4. Let A(t) be the volume element given by (2.4). Suppose that 0 < t ≤ 1 and
+λ > 1 are such that λt ≥ 1. Then the following results hold.
+(a) There exist symbols a ∈ S−(n+1)/2, uniformly in 0 < t ≤ 1, such that
+t
+(cid:18) (cid:19)
+n−1
+φ (t) = c
+A(t)−1 λ−n−1
+cos λt− π + r (λ),
+λ n 2 2 t
+4
+where c = 2(n−1)/2π−1/2Γ(n/2) and
+n
+r (λ) = eiλta (λt)+e−iλta (−λt).
+t t t
+(b) There exist symbols b ∈ S−(n−1)/2, uniformly in 0 < t ≤ 1, such that
+t
+(cid:18) (cid:19)
+n−1
+φ′ (t) = −c A(t)−1 λ−n−3 sin λt− π + s (λ),
+λ n 2 2 4 t
+where
+(cid:0) (cid:1)
+s (λ) = t−1 eiλtb (λt)+e−iλtb (−λt) .
+t t t
+Proof. It follows from [6, Theorem 3.1] that, for all 0 < t ≤ 1,
+Γ(n) (cid:88) ∞ (cid:18) n−1 (cid:19)
+φ (t) = 2 t n−1 A(t)−1 2 n−1+ℓΓ +ℓ c (t)J (λt)(λt)−n+1−ℓt2ℓ,
+λ Γ(n−1) 2 2 2 2 ℓ n 2 −1+ℓ 2
+2 ℓ=0
+where J denotes the classical Bessel function of order µ, and the coefficients a satisfy
+µ ℓ
+c ≡ 1 and |c (t)| ≤ C4−ℓ ∀ℓ ∈ N∗.
+0 ℓ
+It is well known that J has the asymptotic expansion
+µ
+(cid:16)πr(cid:17)−1 (cid:16) πµ π(cid:17)
+J (r) = 2 cos r− − +eirs (r)+e−irs (−r) as r → ∞, (3.11)
+µ µ µ
+2 2 4
+where s is a symbol of order −3/2, see, for instance, [28, p. 356]. Hence, there exists a
+µ
+symbol a ∈ S−(n+1)/2, uniformly in 0 < t ≤ 1, such that
+t
+φ (t) = 2n− 2 √ 1Γ(n 2 ) A(t)−1 λ−n−1 cos (cid:18) λt− n−1 π (cid:19) +eiλta (λt)+e−iλta (−λt).
+λ 2 2 t t
+π 4
+Thus, we have proved (a).
+
+[PAGE 15]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 15
+For (b), we differentiate both sides of (2.7) with respect to t, and using the formula
+∂ ab
+(cid:2) (cid:3)
+F (a,b;c;z) = F (a+1,b+1;c+1;z).
+2 1 2 1
+∂z c
+We obtain
+(cid:20) (cid:18)
+Q Q n
+(cid:19)(cid:21)′(cid:18)
+t
+(cid:19)
+t t
+φ′ (t) = − F −iλ, +iλ; ;· −sinh2 sinh cosh
+λ 2 1 2 2 2 2 2 2
+(cid:18) Q2 +4λ2 (cid:19) (cid:18) Q+2 Q+2 n+2 t (cid:19)
+= − sinht F −iλ, +iλ; ;−sinh2 . (3.12)
+2 1
+4n 2 2 2 2
+Another key observation is that, by (2.7), the function F ((Q+2)/2−iλ,(Q+2)/2+iλ;(n+
+2 1
+2)/2;−sinh2(t/2)) is the spherical function on the Damek–Ricci space with m = m and
+(cid:101)v v
+m = m +2 so that Q(cid:101) = Q+2 and n = n+2. Therefore, we deduce from (a) and (2.4)
+(cid:101)z z (cid:101)
+that
+(cid:18) (cid:19)
+Q+2 Q+2 n+2 t
+F −iλ, +iλ; ;−sinh2
+2 1
+2 2 2 2
+(cid:18) (cid:19)
+n−1
+=c (sinht)−1A(t)−1 λ−n+1 sin λt− π +eiλta (λt)+e−iλta (−λt),
+n+2 2 2 (cid:101)t (cid:101)t
+4
+where a ∈ S−(n+3)/2, uniformly in 0 < t ≤ 1. Substituting this equality into (3.12), we
+(cid:101)t
+obtain
+φ′ (t) = − 2n− 2 √ 1Γ(n 2 ) A(t)−1 λ−n−3 sin (cid:18) λt− n−1 π (cid:19) + t−1 (cid:0) eiλtb (λt)+e−iλtb (−λt) (cid:1) ,
+λ π 2 2 4 t t
+for some symbols b ∈ S−(n−1)/2, uniformly in 0 < t ≤ 1. The proof is therefore completed.
+t
+□
+Let us use the above lemma to prove Proposition 3.1 in the short-time case.
+Proof of Proposition 3.1 for |t| ≤ 1. We assume, without loss of generality, that 0 < t ≤ 1.
+Let us assume that m is an even symbol in S−(n−1)/2 in order to prove part (a). Recall that
+η ∈ C∞(R) is an even cut-off function satisfying η ≡ 1 on [−1,1]. Define
+c
+m (λ) := η(λt)m(λ) cos(λt),
+t,0
+which also belongs to S−(n−1)/2, and hence to S0, uniformly in 0 < t ≤ 1. It follows from
+√
+Lemma 2.4 (i) that the operator m ( L) is bounded from h1(S) to L1(S). The core of this
+t,0
+proof therefore lies in establishing
+√ √ √
+∥(1−η(t L))m( L) cos(t L)∥ ≤ C (3.13)
+h1(S)→L1(S)
+for some constants C > 0 independent of t.
+In view of (3.8) and Lemma 3.4, there exist constants c , c > 0 such that, on supp(1−
+1 2
+η(t·)),
+cos(λt) = c A(t) 1 λ n−1 φ (t)+c A(t) 1 λ n−3 φ′ (t)+eiλta (λt)+e−iλta (λt) (3.14)
+1 2 2 λ 2 2 2 λ 1,t 2,t
+with A(t) given by (2.4) and a ,a ∈ S−1 uniformly in 0 < t ≤ 1. Note that we may write
+1,t 2,t
+the remainder term as
+sin(λt)
+E (λ) = eiλta (λt)+e−iλta (λt) = cos(λt)a (λt)+ a (λt),
+t 1,t 2,t (cid:101)1,t (cid:101)2,t
+λt
+
+[PAGE 16]
+16 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+with a ∈ S−1 and a ∈ S0, uniformly in 0 < t ≤ 1.
+(cid:101)1,t (cid:101)2,t
+Note that the remainder term involves only subcritical symbols, so the desired estimate
+can be obtained by using the method in the proof of [25, Theorem 6.1]. Following their
+arguments, there exists a cut-off function β ∈ C∞(Rn), vanishing on [−1,1], such that
+c
+∞
+(cid:88)
+(1−η(λt))m(λ)a (λt) = M (2−ℓλ),
+(cid:101)1,t ℓ,t
+ℓ=[−logt]
+where
+M (λ) := β(λ)m(2ℓλ)a (2ℓλt),
+ℓ,t (cid:101)1,t
+satisfies, for all N = 1,2,...,
+∥M ∥ ≤ C
+t−12−n+1ℓ,
+ℓ,t CN N 2
+uniformly in ℓ ≥ [−logt] and 0 < t ≤ 1. We deduce from [25, (6.3)] that
+√ √
+∥M (2−ℓ L) cos(t L)∥ ≤ Ct−12−n+1ℓ2 n−1ℓ = Ct−12−ℓ.
+ℓ,t L1(S)→L1(S) 2 2
+It follows that
+√ √ √ √
+∥(1−η(t L))m( L)a (t L) cos(t L)∥
+(cid:101)1,t L1(S)→L1(S)
+∞ √ √
+(cid:88)
+≤ ∥M (2−ℓ L) cos(t L)∥ ≤ C,
+ℓ,t L1(S)→L1(S)
+ℓ=[−logt]
+and a similar argument as above yields
+(cid:13) √ (cid:13)
+(cid:13) √ √ √ sin(t L)(cid:13)
+(cid:13)(1−η(t L))m( L)a (t L) √ (cid:13) ≤ C.
+(cid:13) (cid:101)2,t (cid:13)
+(cid:13) t L (cid:13)
+L1(S)→L1(S)
+√ √ √
+The operator (1−η(t L))m( L)E ( L), associated with the remainder term, is therefore
+t
+bounded from L1(S) to L1(S).
+However, the above method does not allow us to estimate the principal terms in (3.9).
+Let us define
+m (λ) := φ (t)m (λ) and m (λ) := φ′ (t)m (λ),
+(cid:101)1,t λ 1,t (cid:101)2,t λ 2,t
+with
+m (λ) := (1−η(λt))m(λ)λ n−1 ∈ S0 and m (λ) := (1−η(λt))m(λ)λ n−3 ∈ S−1
+1,t 2 2,t 2
+uniformly in 0 < t ≤ 1. Given the estimate of the remainder term, the proof of (3.13)
+√ √
+reduces to showing that both the operators m ( L) and m ( L) are bounded from
+(cid:101)1,t (cid:101)2,t
+h1(S) to L1(S).
+On the one hand, since m ∈ S0, we know from Lemma 2.4 (i) that the operator m (L)
+1,t 1,t
+is bounded from h1(S) to L1(S). On the other hand, by combining (3.1) with Lemma 2.2,
+we obtain
+(cid:90)
+∥φ√ (t)∥ ≤ C
+δ(x(t,ω))−1
+dω ≤ C.
+L L1(S)→L1(S) 2
+Sn−1
+Therefore, we have
+√ √
+∥m ( L)∥ ≤ ∥φ√ (t)∥ ∥m ( L)∥ ≤ C.
+(cid:101)1,t h1(S)→L1(S) L L1(S)→L1(S) 1,t h1(S)→L1(S)
+√
+In other words, the operator m ( L) is also bounded from h1(S) to L1(S).
+(cid:101)1,t
+
+[PAGE 17]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 17
+√
+For the operator m ( L), we apply (3.1) once again to write
+(cid:101)2,t
+√ (cid:104) √ (cid:105)
+m ( L)(f)(z) = ∂ φ√ (t)m ( L)(f)(z)
+(cid:101)2,t t L 2,t
+1 (cid:20)(cid:90) √ (cid:21)
+= ∂
+δ(x(t,ω))−1
+m ( L)(f)(z ·x(t,ω))dω ,
+t 2 2,t
+ν
+n Sn−1
+√
+from where we split up m ( L) = T +T +T , where the operators T , with j = 1,2,3,
+(cid:101)2,t 1,t 2,t 3,t j
+are defined by
+1 (cid:90) √
+T (f)(z) = ∂
+[δ(x(t,ω))−1
+]m ( L)(f)(z ·x(t,ω))dω,
+1,t t 2 2,t
+ν
+n Sn−1
+1 (cid:90) √
+T (f)(z) =
+δ(x(t,ω))−1
+(∂ m )( L)(f)(z ·x(t,ω))dω,
+2,t 2 t 2,t
+ν
+n Sn−1
+and
+1 (cid:90) √
+T (f)(z) =
+δ(x(t,ω))−1
+⟨∇m ( L)(f)(z ·x(t,ω)),∂ [z ·x(t,ω)]⟩ dω.
+3,t 2 2,t t g
+ν
+n Sn−1
+On the one hand, we deduce straightforwardly from Lemma 2.2 and Lemma 2.4 (i) that
+(cid:18)(cid:90) (cid:19) √
+∥T ∥ ≤ |∂
+[δ(x(t,ω))−1
+]|dω ∥m ( L)∥ ≤ C.
+1,t h1(S)→L1(S) t 2 2,t h1(S)→L1(S)
+Sn−1
+On the other hand, since m (λ) = (1−η(λt))m(λ)λn/2−1, we have ∂ m ∈ S0 uniformly
+2,t t 2,t
+in 0 < t ≤ 1. Again, using Lemma 2.2 and Lemma 2.4 (i), we obtain
+(cid:18)(cid:90) (cid:19) √
+∥T ∥ ≤
+δ(x(t,ω))−1
+dω ∥(∂ m )( L)∥ ≤ C.
+2,t h1(S)→L1(S) 2 t 2,t h1(S)→L1(S)
+Sn−1
+By arguments similar to those in the proof of the long-time case, we deduce from Lemmas
+2.2 and 2.4 (ii) that
+(cid:18)(cid:90) (cid:19) √
+∥T (f)∥ ≤
+δ(x(t,ω))−1
+dω ∥|∇m ( L)(f)| ∥ ≤ C∥f∥ .
+3,t L1(S) 2 2,t g L1(S) h1(S)
+Sn−1
+√
+Combining these estimates, we obtain that the operator m ( L) is bounded from h1(S)
+(cid:101)2,t
+to L1(S). The estimate (3.13) is therefore proved, and the proof of part (a) of Proposition
+3.1 is complete. The proof of part (b) is analogous to that of part (a) and is therefore
+omitted. □
+Once Proposition 3.1 is proved, the sufficient parts of Theorems 1.2 and 1.3 can be
+regarded as its corollaries. We now sketch their proofs below.
+Proof of Theorem 1.3 (sufficient part). According to the spectral theorem, the solution to
+the Cauchy problem (1.1) is given by
+√
+√ sin(t L)
+u(t,x) = cos(t L)(f)(x)+ √ (g)(x).
+L
+We deduce from Proposition 3.1 that the estimate
+∥u(t,·)∥ ≲ (1+|t|) (cid:0) ∥(Id+L) α0f∥ +∥(Id+L) α1g∥ (cid:1)
+L1(S) 2 h1(S) 2 h1(S)
+
+[PAGE 18]
+18 YUNXIANG WANG, LIXIN YAN, AND HONG-WEI ZHANG
+holds in the critical case where
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)1 1(cid:12) (cid:12)1 1(cid:12)
+α = (n−1)(cid:12) − (cid:12) and α = (n−1)(cid:12) − (cid:12)−1,
+0 1
+(cid:12)p 2(cid:12) (cid:12)p 2(cid:12)
+and therefore also in the supercritical cases. □
+Proof of Theorem 1.2 (sufficient part). ByusinganinterpolationargumentbasedonLemma
+2.5 (see, for instance, [32, Proposition 4.3]), we know that for 1 < p < ∞ and for the even
+symbols m ∈ S−(n−1)|1/p−1/2| and m ∈ S−(n−1)|1/p−1/2|−1,
+1 2
+√ √
+∥m ( L) cos(t L)∥ ≲ (1+|t|)2|1/p−1/2|,
+1 Lp(S)→Lp(S)
+and
+(cid:13) √ (cid:13)
+(cid:13) √ sin(t L)(cid:13)
+(cid:13)m ( L) √ (cid:13) ≲ 1+|t|,
+(cid:13) 2 (cid:13)
+(cid:13) L (cid:13)
+Lp(S)→Lp(S)
+which directly implies the sufficient part of Theorem 1.2. □
+We have proved the sufficient parts of Theorems 1.2 and 1.3. As mentioned above, the
+proofs of their necessary parts are straightforward adaptations of the arguments for the
+ax+b group given in [32], and are therefore omitted.
+Acknowledgements. Y. Wang and L. Yan are supported by National Key R&D Program
+of China 2022YFA1005700. L. Yan is supported by NNSF of China 12571111. H.-W.
+Zhang receives funding from the Deutsche Forschungsgemeinschaft (DFG) through SFB-
+TRR 358/1 2023 —Project 491392403.
+References
+[1] J.-P.Anker,E.DamekandC.Yacoub,SphericalanalysisonharmonicAN groups.Ann. Scuola Norm.
+Sup. Pisa Cl. Sci. (4) 23 (1996), no. 4, 643–679.
+[2] J.-P. Anker and V. Pierfelice, Wave and Klein-Gordon equations on hyperbolic spaces. Anal. PDE 7
+(2014), no. 4, 953–995.
+[3] J.-P. Anker, V. Pierfelice and M. Vallarino, The wave equation on hyperbolic spaces. J. Differential
+Equations 252 (2012), no. 10, 5613–5661.
+[4] J.-P. Anker, V. Pierfelice, and M. Vallarino, The wave equation on Damek-Ricci spaces. Ann. Mat.
+Pura Appl. (4) 194 (2015), no. 3, 731–758.
+[5] J.-P. Anker and H.-W. Zhang, Wave equation on general Riemannian noncompact symmetric spaces.
+Amer. J. Math. 146 (2024), no. 4, 983–1031.
+[6] F.Astengo,AclassofLp convolutorsonharmonicextensionsofH-typegroups.J.LieTheory 5(1995),
+no. 2, 147–164.
+[7] F. Astengo, The maximal ideal space of a hear algebra on Solvable extensions of H-type groups. Boll.
+Unione Mat. Ital. A (7) 9 (1995), no. 1, 157–165.
+[8] A.Carbonaro,G.MauceriandS.Meda,ComparisonofspacesofHardytypefortheOrnstein-Uhlenbeck
+operator. Potential Anal. 33 (2010), no. 1, 85–105.
+[9] A. Carbonaro, G. Mauceri and S. Meda, H1 and BMO for certain locally doubling metric measure
+spaces. Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) 8 (2009), no. 3, 543–582.
+[10] M. Cowling, A. H. Dooley, A. Kor´anyi and F. Ricci, H-type groups and Iwasawa decompositions. Adv.
+Math. 87 (1991), 1–41.
+[11] M. Cowling, A. H. Dooley, A. Kor´anyi and F. Ricci, An approach to symmetric spaces of rank one via
+groups of Heisenberg-type. J. Geom. Anal. 8 (1998), 199–237.
+[12] M. Cwikel and S. Janson, Interpolation of analytic families of operators. Studia Math. 79 (1984), no.
+1, 61–71.
+
+[PAGE 19]
+GROWTH ESTIMATES FOR SOLUTIONS TO THE WAVE EQUATION ON DAMEK–RICCI SPACES 19
+[13] E. Damek, Curvature of a semidirect extension of a Heisenberg-type nilpotent group. Colloq. Math. 53
+(1987), 249–253.
+[14] E.Damek, ThegeometryofasemidirectextensionofaHeisenbergtypenilpotentgroup.Colloq. Math.
+53 (1987), 255–268.
+[15] E.DamekandF.Ricci,AclassofnonsymmetricharmonicRiemannianspaces.Bull. Amer. Math. Soc.
+(N.S.) 27 (1992), no. 1, 139–142.
+[16] E. Damek and F. Ricci, Harmonic analysis on solvable extensions of H-type groups. J. Geom. Anal. 2
+(1992), no. 3, 213–248.
+[17] A. Erd´elyi et al., Higher transcendental functions. Vol. II, McGraw-Hill, New York, 1953.
+[18] D. Goldberg, A local version of real Hardy spaces. Duke Math. J. 46 (1979), 27–42.
+[19] A.D. Ionescu, Fourier integral operators on noncompact symmetric spaces of real rank one. J. Funct.
+Anal. 174 (2000), no. 2, 274–300.
+[20] A.Kaplan,FundamentalsolutionsforaclassofhypoellipticPDEgeneratedbycompositionofquadratic
+forms. Trans. Amer. Math. Soc. 258 (1975), 145–159.
+[21] S. Meda and S. Volpi, Spaces of Goldberg type on certain measured metric spaces. Ann. Mat. Pura
+Appl. (4) 196 (2017), no. 3, 947–981.
+[22] J. Metcalfe and M. Taylor, Nonlinear waves on 3D hyperbolic space. Trans. Amer. Math. Soc. 363
+(2011), no. 7, 3489–3529.
+[23] A. Miyachi, On some estimates for the wave equation in Lp and Hp. J. Fac. Sci. Univ. Tokyo Sect. IA
+Math. 27 (1980), no. 2, 331–354.
+[24] D. Mu¨ller and C. Thiele, Wave equation and multiplier estimates on ax+b groups. Studia Math. 179
+(2007), no. 2, 117–148.
+[25] D.Mu¨llerandM.Vallarino,WaveequationandmultiplierestimatesonDamek-Riccispaces.J. Fourier
+Anal. Appl. 16 (2010), 204–232.
+[26] J.C. Peral, Lp estimates for the wave equation. J. Funct. Anal. 36 (1980), no. 1, 114–145.
+[27] Y. Sire, C.D. Sogge, C. Wang, and J. Zhang, Strichartz estimates and Strauss conjecture on non-
+trappingasymptoticallyhyperbolicmanifolds.Trans. Amer. Math. Soc.373(2020),no.11,7639–7668.
+[28] E.M.Stein,Harmonicanalysis: Realvariablemethods,orthogonalityandoscillatoryintegrals.Princeton
+Math. Ser. 43. Monographs in Harmonic Analysis III. Princeton Univ. Press, Princeton, NJ, 1993.
+[29] T. Tao, The weak-type (1,1) of Fourier integral operators of order −(n−1)/2. J. Aust. Math. Soc. 76
+(2004), no. 1, 1–24.
+[30] D. Tataru, Strichartz estimates in the hyperbolic space and global existence for the semilinear wave
+equation. Trans. Amer. Math. Soc. 353 (2001), no. 2, 795–807.
+[31] M. Taylor, Hardy spaces and BMO on manifolds with bounded geometry. J. Geom. Anal. 19 (2009),
+137–190.
+[32] Y. Wang and L. Yan, Sharp Lp-estimates for wave equation on ax + b groups. Available at
+arxiv.org/abs/2506.17531.
+[33] H.-W.Zhang, Waveequationoncertainnoncompactsymmetricspaces.Pure Appl. Anal.3(2021), no.
+2, 363–386.

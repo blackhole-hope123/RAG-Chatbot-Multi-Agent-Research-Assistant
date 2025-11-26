@@ -1,0 +1,458 @@
+[PAGE 1]
+ON HOMOTOPY ELEMENTS REPRESENTED BY QUOTIENTS OF
+LIE GROUPS
+HARUO MINAMI
+Abstract. Consider the quotient G/B of a simple matrix Lie group G by a subgroup
+B isomorphic to a direct product of some of S1s and S3s such that its adjoint repre-
+sentation can be extended over G. Then it naturally inherits a stable framing from a
+twisted left invariant framing Lα of G where α is the realization of a complex repre-
+sentation of G. In this note we want to add some homotopy elements represented by
+such quotient framed manifolds to those presented in a table of [E. Ossa 1982].
+1. Introduction
+Let G be a simply connected compact simple Lie group of dimension d. Regard G as
+a framed manifold with the left invariant framing L and write [G,L] for its bordism
+class in πS. Then we have a table in [9], which lists the homotopy elements represented
+d
+by these bordism classes based on the results of [1], [10], [12], [5] and [3]. These elements
+can also be arranged in the table of the first 21 stable homotopy groups of [11] and [7]
+(and also [4]) as follows.
+πS = Z η where η = [S1,L],
+1 2
+πS = Z η2,
+2 2
+πS = Z [SU(2),L],
+3 24
+πS = 0,
+4
+πS = 0,
+5
+πS = Z [SU(2),L]2,
+6 2
+πS = Z a[7],
+7 240
+πS = Z [SU(3),L]⊕Z ηa[7],
+8 2 2
+πS = Z η[SU(3),L]⊕Z η2a[7]⊕Z a[9],
+9 2 2 2
+πS = Z [Sp(2),L]⊕Z ηa[9],
+10 3 2
+πS = Z a[11],
+11 504
+πS = 0,
+12
+πS = Z [SU(2),L][Sp(2),L],
+13 3
+πS = Z a[7]2 ⊕Z [G ,L],
+14 2 2 2
+πS = Z a[15]⊕Z [SU(4),L] where [SU(4),L] = η[G ,L],
+15 480 2 2
+πS = Z a[16]⊕Z ηa[15],
+16 2 2
+πS = Z ηa[16]⊕Z [SU(2),L][G ,L]⊕Z η2a[15]⊕Z a[17],
+17 2 2 2 2 2
+πS = Z a[18]⊕Z ηa[17],
+18 8 2
+πS = Z a[19]⊕Z b[19],
+19 264 2
+πS = Z a[20],
+20 24
+πS = Z [Sp(3),L]⊕Z a[7]3.
+21 2 2
+2020 Mathematics Subject Classification. 22E46, 55Q45.
+1
+5202
+voN
+02
+]TA.htam[
+1v12161.1152:viXra
+
+[PAGE 2]
+2 HARUO MINAMI
+In this note we want to add new homotopy elements represented with Lie groups
+to the above ones as many as possible by adopting elements constructed through the
+method of [8]. Let λ = ρ be the realification of a faithful complex representation
+R
+ρ: G → GL(n,C) and let S ⊂ G denote a circle subgroup isomorphic to U(1) ⊂ Sp(1)
+when identifying Sp(1) = SU(2). Then we obtain the following.
+Theorem. In the setting above we have
+(i) a[7] = [Sp(2)/Sp(1),(Lλ) ] and 2a[7] = [SU(3)/S,L ],
+Sp(1) S
+(ii) a[9] = [Sp(2)/S,(Lλ) ] and [Sp(2),Lλ] = ηa[9],
+S
+(iii) a[11] = [SU(4)/SU(2)×S,(Lλ) ],
+SU(2)×S
+(iv) a[15] = [Sp(3)/Sp(1)×Sp(1),(L2λ) ] and 2a[15] = [SU(4),Lλ],
+Sp(1)×Sp(1)
+(v) a[19] = [Sp(3)/S ×S,L ],
+S×S
+(vi) a[18] = [Sp(3)/Sp(1),(Lλ) ],
+Sp(1)
+(vii) a[17] = [Sp(3)/Sp(1)×S,(Lλ) ] and [Sp(3)/Sp(1),(L2λ) ] = ηa[17],
+Sp(1)×S Sp(1)
+(viii) a[20] = [Sp(3)/S,L ],
+S
+(ix) b[19] = [Sp(3)/S ×S,(Lλ) ],
+S×S
+(x) a[16] = [Sp(3)/Sp(1)×S ×S,(Lλ) ].
+Sp(1)×S×S
+To begin with, we recall the construction of the quotient framed manifods G/Tr with
+the framing (Lkλ) in [8] along with its extesions which appears in the equations of the
+Tr
+theorem. Let Tr = S ×···×S ⊂ G (r times) and as noted above, suppose that ρ(S) is
+of the form {diag(z,z−1)|z ∈ U(1)} for each factor S of Tr. Let ρ be interpreted as a
+map modified such that when a colomn vector of ρ(g) (g ∈ G) is actually acted on by an
+element ρ(z) (z ∈ S), all its components v including those belonging to other columns
+are converted to |v| and then in parallel the negatives of those v are converted to −|v|.
+If we write ρ(g) for ρ(g) with the thus modified columns, then we can view ρ (resp. ρ )
+z R
+as a map from G/Tr to GL(n,C) (resp. GL(2n,R)) by assigning g ·z to ρ(g) . Below
+z
+we gives a generalization of the construction of (Lkλ) for Tr with quaternionic circles
+Tr
+as S. .
+Let Br ⊂ G be a subgroup obtained by replacing r (0 ≤ r ≤ r) circle components of
+1 1
+Tr by the unit quaternion group, written Sp(1) or SU(2). But in this case, in addition
+to the action of ρ(z) (z ∈ U(1) ⊂ Sp(1)), we need to take into account that of ρ(zj)
+(zj ∈ Sp(1)). These elements divide the action of q = rz +ju ∈ Sp(1) (r ≥ 0, u ∈ C)
+into two parts. Hence observing the action of such elements we find that ρ presents a
+map from G/Br to GL(n,C) under the assignment g·q → ρ(g) and so λ can be viewed
+z
+as a map from G/Br to GL(2n,R).
+By applying the argument for the circle case to the principal Br-bundle p: G → G/Br
+we have
+Rr ⊕t(G) ∼ = p∗(t(G/Br))⊕Hr1 ⊕Cr−r1
+where t(M) denotes the tangent bundle of M and Ks = G×Ks is the product bundle.
+Dividing this by the right action of Br we have
+Rr ⊕t(G)/Br ∼ = t(G/Br)⊕R2r+2r1.
+Let Ra⊕t(G) ∼ = Ra⊕(G×t (G)) be the isomorphism induced by Lkλ where a = 2kn−d
+e
+and t (G) is the tangent space at the identity e ∈ G. Then due to the fact that the right
+e
+
+[PAGE 3]
+ON HOMOTOPY ELEMENTS REPRESENTED BY QUOTIENTS OF LIE GROUPS 3
+action of Br on t (G) operates on the right-hand side as the adjoint action we have
+e
+Ra ⊕t(G)/Br ∼ = Ra ⊕(G× t (G)).
+Ad Br e
+Hence, assuming that Ad is stably extendable over G, from the above we have
+Br
+Rr+d+s+s ∼ = t(G/Br)⊕R2r+2r1+s.
+Thisrepresentstheframing(Lkλ) . Herewewrite(G/Br,(Lkλ) )forG/Br equipped
+Br Br
+with(Lkλ) and[G/Br,(Lkλ) ]foritsframedbordismclassasusualinthecasewhen
+Br Br
+the extendability of Ad over G is guaranteed.
+Br
+Let G/Br ⊂ Rd−r+N be a smooth embedding for large N. If we denote by RN the
+normal plane at p(e), then for any k ≥ 0 the framing (Lkλ) induces an embedding
+Br
+τ : G/Br ×RN → Rd−r+N. By performing the Pontryagin–Thom construction of this
+kλ
+embedding we obtain a based map τ∗ : Sd−r+N = (Rd−r+N)+ → (G/Br ×RN)+ where
+kλ
++ denotes the one-point ompactification. Write τ for the stable map of the
+G/Br,(Lkλ) Br
+composite
+Sd−r+N − τ −k ∗ →λ (G/Br ×RN)+ − p − ′ → + (RN)+ = SN
+wherep′: G/Br×RN → RN isthecanonicalprojection. Thenweknowthatitshomotopy
+class corresponds isomorphically to the framed bordism class of (G/Br,(Lkλ) ).
+Br
+Remark. 1) Let λ be the k-th exterior power of the standard complex representations
+k
+of SU(n) and Sp(n). Then by [13] we know that the complexifications of their adjoint
+representations are given by
+c(Ad ) = λ λ −1, c(Ad ) = λ2 −λ .
+SU(n) 1 n−1 Sp(n) 1 2
+2) Using these equations together with the relation rc = 2 where r is the realification
+we see that Ad and Ad can be represented up to constant as the restrictions of
+SU(2) Sp(1)
+real representaions of SU(n) and Sp(n), respectively, as follows.
+Ad −(n−2)r(λ )|SU(2) = Ad , Ad −(n−1)r(λ )|Sp(1) = Ad .
+SU(n) 1 SU(2) Sp(n) 1 Sp(1)
+3) From the above equations we find that the the problem of extendability of Ad
+SU(2)
+and Ad over G/Br can be solved by replacing L by Lr1λ (cf. [2]).
+Sp(1)
+2. Proof of Theorem
+Now we proceed with the proof of the theorem based on the above table.
+Proof of (i). Let
+Sp(2)/Sp(1) → Sp(2)/Sp(1)×Sp(1) = HP1
+be the canonical principal Sp(1)-bundle where we identify HP1 = S4 and let ζ be the
+associated quaternionic line bundle. Then from Proposotion 5.1 of [6] we have
+e′ ([S(ζ),Φ ]) = −1/240
+R ζ
+where Φ is the induced framing of the sphere bundle S(ζ). This allows us to take
+ζ
+a[7] = [S(ζ),Φ ]. But by the definition of (Lλ) and the construction of Φ in [6] we
+ζ Sp(1) ζ
+see that these two framings are equivalent when viewed as S(ζ) = Sp(2)/Sp(1). Hence
+by replacing them we have
+a[7] = [Sp(2)/Sp(1),(Lλ) ].
+Sp(1)
+
+[PAGE 4]
+4 HARUO MINAMI
+On the other hand, by Theorem 1 of [8] we also have
+e′ ([SU(3)/S,L ]) = −1/120.
+R S
+since e′ = e in the present case because of dimSU(3)/S ≡ 7 mod 8 [1]. Comparing
+R C
+this with the above equation we see that
+2a[7] = [SU(3)/S,L ],
+S
+including the sign. □
+Proof of (ii). Suppose that τ ≃ c where c is the constant map at the base
+Sp(2),Lλ ∞ ∞
+point and consider the canonical principal fibration
+Sp(1)×Sp(1) (cid:44)→ Sp(2) → Sp(2)/Sp(1)×Sp(1) = S4.
+Here we write Sp(1) × Sp(1) for the subgroup Sp(1) × Sp(1) ⊂ Sp(2) in order to
+1 2
+distinguish the first Sp(1) from the second one. If we assume that the framing Lλ of
+Sp(2) behaves on Sp(1) as L, then it must operate on Sp(1) as Lλ. This allows us to
+1 2
+replace the fiber Sp(1) ×Sp(1) by Sp(1) ×D in the fibration above where D denotes
+1 2 1 2 2
+the closed unit ball in H with Sp(1) as its boundary, i.e. ∂D = Sp(1) . Let us write
+2 2 2
+E → S4 for the fibration thus obtained. Then the null homotopy of τ can
+Sp(2) Sp(2),Lλ
+be naturally extended over E . Now since τ yields an element of order 24, it
+Sp(2) Sp(1)2,L
+becomes in fact a null homotopy of 24 times τ . This contradicts the
+Sp(2)/Sp(1)1,(Lλ)
+Sp(1)1
+result of (i) that τ represents a[7]. Hence we have τ ̸≃ c ; i.e.
+Sp(2)/Sp(1)1,(Lλ)
+Sp(1)1
+Sp(2),Lλ ∞
+[Sp(2),Lλ] ̸= 0.
+Let ξ be the complex line bundle associated to the canonical principal circle bundle
+S (cid:44)→ Sp(2) → Sp(2)/S.
+Let π: Sp(2)/S → Sp(2)/Sp(1) be the canonical bundle projection where we identify
+Sp(2)/Sp(1) = S(H ⊕ H), the unit sphere in H ⊕ H. Then we see that the restriction
+of ξ on Sp(1)/S is stably tivial due to the action of λ. However, making a further
+observation of the behaivor of λ, we have that the stable triviality of ξ can be extended
+over π−1(S({0} ⊕ H)) and therefore, as a result, that ξ itself becomes stably trivial.
+Based on this, applying the defining equation of Lemma 2.2 in [9] to the sphere bundle
+S(ξ), we have [Sp(2),Lλ] = η[Sp(2)/S,(Lλ) ]. This together with the non zeroness
+S
+result of it above allows us to take a[9] = [Sp(2)/S,(Lλ) ]. □
+S
+Proof of (iii). Let SU(2) and S be the subgroups of SU(4) consisting of the elements
+ 
+I 0 0
+(cid:18) A 0 (cid:19) 2
+with A ∈ SU(2) and  0 z 0  with z ∈ U(1),
+0 I
+2 0 0 z¯
+respectively, where I is the unit matrix of order k, and put H = SU(2)×S in SU(4).
+k
+We also now proceed in a similar manner to the proof of Theorem 1 in [8]. Let us put
+   
+r z 0 u 0 r z 0 0 u
+1 1 1 2 2 2
+ 0 1 0 0   0 1 0 0 
+R (r z ,u ) =  , R (r z ,u ) =  
+1 1 1 1  −u¯ 0 r z¯ 0  2 2 2 2  0 0 1 0 
+1 1 1
+0 0 0 1 −u¯ 0 0 r z¯
+2 2 2
+
+[PAGE 5]
+ON HOMOTOPY ELEMENTS REPRESENTED BY QUOTIENTS OF LIE GROUPS 5
+   
+1 0 0 0 1 0 0 0
+R (r z ,u ) =   0 r 3 z 3 u 3 0  , R (r z ,u ) =   0 r 4 z 4 0 u 4  
+3 3 3 3  0 −u¯ r z¯ 0  4 4 4 4  0 0 1 0 
+3 3 3
+0 0 0 1 0 −u¯ 0 r z¯
+4 4 4
+ 
+1 0 0 0
+(cid:18) (cid:19)
+R (r z ,u ) =   0 1 0 0   with r i z i u i ∈ SU(2)
+5 5 5 5  0 0 r z 0  −u¯ r z¯
+5 5 i i i
+0 0 −u¯ r z¯
+5 5 5
+in SU(4) where r ≥ 0 and z ∈ U(1). For any z ∈ U(1) we define d(z) ∈ SU(4)
+i i
+to be the product element R (z,0)R (z,0)R (z,0)R (z,0)R (z,0). Put P = SU(4)/H.
+1 2 3 4 5
+Then d(z) acts on P freely. Letting S′ = {d(z) | z ∈ U(1)} consider the projection
+π: P → M to be the principal S′-bundle over M = P/S′. Now by definition we see that
+(cid:0)(cid:81)5
+R (r z ,u )
+(cid:1)(cid:0)(cid:81)5
+d(z¯)
+(cid:1)
+can be written in the form
+(cid:81)5
+R (r ,w ). Therefore,
+i=1 i i i i i=1 i i=1 i i i
+writing S2 = {(r,w) | r ≥ 0,w ∈ C,r2 +|w|2 = 1}, we have a map
+ϕ: S2 ×···×S2 → M (five times)
+(cid:0) (cid:1)
+given by ((r ,w ),...,(r ,w )) → π R (r ,w )···R (r ,w ) . Let E be the canonical
+1 1 5 5 1 1 1 5 5 5
+complex line bundle associated to π. Then we see that ϕ∗E can be written as the exterior
+tensor product L⊠···⊠L of five the complex Hopf line bundle L over S2. By verifying
+that the restriction of ϕ to (S2 −{∞})×···×(S2 −{∞}) is injective as is seen in [8]
+we find that it can be deformed to a degree one map. Applying these two facts to
+Proposition 2.1 of [6] we obtain e ([SU(4)/H,(Lλ) ]) = −1/252, so we have
+C H
+e′ ([SU(4)/H,(Lλ) ]) = −1/504
+R H
+in this case since dimSU(4)/H ≡ 3 mod 8. This shows that (iii) holds true. □
+Proof of (iv). Let
+Sp(1) (cid:44)→ Sp(3)/Sp(1)×Sp(1) → Sp(3)/Sp(1)×Sp(1)×Sp(1)
+be the canonical principal Sp(1)-bundle and let ζ be the associated quaternionic line
+bundle. Then applying Proposition 5.1 of [6] we have a[15] = [S(ζ),Φ ] as in the case of
+ζ
+a[7]. Reinterpreting this in a similar way we obtain
+a[15] = [Sp(3)/Sp(1)×Sp(1),(L2λ) ].
+Sp(1)×Sp(1)
+Moreover, by Theorem 2 of [8] we also have e ([SU(4),Lλ]) = −1/240 and so
+C
+2a[15] = [SU(4),Lλ]
+for the same reason as in the case of (i). □
+Proof of (v). By Theorem 1 of [8] we have e ([Sp(3)/T2,L ]) = 5/132 and so
+C T2
+e′ ([Sp(3)/T2,L ]) = 5/264.
+R T2
+This means that [Sp(3)/T2,L ] satisfies the required condition for being a[19]. □
+T2
+Proof of (vi). Let us consider the canonical principal fibration
+Sp(2) (cid:44)→ Sp(3)/Sp(1) → Sp(3)/Sp(1)×Sp(2) = HP2.
+Here HP2 = S4 ∪ D8 where D8 denotes the hemisphere consisting of the first column
+ν
+elements (q ,q ,q ) of Sp(3) with q = r ≥ 0 and ν is the bundle projection of the
+1 2 3 3
+
+[PAGE 6]
+6 HARUO MINAMI
+quaternionic Hopf bundle Sp(1) (cid:44)→ S7 = ∂D8 → HP1 = S4. Then, observing this
+cellular decomposition of HP2 in view of the proof of (ii), we find that for l ∈ Z ,
++
+the null homotopy of 3lτ can be deformed into a null homotopy of the
+Sp(3)/Sp(1),(Lλ)
+Sp(1)
+stable map of 3lν for the reason that [Sp(2),L] is of order 3 since the fibration above
+has Sp(2) as the fiber. This together with the fact that πS is a 2-group shows that
+18
+τ must be of order 8 since ν is of order 24. Hence we have that it
+Sp(3)/Sp(1),(Lλ)
+Sp(1)
+provides a generator of the first direct summand of πS = Z a[18]⊕Z ; namely that we
+18 8 2
+can take [Sp(3)/Sp(1),(Lλ) ] to be a[18]. □
+Sp(1)
+Proof of (vii). Following the above case we consider again the fibration
+Sp(2) (cid:44)→ Sp(3)/Sp(1) → Sp(3)/Sp(1) ×Sp(2) = HP2
+1 1
+where Sp(1) = Sp(1). Let us write Sp(1) × Sp(1) for Sp(1) × Sp(1) ⊂ Sp(2) and
+1 2 3
+consider that the framing L2λ on Sp(3) behaves on each of Sp(1) and Sp(1) as Lλ.
+1 2
+Then by combining the argument in the case (ii) with that in the case (vi) we find that
+τ must yields an element of order 2 in πS which is a 2-group due to
+Sp(3)/Sp(1)1,(L2λ) Sp(1)1 18
+the fact that [Sp(2)/Sp(1) ,(Lλ) ] has order 240 = 10·24. So we have
+1 Sp(1)1
+ord([Sp(3)/Sp(1) ,(L2λ) ]) = 2
+1 Sp(1)1
+where ord(a) denotes the order of a.
+Let ξ be the complex line bundle associated to the principal circle bundle
+S (cid:44)→ Sp(3)/Sp(1) → Sp(3)/Sp(1) ×S
+1 1
+where S ⊂ Sp(1) in the notation above and let
+2
+π: Sp(3)/Sp(1) ×S → Sp(3)/Sp(1) ×Sp(2) = HP2
+1 1
+be the canonocal projection. Then observing ξ under the decompositon HP2 = S4∪ D8
+ν
+we find that the restriction of it on π−1(∂D8) = S7 × Sp(2)/S becomes stably trivial
+due to the action of λ and therefore that ξ itself is stably trivial. Based on this fact,
+applying the defining equation of Lemma 2.2 in [9] to the sphere bundle S(ξ) we have
+[Sp(3)/Sp(1),(L2λ) ] = η[Sp(3)/Sp(1)×S,(L2λ) ].
+Sp(1) Sp(1)×S
+This together with the above result on the non zeroness of this element tells us that we
+can take a[17] = [Sp(3)/Sp(1)×S,(L2λ) ]. □
+Sp(1)×S
+Proof of (viii). Consider the canonical fibration
+Sp(1)/S ×Sp(2) (cid:44)→ Sp(3)/S → Sp(3)/Sp(1)×Sp(2) = HP2.
+Since πS = 0, [Sp(1)/S×Sp(2),L] = 0. Using this, an argument similar to that in the
+12
+proof of (vi) above leads us immediately to the conclusion that τ and ν have the
+Sp(3)/S,,L
+same order 24. Therefore we have that τ yields a generator of πS = Z a[20],
+Sp(3)/S,,L 20 24
+which at once implies that we can take [Sp(3)/S,L] to be a[20]. □
+Proof of (ix). Consider the canonical fibration
+Sp(1)/S ×Sp(2)/S (cid:44)→ Sp(3)/S ×S → Sp(3)/Sp(1)×Sp(2) = HP2
+1 3 1 3
+where we write S for S ⊂ Sp(1) and Sp(1) × Sp(1) for Sp(1) × Sp(1) ⊂ Sp(2).
+1 2 3
+Let us view the framing Lλ of Sp(3) as behaving on Sp(1) and Sp(1) as L and on
+1 3
+Sp(1) as Lλ. Then applying a simiar argument to that in the case (vii) we see that
+
+[PAGE 7]
+ON HOMOTOPY ELEMENTS REPRESENTED BY QUOTIENTS OF LIE GROUPS 7
+τ is not null homotopic and but twice that is null homotopic since
+Sp(3)/S1×S3,(Lλ)S1×S3
+ord([Sp(2)/Sp(1),Lλ]) = 5·2·24 and 11·24πS = 0. So we have
+19
+ord([Sp(3)/S ×S,(Lλ) ]) = 2.
+S×S
+Furthermore we find that it is impossible to decompose τ into a sum
+Sp(3)/S1×S3,(Lλ)S1×S3
+of multiple maps. These imply that we can take b[19] = [Sp(3)/S ×S,(Lλ) ]. □
+S×S
+Proof of (x). Let us consider the canonical fibration
+Sp(1) (cid:44)→ Sp(3)/T2 → Sp(3)/Sp(1)×T2
+where T2 = S ×S. Then applying the converse of the procedure in the proof of (ii) we
+find that not only τ can be deformed into τ but also
+Sp(3)/Sp(1)×T2,(Lλ)
+Sp(1)×T2
+Sp(3)/T2,(Lλ)
+T2
+anullhomotopyofτ canbedeformedintothatofτ .
+Sp(3)/Sp(1)×T2,(Lλ)
+Sp(1)×T2
+Sp(3)/T2,(Lλ)
+T2
+Therefore from the result in the case (ix) above we see that
+[Sp(3)/Sp(1)×T2, (Lλ) ] ̸= 0.
+Sp(1)×T2
+Now since Sp(1) × T2 ⊂ Sp(3) is a subgroup of maximal rank we know that it is
+impossibleforthedefiningequationofLemma2.2in[9]tobeappliedtoSp(3)/Sp(1)×T2,
+i.e. that [Sp(3)/Sp(1)×T2,(Lλ) ] cannot be written in the form ηα (α ∈ πS ).
+Sp(1)×T2 15
+This tells us that we are allowed to take a[16] = [Sp(3)/Sp(1)×T2,(Lλ) ]. □
+Sp(1)×T2
+References
+[1] J. F. Adams, On the groups J(X)–IV, Topology 5 (1966), 21–71.
+[2] L. Astey, M.A. Guest and G. Pastor, Lie groups as framed boundaries, Osaka J. Math. 25 (1988),
+891–907.
+[3] J. C. Becker and R. E. Schultz, Fixed point indices and left invariant framings, In: Geometric
+Applications of Homotopy Theory I, Springer Lecture Notes 657 (1978), 1–31.
+[4] S. O. Kochman and M. E. Mahowald, On the Computation of Stable Stems. Contemp. Math. 181,
+1995
+[5] K. Knapp, Rank and Adams filtration of a Lie group, Topology 17 (1978), 41–52.
+[6] P. L¨offler and L. Smith, Line bundles over framed manifolds, Math. Z. 138 (1974), 35–52.
+[7] M. Mimura and H. Toda, The (n+20)th homotopy groups of n-spheres, J. Math. Kyoto Univ. 3
+(1963), 37–53.
+[8] H. Minami, e-invariants of quotients of Lie groups, arXiv:2505.12561.
+[9] E. Ossa, Lie groups as framed manifolds, Topology 21 (1982), 315–323.
+[10] B. Steer, Orbits and the homotopy class of a compactification of a classical map, Topology 15
+(1976), 383–393.
+[11] H.Toda, Composition methods in homotopy groups of spheres, Ann.Math.Stud.No.49, Princeton
+1962.
+[12] R. Wood, Framing the exceptional Lie group G , Topology 15 (1976), 303–320.
+2
+[13] I. Yokota, Groups and representations (in Japanese), Shˆokabˆo, Tokyo, 1973.
+H. Minami: Professor Emeritus, Nara University of Education
+Email address: hminami@camel.plala.or.jp

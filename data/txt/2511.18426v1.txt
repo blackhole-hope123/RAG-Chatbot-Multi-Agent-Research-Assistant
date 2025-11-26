@@ -1,0 +1,1142 @@
+[PAGE 1]
+STABILIZATION OF INTERSECTION BETTI NUMBERS FOR
+MODULI SPACES OF ONE-DIMENSIONAL SHEAVES ON SURFACES
+FEI SI AND FEINUO ZHANG
+Abstract. In this paper, we study the intersection cohomology of the moduli space of
+semistable one-dimensional sheaves with fixed Euler characteristic, supported in a divisor
+class β on a smooth projective surface S. Assuming that this moduli space is irreducible,
+weprovethatitsintersectionBettinumbersinacertainrangearedeterminedbyaproduct
+formula derived from G¨ottsche’s formula for Betti numbers of Hilbert schemes of points
+on S. As an application, for Enriques and bielliptic surfaces, we show the stabilization
+of intersection Betti numbers of this moduli space when β is sufficiently positive. In the
+Enriques case, we also prove a refined stabilization result concerning the perverse Hodge
+numbers when the moduli space is smooth.
+Contents
+1. Introduction 1
+Conventions 4
+Acknowledgments 4
+2. Preliminaries 4
+2.1. Relative Hilbert schemes of points 4
+2.2. Positivity conditions 5
+2.3. Perverse filtrations 5
+3. Singular locus of relative compactified Jacobians 6
+3.1. Singularities and deformations of planar curves 6
+3.2. Local versality and smoothness in high codimension 8
+4. Intersection Betti numbers 9
+4.1. Strategy of the proof 10
+4.2. Discussion on the general case 11
+5. Stabilization in the Enriques and bielliptic cases 12
+5.1. The case of Enriques surfaces 13
+5.2. The case of bielliptic surfaces 16
+References 18
+1. Introduction
+Throughout, we work over the field C of complex numbers. Let S be a connected, smooth,
+projective surface with a fixed ample divisor H.
+Inrecentyears,modulispacesofone-dimensionalsheavesonS haveattractedconsiderable
+attention. Ontheonehand, theirconnectionswithenumerativegeometryandmodulispaces
+of Higgs bundles have led to a number of new conjectures and results; see, for instance,
+1
+5202
+voN
+32
+]GA.htam[
+1v62481.1152:viXra
+
+[PAGE 2]
+2 FEISIANDFEINUOZHANG
+[3, 4, 9, 14, 15, 19, 21, 28, 29, 36]. On the other hand, these moduli spaces exhibit not only
+asymptotic behavior analogous to that of moduli spaces of torsion-free sheaves, but also
+pathologies [34, §5] in contrast to the torsion-free case, revealing rich geometry that remains
+to be understood.
+Let χ be an integer and β a nonzero effective divisor of arithmetic genus p (β) on
+a
+S. Denote by |β|int ⊂ |β| the open subscheme parametrizing integral curves. Consider
+the (coarse) moduli space M parametrizing S-equivalence classes of one-dimensional
+β,χ
+∼
+semistable (with respect to H) sheaves F on S with fixed determinant det(F) = O (β) and
+S
+Euler characteristic χ(F) = χ. Here the stability is defined in terms of the slope
+χ(F)
+µ(F) = .
+c (F)·H
+1
+There is a morphism
+h : M → |β|,
+β,χ
+called the Hilbert–Chow morphism, which is defined by taking the Fitting support. If |β|
+contains a connected smooth curve, then the morphism h is an abelian fibration.
+The moduli space M is singular in general, for which the intersection cohomology
+β,χ
+IH∗(M ) (with Q-coefficients) might be a more suitable topological invariant than the
+β,χ
+ordinary cohomology. In this paper, we prove the following theorem about the intersection
+Betti numbers of M .
+β,χ
+Theorem 1.1. Fix k ∈ Z and χ ∈ Z. Suppose that M is irreducible, and let
+≥0 β,χ
+c := codim(M \h−1(|β|int),M )
+β,χ β,χ
+denote the codimension of M \h−1(|β|int) in M . If the following conditions hold:
+β,χ β,χ
+(1) β is max{2,2k−2}-very ample (see Definition 2.2);
+(2) k ≤ min{c−1, 2 dim|β|},
+3
+then we have
+dimQIHk(M
+β,χ
+) = b∞
+k
+,
+where b∞ is defined by the following identity of formal power series
+k
+(cid:88) (cid:89)
+(1+q2m−1)b1(S)(1+q2m+1)b1(S)
+(1.1) b∞qk = .
+k (1−q2m)b2(S)+1(1−q2m+2)
+k≥0 m≥1
+By G¨ottsche’s formula [8], the number b∞ is exactly the k-th Betti number b (S[n]) of
+k k
+the Hilbert scheme S[n] of n points for any integer n ≥ k. The connection between Betti
+numbers of moduli spaces of sheaves on S and b∞ has been observed in many studies, for
+k
+example, in [5, 17] for some moduli spaces of torsion-free sheaves, in [36] for moduli spaces
+of one-dimensional sheaves on P2, and in [29] for those of one-dimensional sheaves on any
+del Pezzo surface.
+Our proof of Theorem 1.1 adapts the approach in §2 and §3 of our previous joint work
+with Pi and Shen [29] for a more general setting. A key new ingredient in the proof is as
+follows.
+
+[PAGE 3]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 3
+Theorem 1.2. Let ℓ ≥ 2 be an integer. If β is (2ℓ−2)-very ample, then there exists an
+open subscheme U ⊂ |β|int such that
+ℓ
+(1) codim(|β|int\U ,|β|int) ≥ ℓ+1;
+ℓ
+(2) The open subscheme h−1(U ) of M is smooth.
+ℓ β,χ
+For simplicity of exposition, now we set χ = 1 and consider M := M (see Remark 5.4
+β β,1
+for the case of arbitrary χ). As an application of Theorem 1.1, we prove the stabilization
+of intersection Betti numbers of M for Enriques and bielliptic surfaces, providing new
+β
+evidence for [33, Conjecture 1.3].
+Theorem 1.3 (Theorem 5.3). Suppose that S is an Enriques or bielliptic surface. Fix
+k ∈ Z . Given any ample divisor β on S, there exists d(β ,k) ∈ Z (depending on β
+≥0 0 0 >0 0
+and k) such that
+dimQIHk(M
+dβ0
+) = b∞
+k
+for all integer d ≥ d(β
+0
+,k),
+where b∞ is defined by (1.1).
+k
+Although moduli spaces of sheaves on K3 and abelian surfaces have been extensively
+studied, much less is known about the cases of Enriques and bielliptic surfaces. In the
+bielliptic case, recent progress was made in [27].
+When S is a generic Enriques surface and the class of β is not divisible by 2 in the group
+Num(S) of numerical equivalence classes of divisors on S, Sacc`a [30] proved that M is a
+β
+smooth projective Calabi–Yau variety of dimension β2+1. In this case, although the odd
+cohomology of M can be nonzero as shown in [30, Theorem 5.10], Theorem 1.3 implies that
+β
+the k-th Betti number b (M ) for fixed odd k vanishes for sufficiently positive β. We also
+k β
+prove, in this setting, a refined version of Theorem 1.3 concerning the stabilization of the
+invariants ni,j (defined by (2.4) with ϕ taken to be h : M → |β|) which are conjectured to
+β β
+refine the Gromov–Witten/Pandharipande–Thomas invariants of the local surface Tot(K )
+S
+[10, 12, 21] and are the shifted perverse Hodge numbers considered in [28].
+Theorem 1.4 (Theorem 5.7). Suppose that S is a generic Enriques surface. Fix i,j ∈ Z .
+≥0
+Given any ample divisor β on S such that 2 ∤ β in Num(S), there exists d(β ,i,j) ∈ Z
+0 0 0 >0
+(depending on β , i and j) such that
+0
+ni,j = ni,j for all integer d ≥ d(β ,i,j) with 2 ∤ d,
+dβ0 ∞ 0
+where ni,j is defined by the following identity of formal power series
+∞
+(cid:88) (cid:89) 1
+(1.2) ni,jqitj = (1−qt) .
+∞ (1−qm+1tm−1)(1−qmtm)10(1−qm−1tm+1)
+i,j≥0 m≥1
+Remark 1.5. Under the assumption of [28, Conjecture A], Oberdieck proved a stronger
+stabilization result [28, Proposition 1.1] for the shifted perverse Hodge numbers. We note
+that the product formula (1.2) coincides with the one in [28, Proposition 1.1]. It remains
+open whether our approach, which does not rely on [28, Conjecture A], can be modified
+to show ni,j = ni,j if i < β2/4 and j < β2/4−1. An explicit expression for d(β ,i,j) in
+β ∞ 0
+Theorem 1.4 is given in (5.27).
+
+[PAGE 4]
+4 FEISIANDFEINUOZHANG
+The rest of this paper is organized as follows. In Section 2, we collect some notation,
+definitions, and facts that will be useful later. Section 3 is devoted to the local versality of
+the universal family of curves in high codimension and thus to a proof of Theorem 1.2. In
+Section 4, we prove Theorem 1.1 and discuss some difficulties arising in the general case.
+Finally, in Section 5, we study in detail the cases of Enriques and bielliptic surfaces and
+prove Theorems 1.3 and 1.4.
+Conventions. A variety is an integral and separated scheme of finite type. A curve is a
+projective scheme of pure dimension 1. By a point of a scheme, we always mean a closed
+point. All sheaves are assumed to be coherent. For a sheaf E on a projective scheme X,
+we denote by hi(E) (resp. exti(E,E)) the dimension of the i-th sheaf cohomology Hi(X,E)
+(resp. i-th Ext group Exti(E,E)) as a C-vector space.
+Acknowledgments. The authors thank Weite Pi and Junliang Shen for helpful discussions.
+The second author is grateful to her advisor Jun Li for his constant support, to Ja´nos Kolla´r
+and Claire Voisin for inspiring discussions on the deformation theory of singularities of
+planar curves, and to Georg Oberdieck for suggesting considering bielliptic surfaces. The
+first author is partially supported by the Fundamental Research Funds for the Central
+Universities. The second author is supported by the NSFC grants (No. 12121001 and No.
+12425105) and LMNS.
+2. Preliminaries
+This section gathers the notation and background material that will be essential later.
+2.1. Relative Hilbert schemes of points. Let π : C → |β| be the universal family of
+curves in |β|. For n ∈ Z , denote by
+≥0
+π[n] : C[n] → |β|
+the relative Hilbert scheme of n points on the fibers of π. For C ∈ |β|, the fiber of π[n] over
+C is the Hilbert scheme C[n] parametrizing 0-dimensional, length n closed subschemes of C.
+Note that π[0] : |β| → |β| is the identity and π = π[1] : C → |β|. For any open subscheme
+U ⊂ |β|, write C [n] for (π[n])−1(U). The following property of π[n] is a corollary of [18,
+U
+Theorem 1.1] (see also [34, Proposition 2.7]).
+Proposition 2.1. The morphism π[n] : C[n] → |β| has fibers of the same dimension n.
+There is a natural morphism σ : C[n+1] → S[n+1] defined by
+n
+(2.3) [Z ⊂ C] (cid:55)→ [Z ⊂ S],
+where C ∈ |β| and Z ⊂ C is a 0-dimensional closed subscheme of length n+1. The fiber of
+σ over [Z ⊂ S] ∈ S[n+1] is the projective space P(H0(S,I ⊗O (β))∨), where I is the
+n Z S Z
+ideal sheaf of Z ⊂ S.
+
+[PAGE 5]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 5
+2.2. Positivity conditions. We recall the following notion of k-very ampleness, which
+generalizes base-point-freeness (0-very ampleness) and very ampleness (1-very ampleness).
+Definition 2.2. An effective divisor β on S is called k-very ample (k ∈ Z ) if for any
+≥0
+0-dimensional closed subscheme Z ⊂ S of length k+1, the restriction map
+r : H0(S,O (β)) → H0(Z,O (β)| )
+Z S S Z
+is surjective. We adopt the convention that every divisor is (−1)-very ample.
+The definition immediately implies two properties, which will be used in the sequel:
+(1) If β is k-very ample and k′ ≤ k (k′ ∈ Z ), then β is also k′-very ample.
+≥0
+(2) If β is ample, then for any k ∈ Z , there exists d ∈ Z such that the multiple dβ
+≥0 k >0
+is k-very ample for every integer d ≥ d .
+k
+A well-known connection between k-very ampleness and the structure of C[k+1] as a
+scheme over S[k+1] via σ is as follows (e.g., [34, Proposition 2.6]).
+k
+Proposition 2.3. If β is k-very ample, then C[k+1] is a projective bundle over S[k+1].
+2.3. Perverse filtrations. Next we recall some generalities of perverse filtrations. Let
+ϕ : X → Y be a proper morphism between smooth quasiprojective varieties. We assume
+that dimX = a, dimY = b, and all fibers of ϕ have dimension a−b. The perverse filtration
+P Hm(X) ⊂ P Hm(X) ⊂ ··· ⊂ Hm(X)
+0 1
+induced by ϕ is an increasing filtration on the rational cohomology H∗(X), governed by the
+topology of the morphism ϕ. It is defined to be
+(cid:110) (cid:111)
+P Hm(X) := Im Hm−b(Y,pτ (Rϕ Q [b])) → Hm−b(Y,Rϕ Q [b]) ⊂ Hm(X),
+k ≤k ∗ X ∗ X
+where pτ is the perverse truncation functor [2]. If we apply the decomposition theorem
+≤•
+to ϕ : X → Y, we obtain
+2a−2b
+(cid:77)
+Rϕ Q [b] ≃ P [−i] ∈ Db(Y)
+∗ X i c
+i=0
+with P a semisimple perverse sheaf on Y. There is an identity
+i
+k
+(cid:110) (cid:77) (cid:111)
+P Hm(X) = Im Hm−b(Y, P [−i]) → Hm(X) .
+k i
+i=0
+The dimension of the graded piece GrPHi+j(X) := P Hi+j(X)/P Hi+j(X) is denoted by
+i i i−1
+(2.4) ni
+ϕ
+,j := dimQGrP
+i
+Hi+j(X) = dimQHj−b(Y,P
+i
+).
+Note that for the Hilbert–Chow morphism h : M → |β|, the fibers of h over integral
+β,χ
+curves in |β| are the compactified Jacobians of degree p (β)−1+χ and have the same
+a
+dimension p (β). Later, we will use the following result of Maulik–Yun [22, Theorem 2.13]
+a
+and Migliorini–Shende [24, Corollary 2].
+
+[PAGE 6]
+6 FEISIANDFEINUOZHANG
+Theorem 2.4 ([22,24]1). Suppose that|β|containsa connectedsmooth curve. LetU ⊂ |β|int
+be an open subscheme such that h−1(U) is smooth, and let P H∗(h−1(U)) be the perverse
+•
+filtration induced by the restriction h : h−1(U) → U of h. For any ℓ,m ∈ Z , we have an
+U ≥0
+isomorphism of vector spaces
+(2.5) Hm (cid:16) C [ℓ] (cid:17) ∼ = (cid:88) GrPHm−2j(cid:0) h−1(U) (cid:1) .
+U i
+i+j≤ℓ;i,j≥0
+Remark 2.5. When ℓ = 0, the isomorphism (2.5) reads
+Hm(U) ∼ = GrPHm(cid:0) h−1(U) (cid:1) .
+0
+This isomorphism can be obtained as a consequence of Ngoˆ’s support theorem [26, Th´eor`eme
+7.2.1]. This theorem shows that h : h−1(U) → U has full support; see [22, Theorem 2.4,
+U
+§2.5] or [24, Corollary 9]. More precisely, there is an isomorphism
+2pa(β)
+Rh U∗ Q h−1(U) [dimU] ∼ = (cid:77) IC(∧iR1π ∗ sQ Csm )[−i],
+i=0
+where πs : Csm → |β|sm is the universal family of smooth curves in |β|.
+3. Singular locus of relative compactified Jacobians
+The goal of this section is to prove Theorem 1.2 about the smoothness of a big open sub-
+scheme of h−1(|β|int). We begin by reviewing some basic notions of plane curve singularities
+and deformation theory.
+3.1. Singularities and deformations of planar curves.
+3.1.1. Singularity invariants. We first recall some basic invariants of isolated singularities
+in planar curves.
+Definition 3.1. Let f ∈ C[[x,y]] be a convergent power series.
+(1) The numbers
+µ(f) := dimC C[[x,y]]/(∂
+x
+f,∂
+y
+f), τ(f) := dimC C[[x,y]]/(f,∂
+x
+f,∂
+y
+f)
+are called the Milnor number and Tjurina number of f, respectively.
+(2) If f is reduced, let
+O = C[[x,y]]/(f) (cid:44)→ O
+be the normalization of O. Then the number
+δ(f) := dimCO/O
+is called the δ-invariant of f.
+The Milnor number and the δ-invariant are related by the following formula of Milnor.
+1The result of [22, 24] can be applied here since the smoothness of h−1(U) implies that all relative
+compactified Jacobians J e (e∈Z) are smooth by the existence of a section of the universal curve (´etale
+U
+locallyonU,avoidingthesingularitiesoffibers)andsoareallrelativeHilbertschemesC[ℓ] (ℓ∈Z )by[32,
+U ≥0
+Proposition 14].
+
+[PAGE 7]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 7
+Proposition 3.2 ([25, §10]). Let f ∈ (x,y) ⊂ C[[x,y]] be a reduced, convergent power
+series. Denote by r(f) the number of irreducible factors of f. Then
+(3.6) µ(f) = 2δ(f)−r(f)+1.
+If C is a reduced curve on S, then the singular locus C of C is discrete. For any point
+sing
+p ∈ C , there exists a polynomial f ∈ (x,y) ⊂ C[x,y] without multiple factors such that
+sing
+the singularity of C at p is analytically isomorphic to that of {f = 0} at (0,0), i.e.,
+Oˆ ∼ = C[[x,y]]/(f).
+C,p
+Thus, the Milnor and Tjurina numbers, and the δ-invariant of C at p can be defined as
+those of f in Definition 3.1, denoted by µ (C), τ (C), and δ (C), respectively.
+p p p
+For completeness, we give a proof of the following standard interpretation of the total
+Tjurina number of C in terms of the Ext sheaf Ext1(Ω ,O ), where Ω is the cotangent
+C C C
+sheaf of C.
+Lemma 3.3. If C is a reduced curve on S, then
+(cid:88)
+τ (C) = h0(Ext1(Ω ,O )).
+p C C
+p∈Csing
+Proof. The sheaf Ω is locally free over the smooth locus C \C of C, so Ext1(Ω ,O )
+C sing C C
+is a torsion sheaf supported on C . Let p ∈ C and assume that the singularity of C
+sing sing
+at p is analytically isomorphic to that of {f = 0} at (0,0) for f ∈ (x,y) ⊂ C[x,y] without
+multiple factors. The lemma can be proved locally around p. For R := C[x,y]/(f), we have
+Ω = (Rdx⊕Rdy)/(∂ fdx+∂ fdy). By the conormal exact sequence
+R x y
+0 → (f)/(f2) → R⊕2 → Ω → 0,
+R
+we conclude that Ext1(Ω ,R) = R/(∂ f,∂ f), from which the result follows. □
+R x y
+3.1.2. Smoothness from local versality. Let π : C → B be a family of reduced planar
+B B
+curves, i.e., a proper and flat morphism whose fibers are reduced curves with at worst planar
+singularities. Assume that B is a smooth variety. There is a natural map, called the local
+Kodaira–Spencer map:
+(cid:89)
+(3.7) kloc : T B → TDef = H0(C ,Ext1(Ω ,O )),
+πB,b b C b ,p b C b C b
+p∈(C
+b
+)sing
+where (C ) is the singular locus of C := π−1(b), and TDef is the tangent space of the
+b sing b B C b ,p
+deformation functor of the complete local C-algebra Oˆ .
+C ,p
+b
+Definition 3.4. The family π : C → B is called locally versal if for any point b ∈ B, the
+B B
+local Kodaira–Spencer map kloc in (3.7) is surjective.
+πB,b
+If π : C → B is a family of integral planar curves, then for any e ∈ Z, denote by
+B B
+e
+p : J → B
+B,e B
+the relative compactified Jacobian of degree e associated with π , whose fiber over a point
+B
+b ∈ B is the moduli space of rank 1, torsion-free sheaves of degree e (or equivalently, Euler
+characteristic e+1−p (C )) on C . Since π admits, ´etale locally on B, a section which
+a b b B
+
+[PAGE 8]
+8 FEISIANDFEINUOZHANG
+e
+avoids the singularities of fibers of π , the smoothness of J for any e is equivalent to the
+B B
+0
+smoothness of J . Hence, the following result follows directly from [7, Corollary B.3].
+B
+Theorem 3.5 ([7]). If π : C → B is a locally versal family of integral planar curves, then
+B B
+J e is smooth for any e ∈ Z.
+B
+3.2. Local versality and smoothness in high codimension. Now we show that the
+universal family π : C → |β| of curves in |β| is locally versal in sufficiently high codimension
+if β is positive enough.
+Proposition 3.6. Let ℓ ≥ 2 be an integer. If β is (2ℓ−2)-very ample, then there exists an
+open subscheme V ⊂ |β| such that
+ℓ
+(1) Every point of V corresponds to a reduced curve;
+ℓ
+(2) codim(|β|\V ,|β|) ≥ ℓ+1;
+ℓ
+(3) The universal family π| : π−1(V ) → V of curves in V is locally versal.
+π−1(V ) ℓ ℓ ℓ
+ℓ
+Proof. We use an argument in [16] to control the locus of curves that are not ℓ-nodal. Here,
+a curve is called ℓ-nodal if it is reduced and has no singularities other than ℓ nodes. Since
+β is also ℓ-very ample, by the proof of [16, Proposition 2.1], there is an open subscheme
+V ⊂ |β| such that
+ℓ
+• codim(|β|\V ,|β|) > ℓ.
+ℓ
+• Curves in V are either ℓ-nodal, or reduced of geometric genus > p (β)−ℓ.
+ℓ a
+Note that for a curve C ∈ V which is not ℓ-nodal, its geometric genus is
+ℓ
+(cid:88)
+(3.8) p (β)− δ (C) > p (β)−ℓ.
+a p a
+p∈Csing
+By (3.8) and Milnor’s formula (3.6), we have
+(cid:88) (cid:88) (cid:88)
+τ (C) ≤ µ (C) ≤ 2 δ (C) < 2ℓ.
+p p p
+p∈Csing p∈Csing p∈Csing
+It remains to show Property (3). For any curve D ∈ V , the map kloc in (3.7) can be
+ℓ π,D
+identified with
+r¯ : H0(O (β))/⟨s ⟩ → H0(O (β)| )
+W S D S W
+induced by the restriction to a 0-dimensional closed subscheme W ⊂ S of length
+(cid:88)
+τ (D) < 2ℓ
+p
+p∈Dsing
+by Lemma 3.3, where s ∈ H0(O (β)) is a defining section of D. Hence, r¯ is surjective
+D S W
+by the (2ℓ−2)-very ampleness of β. □
+Combining the above proposition with Theorem 3.5, we can prove Theorem 1.2.
+Proof of Theorem 1.2. Let V be as in Proposition 3.6. Take U = V ∩|β|int. By Property
+ℓ ℓ ℓ
+(2) of V in Proposition 3.6, we have
+ℓ
+codim(|β|int\U ,|β|int) ≥ ℓ+1.
+ℓ
+It remains to show that h−1(U ) is smooth. Note that h−1(U ) is the relative compactified
+ℓ ℓ
+Jacobian of degree p (β) − 1 + χ associated with the universal family of curves in U .
+a ℓ
+
+[PAGE 9]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 9
+This universal family is locally versal by Property (3) of V in Proposition 3.6. Thus, the
+ℓ
+smoothness of h−1(U ) follows from Theorem 3.5. □
+ℓ
+4. Intersection Betti numbers
+In this section, we generalize the approach in [29] to prove Theorem 1.1. For any open
+subscheme U ⊂ |β|, let
+N(U) := 2codim(|β|\U,|β|)−2.
+We simply write N(β) for N(|β|int).
+First, we focus on a smooth open subscheme h−1(U) of M and prove the following
+β,χ
+result concerning the dimensions of graded pieces of the perverse filtration induced by the
+restriction of h : M → |β| (see (2.4)).
+β,χ
+Theorem 4.1. Suppose that |β| contains a connected smooth curve. Let U ⊂ |β|int be an
+open subscheme such that h−1(U) is smooth, and let h : h−1(U) → U be the restriction
+U
+of h. For given i,j ∈ Z , if i + j ≤ N(U), the divisor β is (i − 1)-very ample, and
+≥0
+2dim|β| ≥ 3i+j, then
+(4.9) ni,j = ni,j,
+hU ∞
+where ni,j is the coefficient of qitj in the expansion of
+∞
+(cid:89)
+(1+qmtm−1)b1(S)(1+qmtm+1)b1(S)
+(4.10) H(q,t) := (1−qt) .
+(1−qm+1tm−1)(1−qmtm)b2(S)(1−qm−1tm+1)
+m≥1
+Remark 4.2. Recall G¨ottsche’s formula [8] for (cid:80) (cid:80) b (S[n])ziwn:
+n≥0 i≥0 i
+(cid:89)
+(1+z2m−1wm)b1(S)(1+z2m+1wm)b1(S)
+(4.11) G(z,w) := .
+(1−z2m−2wm)(1−z2mwm)b2(S)(1−z2m+2wm)
+m≥1
+After the change of variables
+q
+z = t, w = ,
+t
+the product formula H(q,t) in (4.10) satisfies the following equality
+H(q,t) 1−w
+= G(z,w)· .
+1−qt 1−z2
+By (2.4), the k-th Betti number of h−1(U) is
+k
+(4.12) b (h−1(U)) = (cid:88) ni,k−i.
+k hU
+i=0
+Since the right-hand side of (1.1) is exactly H(q,q), the next corollary follows immediately
+from Theorem 4.1 and (4.12).
+Corollary 4.3. Let k ∈ Z . In the setting of Theorem 4.1, if k ≤ min{N(U),2dim|β|/3}
+≥0
+and β is (k−1)-very ample, then
+b (h−1(U)) = b∞,
+k k
+where b∞ is defined by (1.1).
+k
+
+[PAGE 10]
+10 FEISIANDFEINUOZHANG
+4.1. Strategy of the proof. The proof of Theorem 4.1 consists of the following steps.
+Step 1. Relate h−1(U) to the relative Hilbert scheme C [n] . By (2.5), for any ℓ,m ∈ Z ,
+U ≥0
+(4.13) b (C [ℓ] ) = (cid:88) ni,m−i−2j.
+m U hU
+i+j≤ℓ;i,j≥0
+[ℓ]
+Step 2. Calculate the Betti numbers of C using Proposition 2.3.
+U
+Proposition 4.4. In the setting of Theorem 4.1, if m ≤ min{N(U),2dim|β|−2ℓ} and β
+is (ℓ−1)-very ample, then
+⌊m/2⌋
+(4.14) b (C [ℓ] ) = (cid:88) b (S[ℓ]).
+m U m−2n
+n=0
+Proof. Since π[ℓ] : C[ℓ] → |β| has fibers of dimension ℓ by Proposition 2.1, we have
+codim(C[ℓ]\C [ℓ] ,C[ℓ]) = codim(|β|\U,|β|).
+U
+By Proposition 2.3, the (ℓ−1)-very ampleness of β implies that C[ℓ] is a projective bundle
+over S[ℓ]. In particular, C[ℓ] is irreducible and smooth. Then it follows from [29, Lemma
+2.4] (or the proof of Lemma 5.6) that for m ≤ N(U),
+b (C [ℓ] ) = b (C[ℓ]).
+m U m
+Combining with
+dimC[ℓ]−dimS[ℓ] = dim|β|−ℓ ≥ m/2
+by our assumption, we conclude
+⌊m/2⌋
+b (C [ℓ] ) = b (C[ℓ]) = b (S[ℓ]×Pdim|β|−ℓ) = (cid:88) b (S[ℓ]),
+m U m m m−2n
+n=0
+which proves (4.14). □
+Since all Betti numbers of S[ℓ] are determined by Go¨ttsche’s formula (4.11), we can prove
+Theorem 4.1 by induction on i, combining (4.13) and (4.14).
+Proof of Theorem 4.1. We proceed by induction on i to prove (4.9). For i = 0 and j ≤
+min{N(U),2dim|β|},
+n0,j = dimP Hj(h−1(U))
+hU 0
+= dimHj(U) (by Remark 2.5)
+= dimHj(|β|) (by [29, Lemma 2.4])
+(cid:40)
+1, (j is even)
+=
+0, (j is odd)
+which proves the induction base of (4.9). Suppose the result is true for (i′,j′) with i′ < i
+and i′+j′ ≤ i+j. For m ≤ i+j, it follows by (4.13), our induction hypothesis, and (4.14)
+
+[PAGE 11]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 11
+that
+ni,m−i = (cid:88) ni′,m−i′−2j′ − (cid:88) ni′,m−i′−2j′
+hU hU hU
+i′+j′=i;i′,j′≥0 i′<i;i′+j′=i;i′,j′≥0
+=
+(cid:16)
+b (C
+[i]
+)−b (C
+[i−1]
+)
+(cid:17)
+−
+(cid:88) ni′,m−i′−2j′
+m U m U ∞
+i′<i;i′+j′=i;i′,j′≥0
+⌊m/2⌋
+= (cid:88) (cid:16) b (S[i])−b (S[i−1]) (cid:17) − (cid:88) ni′,m−i′−2j′
+m−2n m−2n ∞
+n=0 i′<i;i′+j′=i;i′,j′≥0
+= ni,m−i,
+∞
+where the last identity is essentially the same as [29, (31)] by G¨ottsche’s formula [8] (see
+also Remark 4.2). □
+Finally, we prove our first main theorem stated in the introduction.
+Proof of Theorem 1.1. By the upper semicontinuity of fiber dimensions, we have
+(4.15) N(β) ≥ 2c−2.
+Since β is max{2,2k−2}-very ample, let U ⊂ |β|int be as in Theorem 1.2 (set U := U if
+k k 2
+k ≤ 1). Using (4.15), the assumption k ≤ c−1, and Theorem 1.2, we obtain the following
+properties:
+• N(U ) ≥ min{N(β),2k} = 2k;
+k
+• h−1(U ) is smooth.
+k
+By Corollary 4.3, we have
+(4.16) b (h−1(U )) = b∞.
+k k k
+Since fibers of h over integral curves have the same dimension, Theorem 1.2 implies
+codim(h−1(|β|int)\h−1(U ),h−1(|β|int)) = codim(|β|int\U ,|β|int) ≥ k+1.
+k k
+This, together with the assumption on c = codim(M \h−1(|β|int),M ), yields
+β,χ β,χ
+codim(M \h−1(U ),M ) ≥ min{c,k+1} > k.
+β,χ k β,χ
+Then by [23, Theorem 6.7.4] and the smoothness of h−1(U ), we have isomorphisms
+k
+IHk(M ) ∼ = IHk(h−1(U )) ∼ = Hk(h−1(U )),
+β,χ k k
+and therefore
+dimQIHk(M
+β,χ
+) = b
+k
+(h−1(U
+k
+)) = b∞
+k
+by (4.16), which completes the proof. □
+4.2. Discussion on the general case. In general, the moduli space M can be reducible
+β,χ
+even if β is sufficiently positive; see [34, §5]. Moreover, even if we assume that M is
+β,χ
+irreducible, it is usually hard to compute the codimension c in Theorem 1.1. It is not
+necessarily true that c is the same as codim(|β| \ |β|int,|β|). In some nice cases where
+c = codim(|β|\|β|int,|β|), the asymptotic behavior of IHk(M ) can be described more
+β,χ
+precisely, provided that codim(|β|\|β|int,|β|), or equivalently N(β), can be calculated.
+The following lemma allows us to estimate N(β) by analyzing the decompositions of β.
+
+[PAGE 12]
+12 FEISIANDFEINUOZHANG
+Lemma 4.5. Fix an ample divisor β on S. There are finitely many pairs of classes (θ ,θ )
+1 2
+in Num(S) such that θ (i = 1,2) are the classes of nonzero effective divisors C with
+i i
+C +C = β.
+1 2
+Proof. Let D
+1
+,··· ,D
+ρ
+be an orthogonal basis for Num(S)Q, where D
+1
+is the class of an
+ample divisor. By Hodge index theorem, D2 < 0 for 1 < ℓ ≤ ρ. Given any C , C as in the
+ℓ 1 2
+statement, write
+ρ ρ
+(cid:88) (cid:88)
+β ≡ a D , C ≡ a D
+j j i i,j j
+j=1 j=1
+for some a ,a ∈ Q (i = 1,2), where ≡ denotes the numerical equivalence. For 1 < ℓ ≤ ρ,
+j i,j
+let n > 0 be the integer such that A := n D + D is ample. Then D · C > 0 and
+ℓ ℓ ℓ 1 ℓ 1 i
+A ·C > 0, which implies
+ℓ i
+a > 0 and n a D2+a D2 > 0.
+i,1 ℓ i,1 1 i,ℓ ℓ
+Combined with D2 < 0 and C +C = β, this shows that the possible values of a (i = 1,2;
+ℓ 1 2 i,j
+j = 1,··· ,ρ) are bounded since β is fixed, and thus the result follows. □
+By the calculations in Section 5, we ask the following question.
+Question 4.6. For any ample divisor β on an arbitrary smooth projective surface S, is it
+true that
+lim N(dβ) = +∞?
+d→+∞
+5. Stabilization in the Enriques and bielliptic cases
+In this section, let S be an Enriques or bielliptic surface. In particular, its canonical
+divisor K is numerically trivial. When β is a base-point-free, ample divisor on S, |β|
+S
+contains a connected smooth curve by Bertini’s theorem. Denote by |β|sm ⊂ |β| the open
+subscheme parametrizing smooth curves.
+To apply Theorem 1.1, we first prove the irreducibility of the moduli spaces of one-
+dimensional sheaves on these surfaces.
+Proposition 5.1. Suppose that S is an Enriques or bielliptic surface, and β is a base-point-
+free, ample divisor satisfying gcd(β ·H,χ) = 1. Then M is irreducible.
+β,χ
+Proof. Since the open subscheme h−1(|β|int) is irreducible and contains the smooth open
+subscheme h−1(|β|sm) by [34, Proposition 2.2], there is a unique irreducible component
+Y ⊂ M containing h−1(|β|int). We prove the irreducibility of M by contradiction.
+β,χ β,χ
+If Y ≠ M , then take another irreducible component Y′ ̸= Y. It follows from Y′ ∩
+β,χ
+h−1(|β|sm) = ∅ that Y′ ⊂ h−1(|β|\|β|sm). By [36, Corollary 1.3] and the fact that K is
+S
+numerically trivial, the fibers of h : M → |β| have the same dimension p (β); therefore
+β,χ a
+(5.17) dimY′ ≤ dimh−1(|β|\|β|sm) < dim|β|+p (β) = β2+χ(O ),
+a S
+
+[PAGE 13]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 13
+where the last equality follows from the Kodaira vanishing theorem and the Riemann–Roch
+formula. However, using the morphism det : M → Pic(X) in [11, Theorem 4.5.4] 2 and the
+Riemann–Roch formula, for any point F ∈ Y′, we have
+dimY′ ≥ ext1(F,F)−ext2(F,F)−h1(O )
+S
+= β2+χ(O ),
+S
+which contradicts (5.17). □
+Then we assume the following property of N(β), whose proof will be given in §5.1.2 and
+§5.2.2 by analyzing the Enriques and bielliptic cases separately.
+Proposition 5.2. If β is an ample divisor on an Enriques or bielliptic surface, then
+lim N(dβ) = +∞.
+d→+∞
+Combining the above results with Theorem 1.1, we can prove the stabilization of intersec-
+tion Betti numbers of M = M .
+β β,1
+Theorem 5.3. Suppose that S is an Enriques or bielliptic surface. Fix k ∈ Z . Given
+≥0
+any ample divisor β on S, there exists d(β ,k) ∈ Z (depending on β and k) such that
+0 0 >0 0
+(5.18) dimQIHk(M
+dβ0
+) = b∞
+k
+for all integer d ≥ d(β
+0
+,k),
+where b∞ is defined by (1.1).
+k
+Proof. Choose d(β ,k) ∈ Z such that for all d ≥ d(β ,k), the following properties hold:
+0 >0 0
+(1) N(dβ ) ≥ 2k (guaranteed by Proposition 5.2);
+0
+(2) dβ is max{2,2k−2}-very ample;
+0
+(3) 2dim|dβ | ≥ 3k.
+0
+Since the fibers of h : M → |dβ | have the same dimension by [36, Corollary 1.3], we have
+dβ0 0
+codim(M \h−1(|dβ |int),M ) = codim(|dβ |\|dβ |int,|dβ |)
+dβ0 0 dβ0 0 0 0
+(5.19) 1
+= 1+ N(dβ ) ≥ k+1.
+0
+2
+Hence, the result follows from Proposition 5.1 and Theorem 1.1 by taking β = dβ . □
+0
+Remark 5.4. Whenβ·H andχarenotnecessarilycoprime, therecanbestrictlysemistable
+sheaves in M and thus h : M → |β| may not have constant fiber dimension by [36].
+β,χ β,χ
+In this case, one could possibly prove the irreducibility of M by showing that the
+β,χ
+corresponding moduli stack is irreducible (cf. [19, §2.6]), but the first equality of (5.19) may
+fail. Therefore, to ensure the equality in (5.18) holds for M , we need an additional
+dβ0,χ
+assumption that dβ ·H is coprime with χ.
+0
+5.1. The case of Enriques surfaces.
+2Although [11, Theorem 4.5.4] is stated for moduli spaces of positive rank sheaves, the proof of
+dim M(Q)≥dim M −dim Pic(X) does not rely on the positive rank assumption.
+[F] [F] [detF]
+
+[PAGE 14]
+14 FEISIANDFEINUOZHANG
+5.1.1. Basic properties. Recall that an Enriques surface S is a minimal surface of Kodaira
+dimension 0 with h1(O ) = h2(O ) = 0. Its second Betti number is b (S) = 10. The
+S S 2
+following property of linear systems on S is well-known (e.g., [13, Theorem]).
+Lemma 5.5. Let D be a nonzero, nef, effective divisor on an Enriques surface. We have
+the following properties:
+(i) If D2 > 0, then
+D2
+dim|D| = χ(O (D))−1 = .
+S
+2
+(ii) If D2 = 0, then D is numerically equivalent to kE for some k ∈ Z and a primitive,
+>0
+effective divisor E with E2 = 0. Moreover,
+(cid:40)
+⌊k⌋ (if D = kE)
+dim|D| = 2
+⌊k−1⌋ (if D = kE +K ).
+2 S
+5.1.2. Proof of Proposition 5.2 in the Enriques case. Any non-integral curves in |dβ| are
+in the image of |C |×|C | for finitely many decompositions dβ = C +C (up to linear or
+1 2 1 2
+numerical equivalence) by Lemma 4.5, where C and C are nonzero effective divisors on S.
+1 2
+First we assume that C and C have nef irreducible components. To prove the lemma,
+1 2
+we estimate all possible values of
+dim|dβ|−dim|C |−dim|C |.
+1 2
+Case 1.1: C2 > 0 and C2 > 0. In this case, C2 ≥ 2 and C2 ≥ 2. By Lemma 5.5 (i) and the
+1 2 1 2
+Hodge index theorem, we have
+(cid:113)
+dim|dβ|−dim(|C |×|C |) = C ·C ≥ C2C2
+1 2 1 2 1 2
+(cid:112)
+≥ 2(d2β2−2C ·C −2),
+1 2
+where the last inequality follows from d2β2 = C2+C2+2C ·C . Therefore,
+1 2 1 2
+(cid:112)
+(5.20) dim|dβ|−dim(|C |×|C |) = C ·C ≥ d 2β2−2.
+1 2 1 2
+Case 1.2: C2 = 0 and C2 > 0. By Lemma 5.5 (ii), C = sE or sE +K for some s ∈ Z
+1 2 1 1 1 S >0
+and a primitive effective divisor E with E2 = 0. Moreover,
+1 1
+s
+dim|dβ|−dim(|C |×|C |) ≥ C ·C −⌊ ⌋
+1 2 1 2
+2
+(5.21) (cid:18) (cid:19)
+1 1
+≥ s dβ ·E − ≥ d− .
+1
+2 2
+Case 1.3: C2 = C2 = 0. Let s and E be as in Case 1.2. By Lemma 5.5 (ii), C = tE or
+1 2 1 2 2
+tE +K for some t ∈ Z and a primitive effective divisor E with E2 = 0. Then we have
+2 S >0 2 2
+C ·C = stE ·E = d2β2/2 > 0 and
+1 2 1 2
+s t d2β2−(s+t)
+dim|dβ|−dim(|C |×|C |) ≥ C ·C −⌊ ⌋−⌊ ⌋ ≥
+1 2 1 2
+2 2 2
+(5.22)
+d2β2−(1+d2β2/2) d2β2−2
+≥ = .
+2 4
+It remains to consider the case where every irreducible component of C (resp. C ) is nef
+1 2
+(resp. a (−2)-curve). By Lemma 4.5, for a fixed d, there are finitely many such C . In this
+2
+
+[PAGE 15]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 15
+case, it suffices to estimate
+dim|dβ|−dim|C |.
+1
+Case 2.1: C2 > 0. By Lemma 5.5 (i),
+1
+dβ ·C +C ·C d
+2 1 2
+(5.23) dim|dβ|−dim|C | = ≥ .
+1
+2 2
+Case 2.2: C2 = 0. Let s and E be as in Case 1.2. By Lemma 5.5 (ii),
+1 1
+d2β2 s s(dβ ·E −1)+dβ ·C 1
+1 2
+(5.24) dim|dβ|−dim|C | ≥ −⌊ ⌋ ≥ ≥ d− .
+1
+2 2 2 2
+Combining (5.20)–(5.24) concludes the proof. □
+5.1.3. Refined invariants. Assume that S is a generic Enriques surface and that the class
+of β in Num(S) is not divisible by 2 so that the moduli space M = M is a smooth
+β β,1
+projective Calabi–Yau variety by [30]. Denote by ni,j the number defined by (2.4) with ϕ
+β
+taken to be h : M → |β|.
+β
+In order to apply Theorem 4.1 to compute ni,j, we need the following lemma which is
+β
+parallel to [20, Corollary 5.3]. For the reader’s convenience, we provide a proof below.
+Lemma 5.6. Let β be a base-point-free, ample divisor on a generic Enriques surface S
+such that 2 ∤ β in Num(S). When i+j ≤ N(β), we have
+ni,j = ni,j,
+β h◦
+where h◦ = h : h−1(|β|int) → |β|int.
+|β|int
+Proof. Let W = M \h−1(|β|int). Denote by ι : W (cid:44)→ M the closed embedding, and by
+β β
+ȷ : h−1(|β|int) (cid:44)→ M , ȷ◦ : |β|int → |β| the open embeddings. Since the fibers of h have the
+β
+same dimension, we have
+1
+codim(W,M ) = codim(|β|\|β|int,|β|) = 1+ N(β).
+β
+2
+Consider the exact triangle
+ι ι!Q −→ Q −→ ȷ ȷ∗Q − + → 1
+∗ M M ∗ M
+β β β
+which yields another exact triangle
+h ι ι!Q −→ h Q −→ ȷ◦h◦Q − + → 1 .
+∗ ∗ M β ∗ M β ∗ ∗ h−1(|β|int)
+By the property of Verdier duals ([23, Proposition 5.3.9]) and the smoothness of M ,
+β
+ι ι!Q ∼ = (D ι Q )[−2dimM ],
+∗ M β M β ∗ W β
+and therefore for k ≤ N(β)+1,
+Hk(ι ι!Q ) = H2dimM β −k(W)∨ = 0.
+∗ M
+β
+By taking the long exact sequence of cohomologies, the vanishing of Hk(ι ι!Q ) shows
+∗ M
+β
+that for ℓ ≤ N(β), the restriction map induces an isomorphism
+(5.25) Hℓ(M ) ∼ = Hℓ(h−1(|β|int)).
+β
+Since the restriction to h−1(|β|int) clearly preserves a relatively ample class (relative to h),
+it follows from [6, Lemma 3.3] that ni,j ≤ ni,j for i+j ≤ N(β). Then the result follows by
+β h◦
+(4.12) and (5.25). □
+
+[PAGE 16]
+16 FEISIANDFEINUOZHANG
+Now we can prove the stabilization of ni,j for the moduli space of one-dimensional sheaves
+β
+on a generic Enriques surface.
+Theorem 5.7. Fix i,j ∈ Z . Given any ample divisor β on a generic Enriques surface
+≥0 0
+S such that 2 ∤ β in Num(S), there exists d(β ,i,j) ∈ Z (depending on β , i and j) such
+0 0 >0 0
+that
+(5.26) ni,j = ni,j for all integer d ≥ d(β ,i,j) with 2 ∤ d,
+dβ0 ∞ 0
+where ni,j is determined by
+∞
+(cid:88) (cid:89) 1
+ni,jqitj = (1−qt) .
+∞ (1−qm+1tm−1)(1−qmtm)10(1−qm−1tm+1)
+i,j≥0 m≥1
+Proof. Choose the integer d(β ,i,j) ∈ Z such that for all d ≥ d(β ,i,j), the following
+0 >0 0
+properties hold:
+(1) N(dβ ) ≥ i+j (guaranteed by Proposition 5.2);
+0
+(2) dβ is max{0,i−1}-very ample;
+0
+(3) d2β2 ≥ 3i+j.
+0
+Condition (3) is equivalent to 2dim|dβ | ≥ 3i+j by Lemma 5.5 (i). By Lemma 5.6 and
+0
+Theorem 4.1, taking U = |dβ |int, we have
+0
+ni,j = ni,j = ni,j,
+dβ0 hU ∞
+which proves (5.26). □
+Again by (4.12), the next corollary follows immediately.
+Corollary 5.8. Fix k ∈ Z . Given any ample divisor β on a generic Enriques surface S
+≥0 0
+such that 2 ∤ β in Num(S), there exists d(β ,k) ∈ Z (depending on β and k) such that
+0 0 >0 0
+b (M ) = b∞ for all d ≥ d(β ,k) with 2 ∤ d,
+k dβ0 k 0
+where b∞ is determined by (1.1).
+k
+Remark 5.9. By (5.20)–(5.22) and [35, Proposition 2.5], we can take
+(cid:40) (cid:38) (cid:39) (cid:38)(cid:115) (cid:39)(cid:41)
+(cid:24) (cid:25)
+i+j +2 i+j +6 2i+2j +6
+(5.27) d(β ,i,j) = max 2, i+1, , ,
+0 2 2 (cid:112) 2β2 β2
+0 0
+in Theorem 1.4 (Theorem 5.7).
+5.2. The case of bielliptic surfaces.
+5.2.1. Basic properties. Recall that a bielliptic surface S is a minimal surface of Kodaira
+dimension 0 with h1(O ) = 1 and h2(O ) = 0. In particular, the exponential sequence reads
+S S
+0 → Pic0(S) → Pic(S) → H2(S,Z) → 0,
+where Pic0(S) = H1(O )/H1(S,Z) is the group of algebraically trivial divisors modulo
+S
+linear equivalence and has the structure of an elliptic curve. There exist two elliptic curves
+A, B, and an abelian group G acting on A and B, such that ([31, Proposition 1.1])
+(1) A/G is elliptic and B/G ∼ = P1;
+∼
+(2) S = (A×B)/G, where G acts on A×B componentwise;
+
+[PAGE 17]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 17
+see [1]. We follow the convention in [31] by abuse of notation to denote by A (resp. B)
+the class (in Num(S), H2(S,Z), or H2(S,Q)) of a smooth fiber of the natural projection
+Ψ : S → B/G (resp. Φ : S → A/G). These classes satisfy
+A2 = B2 = 0, A·B = γ,
+where γ is the order of G. Let λA, µB be a basis for Num(S) (λ,µ ∈ Q); see [31, Theorem
+1.4] for the values of λ and µ.
+We need the following lemma to compute the dimension of linear systems.
+Lemma 5.10 ([31, Lemma1.3]). Let D be a divisor of numerical class sA+tB with s,t ∈ Q
+on a bielliptic surface. The following properties hold:
+(i) χ(O (D)) = stγ.
+S
+(ii) D is ample if and only if s > 0, t > 0.
+(iii) If D is ample, then h0(O (D)) = χ(O (D)).
+S S
+(iv) If H0(O (D)) ̸= 0, then s ≥ 0, t ≥ 0.
+S
+5.2.2. Proof of Proposition 5.2 in the bielliptic case. The numerical class of β in Num(S) is
+of the form aλA+bµB with a,b ∈ Z . By Lemma 5.10 (i) and (iii),
+>0
+dim|dβ| = χ(O (dβ))−1 = d2abλµγ −1.
+S
+Any non-integral curve in |dβ| is in the image of a morphism from a scheme P to |dβ|,
+where P parametrizes the triples (C,D,N) satisfying N ∈ Pic0(S), C ∈ |C +N|, and
+1
+D ∈ |C −N| for two nonzero effective divisors C , C such that C +C = dβ. By Lemma
+2 1 2 1 2
+4.5 (or Lemma 5.10), the images of finitely many such morphisms cover |dβ|\|dβ|int. Thus,
+it suffices to estimate all possible values of
+dim|dβ|−dim|C |×|C |×Pic0(S) = dim|dβ|−dim|C |−dim|C |−1.
+1 2 1 2
+Suppose the numerical class of C (i = 1,2) is a λA+b µB (a ,b ∈ Z). Then
+i i i i i
+a +a = da, b +b = db.
+1 2 1 2
+It follows from Lemma 5.10 (iv) that a ≥ 0 and b ≥ 0.
+i i
+Case 1: a > 0 and b > 0 for i = 1,2. By Lemma 5.10 (ii) and (iii),
+i i
+dim|C |+dim|C | = χ(O (C ))+χ(O (C ))−2.
+1 2 S 1 S 2
+Therefore, by the proof of [29, (13)] (or Case 1.1 in §5.1.2), we have
+(cid:112)
+(5.28) dim|dβ|−dim|C |−dim|C |−1 = C ·C ≥ d β2−1.
+1 2 1 2
+Case 2: At least one of a ,a ,b ,b is zero. We may assume a = 0. Then b > 0 since
+1 2 1 2 1 1
+otherwise C would be numerically trivial. By Lemma 5.10 (i)–(iii),
+1
+(5.29) dim|C | ≤ dim|A+C | = b µγ −1.
+1 1 1
+If b > 0, then it follows from b > 0 and (5.29) that
+2 1
+dim|dβ|−dim|C |−dim|C |−1 = C ·C −dim|C |
+1 2 1 2 1
+(5.30) ≥ dab λµγ −(b µγ −1)
+1 1
+≥ (daλ−1)µγ +1 (if daλ > 1).
+
+[PAGE 18]
+18 FEISIANDFEINUOZHANG
+If b = 0, then
+2
+dim|C | ≤ dim|C +B| = daλγ −1,
+2 2
+which, together with (5.29), implies
+dim|dβ|−dim|C |−dim|C |−1 ≥ d2abλµγ −1−(dbµγ −1)−(daλγ −1)−1
+1 2
+(5.31)
+= d2abλµγ −dbµγ −daλγ.
+Combining (5.28), (5.30), and (5.31) completes the proof. □
+References
+[1] A. Beauville, Surfaces alg´ebriques complexes, Ast´erisque, No. 54, Soc. Math. France, Paris, 1978.
+[2] A. A. Beilinson, J. N. Bernstein, and P. Deligne, Faisceaux pervers, in Analysis and topology on singular
+spaces, I (Luminy, 1981), 5–171, Ast´erisque, 100, Soc. Math. France, Paris, 1981.
+[3] P. Bousseau, Scattering diagrams, stability conditions, and coherent sheaves on P2, J. Algebraic Geom.
+31 (2022), no. 4, 593–686.
+[4] P. Bousseau, A proof of N. Takahashi’s conjecture for (P2,E) and a refined sheaves/Gromov-Witten
+correspondence, Duke Math. J. 172 (2023), no. 15, 2895–2955.
+[5] I. Coskun and M. Woolf, The stable cohomology of moduli spaces of sheaves on surfaces, J. Differential
+Geom. 121 (2022), no. 2, 291–340.
+[6] M. A. A. de Cataldo, D. Maulik, and J. Shen, Hitchin fibrations, abelian surfaces, and the P = W
+conjecture, J. Amer. Math. Soc. 35 (2022), no. 3, 911–953.
+[7] B.Fantechi,L.Go¨ttsche,andD.vanStraten,EulernumberofthecompactifiedJacobianandmultiplicity
+of rational curves, J. Algebraic Geom. 8 (1999), no. 1, 115–133.
+[8] L. G¨ottsche, The Betti numbers of the Hilbert scheme of points on a smooth projective surface, Math.
+Ann. 286 (1990), no. 1-3, 193–207.
+[9] S. Guo and L. Wu, Poincar´e polynomials of moduli spaces of one-dimensional sheaves on the projective
+plane, with an appendix by M. Moreira, arXiv:2501.05622v2.
+[10] S. Hosono, M.-H. Saito, and A. Takahashi, Relative Lefschetz action and BPS state counting, Internat.
+Math. Res. Notices 2001 (2001), no. 15, 783–816.
+[11] D. Huybrechts and M. Lehn, The geometry of moduli spaces of sheaves, second edition, Cambridge
+Mathematical Library, Cambridge Univ. Press, Cambridge, 2010.
+[12] Y.-H. Kiem and J. Li, Categorification of Donaldson-Thomas invariants via perverse sheaves,
+arXiv:1212.6444v5.
+[13] A.L.KnutsenandA.F.Lopez,AsharpvanishingtheoremforlinebundlesonK3orEnriquessurfaces,
+Proc. Amer. Math. Soc. 135 (2007), no. 11, 3495–3498.
+[14] Y. Kononov, W. Lim, M. Moreira, and W. Pi, Cohomology rings of the moduli of one-dimensional
+sheaves on the projective plane, arXiv:2403.06277.
+[15] Y. Kononov, W. Pi, and J. Shen, Perverse filtrations, Chern filtrations, and refined BPS invariants for
+local P2, Adv. Math. 433 (2023), Paper No. 109294, 29 pp.
+[16] M. Kool, V. V. Shende, and R. P. Thomas, A short proof of the Go¨ttsche conjecture, Geom. Topol. 15
+(2011), no. 1, 397–406.
+[17] J. Li, The first two Betti numbers of the moduli spaces of vector bundles on surfaces, Comm. Anal.
+Geom. 5 (1997), no. 4, 625–684.
+[18] Y.Luan,IrreduciblecomponentsofHilbertschemeofpointsonnon-reducedcurves,arXiv:2210.01170v2.
+[19] D. Maulik and J. Shen, Cohomological χ-independence for moduli of one-dimensional sheaves and
+moduli of Higgs bundles, Geom. Topol. 27 (2023), no. 4, 1539–1586.
+[20] D. Maulik, J. Shen, and Q. Yin, Perverse filtrations and Fourier transforms, Acta Math. 234 (2025),
+no. 1, 1–69.
+[21] D. Maulik and Y. Toda, Gopakumar-Vafa invariants via vanishing cycles, Invent. Math. 213 (2018),
+no. 3, 1017–1097.
+[22] D. Maulik and Z. Yun, Macdonald formula for curves with planar singularities, J. Reine Angew. Math.
+694 (2014), 27–48.
+[23] L. G. Maxim, Intersection homology & perverse sheaves—with applications to singularities, Graduate
+Texts in Mathematics, 281, Springer, Cham, 2019.
+[24] L. Migliorini and V. V. Shende, A support theorem for Hilbert schemes of planar curves, J. Eur. Math.
+Soc. (JEMS) 15 (2013), no. 6, 2353–2367.
+[25] J.W.Milnor,Singularpointsofcomplexhypersurfaces,AnnalsofMathematicsStudies,No.61,Princeton
+Univ. Press, Princeton, NJ, 1968 Univ. Tokyo Press, Tokyo, 1968.
+
+[PAGE 19]
+STABILIZATION OF INTERSECTION BETTI NUMBERS 19
+[26] B. C. Ngˆo, Le lemme fondamental pour les alg`ebres de Lie, Publ. Math. Inst. Hautes E´tudes Sci. No.
+111 (2010), 1–169.
+[27] H. J. Nuer, Stable sheaves on bielliptic surfaces: from the classical to the modern, Math. Z. 309 (2025),
+no. 3, Paper No. 39, 66 pp.
+[28] G. Oberdieck, Towards refined curve counting on the Enriques surface II: Motivic refinements,
+arXiv:2408.02616v1.
+[29] W. Pi, J. Shen, F. Si, and F. Zhang, Cohomological stabilization, perverse filtrations, and refined BPS
+invariants for del Pezzo surfaces, arXiv:2406.10004v2.
+[30] G. Sacca`, Relative compactified Jacobians of linear systems on Enriques surfaces, Trans. Amer. Math.
+Soc. 371 (2019), no. 11, 7791–7843.
+[31] F. Serrano, Divisors of bielliptic surfaces and embeddings in P4, Math. Z. 203 (1990), no. 3, 527–533.
+[32] V. V. Shende, Hilbert schemes of points on a locally planar curve and the Severi strata of its versal
+deformation, Compos. Math. 148 (2012), no. 2, 531–547.
+[33] F. Si and F. Zhang, Asymptotic behaviors of moduli of one-dimensional sheaves on surfaces,
+arXiv:2406.11512.
+[34] F. Si and F. Zhang, On the Picard numbers of moduli spaces of one-dimensional sheaves on surfaces,
+arXiv:2503.06153v1, to appear in Trans. Amer. Math. Soc.
+[35] T. Szemberg, On positivity of line bundles on Enriques surfaces, Trans. Amer. Math. Soc. 353 (2001),
+no. 12, 4963–4972.
+[36] Y. Yuan, Sheaves on non-reduced curves in a projective surface, Sci. China Math. 66 (2023), no. 2,
+237–250.
+The School of Mathematics and Statistics, Xi’an Jiaotong University, 28 West Xianning
+Road, Xi’an, Shaanxi, P.R.China 710049
+Email address: sifei@xjtu.edu.cn
+Shanghai Center for Mathematical Sciences, Fudan University, Jiangwan Campus, Shanghai,
+200438, China
+Email address: fnzhang17@fudan.edu.cn

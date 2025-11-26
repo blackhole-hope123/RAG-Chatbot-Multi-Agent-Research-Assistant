@@ -1,0 +1,1536 @@
+[PAGE 1]
+Long-time behavior of resonant time-dependent
+R
+perturbations of periodic transport equations on
+Maria Teresa Rotolo∗
+Abstract
+We consider linear, time-dependent and skew-adjoint perturbations of periodic transport
+equations on the one-dimensional torus. We describe the long-time behavior of solutions for
+all non-degenerate perturbations in resonant regime, proving that either there exist solutions
+whose Sobolev norms explode exponentially fast, provoking energy transfer phenomena, or all
+solutions remain stable for arbitrarily long time scales. The proof combines pseudodifferential
+toolswithdynamicalsystemsresults: weperformaresonantnormalformproceduretoreduce
+ouranalysistotheclassicaldynamicsfortheresonantequation. Themaindifficultyliesinthe
+proof of the instability result, for which we explicitly construct an escape function associated
+tothedynamics. Thisisobtainedbymeansofapositivecommutatorestimateontheoperator
+associated with the escape function, exploiting microlocal analysis.
+Contents
+1 Introduction and main result 2
+1.1 Outline of the Proof . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+1.2 Comparison with related literature . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+2 Preliminary results 7
+2.1 Pseudodifferential operators . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2 Conjugation results . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+3 Long-time Stability 10
+4 Instability 15
+4.1 Construction of the escape function . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.2 Energy estimate . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21
+5 Genericity and conclusion of the proof of Theorem 1.5 25
+∗International School for Advanced Studies (SISSA), Via Bonomea 265, 34136, Trieste, Italy.
+Email: mrotolo@sissa.it
+1
+5202
+voN
+42
+]PA.htam[
+1v43091.1152:viXra
+
+[PAGE 2]
+1 Introduction and main result
+In this article we study long-time behavior of solutions for a class of linear and time-dependent
+transport equations on the one-dimensional torus. Two phenomena that typically occur both in
+linear and nonlinear PDEs are long-time stability of solutions or existence of unstable orbits, and
+a valid tool to depict such behaviors is the study of the Sobolev norms (1.2) of solutions. On the
+one hand, an unbounded growth in time of the positive Sobolev norms of some solutions is an
+indicator of instability, in the form of energy transfer phenomena; on the other, stable equations
+are characterized by uniform-in-time bounds for all Sobolev norms of all solutions, on long time
+scales. The equations that we consider are small in size, 2π-periodic in time perturbations of
+constant coefficient transport equations. Precisely,
+ε
+∂ u = (m+εV(t,x))∂ u+ ∂ V(t,x)u, x ∈ T := R/2πZ, t ∈ R, (1.1)
+t x x
+2
+where m ∈ N+, ε is a positive parameter, V ∈ C∞(T2;R). Observe immediately that the right-
+hand side of (1.1) is skew-adjoint over L2(T), thus one has, for every solution of (1.1),
+∥u(t)∥ = ∥u(0)∥ , ∀t ∈ R.
+L2(T) L2(T)
+Moreover, defining the scale of Sobolev spaces Hs, s ∈ R on the torus as
+(cid:88)
+Hs(T,C) = Hs := {u ∈ L2(T) : ∥u∥2 := ⟨k⟩2s|u |2 < +∞}, (1.2)
+s k
+k∈Z
+(where we use the notation ⟨k⟩ := (1+|k|2)1 for the Japanese brackets and we denote by {u }
+2 k k∈Z
+the Fourier coefficients of the function u), one has that, for ε = 0, all Sobolev norms of all solutions
+of (1.1) are constant in time:
+∥u(t)∥ = ∥u(0)∥ , ∀s ∈ R,t ∈ R.
+s s
+This property is anyway not stable under perturbation: as soon as ε ̸= 0, the presence of a
+perturbation can lead to unbounded paths.
+Intherecentwork[40], theauthorsconsiderequation(1.1)onTn foranyn ∈ N+ andprovethat
+there exists an open set of time-dependent perturbations V ∈ C∞(T×Tn) that provoke unstable
+solutions (where, by unstable solutions, we intend solutions exhibiting unbounded growth in time
+of their positive Sobolev norms). Moreover, this set also turns out to be dense when n = 2. In the
+present work, we consider instead the one-dimensional case and we analyze the presence of stable
+and unstable solutions for all time-dependent perturbations V having non degenerate resonant
+average (see Definitions 1.3, 1.1). We anticipate here that such set turns out to be dense in
+C∞(T2;R). Roughly speaking we prove that, for such perturbations, only two possibilities occur:
+either all Sobolev norms of all solutions are uniformly bounded for long time scales, or instability
+phenomena arise.
+We now give the preliminary definitions needed to state our main result.
+Definition 1.1 (Resonant average). Let V ∈ C∞(T2;C). For k,ℓ ∈ Z denote by {v } the
+k,ℓ k,ℓ∈Z
+Fourier coefficients of V, i.e., V(t,x) = (cid:80) v ei(kx+ℓt), for all t,x in T. We define the resonant
+k,ℓ∈Z k,ℓ
+average of V with respect to the frequency m ∈ N+ as
+(cid:88)
+⟨V⟩ (x) := v eikx. (1.3)
+m k,mk
+k∈Z
+2
+
+[PAGE 3]
+We say that a function V(t,x) is completely resonant with respect to the frequency m ∈ N+ if
+v = 0 for all ℓ ̸= mk, or equivalently if V(t,x) ≡ ⟨V⟩ (x+mt).
+k,ℓ m
+Remark 1.2. One can verify that (1.3) coincides with ⟨V⟩ (x) := 1 (cid:82) V(t,x − mt)dt, which is
+m 2π T
+the time average of V along the unperturbed flow (i.e., the flow of (1.1) with ε = 0).
+Definition 1.3. We say that a function W ∈ C∞(T;C) has a degenerate zero in x ∈ T if
+0
+W(x ) = 0 and W′(x ) = 0. We say that a function is non degenerate if it does not have any
+0 0
+degenerate zero.
+We also introduce the following terminology:
+Definition 1.4. We say that a function V ∈ C∞(T2;R) is
+• resonantly stable with respect to the frequency m ∈ N+ (or simply resonantly stable) if its
+resonant average ⟨V⟩ (see Definition 1.1) does not have any zero;
+m
+• resonantly unstable with respect to the frequency m ∈ N+ (or simply resonantly unstable)
+if its resonant average ⟨V⟩ (see Definition 1.1) has at least one zero, but all its zeroes are
+m
+non degenerate.
+Our main result is the following theorem.
+Theorem 1.5. For any m ∈ N+ let
+V := {V ∈ C∞(T2;R) : V is resonantly stable }, (1.4)
+m,s
+V := {V ∈ C∞(T2;R) : V is resonantly unstable }, (1.5)
+m,u
+V := {V ∈ C∞(T2;R) : ⟨V⟩ has degenerate zeroes }, (1.6)
+m,d m
+where we recall Definitions 1.1, 1.3 and 1.4. The following holds:
+1. Long-time stability: for any V ∈ V , for any N > 0 there exists ε (V) > 0 such that, for
+m,s N
+any 0 < ε < ε (V) and for any s > 0, there exists C > 0 (independent of ε) such that, for
+N 1
+any u (x) ∈ Hs(T), the corresponding solution u(t,x) of equation (1.1) (i.e. u(0,x) = u (x))
+0 0
+satisfies
+∥u(t)∥ ≤ C ∥u ∥ ∀|t| ≤ C ε−(N+1), where C ≡ C (s,V) (1.7)
+s 1 0 s V 1 1
+for some C > 0.
+V
+2. Instability: for any V ∈ V there exist ε(V) > 0, δ ,δ > 0 such that, for any 0 < ε <
+m,u 1 2
+ε(V) and for any s > 1 there exists u ∈ Hs(T), such that the corresponding solution u(t,x)
+0
+of equation (1.1) satisfies:
+∥u(t)∥ ≥ δ eεδ2t∥u ∥ , ∀ t > 0. (1.8)
+s 1 0 s
+3. Genericity: The set V ∪V is open and dense in C∞(T2;R) endowed with its Frechét
+m,u m,s
+topology.
+3
+
+[PAGE 4]
+First of all remark that
+C∞(T2;R) = V ∪V ∪V
+m,s m,u m,d
+(see (1.4),(1.5), (1.6)). Thus, from the genericity property in point 3, Theorem 1.5 answers the
+question of stability of equation (1.1) for the vast majority of time-dependent, 2π-periodic pertur-
+bations V. Moreover, the lower bound in (1.8) is sharp: in [39] the authors prove that all positive
+Sobolev norms of all solutions of (1.1) grow at most exponentially fast. We remark anyway that
+our bound (1.8) is effective for t ≳ ε−1.
+Next, let us motivate the definitions of the sets (1.4), (1.5) and (1.6). Remark that the per-
+turbation V in (1.1) has the same time-period as the solution to the unperturbed equation (i.e.,
+ε = 0): this is what we call resonant regime. For this reason, we look at the dynamical proper-
+ties of ⟨V⟩ (see (1.3)) in order to study long-time behavior of equation (1.1): roughly speaking,
+m
+⟨V⟩ collects only the resonant modes of V, that are the ones responsible for the formations of
+m
+instabilities.
+However, not all potentials having non-zero resonant average generate instabilities: the exis-
+tence of at least a non-degenerate zero (see Definition 1.3) of the resonant average is a necessary
+condition. As we will explain in detail in the next paragraph, this is linked to the dynamics of the
+system x˙ = ⟨V⟩ (x), for which such zero corresponds to a hyperbolic critical point.
+m
+On the other hand, the presence of instabilities is a typical feature of resonant regimes that
+has recently been studied for different systems:
+- as anticipated, in the recent work [40], instabilities for the higher-dimensional analogue of
+equation (1.1) are studied. Also in the higher dimensional case, the result relies on the
+study of the dynamics of x˙ = ⟨V⟩ (x), with x ∈ Tn, n ≥ 2, which clearly is much more
+m
+involved than the one-dimensional system considered in the present work. We refer to [40]
+and [14] for a detailed description of this dynamics, and we only emphasize here that the key
+feature exploited is hyperbolicity of the system and presence of closed, disjoint attracting
+and repelling sets. This is the same property that we use in the present work for the one
+dimensional case, where it is an evident consequence of the structure of the function ⟨V⟩
+m
+(see Section 4.1).
+- genericity of instability has also been obtained for harmonic oscillators in dimension one in
+[37] and in dimension two in [31] . In both cases, the results come as an application of [36],
+where the author identifies sufficient conditions on the perturbation that ensure presence of
+unstable solutions. Again the dimensionality of the problem plays a central role: in the one
+dimensional case, the study of the associated classical dynamics can be carried out in a quite
+direct way, tailored for the specific problem. The step of raising the dimension is instead
+tackled in [31] and requires significantly different and more involved techniques for the study
+of the dynamics, that comprehend arguments of contact geometry and differential topology.
+Let us finally compare with the non-resonant regime: in the recent paper [7] the authors
+consider transport terms of the form ν +εV(ωt,x), with (ν,ω) ∈ Rn×Rd and V ∈ C∞(Tn×Td).
+In this setting, they are able to use KAM techniques to prove reducibility of the equation for a
+non-resonant choice of the parameters (ν,ω) ∈ [1,2]n+d, belonging to a suitably chosen Cantor set
+(seealso[2], [3], [4], [20]forrelatedresults). Roughlyspeaking, theyfindaboundedtransformation
+(on the Sobolev scale Hs (1.2)) that conjugates the equation to a diagonal one in the Fourier basis,
+up to smoothing remainders. A direct consequence of this result is that either there exist solutions
+4
+
+[PAGE 5]
+whose positive Sobolev norms blow up exponentially (in the case where the diagonal operator has
+eigenvalues with nonzero real parts) or the Sobolev norms of all solutions remain bounded for all
+times (see [7, Corollary 2.5] for details).
+1.1 Outline of the Proof
+In this section we quickly describe the main tools needed to prove Theorem 1.5.
+Even though the strategies to prove the long-time stability and the instability result are quite
+different, the starting point is the same: for every smooth perturbation V ∈ C∞(T2;R) we are able
+to conjugate the initial equation (1.1) to a new transport equation, having as leading coefficient of
+the transport operator the resonant average ⟨V⟩ of V (see Definition 1.1). We refer to Lemma 3.2
+m
+for a precise statement of this result. An analogous procedure has already been used in [40], but we
+remark here that, thanks to the one dimensional setting of the present work, we are able to treat
+both stability and instability starting with this initial conjugation, whilst in [40] the procedure is
+tailored to the instability result.
+We now briefly describe the strategy to prove long-time stability: the core idea of our proof is
+that, when considering V ∈ V (see (1.4)), the above-mentioned conjugation procedure results in
+m,s
+atransportequationwithnevervanishingtransportterm, uptoarbitrarilysmall-in-sizeremainders
+(precisely, it is possible to obtain remainders of order εN for every N ∈ N+). This enables us to
+reduce the equation to a constant-coefficient transport equation, again up to arbitrarily small-in-
+size non-constant remainders. Roughly speaking, the constant coefficient is obtained integrating
+the inverse of the resonant average (see Proposition 3.1 for the precise procedure). For this reason,
+we crucially need to have ⟨V⟩ ∈ V . Finally, we remark that, due to the presence of the
+m m,s
+remainder term, we can not hope to obtain global in time stability. Anyway, the time scale for
+which stability holds can be chosen arbitrarily long, up to reducing the size of the perturbation
+accordingly.
+We now turn to the description of the proof of the instability result. In this case, we use a
+different approach: we use the information on the dynamics of the ODE x˙ = ⟨V⟩ (x) to analyze
+m
+the associated dynamics of the Hamiltonian vector field X on T∗T ≃ T × R, with Hamiltonian
+h
+h(x,ξ) := ξ⟨V⟩ (x). As one can immediately see from the Hamilton equations (see (4.2)), the two
+m
+dynamics are strictly related and, in particular, the key point of our proof is the construction of an
+escape function for the Hamiltonian dynamics. Roughly speaking, it is a function that increases
+along the flow of X . Next we use pseudodifferential calculus and microlocal tools such as Gårding
+h
+inequality to recover the exponential growth in (1.8) via a positive commutator estimate (see
+Section 4.2).
+Anyway, we anticipate here that the construction of the escape function can be far from trivial,
+and strongly depends on the topological setting of the Hamiltonian system, and thus in turn on the
+spacial domain of the initial PDE. In the present work we adapt to our context the constructions
+of [15] and [31], and we show that, in this one dimensional periodic case, it is sufficient to consider
+smooth vector fields having only (but at least one) hyperbolic critical points. We briefly mention
+that, in higher dimensional contexts, it is no more sufficient to ask only for the existence of critical
+elements of the vector fields, but a central role is played by the hyperbolicity assumptions, that
+are in such cases much more involved: we only cite here [19], where the microlocal point of view to
+treat similar types of problems is introduced for Anosov vector fields and the recent book [33] and
+the references therein, for an introduction to the geometrical tools needed in higher dimension.
+5
+
+[PAGE 6]
+1.2 Comparison with related literature
+In this last introductory section we comment about the existing literature on growth of Sobolev
+norms for linear, time-dependent perturbations of Schrödinger equations.
+The general problem of growth of Sobolev norms as detector of instabilities has been addressed
+from the perspective of quantum mechanics in [8] already in the 80’s. For what concerns linear,
+time-dependent Schrödinger equations on the torus, the problem has been first issued by Bourgain
+in [9] (see also the more recent work [10]) and in the recent years many authors have proved
+existenceofparticulartime-dependentperturbationsoflinearSchrödingerequations, thatgenerate
+unbounded orbits.
+First, unstable perturbations of the one dimensional Harmonic oscillators are identified in [17],
+[36], andin[37], whereagenericclassofunstableperturbationsisfound(seealso[5], [35],[18], [31]).
+We also refer to the recent result [34] for the particular case of pseudodifferential perturbations
+whicharequadraticpolynomialsbothinxandD andweemphasizethatthegrowthresultobtained
+holds in any dimension. Regarding related models, we report [6] for perturbations of the Landau
+Hamiltonian, [28] for anharmonic oscillators and [43] for analogous results in the Bargmann-Fock
+space.
+Taking the moves from the abstract result in [36], in which the author uses for the first time
+Mourre’s positive commutator theory to perform the key energy estimate for the growth result, in
+the recent works [37], [31], [40], this mechanism is exploited in different models. Precisely, [31] is
+inspired by the construction of the escape function performed in [16], [15], that is in turn adapted
+also in the present work. On the other hand, [40] deals with the more involved construction of the
+escape function for the higher dimensional analogue of equation (1.1).
+Finally, constructing solutions with unbounded orbits in nonlinear Schrödinger-like equations
+is an open challenge in this field (see, among others, [29], [30], [13], [21], [22], [11], [25], [26], [27],
+[23], [24]). We mention separately the recent works [38] for an application of the escape function-
+method to a quasi-linear case and [12] where similar strategies are used to study the exponential
+stability of nonlinear Vlasov equations on negatively curved manifolds.
+Organization of the paper We conclude this introductory section by quickly outlining the
+structure of the paper. In Section 2 we collect preliminary results needed along the work. In
+particular, in Section 2.1 we introduce the class of pseudodifferential operators along with some
+of their properties, whilst in Section 2.2 we define the class of transformations that we will use all
+along the work. In Section 3 we prove the first point of Theorem 1.5, using first a normal form
+procedure to reduce equation (1.1) to constant coefficients up to small-in-size remainders, and then
+proving estimate (1.7).
+In order to prove the second point of Theorem 1.5, as already anticipated, we need to construct
+an escape function for the Hamiltonian lift of the flow generated by the resonant average of V
+on the torus. Thus in Section 4.1 we construct the escape function and in Section 4.2 we use it
+to prove estimate (1.8). Finally, in Section 5 we conclude the proof of Theorem 1.5 studying the
+structure of the sets V ,V .
+m,s m,u
+Acknowledgements. The problem studied in the present article has been pointed out by A.
+Maspero and B. Langella, that the author warmly thanks for the idea and the support during
+6
+
+[PAGE 7]
+the preparation of this manuscript. The author also wishes to thank G. Rivière for the useful
+discussions. The author acknowledges the support of the INdAM group GNAMPA.
+2 Preliminary results
+Inthissectionwecollectsomepreliminaryresultsthatwewilluseintherestofthework. Precisely,
+in Section 2.1 we collect some definitions and results of symbolic calculus and in Section 2.2 we
+define a class of linear transformations (that we will need to prove both the reducibility and the
+instability results in Theorem 1.5) and we study their action on transport operators.
+2.1 Pseudodifferential operators
+We define the class of symbols of order ρ ∈ R as
+Sρ(T) := {a ∈ C∞(T×R) : ∀α,β ∈ Nn |∂α∂βa(x,ξ)| ≤ C ⟨ξ⟩ρ−|β|}, ∀ρ ∈ R. (2.1)
+x ξ α,β
+We also denote by C∞(T;Sρ) the space of smooth maps t (cid:55)→ a(t,·) ∈ Sρ(T), for every ρ ∈ R. For
+every a ∈ Sρ(T) we define the Weyl quantization Opw(a) of a as
+(cid:90) (cid:18) (cid:19)
+1 x+y
+Opw(a)[u](x) := ei(x−y)ξa ,ξ u(y)dydξ.
+2π 2
+T×R
+We say that an operator A is pseudodifferential of order ρ if there exists a ∈ C∞(T×R) such that
+A = Opw(a). WewriteA ∈ Sρ andwedenotebyC∞(T;Sρ)thesetofsmoothmapst (cid:55)→ A(t) ∈ Sρ,
+for every ρ ∈ R. We now collect in the following lemma the main results of symbolic calculus that
+we will need in the work. We refer for example to [41], [44] for the proofs.
+Notation: along the article we sometimes write mod Sρ, ρ ∈ R, next to an operator, to
+indicate that it is defined up to pseudodifferential remainders of order ρ. Analogously, we write
+mod Sρ next to symbols. We will also use the notation ∥·∥ to denote the operatorial norm
+of the argument as operator from the Hilbert space H to t H h0e → H H i1lbert space H .
+0 1
+Lemma 2.1. Let f ∈ Sρ1(T), g ∈ Sρ2(T), ρ ,ρ ∈ R. Then:
+1 2
+1. For any s ∈ R, there exist C > 0 such that:
+f,s
+∥Opw(f)u∥ ≤ C ∥u∥ , ∀u ∈ Hs, (2.2)
+s−ρ1 f,s s
+where we recall the definition of Sobolev norms in (1.2);
+2. Opw(f)∗ = Opw(f) (here ∗ denotes the adjoint operator) and in particular skew-adjoint
+operators have purely imaginary symbols;
+3. There exists h ∈ Sρ1+ρ2(T) such that Opw(f)◦Opw(g) = Opw(h). Furthermore,
+i
+h := fg − {f,g} mod Sρ1+ρ2−2(T); (2.3)
+2
+7
+
+[PAGE 8]
+4. There exists ℓ ∈ Sρ1+ρ2−1(T) such that i[Opw(f),Opw(g)] = Opw(ℓ). Moreover
+ℓ := {f,g} mod Sρ1+ρ2−2(T); (2.4)
+5. If ρ < 0, then Opw(f) is compact as an operator from L2(T) to itself.
+1
+6. If a ∈ C∞(T×R) is a compactly supported function, then a ∈ Sρ for any ρ < 0.
+Remark 2.2. Let p ∈ C∞(T). Then p ∈ S0 and Opw(p)[u](x) = p(x)u(x). Moreover
+1
+Opw(iξp(x)) = p(x)∂ + p′(x).
+x
+2
+Finally, we state the following Gårding inequality, referring to [44, Theorem 9.11] for a proof.
+Lemma 2.3. Let a ∈ Sρ(T), a ≥ 0. Then for every u ∈ C∞(T) we have
+⟨Opw(a)u,u⟩ ≥ −C ∥u∥2 , (2.5)
+L2(T) ρ,a ρ−1
+2
+for some C > 0.
+ρ,a
+2.2 Conjugation results
+In this section we define a class of linear, invertible transformations and study their action on
+transport equations. This conjugation technique is already used in [7] and [20].
+The same transformation as the one presented in this section is studied in [40, Section 5.1], for
+tori of any dimension. We report it here since we slightly modify the discussion to adapt it also
+to the proof of the stability result (see Section 3).
+First of all we remark that a linear, invertible transformation u = A(t)u , with A(t) periodic
+1
+in time of period 2π, transforms equation u˙ = Hu into u˙ = A(t) Hu , where the pushforward
+1 ∗ 1
+A(t) H is given by
+∗
+A(t) H := A(t)−1[HA(t)−∂ A(t)]. (2.6)
+∗ t
+Weremark, toavoidanyconfusioninthenotation, that∂ A(t)isthederivativeintimeofthelinear
+t
+transformation (and not the composition ∂ ◦A(t)). Next, we consider a family of time-dependent
+t
+diffeomorphisms of the torus of the form
+φ (t) : T → T, x (cid:55)→ x+εkβ(t,x), k ∈ N+, ε > 0, β ∈ C∞(T2;R). (2.7)
+k
+It has been proved (see for example [1, Lemma B.4]) that for ε > 0 small enough φ (t) is an
+k
+invertible diffeomorphism and its inverse has the form
+φ−1(t) : T → T, y (cid:55)→ y +εkβ ˜ (t,y), k ∈ N+,ε > 0, (2.8)
+k
+for some β ˜ ∈ C∞(T2;R). We define the transformation associated with (2.7) as:
+Φ ˜ (t) : u(x) (cid:55)→ (1+εk∂ β) 1 (u◦φ )(x), ∀t ∈ T,k ∈ N+, (2.9)
+k x 2 k
+with inverse given by
+Φ ˜ (t)−1 : u(y) (cid:55)→ (1+εk∂ β ˜ ) 1 (u◦φ−1)(y), ∀t ∈ T,k ∈ N+. (2.10)
+k x 2 k
+8
+
+[PAGE 9]
+We stress here that Φ ˜ (t) ≡ Φ ˜ (t), i.e., the transformation depends both on β and ε, but we
+k k,ε,β
+will always write as in (2.9), omitting such labels to simplify the notation.
+Remark that, for every k ∈ N+, both Φ ˜ (t) and Φ ˜ (t)−1 are 2π-periodic in time. We now show
+k k
+that, for every k ∈ N+, the operator Φ ˜ (t) in (2.9) is unitary: substituting the explicit expressions
+k
+of (2.7) and (2.8) in the identity
+φ | ◦φ−1(y) = y ∀t ∈ R, y ∈ T, k ∈ N+, (2.11)
+k x=y+εkβ˜(t,y) k
+and deriving (2.11) with respect to y one obtains that, for every ε > 0 and β ∈ C∞(T2;R),
+1
+1+εk∂ β ˜ (t,y) = , ∀y ∈ T, k ∈ N+. (2.12)
+y 1+εk∂ β(t,x)|
+x x=y+εkβ˜(t,y)
+This in turn gives, via a direct computation, unitarity of Φ ˜ (t), namely
+k
+Φ ˜ (t)∗ = Φ ˜ (t)−1, ∀t ∈ T,k ∈ N+, (2.13)
+k k
+where Φ ˜ (t)∗ denotes the adjoint operator of Φ ˜ (t). We now turn to studying the action of Φ ˜ (t)
+k k k
+on transport operators.
+Lemma 2.4. Take any f, g ∈ C∞(T2;R), n ∈ N+ and ε > 0. Define
+H (t) := Opw(iξ(f(t,x)+εng(t,x))). (2.14)
+n
+For any β ∈ C∞(T2;R) there exists ε > 0 such that, for every 0 < ε < ε , the associated
+β β
+transformation Φ ˜ (t) defined as in (2.9) satisfies
+n
+Φ ˜ (t)−1H (t)Φ ˜ (t) = Opw(iξ(f(t,x)+εn(g(t,x)+f(t,x)∂ β(t,x))+εn+1R1 (t,x))) (2.15)
+n n n x n,ε
+and
+Φ ˜ (t)−1∂ Φ ˜ (t) = Opw(iξ(εn∂ β(t,x)+εn+1R2 (t,x))), (2.16)
+n t n t n,ε
+where R1 , R2 ∈ C∞(T2;R) have all seminorms uniformly bounded in terms of ε ∈ [0,ε ].
+n,ε n,ε β
+Proof. Given β ∈ C∞(T2;R), let Φ ˜ (t) be the associated transformation in (2.9), with k ⇝ n and
+n
+recall the expression for its inverse in (2.10). Fix ε > 0 such that, for every 0 < ε < ε , Φ ˜ (t)
+β β n
+is a bounded and invertible transformation (recall previous discussion in (2.7) and (2.8) and see
+[1, Lemma B.4]). We first prove (2.15). To this aim, first remark that, since H (t) in (2.14) is
+n
+skew-adjoint (see Lemma 2.1), using (2.13) we have
+[Φ ˜ (t)−1H (t)Φ ˜ (t)]∗ (2 = .13) −Φ ˜ (t)−1H (t)Φ ˜ (t).
+n n n n n n
+Next, using Lemma 2.1, we can rewrite H (t) in (2.14) as
+n
+1
+H (t) = (f(t,x)+εng(t,x))∂ + ∂ (f(t,x)+εng(t,x)). (2.17)
+n x x
+2
+Thus, using (2.17), (2.9), (2.10), (2.12) and performing a direct computation one obtains
+Φ ˜ (t)−1H (t)Φ ˜ (t) = (f +εng)(t,φ−1(t)[x])(1+εn∂ β(t,φ−1(t)[x]))∂
+n n n n x n x
+1
+(cid:0) (cid:1)
++ ∂ (f +εng)(t,φ−1(t)[x])(1+εn∂ β(t,φ−1(t)[x])) (2.18)
+2 x n x n
+(2 = .3) Opw(iξ((f +εng)(t,φ−1(t)[x])(1+εn∂ β(t,φ−1(t)[x]))).
+9 n x n
+
+[PAGE 10]
+Analogously, the expression for Φ ˜ (t)−1∂ Φ ˜ (t) can be explicitly computed and is given by
+n t n
+εn
+Φ ˜ (t)−1∂ Φ ˜ (t) = εn∂ β(t,φ−1(t)[x])∂ + ∂ (cid:0) ∂ β(t,φ−1(t)[x]) (cid:1)
+n t n t n x 2 x t n (2.19)
+(2 = .3) Opw(iξ∂ β(t,φ−1(t)[x])).
+t n
+Finally, performing a Taylor expansion of both (2.18) and (2.19) in a neighborhood of ε = 0
+we obtain respectively (2.15) and (2.16) concluding the proof.
+We conclude this preliminary section with the following Lemma, which contains a computation
+that we will use repeatedly along the work.
+Lemma 2.5. Let m ∈ N+ and V ∈ C∞(T2;R). There exists a smooth function β ∈ C∞(T2;R)
+m,V
+such that
+V(t,x)+m∂ β (t,x)−∂ β (t,x) = ⟨V⟩ (x+mt) (2.20)
+x m,V t m,V m
+(recall the definition (1.3) of resonant average of V with respect to m).
+Proof. Denote by T(t,x) := V +m∂ β −∂ β , with β ∈ C∞(T2;R) to be determined and
+x m,V t m,V m,V
+write the Fourier expansion of T:
+(cid:88)
+T(t,x) = (v +i(km−ℓ)β )eikx+iℓt, (2.21)
+k,ℓ m,V
+k,ℓ
+k,ℓ∈Z
+where V(t,x) = (cid:80) v ei(kx+ℓt) and β (t,x) = (cid:80) β ei(kx+ℓt). Define
+k,ℓ k,ℓ m,V k,ℓ∈Z m,V k,ℓ
+(cid:40)
+v k,ℓ if ℓ ̸= km,
+β := i(ℓ−km) (2.22)
+m,V k,ℓ 0 otherwise.
+The corresponding function β (t,x) := (cid:80) β ei(kx+ℓt) is a well defined smooth function over
+m,V m,V
+k,ℓ
+T2. This can be directly checked using that V is smooth and that, since m ∈ N+, the sequence
+{ℓ − km} in (2.22) never accumulates to zero. Substituting the Fourier coefficients of β
+ℓ̸=km m,V
+(see (2.22)), in the expression of T(t,x) in (2.21), one obtains (2.20), concluding the proof.
+3 Long-time Stability
+In this section we prove the first point of Theorem (1.5). We anticipate here the idea of the proof:
+first we take any V ∈ C∞(T2;R) and, using the diffeomorphisms of the torus introduced in Section
+2.2, we conjugate equation (1.1) to a new transport equation having as leading transport term the
+resonant average ⟨V⟩ of V (see (3.2) and recall Definition 1.1 of resonant average). This is done
+m
+in Lemma 3.2.
+Next, we exploit the characterization of the set V to reduce such equation to constant
+m,s
+coefficients (up to arbitrarily small in size remainders) and obtain the estimate in (1.7). Precisely,
+the main result of this section is the following Proposition:
+Proposition 3.1. For any V ∈ V in (1.4), for any N ∈ N+ there exists ε (V) > 0 such
+m,s N
+that, for any 0 < ε < ε (V), there exists a 2π-periodic in time, invertible linear map Φ (t),
+N N,ε
+mˆ ∈ R\{0} and a smooth function W ∈ C∞(T2;R) such that
+N N
+10
+
+[PAGE 11]
+1. for all s ∈ R, there exists C > 0 such that, for all 0 ≤ ε ≤ ε (V) and for all t ∈ R
+N,s N
+∥Φ (t)∥ + (cid:13) (cid:13)Φ (t)−1 (cid:13) (cid:13) ≤ C ; (3.1)
+N,ε Hs→Hs N,ε Hs→Hs N,s
+2. for any solution u of equation (1.1), defining v (t,x) as u = Φ (t)v , then v solves
+N N,ε N N
+∂ v = Opw(iξε(mˆ +εNW (t,x)))v , ∀t ∈ R. (3.2)
+t N N N N
+In the rest of this Section we will prove Proposition 3.1, but we first use it to conclude the
+proof of point 1 of Theorem 1.5.
+Proof of Theorem 1.5, point 1. Fix V ∈ V , N > 0, let ε (V) > 0 be the threshold given by
+m,s N
+Proposition 3.1 and, for every 0 < ε < ε (V) let Φ be the corresponding transformation given
+N N,ε
+by Proposition 3.1. Recall that, defining v (t,x) as u = Φ (t)v , then v solves (3.2). Since
+N N,ε N N
+Φ (t) satisfies condition (3.1) it is enough to prove that, for every s ∈ R there exists C > 0
+N,ε V,s
+such that, for any v ∈ C∞(T),
+N0
+∥v (t)∥ ≤ 2∥v ∥ ∀|t| ≤ C ε−(N+1), (3.3)
+N s N0 s V,s
+where v (t,x) is the solution of (3.2) satisfying v (0,x) = v (x). Indeed, from the definition of
+N N N0
+v , this gives (1.7) with C := 2C2 (recall (3.1)). In order to prove (3.3), we claim that there
+ex
+N
+ists C > 0 such that
+1 ΦN,s
+WN,s
+d
+∥v ∥2 ≤ 2εN+1C ∥v ∥2, ∀t,s ∈ R. (3.4)
+dt N s WN,s N s
+This immediately implies (3.3) since integrating (3.4) one obtains
+∥v
+N
+∥
+s
+≤ eCWN,sεN+1t∥v
+N0
+∥
+s
+, ∀ t,s ∈ R,
+which is (3.3) with C := log(2)C−1 > 0. Thus we are left to show (3.4). To this aim, we
+V,s WN,s
+introduce the compact notation H (t) := Opw(iξε(mˆ + εNW (t,x))), so that equation (3.2)
+N N N
+reads ∂ v = H (t)v . We obtain via a direct calculation, using skewadjointness of H
+t N N N N
+d
+∥v ∥2 = 2Re(⟨[Opw(⟨ξ⟩s),H ]v ,Opw(⟨ξ⟩s)v ⟩). (3.5)
+dt N s N N N
+Next, using the explicit expression of H (t) we have
+N
+[Opw(⟨ξ⟩s),H ] = εN+1[Opw(⟨ξ⟩s),Opw(iξW (t,x))] ∈ C∞(T;Ss). (3.6)
+N N
+Thus, via Cauchy-Schwarz inequality we get
+(3.5)
+d (3.6)
+∥v ∥2 ≤ 2εN+1∥[Opw(⟨ξ⟩s),Opw(iξW (t,x))]v ∥ ∥v ∥ ≤ 2εN+1C ∥v ∥2,
+dt N s N N L2 N s WN,s N s
+with C := ∥[Opw(⟨ξ⟩s),Opw(iξW (t,x))]∥ , proving inequality (3.4) and concluding the
+WN,s N Hs→L2
+proof.
+11
+
+[PAGE 12]
+We now turn to the proof of Proposition 3.1. We first prove the following Lemma, to reduce
+the transport operator of equation (1.1) to a new one, having as leading term the resonant average
+of the potential. Precisely, we have the following result:
+Lemma 3.2. Let V ∈ C∞(T2;R) and take u(t,x) any solution of equation (1.1). For every
+N ∈ N+ there exists ε (V) > 0 such that, for every 0 < ε < ε (V) there exists a 2π-periodic,
+N N
+linear, invertible transformation Ψ (t) : Hs → Hs, bounded for every s ∈ R and with bounded
+N,ε
+inverse, such that, defining u (t,x) as u(t,x) = Ψ (t)u (t,x), then u (t,x) solves
+N N,ε N N
+∂ u = Opw(iξ(ε⟨V⟩ (x)+ε2Z (x)+εN+1W ˜ (t,x)))u , (3.7)
+t N m N N N
+where Z ≡ Z (x,ε) ∈ C∞(T;R), W ˜ ≡ W (x,ε) ∈ C∞(T2;R) have all seminorms uniformly
+N N N N
+bounded in terms of ε ∈ [0,ε (V)].
+N
+Remark 3.3. We remark that this first step can be performed for a generic V ∈ C∞(T2;R) and we
+still do not use the characterization of V given in (1.4).
+m,s
+Proof. Take V ∈ C∞(T2;R), u(t,x) solution of (1.1) and fix any N ∈ N+. We claim that there
+exists ε (V) > 0 such that, for every 0 < ε < ε (V) there exists a sequence of 2π-periodic, linear
+N N
+and invertible transformations Φ ˜ (t),...,Φ ˜ (t) such that, defining u(1) as u(t,x) = Φ ˜ (t) ◦ ... ◦
+1 N N 1
+Φ ˜ (t)u(1)(t,x), then u(1)(t,x) solves
+N N N
+∂ u(1) = H (t)u(1),
+t N N N (3.8)
+H (t) := Opw(iξ(m+ε⟨V⟩ (x+mt)+ε2Z ˜ (t,x)+εN+1W ˆ (t,x))),
+N m N N
+where Z ˜ (t,x) is real valued and completely resonant with respect to m (see Definition 1.1),
+N
+W ˆ ∈ C∞(T2;R). We stress that also in this case Φ ˜ (t) ≡ Φ ˜ (t), for all i = 1,...,N, but we omit
+N i i,ε
+the dependence on ε to simplify the notation. Let us postpone the proof of (3.8) and show first
+how to conclude the proof of the proposition: denote by T the following translation in space
+m
+[T u](t,x) := u(t,x−mt), ∀u ∈ C∞(T2),
+m
+and define the function u as u := T u(1), where u(1) solves (3.8). From (3.8) we see that u
+N N m N N N
+solves
+∂ u = Opw(iξ(ε⟨V⟩ (x)+ε2Z ˜ (t,x−mt)+εN+1W ˆ (t,x−mt)))u .
+t N m N N N
+Remarkthat, sinceZ ˜ iscompletelyresonantwithrespecttom(seeDefinition1.1), thenZ ˜ (t,x−
+N N
+mt) = Z ˜ (0,x). Thus defining Z (x) := Z ˜ (0,x), and W ˜ (t,x) := W ˆ (t,x−mt), we obtain that
+N N N N N
+u solves (3.7), concluding the proof. Remark that u = Ψ u , with
+N N,ε N
+Ψ (t) := Φ ˜ (t)◦...◦Φ ˜ (t)◦T −1.
+N,ε 1 N m
+We now turn to the proof of (3.8). To this aim, we use Lemma 2.4 and proceed inductively. First
+consider the case N = 1: denote by
+H(t) := Opw(iξ(m+εV(t,x))),
+(so that equation (1.1) reads ∂ u = H(t)u) and apply Lemma (2.4) with n = 1, f = m and g = V:
+t
+let β ∈ C∞(T2;R) to be fixed later and consider the associated transformation Φ ˜ (t) defined in
+1
+12
+
+[PAGE 13]
+(2.9) and define u(1)(t,x) as u = Φ ˜ (t)u(1). Recall from previous discussion that u(1)(t,x) satisfies
+1 1 1 1
+∂ u(1) = Φ ˜ (t) H(t)u(1). Using Lemma 2.4 and the expression of the pushforward in (2.6), we have
+t 1 1 ∗ 1
+Φ ˜ (t) H(t) = Opw(iξ(m+ε(V(t,x)+m∂ β(t,x)−∂ β(t,x))+ε2R (t,x))),
+1 ∗ x t 1,ε
+where R = R1 +R2 is the sum of the remainders given by (2.15) and (2.16). We now apply
+1,ε 1,ε 1,ε
+Lemma 2.5 to fix β: there exists β1 ∈ C∞(T2;R) such that
+m,V
+V(t,x)+m∂ β1 (t,x)−∂ β1 (t,x) = ⟨V⟩ (x+mt), (3.9)
+x m,V t m,V m
+where we recall the definition of resonant average in (1.3). Thus u(1)(t,x) solves (3.8) with N ⇝ 1,
+1
+Z ˜ = 0 and W ˆ (t,x) = R (t,x). This concludes the proof of (3.8) when N = 1. Let us remark
+1 1 1,ε
+that we fix ε˜ (V) := ε > 0, where ε is given by Lemma 2.4 and is in turn fixed by the
+1 β1 β1
+m,V m,V
+choice of β1 in (3.9).
+m,V
+Finally, we take any 0 < n < N and consider equation (3.8) with N ⇝ n. Remark that
+H (t) in (3.8) is a particular instance of (2.14) with f = m + ε⟨V⟩ (x + mt) + ε2Z ˜ (t,x) and
+n m n
+g(t,x) = εW ˆ (t,x). Thus we can apply Lemma 2.4: define u(1) (t,x) as u(1) := Φ ˜ (t)u(1) (t,x),
+n n+1 n n+1 n+1
+where Φ ˜ (t) is given in (2.9), (with β(t,x) to be determined). Again u(1) solves ∂ u(1) =
+n+1 n+1 t n+1
+Φ ˜ (t) H (t)u(1) . From (2.15) and (2.16) we have
+n+1 ∗ n n+1
+Φ ˜ (t) H (t)u(1) = Opw(iξ(m+ε⟨V⟩ (x+mt)+ε2Z ˜ (t,x)
+n+1 ∗ n n+1 m n
++εn+1(W ˆ (t,x)+m∂ β(t,x)−∂ β(t,x)) (3.10)
+n x t
++εn+2R (t,x))),
+n+1,ε
+where R = R1 +R2 is the sum of the remainders given by (2.15) and (2.16). We can
+n+1,ε n+1,ε n+1,ε
+now conclude as in the previous step: applying Lemma 2.5, we can find βn (t,x) ∈ C∞(T2;R)
+m,V
+such that
+(cid:68) (cid:69)
+W ˆ (t,x)+m∂ βn (t,x)−∂ βn (t,x) = W ˆ (x+mt), (3.11)
+n x m,V t m,V n
+m
+(recall (1.3)). Substituting (3.11) in (3.10) we obtain that u(1) (t,x) solves (3.8) with N ⇝ n+1,
+n+1
+(cid:68) (cid:69)
+Z ˜ := Z ˜ +εn+1 W ˆ (x+mt), which is still completely resonant with m (see Definition 1.1)
+n+1 n n
+m
+and W ˆ (t,x) := R . Finally define ε˜ (V) := ε > 0 given by Lemma 2.4, in turn fixed by
+n+1 n+1,ε n βn
+m,V
+βn . This concludes the proof of the Lemma, choosing ε (V) := min{ε˜ (V),...,ε˜ (V)} > 0.
+m,V N 1 N
+We are now in position to prove Proposition 3.1.
+Proof of Proposition 3.1. Fix V ∈ V , N ∈ N+ and let ε (V) > 0 and Ψ (t) be respectively
+m,s N N,ε
+the threshold and the transformation given by Lemma 3.2. Recall that, defining u as u(t,x) =
+N
+[Ψ (t)u ](t,x), then u solves equation (3.7). Let now
+N,ε N N
+[Λu](t,x) := (1+λ′(x)) 1 u(t,x+λ(x)), ∀u ∈ C∞(T2) (3.12)
+2
+where λ ∈ C∞(T;R) has to be determined. We claim that it is possible to choose λ ∈ C∞(T;R)
+such that, considering the corresponding transformation Λ in (3.12) and defining u = Λv ,
+N N
+where u solves (3.7), then v solves (3.2). Moreover such transformation Λ is bounded and
+N N
+13
+
+[PAGE 14]
+invertible with inverse bounded in Hs for every s ∈ R. This would conclude the proof with
+Φ (t) := Ψ (t)◦Λ.
+N,ε N,ε
+To prove our claim, we first remark that if 1 + λ′(x) ̸= 0 for any x ∈ T, then Λ in (3.12) is
+invertible with inverse of the form
+[Λ−1u](t,y) := (1+λ ˜′(y)) 1 u(t,y +λ ˜ (y)), ∀u ∈ C∞(T2), (t,x) ∈ T×T, (3.13)
+2
+for some λ ˜ ∈ C∞(T;R). We now proceed to identify the claimed function λ ∈ C∞(T;R) assuming
+that 1+λ′(x) ̸= 0 and thus formally writing Λ−1 as in (3.13). We will check in the end that the
+condition 1+λ′(x) ̸= 0 is satisfied. Denote by
+ω(t,x) := ε⟨V⟩ (x)+ε2Z (x)+εN+1W ˜ (t,x), (3.14)
+m N N
+where Z and W ˜ are given by Lemma 3.2, so that equation (3.7) reads ∂ u = Opw(iξω(t,x))u .
+N N t N N
+Then from (2.6) v defined as u = Λv solves
+N N N
+∂ v = Λ−1Opw(iξω(t,x))Λv
+t N N
+(recall (3.14) and (3.12) and notice that the transformation Λ is time independent). Noticing that
+1
+Opw(iξω(t,x)) = ω(t,x)∂ + ∂ (ω(t,x))
+x x
+2
+and performing a direct computation one can show that
+1 (cid:16) (cid:17)
+Λ−1Opw(iξω(t,x))Λ = ω(t,y)(1+λ′(y))| ∂ + ∂ ω(t,y)(1+λ′(y))|
+y=x+λ˜(x) x
+2
+x y=x+λ˜(x)
+(3.15)
+(2 = .3) Opw(iξω(t,y)(1+λ′(y))| ).
+y=x+λ˜(x)
+Recalling now the explicit expression of ω(t,x) in (3.14), we can rewrite
+(cid:16) (cid:17)
+Λ−1Opw(iξω(t,x))Λ (3 = .15) Opw iξ(ε⟨V⟩ (y)+ε2Z (y))(1+λ′(y))|
+m N y=x+λ˜(x)
+(3.16)
+(cid:16) (cid:17)
++εN+1Opw W ˜ (t,y)(1+λ′(y))| .
+N y=x+λ˜(x)
+We now find λ ∈ C∞(T) such that
+(1+λ′(x))(⟨V⟩ (x)+εZ (x)) = mˆ , (3.17)
+m N N
+for some mˆ ∈ R. Notice that, since V ∈ V , up to shrinking ε (V) > 0 we can suppose that,
+N m,s N
+for every 0 < ε < ε (V), the function ⟨V⟩ (x) + εZ (x) does not have any zero (recall (1.4)).
+N m N
+Thus (3.17) immediately implies 1+λ′(x) ̸= 0 proving invertibility of Λ in (3.12). Plugging (3.17)
+in (3.16) we obtain (3.2) with W (t,x) := W ˜ (t,y)(1+λ′(y))| concluding the proof.
+N N y=x+λ˜(x)
+To find λ satisfying (3.17), we first rewrite it as
+(cid:18) (cid:19)
+mˆ
+λ′(x) = N −1 , (3.18)
+⟨V⟩ (x)+εZ (x)
+m N
+14
+
+[PAGE 15]
+usingagainthat⟨V⟩ +εZ (x)hasnozeroes. Next, requiringλ ∈ C∞(T)andintegratingequation
+m N
+(3.18) on T one finds
+(cid:18)(cid:90) 2π (cid:19)−1
+mˆ = 2π (⟨V⟩ (x)+εZ (x))−1dx ∈ R.
+N m N
+0
+Remark that, since V ∈ V and since ⟨V⟩ +εZ (x) has no zeroes, then the function (⟨V⟩ (x)+
+m,s m N m
+εZ (x))−1 has constant sign, and thus mˆ can not be zero.
+N N
+Finally, in order to find λ(x), write its Fourier series as λ(x) = (cid:80) λ eikx, for all x ∈ T.
+k∈Z k
+(cid:16) (cid:17)
+Next, let f(x) := mˆN −1 and write its Fourier series as f(x) = (cid:80) f eikx. Remark
+⟨V⟩
+m
+(x)+εZN(x) k∈Z k
+that, from (3.18), f(x) has zero average, i.e., f = 0. Thus (3.18) reads
+0
+f
+λ = k ∀k ̸= 0, λ = 0. (3.19)
+k 0
+ik
+One can check that, since f ∈ C∞(T;R), then λ(x) := (cid:80) λ eikx, with {λ } given by (3.19)
+k∈Z k k k∈Z
+is a well defined, real valued and smooth function as well. By construction λ verifies (3.17),
+concluding the proof.
+4 Instability
+In this section we prove the second point of Theorem 1.5. As anticipated, the core of the proof is
+the construction of an escape function for h(x,ξ) = ξ⟨V⟩ (x), with V ∈ V (see (1.5)). This is
+m m,u
+done in Section 4.1, adapting the construction of [15] (see also [31]). Next, in section 4.2 we prove
+existence of unstable solutions performing first a normal form reduction as the one in Lemma 3.2
+and then a positive commutator estimate in which we exploit the properties of the escape function.
+4.1 Construction of the escape function
+In this section we consider a smooth function
+h(x,ξ) := ξX(x), (x,ξ) ∈ T∗T ≃ T×R, X ∈ C∞(T), (4.1)
+we assume that that X is non degenerate and has at least one zero (see Definition 1.3) and we
+construct an escape function for h. We denote by X the Hamiltonian vector field of h on T∗T,
+h
+that in coordinates reads
+X (x,ξ) = (X(x),−ξ∂ X(x)), ∀(x,ξ) ∈ T∗T, (4.2)
+h x
+and we denote by Φt (x,ξ) the flow of X on T∗T. Finally, for every f ∈ C∞(T∗T) we write the
+X h
+Poisson brackets betwheen h and f as
+{h,f} := ∂ h∂ f −∂ h∂ f.
+ξ x x ξ
+We now give the definition of escape function. For all this section we will use the notation
+T∗T\{0} = {(x,ξ) ∈ T∗T : ξ ̸= 0}.
+15
+
+[PAGE 16]
+Definition 4.1. We say that a smooth function f : T∗T\{0} → R is positively homogeneous of
+degree ρ if
+f(x,λξ) = λρf(x,ξ), ∀(x,ξ) ̸= 0, ∀ λ > 0.
+Definition 4.2 (Escape function). Let h : T∗T → R be as in (4.1). We say that a function
+a ∈ C∞(T∗T\{0}), positively homogeneous of degree one (see Definition 4.1) is an escape function
+for h if there exists some positive δ such that
+{h,a} ≥ δ|ξ|, ∀(x,ξ) ∈ T∗T\{0}. (4.3)
+The main results of this section is the following proposition.
+Proposition 4.3. Let X ∈ C∞(T) and suppose that X has at least one zero and that all the zeroes
+are non degenerate (see Definition 1.3). Then the function h defined in (4.1) admits an escape
+function in the sense of Definition 4.2. Moreover, there exists an open subset W ⊂ T such that
+|ξ|
+a(x,ξ) ≤ − , ∀x ∈ W. (4.4)
+2
+Dynamical properties. In order to prove Proposition 4.3 we need some dynamical properties
+of the Hamiltonian flow induced by h(x,ξ) in (4.1), that we list in this section. First of all, we
+recall (see, for example, [32, Chapter 9]) that a smooth vector field is complete if it generates a
+global flow, or equivalently if, for every initial datum, the associated flow exists for all in times.
+We have the following result, for whose proof we refer to [42, Section 5.2].
+Lemma 4.4. Let h as in (4.1). Then the Hamiltonian vector field X (see (4.2)) is complete.
+h
+Remark 4.5. Denoting by Φt (x,ξ) = (Xt(x,ξ),Ξt(x,ξ)) the components of the flow of X in (4.2)
+X h
+with initial datum (x,ξ) ∈ T∗ hT, the following homogeneity property holds:
+(Xt(x,λξ),Ξt(x,λξ)) = (Xt(x,ξ),λΞt(x,ξ)), ∀λ ∈ R, ∀(x,ξ) ∈ T∗T, ∀t ≥ 0.
+We now identify global attractors and repellors for the flow. In particular, we show that the
+dynamics of X on T∗T is completely determined once the zeroes of X are known. To this aim let
+h
+us first introduce the following terminology:
+Definition 4.6 (Attractor-Repellor structure). We say that the flow Φt on T∗T has a global
+X
+attractor-repellor structure if there exist A, R closed invariant subsets of T h ∗T such that:
+for every (x,ξ) ∈ T∗T\R, Φt (x,ξ) → A as t → +∞,
+X
+h
+for every (x,ξ) ∈ T∗T\A Φt (x,ξ) → R as t → −∞.
+X
+h
+We denote the basins of attraction of A and R respectively as B(A) := T∗T \ (R) and B(R) :=
+T∗T\(A).
+Lemma 4.7. Let h(x,ξ) = ξX(x) and suppose that X has at least one zero, but does not have any
+degenerate zero (see Definition 1.3). Denote by
+K+ := {x ∈ T : X(x) = 0, X′(x) < 0} and K− := {x ∈ T : X(x) = 0, X′(x) > 0}, (4.5)
+16
+
+[PAGE 17]
+and by
+Γ+ := {(x,ξ) : x ∈ K+} ≃ K+ ×R and Γ− := {(x,ξ) : x ∈ K−} ≃ K− ×R. (4.6)
+Then the sets Γ+, Γ− and T := {ξ = 0} are invariant for the flow of X in (4.2). Moreover the
+h
+flow Φt has a global attractor-repellor structure (see Definition 4.6) with attractor Γ+ and repellor
+X
+Γ−. In h particular, for all (x ,ξ ) ∈ T∗T\(Γ+ ∪Γ−) we have
+0 0
+Φt (x ,ξ ) → Γ+, as t → +∞, and Φt (x ,ξ ) → Γ−, as t → −∞. (4.7)
+X 0 0 X 0 0
+h h
+Proof. First of all remark that, since X has no degenerate zeroes, then
+X−1(0) = K+ ∪K−.
+Moreover, using the explicit expression of X in (4.2), one can check that T , Γ+ and Γ− are the
+h
+only invariant sets for the flow. We now prove (4.7): let (x ,ξ ) ∈ T∗T\(Γ+∪Γ−) and recall that,
+0 0
+from Lemma 4.4, the flow Φt (x ,ξ ) exists for all t ∈ R. Thus, in order to prove (4.7) we have to
+X 0 0
+show that x(t) → K+ as t → h +∞ and x(t) → K− as t → −∞ (see (4.5) and (4.6)). This follows
+immediately from the fact that the dynamics of x(t) is determined by the one dimensional system
+x˙ = X(x) (see (4.2)) and from the definitions of K+ and K− in (4.5), thus we omit the details of
+this last part of the proof.
+Remark 4.8. From the structure of the flow described in Lemma 4.7 one can check that any conical
+neighborhood U+ of Γ+ is positively invariant for the flow (i.e., Φt (U+) ⊂ U+, for all t > 0) and
+X
+analogously any conical neighborhood of Γ− is invariant for the flowh at negative times.
+4.1.1 Construction of the escape function
+InthissectionweusethestructureoftheflowofX (see(4.2))describedinLemma4.7andthesets
+h
+defined therein ((4.5),(4.6)) to construct an escape function for h(x,ξ) in the sense of Definition
+4.2. We first construct a local escape function close to the zeroes of X and then we progressively
+extend it to the whole space.
+Lemma 4.9. Let h(x,ξ) = ξX(x) and suppose that X ∈ C∞(T) has at least one zero and is non
+degenerate (see Definition 1.3). There exist conical neighborhoods U± of Γ± (see (4.6)), δ > 0 and
+a smooth function k ∈ C∞(T∗T\{0}) such that
+k(x,ξ) = ±|ξ| on Γ±, and {h,k} ≥ δ|ξ|, ∀(x,ξ) ∈ U+ ∪U−. (4.8)
+Moreover the function k is positively homogeneous of degree one (see Definition 4.1) on its domain.
+Proof. Denote by {x ,...,x } the zeroes of X(x) and, using non-degeneracy of X, let ν :=
+1 n
+min |X′(x )| > 0. Let U ˜± ⊆ T be neighborhoods of K± in T (see (4.5)) to be fixed later, and let
+i i
+k ˜ ∈ C∞(T) be such that
+(cid:40)
+1 if x ∈ U ˜+
+k ˜ (x) = (4.9)
+−1 if x ∈ U ˜−.
+17
+
+[PAGE 18]
+Set k(x,ξ) := |ξ|k ˜ (x). Clearly k is positively homogeneous of degree one and k = ±|ξ| on Γ±.
+Moreover, computing {h,k}(x ) for any i ∈ {1,...,n} we also have
+i
+{h,k}(x ,ξ) = −|ξ|X′(x )k ˜ (x ) = |ξ||X′(x )| ≥ |ξ|ν, ∀i = 1,...,n,
+i i i i
+where for the last equality we have used (4.9) and the definition of K± in (4.5). Thus, up to
+choosing U ˜± small enough, we have by continuity {h,k} ≥ ν|ξ| on U+∪U− (where U± := U ˜±×R),
+2
+concluding the proof of (4.8) with δ := ν.
+2
+The next goal is to extend the local escape function k to the basins of attractions B(Γ±) :=
+T∗T \ Γ∓ (see Definition 4.6). To this aim we first need the following auxiliary function, which
+extends the Poisson brackets {h,k}, defined on U±, to a positive function defined on the whole
+T∗T.
+Lemma 4.10. There exists a smooth function m : T∗T\{0} → R, positively homogeneous of degree
+one, such that
+δ
+m(x,ξ) = {h,k}(x,ξ), ∀(x,ξ) ∈ U±, and m(x,ξ) ≥ |ξ|, ∀ (x,ξ) ∈ T∗T, (4.10)
+2
+where k, δ and U± are as in Lemma 4.9.
+Proof. Let U± be the conical neighborhoods of Γ± given by Lemma 4.9. Denote by U ˜± ⊂ T the
+neighborhoods of K± obtained projecting U±, i.e. U ˜± := {x ∈ T : (x,ξ) ∈ U±, ∀ξ ∈ R}. Then it
+is possible to define m˜ : T → R, a smooth function satisfying
+δ
+m˜(x) = {h,k}(x,1) ∀ x ∈ (U+ ∪U−) and m˜ ≥ ∀ x ∈ T. (4.11)
+2
+This can be done since, from (4.8), it possible to extend {h,k}(x,1) in a smooth way outside U ˜±,
+preserving positivity as in (4.11). Finally, we define m : T∗T\{0} → R extending m˜ by homogeneity,
+i.e. m(x,ξ) := m˜(x)|ξ|, for all (x,ξ) ∈ T∗T, obtaining that m is a positively homogeneous function
+of degree one and satisfies (4.10).
+We can now extend the local escape functions to the sets B(Γ±) := T∗T\Γ∓ (see Definition
+4.6). In the next Lemma we write z := (x,ξ) ∈ T∗T for simplicity in the notation.
+Lemma 4.11. Let z = (x,ξ) ∈ B(Γ±) and define
+(cid:104) (cid:90) t (cid:105)
+ℓ±(z) := lim k(Φt (z))− m(Φs (z))ds , (4.12)
+X X
+t→±∞ h h
+0
+where k is given by Lemma 4.9 and m by Lemma 4.10. Then
+(i) ℓ± are well defined on B(Γ±), smooth, positively homogeneous of degree one and ℓ± = k on
+Γ±;
+(ii) ℓ± are escape functions on B(Γ±). In particular, let δ > 0 be given by Lemma 4.9, then
+δ
+{h,ℓ±} ≥ |ξ|, ∀z ∈ B(Γ±). (4.13)
+2
+18
+
+[PAGE 19]
+Proof. We prove the statement with +.
+Let z ∈ B(Γ+) and let t (z) ≥ 0 be such that Φt0(z)(z) ∈ U+, with U+ the neighborhood of Γ+
+0 X
+defined in Lemma 4.9. By Definition 4.6 of B(Γ+) h, t (z) is finite. We show that for any t > t ,
+0 0
+the argument of the limit in (4.12) is constant. Since the set U+ is positively invariant for the
+flow of X (see Remark 4.8), we have m(Φt (z)) = {h,k}(Φt (z)) for any t ≥ t (z) (recall (4.10)).
+h X X 0
+Therefore, for t ≥ t (z) one has h h
+0
+(cid:90) t (cid:90) t0(z) (cid:90) t
+k(Φt (z))− m(Φs (z))ds = k(Φt (z))− m(Φs (z))ds− {h,k}(Φs (z))ds
+X X X X X
+h h h h h
+0 0 t0(z)
+(cid:90) t0(z)
+=k(Φt (z))− m(Φs (z))ds−k(Φt (z))+k(Φt0(z)(z))
+X h X h X h X h
+0
+(cid:90) t0(z)
+=− m(Φs (z))ds+k(Φt0(z)(z)), (4.14)
+X h X h
+0
+and thus the argument of the limit is definitely constant, proving that ℓ+ is well defined. Moreover,
+if z ∈ Γ+, then t (z) = 0 and (4.14) reads ℓ+(z) = k(z).
+0
+Smoothness: fix z ∈ B(Γ+) and let V ⊂ B(Γ+) be a neighborhood of z . We observe that, from
+0 z0 0
+the global picture of the flow of X in Lemma 4.7 and Remark 4.8, there exists t (V ) > 0, possibly
+h 1 z0
+larger than t (z ), such that Φt (z) ∈ U+ for all z ∈ V and t ≥ t (V ). Then, by (4.14), on the
+set V the fu
+0
+nct
+0
+ion ℓ+ reduces
+X
+tho
+z0 1 z0
+z0
+ℓ+(z) = −
+(cid:90) t1(Vz0 )
+m(Φs (z))ds+k(Φ t1(Vz0 ) (z)), ∀z ∈ V , (4.15)
+X h X h z0
+0
+which is smooth.
+Homogeneity: Using remark 4.5 and recalling the homogeneity properties of m and k given in
+Lemma 4.10 and 4.9 respectively, then one can directly check from the definition of ℓ+ in (4.12)
+that ℓ+(x,λξ) = λℓ+(x,ξ), for all λ > 0, proving that ℓ+ is positively homogeneous of degree one.
+(ii) Given z ∈ B(Γ+) and V ⊂ B(Γ+) a small neighborhood of z , let t (V ) as above. We have
+0 z0 0 1 z0
+{h,ℓ+}(z) (4 = .15) {h,k ◦Φ t1(Vz0 ) }(z)−
+(cid:90) t1(Vz0 )
+{h,m◦Φs (z))}ds
+X h X h
+0
+= {h,k}(Φ t1(Vz0 ) (z))−
+d (cid:12)
+(cid:12)
+(cid:90) t1(Vz0 )
+m(Φt+s(z))ds
+X
+h
+dt(cid:12)
+t=0 0
+X
+h
+= {h,k}(Φ
+t1(Vz0 )
+(z))−m(Φ
+t1(Vz0 )
+(z))+m(z)
+X X
+h h
+(4.10) δ
+= m(z) ≥ |ξ|,
+2
+concluding the proof.
+Finally we conclude the construction gluing together the functions ℓ+ and ℓ− of Lemma 4.11.
+Lemma 4.12. Given σ > 0 sufficiently small, there exists a smooth function η : T → R, satisfying
+σ
+η (K+) ≡ 1, η (K−) ≡ 0, and such that
+σ σ
+(cid:12) (cid:12)
+(cid:12) (cid:12) d | η [Xt(x,ξ)] (cid:12) (cid:12) < σ, ∀(x,ξ) ∈ T×R. (4.16)
+t=0 σ
+(cid:12)dt (cid:12)
+19
+
+[PAGE 20]
+where we recall the notation in Remark 4.5 for the components of the flow of X .
+h
+Proof. Recalling the definition of K− in (4.5), let U ˜− ⊆ T be an open neighborhood of K−. Using
+again the dynamics of Xt(x,ξ) (see (4.2)), we deduce that for any x ∈/ K+ ∪ K− there exists a
+unique t ∈ R such that X−tx(x,ξ) ∈ ∂U ˜− (see Remark 4.8). Define then
+x
+
+t , x ∈ T\(K+ ∪K−)
+  x
+t˜(x) := +∞, x ∈ K+ (4.17)
+
+−∞, x ∈ K−.
+Remark that for any t ∈ R one has
+t˜(Xt(x,ξ)) = t˜(x)+t. (4.18)
+Next take a smooth non-decreasing function ϕ : R → R, such that
+σ
+
+0, τ ≤ −σ
+
+
+ϕ (τ) := στ, σ < τ ≤ σ−1 −σ and sup|ϕ′ (τ)| ≤ 10σ. (4.19)
+σ σ
+ τ∈R
+1, τ > σ−1 +σ,
+We now prove that the function η claimed by the lemma is η (x) := ϕ (t˜(x)), for all x ∈ T, with
+σ σ σ
+10
+t˜defined in (4.17) and ϕ in (4.19). First of all notice that, from the definition of t˜in (4.17), if
+σ
+x ∈ K+ then η (x) = 1 1a0nd analogously if x ∈ K−, then η (x) = 0. Next notice that, for any
+σ σ
+(x,ξ) ∈ T×R we have:
+(cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12) (cid:12) (cid:12)d d t | t=0 η σ [Xt(x,ξ)] (cid:12) (cid:12) (cid:12) = (cid:12) (cid:12) (cid:12)d d t | t=0 ϕ 1 σ 0 (t˜(Xt(x,ξ))) (cid:12) (cid:12) (cid:12) (4 = .18) (cid:12) (cid:12) (cid:12)d d t | t=0 ϕ 1 σ 0 (t˜(x)+t) (cid:12) (cid:12) (cid:12) = (cid:12) (cid:12) (cid:12) ϕ′ 1 σ 0 (t˜(x)) (cid:12) (cid:12) (cid:12) (4 < .19) σ.
+This proves point (ii) and concludes the proof of the Lemma.
+We can now conclude the proof of Proposition 4.3.
+Proof of Proposition 4.3. Define, for σ > 0 sufficiently small and to be fixed later,
+a(x,ξ) := η (x)ℓ+(x,ξ)+(1−η )ℓ−(x,ξ),
+σ σ
+with η defined in Lemma 4.12 and ℓ+ and ℓ− in Lemma 4.11. First of all notice that a is well
+σ
+defined, since η (x) = 0 for all (x,ξ) ∈ Γ−, where ℓ+ is not defined and analogously (1−η )(x) = 0
+σ σ
+for all (x,ξ) ∈ Γ+ where ℓ− is not defined. Next remark that a is smooth in T∗T\{0}, since both
+ℓ± and η are and, from the homogeneity properties of η and ℓ±, we infer that a is positively
+σ σ
+homogeneous of degree one.
+Next we show property (4.4). We remark that a(x,ξ) = −|ξ| on Γ−: indeed, η = 0 on K− from
+σ
+Lemma 4.12 and putting together (4.8) and point (i) of Lemma 4.11, we get ℓ−(x,ξ) = k(x,ξ) =
+−|ξ| on Γ−. Thus from continuity of a there exists W neighborhood of K− such that (4.4) holds
+for all x ∈ W.
+We are left to prove (4.3). We have
+(4.13) δ
+{h,a} = {h,η }ℓ+ +{h,ℓ+}η +{h,ℓ−}(1−η )−{h,η }ℓ− ≥ |ξ|+{h,η }(ℓ+ −ℓ−). (4.20)
+σ σ σ σ σ
+2
+20
+
+[PAGE 21]
+Finally, remark that
+d
+{h,η }(x,ξ) = X(x)η′(x) = | η (Xt(x,ξ)),
+σ σ dt t=0 σ
+thus using (4.16) we have |{h,η }| < σ and this gives
+σ
+(cid:12) (cid:18) (cid:19)(cid:12) (cid:18) (cid:19)
+(4.20) δ (cid:12) ξ (cid:12) δ
+{h,a} ≥ |ξ|−|{h,η }||ξ|max(cid:12)(ℓ+ −ℓ−) x, (cid:12) = |ξ| −Cσ ,
+σ
+2 T (cid:12) |ξ| (cid:12) 2
+(cid:124) (cid:123)(cid:122) (cid:125)
+=:C
+where for this last inequality we have used homogeneity of ℓ±. In conclusion, choosing σ < δ we
+4C
+obtain (4.3) with δ ⇝ δ.
+4
+4.2 Energy estimate
+We are now in position to prove the second point of Theorem 1.5. To do so, we need to first trans-
+form equation (1.1) in a new transport equation, having ⟨V⟩ (x) as leading transport term (recall
+m
+Definition 1.1). Precisely, given any V ∈ V , we apply Lemma 3.2 with N = 1 (see Remark 3.3):
+m,u
+there exists ε (V) > 0 and for every 0 < ε < ε (V) a 2π-periodic, linear transformation Ψ (t),
+1 1 1,ε
+such that, given u(t,x) solution of equation (1.1) and defining u (t,x) as u(t,x) = Ψ (t)u (t,x),
+1 1,ε 1
+then u (t,x) solves
+1
+∂ u = Opw(iξ(ε⟨V⟩ (x)+ε2W(t,x)))u (t,x), (4.21)
+t 1 m 1
+for some W ∈ C∞(T2;R). Moreover, the transformation Ψ (t) : Hs → Hs is bounded for any
+1,ε
+s ∈ R with bounded inverse. We now show that there exists u ∈ C∞(T2) such that, if u (t,x) is
+10 1
+the solution of (4.21) satisfying u (0,x) = u (x), then for every s > 1 we have
+1 10
+∥u (t)∥ ≥ δ ˜ eεδ2t∥u ∥ , ∀t ∈ R, (4.22)
+1 s 1 10 s
+for some δ ˜ ,δ > 0. Remark that, from boundedness of the transformation Ψ and of its inverse,
+1 2 1,ε
+this implies inequality (1.8), concluding the proof. Thus in the rest of this section we prove (4.22).
+Energy Estimate. In order to prove (4.22) first recall that, since V ∈ V , we can apply
+m,u
+Proposition 4.3 to h(x,ξ) = ξ⟨V⟩ (x): denote by a(x,ξ) ∈ C∞(T∗T\{0}) the escape function for
+m
+h(x,ξ) constructed in Proposition 4.3. We start by associating a symbol a˜ ∈ S1(T) (see (2.1)) to
+the escape function: take χ ∈ C∞(T∗T;[0,1]), satisfying χ(x,ξ) = 1 for all |ξ| ≤ 1 and χ(x,ξ) = 0
+c 2
+for all |ξ| ≥ 1 and define
+a˜(x,ξ) = (1−χ)(x,ξ)a(x,ξ), ∀(x,ξ) ∈ T×R. (4.23)
+Clearly a˜ ∈ C∞(T∗T) and a˜ = a on |ξ| ≥ 1. Using the homogeneity of a one can check that a˜ ∈ S1.
+We now use a virial argument like in [38]: given any u (t,x) solution of (4.21), we define
+1
+A(t) := ⟨Opw(−a˜)u (t),u (t)⟩ ∀t ∈ R. (4.24)
+1 1 L2(T)
+We have the following result:
+21
+
+[PAGE 22]
+Lemma 4.13. Let u (t,x) be a solution of equation (4.21) with initial condition u (0,x) = u (x).
+1 1 10
+There exist constants δ ,β > 0 such that
+2 ε,W,a˜
+(cid:16) (cid:17)
+A ˙ (t) ≥ ε δ A(t)−β ∥u ∥2 , ∀t ∈ R, (4.25)
+2 ε,W,a˜ 10 L2(T)
+where A(t) is defined in (4.24).
+Before proving Lemma 4.13 let us remark that, integrating inequality (4.25) one obtains
+(cid:18) (cid:19)
+β
+A(t) ≥ eεδ2t A(0)− ε,W,a˜ ∥u ∥2 . (4.26)
+δ
+10 L2(T)
+2
+On the other hand, using Cauchy-Schwarz inequality and property (2.2), we find C > 0 such that
+a˜
+(4.24) (2.2)
+A(t) ≤ ∥Opw(−a˜)u (t)∥ ∥u (t)∥ ≤ C ∥u (t)∥ ∥u ∥ , (4.27)
+1 L2(T) 1 L2(T) a˜ 1 H1 10 L2(T)
+where in the last inequality we used that, for any solution u (t,x) of (4.21) we have conservation of
+1
+the L2-norm of the solution, i.e., ∥u (t)∥ = ∥u ∥ , for every t ∈ R, due to skewadjointness
+1 L2(T) 10 L2(T)
+of the operator Opw(iξ(ε⟨V⟩ (x) + ε2W(t,x))) (see (4.21). Thus putting together (4.26) and
+m
+(4.27) we have
+(cid:18) (cid:19)
+(cid:16) (cid:17)−1 β
+∥u (t)∥ ≥ C ∥u ∥ eεδ2t A(0)− ε,W,a˜ ∥u ∥2 . (4.28)
+1 H1 a˜ 10 L2(T) δ 10 L2(T)
+2
+In the next paragraph we will show how to find u ̸= 0 such that
+10
+(cid:18) (cid:19)
+β
+A(0)− ε,W,a˜ ∥u ∥2 =: c > 0. (4.29)
+δ
+10 L2(T) 0
+2
+This would conclude the proof of (4.22) for s = 1 since using (4.29), then (4.28) gives (4.22), with
+δ ˜ := c (C ∥u ∥ )−1 > 0. Finally remark that ∥u∥ ≥ ∥u∥ for every s ≥ 1, thus exponential
+1 0 a˜ 10 L2(T) s 1
+blow up of the Sobolev norm of the solutions to (4.21) holds for any s ≥ 1. We now prove Lemma
+4.13.
+Proof of Lemma 4.13. First of all remark that, computing the time derivative of A(t) in (4.24)
+and using skewadjointness of Opw(iξ(ε⟨V⟩ (x)+ε2W(t,x))) in (4.21), we have
+m
+A ˙ (t) = (cid:10) [Opw(−a˜),Opw(iξ(ε⟨V⟩ (x)+ε2W(t,x)))]u ,u (cid:11) . (4.30)
+m 1 1 L2(T)
+Next, using results of symbolic calculus we have
+[Opw(−a˜),Opw(iξ(ε⟨V⟩ (x)+ε2W(t,x)))] (2 = .4) Opw({−a˜,ξ(ε⟨V⟩ (x)+ε2W(t,x))})+εB(t)
+m m
+= εOpw({ξ⟨V⟩ (x),a˜})+ε2Opw({ξW(t,x),a˜})+εB(t),
+m
+(4.31)
+withB(t) ∈ C∞(T,S0)boundedremainderresultingfrom(2.4). Sincea˜ ∈ S1, then{a˜,ξW(t,x)} ∈
+C∞(T,S1) (see (2.4)). In particular, denoting by M := max |{ξW(x),a˜(x,ξ)}| ≥ 0 one has
+W |ξ|=1
+Opw({ξW(t,x),a}) ≥ −M Opw(|ξ|). (4.32)
+W
+22
+
+[PAGE 23]
+Moreover, from boundedness of B(t) there exists C > 0 such that
+B
+⟨B(t)u ,u ⟩ ≥ −C ∥u ∥2 , ∀t ∈ R. (4.33)
+1 1 L2(T) B 1 L2(T)
+Recalling again that ∥u (t,x)∥ = ∥u (x)∥ and plugging (4.33), (4.32) and (4.31) in (4.30)
+1 L2(T) 10 L2(T)
+we get
+A ˙ (t) ≥ ε⟨Opw({ξ⟨V⟩ (x),a˜}−εM |ξ|)u ,u ⟩ −εC ∥u ∥2 , ∀t ∈ R. (4.34)
+m W 1 1 L2(T) B 10 L2(T)
+Thus we are left to show that there exists δ ,C ˜ > 0 such that
+2 a˜
+⟨Opw({ξ⟨V⟩ (x),a˜}−εM |ξ|)u ,u ⟩ ≥ δ A(t)−C ˜ ∥u ∥2 , ∀t ∈ R (4.35)
+m W 1 1 L2(T) 2 a˜ 10 L2(T)
+Indeed, putting together (4.35) and (4.34), we get (4.25) with β := C +C ˜ . To prove (4.35),
+ε,W,a˜ B a˜
+let χ ∈ C∞(T×R;[0,1]) be such that χ = 1 if |ξ| ≤ 1 and χ = 0 if |ξ| ≥ 2 and write
+1 c 1 1
+Opw({ξ⟨V⟩ (x),a˜}−εM |ξ|) = Opw(({ξ⟨V⟩ (x),a˜}−εM |ξ|)(1−χ ))
+m W m W 1
++Opw(({ξ⟨V⟩ (x),a˜}−εM |ξ|)χ ).
+m W 1
+Remark that, by (4.23), {ξ⟨V⟩ (x),a˜}(1−χ ) = {ξ⟨V⟩ (x),a}(1−χ ). Moreover, from point
+m 1 m 1
+6 of Lemma 2.1 we have Opw(({ξ⟨V⟩ (x),a˜} − εM |ξ|)χ ) ∈ Sρ, for any ρ < 0. In particular
+m W 1
+there exists C > 0 such that
+χ1
+⟨Opw({ξ⟨V⟩ (x),a˜}−εM |ξ|)u ,u ⟩ ≥ ⟨Opw(({ξ⟨V⟩ (x),a}−εM |ξ|)(1−χ ))u ,u ⟩
+m W 1 1 L2(T) m W 1 1 1 L2(T)
+−C ∥u ∥2 .
+χ1 1 L2(T)
+(4.36)
+We exploit now (4.3) and we apply Gårding inequality:
+(4.3)
+(2.5)
+⟨Opw(({ξ⟨V⟩ (x),a}−εM |ξ|)(1−χ ))u ,u ⟩ ≥ (δ−εM )⟨Opw((1−χ )|ξ|)u ,u ⟩−C ∥u ∥2 ,
+m W 1 1 1 W 1 1 1 G,1 1 L2(T)
+(4.37)
+where C > 0 is the constant resulting from Gårding inequality and δ > 0 is given by (4.3).
+G,1
+Recalling now the definition of a˜ in (4.23) and using the fact that a is positively homogeneous of
+degree one, there exists C > 0 such that a(x,ξ) ≥ −C |ξ| for all (x,ξ) ∈ T×R. Thus, applying
+2,a 2,a
+again Gårding inequality, we obtain:
+1
+⟨Opw((1−χ )|ξ|)u ,u ⟩ ≥ − ⟨Opw((1−χ )a)u ,u ⟩−C ∥u ∥2
+1 1 1
+C
+1 1 1 G,2 1 L2(T)
+2,a (4.38)
+1
+≥ − ⟨Opw(a˜)u ,u ⟩−(C +C )∥u ∥2 ,
+C 1 1 G,2 K 1 L2
+2,a
+where C > 0 is the constant resulting from Gårding inequality and C > 0 results from the
+G,2 K
+compact correction to pass from Opw((1−χ )a) to Opw(a˜).
+1
+Finally, plugging (4.38) and (4.37) in (4.36) and choosing 0 < ε < δ we obtain (4.35) with
+2MW
+C ˜ = C +C +C +C > 0 and δ := δ > 0 and concluding the proof.
+a˜ G,1 G,2 K χ1 2 2C2,a
+23
+
+[PAGE 24]
+Initial datum. In this section we prove that there exists u ∈ C∞(T), such that ∥u ∥ = 1
+10 10 L2(T)
+and
+β
+⟨Opw(−a˜)u ,u ⟩ − ε,W,a˜ > 0, (4.39)
+10 10 L2(T)
+δ
+2
+where the constants δ ,β are given by Lemma 4.13. This gives (4.29) and, as discussed above,
+2 ε,W,a˜
+concludes the proof of the second point of Theorem 1.5. To prove (4.39) we recall the property
+(4.4) of the escape function, and we define χ ∈ C∞(T;[0,1]), such that supp(χ ) ⊂ W, with W
+3 c 3
+given in (4.4). Next we define the family of functions
+χ (x)
+u (x) := 3 eiξ0x, ∀x ∈ T.
+ξ0
+∥χ ∥
+3 L2(T)
+We claim that there exist constants C ,C > 0 such that
+χ r
+⟨Opw(−a˜)u ,u ⟩ ≥ C |ξ |−C . (4.40)
+ξ0 ξ0 L2(T) χ 0 r
+Thus choosing ξ big enough, (4.40) proves (4.39) with u = u . To prove (4.40) first remark
+0 10 ξ0
+that, using symbolic calculus results in Lemma 2.1 we have
+1
+⟨Opw(−a˜)u ,u ⟩ (2 = .3) (cid:10) Opw(−a˜χ2)eiξ0x,eiξ0x (cid:11) +⟨Opw(r )u ,u ⟩ , (4.41)
+ξ0 ξ0 L2(T) ∥χ ∥2 3 L2(T) 0 ξ0 ξ0 L2(T)
+3 L2(T)
+where r ∈ S0(T) results from the remainders in the pseudodifferential operations. Next, recalling
+0
+the definition of a˜ in (4.23) and using (4.4) we obtain
+(cid:28) (cid:18) (cid:19) (cid:29)
+|ξ|
+(cid:10) (cid:11)
+Opw(−a˜χ2)eiξ0x,eiξ0x ≥ Opw (1−χ)χ2 eiξ0x,eiξ0x −C
+3 L2(T) 2 3 g
+L2(T)
+(cid:28) (cid:18) (cid:19) (cid:29)
+|ξ|
+(cid:10) (cid:11)
+= Opw (1−χ) χ eiξ0x,χ eiξ0x −C + Opw(r )eiξ0x,eiξ0x ,
+2 3 3 g 1 L2(T)
+L2(T)
+(4.42)
+where C > 0 is the constant resulting from the Gårding inequality and where for the last equality
+g
+we used again Lemma 2.1 and thus r ∈ S0(T) results from the remainders in the pseudodifferential
+1
+operations. Finally, using the definition of Weyl quantization and performing a direct computation
+one obtains
+(cid:28) (cid:18) (cid:19) (cid:29) (cid:90) (cid:18)(cid:90) (cid:19)
+|ξ| (4.23)
+Opw (1−χ) χ eiξ0x,χ eiξ0x ≥ |ξ| χ (y)χ (x)ei(ξ−ξ0)(x−y)dydx dξ.
+3 3 3 3
+2
+L2(T) |ξ|≥1 T2
+(4.43)
+Using the Fourier series of χ given by χ (x) = (cid:80) c eikx, one can check that
+3 3 k∈Z k
+(cid:90)
+(cid:88)
+χ (y)χ (x)ei(ξ−ξ0)(x−y)dydx = (2π)2 |c |2δ(ξ −ξ −k), (4.44)
+3 3 k 0
+T2
+k∈Z
+where δ(·) denotes the dirac-delta. Thus plugging (4.44) in (4.43), we obtain
+(cid:28) (cid:18) (cid:19) (cid:29) (cid:90)
+|ξ| (cid:88)
+Opw (1−χ) χ eiξ0x,χ eiξ0x ≥ (2π)2 |c |2 |ξ|δ(ξ −ξ −k)dξ
+3 3 k 0
+2
+L2(T)
+k
+|ξ|≥1
+(cid:88) (4.45)
+= (2π)2 |c |2|ξ +k|
+k 0
+k
+≥ 24 (2π)2|ξ |∥χ ∥2 −C ∥χ ∥2 .
+0 3 L2 0 3 1
+2
+
+[PAGE 25]
+Thus putting (4.45) and (4.42) in (4.41) we obtain (4.40) with C = (2π)2 and C resulting from
+χ r
+the sum of the constants C and C ∥χ ∥ and the remainders r and r (see (4.42) and (4.41)).
+g 0 3 1 0 1
+This concludes the proof. 2
+5 Genericity and conclusion of the proof of Theorem 1.5
+We now conclude proving Point 3 of Theorem 1.5. To this aim we first define the set
+R := {f ∈ C∞(T) : f(x) = 0 =⇒ f′(x) ̸= 0} ⊂ C∞(T), (5.1)
+of smooth non degenerate functions on T (see Definition 1.3). We have the following property:
+Lemma 5.1. The set R is open and dense in C∞(T) endowed with its Fréchet topology (i.e., the
+one induced by the family of seminorms (∥·∥ ) ).
+Ck k≥0
+Let us postpone the proof of this fact and first use it to conclude the proof. To this aim,
+consider the application
+F : C∞(T2) → C∞(T), F(V(t,x)) = ⟨V⟩ (x).
+m
+One can verify that F is linear and continuous. Moreover V ∪V = F−1(R). This immediately
+m,s m,u
+implies that V ∪ V is open. We now prove density of V ∪ V . To this aim, take any
+m,s m,u m,s m,u
+W ∈ C∞(T2), and consider its resonant average ⟨W⟩ (x) (recall Definition 1.1). From density of
+m
+the set R in (5.1), for every ε > 0 there exists V ∈ R such that d (V ,⟨W⟩ ) < ε. Thus,
+0 C∞(T) 0 m
+considering the function
+W (t,x) := V (x+mt)+(W(t,x)−⟨W⟩ (x+mt))
+0 0 m
+one finds that ⟨W ⟩ (x) = V (x) ∈ R by construction. Moreover,
+0 m 0
+d (W ,W) = d (V ,⟨W⟩ ) < ε,
+C∞(T2) 0 C∞(T) 0 m
+concluding the proof.
+We now sketch the proof Lemma 5.1.
+Proof of Lemma 5.1. We omit the proof of the fact that the set R is open, since it is a direct
+application of Sard’s Lemma and of the properties of the Fréchet topology (which ensures a control
+both on the C0 and C1 norms). We now prove that R is dense in C∞(T): take any function
+g ∈ C∞(T) \ R (this means that g has some degenerate zeroes). Using Sard’s Lemma, for any
+ε > 0, there exists ε ∈ [−ε,ε],regular value for g. Thus defining h(x) := g(x) − ε , we obtain
+0 0
+that d (h,g) = ε < ε. Moreover, the zeroes of h(x) are the points such that g(x) = ε , thus
+C∞(T) 0 0
+h′(x) = g′(x) ̸= 0, for all such x ∈ T since ε is a regular value for g. Thus h ∈ R concluding the
+0
+proof.
+25
+
+[PAGE 26]
+References
+[1] P. Baldi. Periodic solutions of fully nonlinear autonomous equations of Benjamin–Ono type. Annales
+de l’I.H.P. Analyse non linéaire, 30(1):33–77, 2013.
+[2] P. Baldi, M. Berti, E. Haus, R. Montalto. Time quasi-periodic gravity water waves in finite depth.
+Invent. Math. 214:739–911, 2018.
+[3] P. Baldi, M. Berti, R. Montalto. KAM for quasi-linear and fully nonlinear forced perturbations of
+Airy equation. Math. Ann. 359(1–2):471–536, 2014.
+[4] D. Bambusi, B. Grebert, A. Maspero, D. Robert. Growth of Sobolev norms for abstract linear
+Schrödinger Equations. JEMS, 2017.
+[5] D. Bambusi, B. Grébert, A. Maspero, D. Robert. Reducibility of the quantum harmonic oscillator in
+d-dimensions with polynomial time-dependent perturbation. Analysis & PDE, 11(3):775–799, 2018.
+[6] D.Bambusi,B.Grébert,A.Maspero,D.Robert,C.Villegas-Blas. LongtimedynamicsfortheLandau
+Hamiltonian with a time dependent magnetic field. EMS Surv. Math. Sci. 12(1):155–184, 2025.
+[7] D.Bambusi, B.Langella, R.Montalto. ReducibilityofNon-ResonantTransportEquationonTd with
+Unbounded Perturbations Annales Henri Poincaré, 20:1893–1929, 2019.
+[8] J. Bellissard. Stability and Instability in Quantum Mechanics. Trends and developments in the
+eighties (Bielefeld. 1982/1983) World Scientific, Singapore, 1-106, 1985.
+[9] J.Bourgain. OngrowthofSobolevnormsinlinearSchrödingerequationswithsmoothtimedependent
+potential. Journal d’Analyse Mathématique, 77(1):315–348, 1999.
+[10] A. Chabert. Weakly turbulent solution to Schrödinger equation on the two-dimensional torus with
+real potential decaying at infinity. Analysis & PDE, 18(8):2061–2080, 2025.
+[11] A.Chabert. AWeaklyTurbulentsolutiontothecubicNonlinearHarmonicOscillatoronR2 perturbed
+by a real smooth potential decaying to zero at infinity. Comm PDE, 49(3): 185-216, 2024.
+[12] Y. Chaubet, D. Han-Kwan, G. Rivière. Nonlinear chaotic Vlasov equations. ArXiv preprint,
+arXiv:2407.04426, 2024.
+[13] J. Colliander, M. Keel, G. Staffilani, H. Takaoka, T. Tao. Transfer of energy to high frequencies in
+the cubic defocusing nonlinear Schrödinger equation. Invent. Math., 181(1):39–113, 2010.
+[14] N. V. Dang, G. Rivière. Spectral analysis of Morse-Smale flows I: construction of the anisotropic
+spaces. Journal de l’Institut de Mathématiques de Jussieu, 19(5):1409–1465, 2020.
+[15] Y. C. de Verdière. Spectral theory of pseudodifferential operators of degree 0 and an application to
+forced linear waves. Analysis & PDE, 13(5):1521–1537, 2020.
+[16] Y.C.deVerdière, L.Saint-Raymond. Attractorsfortwo-dimensionalwaveswithhomogeneoushamil-
+tonians of degree 0. CPAM, 73(2):421–462, 2020.
+[17] J.-M. Delort. Growth of Sobolev norms for solutions of time dependent Schrödinger operators with
+harmonic oscillator potential. Comm PDE, 39(1):1–33, 2014.
+26
+
+[PAGE 27]
+[18] E. Faou, P. Raphaël. On weakly turbulent solutions to the perturbed linear harmonic oscillator.
+American Journal of Mathematics, 145(5): 1465–1507, 2023.
+[19] F. Faure, J. Sjöstrand. Upper Bound on Density of Ruelle Resonances for Anosov Flows. Communi-
+cations in Mathematical Physics, 308:325–364, 2011.
+[20] R. Feola, F. Giuliani, R. Montalto, M. Procesi. Reducibility of first order linear operators on tori via
+Moser’s theorem. J. Funct. Anal., 276(3):932-970, 2019. Corrigendum ibid. 279(2), Article ID 108542
+(2020).
+[21] P. Gérard, S. Grellier. The cubic Szegő equation and Hankel operators. Astérisque, (389):vi+112,
+2017.
+[22] P. Gérard, E. Lenzmann. The Calogero–Moser Derivative Nonlinear Schrödinger Equation. CPAM,
+77(10):4008-4062, 2024.
+[23] F. Giuliani, M. Guardia. Sobolev norms explosion for the cubic NLS on irrational tori. Nonlinear
+Analysis, 220, 2022. DOI:10.1016/j.na.2022.112865.
+[24] M. Guardia, E. Haus, Z. Hani, A Maspero, M. Procesi. Strong nonlinear instability and growth
+of Sobolev norms near quasiperiodic finite-gap tori for the 2D cubic NLS equation. JEMS,
+25(4):1497–1551, 2022.
+[25] M. Guardia, V. Kaloshin. Growth of Sobolev norms in the cubic defocusing nonlinear Schrödinger
+equation. JEMS, 17(1):71–149, 2015.
+[26] Z.Hani. Long-timeinstabilityandunboundedSobolevorbitsforsomeperiodicnonlinearSchrödinger
+equations. ARMA, 211(3):929–964, 2014.
+[27] Z. Hani, B. Pausader, N. Tzvetkov, N. Visciglia. Modified scattering for the cubic Schrödinger
+equation on product spaces and applications. Forum of Mathematics, Pi, 3:e4, 63, 2015.
+[28] E. Haus, A. Maspero. Growth of Sobolev norms in time dependent semiclassical anharmonic oscil-
+lators. J. Func. Anal. , 278(2), 108316, 2020.
+[29] S. Kuksin. Growth and oscillations of solutions of nonlinear Schrödinger equation. CMP, 178(2):265–
+280, 1996.
+[30] S. Kuksin. On turbulence in nonlinear Schrödinger equations. GAFA, 7(4):783–822, 1997.
+[31] B. Langella, A. Maspero, M.T. Rotolo. Growth of Sobolev norms for completely resonant quantum
+harmonic oscillators on R2. J. Differ. Equations, 433, 113221, 48 p., 2025.
+[32] J.M. Lee. Introduction to Smooth Manifolds. Graduate Texts in Mathematics. Springer, 2003.
+[33] T. Lefeuvre. Microlocal Analysis in Hyperbolic Dynamics and Geometry. Cours Spécialisés (SMF),
+to appear.
+[34] Z. Liang, J. Luo, Z. Zhao. Symplectic Normal Form and Growth of Sobolev Norm. J. Differ.
+Equations, 449, 113702, 2025.
+[35] A.Maspero. LowerboundsonthegrowthofSobolevnormsinsomelineartimedependentSchrödinger
+equations. MRL, 26(4):1197–1215, 2019.
+27
+
+[PAGE 28]
+[36] A. Maspero. Growth of Sobolev norms in linear Schrödinger equations as a dispersive phenomenon.
+Advances in Mathematics, 411:Paper No. 108800, 48, 2022.
+[37] A. Maspero. Generic transporters for the linear time-dependent quantum harmonic oscillator on R.
+IMRN, (14):12088–12118, 2023.
+[38] A. Maspero, F. Murgante. One dimensional energy cascades in a fractional quasilinear NLS. arXiv,
+arXiv:2408.01097, 2024.
+[39] A. Maspero, D. Robert. On time dependent Schrödinger equations: global well-posedness and growth
+of Sobolev norms. Journal of Functional Analysis 273(2):721-781, 2017.
+[40] G.Riviére,M.T.Rotolo. SobolevInstabilityforPerturbationofPeriodicTransportEquations. ArXiv
+preprint, arXiv:2510.17350, 2025.
+[41] M.A. Shubin. Pseudodifferential Operators and Spectral Theory. Springer Berlin Heidelberg, 2001.
+[42] K. Taira. Equivalence of Classical and Quantum completeness for Real Principal Type Operators on
+the Circle. ArXiv preprint, arXiv:2004.07547, 2024.
+[43] L. Thomann. Growth of Sobolev norms for linear Schrödinger operators. Ann. H. Lebesgue, 4:1595-
+1618, 2021.
+[44] M. Zworski. Semiclassical Analysis. Graduate Studies in Mathematics. American Mathematical Soc.,
+vol. 138, 2012.
+28

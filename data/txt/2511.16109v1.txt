@@ -1,0 +1,601 @@
+[PAGE 1]
+OBSTRUCTIONS TO CURVATURE OF MODULES OVER
+COHEN-MACAULAY RINGS
+TONYJ.PUTHENPURAKAL
+Abstract. Let(A,m)beaCohen-Macaulaylocalringwithresiduefieldk. If
+M isafinitelygeneratedA-modulethensetcurvA(M)=limsup
+n
+(cid:112)n β
+n
+A(M).
+WeshowthatundermildhypothesestheexistenceofasinglemoduleM with
+1 ≤ curv(M) < curv(k) imposes obstructions to both curv(k) and curv(M).
+Similarly we show that the condition TorA(M,N) = 0 for n ≫ 0 imposes
+n
+constraintsonbothcurv(M)andcurv(N).
+1. introduction
+Let(A,m)beaNoetherianlocalringwithresiduefieldk andletM beafinitely
+generated A-module. By ℓ(−) we denote the length function on A-modules. Let
+βA(M) = ℓ(TorA(M,k)) for n ≥ 0 be the nth-betti number of M. We set the
+n n
+curvature of M to be
+(cid:113)
+curv (M)=limsup n βA(M).
+A n
+n
+We drop the subscript A if it is clear from the context. It can be shown that
+curv(M)≤curv(k), see [2, 4.1.9] and curv(k)<∞; see [2, 4.1.5]. It can be shown
+that A is not a complete intersection if and only if curv(k)>1; see [2, 8.2.1].
+In this paper we study the set c(A) = {curvM | projdim M = ∞} when A is
+A
+Cohen-Macaulay and not a complete intersection. We note that c(A)⊆[1,curvk].
+Itisnotknownwhetherc(A)isafiniteset. Weshowthatifc(A)isnotasingleton
+set then under mild hypotheses it yields an obstruction of curv(k). We also show
+that if TorA(M,N) = 0 for n ≫ 0 then it imposes a constraint on curv(M) and
+n
+curv(N).
+1.1. Setup: Let (A,m) be a Cohen-Macaulay local ring of dimension d. Further
+assume A is NOT a complete intersection. Let
+d!
+e(A)= lim ℓ(A/mn) be the multiplicity of A.
+n→∞nd
+All modules considered will be finitely generated.
+Our first result is
+(cid:112)
+Theorem 1.2. (with hypotheses as in 1.1). Further assume that lim n β (k)
+n→∞ n
+exists. SupposethereexistsanA-moduleM withprojdim M =∞andcurv(M)<
+A
+curv(k). Then
+Date:November21,2025.
+2020 Mathematics Subject Classification. Primary13D02;Secondary13D40,13H10.
+Key words and phrases. Growth of resolutions, curvature, Cohen-Macaulay rings, Tor-
+vanishing,Ext-vanishing.
+1
+5202
+voN
+02
+]CA.htam[
+1v90161.1152:viXra
+
+[PAGE 2]
+2 TONYJ.PUTHENPURAKAL
+e(A)
+(1) curv(k)≤ −1.
+2
+(cid:112)
+(2) curv(M)< e(A)−1.
+Remark 1.3. All known examples of modules satisfy
+(cid:112) (cid:112)
+limsup n β (M)=liminf n β (M)
+n n
+n n
+and so in all known cases the limit exists. See [2, 4.3.6].
+1.4. WenotethatforanyCohen-MacaulaylocalringAitisknownthatcurv(k)≤
+e(A)−1; see [2, 4.2.7]. The bound is attained for the so called rings of minimal
+multiplicity, see [2, p. 50].
+As an easy consequence of Theorem 1.2 we obtain
+Corollary 1.5. (with hypotheses as in 1.2). Assume curv(k) > e(A)/2−1. If
+projdimM =∞ then curv(M)=curv(k).
+1.6. To study infinite injective resolutions the notion of injective curvature was
+introduced in the paper [1]. We define
+(cid:112)
+injcurv(M)=limsup n ℓ(Extn(k,M)).
+A
+n
+Our next result is also unexpected.
+Theorem 1.7. (with hypotheses as in 1.1). Let M,N be A-modules.
+(1) If TorA(M,N)=0 for i≫0 then
+i
+(a)
+(cid:112)
+min{curvM,curvN}≤ e(A)−1.
+(b) Further assume projdimM =projdimN =∞. Then
+e(A)
+max{curvM,curvN}≤ −1.
+2
+(2) If Exti (M,N)=0 for i≫0 then
+A
+(a)
+(cid:112)
+min{curvM,injcurvN}≤ e(A)−1.
+(b) Further assume projdimM =injdimN =∞. Then
+e(A)
+max{curvM,injcurvN}≤ −1.
+2
+As an easy consequence of Theorem 1.7 we obtain
+Corollary 1.8. (with hypotheses as in 1.2). Assume curv(k)>e(A)/2−1.
+(a) If TorA(M,N)=0 for all n≫0 then projdim M <∞ or projdim N <∞.
+n A A
+(b) If Extn(M,N)=0 for n≫0 then projdim M <∞ or injdim N <∞.
+A A A
+Example 1.9. Let(A,m)beaGorensteinlocalringwithe(A)=µ(m)−dimA+2.
+If h=µ(m)−dimA≥3 then it is not difficult to prove that curv(k)>e(A)/2−1,
+see [9, Theorem 2]. It follows that A is the so called AB-ring, i.e., Extn(M,N)=0
+A
+for n≫0 if and only if Extn(N,M)=0 for n≫0. This fact was first observed in
+A
+[4]
+1.10. WenotethattocomputecurvatureofamoduleM weneedtohaveknowledge
+of the asymptotic behaviour of betti numbers of a module. So the following result
+is also un-expected.
+
+[PAGE 3]
+OBSTRUCTIONS 3
+Theorem 1.11. (with hypotheses as in 1.1). Let i ≥ dimA − depthM. If
+0
+projdimM =∞ and
+β (M) e(A)
+i0+1 > −1,
+β (M) 1+curv(k)
+i0
+(cid:112)
+then curv(M)≥liminf n β (k).
+n n
+(cid:112)
+Remark 1.12. We note that liminf n β (k)>1, see [2, 8.2.1].
+n n
+We now describe in brief the contents of this paper. In section two we discuss
+some preliminaries. In section three we prove Theorem 1.2 and Corollary 1.5. In
+section four we prove Theorem 1.7. Finally in section five we prove Theorem 1.11.
+Remark 1.13. The main contribution of this paper is to guess the results. The
+proofs are not particularly hard.
+2. Preliminaries
+In this section we discuss a few preliminary results that we need.
+2.1. For most of our results we need that the residue field of A is infinite. For
+one particular application we need to assume that A is complete. Both these base
+changes are of the type (A,m)→(B,n) flat with mB =n. If the residue field of A
+is finite then we take B =A[X] . We note that the residue field of B is k(X)
+mA[X]
+which is infinite. If A is not complete then set B to be the completion of A.
+Let (A,m) → (B,n) be flat with mB = n. Set l = B/n. If M is an A-module
+then set M′ = M ⊗ B. We note that k′ = l. We have the following properties
+A
+which are well-knowm:
+(1) dimM = dimM′ and depth M = depth M′. In particular A is Cohen-
+A B
+Macaulay if and only if B is Cohen-Macaulay.
+(2) βA(M)=βB(M′) for all n≥0.
+n n
+(3) TorA(M,N)⊗ B = TorB(M′,N′) for all n ≥ 0. As B is faithfully flat
+n A n
+over A we obtain TorA(M,N)=0 if and only if TorB(M′,N′)=0.
+n n
+(4) Extn(M,N)⊗ B = Extn(M′,N′) for all n ≥ 0. As B is faithfully flat
+A A B
+over A we obtain Extn(M,N)=0 if and only if Extn(M′,N′)=0.
+A B
+(5) curv (M)=curv (M′) and injcurv (M)=injcurv (M′).
+A B A B
+(6) e(A)=e(B).
+2.2. The reason why we need the Cohen-Macaulay assumption is that we can
+reduce to dimension zero easily. To enable this effectively we need the notion of
+superficial elements. An element x ∈ m is said to be A-superficial if there exists
+non-negative integers c,n such that (mn+1: x)∩mc = mn for all n ≥ n . It is
+0 0
+well-known that superficial elements exist when the residue field of A is infinite.
+If depthA > 0 and x is A-superficial then x is A-regular and (mn+1: x) = mn for
+all n ≫ 0. Furthermore e(A) = e(A/(x)), cf. [6, Corollary 10]. We note that if
+dimA>0 and x is A-superficial then x∈m\m2.
+We need the following result.
+Lemma 2.3. Let (A,m) be a Noetherian local ring and let x∈m\m2 be A-regular.
+Set k =A/m and B =A/(x) Then
+(cid:112) (cid:112)
+(1) limsup n βA(k)=limsup n βB(k).
+n n n n
+(cid:112) (cid:112)
+(2) liminf n βA(k)=liminf n βB(k).
+n n n n
+
+[PAGE 4]
+4 TONYJ.PUTHENPURAKAL
+(cid:112) (cid:112)
+(3) If lim n βA(k) exists then so does lim n βB(k) and both are equal.
+n→∞ n n→∞ n
+Proof. (1) and (2): We have by [2, 3.3.5], βB(k)+βB (k) = βA(k) for all n ≥ 1.
+n n−1 n
+In particular βB(k)≤βA(k). So we have
+n n
+(cid:112) (cid:112) (cid:112) (cid:112)
+limsup n βA(k)≥limsup n βB(k) and liminf n βA(k)≥liminf n βB(k).
+n n n n n n n n
+By[3, Corollary3], wehaveβB(k)≥βB (k)foralln≥1. SoβA(k)≤2βB(k).
+√ n n−1 n n
+As lim n2=1 it follows that
+n
+(cid:112) (cid:112) (cid:112) (cid:112)
+limsup n βA(k)≤limsup n βB(k) and liminf n βA(k)≤liminf n βB(k).
+n n n n n n n n
+The result follows.
+(3) This follows from (1) and (2). □
+2.4. We will need the following easily proven fact. Let {a } and {b } be
+n n√≥0 n n≥0√
+sequences. Assume a
+n
+> 0 and b
+n
+> 0 for all n. If limsup
+n
+na
+n
+< liminf
+n
+nb
+n
+then lim a /b =0.
+n→∞ n n
+2.5. We will also need the following, see [7, 3.37]. Let {c } be a sequence of
+n n≥0
+positive numbers. Then
+c √ √ c
+lim
+n
+inf n
+c
++
+n
+1 ≤lim
+n
+inf nc
+n
+and lim
+n
+sup nc
+n
+≤lim
+n
+sup n
+c
++
+n
+1.
+2.6. By Ωi(M) we denote the ith-syzygy of M. Also µ(M) denotes the number of
+minimal generators of M.
+2.7. Let U,V be finite length modules. Set r(V)=ℓ(Hom (k,N)). Then
+A
+(1) ℓ(U ⊗V)≥µ(U)µ(V).
+(2) ℓ(Hom (U,V))⊇µ(U)r(V).
+A
+To see (1) we note that we have a surjective map U ⊗V →U ⊗V ⊗k. The result
+follows.
+(2) We have a surjection U →U/mU. This creates an inclusion
+Hom (U/mU,V)→Hom (U,V). The result follows.
+A A
+3. proof of Theorem 1.2 and Corollary 1.5
+We first give:
+Proof of Theorem 1.2. We first note that we may assume that the residue field of
+A is infinite, see 2.1. After taking appropriate syzygy we may also assume that M
+is maximal Cohen-Macaulay. We reduce to the case when dimA = 0 as follows.
+If dimA > 0 then as the residue field of A is infinite there exists an A-superficial
+element x. As A is Cohen-Macaulay we have depthA = dimA > 0. So x is A-
+regular. As M is maximal Cohen-Macaulay it is also M-regular. Set B = A/(x).
+WenotethatifFisaminimalfreeA-resolutionofM thenF⊗ B isaminimalfree
+A
+B-resolutionofM/xM. Socurv (M)=curv (M/xM). Wenotethatx∈m\m2.
+A B
+(cid:112)
+So by 2.3 we have lim sqrt[n]βB(k) exists and is equal to lim n βA(k).
+n→∞ n n→∞ n
+ThusitsufficestoprovetheresultforB. Iteratingwemayreducetothecasewhen
+dimA=0.
+(cid:112)
+Set curv(k) = α and let curv(M) = θ. We have θ < α and lim n βA(k) exists
+n
+(and so is equal to α). So by 2.4 we have limβ (M)/β (k)=0. Set X =Ωi(k).
+n n i
+We have an exact sequence 0 → Ω1(M) → Aβ0(M) → M → 0. Tensoring this
+exact sequence with X we obtain
+i
+0→kβi+1(M) →Ω1(M)⊗X →Xβ0(M) →M ⊗X →0.
+i i i
+
+[PAGE 5]
+OBSTRUCTIONS 5
+So we have by 2.7
+β (M)+β (M)ℓ(X )≥β (k)(β (M)+β (M)).
+i+ 0 i i 0 1
+So
+1
+ℓ(X )≥ (−β (M)+β (k)(β (M)+β (M))).
+i β (M) i+1 i 0 1
+0
+Similarly we obtain
+1
+ℓ(X )≥ (−β (M)+β (k)(β (M)+β (M))).
+i+1 β (M) i+2 i+1 0 1
+0
+We note that ℓ(X )+ℓ(X )=e(A)β (k). Adding the above two inequalities and
+i i+1 i
+dividing by β =β (k) we obtain
+i i
+1
+e(A)≥ (−(β (M)+β (M))/β +(β (M)+β (M))(1+β /β )).
+β (M) i+1 i+2 i 0 1 i+1 i
+0
+We take limsup on both sides. By our hypotheses and 2.4 we have
+limsup−(β (M)+β (M))/β =0.
+i+1 i+2 i
+i
+By 2.5 we have limsup β /β ≥α. So we obtain
+i i+1 i
+e(A)≥(1+β (M)/β (M))(1+α).
+1 0
+Replacing M by Ωi(M) we obtain
+e(A)≥(1+β (M)/β (M))(1+α).
+i+1 i
+Taking limsup and by 2.5 we obtain
+(*) e(A)≥(1+θ)(1+α).
+(1) We note that θ ≥1. So we have by (*)
+(1+α)≤e (A)/2.
+0
+The result follows.
+(2) As α>θ, by (*) we get e(A)>(1+θ)2. The result follows. □
+We now give
+Proof of Corollary 1.5. This follows from part (1) of Theorem 1.2. □
+Example 3.1. WegiveanexamplewhichshowsthattheassertionofCorollary1.5
+is sharp. Let (B,n) be a one dimensional Cohen-Macaulay local ring of minimal
+multiplicity with e(B)=h+1 with h≥2. Also assume that the residue field of B
+is infinite. Note B is not Gorenstein. Also, G(B)= (cid:76) nn/nn+1, the associated
+n≥0
+graded ring of B is Cohen-Macaulay, see [8]. We also note that curv (k) = h.
+B
+Let x ∈ n be B-superficial. Then the initial form x∗ of x is G(B)-regular, cf. [6,
+Theorem 8]. We let (A,m) = (B/(x2),n/(x2)). Then e(A) = 2e(B) = 2h+2. It
+is not difficult to prove that lim βA (k)/βA(k)=h. So by 2.5 we obtain that
+n→∞ n+1 n
+(cid:112)
+lim n βA(k) exists and is equal to h. We note that h = e(A)/2−1. Note
+n→∞ n
+M =A/(x) is a 1-periodic A-module. So curv (M)=1.
+A
+
+[PAGE 6]
+6 TONYJ.PUTHENPURAKAL
+4. Proof of Theorem 1.7
+We first give
+Proof of Theorem 1.7. (1) We assume projdimM = projdimN = ∞. We first
+reduce to the case when dimA = 0. Suppose dimA > 0. By Lemma 2.1 we can
+assume that the residue field of A is infinite. After taking sufficient high syzygies
+we can assume that M and N are both maximal Cohen-Macaulay A-modules. Let
+x ∈ m be A-superficial. Then x is also A-regular. Set B = A/(x). We note that
+e(B)=e(A). As M and N are MCM we get that x is both M and N-regular. The
+exact sequence 0 → N → N → N/xN → 0 yields TorA(M,N/xN) = 0 for i ≫ 0.
+i
+We have TorB(M/xM,N/xN) = TorA(M,N/xN) for all i ≥ 0, see [5, Lemma
+i i
+2, section 18]. So TorB(M/xM,N/xN) = 0 for i ≫ 0. We also note that if F
+i
+(respectively G) is a minimal free A resolution of M (respectively N) then F⊗ B
+A
+(respectivelyG⊗ B)isaminimalfreeBresolutionofM/xM (respectivelyN/xN).
+A
+So curv (M/xM) = curv (M) and curv (N/xN) = curv (N). Thus it suffices
+B A B A
+to prove the result for B. Iterating we can reduce to the case when dimA = 0.
+After taking a high syzygy of M we may assume that TorA(M,N)=0 for i>0.
+i
+We have an exact sequence 0→Ω1(N)→Aβ0(N) →N →0. Set M
+j
+=Ωj(M).
+As TorA(M,N) = 0 for all i > 0 we obtain after tensoring with M an exact
+i n
+sequence 0→M ⊗Ω1(N)→Mβ0(N) →M ⊗N →0. So we have by 2.7
+n n n
+β (N)ℓ(M )≥(β (N)+β (N))β (M).
+0 n 0 1 n
+So we have
+(cid:18) (cid:19)
+β (N)
+ℓ(M )≥ 1+ 1 β (M).
+n β (N) n
+0
+Similarly we obtain
+(cid:18) (cid:19)
+β (N)
+ℓ(M )≥ 1+ 1 β (M).
+n+1 β (N) n+1
+0
+We note that ℓ(M ) + ℓ(M ) = e(A)β (M). Adding the two equations and
+n n+1 n
+dividing by β (M) we obtain
+n
+(cid:18) (cid:19)(cid:18) (cid:19)
+β (N) β (M)
+e(A)≥ 1+ 1 1+ n+1 .
+β (N) β (M)
+0 n
+Taking limsup and by 2.5 we obtain
+(cid:18) (cid:19)
+β (N)
+e(A)≥ 1+ 1 (1+curv(M)).
+β (N)
+0
+Replacing N with Ωn(N) we obtain
+(cid:18) (cid:19)
+β (N)
+e(A)≥ 1+ n+1 (1+curv(M)).
+β (N)
+n
+Taking limsup and by 2.5 we obtain
+(*) e(A)≥(1+curv(N))(1+curv(M)).
+(a)IfprojdimM orprojdimN isfinitethenwehavenothingtoprove. Soassume
+(cid:112)
+projdimM =projdimN =∞. If min{curvM,curv(N)}> e(A)−1 then by (*)
+we obtain e(A)>e(A). This is a contradiction. The result follows.
+(b) As projdimM = projdimN = ∞ we have curv(M) ≥ 1 and curv(N) ≥ 1.
+The result follows easily from (*).
+
+[PAGE 7]
+OBSTRUCTIONS 7
+(2) We assume projdimM = injdimN = ∞. We first reduce to the case when
+dimA = 0. Suppose dimA > 0. By Lemma 2.1 we can assume that the residue
+field of A is infinite and that A is complete. So A has a canonical module ω. After
+takingsufficienthighsyzygieswecanassumethatM isamaximalCohen-Macaulay
+A-module. Let 0 → Y → X → N → 0 be a MCM approximation of N, i.e., X
+is maximal Cohen-Macaulay and injdimN < ∞. So we obtain Exti (M,X) ∼ =
+A
+Exti (M,N) = 0 for all i ≫ 0. We also note that injcurvX = injcurvN. Thus
+A
+replacing N by X we can also assume that N is a maximal Cohen-Macaulay A-
+module. Let x∈m be A-superficial. Then x is also A-regular. Set B =A/(x). We
+note that e(B) = e(A). As M and N are MCM we get that x is both M and N-
+regular. The exact sequence 0→N →N →N/xN →0 yields Exti (M,N/xN)=
+A
+0 for i ≫ 0. We have Exti (M/xM,N/xN) = Exti (M,N/xN) for all i ≥ 0, see
+B A
+[5, Lemma 2, section 18]. As argued before we have curv (M/xM) = curv (M).
+B A
+AlsoasExtn+1(k,N)∼ =Extn(k,N/xN)foralln≥0, see[5, Lemma2, section18],
+A B
+we obtain injcurv (N/xN)=injcurv (N). Thus it suffices to prove the result for
+B A
+B. IteratingwecanreducetothecasewhendimA=0. Aftertakingahighsyzygy
+of M we may assume that Exti (M,N)=0 for i>0.
+A
+Let
+I: 0→ωr0 →ωr1···→ωrn − ∂ →n ωrn+1 →···
+be a minimal injective resolution of N. Then note that Extn(k,N) = krn for all
+A
+n≥0. Set N
+n+1
+=image∂
+n
+. Set M
+n
+=Ωn(M). Let 0→N →ωr0 →N
+1
+→0. So
+for all n≥0 we have an exact sequence
+0→Hom (M ,N)→Hom(M ,ω)r0 →Hom (M ,N )→0.
+A n n A n 1
+So we have (see 2.7)
+r ℓ(M†)≥β (M)(r (N)+r (N )).
+0 n n 0 0 1
+We have ℓ(M†)=ℓ(M ) and r (N )=r (N)=r . So we have
+n n 0 1 1 1
+ℓ(M )≥(1+r /r ))β (M).
+n 1 0 n
+Similarly we obtain
+(cid:18) (cid:19)
+r
+ℓ(M )≥ 1+ 1 β (M).
+n+1 r n+1
+0
+We have ℓ(M )+ℓ(M ) = e(A)β (M). Adding the two equations and dividing
+n n+1 n
+by β (M) we obtain
+n
+(cid:18) (cid:19)(cid:18) (cid:19)
+r β (M)
+e(A)≥ 1+ 1 1+ n+1 .
+r β (M)
+0 n
+Taking lim sup and by 2.5 we obtain
+(cid:18) (cid:19)
+r
+e(A)≥ 1+ 1 (1+curv(M)).
+r
+0
+Replacing N by N we obtain
+j
+(cid:18) (cid:19)
+r
+e(A)≥ 1+ j+1 (1+curv(M)).
+r
+j
+Taking lim sup and by 2.5 we obtain
+(**) e(A)≥(1+injcurv(N))(1+curv(M)).
+
+[PAGE 8]
+8 TONYJ.PUTHENPURAKAL
+(a) If projdimM or injdimN is finite then we have nothing to prove. So assume
+(cid:112)
+projdimM = injdimN = ∞. If min{curvM,injcurv(N)} > e(A)−1 then by
+(**) we obtain e(A)>e(A). This is a contradiction. The result follows.
+(b) As projdimM = injdimN = ∞ we have curv(M) ≥ 1 and injcurv(N) ≥ 1.
+The result follows easily from (**). □
+We now give
+Proof of Corollary 1.8. (a) Suppose if possible projdimM = projdimN = ∞.
+Then by 1.5 we have curv(M) = curv(k) > e(A)/2 − 1. This contradicts the
+assertion of Theorem 1.7(1)(b). The result follows.
+(b)Suppose if possible projdimM = injdimN = ∞. Then by 1.5 we have
+curv(M) = curv(k) > e(A)/2 − 1. This contradicts the assertion of Theorem
+1.7(2)(b). The result follows. □
+5. Proof of Theorem 1.11
+We give
+Proof of Theorem 1.11. We note that Ωi0(M) is maximal Cohen-Macaulay. We
+replaceM byΩi0(M)andassumethatM ismaximalCohen-Macaulaywithinfinite
+projective dimension. We first note that we may assume that the residue field of A
+is infinite, see 2.1. We reduce to the case when dimA=0 as follows. If dimA>0
+then as the residue field of A is infinite there exists an A-superficial element x. As
+A is Cohen-Macaulay we have depthA = dimA > 0. So x is A-regular. As M is
+maximal Cohen-Macaulay it is also M-regular. Set B = A/(x). We note that if
+F is a minimal free A-resolution of M then F⊗ B is a minimal free B-resolution
+A
+of M/xM. So curv (M) = curv (M/xM). We note that x ∈ m\m2. So by
+A B
+(cid:112) (cid:112)
+2.3 we have liminf n βB(k) = liminf n βA(k) and curv (k) = curv (k). Thus
+n n n n B A
+it suffices to prove the result for B. Iterating we may reduce to the case when
+dimA=0.
+We have
+β (M) e(A)
+1 > −1.
+β (M) 1+curv(k)
+0
+(cid:112)
+We want to prove that curv(M)≥liminf n β (k).
+n
+(cid:112)
+Suppose if possible curv(M)<liminf n β (k). Set curv(k)=α and let
+n
+(cid:112)
+curv(M)=θ. We have θ <liminf n β (k). So by 2.4 we have limβ (M)/β (k)=
+n n n
+0. Set X =Ωi(k). By an argument identical to proof of Theorem 1.2 we have
+i
+e(A)≥(1+β (M)/β (M))(1+α).
+1 0
+So we get
+β (M) e(A)
+1 ≤ −1.
+β (M) 1+curv(k)
+0
+This contradicts our hypotheses. The result follows. □
+Example 5.1. We continue with our example in 3.1. We prove that I is an ideal
+of A with µ(I)≥2 then curv(A/I)=curv(k)=h. To see this we note that
+µ(I)/1=β (A/I)/β (A/I)≥2.
+1 0
+However
+e(A)
+−1=2(h+1)/(h+1)−1=1.
+curvk+1
+
+[PAGE 9]
+OBSTRUCTIONS 9
+(cid:112)
+It follows from Theorem 1.11 that curv(A/I)≥liminf n β (k)=h. But
+n n
+curv(A/I)≤curv(k)=h. The result follows.
+Also A/(x) has periodic resolution. Thus the result does not hold if µ(I)=1.
+References
+[1] L.L.Avramov,Moduleswithextremalresolutions,Math.Res.Lett.3(1996),no.3,319–328.
+[2] , Infinite free resolutions, Six lectures on commutative algebra (Bellaterra, 1996),
+1-118,Progr.Math.,166.Birkh¨auser,Basel(1998).
+[3] T.H.Gulliksen,Anoteonthehomologyoflocalrings.Math.Scand.21(1967),296–300.
+[4] C. Huneke and D. A. Jorgensen, Symmetry in the vanishing of Ext over Gorenstein rings,
+Math.Scand.93(2003),no.2,161–184.
+[5] H.Matsumura,Commutativeringtheory,2nded.,translatedfromtheJapanesebyM.Reid,
+Cambridge Studies in Advanced Mathematics, vol. 8, Cambridge University Press, Cam-
+bridge,1989.
+[6] T. J. Puthenpurakal, Hilbert-coefficients of a Cohen-Macaulay module, J. Algebra, 264,
+(2003),82–97.
+[7] W. Rudin, Principles of mathematical analysis, Third edition International Series in Pure
+andAppliedMathematics,McGraw-HillBookCo.,NewYork-Auckland-Du¨sseldorf,1976.
+[8] J. D. Sally, On the associated graded ring of a local Cohen-Macaulay ring, J. Math. Kyoto
+Univ.,17,(1977),19–21.
+[9] The Poincar´e series of stretched Cohen-Macaulay rings, Canadian J. Math, 32,
+(1980),1261-–1265.
+Department of Mathematics, IIT Bombay, Powai, Mumbai 400 076, India
+Email address: tputhen@gmail.com

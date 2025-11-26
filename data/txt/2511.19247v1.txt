@@ -1,0 +1,3186 @@
+[PAGE 1]
+MATRICIAL GAUSSIAN QUADRATURE RULES: SINGULAR CASE
+ALJAZˇ ZALAR1ANDIGORZOBOVICˇ2
+ABSTRACT. LetLbealinearoperatoronunivariatepolynomialsofboundeddegreetakingval-
+uesinrealsymmetricmatrices, whosemomentmatrixispositivesemidefinite. AssumethatL
+admitsapositivematrix-valuedrepresentingmeasureµ. Anyfinitelyatomicrepresentingmea-
+surewiththesmallestsumoftheranksofthematricialmassesiscalledminimal. Inthispaper,
+wecharacterizetheexistenceofaminimalrepresentingmeasurethatcontainsaprescribedatom
+withaprescribedrankofthecorrespondingmass,therebygeneralizingourrecentresult[ZZ25],
+whichaddressesthesameprobleminthecasewherethemomentmatrixispositivedefinite. As
+a corollary, we obtain a constructive, linear-algebraic proof of the strong truncated Hamburger
+matrixmomentproblem.
+1. INTRODUCTION
+In this paper we study matricial Gaussian quadrature rules for a linear operator L on uni-
+variate polynomialsof bounded degreewith values inreal symmetric matrices. We workin the
+setting where the truncated moment matrix (see (2.2)) is positive semidefinite and L admits a
+positive matrix-valued representing measure. More precisely, for a fixed real number t and an
+integer m ∈ N ∪ {0}, we characterize the conditions under which there exists a minimal rep-
+resenting measure for L that contains t in its support and whose corresponding mass has rank
+m. Our results extend the positive definite case treated in [ZZ25] to the singular setting. These
+resultswillbeimportantinsolvingthetruncatedunivariatematrixrationalmomentproblem,in
+analogy with the scalar case studied in [NZ25]. We present the positive semidefinite case sep-
+arately, since—unlike in the positive definite situation—the moment matrix exhibits nontrivial
+columnrelationsthat,duetoitsrecursivelygeneratedstructure,propagatetoneighboringblock
+columns on the right. This propagation significantly increases the technical complexity of both
+theconstructionandtheproofs.
+Leti,j ∈ Z,i ≤ j. Wewrite[i;j] := {i,i+1,...,j}. Forj ∈ N,[j] := [1;j] = {1,2,...,j}
+isusedforshort. Letk ∈ N∪{0}andp ∈ N. WedenotebyR[x] thevectorspaceofunivariate
+≤k
+polynomials of degree at most k and by S (R) the set of real symmetric matrices of size p×p.
+p
+Foragivenlinearoperator
+(1.1) L : R[x] → S (R)
+≤2n p
+denote its matricial moments by S := L(xi) for i ∈ [0;2n]. Assume that L admits a positive
+i
+S (R)-valuedmeasureµ(seeSubsection2.1),i.e.,
+p
+(cid:90)
+(1.2) L(p) = p dµ foreveryp ∈ R[x] .
+≤2n
+R
+Date:November25,2025.
+2020MathematicsSubjectClassification. Primary65D32,47A57,47A20,44A60;Secondary15A04,47N40.
+Key words and phrases. Gaussian quadrature, truncated matrix moment problem, representing measure, mo-
+mentmatrix.
+1SupportedbytheARIS(SlovenianResearchandInnovationAgency)researchcorefundingNo.P1-0288and
+grantsNo.J1-50002,J1-60011.
+2SupportedbytheARIS(SlovenianResearchandInnovationAgency)researchcorefundingNo.P1-0288.
+1
+5202
+voN
+42
+]AF.htam[
+1v74291.1152:viXra
+
+[PAGE 2]
+2
+Everymeasureµsatisfying(1.2)iscalledarepresentingmeasureforL. By[BW11,Theorem
+2.7.6],wheneverLhasarepresentingmeasure,thereisoneoftheformµ =
+(cid:80)ℓ
+δ A ,where
+j=1 xj j
+each 0 ̸= A ∈ S (R) is positive semidefinite, (cid:80)ℓ rankA = rankM(n) with M(n) being
+j p j=1 j
+a truncated moment matrix of (L(xi)) (see (2.2)) and δ stands for the Dirac measure
+i∈[0;2n] xj
+supported in x . Such a measure is called minimal because the total sum of the ranks of its
+j
+matricial masses is minimal among all representing measures for L. In this case (1.2) is equal
+to
+ℓ
+(cid:88)
+(1.3) L(p) = p(x )A foreveryp ∈ R[x] ,
+j j ≤2n
+j=1
+and(1.3)iscalledamatricialGaussianquadratureruleforL. Thepointsx arecalledatoms
+j
+of the measure µ. If x ,...,x are pairwise distinct, then for each j, the matrix A = µ({x })
+1 ℓ j j
+is called the mass of µ at x and its rank is called the multiplicity of x in µ, which we denote
+j j
+bymult x . Ifxisnotanatomofµ,thenmult x := 0.
+µ j µ
+Thecentralproblemofthispaperisthefollowing:
+Problem. Let L be as in (1.1) and assume that it admits a positive matrix-valued representing
+measure. Given t ∈ R and m ∈ N∪{0}, characterize the existence of a minimal representing
+measureµforLsuchthatmult t = m.
+µ
+ThemainresultofthepaperisthesolutiontotheProblemabove.
+Theorem 1.1. Let n,p ∈ N and L : R[x] → S (R) be a linear operator, which admits a
+≤2n p
+representingmeasure. Fixt ∈ Randm ∈ N∪{0}. LetT := L((x−t)i)fori ∈ [0;2n]and
+i
+M := (T )n+1 , M := (T ) .
+1 i+j−2 i,j=1 2 i+j−2 i=1,...,n,
+j=1,...,n+2
+Denotebyy thej–thcolumnofM andbyu thej–thcolumnofM . Let
+j 1 j 2
+kp+i−1
+(cid:110) (cid:88)
+A := i ∈ [p]: Thereexistsk ∈ [n]suchthaty = γ y forsomeγ ∈ Rand
+kp+i ℓ ℓ ℓ
+ℓ=p+1
+(k−1)p+i−1
+(cid:88) (cid:111)
+y ̸= δ y forallδ ∈ R
+(k−1)p+i ℓ ℓ ℓ
+ℓ=1
+and
+(n+1)p+i−1
+(cid:110) (cid:88)
+B := i ∈ [p]: u = γ u forsomeγ ∈ Rand
+(n+1)p+i ℓ ℓ ℓ
+ℓ=p+1
+np+i−1
+(cid:88) (cid:111)
+y ̸= δ y forallδ ∈ R .
+np+i ℓ ℓ ℓ
+ℓ=1
+Thenthefollowingstatementsareequivalent:
+(1) ThereexistsaminimalrepresentingmatrixmeasureµforLsuchthatmult t = m.
+µ
+(2) cardA ≤ m ≤ card(A∪B).
+
+[PAGE 3]
+3
+Moreover, writing B := {i ,i ,...,i } and {j ,j ,...,j } := [p]\B, the repre-
+1 2 cardB 1 2 p−cardB
+sentingmeasureisuniqueifandonlyif
+np+i−1
+(cid:110) (cid:88) (cid:111)
+B = i ∈ [p]: y ̸= δ y forallδ ∈ R ,
+np+i ℓ ℓ ℓ
+ℓ=1
+m = card(A∪B),
+(1.4)
+Ker(T ) ⊆ Ker(u u ... u )T,
+i+j−2 i=1,...,n, (n+1)p+i1 (n+1)p+i2 (n+1)p+i
+cardB
+j=2,...,n+1
+Ker(T ) ⊆ Ker(u u ... u )T.
+i+j−2 i=1,...,n, (n+1)p+j1 (n+1)p+j2 (n+1)p+j
+p−cardB
+j=2,...,n+1
+Remark 1.2. A special case of Theorem 1.1, corresponding to the situation where M is pos-
+1
+itive definite, was established in [ZZ25, Theorem 1.1]. Under this assumption we have A = ∅,
+and
+cardB = rank(T ) −(n−1)p
+i+j−2 i=1,...,n
+(1.5) j=2,...,n+1
+= rank(S −tS )n −(n−1)p,
+i+j−1 i+j−2 i,j=1
+wherethesecondequalityfollowsbyProposition2.7.(2),i.e.,inthenotationofProposition2.7
+wehave
+(J ⊗I )−T(T ) (J ⊗I )−1 = (S −tS )n ,
+ϕ p i+j−2 i=1,...,n ϕ p i+j−1 i+j−2 i,j=1
+j=2,...,n+1
+whereJ : Rn → Rn. Hence,
+ϕ
+rank(T ) = rank(S −tS )n .
+i+j−2 i=1,...,n i+j−1 i+j−2 i,j=1
+j=2,...,n+1
+Using (1.5), Theorem 1.1.(2) coincides with the statement of [ZZ25, Theorem 1.1.(2)] in the
+case M is positive definite. We also note that, in order to state [ZZ25, Theorem 1.1], it was
+1
+sufficient to use the localizing matrix (S − tS )n , since M was assumed to be
+i+j−1 i+j−2 i,j=1 1
+invertible. In the singular case, however, it is more convenient to work with the matrices M
+1
+and M , as this makes it possible to capture column dependencies within M as well. This
+2 1
+dependenciesareessentialfortheformulationofTheorem1.1.
+Inthecasem = 0,wecanaddanotherequivalencetoTheorem1.1.
+Theorem 1.3. Let n,p ∈ N and L : R[x] → S (R) be a linear operator, which admits a
+≤2n p
+representingmeasure. Fixt ∈ R. LetT := L((x−t)i)fori ∈ [0;2n],
+i
+(1.6) M := (T )n+1 , M := (T )n and M := (T )n .
+1 i+j−2 i,j=1 2 i+j−2 i,j=1 3 i+j i,j=1
+Denotebyy thej–thcolumnofM . Let
+j 1
+kp+i−1
+(cid:110) (cid:88)
+A := i ∈ [p]: Thereexistsk ∈ [n]suchthaty = γ y forsomeγ ∈ Rand
+kp+i ℓ ℓ ℓ
+ℓ=p+1
+(k−1)p+i−1
+(cid:88) (cid:111)
+y ̸= δ y forallδ ∈ R .
+(k−1)p+i ℓ ℓ ℓ
+ℓ=1
+Thefollowingstatementsareequivalent:
+(1) ThereexistsaminimalrepresentingmatrixmeasureµforLsuchthatmult t = 0.
+µ
+(2) A = ∅.
+(3) KerM = KerM .
+2 3
+UsingTheorem1.3weobtain[Sim06,Theorem3.3],whichisasolutiontoastrongtruncated
+matrixHamburgermomentproblem.
+
+[PAGE 4]
+4
+Corollary 1.4. Let n ,n ,p ∈ N and S ∈ S (R) for i ∈ [−2n ;2n ]. Then the following
+1 2 i p 1 2
+statementsareequivalent:
+(cid:82)
+(1) ThereexistsameasureµsuchthatS = xidµfori ∈ [−2n ;2n ].
+i R 1 2
+(cid:82)
+(2) ThereexistsafinitelyatomicmeasureµsuchthatS = xidµfori ∈ [−2n ;2n ].
+i R 1 2
+(3) Thereexistsaminimalrepresentingmeasureµsuchthat
+(cid:90)
+S = xidµ fori ∈ [−2n ;2n ].
+i 1 2
+R
+(4) (S )n2 ispositivesemidefiniteandKer(S )n2−1 = Ker(S )n2 .
+i+j i,j=−n1 i+j i,j=−n1 i+j i,j=−n1+1
+(5) (S )n2 ispositivesemidefiniteandforeverysequence{v }n1+n2−1 ⊂ Rp
+i+j i,j=−n1 k k=0
+n (cid:88)2−1 n (cid:88)2−1
+vT S v = 0 ifandonlyif vT S v = 0.
+j+n1 i+j i+n1 j+n1 i+j+2 i+n1
+i,j=−n1 i,j=−n1
+In [BKRSV20, Theorem 1.4], the authors solved the scalar version of the Problem in the
+nonsingular case (i.e., p = 1 in (1.1) and the moment matrix M(n) as in (2.2) is positive
+definite)intermsofsymmetricdeterminantalrepresentationsinvolvingmomentmatricesusing
+convex analysis and algebraic geometry. For an alternative proof using moment theory, and an
+extension to finitely many prescribed atoms, see [NZ+]. In [ZZ25, Theorem 1.1], we extended
+[BKRSV20,Theorem1.4]tothegeneralmatrixcase(i.e.,p ∈ N). Weremarkthat,inthescalar
+setting,therestrictiontopositivedefinitemomentmatricesM(n)isnatural. Specifically,when
+M(n) is positive semidefinite but not positive definite, the minimal representing measure is
+uniquelydetermined[CF91,Theorems3.9and3.10]. Thisuniquenesspropertydoesnotextend
+tothematrix-valuedcase,whenceaformulationoftheproblemwithpositivesemidefiniteM(n)
+remains relevant. Furthermore, this variant of the problem is technically more intricate and is
+addressedinthepresentpaper.
+In [FKM24], the authors described, for each t ∈ R, the set of all possible masses at t among
+all representing measures for L, addressing a question related to the Problem above. The mul-
+tivariate analogue of this problem was investigated in [MS24a,MS24b]. The main distinction
+ofourworkliesinthefactthatwefocusonminimalrepresentingmeasureswithafixedrank of
+themassatt.
+Theworks[DD02,DLR96,DS03]focusonthecomputationofatomsandmassesinmatricial
+Gaussian quadrature rules, where the moment S is fixed, and consequently, the minimal
+2n+1
+representingmeasureisunique. Thecorrespondingformulasareexpressedintermsofthezeros
+of the associated orthogonal matrix polynomial. A distinctive feature of our results is that we
+do not fix S a priori. Instead, we characterize the existence of a suitable S that yields
+2n+1 2n+1
+a minimal representing measure containing a prescribed atom with a prescribed multiplicity.
+In the proof, we explicitly construct such an S with the required properties, ensuring that
+2n+1
+the extended moment matrix M(n + 1) satisfies rankM(n + 1) = rankM(n) and admits an
+appropriateblockcolumnrelation(seeSubsection2.4).
+The techniques employed in [Sim06] to establish Theorem 1.4 rely on advanced operator-
+theoretic methods, involving the analysis of self-adjoint extensions of a certain linear operator
+that is not necessarily defined on the entire finite-dimensional Hilbert space of vector-valued
+Laurent polynomials. In contrast, the present paper provides a constructive, linear-algebraic
+proof, in the sense that the representing measures can be obtained explicitly by following the
+stepsoutlinedintheproofofTheorem1.1.
+1.1. Reader’s guide. In Section 2 we introduce the notation and some preliminary results. In
+Section 3 we prove the implication (2) ⇒ (1) of Theorem 1.1. In the last paragraph of the
+section we also prove the moreover part of Theorem 1.1. In Section 4 we prove the remaining
+
+[PAGE 5]
+5
+implication (1) ⇒ (2). Section 5 is devoted to the proof of Theorem 1.3, while Section 6 to
+Corollary1.4. Finally,inSection7wedemonstratethestatementofTheorem1.1onanumerical
+example.
+2. PRELIMINARIES
+Letm,m ,m ∈ N. WewriteM (R)forthesetofm ×m realmatricesandM (R) ≡
+1 2 m1×m2 1 2 m
+M (R) for short. For a matrix A ∈ M (R) we call the linear span of its columns a
+m×m m1×m2
+columnspace and denote it by C(A). We denote by I the identity m × m matrix and by
+m
+0 the zero m × m matrix, while 0 ≡ 0 for short. We use M (R[x]) to denote
+m1×m2 1 2 m m×m m
+m×mmatricesoverR[x]. TheelementsofM (R[x])arecalledmatrixpolynomials.
+m
+Letp ∈ N. ForA ∈ S (R)thenotationA ⪰ 0(resp.A ≻ 0)meansAispositivesemidefinite
+p
+(psd)(resp.positivedefinite(pd)). WeuseS⪰0(R)forthesubsetofallpsdmatricesinS (R).
+p p
+Given a polynomial p(x) ∈ R[x], we write Z(p(x)) := {x ∈ R: p(x) = 0} for the set of its
+zeros and by Z (p(x)) := Z(p(x))∩R the set of its real zeros. For a ∈ Z (p(x)) we denote
+R R
+bymult athevanishingorderofaasazeroofp(x).
+p(x)
+LetA ,k ∈ [i;j]begivenmatrices. Weuse
+k
+(cid:0) (cid:1)
+row(A ) ≡ row(A ,A ,...,A ) := A A ··· A
+k k∈[i;j] i i+1 j i i+1 j
+and
+ 
+A
+i
+A i+1
+col(A ) ≡ col(A ,A ,...,A ) :=  . 
+k k∈[i;j] i i+1 j  . 
+ . 
+A
+j
+fortherowvectorandthecolumnvectorwithentriesA ,respectively.
+k
+2.1. Matrixmeasures. LetBor(R)betheBorelσ-algebraofR. Wecall
+µ = (µ )p : Bor(R) → S (R)
+ij i,j=1 p
+ap×pBorelmatrix-valuedmeasuresupportedonR(orpositiveS (R)-valuedmeasure)if
+p
+(1) µ : Bor(R) → Risarealmeasureforeveryi,j ∈ [p]and
+ij
+(2) µ(∆) ⪰ 0forevery∆ ∈ Bor(R).
+ApositiveS (R)-valuedmeasureµisfinitelyatomicifthereexistsafinitesetM ∈ Bor(R)
+p
+such that µ(R \ M) = 0 or equivalently, µ = (cid:80)ℓ δ A for some ℓ ∈ N, x ∈ R, A ∈
+p j=1 xj j j j
+S⪰0(R). Wesayµisr–atomicif (cid:80)ℓ rankA = r.
+p j=1 j
+Let µ be a positive S (R)-valued measure and τ := tr(µ) = (cid:80)p µ denote its trace mea-
+p i=1 ii
+sure. Apolynomialf ∈ R[x]isµ-integrableiff ∈ L1(τ). Wedefineitsintegralby
+(cid:90) (cid:90)
+(cid:16) (cid:17)p
+f dµ := f dµ .
+ij
+R R i,j=1
+2.2. Riesz mapping. One can define L as in (1.1) by a sequence of its values on monomials
+xi, i ∈ [0;2n]. Throughout the paper we will denote these values by S := L(xi). If S :=
+i
+(S ,S ,...,S ) ∈ (S (R))2n+1 is given, then we denote the corresponding linear mapping on
+0 1 2n p
+R[x] byL andcallitaRieszmappingofS.
+≤2n S
+
+[PAGE 6]
+6
+2.3. Momentmatrixanditscolumndependencies. Forn ∈ Nand
+(2.1) S ≡ S(2n) := (S ,S ,...,S ) ∈ (S (R))2n+1,
+0 1 2n p
+wedenoteby
+1 X X2 ··· Xn
+ 
+1 S S S ··· S
+0 1 2 n
+ . . . . 
+X  S S . . S 
+1 2 n+1
+ 
+(2.2) M(n) ≡ M S (n) := (cid:0) S i+j−2 (cid:1)n i, + j= 1 1 = X2    S 2 . . . . . . . . . . . .   
+.  . . . . 
+.  . . . . 
+. . . . . S
+ 2n−1 
+Xn S S ··· S S
+n n+1 2n−1 2n
+thecorrespondingn–thtruncatedmomentmatrix. Wewrite
+(2.3) Xi := col(S ) .
+i+ℓ ℓ∈[0;n]
+Remark 2.1. Further, we will also use Xi to denote the i–th block column of the largest mo-
+S
+mentmatrix,fullydeterminedbyS.
+In the notation (2.3), we have M(n) = row(Xi) . Let us denote the columns of each
+i∈[0;n]
+blockXi byx(i) ,i.e.,
+j
+(cid:16) (cid:17)
+(2.4) Xi = x(i) x(i) ··· x(i) = row(x(i)) .
+1 2 p j j∈[p]
+For i ∈ [0;n] let Dep(Xi) ≡ Dep(Xi) be the set of all indices j ∈ [p] for which the column
+S
+x(i) isinthespanofthepreviouscolumnsofthematrixM(n),i.e.,
+j
+(cid:110) (cid:16) (cid:17)(cid:111)
+(2.5) Dep(Xi) := j ∈ [p]: x(i) ∈ C row(Xk) row(x(i)) .
+j k∈[0;i−1] k k∈[j−1]
+Similarly, for i ∈ [n] let Dep (Xi) ≡ Dep (Xi) be the set of all indices j ∈ [p] for which the
+1 1 S
+column x(i) is in the span of all previous columns of the matrix M(n) starting from the block
+j
+columnX1,i.e.,
+(cid:110) (cid:16) (cid:17)(cid:111)
+(2.6) Dep (Xi) := j ∈ [p]: x(i) ∈ C row(Xk) row(x(i)) .
+1 j k∈[i−1] k k∈[j−1]
+DefineDep (X0) := ∅. NotethatDep (Xi) ⊆ Dep(Xi)foreachi ∈ [0;n]. Further,let
+1 1
+DepN(X0) := Dep(X0),
+DepN(Xi) := Dep(Xi)\Dep(Xi−1) for i ∈ [n],
+(2.7) DepN (X0) := ∅,
+1
+DepN (Xi) := Dep (Xi)\Dep(Xi−1) for i ∈ [n],
+1 1
+DepN (Xi) := DepN(Xi)\DepN (Xi) for i ∈ [0;n].
+0 1
+2.4. EvaluationofamatrixpolynomialonM(n). LetS beasequenceasin(2.1)andM(n)
+itscorrespondingmomentmatrix. Givenamatrixpolynomial
+n
+(cid:88)
+(2.8) P(x) = xiP ∈ M (R[x]),
+i p
+i=0
+
+[PAGE 7]
+7
+the evaluation P(X) on M(n) is a matrix, obtained by replacing each monomial of P by the
+correspondingcolumnofM(n)andmultiplyingitwiththematrixcoefficientsP fromtheright,
+i
+i.e.,
+n
+(cid:88)
+P(X) ≡ P(X ) := XiP = X0P +X1P +···+XnP ∈ M (R),
+S S i S 0 S 1 S n (n+1)p×p
+i=0
+where Xi are as in (2.3) above. If P(X) = 0 , then we say P(x) is a block column
+(n+1)p×p
+relationofM(n).
+GivenamatrixpolynomialP(x)asin(2.8),wewrite
+(2.9) coef(P(x)) := col(P )
+i i∈[0;n]
+todenotethevectorofitsmatrixcoefficients.
+A moment matrix M(n) is block–recursively generated if for every block column relation
+P(x) = (cid:80)j xiP ∈ M (R[x]), 0 ≤ j < n, of M(n), the matrix polynomial (xP)(x) =
+i=0 i p
+(cid:80)j xi+1P isalsoablockcolumnrelationofM(n).
+i=0 i
+2.5. SolutiontothetruncatedmatricialHamburgermomentproblem.
+Theorem 2.2 ([BW11, Theorem 2.7.6]). Let n,p ∈ N and let S := (S ,S ,...,S ) ∈
+0 1 2n
+(S (R))2n+1 be a sequence with a moment matrix M(n). Then the following statements are
+p
+equivalent:
+(1) ThereexistsarepresentingmatrixmeasureforS.
+(2) Thereexistsa(rankM(n))–atomicrepresentingmatrixmeasureforS.
+(cid:0) (cid:1)
+(3) M(n)ispositivesemidefiniteandC col(S ) ⊆ C(M(n−1)).
+n+i i∈[n]
+Remark2.3. ThetruncatedmatrixHamburgermomentproblemwasalsoconsideredin[Bol96,
+Dym89,DFKM09].
+The following lemma connects the support supp(µ) of a representing measure µ for S as in
+Theorem2.2withblockcolumnrelationsofM(n).
+Lemma 2.4. Let n,p ∈ N and let S := (S ,S ,...,S ) ∈ (S (R))2n+1 be a sequence with
+0 1 2n p
+a moment matrix M(n) and a representing measure µ. Assume that H(x) = (cid:80)n xiH ∈
+i=0 i
+M (R[x])isablockcolumnrelationofM(n)suchthatH isinvertible. Then
+p n
+(2.10) supp(µ) ⊆ Z(detH(x)) and mult ξ ≤ mult ξ foreachξ ∈ R.
+µ detH(x)
+Proof. The inclusion supp(µ) ⊆ Z(detH(x)) is [KT22, Lemma 5.53]. It remains to prove the
+second assertion in (2.10). Let L ≡ L : R[x] → S (R) be the Riesz mapping of S. We
+S ≤2n p
+defineafunctional
+(cid:88) (cid:88)
+Λ : S (R[x]) → R, Λ ((F ) ) := L(F ) + 2L(F )
+L p L jk j,k jj j,j jk j,k
+1≤j≤p 1≤j<k≤p
+By the real version of [MS24a, Proposition 4.5], representing measures for L coincide with
+representingmeasuresforΛ . Here,µisarepresentingmeasureforΛ ifandonlyifΛ (F) =
+L (cid:101) L L
+(cid:82)
+tr(F(x)Φ(x))dτ,whereτ = tr(µ)isatracemeasureandΦ(x)isso-calledRadon-Nikodym
+R (cid:101) (cid:101) (cid:101)
+matrix of µ (see [Sch87, Section 1]). Let coef(H(x)) be as in (2.9). Since H(x) is a block
+(cid:101)
+columnrelationofM(n),inparticularwehavethat
+(cid:0) (cid:1)
+Λ (H(x)(H(x))T) = tr coef(H(x))TM(n)coef(H(x)) = 0,
+L
+where the first equality follows by a short computation as in [MS24b, Lemma 3.2]. By the real
+version of [MS24a, Lemma 7.7] (using P(x) being constantly equal to the identity function on
+
+[PAGE 8]
+8
+R),inparticularitfollowsthat
+rankµ({ξ}) ≤ dimKer(H(ξ)H(ξ)T) = dimKerH(ξ)
+foreveryξ ∈ supp(µ). Toconcludetheproofweneedtoshowthat
+(2.11) dimKerH(ξ) ≤ mult ξ.
+detH(x)
+By[GLR82,Theorem1.1],I x−C = E(x)(H−1H(x)⊕I )F(x),whereC isanp×np
+np n (n−1)p
+companionmatrixofH−1H(x)andE(x),F(x)arenp×npmatrixpolynomialswithconstant
+n
+nonzero determinant. Hence, dimKer(I ξ −C) = dimKerH(ξ). Since the algebraic multi-
+np
+plicityofξ astheeigenvalueofthematrixC isnotsmallerthanthedimensionoftheeigenspace
+ofC correspondingtoξ,(2.11)follows. □
+Proposition 2.5. Let n,p ∈ N and let S := (S ,S ,...,S ) ∈ (S (R))2n+1 be a sequence
+0 1 2n p
+witharepresentingmeasureµ. ThenM(n)isblock–recursivelygenerated.
+Proof. By the matricial Richter-Tchakaloff’s theorem [MS24a, Theorem 5.1], there exists a
+finitely atomic representing measure µ for S. Let S(∞) = (S ) be an infinite sequence,
+(cid:82) (cid:101) i i∈N 0
+obtained by S := xidµ. Let M(∞) = (S ) be the corresponding Hankel matrix.
+i R (cid:101) i+j−2 i,j∈N
+Let P(x) = (cid:80)j xiP ∈ M (R[x]), 0 ≤ j < n, be a block column relation of M(n). By
+i=0 i p
+[KT22, Lemma 5.21], P is a block column relation of M(∞), where the definition of the
+evaluation P(X) from Subsection 2.4 extends from M(n) to M(∞) in a natural way. By
+[KT22,Lemma5.15],(P·xI ) = xI ·P = xP isacolumnrelationofM(∞)andinparticular,
+p p
+ofM(n). □
+Corollary 2.6. Let n,p ∈ N and let S := (S ,S ,...,S ) ∈ (S (R))2n+1 be a sequence with
+0 1 2n p
+arepresentingmeasureµ. Fori ∈ [0;n]letDep(Xi)beasin(2.5). Then
+0 ≤ cardDep(Xi) ≤ cardDep(Xi+1) ≤ p fori ∈ [0;n−1].
+2.6. Change of basis on block columns and rows of the moment matrix. Let S ≡ S(2n) be
+asin(2.1)andlett ∈ R. Letϕ(x) = x−tbeaninvertibleaffinelineartransformationandlet
+T ≡ T (2n) ≡ (T ,T ,...,T )
+0 1 2n
+beasequence,definedforeachi ∈ [0;2n]by
+i (cid:18) (cid:19) i (cid:18) (cid:19)
+(cid:16)(cid:88) i (cid:17) (cid:88) i
+T := L ((x−t)i) = L (−1)ℓxi−ℓtℓ = (−1)ℓS tℓ.
+i S S i−ℓ
+ℓ ℓ
+ℓ=0 ℓ=0
+Thefollowingpropositionisaversionof[CF05,Proposition1.9]formatricialsequences.
+Proposition 2.7. Suppose ϕ, S, T are as above and let M (n), M (n) be the corresponding
+S T
+moment matrices. We denote by Xi and Xi the i-th block column of M (n) and M (n),
+S T S T
+respectively. LetJ : Rn+1 → Rn+1 bealinearmap,givenby
+ϕ
+J coef(p(x)) := coef(p(x−t)),
+ϕ
+where coef is as in (2.9). Let J ⊗I : Rn+1 ⊗M (R) → Rn+1 ⊗M (R), where ⊗ stands for
+ϕ p p p
+the Kronecker product of matrices, i.e., v ⊗A (cid:55)→ J v ⊗A. Then the following statements are
+ϕ
+true:
+(1) (J ⊗I )coef(P(x)) = coef((P ◦ϕ)(x)) = coef(P(x−t)).
+ϕ p
+(2) M (n) = (J ⊗I )TM (n)(J ⊗I ).
+T ϕ p S ϕ p
+(3) J isinvertibleand,inparticular,J ⊗I isinvertible.
+ϕ ϕ p
+(4) M (n) ⪰ 0 ⇔ M (n) ⪰ 0.
+T S
+(5) rankM (n) = rankM (n).
+T S
+(6) ForP(x) = (cid:80)n xiP ∈ M (R[x]),wehaveP(X ) = (J ⊗I )T((P ◦ϕ)(X )).
+i=0 i p T ϕ p S
+
+[PAGE 9]
+9
+Proof. Straightforward. □
+Corollary 2.8. Suppose n,p ∈ N, S,T ,M (n) and M (n) are as above. We denote by Xi
+S T S
+and Xi the i-th block column of M (n) and M (n), respectively. Assume that P (x) =
+T S T T
+(cid:80)n xiP ∈ M (R[x]) is a block column relation of M (n). Then P (x) := P (x − t) is
+i=0 i p T S T
+ablockcolumnrelationofM (n).
+S
+Proof. Let ϕ and J be as in Proposition 2.7. By (3) and (6) of Proposition 2.7, the evaluation
+ϕ
+P (X )isequalto(J ⊗I )−TP (X ),whichimpliesthestatementofthecorollary. □
+S S ϕ p T T
+Proposition2.9. Letn,p ∈ N,S andT areasin(2.1)and (2.6),andletM (n)andM (n)be
+S T
+the corresponding moment matrices. Then M (n) is block–recursively generated if and only if
+S
+M (n)isblock–recursivelygenerated.
+T
+Proof. Assume the notation from Proposition 2.7. By symmetry it suffices to prove that if
+M (n) is block–recursively generated, it follows that M (n) is block–recursively generated.
+S T
+Assume that M (n) is block–recursively generated. Let P(x) = (cid:80)j xiP ∈ M (R[x]),
+S i=0 i p
+0 ≤ j < n,beablockcolumnrelationofM (n). ByProposition2.7.(6),(P ◦ϕ)(x)isablock
+T
+columnrelationofM (n). SinceM (n)isblock–recursivelygenerated,itfollowsthat(xP◦ϕ)
+S S
+is a block column relation of M (n). By Proposition 2.7.(6), xP is a block column relation of
+S
+M (n),whenceM (n)isblock–recursivelygenerated. □
+T T
+2.7. Determinant of a matrix polynomial. The following lemma, which will be essentially
+usedintheproofsofourmainresults,isarefinedversionof[ZZ25,Lemma3.1].
+Lemma2.10. Letp,n ∈ N,t ∈ Rand
+n
+(cid:88)
+H(x) = (x−t)iH ∈ M (R[x] )
+i p ≤n
+i=0
+beanonzeromatrixpolynomial. Fork ∈ [0;n]wedefine
+k
+(cid:92)
+W := KerH and s := dimW .
+k i k k
+i=0
+Then
+(cid:40)
+(x−t)
+(cid:80)n
+k=
+−
+0
+1s
+k ·g(x), ifs n = 0,
+(2.12) detH(x) =
+0, ifs > 0,
+n
+where0 ̸= g(x) ∈ R[x].
+Proof. Notethat
+W ⊆ W ⊆ ... ⊆ W ⊆ Rp and 0 ≤ s ≤ s ≤ ... ≤ s ≤ p.
+n n−1 0 n n−1 0
+Clearly,ifs > 0,thereexistsanonzerovectorv ∈ Rp suchthatH(x)v = 0 ,whichimplies
+n p×1
+(2.12). From now on we assume that s = 0. Let B := {b ,b ,...,b } be a basis of Rp such
+n 1 2 p
+that for each i ∈ [0;n−1] the set {b ,b ,...,b } is a basis of W . Let us define an invertible
+1 2 si i
+matrix
+B := (cid:0) b b ··· b (cid:1) ∈ M (R).
+1 2 p p
+Fori ∈ [0;n]definematrices
+(2.13) H(cid:101)
+i
+:= H
+i
+B ≡ (cid:0) 0
+p×si
+(cid:101)h(
+i
+si+1) ··· (cid:101)h(
+i
+p) (cid:1) ,
+
+[PAGE 10]
+10
+where the first s columns of H(cid:101) are zero due to b ,b ,...,b ∈ KerH . Define a matrix
+i i 1 2 si i
+polynomial
+n
+(cid:88)
+H(cid:101)(x) := (x−t)iH(cid:101) = H(x)B ∈ M (R[x]).
+i p
+i=0
+By(2.13),itfollowsthatthefirsts columnsofH(cid:101)(x)areoftheform
+n−1
+(cid:16) (cid:17)
+(x−t)n (cid:101)h(
+n
+1) (cid:101)h(
+n
+2) ··· (cid:101)h(
+n
+sn−1) ,
+whileforeveryk ∈ [n−1]thecolumns[s +1;s ]ofH(cid:101)(x)areequalto
+k k−1
+n−k
+(cid:88) (cid:16) (cid:17)
+(x−t)k (x−t)i (cid:101)h(s k +1) (cid:101)h(s k +2) ··· (cid:101)h (s k−1 ) .
+i+k i+k i+k
+i=0
+Observe that the first s columns of H(cid:101)(x) have a common factor (x − t)n, the next s −
+n−1 n−2
+s columns a common factor (x−t)n−1, etc. Using this observation and upon factoring the
+n−1
+determinantofH(cid:101)(x)column-wise,weobtain
+detH(cid:101)(x)
+detH(x) = = (x−t)nsn−1(x−t)(n−1)(sn−2−sn−1)···(x−t)s0−s1g(x)
+detB
+=
+(x−t)nsn−1+(cid:80)n
+i=
+−
+1
+1i(si−1−si)g(x)
+= (x−t)
+(cid:80)n
+k=
+−
+0
+1s
+kg(x),
+whichproves(2.12). Sinces = 0,g(x) ̸= 0alsoholds. □
+n
+2.8. Inclusion of kernels. The following technical lemma will be used in the proof of the
+implication(1) ⇒ (2)ofTheorem1.1.
+Lemma2.11. Letp ∈ NandA,B ∈ S (R)suchthatA ⪰ B ⪰ 0. ThenKerA ⊆ KerB.
+p
+Proof. Let us take v ∈ KerA. From 0 = vTAv ≥ vTBv ≥ 0, it follows that vTBv = 0. By
+0 = vTBv = vTB1B1v = ∥B1v∥2,itfollowsthatv ∈ KerB1 andthusv ∈ KerB. □
+2 2 2 2
+2.9. Characterizationofpositivesemidefinitenessofa2×2blockmatrix. Let
+(cid:18) (cid:19)
+A B
+M = ∈ M (R)
+C D n+m
+be a real matrix where A ∈ M (R), B ∈ M (R), C ∈ M (R) and D ∈ M (R). The
+n n×m m×n m
+generalizedSchurcomplement[Zha05]ofA(resp.D)inM isdefinedby
+M/A = D−CA†B (resp. M/D = A−BD†C),
+whereA† (resp.D†)standsfortheMoore-PenroseinverseofA(resp.D).
+Thefollowingtheoremisacharacterizationofpsd2×2blockmatrices.
+Theorem2.12([Alb69]). Let
+(cid:18) (cid:19)
+A B
+M = ∈ S (R)
+BT C n+m
+bearealsymmetricmatrixwhereA ∈ S (R),B ∈ M (R)andC ∈ S (R). Then:
+n n×m m
+(1) Thefollowingconditionsareequivalent:
+(a) M ⪰ 0.
+(b) C ⪰ 0,C(BT) ⊆ C(C)andM/C ⪰ 0.
+(c) A ⪰ 0,C(B) ⊆ C(A)andM/A ⪰ 0.
+
+[PAGE 11]
+11
+(2) IfM ⪰ 0,then
+rankM = rankA+rankM/A = rankC +rankM/C.
+2.10. Extensionprinciple.
+Lemma2.13([Zal22a,Lemma2.4]). LetA ∈ S (R)bepositivesemidefinite,Q ⊆ [n]andA|
+n Q
+betherestrictionofAtotherowsandcolumnsfromthesetQ. IfA| v = 0foranonzerovector
+Q
+v, then Av = 0 where v is a vector with the only nonzero entries in the rows from Q and such
+(cid:98) (cid:98)
+thattherestrictionv| totherowsfromQequalstov.
+(cid:98)Q
+2.11. Lemma on the rank of the matrix. Another technical lemma that will be used in the
+proofoftheimplication(2) ⇒ (1)ofTheorem1.1isthefollowing.
+Lemma 2.14. Let m ,m ,c,k,ℓ ∈ N and A ∈ M (R), A ∈ M (R), C ∈ M (R),
+1 2 1 m1×k 2 m2×k c×k
+B ∈ M (R),B ∈ M (R),D ∈ M (R). Assumethefollowingconditionshold:
+1 m1×ℓ 2 m2×ℓ c×ℓ
+(cid:18) (cid:19) (cid:18) (cid:19)
+A A B
+(1) rankA = rank 1 = rank 1 1 ,
+2 A A B
+2 2 2
+(cid:18) (cid:19) (cid:18) (cid:19)
+A A B
+(2) rank 2 = rank 2 2 ,
+C C D
+Then
+   
+A A B
+1 1 1
+rankA 2 = rankA 2 B 2.
+C C D
+Proof. The assumptions (1) and (2) imply that there exist matrices U ∈ M (R), V ∈
+m1×m2
+M (R),W ∈ M (R),suchthat
+k×ℓ k×ℓ
+(2.14) A = UA , B = A V, B = A V, B = A W, D = CW.
+1 2 1 1 2 2 2 2
+Using(2.14)weget
+B = A V = UA V = UB = UA W = A W
+1 1 2 2 2 1
+andtherefore
+     
+B A W A
+1 1 1
+B 2 = A 2 W = A 2W,
+D CW C
+whichcompletestheproof. □
+3. PROOF OF THE IMPLICATION (2) ⇒ (1) AND THE MOREOVER PART OF THEOREM 1.1
+Let S := L(xi), T := L((x−t)i) for i ∈ [0;2n] and S := (S ) , T := (T ) . Let
+i i i i∈[0;2n] i i∈[0;2n]
+(cid:16) (cid:17)
+Xi ≡ row (x(i)) ,Dep(Xi ),DepN(Xi )andDepN (Xi ),ℓ = 0,1,beasin(2.4),(2.5)
+T T j T T ℓ T
+j∈[p]
+and(2.7),respectively. Write
+(cid:32) (cid:33)
+u(i) (cid:18)Rnp (cid:19)
+(x(i)) =: j ∈ and col(T ) =: row(k ) ∈ Rnp.
+T j v(i) Rp n+j j∈[n] i i∈[p]
+j
+NotethatintheformulationofTheorem1.1,wehave
+(cid:40)
+u(i), fori ∈ [0;n],
+y = (x(i)) , u = j
+ip+j T j ip+j
+k , fori = n+1,
+j
+n
+(cid:91)
+A = DepN (Xi ),
+1 T
+i=1
+
+[PAGE 12]
+12
+(cid:110) (cid:111)
+B = j ∈ [p]: j ∈/ Dep(Xn), k ∈ span{u(1),u(1),...,u(n),k ,...,k } .
+T j 1 2 p 1 j−1
+Inthefirststepoftheproofwewillbuildrelationmatricesthatrepresentcolumnrelationsof
+M (n). By Proposition 2.5, M (n) is block–recursively generated and by Proposition 2.9, so
+T S
+isM (n). Let
+T
+(cid:8) (cid:9)
+(3.1) Z ≡ {z ,...,z : 0 ≤ z < z < ... < z ≤ n} := i ∈ [0;n]: DepN(Xi ) ̸= ∅ .
+1 s 1 2 s T
+LetQ ∈ M (R)beapermutationmatrixwhichpermutesthecolumnsofthegivenmatrix,when
+p
+multipliedfromtheright,totheorder
+[p]\Dep(Xzs), DepN (Xzs), DepN (Xzs), DepN (Xzs−1), DepN (Xzs−1), ...,
+T 0 T 1 T 0 T 1 T
+(3.2)
+DepN (Xz2), DepN (Xz2), DepN (Xz1), DepN (Xz1).
+0 T 1 T 0 T 1 T
+Let
+p := p−cardDep(Xzs),
+0 T
+(3.3) p := cardDepN (X
+zs−j+1)
+forj ∈ [s]andℓ = 0,1,
+j,ℓ ℓ T
+p := cardDepN(X
+zs−j+1)
+= p +p forj ∈ [s].
+j T j,0 j,1
+NotethatcardA =
+(cid:80)s
+p .
+j=1 j,1
+Claim1. Wehave
+s
+(cid:88)
+(3.4) rankM(n) = rankM (n) = (n+1)p + z p ,
+T 0 s−j+1 j
+j=1
+(3.5) rankrow(Xi ) = rankM (n)−p −cardA.
+T i∈[n] T 0
+Proof of Claim 1. (3.4) follows by definition of p and z , together with the fact that M (n)
+j j T
+is block–recursively generated, which in particular implies that if i ∈ Dep(Xj) for some j ∈
+T
+[0;n−1],theni ∈ Dep(Xj+1).For(3.5)notebythesamereasoningthat
+T
+s s
+(cid:88) (cid:88)
+rankrow(Xi ) = np + z p + (z −1)p
+T i∈[n] 0 s−j+1 j,0 s−j+1 j,1
+j=1 j=1
+s
+(cid:88)
+= rankM (n)−p − p
+T 0 j,1
+j=1
+= rankM (n)−p −cardA.
+T 0
+In the first line we used the fact that if j ∈ DepN (X zs−j+1), then each column (x(i)) is not in
+0 T T j
+the span of the previous columns for i ∈ [0;z − 1], but (x
+(zs−j+1)
+) is in the span of the
+s−j+1 T j
+previous columns, while it is not in the span of the columns (x(1)) ,(x(1)) ,...,(x (zs−j+1) ) .
+T 1 T 2 T j−1
+However,byrecursivegeneration,j ∈ Dep (X zs−j+1+1 ). ■
+1 T
+Letusdefinethepermutedmatrix
+q
+(3.6) row(Xi ) := row(Xi Q) .
+T i∈[0;n] T i∈[0;n]
+Write
+q (cid:0) q q q q q q q (cid:1)
+(3.7) Xi =: (Xi ) (Xi ) (Xi ) (Xi ) (Xi ) ··· (Xi ) (Xi ) .
+T T (0) T (1,0) T (1,1) T (2,0) T (2,1) T (s,0) T (s,1)
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+p0 p1,0 p1,1 p2,0 p2,1 ps,0 ps,1
+columns columns columns columns columns columns columns
+
+[PAGE 13]
+13
+q
+Claim 2. There exists matrices H ,H ,...,H ∈ M (R),H ∈ M (R)
+0 1 n−1 p×(p−p0) n,(0) p0×(p−p0)
+q
+andaninvertiblematrixH ∈ M (R)suchthatfor
+n p−p0
+(cid:0) q (cid:1)
+(3.8) G := col col(H ) ,H ,
+i i∈[0;n−1] n,(0)
+wehave
+(cid:16) (cid:17)
+(3.9) row (cid:0) (X q n) (X q n) (cid:1) H q = row(Xi ) (X q n) G.
+T (i,0) T (i,1) i∈[s] n T i∈[0;n−1] T (0)
+For i ∈ [0;n−1] let W :=
+(cid:84)i
+KerH and s := dimW . Write r :=
+(cid:80)j
+p for j ∈ [s].
+i j=0 j i i j ℓ=1 ℓ
+Then
+n−1 s−1
+(cid:88) (cid:88)
+(3.10) s ≥ (n−z )(p−p )+ (z −z )(p−p −r )+cardA.
+i s 0 j+1 j 0 s−j
+i=0 j=1
+Proof of Claim 2. Let r := 0. By definition of the indices z , for j ∈ [s] and ℓ = 0,1 there
+0 j
+existmatrices
+B
+q(j,ℓ),B q(j,ℓ),...,B q(j,ℓ)
+∈ M (R), B
+q(j,ℓ)
+∈ M (R) and
+(3.11)
+0 1 zj−1 p×p s−j+1,ℓ zj,(0) p0×p s−j+1,ℓ
+q
+B(j,ℓ) ∈ M (R)
+zj (rs−j+(cid:80)ℓ
+i=
+−
+0
+1ps−j+1,i)×p
+s−j+1,ℓ
+(notethatifℓ = 0,then
+(cid:80)ℓ−1p
+= 0)suchthat
+i=0 s−j+1,i
+(X
+qzj)
+= row(X
+q
+i ) col(B
+q(j,ℓ))
++(X
+qzj)
+B
+q(j,ℓ)
+T (s−j+1,ℓ) T i∈[0;zj−1] i i∈[0;zj−1] T (0) zj,(0)
+(3.12)
++
+(cid:16)
+row
+(cid:0)
+(X
+qzj)
+(X
+qzj) (cid:1)
+row
+(cid:0)
+(X
+qzj) (cid:1) (cid:17)
+B
+q
+(j,ℓ).
+T (i,0) T (i,1) i∈[s−j] T (s−j+1,i) i∈[0;ℓ−1] zj
+Note that if ℓ = 0, then row
+(cid:0)
+(X
+qzj) (cid:1)
+is an empty matrix. By the ordering of
+T (s−j+1,i) i∈[0;ℓ−1]
+the columns (see (3.2)), note that B
+q(j,1)
+= 0 for each j ∈ [s]. By Proposition 2.5,
+0 p×p s−j+1,ℓ
+multiplyingtherelationsin(3.12)byX
+qn−zj,weobtainforj
+∈ [s]andℓ = 0,1therelations
+T
+(cid:16) row (cid:0) (X q n) (X q n) (cid:1) row (cid:0) (X q n) (cid:1) (X q n) (cid:17) (cid:32) −B q z (j j ,ℓ) (cid:33)
+T (i,0) T (i,1) i∈[s−j] T (s−j+1,i) i∈[0;ℓ−1] T (s−j+1,ℓ) I
+p
+s−j+1,ℓ
+=row(X
+qn−zj+i
+) col(B
+q(j,ℓ))
++(X
+q
+n) B
+q(j,ℓ)
+T i∈[0;zj−1] i i∈[0;zj−1] T (0) zj,(0)
+ofM (n),orequivalentlyforj ∈ [s]wehave
+T
+n−1
+(3.13) row
+(cid:0)
+(X
+q
+n) (X
+q
+n)
+(cid:1)
+H
+q
+(j) =
+(cid:88)
+X
+q
+i H
+q(j)
++(X
+q
+n) H
+q(j)
+,
+T (i,0) T (i,1) i∈[s] n T i T (0) n,(0)
+i=0
+where
+H
+q(j)
+:= 0 for i ∈ [0;n−z −1],
+i p×(p−p0) j
+H q(j) := (cid:0) 0 B q(j,0) B q(j,1) 0 (cid:1) ∈ M (R) for i ∈ [n−z ;n−1],
+i p×rs−j i−n+zj i−n+zj p×(p−p0−rs−j+1) p×(p−p0) j
+H q(j) := (cid:0) 0 B q(j,0) B q(j,1) 0 (cid:1) ∈ M (R),
+n,(0) p0×rs−j zj,(0) zj,(0) p0×(p−p0−rs−j+1) p0×(p−p0)
+H q n (j) :=   0 rs−j (cid:18) I − ps B q −j z ( + j j , 1 0 , ) 0 (cid:19) B q z (j j ,1)  ⊕0 p−p0−rs−j+1 ∈ M p−p0 (R).
+0 0 I
+ps−j+1,1×ps−j+1,0 ps−j+1,1
+Let
+B
+q
+(j,0) =: col(B
+q(j,0))
+and
+zj zj,i i∈[s−j]
+
+[PAGE 14]
+14
+B
+q
+(j,1) =: col
+(cid:0)
+col(B
+q(j,1))
+,B
+q(j,1) (cid:1)
+forj ∈ [s],
+zj zj,i i∈[s−j] zj,s−j+1,0
+where B
+q(j,ℓ)
+∈ M (R), B
+q(j,1)
+∈ M (R) for j ∈ [s], i ∈ [s−j] and
+zj,i pi×p s−j+1,ℓ zj,s−j+1,0 ps−j+1,0×ps−j+1,1
+ℓ = 0,1. Summingallblockcolumnrelations(3.13)forj ∈ [s],wegetablockcolumnrelation
+n−1
+(cid:0) q q (cid:1) q (cid:88) q q q q
+(3.14) row (Xn) (Xn) H = Xi H +(Xn) H ,
+T (i,0) T (i,1) i∈[s] n T i T (0) n,(0)
+i=0
+where
+s
+H
+q
+:=
+(cid:88)
+H
+q(j)
+i i
+j=1
+
+0 , fori ∈ [0;n−z −1],
+
+
+p×(p−p0) s
+
+ 
+ 
+(cid:16)
+B
+q(s,0)
+0
+(cid:17)
+, fori = n−z ,
+      (cid:124) i− p (cid:123) 1 n (cid:122) ,0 +z (cid:125) s p− (cid:124) p (cid:123) 0− (cid:122)(cid:125) p1,0 s
+  columns columns
+    
+
+(cid:16) B q i ( − s, n 0) +zs B q i ( − s, n 1) +zs
+(cid:124)(cid:123)
+0
+(cid:122)(cid:125)
+(cid:17) , fori ∈ [n−z s +1;n−z s−1 −1],
+ (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+        (cid:16) B q co ( p s lu 1 ,0 m ,0 ) ns B q co ( p s lu 1 ,1 m ,1 ) ns p B q c − o ( p l s u 0 − m − 1 n p , s 0 1 ) 0 (cid:17) , fori = n−z ,
+            (cid:16) (cid:124) B q c i o ( − p s l (cid:123) u 1 , n 0 (cid:122) m ,0 ) + ns z (cid:125) s (cid:124) B q c i o ( − p s l (cid:123) u 1 , n 1 (cid:122) m ,1 ) + ns z (cid:125) s (cid:124) B q i ( c − s o − p l n (cid:123) u 2 1 + (cid:122) m ,0 ,0 z n s ) s − (cid:125) 1 p B q − ( p s c 0 − (cid:124) o − l (cid:123) 1 u p , (cid:122) m 1 1 (cid:125) n ) − s p2,0 0 (cid:17) , s−1
+(3.15) =     (cid:124) i− p (cid:123) 1 n (cid:122) ,0 +z (cid:125) s (cid:124) i− p (cid:123) 1 n (cid:122) ,1 +z (cid:125) s (cid:124) i− p n (cid:123) 2 + (cid:122) ,0 zs− (cid:125) 1 (cid:124) i− p n (cid:123) 2 + (cid:122) ,1 zs− (cid:125) 1 p−p c (cid:124) o 0 l (cid:123) − u (cid:122) m p (cid:125) 1 n − s p2
+columns columns columns columns
+
+
+
+  fori ∈ [n−z +1;n−z −1],
+ s−1 s−2
+
+
+  .
+ .
+  .
+
+
+
+    (cid:16) row (cid:0) B q(s−j+1,0) B q(s−j+1,1) (cid:1) B q(1,0) 0 (cid:17) ,
+         (cid:124) i− c n o p l (cid:123) + u j (cid:122) m , z 0 s n − s j+ (cid:125) 1 (cid:124) i− c n o p l (cid:123) + u j (cid:122) m , z 1 s n − s j+ (cid:125) 1 j∈[s−1] (cid:124) c i o − p l (cid:123) u s n (cid:122) m ,0 + ns z (cid:125) 1 p−p0 c − (cid:124) o r l (cid:123) u s (cid:122) m − (cid:125) n 1 s −ps,0
+
+
+
+  fori = n−z ,
+ 1
+
+
+ 
+ row
+(cid:0)
+B
+q(s−j+1,0)
+B
+q(s−j+1,1) (cid:1)
+, fori ∈ [n−z +1;n−1],
+   i−n+zs−j+1 i−n+zs−j+1 j∈[s] 1
+  (cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+ pj,0 pj,1
+columns columns
+and
+q (cid:0) q q (cid:1)
+H = row B(s−j+1,0) B(s−j+1,1) ,
+n,(0) z s−j+1,(0) z s−j+1,(0) j∈[s]
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+pj,0 pj,1
+columns columns
+
+[PAGE 15]
+15
+
+D −row
+(cid:0)
+B
+q(s−1,ℓ)(cid:1)
+−row
+(cid:0)
+B
+q(s−2,ℓ)(cid:1)
+··· −row
+(cid:0)
+B
+q(1,ℓ)(cid:1) 
+1 zs−1,1 ℓ=0,1 zs−2,1 ℓ=0,1 z1,1 ℓ=0,1
+
+ 0 D −row
+(cid:0)
+B
+q(s−2,ℓ)(cid:1)
+··· −row
+(cid:0)
+B
+q(1,ℓ)(cid:1) 
+
+ 2 zs−2,2 ℓ=0,1 z1,1 ℓ=0,1 
+ 
+H q =   . . . . . . D . . . . . .  ,
+n  3 
+ 
+
+
+. .
+.
+. .
+.
+. .
+. −row
+(cid:0)
+B
+q(1,ℓ) (cid:1) 
+
+ z1,s−1 ℓ=0,1
+0 ··· ··· 0 D
+s
+(cid:32) (cid:33)
+I −B
+q(s−j+1,1)
+q
+where D
+j
+:= pj,0 zs−j+1,j,0 for j ∈ [s]. Note that H
+n
+is invertible. It follows from
+0 I
+pj,1
+(3.14)that
+n−1
+(cid:0) q q (cid:1) q (cid:88) q q
+row (Xn) (Xn) H = Xi H +(Xn) H
+T (i,0) T (i,1) i∈[s] n T i T (0) n,(0)
+i=0
+(cid:16) (cid:17)
+q
+= row(Xi ) (Xn) G.
+T i∈[0;n−1] T (0)
+q
+where H := QH for i ∈ [0;n−1] and G is as in (3.8). This proves (3.9). It remains to prove
+i i
+(3.10). Fori ∈ [0;n−1]lets bedefinedasinthestatementofClaim2. Using(3.15)wehave
+i
+
+p−p , fori ∈ [0;n−z −1],
+ 0 s
+
+  atleastp−p −p , fori = n−z ,
+ 0 1,0 s
+
+
+   atleastp−p 0 −p 1 , fori ∈ [n−z s +1;n−z s−1 −1],
+
+
+ atleastp−p −p −p , fori = n−z ,
+  0 1 2,0 s−1
+
+(3.16) s i = atleastp−p 0 −p 1 −p 2 , fori ∈ [n−z s−1 +1;n−z s−2 −1],
+ .
+   . .
+
+
+  atleastp−p −r −p , fori = n−z ,
+ 0 s−2 s−1,0 2
+
+
+   atleastp−p 0 −r s−1 , fori ∈ [n−z 2 +1;n−z 1 −1],
+
+
+atleastp−p −r −p , fori = n−z .
+0 s−1 s,0 1
+Itfollowsfrom(3.16)that
+n−1 s
+(cid:88) (cid:88)
+s ≥ (n−z )(p−p )+ (p−p −r −p )
+i s 0 0 s−j s−j+1,0
+i=0 j=1
+s−1
+(cid:88)
++ (z −z −1)(p−p −r )
+j+1 j 0 s−j
+j=1
+s−1 s
+(cid:88) (cid:88)
+= (n−z )(p−p )+ (z −z )(p−p −r )+p−p − p ,
+s 0 j+1 j 0 s−j 0 s−j+1,0
+j=1 j=1
+(cid:124) (cid:123)(cid:122) (cid:125)
+=(cid:80)s
+j=1
+pj,1=cardA
+whichis(3.10). ThisconcludestheproofofClaim2. ■
+The continuation of the proof will be similar to the proof of implication (2) ⇒ (1) in
+[ZZ25, Theorem 1.1], while accounting for the column relations of the matrix M (n), which
+T
+
+[PAGE 16]
+16
+aretransferredtothematrixK in(3.17)byrecursivegeneration. Write
+(cid:18) H (cid:19) (cid:18) H (cid:19) (cid:18) S (R) (cid:19)
+(3.17) X0 =: 0 and row(Xi ) =: ∈ np .
+T T T i∈[n] KT M (R)
+n p×np
+Let
+(cid:18) (cid:19)
+H (cid:0) (cid:1)
+(3.18) k := rank −rankH = rank H K −rankH.
+KT
+LetB beasinthestatementofTheorem1.1. Notethat
+B ⊆ [p]\Dep(Xzs) and card (cid:0) [p]\ (cid:0) B ⊔Dep(Xzs) (cid:1)(cid:1) = k.
+T T
+(Here ⊔ stands for the disjoint union.) Let P ∈ M (R) be a permutation matrix, which
+1 p0
+permutesthecolumnsin[p]\Dep(Xzs)totheorderC ,C ,where
+T 1 2
+[p]\ (cid:0) B ⊔Dep(Xzs) (cid:1) ⊆ C and k ≤ cardC := p −m+cardA.
+T 1 1 0
+By the assumption cardA ≤ m ≤ card(A∪B), it follows that 0 ≤ cardC ≤ p . Recall that
+1 0
+Qpermutesthecolumnsofthegivenmatrix,whenmultipliedfromtheright,totheorder(3.2).
+ThenforthepermutationmatrixP := Q(P ⊕I ) ∈ M (R)and
+1 p−p0 p
+(cid:0) (cid:1)
+(3.19) K(cid:98) ≡ K(cid:98) K(cid:98) K(cid:98) := KP,
+1 2 3
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+p0−m+cardA m−cardA p−p0
+columns columns columns
+wehavethat
+(cid:16) (cid:17) (cid:16) (cid:17)
+(3.20) rank H K(cid:98) = rank H K(cid:98) = rankH+k.
+1
+By(3.9)andrecursivegeneration(seeProposition2.5),itfollowsthat
+(cid:16) (cid:17)
+(3.21) K(cid:98)
+3
+= H K(cid:98)
+1
+K(cid:98)
+2
+G(cid:98),
+where
+q
+(3.22) G(cid:98) := (I ⊕PT)GH−1,
+np 1 n
+orequivalently
+(cid:18) (cid:19)
+(cid:16) (cid:17) −G(cid:98)
+(3.23) H K(cid:98)
+1
+K(cid:98)
+2
+K(cid:98)
+3 I
+= 0
+np×(p−p0)
+.
+p−p0
+By(3.20),itfollowsthat
+(cid:16) (cid:17)
+(3.24) K(cid:98)
+2
+= H K(cid:98)
+1
+J
+forsomerealmatrixJ ∈ M (R),orequivalently
+(np+p0−m+cardA)×(m−cardA)
+(cid:18) (cid:19)
+(cid:16) (cid:17) −J
+(3.25) H K(cid:98)
+1
+K(cid:98)
+2 I
+= 0
+np×(m−cardA)
+m−cardA
+Claim3. ThereexistsZ(cid:98) ∈ S (R)suchthat
+p
+(cid:32) (cid:33)
+(cid:18) (cid:19)
+H K(cid:98) H
+(3.26) rank = rank +p −m+cardA
+K(cid:98)T Z(cid:98) K(cid:98)T 0
+
+[PAGE 17]
+17
+and
+ 
+−J −G(cid:98)
+(cid:32) (cid:33) 1 1
+H K(cid:98)  −J −G(cid:98) 
+(3.27)  2 2  = 0 ,
+K(cid:98)T Z(cid:98) I −G(cid:98)  (n+1)p×(m−cardA+p−p0)
+m−cardA 3
+0 I
+p−p0
+where
+(cid:18) J (cid:19) (cid:18) M (R) (cid:19)
+J =: 1 ∈ np×(m−cardA) ,
+J M (R)
+2 (p0−m+cardA)×(m−cardA)
+ 
+G(cid:98)  M (R) 
+1 np×(p−p0)
+G(cid:98) =: 
+
+G(cid:98)
+2
+
+
+∈ M
+(p0−m+cardA)×(p−p0)
+(R).
+G(cid:98) 3 M (m−cardA)×(p−p0) (R)
+ProofofClaim3. By(3.23)and(3.25),toprove(3.27)itsufficestoestablishtheequality
+ 
+−J −G(cid:98)
+1 1
+(cid:16) (cid:17)  −J −G(cid:98) 
+(3.28) K(cid:98)T Z(cid:98) 
+I
+2
+−G(cid:98)
+2 
+
+= 0
+p×(m−cardA+p−p0)
+.
+m−cardA 3
+0 I
+p−p0
+Letuswrite
+ 
+Z(cid:98) Z(cid:98) Z(cid:98)
+1 2 3
+(3.29) Z(cid:98) := Z(cid:98)T Z(cid:98) Z(cid:98) ,
+ 2 4 5
+Z(cid:98)T Z(cid:98)T Z(cid:98)
+3 5 6
+whereZ(cid:98) ∈ M (R),Z(cid:98) ∈ M (R),Z(cid:98) ∈ M (R),
+1 p0−m+cardA 2 (p0−m+cardA)×(m−cardA) 3 (p0−m+cardA)×(p−p0)
+Z(cid:98) ∈ M (R), Z(cid:98) ∈ M (R) and Z(cid:98) ∈ M (R). In this notation, (3.28)
+4 m−cardA 5 (m−cardA)×(p−p0) 6 p−p0
+becomes
+ 
+
+K(cid:98)T Z(cid:98) Z(cid:98) Z(cid:98)
+ −J
+1
+−G(cid:98)
+1
+1 1 2 3
+
+
+K(cid:98)
+2
+T Z(cid:98)
+2
+T Z(cid:98)
+4
+Z(cid:98)
+5
+
+
+ 
+I
+−J 2
+−
+−
+G
+G
+(cid:98)
+(cid:98) 2  
+
+= 0
+p×(m−cardA+p−p0)
+.
+m−cardA 3
+K(cid:98)
+3
+T Z(cid:98)
+3
+T Z(cid:98)
+5
+T Z(cid:98)
+6 0 I
+p−p0
+WechooseZ(cid:98) ∈ S (R)suchthat
+1 p0−m+cardA
+(cid:32) (cid:33)
+(cid:18) (cid:19)
+H K(cid:98) H
+(3.30) rank 1 = rank +p −m+cardA
+K(cid:98)T Z(cid:98) K(cid:98)T 0
+1 1 1
+anddefine
+(cid:16) (cid:17) (cid:16) (cid:17)
+Z(cid:98)
+2
+:= K(cid:98)
+1
+T Z(cid:98)
+1
+J, Z(cid:98)
+3
+:= K(cid:98)
+1
+T Z(cid:98)
+1
+Z(cid:98)
+2
+G(cid:98),
+(cid:16) (cid:17) (cid:16) (cid:17)
+(3.31) Z(cid:98)
+4
+:= K(cid:98)
+2
+T Z(cid:98)
+2
+T J, Z(cid:98)
+5
+:= K(cid:98)
+2
+T Z(cid:98)
+2
+T Z(cid:98)
+4
+G(cid:98),
+(cid:16) (cid:17)
+Z(cid:98)
+6
+:= K(cid:98)
+3
+T Z(cid:98)
+3
+T Z(cid:98)
+5
+T G(cid:98).
+Onceweprove(3.28),(3.30)willalsoimply(3.26).
+
+[PAGE 18]
+18
+Let us check that Z(cid:98) is symmetric. Since Z(cid:98) ∈ S (R), we only need to show that
+1 p0−m+cardA
+Z(cid:98) ∈ S (R)andZ(cid:98) ∈ S (R). Butthisfollowsbythefollowingcomputations:
+4 m−cardA 6 p−p0
+(cid:32) (cid:33)T (cid:32)(cid:32) (cid:33) (cid:33)T (cid:32) (cid:33)T
+Z(cid:98)
+4 (cid:124) (3 (cid:123)
+=
+.3 (cid:122) 1 (cid:125) )
+(cid:16) K(cid:98)
+2
+T Z(cid:98)
+2
+T (cid:17) J = K
+Z
+(cid:98)
+(cid:98) 2
+2 J
+( (cid:124) 3 (cid:123)
+=
+.2 (cid:122) 4 (cid:125) ), K(cid:98)
+H
+1 T
+K
+Z
+(cid:98)
+(cid:98) 1
+1 J J = JT
+K(cid:98)
+H
+1 T
+K
+Z
+(cid:98)
+(cid:98) 1
+1 J,
+(3.31)
+ T   T
+(cid:16) (cid:17) K(cid:98) 3 H K(cid:98) 1 K(cid:98) 2
+Z(cid:98)
+6
+= K(cid:98)
+3
+T Z(cid:98)
+3
+T Z(cid:98)
+5
+T G(cid:98) = 
+
+Z(cid:98)
+3
+
+
+G(cid:98) = 
+
+
+
+K(cid:98)
+1
+T Z(cid:98)
+1
+Z(cid:98)
+2
+
+
+G(cid:98) 
+
+G(cid:98)
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+(3.31) Z(cid:98) 5 ( ( 3 3 . . 2 3 1 1 ) ) , K(cid:98) 2 T Z(cid:98) 2 T Z(cid:98) 4
+ 
+H K(cid:98) K(cid:98)
+1 2
+= G(cid:98) T K(cid:98)T Z(cid:98) Z(cid:98) G(cid:98).
+ 1 1 2
+K(cid:98)T Z(cid:98)T Z(cid:98)
+2 2 4
+Wenowobservethefollowing:
+   
+K(cid:98) H K(cid:98)
+(cid:16)(cid:16) (cid:17) (cid:17)T 2 1
+Z(cid:98) T = K(cid:98)T Z(cid:98)T Z(cid:98) G(cid:98) = G(cid:98) T Z(cid:98)  = G(cid:98) T K(cid:98)T Z(cid:98) J
+5 2 2 4  2  1 1
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+(3.31) Z(cid:98) (3.24), K(cid:98)T Z(cid:98)T
+4 2 2
+(3.32) (3.31)
+(cid:32)(cid:32) (cid:33) (cid:33)T (cid:32) (cid:33)T
+H K(cid:98) K(cid:98) K(cid:98) (cid:16) (cid:17)
+= 1 2 G(cid:98) J = 3 J = K(cid:98)T Z(cid:98)T J.
+K(cid:98)T Z(cid:98) Z(cid:98) (cid:124)(cid:123)(cid:122)(cid:125) Z(cid:98) 3 3
+1 1 2 3
+(3.21),
+(3.31)
+FromthedefinitionsofZ(cid:98),i ∈ [2;6],andtheequality(3.32),itisclearthatthematrixZ(cid:98)satisfies
+i
+(3.28). ThisprovesClaim3. ■
+Definethevectorsc ,c ,...,c by
+1 2 m−cardA+p−p0
+ 
+−J −G(cid:98)
+1 1
+ −J −G(cid:98) 
+C ≡ row(c ) := (I ⊕P) 2 2 ,
+i i∈[m−cardA+p−p0] np
+I −G(cid:98) 
+m−cardA 3
+0 I
+p−p0
+Notethatc ,c ,...,c arelinearlyindependent. NextdefinethematrixZ by
+1 2 m−cardA+p−p0
+Z := PZ(cid:98)PT ∈ S (R).
+p
+(cid:18) (cid:19)
+H K
+Claim4. c ,c ,...,c ∈ Ker .
+1 2 m−cardA+p−p0 KT Z
+ProofofClaim4. Wehave
+ 
+−J −G(cid:98)
+(cid:32) (cid:33) 1 1
+(cid:18) (cid:19)
+H K H K(cid:98)PT  −J −G(cid:98) 
+C = (I ⊕P) 2 2 
+KT Z PK(cid:98)T PZ(cid:98)PT np I −G(cid:98) 
+m−cardA 3
+0 I
+p−p0
+
+[PAGE 19]
+19
+ 
+−J −G(cid:98)
+(cid:32) (cid:33) 1 1
+= (I ⊕P)
+H K(cid:98)
+(I ⊕PT)(I ⊕P)
+
+
+−J
+2
+−G(cid:98)
+2
+
+
+np K(cid:98)T Z(cid:98) np np I −G(cid:98) 
+m−cardA 3
+0 I
+p−p0
+ 
+−J −G(cid:98)
+(cid:32) (cid:33) 1 1
+H K(cid:98)  −J −G(cid:98) 
+= (I ⊕P)  2 2 
+np K(cid:98)T Z(cid:98) I −G(cid:98) 
+m−cardA 3
+0 I
+p−p0
+= (I ⊕P)0 = 0 .
+(cid:124)(cid:123)(cid:122)(cid:125)
+np (n+1)p×(m−cardA+p−p0) (n+1)p×(m−cardA+p−p0)
+(3.27)
+ThisprovesClaim4. ■
+Define
+(cid:0) (cid:1)
+(3.33) T(cid:98) ≡ T(cid:98) T(cid:98) T(cid:98) := T P = T Q(P ⊕I ).
+n n,1 n,2 n,3 n n 1 p−p0
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+p0−m+cardA m−cardA p−p0
+columns columns columns
+Claim5. Recallthenotationin(3.17). Wehave
+(cid:32) (cid:33)
+(cid:18) (cid:19)
+(3.34) rank
+H
+0
+H K(cid:98)
+= rank
+H
+0
+H
+= rankM (n).
+T(cid:98)T K(cid:98)T Z(cid:98) T(cid:98)T K(cid:98)T T
+n n
+ProofofClaim5. Since
+(cid:18) (cid:19) (cid:18) (cid:19)
+H H H H
+0 = (I ⊕PT) 0 = (I ⊕PT)M (n),
+T(cid:98)
+n
+T K(cid:98)T np T
+n
+KT np T
+thenontrivialequalityin(3.34)isthefirstone. Observethat
+(cid:32) (cid:33)
+HT T(cid:98)
+0 n
+H K(cid:98)
+= M (n)(I ⊕P)
+T np
+(cid:16) (cid:17)
+q
+= row(Xi ) Xn(P ⊕I )
+T i∈[0;n−1] T 1 p−p0
+(3.35) (cid:16) q (cid:0) q q (cid:1) (cid:17)
+= row(Xi ) (Xn) P row (Xn) (Xn)
+T i∈[0;n−1] T (0) 1 T (i,0) T (i,1) i∈[s]
+(cid:16)(cid:16) (cid:17) (cid:17)
+= row(Xi ) (X q n) (I ⊕P ) row (cid:0) (X q n) (X q n) (cid:1) .
+T i∈[0;n−1] T (0) np 1 T (i,0) T (i,1) i∈[s]
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+   
+=
+
+H
+H
+0
+T T(cid:98)
+K(cid:98)
+n,
+1
+1
+T(cid:98)
+K(cid:98)
+n,
+2
+2 
+
+=
+
+T(cid:98)
+K(cid:98)
+n,
+3
+3 
+
+By(3.9),(3.22)and(3.35),itfollowsthat
+(cid:16) (cid:17)
+(3.36) T(cid:98)
+n,3
+= H
+0
+T T(cid:98)
+n,1
+T(cid:98)
+n,2
+G(cid:98).
+
+[PAGE 20]
+20
+Wehave
+ 
+(cid:32) (cid:33) HT T(cid:98)
+H H K(cid:98) 0 n
+rank 0 = rank H K(cid:98) 
+T(cid:98)T K(cid:98)T Z(cid:98) (cid:124)(cid:123)(cid:122)(cid:125)  
+n (∗)T K(cid:98)T Z(cid:98)
+   
+HT T(cid:98) T(cid:98) T(cid:98) HT T(cid:98) T(cid:98)
+0 n,1 n,2 n,3 0 n,1 n,2
+ H K(cid:98) K(cid:98) K(cid:98)   H K(cid:98) K(cid:98) 
+ 1 2 3  1 2
+(3.37)
+=rank
+
+K(cid:98)
+1
+T Z(cid:98)
+1
+Z(cid:98)
+2
+Z(cid:98)
+3
+
+
+= rank
+
+K(cid:98)
+1
+T Z(cid:98)
+1
+Z(cid:98)
+2
+
+
+  K(cid:98) 2 T Z(cid:98) 2 T Z(cid:98) 4 Z(cid:98) 5  ( (cid:124) 3 (cid:123) .2 (cid:122) 1 (cid:125) ),   K(cid:98) 2 T Z(cid:98) 2 T Z(cid:98) 4  
+(3.31),
+K(cid:98)T Z(cid:98)T Z(cid:98)T Z(cid:98) (3.36) K(cid:98)T Z(cid:98)T Z(cid:98)T
+3 3 5 6 3 3 5
+   
+H H K(cid:98) K(cid:98) K(cid:98) H H K(cid:98)
+0 1 2 3 0 1
+= rankT(cid:98)T K(cid:98)T Z(cid:98) Z(cid:98) Z(cid:98)  = rankT(cid:98)T K(cid:98)T Z(cid:98) .
+ n,1 1 1 2 3  n,1 1 1
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+(∗)T T(cid:98)T K(cid:98)T Z(cid:98)T Z(cid:98) Z(cid:98) (3.21), T(cid:98)T K(cid:98)T Z(cid:98)T
+n,2 2 2 4 5 (3.24), n,2 2 2
+(3.31)
+Toprove(3.34),(3.37)impliesthatitsufficestoshowthat
+ 
+H H K(cid:98)
+0 1
+(3.38) rank
+
+T(cid:98)
+n
+T
+,1
+K(cid:98)
+1
+T Z(cid:98)
+1
+
+
+= rankM
+T
+(n).
+T(cid:98)T K(cid:98)T Z(cid:98)T
+n,2 2 2
+By(3.21),(3.36)andtheorderingofthecolumns(see(3.2))ofthematrix
+(cid:32) (cid:33)
+HT T(cid:98) T(cid:98)
+0 n,1 n,2 ,
+H K(cid:98) K(cid:98)
+1 2
+notethat
+(cid:32) (cid:33)
+(cid:18) (cid:19)
+HT T(cid:98) T(cid:98) HT
+(3.39) rankM (n) = 0 n,1 n,2 = rank 0 +p .
+T H K(cid:98) K(cid:98) H 0
+1 2
+(cid:124) (cid:123)(cid:122) (cid:125)
+p0columns
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+HT HT HT HT
+Wepermutethecolumnsof 0 to 0 P =: 0,1 0,2 ,usingapermutationmatrix
+H H 2 HT HT
+1 2
+P ∈ M (R),suchthat
+2 np
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+(3.40) rank H 0,1 H 1 = rank H 0 T = rank H 0 T ,2 = rank (cid:0) H H (cid:1)
+H 0,2 H 2 (cid:124)(cid:123)(cid:122)(cid:125) HT H 2 T (cid:124)(cid:123)(cid:122)(cid:125) 0,2 2
+(∗)T (∗)T
+and
+(cid:32) (cid:33)
+HT T(cid:98) T(cid:98)
+(3.41) Ker 0,2 n,1 n,2 = {0}.
+HT K(cid:98) K(cid:98) (cid:124)(cid:123)(cid:122)(cid:125)
+2 1 2
+(3.39)
+(cid:16) (cid:17)
+Apply the same permutation P
+2
+on K(cid:98)
+1
+T to obtain K(cid:98)
+1
+TP
+2
+=: (K(cid:98)
+1
+(1))T (K(cid:98)
+1
+(2))T . It follows
+from(3.41)that
+   
+H H H H
+0,2 2 0,2 2
+CT(cid:98)T K(cid:98)T = RrankMT(n) and T(cid:98)T K(cid:98)T issurjective,
+ n,1 1   n,1 1 
+T(cid:98)T K(cid:98)T T(cid:98)T K(cid:98)T
+n,2 2 n,2 2
+
+[PAGE 21]
+21
+whence
+
+H
+0,2
+H
+2
+K(cid:98)
+1
+(2) 
+H
+0,2
+H
+2
+
+(3.42) rankT(cid:98)T K(cid:98)T Z(cid:98)  = rankT(cid:98)T K(cid:98)T.
+ n,1 1 1   n,1 1 
+T(cid:98)T K(cid:98)T Z(cid:98)T T(cid:98)T K(cid:98)T
+n,2 2 2 n,2 2
+Since T admits a representing measure by assumption in the theorem, there exists a psd exten-
+sion
+H H K 
+0
+T
+n
+KT Z
+1
+(e) .
+KT (Z(e))T Z(e)
+1 2
+(cid:18) (cid:19) (cid:18) (cid:19)
+H H K
+By Theorem 2.12, used for A := 0 , B := , C := Z(e) , it follows that
+T KT Z(e) 2
+n 1
+(cid:0) (cid:1) (cid:0) (cid:1)
+C(B) ⊆ C(A). Inparticular,rank H H = rank H H K ,whence
+0 0
+(cid:32) (cid:33)
+(3.43) rank
+(cid:18) H
+0,1
+H
+1
+(cid:19)
+= rank
+H
+0,1
+H
+(1)
+K(cid:98)
+1
+(1)
+.
+H
+0,2
+H
+2
+H
+0,2
+H
+(2)
+K(cid:98)
+1
+(2)
+ByLemma2.14,usedfor
+A := (cid:0) H H (cid:1) , B := K(cid:98) (1),
+1 0,1 1 1 1
+A := (cid:0) H H (cid:1) , B := K(cid:98) (2),
+2 0,2 2 2 1
+(cid:32) (cid:33) (cid:32) (cid:33)
+T(cid:98)T K(cid:98)T Z(cid:98)
+C := n,1 1 , D := 1 ,
+T(cid:98)T K(cid:98)T Z(cid:98)T
+n,2 2 2
+andtherankequalities(3.40),(3.42)and(3.43),weget
+ 
+H H K(cid:98) (1) H H 
+0,1 1 1 0,1 1
+(3.44) rank    H 0,2 H 2 K(cid:98) 1 (2)   = rank   H 0,2 H 2   = rankM (n).
+  T(cid:98) n T ,1 K(cid:98) 1 T Z(cid:98) 1     T(cid:98) n T ,1 K(cid:98) 1 T  (cid:124) (3 (cid:123) .3 (cid:122) 9 (cid:125) ) T
+T(cid:98)
+n
+T
+,2
+K(cid:98)
+2
+T Z(cid:98)
+2
+T T(cid:98)
+n
+T
+,2
+K(cid:98)
+2
+T
+Hence,theequality(3.38)holds,whichconcludestheproofofClaim4. ■
+ByClaim5,
+   
+K(cid:98)
+1
+H
+0
+H
+Z(cid:98)  T(cid:98)T K(cid:98)T (cid:18) U (cid:19)
+(3.45)  1 =  n,1 1  1
+
+
+Z(cid:98)
+2
+T
+
+
+
+T(cid:98)
+n
+T
+,2
+K(cid:98)
+2
+T
+
+U
+2
+Z(cid:98)T T(cid:98)T K(cid:98)T
+3 n,3 3
+forsomerealmatricesU ∈ M (R)andU ∈ M (R)with
+1 p×(p0−m+cardA) 2 np×(p0−m+cardA)
+(3.46) rankU = p −m+cardA (see(3.30)),
+1 0
+orequivalently
+ 
+H
+0
+H K(cid:98)
+1  
+−U
+T(cid:98)T K(cid:98)T Z(cid:98)  1
+(3.47)  
+
+T(cid:98) n
+n
+T ,
+,
+1
+2
+K(cid:98) 1
+2
+T Z(cid:98)
+2
+T 1 
+
+
+I
+−U 2  = 0 (n+1)p×(p0−m+cardA) .
+T(cid:98)T K(cid:98)T Z(cid:98)T
+p0−m+cardA
+n,3 3 3
+
+[PAGE 22]
+22
+By(3.27)and(3.47),wehavethat
+ −U 0 0 
+1 p×(m−cardA) p×(p−p0)
+(cid:32) H H K(cid:98) (cid:33)   −U 2 −J 1 −G(cid:98) 1  
+T(cid:98)T
+0
+K(cid:98)T Z(cid:98)
+
+
+I
+p0−m+cardA
+−J
+2
+−G(cid:98)
+2
+
+
+= 0
+(n+1)p×p
+.
+n  0 I −G(cid:98) 
+m−cardA 3
+0 0 I
+p−p0
+Therefore
+(cid:32) (cid:33)
+K(cid:98) (cid:16) (cid:17) (cid:0) (cid:1)
+(3.48)
+Z(cid:98)
+Q(cid:98)
+n
+= row(X(cid:98)
+T
+i )
+i∈[n]
+U
+2
+J
+1
+G(cid:98)
+1
++X(cid:98)
+T
+0 U
+1
+0
+p×(m−cardA+p−p0)
+,
+where
+ 
+I −J −G(cid:98)
+p0−m+cardA 2 2
+(3.49) Q(cid:98) n :=  0 I m−cardA −G(cid:98) 3 
+0 0 I
+p−p0
+and
+(cid:18) (cid:19)
+H H
+(3.50) row(X(cid:98) i ) := (I ⊕PT)row(Xi ) = 0 .
+T i∈[0;n] np T i∈[0;n] T(cid:98)T K(cid:98)T
+n
+q q q
+NotethatG(cid:98) = col(H H−1) andcol(G(cid:98) ,G(cid:98) ) = PTH H−1. Writing
+1 i n i∈[0;n−1] 2 3 1 n,(0) n
+ 
+U J
+2,0 1,0
+(cid:0) (cid:1)  U 2,1 J 1,1 
+(3.51) U J =:  . . ,
+2 1  . . 
+ . . 
+U J
+2,n−1 1,n−1
+whereU ∈ M (R)andJ ∈ M (R),anddefining
+2,i p×(p0−m+cardA) 1,i p×(m−cardA)
+(cid:16) (cid:17)
+q
+(3.52) Q := U J H H−1 fori ∈ [0;n−1],
+i 2,i 1,i i n
+(3.48)isequivalentto
+(cid:32) (cid:33)
+n
+K(cid:98) (cid:88) (cid:0) (cid:1)
+(3.53) Q(cid:98) = X(cid:98) i Q +X(cid:98) 0 U 0 .
+Z(cid:98) n T i−1 T 1 p×(m−cardA+p−p0)
+i=1
+Using(3.50)and
+(cid:32) (cid:33)
+(cid:18) (cid:19) (cid:18) (cid:19)
+K(cid:98) KP col(T )
+= = (I ⊕PT) i i∈[n+1;2n] P
+Z(cid:98) PTZP np Z
+in(3.53),weget
+(cid:18) (cid:19) n
+(3.54) col(T i ) i∈[n+1;2n] Q = (cid:88) Xi Q +X0 (cid:0) U 0 (cid:1) ,
+Z n T i−1 T 1 p×(m−cardA+p−p0)
+i=1
+where
+(3.55) Q := PQ(cid:98) .
+n n
+Wenowdefine
+T := Z and T := row(T ) (M (n))†col(T ) .
+2n+1 2n+2 i i∈[n+1;2n+1] T i i∈[n+1;2n+1]
+
+[PAGE 23]
+23
+Let
+T (e) := (T ) , S := L ((x+t)2n+ℓ), ℓ = 1,2, and
+i i∈[0;2n+2] 2n+ℓ T(e)
+(3.56)
+S(e) := (S ) .
+i i∈[0;2n+2]
+Defineamatrixpolynomial
+n
+(cid:88) (cid:0) (cid:1)
+(3.57) H(x) := xn+1Q − xiQ − U 0 ,
+n i−1 1 p×(m−cardA+p−p0)
+i=1
+By(3.54)andthedefinitionofT (e),wehavethatH(x)isablockcolumnrelationofM (n+
+T(e)
+1). ByCorollary2.8,H(x−t)isablockcolumnrelationofM (n+1). By(3.46),wehave
+S(e)
+(cid:0) (cid:1)
+(3.58) rank U 0 = p −m+cardA.
+1 p×(m−cardA+p−p0) 0
+Let
+i−1
+(cid:0) (cid:1) (cid:92)(cid:92)
+W(cid:102) := Ker U 0 and W(cid:102) := W(cid:102) KerQ fori ∈ [n].
+0 1 p×(m−cardA+p−p0) i 0 j
+j=0
+q
+Note that each Q ends with H H−1 for i ∈ [0;n−1] (see (3.52)), which has p−p columns.
+i i n 0
+Hence,thefollowingholds:
+i (cid:18) (cid:19)
+(cid:92) q 0
+(3.59) Leti ∈ [0;n−1].Ifv ∈ Ker(H H−1), then ∈ W(cid:102) .
+j n v i+1
+j=0
+Let s := dimW(cid:102) for i ∈ [0;n]. Recall the definition of s from Claim 2 and note that
+(cid:101)i i i
+q
+Ker(H H−1) = KerH foreachj.. By(3.59),itfollowsthats ≥ s fori ∈ [n]. Therefore
+j n j (cid:101)i i−1
+n n−1
+(cid:88) (cid:88)
+s ≥ s + s ≥ m−cardA+p−p
+(cid:101)i (cid:101)0 i 0
+i=0 i=0
+s−1
+(cid:88)
++(n−z )(p−p )+ (z −z )(p−p −r )+cardA
+s 0 j+1 j 0 s−j
+(3.60)
+j=1
+s
+(cid:0) (cid:88) (cid:1)
+= m+(n+1)p− (n+1)p + z p
+0 s−j+1 j
+j=1
+= m+(n+1)p−rankM(n),
+where we used (3.58) and (3.10) in the second inequality and Claim 1 in the last equality. By
+Lemma2.10,theinvertibilityofQ (see(3.49)and(3.55))and(3.60),itfollowsthat
+n
+(3.61) detH(x−t) = (x−t)m+(n+1)p−rankM(n)g(x),
+where 0 ̸= g(x) ∈ R[x] and deg(detH(x−t)) = (n+1)p (since Q is invertible). Therefore
+n
+degg(x) = rankM(n)−m. By Theorem 2.2, there exists a (rankM(n))–atomic represent-
+ing matrix measure for L of the form µ = (cid:80)ℓ δ A , where ℓ ∈ N, x ∈ R are pairwise
+j=1 xj j j
+distinct, A ∈ S⪰0(R) and (cid:80)ℓ rankA = rankM(n). By Lemma 2.4 and (3.61), it follows
+j p j=1 j
+thatt = x forsomej′ ∈ [ℓ],andrankA ≥ m. Withoutlossofgeneralitywecanassumethat
+j′ j′
+j′ = 1. Next,weneedtoestablishthefollowingclaim.
+Claim6. rankA = m.
+1
+
+[PAGE 24]
+24
+ProofofClaim6. SupposeonthecontrarythatrankA = m′ forsome
+1
+(3.62) m′ > m.
+Defineµ := µ−δ A . LetL(cid:101) : R[x] → S (R)bealinearoperator,definedby
+(cid:101) t 1 p
+(cid:90)
+L(cid:101)(xi) ≡ S(cid:101) := xi dµ fori ∈ N∪{0}.
+i (cid:101)
+R
+LetS(cid:101):= (S(cid:101)) .Wehave
+i i∈[0;2n+2]
+rankM(n)−m′ ≤ rankM (n) ≤ rankM (n+1),
+S(cid:101) S(cid:101)
+ℓ
+(3.63) (cid:88)
+rankM (n+1) ≤ rankA = rankM(n)−m′,
+S(cid:101) j
+j=2
+where the first inequality follows fromthe fact that the difference M(n)−M (n) is a moment
+S(cid:101)
+matrixofthelinearoperatorcorrespondingtothematrixmeasureδ A . Theinequalities(3.63)
+t 1
+implythatrankM(n)−m′ ≤ M (n+1) ≤ rankM(n)−m′,whenceallinequalitiesin(3.63)
+S(cid:101)
+mustbeequalities. Inparticular,
+(3.64) rankM (n) = rankM (n+1) = rankM(n)−m′.
+S(cid:101) S(cid:101)
+(cid:82)
+Fori ∈ [0;2n+2]wedefineT(cid:101) := (x−t)idµ.Notethat
+i R (cid:101)
+(cid:90)
+(3.65) T(cid:101) = (x−t)id(µ+δ A ) = T fori ∈ [2n+2].
+i (cid:101) t 1 i
+R
+DefinethesequenceT(cid:101) := (T(cid:101)) andwrite
+i i∈[0;2n+2]
+Xi ≡ row (cid:0) (x(i)) (cid:1) := col(T(cid:101) )
+T(cid:101) T(cid:101) j j∈[p] i+j j∈[0;n+1]
+fori ∈ [0;n+1]. By(3.64)andProposition2.7.(5)wehave
+(cid:0) (cid:1)
+m′ = rankM (n+1)−rank row(Xi )
+(3.66) S T(cid:101) i∈[0;n+1]
+(cid:0) (cid:1)
+= rankM (n)−rank row(Xi ) .
+S T(cid:101) i∈[0;n+1]
+By(3.65)andClaim1,itfollowsthat
+(3.67) rankrow(Xi ) = rankrow(Xi ) = rankM (n)−p −cardA.
+T(cid:101) i∈[n] T i∈[n] T 0
+Further,
+rankrow(Xi ) = rankrow(Xi )
+T(cid:101) i∈[n+1] (cid:124)(cid:123)(cid:122)(cid:125) T i∈[n+1]
+(3.65)
+= rankrow(Xi ) +p −m+cardA
+(3.68) T i∈[n] 0
+(cid:124)(cid:123)(cid:122)(cid:125)
+Claim3
+= rankM (n)−m.
+T
+(cid:124)(cid:123)(cid:122)(cid:125)
+(3.67)
+Finally,
+rankM (n)−m = rankrow(Xi ) ≤ rankM (n)−m′,
+T (cid:124)(cid:123)(cid:122)(cid:125) T(cid:101) i∈[n+1] (cid:124)(cid:123)(cid:122)(cid:125) T
+(3.68) (3.66)
+whichimpliesthatm′ ≤ mandcontradicts(3.62). ThisprovesClaim6. ■
+It remains to establish the moreover part. Note that the representing measure is unique if
+and only if Z(cid:98), satisfying (3.26) and (3.27), is unique. Indeed, in this case the polynomial H(x)
+as in (3.57) is uniquely determined and it completely determines the minimal measure for the
+extendedsequence.
+
+[PAGE 25]
+25
+Firstnotethatinthedecomposition(3.29)thereisnofreedominchosingZ(cid:99) ∈ S (R)
+1 p0−m+cardA
+such that (3.30) holds if and only if p −m+cardA = 0, or equivalently m = cardA+p .
+0 0
+SinceB ⊆ ([p]\Dep(Xzs)),itfollowsbydefinitionofp (see(3.3))thatthisisfurtherequiva-
+T 0
+lenttoB = [p]\Dep(Xzs)andm = card(A∪B),whicharethefirstandthesecondcondition
+T
+in(1.4).
+By the previous paragraph, the matrices Z(cid:98) , Z(cid:98) and Z(cid:98) in (3.29) are empty. Next, observe
+1 2 3
+the matrices Z(cid:98) and Z(cid:98) in (3.29). By (3.31) and (3.32), Z(cid:98) and Z(cid:98) will be unique if and only if
+4 5 4 5
+K(cid:98)Tv = K(cid:98)Tv = 0foranyv ∈ KerH. ThisisduetothefactthatJ in(3.24)isuniqueuptothe
+2 3
+additionofamatrixwitheachcolumnfromKerH(notethatK(cid:98) isanemptymatrix). Notethat
+1
+KerH ⊆ KerK(cid:98)T andKerH ⊆ KerK(cid:98)T areexactlythethirdandthefourthconditionin(1.4).
+2 3
+Finally, we observe the matrix Z(cid:98) in (3.29). It remains to prove that the four conditions in
+6
+(cid:16) (cid:17)
+(1.4)ensureZ(cid:98)
+6
+isalsounique. By(3.31),itsufficestoprovethat K(cid:98)
+3
+T Z(cid:98)
+5
+T G(cid:98)doesnotdepend
+onthechoiceofG(cid:98) satisfying(3.23). IfG(cid:98) andG(cid:98)′ bothsatisfy(3.23),then
+(cid:16) (cid:17)
+(cid:0) (cid:1)
+0 = H K(cid:98) (G(cid:98)−G(cid:98) ′) = H I J (G(cid:98)−G(cid:98) ′),
+2
+(cid:124)(cid:123)(cid:122)(cid:125)
+(3.24)
+whence
+(cid:0) (cid:1)
+(3.69) everycolumnofthematrix I J (G(cid:98)−G(cid:98) ′)isin KerH.
+Notethat
+(cid:16) (cid:17)
+(cid:0) (cid:1)
+K(cid:98)T Z(cid:98)T (G(cid:98)−G(cid:98) ′) = K(cid:98) T I J (G(cid:98)−G(cid:98) ′) = 0,
+3 5 3
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+(3.32) (3.69),
+KerH⊆KerK(cid:98)3 T
+(cid:16) (cid:17)
+whence K(cid:98)T Z(cid:98)T G(cid:98) does not depend on the choice of G(cid:98) satisfying (3.23). This proves the
+3 5
+moreoverpartofTheorem1.1.
+4. PROOF OF THE IMPLICATION (1) ⇒ (2) OF THEOREM 1.1
+Let µ = δ A +
+(cid:80)ℓ
+δ A be a finitely atomic p × p matrix representing measure for L
+t 1 j=2 xj j
+with ℓ ∈ N, x ∈ R\{t}, A ∈ S⪰0(R), (cid:80)ℓ rankA = rankM(n) and mult µ = m. For
+j j p j=1 j t
+k = 1,2 define S := (cid:82) x2n+k dµ and T := (cid:82) (x−t)2n+k dµ. Let µ := (cid:80)ℓ δ A
+2n+k R 2n+k R (cid:101) j=2 xj j
+andL(cid:101) : R[x] → S (R)bealinearoperator,definedby
+p
+(cid:90)
+L(cid:101)(xi) ≡ S(cid:101) := xi dµ fori ∈ N∪{0}.
+i (cid:101)
+R
+WriteS(cid:101):= (S(cid:101)) .AnalogouslyasintheproofofClaim6intheproofoftheimplication
+i i∈[0;2n+2]
+(2) ⇒ (1)ofTheorem1.1,itfollowsthat
+(4.1) rankM (n) = rankM (n+1) = rankM(n)−m.
+S(cid:101) S(cid:101)
+(cid:82)
+Fori ∈ [0;2n+2]wedefineT(cid:101) := (x−t)idµ.Notethat
+i R (cid:101)
+(cid:90)
+T(cid:101) = (x−t)id(µ+δ A ) = T fori ∈ [2n+2].
+i (cid:101) t 1 i
+R
+DefinethesequenceT(cid:101) := (T(cid:101)) andfori ∈ [0;n+1]write
+i i∈[0;2n+2]
+Xi ≡ row (cid:0) (x(i)) (cid:1) := col(T ) ,
+T T j j∈[p] i+j j∈[0;n+1]
+Xi ≡ row (cid:0) (x(i)) (cid:1) := col(T(cid:101) ) .
+T(cid:101) T(cid:101) j j∈[p] i+j j∈[0;n+1]
+
+[PAGE 26]
+26
+By(4.1)andProposition2.7.(5)wehave
+(cid:0) (cid:1)
+m = rankM(n)−rank row(Xi )
+T(cid:101) i∈[0;n+1]
+(cid:0) (cid:1)
+= rankM(n)−rank row(Xi ) .
+T(cid:101) i∈[0;n]
+Let Dep(Xi), Dep (Xi) and DepN(Xi), DepN (Xi), ℓ = 0,1, be as in (2.5), (2.6) and (2.7),
+∗ 1 ∗ ∗ ℓ ∗
+respectively. Define
+(cid:8) (cid:9)
+Z ≡ {z ,...,z : 0 ≤ z < z < ... < z ≤ n+1} := i ∈ [0;n+1]: DepN(Xi ) ̸= ∅ .
+1 s 1 2 s T(cid:101)
+NotethatDep(Xzs) = [p]. Let
+T(cid:101)
+p := cardDepN (X
+zs−j+1)
+forj ∈ [s]andℓ = 0,1,
+j,ℓ ℓ T
+p := cardDepN(X
+zs−j+1)
+= p +p forj ∈ [s],
+j T j,0 j,1
+and
+n+1
+(cid:91)
+A(cid:101):= DepN (Xi ).
+1 T(cid:101)
+i=1
+Claim1. Wehave
+s
+(cid:88)
+(4.2) rankM (n+1) = rankM (n) = z p .
+T(cid:101) T(cid:101) s−j+1 j
+j=1
+Proof of Claim 1. (4.2) follows by definition of p and z , together with the fact that M (n)
+j j T(cid:101)
+is block–recursively generated, which in particular implies that if i ∈ Dep(Xj) for some
+T(cid:101)
+j ∈ [0;n],theni ∈ Dep(Xj+1). ■
+T(cid:101)
+Claim2. A(cid:101)= ∅.
+Proof of Claim 2. Analogously as in the proof of Claim 2 of the implication (2) ⇒ (1) of
+Theorem1.1withT(cid:101) inplaceofT andnotingthatp = 0,thereexistsamatrixpolynomial
+0
+n
+(cid:88)
+H(x) = xn+1H − xiH ,
+n+1 i
+i=0
+suchthat:
+(1) H(x)isablockcolumnrelationofM (n+1).
+T(cid:101)
+(2) H isinvertible.
+n+1
+(3) DefiningW :=
+(cid:84)i
+KerH ands := dimW fori ∈ [0;n],wehave
+i j=0 j i i
+n s−1 s−j
+(cid:88) (cid:88) (cid:0) (cid:88) (cid:1)
+s ≥ (n+1−z )p+ (z −z ) p− p +cardA(cid:101)
+i s j+1 j k
+i=0 j=1 k=1
+s
+(cid:88)
+(4.3)
+= (n+1)p− z p +cardA(cid:101)
+s−j+1 j
+j=1
+= (n+1)p−rankM (n)+cardA(cid:101).
+(cid:124)(cid:123)(cid:122)(cid:125)
+T(cid:101)
+Claim1
+ByLemma2.10,theinvertibilityofH and(4.3),itfollowsthat
+n+1
+detH(x) = x(n+1)p−rankM T(cid:101) (n)+cardA(cid:101)g(x),
+where 0 ̸= g(x) ∈ R[x] and deg(detH(x)) = (n + 1)p (since H is invertible). There-
+n+1
+fore degg(x) = rankM (n) − cardA(cid:101). Since
+(cid:80)ℓ
+δ A is a representing measure for
+T(cid:101) j=2 xj−t j
+
+[PAGE 27]
+27
+T(cid:101),
+(cid:80)ℓ
+rankA = rankM (n) and x − t ̸= 0 for each j ∈ [2;ℓ], it follows by Lemma
+j=2 j T(cid:101) j
+2.4 that x − t are precisely the zeroes of g(x) and rankA are their multiplicities. Therefore
+j j
+degg(x) = rankM (n),whencecardA(cid:101)= 0. ■
+T(cid:101)
+LetB beasinTheorem1.1. Notethat
+(4.4) DepN (Xn+1) ⊆ B.
+1 T
+Claim3. Fori ∈ [0;n]wehave
+(4.5) DepN (Xi+1)⊔Dep(Xi ) = Dep(Xi ).
+1 T T T(cid:101)
+Proof of Claim 3. First we prove the inclusion (⊆) in (4.5). Fix i ∈ [0;n]. Since M (n+1) ⪰
+T
+M (n+1),Lemma2.11(usedforA = M (n+1),B = M (n+1))impliesthat
+T(cid:101) T T(cid:101)
+(4.6) DepN (Xi+1) ⊆ Dep(Xi+1) and Dep(Xi ) ⊆ Dep(Xi ).
+1 T T(cid:101) T T(cid:101)
+UsingClaim2,
+DepN (Xi+1) ⊆ Dep (Xi+1)\DepN (Xi+1),
+1 T 1 T(cid:101) 1 T(cid:101)
+whence
+(4.7) DepN (Xi+1) ⊆ Dep(Xi ).
+1 T T(cid:101)
+By(4.7)and(4.6),theinclusion(⊆)in(4.5)follows.
+It remains to prove the inclusion (⊇) in (4.5). Fix i ∈ [0;n]. Let j ∈ Dep(Xi ). We separate
+T(cid:101)
+twocases.
+Case1: j ∈ DepN (Xi ). SinceDepN (Xi ) ⊆ Dep(Xi ),itfollowsthatj ∈ Dep(Xi ).
+1 T 1 T T T
+Case 2: j ∈/ DepN (Xi ). Assume also that j ∈/ Dep(Xi ). Since M (n + 1) is block–
+1 T T T(cid:101)
+recursively generated, it follows that j ∈ Dep (Xi+1) and hence the equalities Xi = Xi for
+1 T(cid:101) T T(cid:101)
+i ∈ [n+1]implyj ∈ DepN (Xi+1).
+1 T
+Thisprovestheinclusion(⊇)in(4.5) ■.
+Wehave
+m = rankM (n)−rankM (n)
+T T(cid:101)
+n n
+(cid:16) (cid:88) (cid:16) (cid:17)(cid:17) (cid:16) (cid:88) (cid:16) (cid:17)(cid:17)
+= (n+1)p− card Dep(Xi ) − (n+1)p− card Dep(Xi )
+T T(cid:101)
+i=0 i=0
+n
+(cid:88) (cid:16) (cid:17)
+= card DepN (Xi+1)
+1 T
+(cid:124)(cid:123)(cid:122)(cid:125)
+Claim3 i=0
+(cid:16) (cid:17)
+= cardA+card DepN (Xn+1) ≤ card(A∪B).
+1 T
+(cid:124)(cid:123)(cid:122)(cid:125)
+(4.4)
+Hence,card(A) ≤ m ≤ card(A∪B),whichprovestheimplication(1) ⇒ (2)ofTheorem1.1.
+5. PROOF OF THEOREM 1.3
+Theequivalence(1)⇔(2)followsdirectlyfromTheorem1.1form = 0.
+Let us prove the implication (1) ⇒ (3). Let µ be a minimal representing measure for L such
+(cid:82)
+that mult t = 0 and let L((x − t)i) := (x − t)idµ, i ∈ {−2,−1,2n + 1,2n + 2}, be
+µ R
+the extension of L to span{(x−t)−2,(x−t)−1,1,x−t,...,(x−t)2n+1,(x−t)2n+2}. Write
+
+[PAGE 28]
+28
+T := L((x − t)i) for i ∈ [−2;2n + 2]. Since (T )2n+2 has a representing measure, it follows
+i i i=−2
+thatthematrixM(cid:102) := (T )n+2 ispositivesemidefinite.
+1 i+j−2 i,j=0
+Notethat
+ 
+T −2 ∗ ∗  ∗ ∗ ∗ 
+ ∗ M ∗ 
+M(cid:102) 1 =   ∗ ∗ 2 ∗   =  (cid:124)(cid:123) ∗ (cid:122)(cid:125) (cid:124) M (cid:123)(cid:122) 3 (cid:125) (cid:124)(cid:123) ∗ (cid:122)(cid:125) .
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) pcolumns npcolumns 2pcolumns
+pcolumns npcolumns 2pcolumns
+Let w ∈ KerM . By Lemma 2.13 (used for A = M(cid:102) ∈ S (R) and A| = M where
+2 1 (n+3)p Q 2
+Q = [p + 1;(n + 1)p]), it follows that col(0 ,w,0 ) ∈ KerM(cid:102) , whence w ∈ KerM .
+p×1 2p×1 1 3
+Therefore,KerM ⊆ KerM .
+2 3
+Similarly
+ 
+∗ ∗ ∗
+ 
+∗ M ∗
+ ∗ M 3 ∗  2
+M(cid:102) 1 =  ∗ ∗ T  =  ∗ ∗ ∗ .
+ 2n+2  (cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125)
+(cid:124)(cid:123)(cid:122)(cid:125) (cid:124)(cid:123)(cid:122)(cid:125) (cid:124) (cid:123)(cid:122) (cid:125) 2pcolumns npcolumns pcolumns
+2pcolumns npcolumns pcolumns
+Let w ∈ KerM . By Lemma 2.13 (used for A = M(cid:102) ∈ S (R) and A| = M where
+3 1 (n+3)p Q 3
+Q = [2p+1;(n+2)p]), it follows that col(0 ,w,0 ) ∈ KerM(cid:102) , whence w ∈ KerM .
+2p×1 p×1 1 2
+Therefore,KerM ⊆ KerM .
+3 2
+It remains to prove the implication (3) ⇒ (2). We have to prove that A = ∅. Assume on
+the contrary that there exists i ∈ A. By definition of A, there is k ∈ [n] such that y =
+kp+i
+(cid:80)kp+i−1γ y for some γ ∈ R and in particular, y ̸= (cid:80)(k−1)p+i−1γ y . But this
+ℓ=p+1 ℓ ℓ ℓ (k−1)p+i ℓ=1 ℓ+p ℓ
+implies
+w = (−γ ,...,−γ ,1,0,...,0) ∈ Rnp ∈ KerM \KerM ,
+p+1 kp+i−1 3 2
+whichiscontradictiontoKerM = KerM . Hence,A = ∅.
+2 3
+6. PROOF OF COROLLARY 1.4
+Theequivalence(2) ⇔ (3)isclear. Theimplication(1) ⇐ (2)istrivial,whiletheimplication
+(1) ⇒ (2) follows by [MS24a, Theorem 5.1]. The equivalence (4) ⇔ (5) follows by noticing
+thatforℓ = 0,2wehave
+n (cid:88)2−1
+vT S v = row(v ) (S )n2−1 col(v ) .
+j+n1 i+j+ℓ i+n1 i+n1 i∈[−n1;n2−1] i+j+ℓ i,j=−n1 i+n1 i∈[−n1;n2−1]
+i,j=−n1
+Since(S )n2−1 ispositivesemidefinite,forℓ = 0,2wehave
+i+j i,j=−n1
+n (cid:88)2−1
+vT S v = 0 ⇔ col(v ) ∈ Ker(S )n2−1 .
+j+n1 i+j+ℓ i+n1 i+n1 i∈[−n1;n2−1] i+j+ℓ i,j=−n1
+i,j=−n1
+Itremainstoprovetheequivalence(3) ⇔ (4). DefineasequenceS(cid:101)= (S(cid:101) ,S(cid:101) ,...,S(cid:101) ),
+0 1 2n1+2n2
+whereS(cid:101) := S .
+i i−2n1
+First we prove the implication (3) ⇒ (4). Let µ :=
+(cid:80)ℓ
+δ A be a minimal representing
+j=1 xj j
+measure such that S = (cid:82) xidµ = (cid:80)ℓ xiA for each i. Clearly, x ̸= 0 for each j and
+i R j=1 j j j
+(S )n2 ispositivesemidefinite. Definingµ := (cid:80)ℓ δ (x−2n1A ),wehave
+i+j i,j=−n1 (cid:101) j=1 xj j j
+ℓ ℓ (cid:90)
+(cid:88) (cid:88)
+S(cid:101) = S = xi−2n1A = xi(x−2n1A ) = xidµ.
+i i−2n1 j j j j j (cid:101)
+R
+j=1 j=1
+
+[PAGE 29]
+29
+By Theorem 1.3, used for t = 0, Ker(S )n2−1 = Ker(S )n2 . This proves (3) ⇒
+i+j i,j=−n1 i+j i,j=−n1+1
+(4).
+It remains to prove the implication (4) ⇒ (3). By assumption, M is positive semidefi-
+S(cid:101)
+nite. The assumption Ker(S )n2−1 = Ker(S )n2 implies that C(S )n2−1 =
+i+j i,j=−n1 i+j i,j=−n1+1 i+j i,j=−n1
+C(S )n2 . Inparticular,C(col(S(cid:101) ) ) ⊆ C(M (n +n −1)). ByTheorem
+i+j i,j=−n1+1 n1+n2+i i∈[n1+n2] S(cid:101) 1 2
+2.2, S(cid:101)admits a representing measure. By Theorem 1.3, S(cid:101)has a minimal representing measure
+µ = (cid:80)ℓ δ A for some x ∈ R\{0} and A ∈ S⪰0(R). Namely, S(cid:101) = (cid:80)ℓ xiA for each
+(cid:101) j=1 xj j j j p i j=1 j j
+i ∈ [0;2n +2n ]. Butthen
+1 2
+ℓ ℓ
+(cid:88) (cid:88)
+S = S(cid:101) = xi+2n1A = xix2n1A ,
+i i+2n1 j j j j j
+j=1 j=1
+whenceµ := (cid:80)ℓ δ (x2n1A )isaminimalrepresentingmeasurein(3).
+j=1 xj j j
+7. EXAMPLE FOR THEOREM 1.1
+The next example1 shows how to apply Theorem 1.1 to construct a minimal representing
+measure µ for a linear operator L : R[x] → S (R) such that mult t > 0, where t ∈ R is a
+≤2n p µ
+prescribednumber.
+Letp = 4,n = 2andS := (S ) ,where
+i i∈[0;4]
+     
+4 0 0 0 0 0 0 0 2 0 0 0
+0 7 3 3 0 −1 −1 −1 0 3 1 1
+S =  , S = S =  , S = S =  .
+0 0 3 4 3 1 3 0 −1 0 −1 2 4 0 1 2 1
+0 3 3 3 0 −1 −1 −1 0 1 1 1
+Let L : R[x] → S (R) be a linear operator, defined by L(xi) = S for each i ∈ [0;4].
+≤4 4 i
+Since M(2) is positive semidefinite and C(col(S ,S )) ⊆ C(M(1)), by Theorem 2.2, L has
+3 4
+a representing measure. It is easy to check that µ :=
+(cid:80)3
+δ A(cid:101) is a minimal representing
+(cid:101) j=1 x (cid:101)j j
+measureforL,where
+ 
+2 1 1
+(cid:0) (cid:1) (cid:0) (cid:1)
+x
+(cid:101)1
+= −1, x
+(cid:101)2
+= 0, x
+(cid:101)3
+= 1, A(cid:101)
+1
+= 1 ⊕1 1 1, A(cid:101)
+2
+= 2A(cid:101)
+1
+, A(cid:101)
+3
+= I
+3
+⊕ 0 .
+1 1 1
+Lett = 1andT bedefinedasinTheorem1.1fori ∈ [0;4]. Acomputationrevealsthat
+i
+ 
+7 3 3
+(cid:0) (cid:1)
+T
+0
+= 4 ⊕3 4 3, T
+1
+= −4W, T
+2
+= 6W, T
+3
+= −10W, T
+4
+= 18W,
+3 3 3
+where
+ 
+2 1 1
+(cid:0) (cid:1)
+W = 1 ⊕1 1 1.
+1 1 1
+Define T := (T ) . Let Dep(Xi ), Dep (Xi ), DepN(Xi ) and DepN (Xi ), ℓ = 0,1, and
+i i∈[0;4] T 1 T T ℓ T
+A,B beasin(2.5),(2.6),(2.7)andTheorem1.1,respectively. Wehave
+Dep(X0) = ∅, Dep(X1) = {4}, Dep(X2) = {3,4},
+T T T
+Dep (X0) = ∅, Dep (X1) = {4}, Dep (X2) = {4},
+1 T 1 T 1 T
+DepN(X0) = ∅, DepN(X1) = {4}, DepN(X2) = {3},
+T T T
+1The Mathematica file with numerical computations can be found on the link https://github.com/
+ZobovicIgor/Matricial-Gaussian-Quadrature-Rules/tree/main.
+
+[PAGE 30]
+30
+DepN (X0) = ∅, DepN (X1) = {4}, DepN (X2) = ∅,
+1 T 1 T 1 T
+DepN (X0) = ∅, DepN (X1) = ∅, DepN (X2) = {3},
+0 T 0 T 0 T
+and A = {4}, B = {1,2}. Thus cardA = 1 and card(A∪B) = 3. It follows from Theorem
+1.1 that for each m with 1 ≤ m ≤ 3, there exists a representing measure µ for L such that
+mult t = m. Wewillconstructsuchameasureform = 2(notethatmult t = rankA(cid:101) = 3).
+µ µ 3
+(cid:101)
+Let s,z ,p ,p ,p be as in (3.1), (3.3). By the computations above, we have s = 2, z = 1,
+j j,ℓ j 0 1
+z = 2, p = p = 1, p = p = 0, p = p = 1 and p = 2. Since the columns of each
+2 1,0 2,1 1,1 2,0 1 2 0
+block column Xi are already in the order (3.2), we choose the permutation matrix Q = I ,
+T 4
+q q
+whence Xi = Xi Q = Xi for each i. Decompose Xi as in (3.7) for each i. Next we will
+T T T T
+computethematrices(3.11)satisfying(3.12)bytheformulas:
+col(B q(1,1),B q(1,1),B q(1,1)) =
+(cid:16)
+X q 0 (X q 1) (X q 1) (X q 1) (X q 1)
+(cid:17)†
+(X q 1)
+0 1,(0) 1 T T (0) T (1,0) T (1,1) T (2,0) T (2,1)
+= col(col(0,0,0,0),col(0,0),1),
+col(B q(2,0),B q(2,0),B q(2,0)) =
+(cid:16)
+X q 0 X q 1 (X q 2)
+(cid:17)†
+(X q 2)
+0 1 2,(0) T T T (0) T (1,0)
+3 3
+= col(col(0,0,0,−2),col(0,0,− ,− ),col(0,0)).
+2 2
+Hence,thematricesH
+q(j)
+,H
+q(j)
+,H
+q(j)
+,H
+q(j)
+forj = 1,2,in(3.13)areequalto:
+0 1 2,(0) 2
+(cid:16) (cid:17)
+H
+q(1)
+= 0 , H
+q(1)
+= 0 B
+q(1,1)
+= 0 ,
+0 4×2 1 4×1 0 4×2
+H
+q(1)
+=
+(cid:16)
+0 B
+q(1,1) (cid:17)
+= 0 , H
+q(1)
+=
+(cid:32) 0 −B q
+1
+(1,1) (cid:33)
+=
+(cid:18) 0 −1 (cid:19)
+,
+2,(0) 2×1 1,(0) 2 2 0 1 0 1
+(cid:16) (cid:17)
+H
+q(2)
+= B
+q(2,0)
+0 = row(col(0,0,0,−2),0 ),
+0 0 4×1 4×1
+H
+q(2)
+=
+(cid:16)
+B
+q(2,0)
+0
+(cid:17)
+= −
+3
+row(col(0,0,1,1),0 ),
+1 1 4×1 2 4×1
+(cid:18) (cid:19)
+H
+q(2)
+=
+(cid:16)
+B
+q(2,0)
+0
+(cid:17)
+= 0 , H
+q(2)
+=
+1 0
+.
+2,(0) 2,(0) 2×1 2 2 0 0
+Wenowcompute
+H
+q
+= H
+q(1)
++H
+q(2)
+= row(col(0,0,0,−2),0 ),
+0 0 0 4×1
+H
+q
+= H
+q(1)
++H
+q(2)
+= −
+3
+row(col(0,0,1,1),0 ),
+1 1 1 2 4×1
+H
+q
+=
+(cid:16)
+B
+q(2,0)
+B
+q(1,1) (cid:17)
+= 0 , H
+q
+=
+(cid:32) 1 −B q
+1
+(1,1) (cid:33)
+=
+(cid:18) 1 −1 (cid:19)
+,
+2,(0) 2,(0) 1,(0) 2 2 0 1 0 1
+q q
+H = QH = H = row(col(0,0,0,−2),0 ),
+0 0 0 4×1
+q 3
+H = QH = − row(col(0,0,1,1),0 ),
+1 1 4×1
+2
+q
+G = col(H ,H ,H ).
+0 1 2,(0)
+DefineH ,H andK asin(3.17):
+0
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+T T T T
+H = 0 , H = 1 2 , K = 3 .
+0 T T T T
+1 2 3 4
+Notethat
+(cid:0) (cid:1)
+k = rank H K −rankH = 6−6 = 0.
+
+[PAGE 31]
+31
+Therefore we can choose P := I and hence P = Q(P ⊕ I ) = I . We decompose K(cid:98) =
+1 2 1 2 4
+KP = K asin(3.19)(usingp = 4,p = 2,m = 2,cardA = 1):
+0
+K(cid:98) = col(−10,0,0,0,18,0,0,0),
+1
+K(cid:98) = col(0,−20,−10,−10,0,36,18,18),
+2
+K(cid:98) = row(col(0,−10,−10,−10,0,18,18,18),col(0,−10,−10,−10,0,18,18,18)).
+3
+ComputingJ satisfying(3.24)by
+(cid:16) (cid:17)†
+J := H K(cid:98)
+1
+K(cid:98)
+2
+= col(0,−2,0,0,0,−3,0,0,0),
+andcomputing
+q
+G(cid:98) = (I ⊕PT)GH−1
+8 1 2
+(cid:16) 3 3 3 3 (cid:17)
+= row col(0,0,0,−2,0,0,− ,− ,0,0),col(0,0,0,−2,0,0,− ,− ,0,0) ,
+2 2 2 2
+wehave
+(cid:16) (cid:17) (cid:16) (cid:17)
+K(cid:98)
+2
+= H K(cid:98)
+1
+J and K(cid:98)
+3
+= H K(cid:98)
+1
+K(cid:98)
+2
+G(cid:98).
+(cid:0) (cid:1)
+LetZ(cid:98) := 0 ,use(3.31)tocompute
+1
+(cid:18) (cid:19)
+(cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1) −34 −34
+Z(cid:98) = 0 , Z(cid:98) = 0 0 , Z(cid:98) = −68 , Z(cid:98) = −34 −34 , Z(cid:98) =
+2 3 4 5 6 −34 −34
+anddefine
+ 
+  0 0 0 0
+Z(cid:98) Z(cid:98) Z(cid:98)
+1 2 3
+0 −68 −34 −34
+Z(cid:98) ≡ Z(cid:98)T Z(cid:98) Z(cid:98)  =  .
+ 2 4 5 0 −34 −34 −34
+Z(cid:98) 3 T Z(cid:98) 5 T Z(cid:98) 6 0 −34 −34 −34
+We can easily check that the matrix Z(cid:98) satisfies (3.30). Let T(cid:98) = T P = T . Next we compute
+1 2 2 2
+matricesU andU by(3.45):
+1 2
+ 
+K(cid:98)
+(cid:18) U
+1
+(cid:19)
+=
+(cid:32)
+H
+0
+H
+(cid:33)†
+
+
+Z(cid:98)
+1
+1
+
+ = col(17,0,0,0,66,0,0,0,31,0,0,0).
+U
+2
+T(cid:98)
+2
+K(cid:98)T 
+
+Z(cid:98)
+2
+T
+
+Z(cid:98)T
+3
+(cid:18) (cid:19)
+WriteJ = J 1 ,whereJ = col(0,−2,0,0,0,−3,0,0)andJ = (cid:0) 0 (cid:1) ,andfurtherdecompose
+J 1 2
+2
+ 
+(cid:18) J (cid:19) (cid:18) U (cid:19)
+G(cid:98)
+1
+J
+1
+=
+J
+1,0 , U
+2
+=
+U
+2,0 , G(cid:98) = 
+
+G(cid:98)
+2
+
+
+,
+1,1 2,1
+G(cid:98)
+3
+asin(3.51),where
+J = col(0,−2,0,0), J = col(0,−3,0,0),
+1,0 1,1
+U = col(66,0,0,0), U = col(31,0,0,0),
+2,0 2,1
+3 3 3 3
+(cid:0) (cid:1)
+G(cid:98) = row col(0,0,0,−2,0,0,− ,− ),col(0,0,0,−2,0,0,− ,− ) ,
+1
+2 2 2 2
+(cid:0) (cid:1)
+G(cid:98) = G(cid:98) = 0 0 .
+2 3
+
+[PAGE 32]
+32
+Asin(3.49),(3.52),(3.55)define
+(cid:18) (cid:19) (cid:18) (cid:19)
+(cid:16) q (cid:17) 66 0 0 0
+Q := U J H H−1 = ⊕ ,
+0 2,0 1,0 0 n 0 −2 −2 −2
+(cid:32) (cid:33)
+Q := (cid:16) U J H H q −1 (cid:17) = (cid:18) 31 0 (cid:19) ⊕ − 2 3 −3 2 ,
+1 2,1 1,1 1 n 0 −3 −3 −3
+2 2
+ 
+1 −J −G(cid:98)
+2 2
+Q 2 := P  0 1 −G(cid:98) 3  = I 4 .
+0 0 I
+2,1 2,1 2
+Let Z := PZ(cid:98)PT = Z, T := Z and T := row(T ) (M (2))†col(T ) . The matrix
+5 6 i i∈[3;5] T i i∈[3;5]
+polynomialH(x)(see(3.57)),definedby
+(cid:0) (cid:1)
+H(x) = (x−1)3Q −(x−1)2Q −(x−1)Q − U 0
+2 1 0 1 4,3
+is a block column relation of M (3), where S(e) = (S ) is as in (3.56). Its determinant
+S(e) i i∈[0;6]
+isthefollowing:
+detH(x) = x2(x−1)5(x+1)2(x3 −34x2 −x+17).
+The atoms of the minimal representing measure µ for L are the zeroes of detH(x). Namely,
+writingµ =
+(cid:80)6
+δ A ,wehave
+j=1 xj j
+x = −1, x = 0, x = 1, x ≈ −0.7143, x ≈ −0.6996, x ≈ 34.0147.
+1 2 3 4 5 6
+ItremainstofindthemassesA bycomputing
+j
+(cid:16) (cid:17)
+col(A ) = V−1 ⊗I col(S ) ,
+i i∈[6] (xi)
+i∈[6]
+4 i i∈[0;5]
+where V =
+(cid:0)
+xi−1
+(cid:1)6
+is the Vandermonde matrix with i-th row equal to row(xi−1) .
+(xi) i∈[6] j i,j=1 j j∈[6]
+Themassesare:
+ 
+2 1 1 (cid:18) (cid:19) (cid:18) (cid:19)
+0 0 1 0
+A
+1
+= 0
+1
+⊕1 1 1 A
+2
+= 2A
+1
+, A
+3
+=
+0 1
+⊕
+0 0
+,
+1 1 1
+(cid:0) (cid:1) (cid:0) (cid:1)
+A ≈ 1.9792 ⊕0 , A ≈ 2.0208 ⊕0 ,
+4 3 5 3
+(cid:0) (cid:1)
+A ≈ 7.4734·10−7 ⊕0 ,
+6 3
+Weseethatx = t = 1andrankA = 2,whencemult t = m = 2.
+3 3 µ
+Remark7.1. (1) ThecorrespondingmassesA fortheconstructedmeasureµareobtainedvia
+j
+(cid:16) (cid:17)
+(cid:0)
+col(A )
+(cid:1)T
+= V−1 ⊗I col(S )
+i i∈[ℓ] (xi)
+i∈[ℓ]
+p i i∈[0;ℓ−1]
+asin[ZZ25,Remark3.2(3)]. Ifℓ > 2n+3,thennotallS aregiven. Computing
+i
+(cid:0) (cid:1)
+T = row(T ) col( U 0 Q−1),col(Q Q−1) )
+r i i∈[r−n−1;r−1] 1 p×(m−cardA+p−p0) n i−1 n i∈[n]
+forr = 2n+3,2n+4,...,ℓ−1,whereU isasin(3.45)andQ areasin(3.52)and(3.55),
+1 i
+anddefining
+T (e1) := (T ) ,
+i i∈[0;ℓ−1]
+wecancomputethemissingmomentsS ,S ,...,S by
+2n+3 2n+4 ℓ−1
+S := L ((x+t)r), r = 2n+3,2n+4,...,ℓ−1.
+r T(e1)
+
+[PAGE 33]
+33
+(2) ThematrixpolynomialW(x) := xn+1I − (cid:80)n xiW ,where
+p i=0 i
+col(W ) := M (n)†col(S )
+i i∈[0;n] S i i∈[n+1;2n+1]
+is also a block column relation of M (n+1) and S(e) is as in (3.56). However, it is not
+S(e)
+clear from the factorization of the determinant of W(x), which zeroes of detW(x) are the
+atomsofthemeasureµ. Forexample,usingthedatagivenintheexampleabove,wehave
+col(W ) := M (2)†col(S ) ,
+i i∈[0;2] S i i∈[3;5]
+whichgivesus
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+−17 0 1 0 13 1 34 0 3 −1
+W = ⊕ 5 , W = I ⊕ 20 4 , W = ⊕ 20 4 .
+0 0 0 −1 0 1 2 1 1 2 0 0 −1 −1
+5 4 4 4 4
+Definingthematrixpolynomial
+W(x) = x3I −x2W −xW −W ,
+4 2 1 0
+wehave
+1
+detW(x) = x2(x−1)2(x+1)2(x3 −34x2 −x+17)(10x3 +x2 −1).
+10
+Wecanseethatalloftheatomsofthemeasureµconstructedintheexamplearethezeroesof
+detW(x), but just using the matrix polynomial W(x) to find the atoms of the representing
+measure for the given linear operator, we have no direct way of knowing that the zeroes of
+thefactor10x3 +x2 −1arenottheatomsofthemeasure.
+REFERENCES
+[Alb69] A.Albert,Conditionsforpositiveandnonnegativedefinitenessintermsofpseudoinverses,SIAMJ.Appl.
+Math.17(1969),434–440.
+[BKRSV20] G.Blekherman,M.Kummer,C.Riener,M.Schweighofer,C.Vinzant,Generalizedeigenvaluemeth-
+odsforGuassianquadraturerules.Ann.H.Lebesgue3(2020),1327–1341.
+[BW11] M.Bakonyi,H.J.Woerdeman,MatrixCompletions,Moments,andSumsofHermitianSquares,Princeton
+UniversityPress,Princeton,2011.
+[Bol96] V.Bolotnikov,OndegenerateHamburgermomentproblemandextensionsofnonnegativeHankelblock
+matrices,IntegralEqu.Oper.Theory25(1996),253–276.
+[CF91] R. Curto, L. Fialkow, Recursiveness, positivity, and truncated moment problems. Houston J. Math. 17
+(1991),603–635.
+[CF05] R.Curto,L.Fialkow,Solutionofthetruncatedhyperbolicmomentproblem,IntegralEqu.Oper.Theory
+52(2005),181–218.
+[DS03] H.Dette,W.J.Studden,Quadratureformulasformatrixmeasures—ageometricapproach,LinearAlge-
+braAppl.364(2003),33–64.
+[DD02] A.J. Dura´n, E. Defez, Orthogonal matrix polynomials and quadrature formulas, Linear Algebra Appl.
+345(2002),71–84.
+[DLR96] A.J.Dura´n,P.Lopez-Rodriguez,OrthogonalMatrixPolynomials:ZerosandBlumenthal’sTheorem,J.
+Approx.Theory84(1996),96–118.
+[Dym89] H. Dym, On Hermitian block Hankel matrices, matrix polynomials, the Hamburger moment problem,
+interpolationandmaximumentropy,IntegralEqu.Oper.Theory12(1989)757–812.
+[DFKM09] Y.M. Dyukarev, B. Fritzsche, B. Kirstein, B., C. Ma¨dler, H.C. Thiele, On distinguished solutions of
+truncatedmatricialHamburgermomentproblems,ComplexAnal.Oper.Theory3(2009)759–834.
+[FKM24] B. Fritzsche, B. Kirstein, C. Ma¨dler, Description of the set of all possible masses at a fixed point of
+solutionsofatruncatedmatricialHamburgermomentproblem,LinearAlgebraAppl.697(2024),639–
+687.
+[GLR82] I.Gohberg,P.Lancaster,L.Rodman,Matrixpolynomials,ComputerScienceandAppliedMathematics.
+AcademicPress,Inc.,NewYork-London,1982.
+[KT22] D.P.Kimsey,M.Trachana:Onasolutionofthemultidimensionaltruncatedmatrix-valuedmomentprob-
+lem,MilanJ.Math.90(2022),17–101.
+
+[PAGE 34]
+34
+[MS24a] C. Ma¨dler, K. Schmu¨dgen, On the Truncated Matricial Moment Problem. I, J. Math. Anal. Appl. 540
+(2024),36pp.
+[MS24b] C.Ma¨dler,K.Schmu¨dgen,OntheTruncatedMatricialMomentProblem.II,LinearAlgebraAppl.649
+(2024),63–97.
+[NZ25] R. Nailwal, A. Zalar, The truncated univariate rational moment problem, Linear Algebra Appl. 708
+(2025),280–301.
+[NZ+] R. Nailwal, A. Zalar, Moment theory approach to Gaussian quadratures with prescribed nodes, arXiv
+preprinthttps://arxiv.org/abs/2412.20849.
+[Sch87] K.Schmu¨dgen,Onageneralizationoftheclassicalmomentproblem,J.Math.Anal.Appl.125(1987),
+461–470.
+[Sim06] K.K.Simonov:StrongtruncatedmatrixmomentproblemofHamburger,SarajevoJ.Math.2(15)(2006),
+181–204.
+[Wol] WolframResearch,Inc.,Mathematica,Version14.0,WolframResearch,Inc.,Champaign,IL,2025.
+[Zal22a] A.Zalar,Thetruncatedmomentproblemontheunionofparallellines.LinearAlgebraAppl.649(2022),
+186–239.
+[Zal22b] A.Zalar,ThestrongtruncatedHamburgermomentproblemwithandwithoutgaps.J.Math.Anal.Appl.
+516(2022),21pp.
+[ZZ25] A.Zalar,I.Zobovicˇ,MatricialGaussianquadraturerules:nonsingularcase,LinearAlgebraAppl.731
+(2026),160–185.
+[Zha05] F.Zhang,TheSchurComplementandItsApplications.Springer-Verlag,NewYork,2005.
+ALJAZˇ ZALAR, FACULTY OF COMPUTER AND INFORMATION SCIENCE, UNIVERSITY OF LJUBLJANA &
+FACULTY OF MATHEMATICS AND PHYSICS, UNIVERSITY OF LJUBLJANA & INSTITUTE OF MATHEMATICS,
+PHYSICSANDMECHANICS,LJUBLJANA,SLOVENIA.
+Emailaddress: aljaz.zalar@fri.uni-lj.si
+IGORZOBOVICˇ,INSTITUTEOFMATHEMATICS,PHYSICSANDMECHANICS,LJUBLJANA,SLOVENIA.
+Emailaddress: igor.zobovic@imfm.si

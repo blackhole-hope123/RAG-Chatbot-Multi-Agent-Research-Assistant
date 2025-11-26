@@ -1,0 +1,846 @@
+[PAGE 1]
+SMOOTH SEQUENCES AND OVERRING OPERATORS
+DARIO SPIRITO
+Abstract. We introduce smooth sequences of integral domains
+as well-ordered ascending chains that behave well at limit ordi-
+nals. Subsequently, we use this notion to give some conditions on
+thefreenessofkernelsofextensionmapsbetweengroupsofinvert-
+ible ideals of Pru¨fer domains. We also define overring operators to
+construct smooth sequences in a recursive way.
+1. Introduction
+Let D be an integral domain with quotient field K. A fractional ideal
+of D is a D-submodule I of K such that dI ⊆ D for some d ∈ D\{0}.
+A fractional ideal is said to be invertible if IJ = D for some fractional
+ideal J; the set Inv(D) of the invertible ideals of D is a group under
+the product of ideals.
+It is in general difficult to determine the structure of Inv(D); two of
+the trivial cases are for Dedekind domains (where prime factorization
+shows that Inv(D) is free with the maximal space Max(D) as a basis)
+and for valuation domains (where Inv(D) is isomorphic to the value
+group). Recently, an approximation method has been introduced to
+analyze more cases, among which we mention almost Dedekind domain
+[14, 16], strongly discrete Pru¨fer domains [18] and rings endowed with a
+pre-Jaffard family [17]. This method involves setting up a well-ordered
+chain {D } of overrings of D corresponding to a well-ordered chain
+α
+of subgroups of Inv(D) (more precisely, the subgroup corresponding to
+D is the kernel of the extension homomorphism Inv(D) −→ Inv(D )),
+α α
+and using a well-known result about smooth sequences of subgroups to
+prove the freeness of Inv(D) under suitable hypothesis.
+In this paper, we abstract this method by introducing the concept of
+a smooth sequences of rings (or, more generally, of sets) as an ascending
+well-ordered chain that behaves well at limit ordinals (see Definition
+2.1). We show that a smooth sequence {D } of overrings of a domain
+α
+D gives rise to a smooth sequence of subgroups of Inv(D) (Proposition
+4.3); in the case of Pru¨fer domains, we show that smooth sequence of
+overrings correspond to smooth sequences of open sets of the maximal
+space, with respect to the inverse topology (Proposition 2.3), setting
+2020 Mathematics Subject Classification. 13A15; 13F05; 13G05; 20K20.
+Key words and phrases. Smooth sequences; free groups; invertible ideals; Pru¨fer
+domains; overrings.
+1
+5202
+voN
+91
+]CA.htam[
+1v91351.1152:viXra
+
+[PAGE 2]
+2 DARIO SPIRITO
+up a link with the construction of the derived sequence of a topolog-
+ical space. We prove three technical criteria that allow to reduce the
+problem of proving that Inv(D) is free to the freeness of Inv(T) for
+some overring T; the first one involves the kernels of the extension
+morphisms Inv(D ) −→ Inv(D ) (Theorem 4.6), while the other two
+α α+1
+are more powerful, but apply only in the context of one-dimensional
+Pru¨fer domains (Theorems 4.10 and 4.11). The proofs of these results
+are obtained as abstractions of the results used in the previous papers
+[14, 16, 18, 17], and will be used to simplify a more in-depth analysis of
+the group of invertible ideals in the setting of one-dimensional Pru¨fer
+domains [11].
+InSection 3weintroduceaneasy wayto constructsmoothsequences
+by means of iterating an overring operator, i.e., a function that asso-
+ciates to a domain D an overring of D. We introduce the rank of a do-
+main with respect to an overring operator Λ and the rank of Λ itself as
+extensions of the notion of the SP-rank of an almost Dedekind domain
+(which in turn is inspired by the definition of the Cantor-Bendixson
+rank of an integral domain; see [14]). We also give several examples of
+overring operators and of the corresponding smooth sequences.
+Throughout the paper, all rings are commutative and unitary; we
+shall also only deal with integral domains, i.e., rings without zerodivi-
+sors. If D is an integral domain, we denote by Q(D) its quotient field;
+an overring of D is a ring between D and Q(D).
+If D,T are domains with D ⊆ T (in particular, if T is an overring of
+D) then there is a natural extension map
+Inv(D) −→ Inv(T),
+I (cid:55)−→ IT,
+which is a homomorphism of groups.
+An integral domain D is a valuation domain if, for every f ∈ Q(D)\
+{0}, at least one of f and 1/f is in D. A Pru¨fer domain is an integral
+domain D such that D is a valuation domain for every prime ideal P
+P
+of D; equivalently, D is a Pru¨fer domain if and only if every nonzero
+finitely generated (fractional) ideal is invertible. Every overring of a
+Pru¨fer domain is a Pru¨fer domain [5, Theorem 26.1(a)]. A discrete
+valuation domain (DVR) is a Noetherian valuation domain; an almost
+Dedekind domain is a domain D such that D is a DVR for every
+M
+maximal ideal M. An almost Dedekind domain is Pru¨fer and, if it is
+not a field, it is one-dimensional.
+The inverse topology on the spectrum Spec(D) of D is the topology
+whose basic open sets are in the form V(I) := {P ∈ Spec(D) | I ⊆ P},
+as I ranges among the finitely generated ideals of D. We denote by
+Spec(D)inv this space, and by Max(D)inv the maximal space endowed
+with the inverse topology. The space Spec(D)inv is always compact;
+
+[PAGE 3]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 3
+moreover, Max(D)inv is also Hausdorff and has a basis of clopen sub-
+sets, as in this case the inverse topology coincides with the so-called
+constructible (or patch) topology [1, Corollary 4.4.9]. See [1, §1.3 and
+1.4] for a deeper study of these two topologies.
+2. Smooth sequences
+Definition 2.1. Let X = {X } be a well-ordered sequences of sets.
+α α<λ
+We say that X is a smooth sequence if
+• X ⊆ X whenever α ≤ β;
+α β
+(cid:91)
+• X = X for every limit ordinal β.
+β α
+α<β
+Onecandefineananalogousnotionwithdescendingsequences,chang-
+ing ⊆ with ⊇ in the first bullet point above and union with intersec-
+tion in the second point; in this case, we say that we have a descending
+smooth sequence. When dealing with both notions at the same time, we
+use the term “ascending smooth sequence” for what we called above
+simply “smooth sequence”.
+Example 2.2.
+(1) Let {X } be any ascending sequence of sets. Setting X :=
+n n∈N ω
+(cid:83)
+X , we have that {X } is a smooth sequence of sets.
+n∈N n n n≤ω
+(2) Let{α} beaninitialsegmentofordinalnumbers.Then,con-
+α<λ
+sidering ordinal numbers set-theoretically, {α} is a smooth
+α<λ
+sequence.
+(3) The derived sequence of a topological space is a descending
+smooth sequence (see Section 3 below).
+(4) Let Θ be a pre-Jaffard family of an integral domain (see [13]).
+Then, the derived sequence {T } of Θ is a smooth sequence [15,
+α
+Lemma 7.1].
+LetnowD beaPru¨ferdomain.ToanyT ∈ Over(D)wecanassociate
+two subsets of Spec(D), namely
+X(T) := {P ∈ Spec(D) | PT = T}
+and
+Y(T) := {P ∈ Spec(D) | PT ̸= T}.
+These two sets form a partition of Spec(D); with respect to the inverse
+topology, X(T) is open and Y(T) is closed. Conversely, if Y is a closed
+set of Spec(D)inv, we can define an overring by
+(cid:92)
+Θ(T) := {D | P ∈ Y}.
+P
+Then, we have Y(Θ(Y)) = Y and Θ(Y(T)) = T; thus, overrings of
+D correspond to closed sets of Spec(D)inv (see [2, Proposition 5.2];
+note that the map P (cid:55)→ D establishes a bijection between Spec(D)
+P
+and the Zariski space Zar(D) since D is Pru¨fer [5, Theorem 26.1]). In
+
+[PAGE 4]
+4 DARIO SPIRITO
+the context of smooth sequences, these ideas give rise to the following
+criterion.
+Proposition 2.3. Let D be a Pru¨fer domain and let D := {D }
+α α<λ
+be a well-ordered ascending chain of overrings of D. For every α, let
+X := X(D ) and Y := Y(D ) (following the notation above). Then,
+α α α α
+the following are equivalent:
+(i) D is an ascending smooth sequence of rings;
+(ii) X := {X } is an ascending smooth sequence of sets;
+α
+(iii) Y := {Y } is a descending smooth sequence of sets;
+α
+Proof. Without loss of generality we can suppose that D = D ; note
+0
+alsothateachD isaPru¨ferdomain,asanoverringofaPru¨ferdomain.
+α
+As X = Spec(D)\Y , the equivalence of (ii) and (iii) is obvious; thus,
+α α
+we only prove that (i) ⇐⇒ (ii).
+(i) =⇒ (ii) It is trivial to see that X is a descending sequence. Let
+β be a limit ordinal and P ∈ X : then, PD = D and thus 1 =
+β β β
+p x +···+p x for some p ∈ P, x ∈ D . Since D is smooth, there
+1 1 n n i i β
+is an α < β such that x ,...,x ∈ D : then, PD = D and P ∈ X .
+1 n α α α α
+(cid:83)
+Hence X = X , as claimed.
+α<β α β
+(ii) =⇒ (i) Let β be a limit ordinal and let d ∈ D . If d ∈ D then
+β
+d ∈ D for every α < β. If d ∈/ D, let I := (D : d) = d−1D ∩ D:
+α D
+then, D is a finitely generated proper ideal of D, and thus V(I) is an
+open subset of Spec(D)inv. Since d ∈ D , we have ID = D ; hence, no
+β β β
+P ∈ Y canbelongtoV(I),thatis,V(I)∩Y = ∅.However,{V(I)∩Y }
+β β α
+isafamilyofclosedsubsetsofV(I)withthefiniteintersectionproperty
+(since {Y } is a chain), and
+α
+(cid:92) (cid:92)
+V(I)∩Y = V(I)∩ Y = V(I)∩Y = ∅.
+α α β
+α<β α<β
+by smoothness. Since V(I) is closed in the Zariski topology, is also
+closed in the constructible topology; the latter is Hausdorff, and thus
+V(I) is compact in the constructible topology and also in the inverse
+topology, which is coarser than the constructible topology (see [1, §1.3,
+1.4]). It follows that V(I)∩Y = ∅ for some α < β; hence, ID = D
+α α α
+and d ∈ D . Thus D = (cid:83) D and D is smooth. □
+α β α<β α
+In particular, the smooth sequences starting from a Pru¨fer domain D
+and contained in Q(D) depend uniquely on Spec(D), in the following
+sense. Let D′ be another Pru¨fer domain and suppose there is a home-
+omorphism ϕ : Spec(D) −→ Spec(D′). Consider a smooth sequence
+D := {D } with D = D and D ⊆ Q(D) for every α: by the
+α α<λ 0 α
+previous proposition (and in the same notation), D correspond to a
+descending smooth sequence {Y } of subsets of Spec(D). If we define
+α
+(cid:92)
+D′ := D′
+α P
+P∈ϕ(Yα)
+
+[PAGE 5]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 5
+we obtain a smooth sequence D′ := {D′ } with D′ = D′ and D′ ⊆
+α 0 α
+Q(D′)foreveryα.Moreover,ϕinduceshomeomorphismsϕ : Spec(D ) −→
+α α
+Spec(D′ ) for every α, since the prime ideals of D that survive in D
+α α
+correspond exactly to the prime ideals of D′ that survive in D′ .
+α
+3. Overring operators
+Aclassicalexampleofa(descending)smoothsequenceofsetsisgiven
+by the derived sequence of a topological space: if X is a topological
+space,letD(X)bethesetofnon-isolatedpointsofX.DefineD0(X) :=
+X and, for all ordinal numbers α ≥ 1, define:
+(cid:40)
+D(Dβ(X)) if α = β +1 is a successor ordinal,
+Dα(X) :=
+(cid:84) Dβ(X) if α is a limit ordinal.
+β<α
+TheCantor-Bendixson rankofX isthesmallestordinalnumberα such
+that Dα(X) = Dα+1(X).
+In this paper, we are mainly interested in smooth sequences of do-
+mains, and the easiest way to construct them is to mimic the previous
+construction by recursively iterating the same operator. We thus intro-
+duce the following definition.
+Definition 3.1. Let C be a class of integral domains. We say that a
+map Λ : C −→ C, D (cid:55)→ ΛD is an overring operator on C if ΛD ∈
+Over(D) for every D ∈ C.
+Inparticular,ifΛisanoverringoperatorthenD ⊆ ΛD forallD ∈ C.
+We say that a class C of integral domains is closed by overrings if
+Over(D) ⊆ C for every D ∈ C. In this case, we can use an overring
+operator Λ on C to construct, from any D ∈ C, a smooth sequence
+{ΛαD}inthefollowingway.FixD ∈ C andletα beanordinalnumber.
+We define recursively:
+• Λ0D := D;
+• if α = β +1 is a successor ordinal, then
+ΛαD = Λ(ΛβD);
+• if α is a limit ordinal, then
+(cid:91)
+ΛαD := ΛβD.
+β<α
+Note that the union in the last bullet point is a ring, since {ΛβD}
+β<α
+is a chain, and is in C, since C is closed by overrings. It follows that
+{ΛαD} is a well-defined chain, and by construction it is a smooth
+α
+sequence. We call it the smooth sequence of D associated to Λ.
+Definition 3.2. Let C be a class of integral domains that is closed by
+overrings and let Λ be an overring operator over C. For every D ∈ C,
+the Λ-rank of D is
+Λ-rk(D) := min{α | ΛαD = Λα+1D}.
+
+[PAGE 6]
+6 DARIO SPIRITO
+We say that D is Λ-scattered if ΛαD = Q(D) for some α.
+We say that an ordinal α is Λ-realizable on C if there is a D ∈ C
+such that Λ-rk(D) = α.
+If ΛαD = Λα+1D, then we also have Λα+1D = Λα+2D = Λα+3D =
+··· and, consequently, ΛβD = ΛαD for every β > α. It follows that the
+cardinalityofΛ-rk(D)isatmostequaltothecardinalityofOver(D)or,
+even more precisely, to the largest cardinality among the well-ordered
+chains in Over(D) starting from D. In particular, Λ-rk(D) is always
+well-defined.
+Definition 3.3. Let C be a class of integral domains that is closed by
+overrings and let Λ be an overring operator over C. The rank of Λ over
+C is
+rk (Λ) := sup{Λ-rk(D) | D ∈ C}
+C
+with rk (Λ) := ∞ if the supremum does not exists, i.e., if arbitrarily
+C
+large ordinal numbers are realizable as Λ-ranks.
+Remark 3.4. Let C be a class of integral domains that is closed by
+overrings and let Λ be an overring operator over C.
+(1) A domain D has Λ-rank 0 if and only if D = ΛD, i.e., if and
+only if D is a fixed point of Λ. We call such a domain Λ-closed.
+(2) On the opposite side, if ΛD = Q(D), we say that D is Λ-trivial.
+(3) If Λ has rank 0, then every D ∈ C is Λ-closed. Thus the identity
+is the unique overring operator of rank 0.
+(4) AnoperatorΛhasrank1ifandonlyifΛD = Λ2D foreveryD ∈
+C, i.e., if and only if Λ is idempotent. If we restrict to operators
+that are order-preserving (i.e., such that A ⊆ B implies ΛA ⊆
+ΛB) then Λ has rank 1 if and only if it restricts to a closure
+operator on Over(D) for every D ∈ C.
+Let now Λ be an overring operator on a class C of Pru¨fer domains,
+and fix D ∈ C. Since the overrings of D correspond to the closed sets of
+Spec(D)inv (see Section 2 above), we can interpret overring operators
+topologically.
+Let X(Spec(D)inv) be the hyperspace of Spec(D)inv, i.e., the set of
+closed subsets of Spec(D)inv. The action of Λ on Over(D) can be be
+thought of as a map
+Ψ : X(Spec(D)inv) −→ X(Spec(D)inv) :
+indeed, to a closed set Z we can associate the overring Θ(Z), and we
+can set
+Ψ(Z) := Y(T ),
+Z
+using the notation introduced before Proposition 2.3.
+The smooth sequence {ΛαD} associated to Λ can also be recovered
+from Ψ through a sequence {Ψα} of self-maps of X(Spec(D)inv) defined
+as follows:
+
+[PAGE 7]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 7
+• Ψ0 is the identity map;
+• if α = β +1 is a successor ordinal, Ψα := Ψ◦Ψβ;
+• if α is a limit ordinal,
+(cid:92)
+Ψα(X) = Ψβ(X)
+β<α
+for every X ∈ X(Spec(D)inv).
+Under this notation, we have ΛαD = (cid:84) {D | P ∈ Ψα(Spec(D))}.
+P
+Example 3.5.
+(1) LetC betheclassofallintegraldomains.SettingΛD tobeequal
+to the integral closure of D in its quotient field, we obtain that
+Λ : C −→ C is an overring operator; the Λ-closed domains are
+exactly the integrally closed domains, while only the fields are
+Λ-trivial. Since the integral closure of a domain is integrally
+closed, Λ has rank 1 on C and is a closure.
+(2) Let C be the class of all integral domains, and let ΛD be the
+complete integral closure of D. Then, Λ is not idempotent; in-
+deed, rk (Λ) = ω , the first uncountable ordinal, and every
+C 1
+countable ordinal number is realizable as a Λ-rank [8]. In fact,
+the results in [8] show that the same happens if one restricts to
+the class C′ of the Pru¨fer domains of dimension at most 2.
+(3) Let C be the class of all Pru¨fer domains of dimension at most
+1. For every D ∈ C that is not a field, define
+(cid:92)
+ΛD := D ,
+P
+P∈D(Max(D)inv)
+where D(X) is the derived set of the topological space X and
+we consider the empty intersection equal to Q(D). Then, Λ is
+an overring operator on C, and by the reasoning above we have
+(cid:92)
+ΛαD = D
+P
+P∈Dα(Max(D)inv)
+for every ordinal number α. In particular, Λ-rk(D) is equal to
+theCantor-BendixsonrankofMax(D)inv.Everyordinalnumber
+α is realizable, even in the smaller class of almost Dedekind
+domains [9, Section 3], and thus rk (Λ) = ∞.
+C
+(4) Let C the class of all almost Dedekind domains. For every D ∈
+C, say that a maximal ideal M of D is critical if it does not
+contain any nonzero radical finitely generated ideal, and denote
+by Crit(D) the set of critical ideals of D. Then, setting
+(cid:92)
+ΛD := D
+M
+M∈Crit(D)
+
+[PAGE 8]
+8 DARIO SPIRITO
+we obtain an overring operator Λ on C. The associated smooth
+sequence {ΛαD} has been introduced as the SP-derived se-
+quence of D [14], and it always reaches Q(D) [16, Theorem
+5.1], i.e., every almost Dedekind domain D is Λ-scattered. Al-
+most Dedekind domains of rank 1 (thus, such that ΛD = K,
+or such that Crit(D) = ∅) are called SP-domains, and are ex-
+actly the integral domains where every ideal can be factored as
+a finite product of radical ideals [19] (see also [3, Section 3.1]).
+Every ordinal number α is realizable as a Λ-rank [10], and thus
+rk (Λ) = ∞.
+C
+(5) Let C be the class of all Pru¨fer domains, and define
+(cid:92)
+ΛD := D
+P
+P∈Spec(D)\Max(D)
+for all D ∈ C. Then, Λ is an overring operator, and the prime
+ideals P of D that explode in ΛD are exactly the elements of
+the interior of Max(D)inv. In particular, a Pru¨fer domain D is
+Λ-closed if and only if Spec(D)\Max(D) is dense in Spec(D),
+with respect to the inverse topology; this happens, for example,
+when D is a valuation domain with unbranched maximal ideal.
+If V is an n-dimensional valuation domain, then V is scattered
+with Λ-rank n. It is not known if Λ is scattered when restricted
+totheclassC′ ofstronglydiscretePru¨ferdomains;ifthisistrue,
+the group of invertible ideals of every D ∈ C′ is a free group (see
+[18, Theorem 8.6 and Proposition 9.1]).
+(6) ForanintegraldomainD,letP bethesetofallfiniteproducts
+D
+of prime elements of D (including the empty product, which we
+set equal to 1). Then, P is a multiplicatively closed set, and
+D
+the assignment
+ΛD := P−1D
+D
+defines an overring operator on C. A domain D is Λ-closed if it
+has no prime elements, while it is Λ-trivial if and only if it is
+a UFD (since a domain is a UFD if and only if every nonzero
+prime ideal contains a prime element [7, Theorem 5]).
+Consider now the same operator, but on the class C of all
+1
+Dedekind domains. In this case, ΛD has no prime elements [6];
+therefore, Λ is idempotent on C , and thus it has rank 1.
+1
+Ontheotherhand,considerΛontheclassC ofallB´ezoutdo-
+2
+mainsofdimension1.Then,amaximalidealM containaprime
+element if and only if it is principal, if and only if it is finitely
+generated, if and only if M is an isolated point of Max(D)inv.
+It follows that on C the operator Λ coincides with the derived
+2
+set operator considered in point 3, and thus rk (Λ) = ∞. In
+C2
+particular, also rk (Λ) = ∞.
+C
+
+[PAGE 9]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 9
+(7) If 0 < α < rk (Λ), it is possible that α is not Λ-realizable.
+C
+For example, let V be an infinite-dimensional valuation domain
+such that the non-zero prime ideals form a descending chain
+P ⊃ P ⊃ ··· (where P is the maximal ideal of V); then,
+0 1 0
+the overrings of V are Q(V) and W := V for n ∈ N. Let
+n Pn
+C := Over(V) and define an overring operator Λ on C by setting
+ΛW := W , ΛQ(V) := Q(V). Then, Q(V) is the unique
+n n+1
+Λ-closed ring and each W has Λ-rank ω; thus, the unique Λ-
+n
+realizable ordinal numbers are 0 and ω.
+4. Groups of invertible ideals
+In this section, we will use smooth sequences to investigate the free-
+ness of subgroups of invertible ideals, in particular of the kernels of
+the extension maps. We shall use the following result (see for example
+[4, Chapter 3, Lemma 7.4]); recall that a subgroup H of G is pure if
+nG∩H = nH for every n ∈ N.
+Proposition 4.1. Let G be an abelian group and let {H } be a
+α α<λ
+(cid:83)
+smooth sequence of pure subgroups of G. If H = G and L :=
+α α α
+(cid:77)
+H /H is free for every α < λ, then G = L . In particular, G is
+α+1 α α
+α<λ
+free.
+Lemma 4.2. Let D be an integral domain and T ∈ Over(D); let ϕ :
+Inv(D) −→ Inv(T) be the extension map. Then, kerϕ is pure in Inv(D).
+Proof. Every I ∈ Inv(D) can be written as JL−1 for some proper ideals
+J,L ∈ Inv(D) (for example, let a ∈ D\{0} such that aI ⊆ D and take
+J = aI, L = aD). Hence, we can suppose without loss of generality
+that I ⊆ D.
+Let n ∈ N; clearly nkerϕ ⊆ nInv(D)∩kerϕ. If I ∈ nInv(D)∩kerϕ,
+then IT = T and I = Jn for some J ∈ Inv(D). If JT ̸= T, then
+J ⊆ M for some M ∈ Max(T), and thus also I ⊆ M and IT ̸= T, a
+contradiction. Thus JT = T, i.e., J ∈ kerϕ and I ∈ nkerϕ. □
+Proposition 4.3. Let D be an integral domain and let D := {D }
+α α<λ
+be a well-ordered ascending chain of overrings of D. For every α, let
+π : Inv(D ) −→ Inv(D ) be the natural extension map. Consider the
+α 0 α
+following properties:
+(i) D is a smooth sequence of rings;
+(ii) K := {ker(π )} isasmoothsequenceofsubgroupsofInv(D ).
+α α<λ 0
+Then, (i) =⇒ (ii). If D is a Pru¨fer domain, then (i) ⇐⇒ (ii).
+Notethatthelastsentenceprovidesanequivalencethatcanbeadded
+to the ones of Proposition 2.3.
+Proof. Without loss of generality we can suppose that D = D .
+0
+
+[PAGE 10]
+10 DARIO SPIRITO
+Suppose first that D is smooth; clearly K is ascending. Let β be
+a limit ordinal and A = (a ,...,a ) ∈ kerπ . Then, A ⊆ D and
+1 n β β
+AD = D . In particular, 1 ∈ AD , and thus there are x ,...,x ∈ D
+β β β 1 n β
+such that 1 = a x + ··· + a x . Since β is a limit ordinal and D is
+1 1 n n
+smooth,thereisanordinalα < β suchthata ,...,a ,x ,...,x ∈ D :
+1 n 1 n α
+then, A ⊆ D (as a ∈ D ) and 1 ∈ AD (as x ∈ D ), so that
+α i α α i α
+AD = D , i.e., A ∈ kerπ . Thus K is smooth.
+α α α
+Suppose now that D is a Pru¨fer domain and that K is smooth. If D
+is not smooth, by Proposition 2.3 there is a limit ordinal β and a prime
+ideal P of D such that PD = D but PD ̸= D for every α < β.
+β β α α
+Let x ,...,x ∈ P, y ,...y ∈ D be such that 1 = x y +···+x y :
+1 n 1 n β 1 1 n n
+then, I = (x ,...,x ) is an invertible proper ideal of D that belongs
+1 n
+(cid:83)
+to kerπ = π . Thus ID = D for some α < β, a contradiction.
+β α<β α α α
+Hence D must be smooth, as claimed. □
+Remark 4.4. If D is not a Pru¨fer domain, the two conditions of
+Proposition 4.3 are not in general equivalent. Suppose that F is a field
+and let Y,Z,X ,...,X ,... be independent indeterminates over F. Let
+1 n
+L := K(Y,X ,...,X ,...) and, for every n, let D := K[X ,...,X ]+
+1 n n 1 n
+ZL[[Z]]. Then, each D is an overring of D = K+ZL[[Z]]; moreover,
+n 0
+since K[X ,...,X ] is a UFD, every invertible ideal of D is princi-
+1 n n
+pal. In particular, the kernel G of every extension map Inv(D ) −→
+n,m n
+Inv(D ) (with n < m) is trivial, since D and D have the same units.
+m n m
+LetD := K[Y,X ,...,X ,...,].Similarly,eachG : ker(Inv(D ) −→
+ω 1 n n,ω n
+Inv(D )) is trivial, and thus {G } is a smooth sequence of sub-
+ω 0,n n<ω+1
+groups of Inv(D ). However, {D } is not a smooth sequence of
+0 n n<ω+1
+(cid:83)
+rings, since D = K[X ,...,X ,...,]+ZL[[Z]] does not contain
+n<ω n 1 n
+Y.
+For the remainder of this section, when D := {D } is a smooth
+α α<λ
+sequence of overrings and α ≤ β < λ, we set
+π : Inv(D ) −→ Inv(D )
+α,β α β
+to be the natural extension map.
+We now want to transform Proposition 4.3 into a sufficient criterion
+for freeness. We start by studying surjectivity.
+Proposition 4.5. Let D := {D } be a smooth sequence of overrings
+α α<λ
+of D := D , and let β < λ. If π is surjective for every α < β, then
+0 α,α+1
+π is surjective.
+0,β
+Proof. We proceed by induction on β. If β = 0 the claim is trivial. If
+β = α+1isasuccessorordinal,thenπ = π ◦π isthecomposition
+0,β α,β 0,α
+of two surjective maps and thus it is surjective.
+Suppose that β is a limit ordinal, and let A = (a ,...,a )D ∈
+1 n β
+Inv(D ). Then, there is a B = (b ,...,b )D ∈ Inv(D ) such that
+β 1 m β β
+AB = D ; therefore, a b ∈ D for every i,j and there are x ∈ D
+β i j β ij β
+
+[PAGE 11]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 11
+such that
+(cid:88)
+1 = x a b .
+ij i j
+1≤i≤n
+1≤j≤m
+Since β is a limit ordinal and D is smooth, there is an α < β such that
+a b ,x ∈ D for every i,j; in particular, A′ := (a ,...,a )D and
+i j ij α 1 n α
+B′ := (b ,...,b )D are fractional ideals of D such that A′B′ ⊆ D
+1 m α α α
+and 1 ∈ A′B′, i.e., A′B′ = D . In particular, A′ ∈ Inv(D ) satisfies
+α α
+π (A′) = A. By induction, A′ is in the image of π , and thus A is in
+α,β 0,α
+the image of π = π ◦π . Thus π is surjective, as claimed. □
+0,β α,β 0,α 0,β
+Theorem 4.6. Let D be an integral domain, and let {D } be a
+α α<λ
+smooth sequence of overrings of D such that D = D . Suppose that,
+0
+for every α < β, the map π is surjective with free kernel. Then,
+α,α+1
+we have an exact sequence
+(cid:77)
+0 −→ kerπ −→ Inv(D) −→ Inv(D ) −→ 0.
+α,α+1 β
+α<β
+In particular:
+(a) kerπ is free;
+0,β
+(b) if Inv(D ) is free, then Inv(D) is free.
+β
+Proof. By Proposition 4.5, the extension map Inv(D) −→ Inv(D ) is
+β
+surjective.
+We prove the decomposition of kerπ by induction on β. If β = 0
+0,β
+the claim is trivial; if β = 1 the freeness of kerπ is just an hypothesis.
+0,1
+Suppose that the claim holds for every ordinal number strictly smaller
+than β. If β = α +1 is a successor ordinal, we have a chain of group
+homomorphisms
+Inv(D) −− π −0,−α→ Inv(D ) −−− π α−,β−→ Inv(D )
+α β+1
+whose composition is π ; moreover, they are all surjective (π and
+0,β 0,α
+π by Proposition 4.5, π by hypothesis). As in [14, Lemma 5.7], we
+0,β α,β
+have an exact sequence
+0 −→ kerπ −→ kerπ −→ kerπ −→ 0.
+0,α 0,β α,β
+Since kerπ is free, the sequence splits, and an application of the in-
+α,β
+duction hypothesis shows that kerπ has the claimed decomposition.
+0,β
+Suppose that β is a limit ordinal. Using the previous reasoning, for
+every α < β the quotient between kerπ and kerπ is the free
+0,α+1 0,α
+group kerπ . The claim now follows applying Proposition 4.1 to
+α,α+1
+the sequence {kerπ } , which is smooth by Proposition 4.3 (note
+0,α α<β
+that each kerπ is pure by Lemma 4.2).
+0,α
+The two “in particular” statements are now straightforward. □
+Corollary 4.7. Let D be an integral domain and D := {D } be a
+α α≤λ
+smooth sequence starting from D := D. If π is surjective with free
+0 α,α+1
+
+[PAGE 12]
+12 DARIO SPIRITO
+kernel for every α < λ, then Inv(D) −→ Inv(D ) is surjective with free
+λ
+kernel.
+Proof. Immediate from Theorem 4.6. □
+Corollary 4.8. Let D be an integral domain. If there is a smooth se-
+quence {D } such that:
+α α≤λ
+• D = D and Q(D) = D ;
+0 λ
+• π : Inv(D ) −→ Inv(D ) is surjective and has free kernel
+α,α+1 α α+1
+for every α < λ;
+then Inv(D) is free.
+Proof. Under the hypothesis, Inv(D ) = (0). Apply Theorem 4.6. □
+λ
+Theorem4.6abstractstheproofofseveralsimilarresults:[17,Propo-
+sition 5.2] (for pre-Jaffard families of rings), [14, Proposition 5.8] (for
+the sequence associated to critical ideals in almost Dedekind domains)
+and [18, Theorems 6.8 and 8.6] (for strongly discrete Pru¨fer domains);
+the proofs of these cases work (in the terminology of the present pa-
+per) by constructing an overring operator Λ such that the kernel of
+Inv(D) −→ Inv(ΛD) is free, and then use the construction in Section 3
+to associate a smooth sequence to Λ. In particular, Corollary 4.8 repre-
+sent the better scenario, where Inv(D) is approximated well enough by
+the kerπ that we obtain that Inv(D) itself is free: this case happens,
+0,α
+for example, for almost Dedekind domains (see [16, Theorem 5.1]).
+Beside its generality, the usefulness of Theorem 4.6 lies in the fact
+that it can be applied to smooth sequences whose definition is peculiar
+to the domain under consideration. In the final two theorems of this
+paper, we show sufficient conditions under which some prime ideals
+can be “thrown out” when studying the freeness of Inv(D), where D is
+a one-dimensional Pru¨fer domain. Recall that Θ(Y) has been defined
+before Proposition 2.3.
+Lemma 4.9. Let D be a one-dimensional Pru¨fer domain and let A,B
+be nonempty closed subsets of Max(D)inv.
+(a) The maximal ideals of Θ(A) are the extensions of the elements
+of A.
+(b) If Inv(Θ(A)) and Inv(Θ(B)) are free, then Inv(Θ(A ∪ B)) is
+free.
+(c) If B = Max(D)\A, then Inv(D) ≃ Inv(Θ(A))⊕Inv(Θ(B))
+Proof. (a)LetA ⊆ Max(D)inv beclosed:then,A′ := A∪{0}isclosedin
+Spec(D)inv. By the correspondence between closed sets of Spec(D)inv
+and overrings of D, it follows that the elements of the spectrum of
+Θ(A) = Θ(A′) are exactly the extensions of the elements of A′. In par-
+ticular, the maximal ideals of Θ(A′) are the extensions of the maximal
+elements of A′, i.e., of the elements of A.
+
+[PAGE 13]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 13
+(b) By the previous point, we can suppose without loss of generality
+that A∪B = Max(D). Consider the map
+Φ: Inv(D) −→ Inv(Θ(A))⊕Inv(Θ(B)),
+I (cid:55)−→ (IΘ(A),IΘ(B)).
+Then, Φ is injective: indeed, suppose I ∈ kerΦ. Since I∩D ∈ kerΦ too,
+we can suppose without loss of generality that I ⊆ D. If I ⊊ D, there is
+a maximal ideal M containing I; since Max(D) = A∪B, moreover, M
+must belong to A or B. In the former case, IΘ(A) ⊊ Θ(A), in the latter
+IΘ(B) ⊊ Θ(B); in both cases I ∈/ kerΦ, a contradiction. Therefore,
+Φ(Inv(D))isisomorphictoasubgroupofInv(Θ(A))⊕Inv(Θ(B)),which
+is free as both summands are free. Thus Inv(D) is free too.
+(c) If B = Max(D)\A (i.e., if A and B are disjoint) then a maximal
+ideal cannot survive in both Θ(A) and Θ(B); therefore, {Θ(A),Θ(B)}
+is a Jaffard family of D (see [3, Section 6.3] and [12]) and thus the map
+Φ above is surjective, so that the group Inv(D) decomposes as claimed
+[12, Proposition 7.1]. □
+Theorem 4.10. Let D be a one-dimensional Pru¨fer domain and T be
+an overring of D. If D is a DVR for every P ∈ Spec(D) such that
+P
+PT = T, then the kernel of the extension homomorphism Inv(D) −→
+Inv(T) is free.
+Proof. Let Z := {P ∈ Spec(T) | PT = T}, and choose a well-ordering
+of Z, say Z = {P } . Since Z is an open set of Max(D)inv, for every
+α α<λ
+α we can find a clopen subset Z ⊆ Z such that P ∈ Z . In particular,
+α α α
+(cid:83)
+Z = Z .
+α α
+(cid:91)
+For every ordinal number α < λ, let Y := Max(D)\ Z . Then,
+α γ
+γ<α
+{Y } isadescendingsmoothsequenceofclosedsubsetsofSpec(D)inv
+α α≤λ
+with Y = Y, and thus by Proposition 2.3 the sequence D := {D }
+λ α α<λ
+defined by
+(cid:92)
+D := {D | P ∈ Y }
+α P α
+is a smooth ascending sequence of overrings of D. Moreover, since
+(cid:84)
+Y = Y, the union of all the D is T.
+α α α
+Fix now any α < λ. Then, we have
+H := {P ∈ Max(D ) | PD ̸= D } = {PD | P ∈ Y \Z };
+α α+1 α+1 α α α+1
+in particular, this set is a clopen subset of Max(D )inv and D =
+α α+1
+Θ(H). By Lemma 4.9(c), Inv(D ) ≃ Inv(D ) ⊕ Inv(Θ(H′)), where
+α α
+H′ := Max(D )\H,andthekerneloftheextensionmorphismInv(D ) −→
+α α
+Inv(D ) is isomorphic to Inv(Θ(H′)).
+α+1
+If P is a maximal ideal of Inv(Θ(H′)), then P is the extension of a
+maximal ideal of Z , and Θ(H′) = D is a DVR; thus Θ(H′) is an
+α P P∩D
+almost Dedekind domain. By [16, Proposition 5.3], Inv(Θ(H′)) is free.
+The claim now follows from Theorem 4.6. □
+
+[PAGE 14]
+14 DARIO SPIRITO
+If T = Q(D), Theorem 4.10 reduces to the statement that Inv(D) is
+free when D is an almost Dedekind domain, and thus the theorem is a
+generalization of [16, Proposition 5.3]. However, the proof of Theorem
+4.10 cannot substitute the proof of the almost Dedekind domain case,
+as the latter is used in the above proof.
+Theorem 4.11. Let D be a one-dimensional Pru¨fer domain, and let
+{A } be a countable set of clopen subsets of Max(D)inv; let A :=
+n n∈N
+(cid:83)
+A . If Inv(Θ(A )) is free for every n, then the kernel of Inv(D) −→
+n n n
+Inv(Θ(Max(D)\A)) is free.
+Proof. For every n ∈ N, let B := (cid:83)n A . For every n, B is a clopen
+n k=0 k n
+subset of Max(D)inv. Let T := Θ(Max(D) \ B ); then, {T } is
+n n n n∈N
+an ascending chain of overrings of D. By Lemma 4.9(c), the kernel
+of Inv(D) −→ Inv(T ) is isomorphic to Inv(Θ(B )); applying Lemma
+n n
+4.9(b) and induction, we see that each Inv(Θ(B )) is free.
+n
+(cid:83)
+Let T := Θ(Max(D) \ A); we claim that T = T. Indeed, by
+n∈N n
+Proposition 2.3 it is enough to show that, for any P ∈ Max(D), we
+have
+PT = T ⇐⇒ PT = T for some n ∈ N.
+n n
+However, PT = T if and only if P ∈ B , and thus the second condi-
+n n n
+tion above is equivalent to
+(cid:91) (cid:91)
+P ∈ B = A = A.
+n n
+n∈N n∈N
+By definition of T, we have PT = T, as claimed.
+Therefore, setting T := T the sequence T := {T } is smooth.
+ω n n≤ω
+The claim now follows applying Corollary 4.7 to T . □
+References
+[1] MaxDickmann,NielsSchwartz,andMarcusTressl.Spectral spaces,volume35
+of New Mathematical Monographs. Cambridge University Press, Cambridge,
+2019.
+[2] Carmelo A. Finocchiaro, Marco Fontana, and Dario Spirito. The upper Vi-
+etoris topology on the space of inverse-closed subsets of a spectral space and
+applications. Rocky Mountain J. Math., 48(5):1551–1583, 2018.
+[3] Marco Fontana, Evan Houston, and Thomas Lucas. Factoring Ideals in Inte-
+gral Domains, volume 14 of Lecture Notes of the Unione Matematica Italiana.
+Springer, Heidelberg; UMI, Bologna, 2013.
+[4] L´aszl´oFuchs.Abelian groups.SpringerMonographsinMathematics.Springer,
+Cham, 2015.
+[5] Robert Gilmer. Multiplicative Ideal Theory. Marcel Dekker Inc., New York,
+1972. Pure and Applied Mathematics, No. 12.
+[6] Luc Guyot (https://mathoverflow.net/users/84349/luc guyot). Finding prime
+ideals for ideal classes in arbitrary Dedekind domains. MathOverflow.
+URL:https://mathoverflow.net/q/482280 (version: 2024-11-17).
+[7] Irving Kaplansky. Commutative Rings. The University of Chicago Press,
+Chicago, Ill.-London, revised edition, 1974.
+
+[PAGE 15]
+SMOOTH SEQUENCES AND OVERRING OPERATORS 15
+[8] David C. Lantz. Finite Krull dimension, complete integral closure and GCD-
+domains. Commun. Algebra, 3:951–958, 1975.
+[9] BruceOlberding.Factorizationintoradicalideals.InArithmeticalpropertiesof
+commutative rings and monoids, volume 241 of Lect. Notes Pure Appl. Math.,
+pages 363–377. Chapman & Hall/CRC, Boca Raton, FL, 2005.
+[10] Balint Rago and Dario Spirito. A realization theorem for almost Dedekind
+domains. Comm. Algebra, 54(1):393–409, 2025.
+[11] Dario Spirito. Groups of invertible ideals of one-dimensional Pru¨fer domains
+as groups of functions. in preparation.
+[12] DarioSpirito.Jaffardfamiliesandlocalizationsofstaroperations.J. Commut.
+Algebra, 11(2):265–300, 2019.
+[13] Dario Spirito. The derived sequence of a pre-Jaffard sequence. Mediterr. J.
+Math., 19:no. 146, 2022.
+[14] Dario Spirito. Almost Dedekind domains without radical factorization. Forum
+Math., 35(2):363–382, 2023.
+[15] Dario Spirito. The local Picard group of a ring extension. Mediterr. J. Math.,
+21(7):189, 2024.
+[16] Dario Spirito. Boundness in almost Dedekind domains. J. Algebra Appl., to
+appear.
+[17] Dario Spirito. Free groups of ideals. Rev. R. Acad. Cienc. Exactas F´ıs. Nat.
+Ser. A Mat. RACSAM, to appear.
+[18] DarioSpirito.Radicalfactorizationinhigherdimension.J.PureAppl.Algebra,
+to appear.
+[19] N.H.VaughanandR.W.Yeagy.Factoringidealsintosemiprimeideals.Cana-
+dian J. Math., 30(6):1313–1318, 1978.
+Dipartimento di Scienze Matematiche, Fisiche e Informatiche, Uni-
+versita` di Udine, Udine, Italy
+Email address: dario.spirito@uniud.it

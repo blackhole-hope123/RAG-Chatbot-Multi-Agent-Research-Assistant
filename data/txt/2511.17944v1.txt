@@ -1,0 +1,943 @@
+[PAGE 1]
+THE UNIVERSAL CONTINUOUS SIX FUNCTOR FORMALISM
+ON LIGHT CONDENSED ANIMA
+LIHE
+Abstract. AftertheuniversalpropertyofthesixfunctorformalismShv(−;Sp)
+onlocallycompactHausdorffspacesgivenbyZhu,weshowthatthesixfunc-
+tor formalism Shv(−;Sp) on light condensed anima in the sense of Heyer-
+MannisinitialamongallsixfunctorformalismsDsatisfyingsomemildcon-
+ditions,andthenwepresentsomeapplications.
+Contents
+1. Introduction 1
+2. Six functor formalisms on light profinite sets 3
+3. Six functor formalisms on light condensed anima 6
+4. Applications 9
+References 16
+1. Introduction
+In mathematics, the six functor formalisms are fundamental to understand topology
+and geometry. Recent years, people started to study the six functor formalisms from
+higher categorical perspective. For example, Liu-Zheng and Mann ( [Man22, Appendix
+A.5]) gave a very concise definition of six functor formalisms.
+Heyer-Mann in [HM24] says that a geometric setup is a pair (C,E), where C is a
+categoryhasallfinitelimits,andE isafamilyofmorphismsinC,whichisclosedunder
+composition,basechange,andcontainsallisomorphisms,andisclosedunderpassingto
+diagonals.
+Given a geometric setup (C,E), there is a category of correspondences Corr(C,E)
+associated with (C,E), which can be described as follows:
+(a) objects in Corr(C,E) are objects in C.
+f g
+(b) morphisms from Y to X are correspondences Y ←Z →X, where g lies in E.
+OnecanpromotethecategoryCorr(C,E)toasymmetricmonoidalcategoryCorr(C,E)⊗
+whose underlying category is Corr(C,E). See [HM24, Section 2.3].
+Liu-Zheng and Mann says that a 3-functor formalism is a lax symmetric monoidal
+functor
+D:Corr(C,E)⊗ →PrL,⊗,
+wherethesymmetricmonoidalstructureonPrL,⊗ isgivenbytheLurie’stensorproduct.
+Now,givena3-functorformalismD:Corr(C,E)⊗ →PrL,⊗,weareabletoobtainthe
+following functors:
+Date:November25,2025.
+1
+5202
+voN
+22
+]TA.htam[
+1v44971.1152:viXra
+
+[PAGE 2]
+f
+(1) For any map f : Y → X, the correspondence Y ← X = X gives the pullback
+functor f∗ :D(X)→D(Y).
+g
+(2) Foranymapg:Y →X inE,thecorrespondenceY =Y →X givesthefunctor
+g :D(Y)→D(X).
+!
+(3) The tensor product functor −⊗− : D(X)⊗D(X) → D(X) is given by the
+composition D(X)⊗D(X) → D(X ×X) → D(X), where the first functor is
+given by the lax symmetric monoidal functor D, and the second functor is ∆∗,
+where ∆:X →X×X is the diagonal.
+Then one can make the following definition:
+Definition 1.1. A 6-functor formalism is a 3-functor formalism D : Corr(C,E)⊗ →
+PrL,⊗, such that the functors −⊗A, f∗ and f admit right adjoints.
+!
+A fundamental example of six functor formalisms is the six functor formalism on
+locally compact Hausdorff spaces. Given a locally compact Hausdorff space X, we can
+construnction the category Shv(X;Sp) of Sp-valued sheaves on X. And we know that
+the assignment X (cid:55)→Shv(X;Sp) promotes to a six functor formalism
+Shv(−;Sp):Corr(LCH,all)⊗ →PrL,⊗,
+where LCH is the category of locally compact Hausdorff spaces. See [Sch25, 7.4].
+Inhiswork[Zhu25],QingchongZhushowedthatthesixfunctorformalismShv(−;Sp):
+Corr(LCH)⊗ →PrL,⊗ isinitialamongallcontinuous sixfunctorformalisms(See[Zhu25,
+4.18]). Here,asixfunctorformalismD:Corr(LCH)⊗ →PrL,⊗ iscalledcontinuous,ifit
+satisfies the following conditions:
+(1) For any locally compact Hausdorff space X, the category D(X) is dualizable.
+(2) D satisfies canonical descent. That is, for any locally compact Hausdorff space
+X, the assignment Open(X)op →PrL;U (cid:55)→D(U) is a sheaf.
+(3) D sasisfies profinite descent. That is, for a cofiltered limit X ≃ lim X of
+i i
+compact Hausdorff spaces X , the induced functor D(X) → lim D(X ) is an
+i i i
+equivalence.
+(4) For any hypercomplete locally compact Hausdorff space X, the family {x∗ :
+D(X)→D(∗)} is jointly conservative.
+x∈X
+In other words, if D is a six functor formalism on locally compact Hausdorff spaces
+satisfying conditions (1)-(4), then there exists uniquely a morphism
+α:Shv(−;Sp)→D(−)
+between six functor formalisms.
+Given a six functor formlism D on a geometric setup (C,E), Heyer-Mann gave an
+extension of D so that we get a six functor formalism on (HypShv(C),E′), where E′ is
+a family in HypShv(C). See [HM24, Section 3.4]. In particular, one can extend the six
+functor formalism
+Shv(−;Sp):Corr(ProFinlight)→PrL
+on light profinite sets to the six functor formalism
+Shv(−;Sp):Corr(CondAnlight,E)→PrL
+on light condensed anima.
+Now, we can state our main result:
+Theorem 1.2. The six functor formalism
+Shv(−;Sp):Corr(CondAnlight,E)→PrL
+κ
+is initial among all six functor formalisms D : Corr(CondAnlight,E) → PrL satisfying
+κ
+the following conditions:
+(a) For any light profinite set S, the ∞-category D(S) is dualizable, and the family
+{s∗ :D(S)→D(∗)} is jointly conservative.
+s∈S
+2
+
+[PAGE 3]
+(b) The functor D:CondAnlight,op →PrL preserves limits.
+κ
+We denote the unique morphism by α:Shv(−;Sp)→D(−).
+Given a six functor formalism D : Corr(C,E) → PrL, Heyer-Mann introduced the
+concepts of D-suave maps and D-prim maps. See [HM24, Section 4.4, Section 4.5].
+Using these concepts, we are able to show the following result.
+Theorem 1.3. Let f :Y →X be a map in E and α:D≃Shv(−;Sp)→D′ the unique
+morphism from Theorem 1.2. We have:
+(1) If f :Y →X is D-suave, then the commutative square
+D(Y) αY D′(Y)
+f! f!
+D(X) αX D′(X)
+is vertically right adjointable. That is, the canonical map α f! → f!α is an
+Y X
+equivalence.
+(2) If f :Y →X is D-prim, then the commutative square
+D(X) αX D′(X)
+f∗ f∗
+D(Y) αY D′(Y)
+is vertically right adjointable. That is, the canonical map α f → f α is an
+X ∗ ∗ Y
+equivalence.
+With the morphism α : Shv(−;Sp) → D(−) in hand, We can give the following
+application.
+Theorem 1.4. LetD:Corr(CondAnlight,E)→PrL bea6-functorformalismsatisfying
+κ
+conditions(a)and(b)inTheorem1.2. ForanylightcondensedanimaX withprojection
+f :X×R→X, the pullback functor
+X
+f∗ :D(X)→D(X×R)
+X
+is fully faithful.
+Acknowledgments. The author would like to thank Lars Hesselholt for some helpful
+suggestions.
+2. Six functor formalisms on light profinite sets
+In this section, we present the universal property of six functor formalisms on light
+profinite sets.
+We always fix a cardinal κ>ω. And let PrL be the subcategory of PrL spanned by
+κ
+κ-presentable ∞-categories and colimit-preserving functors which preserves κ-compact
+objects.
+We start with the definition of light profinite sets and light condensed anima from
+[Cla25, Section 4].
+Definition 2.1. (1) A light profinite set is a topological space S which can be
+written as S = lim S , the sequence inverse limit of finite discrete topological
+←−i i
+spacesS . ThefullsubcategoryofTopspannedbylightprofinitesetsisdenoted
+i
+by ProFinlight.
+(2) A light condensed anima is a functor X :ProFinlight,op →An such that:
+(a) X(⊔ S ) →∼ (cid:81) X(S ), where I is a finite set and each S is a light
+i∈I i i∈I i i
+profinite set.
+3
+
+[PAGE 4]
+(b) If S → S is a hypercover of S in ProFinlight, then the canonical map
+•
+X(S)→lim X(S ) is an equivalence.
+[n]∈∆ n
+The full subcategory of Fun(ProFinlight,op,An) spanned by light condensed an-
+ima is denoted by CondAnlight.
+Notation. Givenageometricsetup(C,E),weuse6FF(C,E)todenotethe∞-category
+of all six functor formalisms on (C,E). That is, we have
+6FF(C,E)≃Funlax(Corr(C,E)⊗,PrL,⊗)≃CAlg(Fun(Corr(C,E),PrL)⊗).
+κ κ
+Remark 2.2. Recall from [HM24, 2.3.5] that every morphism (C,C ) → (D,D ) of
+0 0
+geometric setups will induce a lax symmetric monoidal functor
+Corr(C,C )⊗ →Corr(D,D )⊗.
+0 0
+(1) Since (ProFinlight,all) → (LCH,all) is a morphism of geometric setups, we get
+a lax symmetric monoidal functor
+Corr(ProFinlight)⊗ →Corr(LCH)⊗,
+which is indeed symmetric monoidal by [HM24, 2.3.6].
+(2) Since (ProFinlight,all) → (CondAnlight,E) is a morphism of geometric setups
+by [HM24, 3.4.11], we get a lax symmetric monoidal functor
+Corr(ProFinlight,all)⊗ →Corr(CondAnlight,E)⊗,
+which is indeed symmetric monoidal by [HM24, 2.3.6].
+Recall that a symmetric monoidal ∞-category C⊗ is called presentably symmetric
+monoidal, if the underlying ∞-category C is presentable, and the tensor functor −⊗−:
+C×C→C preserves colimits separately in each variable.
+Proposition 2.3 ( [Nik16, 3.8]). Let q : C⊗ → D⊗ be a symmetric monoidal func-
+tor between symmetric monoidal ∞-categories C⊗ and D⊗. For any presentably sym-
+metric monoidal ∞-category E⊗, the functor q∗ : Fun(D,E)⊗ → Fun(C,E)⊗ induced
+by pre-composition with q admits a symmetric monoidal left adjoint q : Fun(C,E)⊗ →
+!
+Fun(D,E)⊗.
+Proposition 2.4. There is an adjunction
+6FF(ProFinlight) 6FF(LCH),
+where the right adjoint is given by restriction. And the left adjoint 6FF(ProFinlight) →
+6FF(LCH) is fully faithful.
+Proof. By Remark 2.2, we have the symmetric monoidal functor Corr(ProFinlight)⊗ →
+Corr(LCH)⊗. Since PrL,⊗ is a presentably symmetric monoidal ∞-category, which is
+κ
+from [Aok25, 2.3], by Proposition 2.3, we know that the functor
+Fun(Corr(LCH),PrL)⊗ →Fun(Corr(ProFinlight),PrL)⊗,
+κ κ
+admits a symmetric monoidal left adjoint. Therefore, we have the adjunction
+Fun(Corr(ProFinlight),PrL)⊗ Fun(Corr(LCH),PrL)⊗,
+κ κ
+where the left adjoint is symmetric monoidal, and the right adjoint is lax symmetric
+monoidal. Passing to commutative algebras, we get the adjunction
+CAlg(Fun(Corr(ProFinlight),PrL)⊗) CAlg(Fun(Corr(LCH),PrL)⊗),
+κ κ
+which is exactly the adjunction 6FF(ProFinlight) 6FF(LCH). It’s clear that the
+left adjoint 6FF(ProFinlight)→6FF(LCH) is fully faithful. □
+4
+
+[PAGE 5]
+Thefollowingresultisgivenby[Zhu25,4.18]. Butherewecanrelaxsomeconditions.
+Theorem 2.5. The six functor formalism
+Shv(−;Sp):Corr(ProFinlight)→PrL
+κ
+is initial among all six functor formalisms D:Corr(ProFinlight)→PrL satisfying:
+κ
+(a) For any light profinite set S, the ∞-category D(S) is dualizable, and the family
+{s∗ :D(S)→D(∗)} is jointly conservative.
+s∈S
+(b) D:ProFinlight,op →PrL is a hypercomplete sheaf.
+κ
+In other words, if we let 6FF(ProFinlight)cont be the full subcategory of 6FF(ProFinlight)
+spanned by those D satisfying (a) and (b), then Shv(−;Sp) ∈ 6FF(ProFinlight)cont is
+initial. We denote the unique morphism by α:Shv(−;Sp)→D(−).
+Proof. We will use the notation in [Zhu25, Theorem 4.18]. Let D ∈ 6FF(ProFinlight)
+satisfiestheassumptions,whoseimageunderthefunctor6FF(ProFinlight)→6FF(LCH)
+is still denoted by D. Now since Shv(−;Sp) ∈ CoSysc is initial, there exists a unique
+morphism α : Shv(−;Sp) → D(−) in CoSysc. In the proof of [Zhu25, Theorem 4.18],
+Zhu showed that for any proper map p : X → Y of locally compact Hausdorff spaces,
+the commutative square
+Shv(Y;Sp)
+αY
+D(Y)
+p∗ p∗
+Shv(X;Sp)
+αX
+D(X)
+is vertically right adjointable. However, by Proposition 2.4, it suffices to show that for
+any map p : X → Y of light profinite sets, the above commutative square is vertically
+right adjointable. Now, if we drop the profinite descent condition in [Zhu25, Definition
+4.11], all things in the proof of [Zhu25, Theorem 4.18] still work. □
+Remark 2.6. Ifwelet6FF(LCH)cont betheessentialimageof6FF(ProFinlight)cont un-
+derthefullyfaithfulfunctor6FF(ProFinlight)(cid:44)→6FF(LCH),thenthereisanequivalence
+6FF(ProFinlight)cont →∼ 6FF(LCH)cont.
+Remark 2.7. Let f : S → T be a map between light profinite sets. There are two
+commutative squares
+Shv(T;Sp)
+αT
+D(T) Shv(S;Sp)
+αS
+D(S)
+f∗ f∗ and f! f!
+Shv(S;Sp)
+αS
+D(S) Shv(T;Sp)
+αT
+D(T).
+Next, we recall the concrete construction of the functor α :Shv(S;Sp)→D(S), for
+S
+any light profinite set S.
+Construction 2.8. LetS bealightprofiniteset. Notethatthe∞-categoryShv(S;Sp)
+is generated under colimits by objects of the form i 1 , where i :U (cid:44)→S is an
+U! Shv(U;Sp) U
+open subset of S. Recall from [Zhu25, 3.10] that the functor
+α :Shv(S;Sp)→D(S)
+S
+is a colimit-preserving functor, which sends i 1 to i 1 , where i :U (cid:44)→S
+U! Shv(U;Sp) U! D(U) U
+is an open subset of S.
+With this construction, one has the following basic observation.
+Remark 2.9. Let S be a light profinite set. By the construction of the functor α , we
+S
+have:
+5
+
+[PAGE 6]
+(1) α 1 ≃1 .
+S Shv(S;Sp) D(S)
+(2) For any A,B ∈ Shv(S;Sp), we have α (A)⊗α (B) ≃ α (A⊗B). Indeed,
+S S S
+it suffices to show this equivalence on generators. Note that for open subsets
+i :U (cid:44)→S and i :V (cid:44)→S, we have
+U V
+i 1 ⊗i 1 ≃i i∗i 1 ≃i 1 ,
+U! Shv(U;Sp) V! Shv(V;Sp) U! U V! Shv(V;Sp) U∩V! Shv(U∩V;Sp)
+thus we are able to show the equivalence
+α (i 1 ⊗i 1 )≃i 1 ⊗i 1 .
+S U! Shv(U;Sp) V! Shv(V;Sp) U! D(U) V! D(V)
+3. Six functor formalisms on light condensed anima
+In this section, we show that the six functor formalism
+Shv(−;Sp):Corr(CondAnlight,E)→PrL
+κ
+is initial among all six functor formalisms satisfying some conditions, see Theorem 3.3.
+We recall the extension result of six functor formalisms given by Heyer-Mann.
+Theorem3.1( [HM24, 3.4.11]). ThereisageometricclassE ofmapsoflightcondensed
+anima with the following properties:
+(1) There exists a unique six functor formalism
+Shv(−;Sp):Corr(CondAnlight,E)→PrL
+extending the six functor formalism Shv(−;Sp):Corr(ProFinlight)→PrL.
+(2) If f :Y →X is a map of light condensed anima such that for any map S →X
+from a light profinite set S, the pullback Y × S → S lies in E, then f lies in
+X
+E.
+(3) If f :Y →X is a map of light condensed anima which is !-locally on source or
+target in E, then f lies in E.
+(4) Iff :X →S liesinE andS isalightprofiniteset,thenX admitsaShv(−;Sp)!-
+cover by light profinite sets.
+The maps in E are called !-able maps.
+Corollary 3.2. There is an adjunction
+6FF(ProFinlight) 6FF(CondAnlight,E),
+where the right adjoint is given by restriction. And the left adjoint 6FF(ProFinlight) →
+6FF(CondAnlight,E) is fully faithful.
+Proof. ByRemark2.2,wehavethesymmetricmonoidalfunctorCorr(ProFinlight,all)⊗ →
+Corr(CondAnlight,E)⊗. Since PrL,⊗ is a presentably symmetric monoidal ∞-category,
+κ
+which is from [Aok25, 2.3], by Proposition 2.3, we know that the functor
+Fun(Corr(CondAnlight,E),PrL)⊗ →Fun(Corr(ProFinlight),PrL)⊗,
+κ κ
+admits a symmetric monoidal left adjoint. Therefore, we have the adjunction
+Fun(Corr(ProFinlight),PrL)⊗ Fun(Corr(CondAnlight,E),PrL)⊗,
+κ κ
+where the left adjoint is symmetric monoidal, and the right adjoint is lax symmetric
+monoidal. Passing to commutative algebras, we get the adjunction
+CAlg(Fun(Corr(ProFinlight),PrL)⊗) CAlg(Fun(Corr(CondAnlight,E),PrL)⊗),
+κ κ
+which is exactly the adjunction 6FF(ProFinlight) 6FF(CondAnlight,E).
+□
+6
+
+[PAGE 7]
+Theorem 3.3. The six functor formalism
+Shv(−;Sp):Corr(CondAnlight,E)→PrL
+κ
+is initial among all six functor formalisms D:Corr(CondAnlight,E)→PrL satisfying:
+κ
+(a) For any light profinite set S, the ∞-category D(S) is dualizable, and the family
+{s∗ :D(S)→D(∗)} is jointly conservative.
+s∈S
+(b) The functor D:CondAnlight,op →PrL preserves limits.
+κ
+Inotherwords,ifwelet6FF(CondAnlight,E)contbethefullsubcategoryof6FF(CondAnlight,E)
+spanned by those D satisfying (a) and (b), then Shv(−;Sp)∈6FF(CondAnlight,E)cont is
+initial. We denote the unique morphism by α:Shv(−;Sp)→D(−).
+Proof. By Corollary 3.2, we have the fully faithful functor
+6FF(ProFinlight)(cid:44)→6FF(CondAnlight,E).
+Note that six functorformalisms D:Corr(CondAnlight,E)→PrL satisfying (a)and (b)
+κ
+exactlylieintheessentialimageof6FF(ProFinlight)cont underthisfullyfaithfulfunctor.
+By Theorem 2.5, we know that Shv(−;Sp) ∈ 6FF(ProFinlight)cont is initial. Thus we
+can conclude that Shv(−;Sp) ∈ 6FF(CondAnlight,E) is initial among all six functor
+formalisms satisfying (a) and (b). □
+Remark 3.4. From the proof of Theorem 3.3, we know that there is an equivalence
+6FF(ProFinlight)cont →∼ 6FF(CondAnlight,E)cont.
+Corollary 3.5. Let D be a dualizable ∞-category. The six functor formalism
+Shv(−;D):Corr(CondAnlight,E)→PrL
+κ
+is initial among all six functor formalisms D:Corr(CondAnlight,E)→PrL satisfying:
+κ
+(a) For any light profinite set S, the ∞-category D(S) is dualizable and the family
+{s∗ :D(S)→D(∗)} is jointly conservative.
+s∈S
+(b) The functor D:CondAnlight,op →PrL preserves limits.
+κ
+(c) For each light condensed anima X, the category D(X) is an algebra over D.
+Proof. Combine the proof in Theorem 3.3 and [Zhu25, 4.21]. □
+Let Prdual ⊂PrL be the full subcategory of PrL spanned by dualizable ∞-categories.
+Proposition 3.6. There is an adjunction
+CAlg(Prdual) 6FF(CondAnlight,E)cont,
+where the left adjoint is given by C (cid:55)→ Shv(−;C) and the right adjoint is given by D (cid:55)→
+D(∗).
+Proof. It follows from Theorem 3.3 and [Zhu25, 4.19]. □
+Remark 3.7. From the adjunction CAlg(Prdual) 6FF(CondAnlight,E)cont , we
+get the counit ϵ:Shv(−;D(∗))→D(−) in 6FF(CondAnlight,E)cont.
+Corollary 3.8. Let D ∈ 6FF(CondAnlight,E)cont. The map α : Shv(−;Sp) → D(−)
+factors through
+Shv(−;Sp) α D(−)
+ϵ
+Shv(−;D(∗)).
+Proof. Applying counit to the map α : Shv(−;Sp) → D(−), we get the commutative
+square
+7
+
+[PAGE 8]
+Shv(−;Sp) ∼ Shv(−;Sp)
+α
+Shv(−;D(∗)) ϵ D(−).
+Then it follows from the above square. □
+Corollary 3.9. Let D ∈ 6FF(CondAnlight,E)cont. The map ϵ : Shv(−;D(∗)) → D(−)
+factors as
+Shv(−;D(∗))≃Shv(−;Sp)⊗D(∗)α−⊗→idD(−)⊗D(∗)−→D(−)
+in 6FF(CondAnlight,E).
+Proof. RestrictingD tolightprofinitesets, by[Zhu25,3.11]and[Zhu25,4.19], weknow
+that the counit ϵ:Shv(−;D(∗))→D(−) in 6FF(ProFinlight)cont has the factorization
+Shv(−;D(∗))≃Shv(−;Sp)⊗D(∗)α−⊗→idD(−)⊗D(∗)−→D(−).
+Thus what we want to show is followed by applying the functor 6FF(ProFinlight) →
+6FF(CondAnlight,E) to this factorization. □
+Remark 3.10. If α:D→D′ is a morphism in 6FF(CondAnlight,E), then:
+(1) foranymapf :Y →X oflightcondensedanima,thereisacommutativesquare
+D(X) αX D′(X)
+f∗ f∗
+D(Y) αY D′(Y).
+(2) for any map f :Y →X in E, there is a commutative square
+D(Y) αY D′(Y)
+f! f!
+D(X) αX D′(X).
+Remark 3.11. Let X be a light condensed anima. We write X ≃ colim S as the
+i i
+colimit of light profinite sets S . Suppose the maps f : S → X and transition maps
+i i i
+f :S →S . We have the commutative square
+ij i j
+Shv(X;Sp)
+αX
+D(X)
+fi ∗ fi ∗
+Shv(S ;Sp)
+αSi
+D(S ).
+i i
+Corollary 3.12. Let X be a light condensed anima and D∈6FF(CondAnlight,E)cont.
+(1) The functor α :Shv(X;Sp)→D(X) preserves all colimits.
+X
+(2) We have α 1 ≃1 .
+X Shv(X;Sp) D(X)
+(3) For any A,B ∈Shv(X;Sp), we have α (A)⊗α (B)≃α (A⊗B).
+X X X
+Proof. We write X ≃colim S as the colimit of light profinite sets S , and denote maps
+i i i
+f :S →X.
+i i
+For (1), since the family {f∗ : D(X) → D(S )} is jointly conservative, it suffices to
+i i i
+show that the functor f∗α preserves all colimits, for each i. Indeed, by Remark 3.11,
+i X
+we have f∗α ≃α f∗, which preserves all colimits, since both f∗ and α preserve all
+i X Si i i Si
+colimits.
+8
+
+[PAGE 9]
+For (2), note that we have
+α 1 ≃limf f∗α 1 ≃limf α f∗1
+X Shv(X;Sp)
+i
+i∗ i X Shv(X;Sp)
+i
+i∗ Si i Shv(X;Sp)
+≃limf 1 ≃limf f∗1 ≃1 ,
+i
+i∗ D(Si)
+i
+i∗ i D(X) D(X)
+where the third equivalence is by Remark 2.9.
+For (3), again, it suffices to show that f∗(α (A)⊗α (B))≃f∗α (A⊗B), for each
+i X X i X
+i. Indeed, we have
+f∗(α (A)⊗α (B))≃f∗α (A)⊗f∗α (B)≃α f∗(A)⊗α f∗(B)
+i X X i X i X Si i Si i
+≃α f∗(A⊗B)≃f∗α (A⊗B),
+Si i i X
+where the third equivalence is by Remark 2.9.
+□
+4. Applications
+In this section, we give some applications. We will show that for any light condensed
+anima X and any presentable 6-functor formalism D : Corr(CondAnlight,E) → PrL
+κ
+satisfying conditions (a) and (b) in Theorem 3.3, we have:
+(1) Thefunctorf∗ :D(X)→D(X×[0,1])isfullyfaithful,wheref :X×[0,1]→
+X X
+X is the projection,
+(2) The functor f∗ :D(X)→D(X×R) is fully faithful, where f :X×R→X is
+X X
+the projection.
+We first recall the category of kernels.
+Remark 4.1. Let D be a 3-functor formalism on a geometric setup (C,E). Recall
+from [HM24, 4.1.3], there is a 2-category of kernels K associated with the 3-functor
+D,S
+formalism D. For this category of kernels K , we have the following descriptions:
+D,S
+• The objects in K are the morphisms X →S in E.
+D,S
+• GiventwoobjectsX,Y ∈K ,thecategoryFun (Y,X)ofhomomorphisms
+D,S KD,S
+from Y to X is given by
+Fun (Y,X)≃D(X× Y).
+KD,S S
+• Given three objects X,Y,Z in K , and morphisms M :Y →X, N :Z →Y
+D,S
+in K , the composition M ◦N :Z →X is given by
+D,S
+M ◦N ≃π (π∗ M ⊗π∗ N)∈D(X× Z).
+XZ! XY YZ S
+We then recall the concept of suave and prim objects from [HM24, Section 4.4].
+Definition 4.2. Let D be a 3-functor formalism on a geometric setup (C,E) and f :
+X →S a morphism in E. We fix an object P ∈D(X).
+(1) We say P is f-suave, if P ∈D(X), viewed as a morphism X →S in K , is a
+D,S
+left adjoint. We denote its right adjoint S → X by SD (P) ∈ D(X), which is
+f
+called the f-suave dual of P.
+(2) We say P is f-prim, if P ∈D(X), viewed as a morphism X →S in K , is a
+D,S
+right adjoint. We denote its left adjoint S → X by PD (P) ∈ D(X), which is
+f
+called the f-prim dual of P.
+Remark 4.3. Let α:D→D′ be a morphism of six functor formalisms on a geometric
+setup(C,E). Recallfrom[HM24,4.2.1]thatforanyS ∈C,thereisaninduced2-functor
+φ α :K D,S →K D′,S , which acts on objects as the identity, and on morphisms categories
+as
+α :D(X× Y)→D′(X× Y).
+X×SY S S
+Recallfrom[HM24,4.1.5]thatthereisa2-functorΨ :K →Cat ,whichsends
+D,S D,S 2
+X ∈ K to D(X) ∈ Cat , and a morphism M ∈ Fun (Y,X) ≃ D(X × Y) to the
+D,S 2 S S
+9
+
+[PAGE 10]
+functor
+Ψ (M)=π (M ⊗π∗(−)):D(Y)→(X),
+D,S X! Y
+where π :X× Y →X and π :X× Y →Y.
+X S Y S
+Now, for any morphism α : D → D′ between six functor formalisms on a geometric
+setup (C,E), there is an induced morphism
+Φ D,S →Ψ D′,S ◦φ α
+between the 2-functors from K to Cat .
+D,S 2
+Lemma 4.4. Let f : X → S be a map in E and α : D → D′ a morphism between six
+functor formalisms. Fix an object P ∈D(X). We have:
+(1) IfP isf-suave,thenα (P)∈D′(X)isf-suave,andα (SD (P))≃SD (α (P)).
+X X f f X
+(2) IfP isf-prim,thenα (P)∈D′(X)isf-prim,andα (PD (P))≃PD (α (P)).
+X X f f X
+Proof. The morphism α : D → D′ induces a 2-functor φ α : K D,S → K D′,S , which
+preserves adjunctions. If P is f-suave, then P ∈ D(X), viewed as a morphism X → S
+in K , is left adjoint. Thus by Remark 4.3, the 2-functor φ sends the adjunction
+D,S α
+P αX(P)
+X S to the adjunction X S . Hence SD (α (P))≃α (SD (P)). The
+f X X f
+SDf(P) αX(SDf(P))
+case P being f-prim is similar. □
+Next,werecallthedefinitionofsuavemapsandprimmapsfrom[HM24,Section4.5].
+Definition 4.5. Let D be a three functor formalism on a geometric setup (C,E), and
+f :X →S a morphism in E.
+(1) Wesayf isD-suave,if1 ∈D(X)isf-suave. Wedenoteω :=SD (1 )≃
+D(X) f f D(X)
+f!1 ∈D(X), which is called the dualizing complex of f.
+D(S)
+(2) Wesayf isD-prim,if1 ∈D(X)isf-prim. WedenoteD :=PD (1 )≃
+D(X) f f D(X)
+p ∆1 ∈D(X), which is called the codualizing complex of f.
+1∗ ! D(X)
+In Lemma 4.4, if we take P ≃1 ∈D(X), and take α:D ≃Shv(−;Sp)→D′ to
+D(X)
+be the unique morphism from Theorem 3.3, then we get:
+Corollary 4.6. Let f :X →S be a map in E and α:D≃Shv(−;Sp)→D′ the unique
+morphism from Theorem 3.3. We have:
+(1) If f is D-suave, then f is D′-suave, and α ω ≃ω′, where ω ≃f!1 and
+X f f f D(S)
+ω f ′ ≃f!1 D′(S) .
+(2) If f is D-prim, then f is D′-prim, and α D ≃ D′, where D ≃ p ∆1
+X f f f 1∗ ! D(X)
+and D f ′ ≃p 1∗ ∆ ! 1 D′(X) .
+Proof. By Corollary 3.12, we have α X (1 D(X) ) ≃ 1 D′(X) . Now, it follows from Lemma
+4.4. □
+In the proof of Theorem 4.8, we will use the concept of 2-natural transformation. So
+we recall this concept.
+Definition 4.7 (2-natural transformation). Let D,E : A → B be 2-functors between
+2-categories. A 2-natural transformation α : D =⇒ E : A → B between D and E
+assigns to each object A∈A, an arrow α :DA→EA in B, such that:
+A
+(1) for each map f :A →A in A, we have α ◦Df ≃Ef ◦α in B.
+1 2 A2 A1
+(2) for each 2-cell µ:f =⇒ g from A to A in A, we have α ◦Dµ≃Eµ◦α
+1 2 A2 A1
+in B.
+Theorem 4.8. Let f :Y →X be a map in E and α:D≃Shv(−;Sp)→D′ the unique
+morphism from Theorem 3.3. We have:
+(1) If f :Y →X is D-suave, then the commutative square
+10
+
+[PAGE 11]
+D(Y) αY D′(Y)
+f! f!
+D(X) αX D′(X)
+is vertically right adjointable. That is, the canonical map α f! → f!α is an
+Y X
+equivalence.
+(2) If f :Y →X is D-prim, then the commutative square
+D(X) αX D′(X)
+f∗ f∗
+D(Y) αY D′(Y)
+is vertically right adjointable. That is, the canonical map α f → f α is an
+X ∗ ∗ Y
+equivalence.
+Proof. Ineachofthecases,wecanconstructsomeisomorphismbetweenthetwofunctors.
+For (1), we have
+α Y f! ≃α Y (f!1 D(X) ⊗f∗(−))≃α Y f!1 D(X) ⊗α Y f∗(−)≃f!1 D′(X) ⊗f∗α X (−)≃f!α X ,
+wherethefirstequivalenceisbecausef isD-suave,thesecondequivalenceisbyCorollary
+3.12, the third equivalence is by Corollary 4.6, and the last equivalence is because f is
+D′-suave.
+And for (2), we have
+α f ≃α f(−⊗D )≃fα (−⊗D )≃f(α (−)⊗α D )≃f(α (−)⊗D′)≃f α ,
+X ∗ X ! f ! Y f ! Y Y f ! Y f ∗ Y
+where the first equivalence is because f is D-prim, the second equivalence is by Remark
+3.10, the third equivalence is by Corollary 3.12, the fourth equivalence is by Corollary
+4.6, and the last equivalence is because f is D′-prim.
+However, with this strategy it is not clear why the constructed isomorphism is the
+natural one.
+Now,wemimicaconceptualprooffrom[HM24,4.5.13]thattheisomorphismisindeed
+the correct one, using the 2-category of kernels.
+We first prove (1). We claim that Ψ D,X →Ψ D′,X ◦φ α is a 2-natural transformation
+between 2-functors from K to Cat . This is ensured by (a) and (b) in the following:
+D,X 2
+(a). ForanymapM :Y →Y inK ,i.e. anyobjectM ∈D(Y × Y ),thereisa
+1 2 D,X 2 X 1
+commutative square
+D(Y )
+αY1
+D′(Y )
+1 1
+π2!(π1 ∗(−)⊗M) π2!(π1 ∗(−)⊗αY2×XY1 (M))
+D(Y )
+αY2
+D′(Y ).
+2 2
+Indeed, this square can be written as
+D(Y ) π1 ∗ D(Y × Y ) −⊗M D(Y × Y ) π2! D(Y )
+1 2 X 1 2 X 1 2
+αY1 αY2×XY1 αY2×XY1 αY2
+D′(Y ) π1 ∗ D′(Y × Y ) −⊗αY2×XY1 (M D ) ′(Y × Y ) π2! D′(Y ),
+1 2 X 1 2 X 1 2
+where the above squares are commutative by Remark 3.10 and Corollary 3.12.
+(b). LetM andN beanytwomorphismsfromY toY inK . Forany2-morphism
+1 2 D,X
+µ : M → N in K , i.e. a morphism µ : M → N in D(Y × Y ), it is easy to show
+D,X 2 X 1
+that
+α π (π∗(−)⊗µ)≃π (π∗α (−)⊗α (µ)).
+Y2 2! 1 2! 1 Y1 Y2×XY1
+11
+
+[PAGE 12]
+Now if f : Y → X is D-suave, then after applying the natural transformation
+1D(Y)
+Ψ D,X → Ψ D′,X ◦φ α : K D,X → Cat 2 to the adjunction Y X in K D,X , we
+ωf
+get the commutative squares
+D(Y) αY D′(Y) D(X) αX D′(X)
+f! f! and ωf⊗f∗ ωf ′⊗f∗
+D(X) αX D′(X) D(Y) αY D′(Y)
+in Cat . By [KS74, 2.5], the above two squares are mates to each other. Thus the
+2
+commutative square
+D(Y) αY D′(Y)
+f! f!
+D(X) αX D′(X)
+is vertically right adjointable.
+The proof of (2) is similar if we run the argument in Kco,op. □
+D,X
+Lemma 4.9. Suppose a commutative square
+C h C′
+f f′
+D g D′
+in PrL, which is vertically right adjointable. If both fR and f′R preserve colimits, then
+for any E∈PrL, the square
+C⊗E h⊗idE C′⊗E
+f⊗idE f′⊗idE
+D⊗E g⊗idE D′⊗E
+is also vertically right adjointable.
+Proof. SincefRandf′Rpreservecolimits,wehave(f⊗idE)R ≃fR⊗idEand(f′⊗idE)R ≃
+f′R⊗idE. Thus, applying −⊗idE to the canonical equivalence hfR →∼ f′Rg, we get the
+canonical equivalence
+(h⊗idE)◦(f ⊗idE)R →∼ (f′⊗idE)R◦(g⊗idE),
+which finishes the proof. □
+Corollary 4.10. Let D∈6FF(CondAnlight,E)cont. Let f :Y →X be a map in E and
+consider the counit ϵ:Shv(−;D(∗))→D(−). We have:
+(1) If f :Y →X is Shv(−;Sp)-suave, then the commutative square
+Shv(Y;D(∗))
+ϵY
+D(Y)
+f! f!
+Shv(X;D(∗))
+ϵX
+D(X)
+is vertically right adjointable.
+(2) If f :Y →X is Shv(−;Sp)-prim, then the commutative square
+12
+
+[PAGE 13]
+Shv(X;D(∗))
+ϵX
+D(X)
+f∗ f∗
+Shv(Y;D(∗))
+ϵY
+D(Y)
+is vertically right adjointable.
+Proof. Note that the map σ : D′(−) ≃ D(−)⊗D(∗) → D(−) is a morphism of six
+functorformalisms,whichinducesa2-functorφ σ :K D′,X →K D,X byRemark4.3. Thus
+we get a map Ψ D′,X → Ψ D,X ◦φ σ between 2-functors from K D′,X to Cat 2 . We claim
+that Ψ D′,X →Ψ D,X ◦φ σ is a 2-natural transformation, which is ensured by (a) and (b)
+in the following:
+(a). For any map M : Y 1 → Y 2 in K D′,X , i.e. an object M ∈ Fun KD′,X (Y 1 ,Y 2 ) ≃
+D′(Y × Y ), there is a commutative square
+2 X 1
+D′(Y )
+σY1
+D(Y )
+1 1
+π2!(π1 ∗(−)⊗M) π2!(π1 ∗(−)⊗σY2×XY1 (M))
+D′(Y )
+σY2
+D(Y ).
+2 2
+Note that this square can be written as
+D′(Y ) π1 ∗ D′(Y × Y ) −⊗M D′(Y × Y ) π2! D′(Y )
+1 2 X 1 2 X 1 2
+σY1 σY2×XY1 σY2×XY1 σY2
+D(Y )
+π1 ∗
+D(Y × Y )
+−⊗σY2×XY1 (M)
+D(Y × Y )
+π2!
+D(Y )
+1 2 X 1 2 X 1 2
+where each square is commutative.
+(b). LetM andN beanytwomorphismsfromY 1 toY 2 inK D′,X . Forany2-morphism
+µ:M →N in K D′,X , i.e. a morphism µ:M →N in D′(Y 2 × X Y 1 ), it is easy to show
+that
+σ π (π∗(−)⊗µ)≃π (π∗σ (−)⊗σ (µ)).
+Y2 2! 1 2! 1 Y1 Y2×XY1
+Now, by Corollary 3.9, the square in (1) can be written as
+Shv(Y;Sp)⊗D(∗)
+αY⊗id
+D(Y)⊗D(∗) D(Y)
+Shv(X;Sp)⊗D(∗)
+αX⊗id
+D(X)⊗D(∗) D(X).
+In order to show the square in (1) is vertically right adjointable, it suffices to show the
+left square and right square in the above are both vertically right adjointable.
+If f : Y → X is Shv(−;Sp)-suave, then f! : Shv(X;Sp) → Shv(Y;Sp) and f! :
+D(X)→D(Y)preserveallcolimits. ByTheorem4.8andLemma4.9,weknowthatthe
+left square
+Shv(Y;Sp)⊗D(∗)
+αY⊗id
+D(Y)⊗D(∗)
+f!⊗id f!⊗id
+Shv(X;Sp)⊗D(∗)
+αX⊗id
+D(X)⊗D(∗)
+is vertically right adjointable. For the right square to be vertically right adjointable,
+after applying the natural transformation Ψ D′,X → Ψ D,X ◦φ σ : K D′,X → Cat 2 to the
+1D′(Y)
+adjunction Y X in K D′,X , we get two commutative squares
+ωf
+13
+
+[PAGE 14]
+D(Y)⊗D(∗) D(Y) D(X)⊗D(∗) D(X)
+f!⊗id f! and ωf⊗f∗⊗id ωf⊗f∗
+D(X)⊗D(∗) D(X) D(Y)⊗D(∗) D(Y),
+which are mates to each other by [KS74, 2.5]. Thus we can conclude that the square
+D(Y)⊗D(∗) D(Y)
+f!⊗id f!
+D(X)⊗D(∗) D(X)
+is vertically right adjointable, which finishes the proof of (1).
+The proof of (2) is similar.
+□
+Recall that given a six functor formalism D : Corr(CondAnlight,E) → PrL, for any
+!-able map f :X →∗ and any object E ∈D(∗), one has:
+(1) (sheaf cohomology) H∗(X,E) :=f f∗E.
+D ∗
+(2) (compactly supported cohomology) H∗(X,E) :=ff∗E.
+c D !
+(3) (sheaf homology) H (X,E) :=ff!E.
+∗ D !
+(4) (Borel-Moore homology) HBM(X,E) :=f f!E.
+∗ D ∗
+Here, we write down the six functor formalism D to dedicate the dependence on it.
+Proposition 4.11. Let D∈6FF(CondAnlight,E)cont. For the map ϵ:Shv(−;D(∗))→
+D(−), we have:
+(1) If f :X →∗ is !-able, then H∗(X,E) ≃H∗(X,E) .
+c Shv(−;D(∗)) c D
+(2) If f :X →∗ is !-able, then HBM(X,E) ≃HBM(X,E) .
+∗ Shv(−;D(∗)) ∗ D
+(3) If f :X →∗ is Shv(−;D(∗))-prim, then H∗(X,E) ≃H∗(X,E) .
+Shv(−;D(∗)) D
+(4) If f :X →∗ is Shv(−;D(∗))-suave, then H (X,E) ≃H (X,E) .
+∗ Shv(−;D(∗)) ∗ D
+Proof. Note that by Remark 3.10, the map ϵ:Shv(−;D(∗))→D(−) gives the commu-
+tative diagram
+Shv(∗;D(∗)) ∼ D(∗)
+f∗ f∗
+Shv(X;D(∗)) D(X)
+f! f!
+Shv(∗;D(∗)) ∼ D(∗).
+It follows that (1) holds. Passing to right adjoints, we know that (2) holds. For (3), if
+f :X →∗ is Shv(−;D(∗))-prim, by Corollary 4.10, we get the commutative diagram
+Shv(∗;D(∗)) ∼ D(∗)
+f∗ f∗
+Shv(X;D(∗)) D(X)
+f∗ f∗
+Shv(∗;D(∗)) ∼ D(∗).
+ThuswehaveH∗(X,E) ≃H∗(X,E) .UsingCorollary4.10,wecanalsoprove
+Shv(−;D(∗)) D
+(4) similarly. □
+14
+
+[PAGE 15]
+Proposition 4.12. Let I =[0,1]⊂R be the unit interval and f :I →∗ the projection.
+Let D ∈ 6FF(CondAnlight,E)cont, and X a light condensed anima with the projection
+f :X×I →X. Then the pullback functor f∗ :D(X)→D(X×I) is fully faithful. In
+X X
+particular, f 1 ≃1 .
+X∗ D(X×I) D(X)
+Proof. By[HM24,4.8.7],thefunctorf∗ :Shv(X;Sp)→Shv(X×I;Sp)isfullyfaithful.
+X
+SinceD(∗)isadualizablecategory,thefunctor−⊗D(∗)preservesfullyfaithfulfunctors.
+Thus the functor f∗ : Shv(X;D(∗)) → Shv(X ×I;D(∗)) is also fully faithful. Since
+X
+f :I →∗ is Shv(−;Sp)-prim, by Corollary 4.10, we have the commutative diagram
+Shv(∗;D(∗)) ∼ D(∗)
+f∗ f∗
+Shv(I;D(∗)) D(I)
+f∗ f∗
+Shv(∗;D(∗)) ∼ D(∗).
+Thus we have f 1 ≃ f f∗1 ≃ 1 . Since f : I → ∗ is Shv(−;Sp)-prim, by
+∗ D(I) ∗ D(∗) D(∗)
+Corollary4.6, weknowthatf :I →∗isD-prim. Applyingbasechangetothecartesian
+square
+X×I
+pI
+I
+fX f
+p
+X ∗,
+we get
+f 1 ≃f p∗1 ≃p∗f 1 ≃p∗1 ≃1 .
+X∗ D(X×I) X∗ I D(I) ∗ D(I) D(∗) D(X)
+Note that as the pullback of f :I →∗, the map f :X×I →X is also D-prim. Now,
+X
+for any E ∈D(X), since f :X×I →X is D-prim, by the projection formula, we get
+X
+f f∗E ≃f (f∗E⊗1 )≃E⊗f 1 ≃E⊗1 ≃E.
+X∗ X X∗ X D(X×I) X∗ D(X×I) D(X)
+Thus the functor f∗ :D(X)→D(X×I) is fully faithful.
+X
+□
+Lemma 4.13. Let D∈6FF(CondAnlight,E)cont. Let X be a locally compact Hausdorff
+space, i:Z (cid:44)→X a closed subset and j :U =X\Z (cid:44)→X the complement open subset.
+We have the fiber sequence
+j1 →1 →i 1
+! D(U) D(X) ∗ D(Z)
+in D(X).
+Proof. ByCorollary4.6,sincej isShv(−;Sp)-´etaleandiisShv(−;Sp)-proper,weknow
+thatjisD-´etaleandiisD-proper,whichby[HM24,4.6.4]showsthati ≃i andj∗ ≃j!.
+∗ !
+By proper base change, since U × Z = 0, we have j∗i ≃ 0, hence j∗fib(1 →
+X ∗ D(X)
+i 1 )≃1 , which gives the map
+∗ D(Z) D(U)
+u:j1 →fib(1 →i 1 )
+! D(U) D(X) ∗ D(Z)
+via adjunction. Since D satisfies condition (a) in Theorem 3.3, the functors i∗ and j∗
+are jointly conservative. It is clear that i∗u and j∗u are equivalences. Thus the map
+j1 →fib(1 →i 1 ) is an equivalence. □
+! D(U) D(X) ∗ D(Z)
+Lemma 4.14. Let D∈6FF(CondAnlight,E)cont. If f :R→∗ is the projection, then
+(1) f!1 D(∗) ≃1 D(R) [1].
+(2) f ! 1 D(R) ≃1 D(∗) [−1].
+15
+
+[PAGE 16]
+Proof. For (1), consider the functor αR : Shv(R;Sp) → D(R). Since f : R → ∗ is
+Shv(−;Sp)-suave, by Corollary 4.6, the functor αR sends f!1 Shv(R;Sp) to f!1 D(∗) . By
+[HM24,4.8.9],wehavef!1 Shv(R;Sp) ≃1 Shv(R;Sp) [1]. SincethefunctorαR preservescolim-
+its, we get
+f!1 D(∗) ≃αR(f!1 Shv(R;Sp) )≃αR(1 Shv(R;Sp) [1])≃αR(1 Shv(R;Sp) )[1]≃1 D(R) [1].
+For (2), condider the diagram
+R≃(0,1) j I i {0,1}
+p
+f
+∗.
+By Proposition 4.12, we have p 1 ≃1 , thus we get
+∗ D(I) D(∗)
+f ! 1 D(R) ≃p ! j ! 1 D(R) ≃p ∗ j ! 1 D(R) ≃fib(p ∗ 1 D(I) →p ∗ i ∗ 1 D({0,1}) )
+≃fib(1 →1 ⊕1 )≃1 [−1],
+D(∗) D(∗) D(∗) D(∗)
+where the third equivalence is by Lemma 4.13. □
+Theorem 4.15. Let D ∈ 6FF(CondAnlight,E)cont. For any light condensed anima X
+with projection f : X×R → X, the pullback functor f∗ : D(X) → D(X×R) is fully
+X X
+faithful.
+Proof. The proof here is the same as the proof in [Zhu25, 4.28]. Consider the square
+X×R pR R
+fX f
+p
+X ∗.
+By Lemma 4.14, we have f ! 1 D(R) ≃1 D(∗) [−1], thus by base change, we have
+f X! 1 D(X×R) ≃f X! p∗ R1 D(R) ≃p∗f ! 1 D(R) ≃p∗(1 D(∗) [−1])≃1 D(X) [−1].
+The map f :R→∗ is Shv(−;Sp)-suave, and hence is D-suave, we get
+f X ! 1 D(X) ≃f X ! p∗1 D(∗) ≃p∗ Rf!1 D(∗) ≃p∗ R(1 D(R) [1])≃1 D(X×R) [1],
+where the third equivalence is by Lemma 4.14. Thus we have
+f X ! (−)≃f X ! 1 D(X) ⊗f X ∗(−)≃1 D(X×R) [1]⊗f X ∗(−)≃f X ∗(−)[1].
+Now, for any E ∈D(X), we have
+f X∗ f X ∗E ≃f X∗ f X ! E[−1]≃f X∗ Hom(1 D(X×R) ,f X ! E)[−1]
+≃Hom(f X! 1 D(X×R) ,E)[−1]≃Hom(1 D(X) [−1],E)[−1]≃E.
+Thus f∗ :D(X)→D(X×R) is fully faithful. □
+X
+References
+[Aok25] KoAoki,Higherpresentablecategoriesandlimits,https://arxiv.org/pdf/2510.13503
+(2025).
+[Cla25] Dustin Clausen, Duality and linearization for p-adic lie groups, https://arxiv.org/
+pdf/2506.18174(2025).
+[HM24] Claudius Heyer and Lucas Mann, 6-functor formalisms and smooth representations,
+https://arxiv.org/pdf/2410.13038(2024).
+[KS74] G.M.KellyandRossStreet,Reviewoftheelementsof2-categories,CategorySeminar
+(1974).
+[Man22] LucasMann,A -adic 6-functor formalism in rigid-analytic geometry,https://arxiv.
+org/pdf/2206.02022(2022).
+16
+
+[PAGE 17]
+[Nik16] Thomas Nikolaus, Stable ∞-operads and the multiplicative yoneda lemma, https://
+arxiv.org/pdf/1608.02901(2016).
+[Sch25] Peter Scholze, Six-functor formalisms, https://people.mpim-bonn.mpg.de/scholze/
+SixFunctors.pdf(2025).
+[Zhu25] QingchongZhu,Continuoussix-functorformalismonlocallycompacthausdorffspaces,
+https://arxiv.org/pdf/2507.13537(2025).
+Graduate School of Mathematics, Nagoya University, 464-8602
+Email address: m21015y@math.nagoya-u.ac.jp
+17

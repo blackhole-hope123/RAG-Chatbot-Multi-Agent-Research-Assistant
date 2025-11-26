@@ -1,0 +1,1198 @@
+[PAGE 1]
+JOINT PROJECTIVE INVARIANTS ON FIRST JET SPACES OF POINT
+CONFIGURATIONS VIA MOVING FRAMES
+LEONID BEDRATYUK
+Abstract. We consider the action of the projective group PGL(3,R) on the n-fold first-
+order jet space of point configurations on the plane. Using the method of moving frames, we
+constructanexplicitcompletegeneratingsetforthefieldofabsolutefirst-orderjointprojective
+differential invariants I for any n≥3. This approach provides a unified construction for all
+n,0
+n, immediately ensuring functional independence of the fundamental invariants and yielding
+formulas suitable for both symbolic and numerical implementation.
+Next, we study the field of relative first-order invariants I with Jacobian multiplier. It is
+n
+shown that the invariantization of the Jacobian under the projective action yields a primitive
+element of the field extension I /I .
+n n,0
+Finally, we introduce a multiplicative cochain complex C• associated with the action of
+PGL(3,R)onthejetspace,andshowthattheinvariantizationoperatorinducedbythemoving
+frame generates an explicit contracting homotopy. This provides a constructive proof of the
+vanishing of higher cohomology and an interpretation of the “defect” of invariantization as an
+exact cocycle in C•.
+Keywords: projective group, joint differential invariants, moving frame, cochain complex,
+invariantization, contracting homotopy, Jacobian, cohomology
+1. Introduction
+We consider a smooth function u: R2 → R interpreted as a scalar field on the plane. For each
+point (x ,y ) ∈ R2, we consider the first jet of u, that is, the tuple of variables (x ,y ,p ,q ),
+i i i i i i
+where p = ∂ u(x ,y ), q = ∂ u(x ,y ). A configuration of n such points defines an element of
+i x i i i y i i
+the n-fold first-order jet space:
+M = (cid:0) J1(R2,R) (cid:1)n ∼ = (cid:0)R2 ×R2 (cid:1)n ,
+with coordinates of the form
+(cid:0) (cid:1)n
+x = x ,y ,p ,q .
+i i i i i=1
+The projective group PGL(3,R) acts on the plane R2 via projective transformations. This
+action naturally prolongs to the jet space J1(R2,R) and hence to M by acting on each of the n
+copies. The induced action of the projective group on M also defines its action on the field of
+rational functions R(x). In this field, a natural object of study is the field of joint differential
+projective relative invariants I(µ), consisting of elements that transform according to the rule
+n
+F(g ·x) = µ(g,x)ω ·F(x), ∀g ∈ G, x ∈ M,
+where µ : G×M → R× is a non-vanishing multiplier and ω ∈ Q is the weight of the invariant.
+Invariants of zero weight generate the subfield I of absolute invariants. In this paper, we
+n,0
+focus on the case when the multiplier λ(g,x) is the Jacobian of the projective transformation
+g, and the corresponding field of relative invariants is denoted simply by I .
+n
+The problem we address here differs fundamentally from the classical problem of constructing
+joint projective differential invariants, which dates back to works from the late 19th century [1]–
+[5]. In the classical approach, the objects of study are geometric submanifolds — parameterized
+curves or surfaces — and the corresponding invariants are functions that remain unchanged
+1
+5202
+voN
+32
+]AR.htam[
+1v57581.1152:viXra
+
+[PAGE 2]
+2 LEONID BEDRATYUK
+under the group action on the immersed submanifold in a certain ambient space. Thus, such
+invariantsdependonthechosenparametrizationor,attheveryleast,onthegeometricstructure
+of the submanifold.
+In contrast, our work considers the action of the projective group PGL(3,R) on scalar func-
+tions and their first derivatives at a finite set of points. That is, we deal not with invariants of
+submanifolds, but with invariants of the values of the function and its derivatives at selected
+points — without invoking a global parametrization or geometric object.
+Suchinvariantsnaturallyariseincomputervisionproblems,whereobjectsarerepresentednot
+as smooth submanifolds but as raster images, i.e., discretized scalar fields. In this context, the
+functionu(x,y)isinterpretedastheintensityfunctionofadigitalimage, anditsvaluesatpoints
+(x ,y ) represent the intensities of corresponding pixels. The partial derivatives p = ∂ u(x ,y )
+i i i x i i
+and q = ∂ u(x ,y ) are approximated using local operators such as Sobel or Prewitt filters.
+i y i i
+Moreover, knowledge of relative invariants of the projective group allows us to construct
+global numerical image descriptors that remain invariant under PGL(3) transformations. Iden-
+tifying an image with a smooth integrable function u: R2 → R, consider F ∈ I — a relative
+n
+invariant with a Jacobian multiplier and of weight −1. Then the 2n-fold integral
+(cid:90)
+F(x ,y ,...,x ,y )dx dy ···dx dy ,
+1 1 n n 1 1 n n
+R2n
+preserves its value under projective deformations of the image, i.e., it is a projectively invariant
+integral descriptor of the image. Such image global hand-made features are crucial for pattern
+recognition tasks, where it is important to have features robust to geometric transformations
+of the scene. Complete systems of integral invariants have been thoroughly studied for the
+affine group and its subgroups [6], but for the projective group, this problem remains open and
+requires new theoretical tools.
+For the case of a single point, the projective differential invariants were recently fully de-
+scribed in [7] using the method of moving frames. However, the obtained invariants depend
+on higher-order derivatives, which makes them numerically unstable and unreliable for prac-
+tical computations. Therefore, particular interest is given to invariants that depend only on
+first-order derivatives. For a configuration of two points, such invariants do not exist, whereas
+for configurations of three and four points, a single basic first-order differential invariant was
+constructed in [8]; see also [9], [10], [11].
+In a recent article by the author [12], using a purely geometric approach, the problem of
+constructing joint first-order projective differential invariants was completely solved: for arbi-
+trary n, explicit minimal generating sets of the fields of absolute and relative invariants I
+n,0
+and I were found. Since in the aforementioned work the explicit formulas for the invariants
+n
+were essentially derived heuristically, in this paper we return to the same problem, proposing
+an alternative — systematic, conceptually transparent, and effective — method of its solution:
+the method of moving frames.
+The method of moving frames, in its modern formulation developed in [13, 14, 15, 16]; see
+also [17], is a universal tool for constructing invariants of Lie group actions on manifolds.
+Its fundamental advantage lies in the automatic guarantee of functional independence and
+minimality of the constructed invariants — unlike classical methods, which do not provide such
+guarantees.
+It is worth noting that, as often happens, the pattern recognition community independently
+of mathematicians developed a simplified version of the moving frame method for subgroups
+of the affine group, known as the image normalization method. This approach is widely used
+
+[PAGE 3]
+JOINT PROJECTIVE INVARIANTS 3
+in image analysis as an effective tool for constructing affine image invariants. A survey of the
+image normalization method and its applications can be found in [18, 6].
+In this paper, we show that applying the moving frame method to the description of the
+fields I and I significantly simplifies their construction. Moreover, it turns out that the
+n n,0
+invariantization of the Jacobian yields an explicit primitive element of the algebraic extension
+I /I , while the invariantization of the cochain complex C• leads to an explicit construction
+n n,0
+of a contracting homotopy operator, from which the known fact of vanishing higher cohomology
+of the free projective group action follows constructively.
+Thus, the proposed approach provides a complete system of absolute invariants in a compact,
+minimal, and structurally transparent form.
+The article is structured as follows. Section 2 provides a brief introduction to the method of
+moving frames, which is a constructive approach to building the field of invariants. Section 3
+constructs a global moving frame for the projective group action on M and, using it, finds a
+minimal generating set for the field of absolute joint first-order projective differential invariants
+I . Section 4 gives an explicit description of the field I of relative joint first-order differential
+n,0 n
+invariantsasasimplealgebraicextensionofthefieldI . Theprimitiveelementoftheextension
+n,0
+is simply obtained from the moving frame invariantized Jacobian.. Section 4 carries out the
+constructionofaninvariantizedcontractinghomotopyforthecochaincomplexC•, whichallows
+a constructive proof of the vanishing of higher cohomology. This is done using a global right
+moving frame that provides explicit formulas for the homotopy operator.
+2. The Moving Frame Method
+In this section, let M be an arbitrary finite-dimensional manifold. The moving frame method
+is a constructive approach to the computation of the invariant field O(M)G for a smooth action
+of an r-parameter Lie group G on the manifold M. Its power lies in reducing the construction
+of invariants to solving explicit, typically polynomial, equations for the group parameters,
+thereby shifting the focus from the representation G to the geometry of orbits on M. This
+section gives a brief exposition of the core constructions of the moving frame method needed
+for our subsequent analysis.
+2.1. Description of the Method. We fix the class of functions O(M), the field of real
+rational functions on M. A right action of G on M, (g,x) (cid:55)→ g ·x, induces a contragredient
+action on functions:
+(g−1F)(x) = F(g ·x), (g ∈ G, x ∈ M).
+The field of absolute invariants is then the fixed subfield:
+OG(M) = {F ∈ O(M) : g−1F = F ∀g ∈ G},
+which is equivalent to the condition:
+F(g ·x) = F(x) ∀g,x.
+Thus, invariants are functions that take the same value at all points on a group orbit. The
+moving frame method constructs such functions via a suitable choice of an orbit cross-section
+K ⊂ M of co-dimension r = dimG, which (locally) intersects each orbit transversely at exactly
+one point.
+For each point x ∈ M, we seek an element ρ(x) ∈ G such that
+ρ(x)·x ∈ K.
+The resulting point ρ(x)·x is called the normalization of x and depends only on the orbit to
+which x belongs. The smooth mapping that assigns to each point x ∈ M an element ρ(x) ∈ G
+
+[PAGE 4]
+4 LEONID BEDRATYUK
+is called a (right) moving frame. A moving frame exists in a neighborhood of a point x if and
+only if G acts freely and regularly near x.
+Given local coordinates x = (x ,...,x ) on M, suppose the cross-section K is defined by
+1 m
+the r equations
+K = {x = c , ..., x = c } ⊂ M,
+1 1 r r
+where r = dimG and c ,...,c are appropriately chosen constants. These equations fix r
+1 r
+coordinates of the normalized point. The associated right moving frame ρ(x) ∈ G is obtained
+by solving the normalization equations
+(g ·x) = c , j = 1,...,r. (∗)
+j j
+This is a system of r equations — typically polynomial — in r unknowns, namely, the group
+parameters. Transversality combined with the Implicit Function Theorem implies the existence
+in some neighborhood U ⊂ M of a local solution to these algebraic equations. Then it defines
+ρ(x) such that, for any point x, the normalized point has coordinates of the form:
+(cid:0) (cid:1)
+ρ(x)·x = c ,...,c , I (x),...,I (x) ,
+1 r 1 m−r
+where the functions I (x),...,I (x), as will be shown below, are invariants of the group
+1 m−r
+action.
+The constructed moving frame satisfies the property of right G-equivariance — for all g ∈ G
+and x ∈ U ∩g−1U, we have:
+ρ(g ·x) = ρ(x)g−1.
+Indeed, on one hand, by definition, ρ(g ·x) maps g ·x to K:
+ρ(g ·x)·(g ·x) ∈ K.
+On the other hand, since ρ(x)·x ∈ K, it follows that
+(cid:0) (cid:1)
+ρ(x)g−1 ·(g ·x) = ρ(x)·x ∈ K.
+Since the solution to the normalization system is unique, and we have proposed two solutions,
+they must coincide:
+ρ(g ·x) = ρ(x)g−1.
+It follows from the G-equivariance of ρ that the coordinates of the normalized point are
+invariant. Let y = g ·x, then:
+(cid:0) (cid:1)
+ρ(y)·y = ρ(g ·x)·(g ·x) = ρ(x)g−1 ·(g ·x) = ρ(x)·x.
+Hence, the normalized point remains unchanged along the orbit:
+I(y) = I(x).
+Therefore, the normalized coordinates not fixed by the cross-section,
+I (x),...,I (x),
+1 m−r
+are invariants of the G-action; that is, for all g ∈ G and k = 1,...,m−r, we have:
+I (g ·x) = I (x).
+k k
+Similarly, for a left moving frame, the normalized point is ρ(x)−1 · x and the equivariance
+condition takes the form:
+ρ(g ·x) = gρ(x).
+If g ·x is a right-equivariant moving frame, then (g ·x)−1 is left-equivariant, and vice versa.
+
+[PAGE 5]
+JOINT PROJECTIVE INVARIANTS 5
+The choice of a cross-section K ⊂ M uniquely determines the moving frame ρ, which in
+turn initiates the process of invariantization — a canonical transition from smooth functions
+to invariants.
+The invariantization of a function F : M → R is defined by the formula
+(cid:0) (cid:1)
+ι(F)(x) := F ρ(x)·x .
+Thus, ι(F) is a G-invariant function that agrees with F on the cross-section K:
+(cid:12) (cid:12)
+ι(F)(cid:12) = F(cid:12) .
+K K
+In particular, invariantizing the coordinate functions x yields:
+j
+ι(x ) = c , j = 1,...,r, I := ι(x ), k = 1,...,m−r,
+j j k r+k
+whereI ,...,I arethefundamental invariants,andι(x ),...,ι(x )aretheso-calledphantom
+1 m−r 1 r
+invariants, equal to the fixed coordinates of the cross-section.
+The Replacement Theorem guarantees (locally) that any smooth invariant is a function of
+the fundamental invariants. Depending on the choice of cross-section K, the set of fundamental
+invariants may vary, but any two such sets define the same field of G-invariants.
+The number of fundamental invariants, i.e., the transcendence degree of the field O(M)G for
+a free group action, according to Rosenlicht’s theorem (cf. [19], [20]), is:
+trdegO(M)G = dimM−dimG.
+If the action of G on M is not free or not regular, a moving frame still exists for the
+prolonged action on jet spaces or for the joint action on Cartesian powers (joint invariants). In
+both approaches, a suitable choice of n or k renders the action (locally) free and regular, after
+which the standard normalization procedure applies.
+A key advantage of the moving frame method over other methods for constructing invariants
+is that the resulting fundamental invariants are always functionally independent, and any other
+invariant is an analytic function of them. This is an exceptionally strong property. In classical
+invariant theory, the main difficulty lies not so much in constructing individual invariants —
+for which many effective algorithms exist — as in isolating a minimal rational or polynomially
+independent generating set. The moving frame method is unique in that it immediately, as a
+consequence of normalization, produces a complete system of functionally independent invari-
+ants, usually rational. To our knowledge, no other method of constructing invariants possesses
+this property.
+3. Joint First-Order Absolute Projective Differential Invariants
+In this section, we construct an explicit complete generating system for the field of ab-
+solute joint projective differential invariants of the first order, denoted I . Unlike the ap-
+n,0
+proach in [12], where heuristically chosen systems were proposed separately for small values
+n = 2,3,4,5,6 and for n ≥ 7, and their functional independence was proved independently,
+we employ the method of moving frames: the choice of a cross-section immediately yields
+functionally independent fundamental invariants for any n ≥ 3.
+3.1. Construction of the Moving Frame. We consider the n-fold first-order joint jet space
+M ∼ = (cid:0)R2 ×R2 (cid:1)n ,
+with coordinates
+(cid:0) (cid:1)n
+x = x ,y ,p ,q , p = ∂ u| , q = ∂ u| .
+i i i i i=1 i x (xi,yi) i y (xi,yi)
+
+[PAGE 6]
+6 LEONID BEDRATYUK
+Let I = O(M)PGL(3,R). Denote
+n,0
+ 
+a a a
+1 2 3
+T = b 1 b 2 b 3 ∈ GL(3,R), g = [T] ∈ PGL(3,R).
+c c c
+1 2 3
+Recall that for each pair of variables (x ,y ),i = 1,2,...,n, the group action has the form:
+i i
+x a +y a +a
+i 1 i 2 3
+g(x ) = x = ,
+i (cid:101)i
+x c +y c +1
+i 1 i 2
+x b +y b +b
+i 1 i 2 3
+g(y ) = y = .
+i (cid:101)i
+x c +y c +1
+i 1 i 2
+The first prolongations are given by:
+(cid:18) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:19)
+p˜ = c 1 x i +c 2 y i +1 −det (cid:12) (cid:12) b 1 b 2 (cid:12) (cid:12)(p x +q y )+det (cid:12) (cid:12) b 2 b 3 (cid:12) (cid:12)p +det (cid:12) (cid:12) b 1 b 3 (cid:12) (cid:12)q ,
+i detT (cid:12)c 1 c 2(cid:12) i i i i (cid:12)c 2 c 3(cid:12) i (cid:12)c 1 c 3(cid:12) i
+(cid:18) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:19)
+q˜ = c 1 x i +c 2 y i +1 det (cid:12) (cid:12) a 1 a 2 (cid:12) (cid:12)(p x +q y )−det (cid:12) (cid:12) a 2 a 3 (cid:12) (cid:12)p +det (cid:12) (cid:12) a 1 a 3 (cid:12) (cid:12)q ,
+i detT (cid:12)c 1 c 2(cid:12) i i i i (cid:12)c 2 c 3(cid:12) i (cid:12)c 1 c 3(cid:12) i
+see e.g. [12].
+The group PGL(3,R) has dimension 8. On M, we choose a cross-section of co-dimension 8
+by normalizing three points and one gradient vector:
+K = {x = 1, x = 0, x = 0, y = 0, y = 0, y = 1, p = 1, q = 0}.
+1 2 3 1 2 3 1 1
+Note that this cross-section is not symmetric with respect to the variables, so the resulting
+expressions for the group parameters and the invariants will also be asymmetric.
+Geometrically, we fix a projective frame from three non-collinear points
+(X ,X ,X ) = ((1,0),(0,0),(0,1))
+1 2 3
+and set the orientation and scale of the axis at point X via gradient normalization.
+1
+The requirement g ·x ∈ K is equivalent to the following system of equations for the group
+parameters:
+
+a x +a y +a b x +b y +b
+ 1 1 2 1 3 = 1, 1 3 2 3 3 = 1,
+
+   c 1 x 1 +c 2 y 1 +1 c 1 x 3 +c 2 y 3 +1
+
+   a 1 x 3 +a 2 y 3 +a 3 = 0, b 1 x 1 +b 2 y 1 +b 3 = 0,
+b x +b y +b = 0, a x +a y +a = 0,
+1 2 2 2 3 1 2 2 2 3
+ c x +c y +1
+  1 1 2 1 ((b x c −b x c +b c −b )p +(y b c −b y c −b c +b )q ) = 1,
+  δ 1 1 2 2 1 1 3 2 2 1 1 1 2 2 1 1 3 1 1 1
+
+
+(a x c −a x c +a c −a )p +(y a c −a y c −a c +a )q = 0.
+1 1 2 2 1 1 3 2 2 1 1 1 2 2 1 1 3 1 1 1
+We have omitted the denominators for expressions that are set to zero.
+Solving this system, we obtain the values of the group parameters:
+
+[PAGE 7]
+JOINT PROJECTIVE INVARIANTS 7
+y −y
+2 3
+a =
+1
+δq y +δp x +x y −x y
+1 1 1 1 2 3 3 2
+−x +x
+2 3
+a =
+2
+δq y +δu x +x y −x y
+1 1 1,0 1 2 3 3 2
+x y −x y
+2 3 3 2
+a =
+3
+δq y +δp x +x y −x y
+1 1 1 1 2 3 3 2
+(y −y )(y −y )q +(y −y )(x −x )p
+1 2 1 3 1 1 2 1 3 1
+b =
+1
+δq y +δp x +x y −x y
+1 1 1 1 2 3 3 2
+−(x −x )(y −y )q −(x −x )(x −x )p
+1 2 1 3 1 1 2 1 3 1
+b =
+2
+δq y +δp x +x y −x y
+1 1 1 1 2 3 3 2
+(x y −x y )(y −y )q +(x y −x y )(x −x )p
+1 2 2 1 1 3 1 1 2 2 1 1 3 1
+b =
+3
+δq y +δp x +x y −x y
+1 1 1 1 2 3 3 2
+y −y −p δ
+2 3 1
+c =
+1
+δ(q y +p x )+x y −x y
+1 1 1 1 2 3 3 2
+−q δ −x +x
+1 2 3
+c =
+2
+δ(q y +p x )+x y −x y
+1 1 1 1 2 3 3 2
+(cid:12) (cid:12)
+(cid:12)x x x (cid:12)
+i j k
+(cid:12) (cid:12)
+where δ = δ
+1,2,3
+and δ
+i,j,k
+= (cid:12)y
+i
+y
+j
+y k(cid:12).
+(cid:12) (cid:12)
+(cid:12)1 1 1(cid:12)
+The obtained solution defines a global moving frame
+ρ : M → PGL(3,R), ρ(g ·x) = ρ(x)g−1.
+The normalized point is the result of applying ρ to the original coordinates:
+(cid:16) (cid:17)
+ρ(x)·x = 1,0, 1,0,0,0,ι(p ),ι(q ),0,1, ι(p ),ι(q ),ι(x ),ι(y ),ι(p ),ι(q ) ,
+2 2 3 3 i i i i
+(cid:124) (cid:123)(cid:122) (cid:125)
+i=4,...,n
+where ι denotes invariantization defined earlier.
+Since the cross-section uses the first three points, it is convenient for further descriptions to
+treat separately the cases n = 3 and n ≥ 4.
+3.2. The Case n = 3. Since dimM = 4·3 = 12, we have
+trdeg I = 12−8 = 4.
+3,0
+Eight coordinates are used for normalization, so after substituting the frame parameters, the
+remaining four coordinates are invariantized into four fundamental invariants. It is convenient
+to introduce the notation
+Φ(k) := (x −x )p +(y −y )q , i ̸= j.
+ij i j k i j k
+Theorem 1. The field of absolute first-order joint projective invariants is the rational function
+field
+I =
+R(cid:0)
+ζ ,ζ ,ζ ,τ
+(cid:1)
+,
+3,0 12 23 13
+where
+ζ = Φ(1)Φ(2),ζ = Φ(2)Φ(3),
+12 12 12 23 23 23
+ζ = Φ(1)Φ(3),τ = Φ(1)Φ(3)Φ(2),
+13 13 13 13 23 12
+are algebraically independent absolute first-order joint projective invariants.
+
+[PAGE 8]
+8 LEONID BEDRATYUK
+Proof. Invariantization of the four “free” coordinates p ,q ,p ,q (i.e., substitution of the pa-
+2 2 3 3
+rameters ρ into the prolongation formulas) gives:
+ι(p ) = ((x −x )p +(y −y )q )((x −x )p +(y −y )q ) = Φ(1)Φ(2)
+2 1 2 1 1 2 1 1 2 2 1 2 2 12 12
+((x −x )p +(y −y )q )((x −x )p +(y −y )q ) Φ(1)Φ(2)
+ι(q ) = − 1 2 1 1 2 1 2 3 2 2 3 2 = 12 23 ,
+2 (x
+1
+−x
+3
+)p
+1
++(y
+1
+−y
+3
+)q
+1
+Φ(1)
+13
+((x −x )p +(y −y )q )((x −x )p +(y −y )q )−(x −x )p −(y −y )q
+1 3 3 1 3 3 1 2 1 1 2 1 2 3 3 2 3 3
+ι(p ) = ×
+3
+(x −x )p +(y −y )q
+1 2 1 1 2 1
+(cid:16) (cid:17)
+Φ(1) Φ(3)Φ(1) −Φ(3)
+13 13 12 23
+×((x −x )p +(y −y )q ) = ,
+1 3 1 1 3 1 Φ(1)
+12
+((x −x )p +(y −y )q )((x −x )p +(y −y )q ) Φ(1)Φ(3)
+ι(q ) = 2 3 3 2 3 3 1 3 1 1 3 1 = 13 23 .
+3 (x
+1
+−x
+2
+)p
+1
++(y
+1
+−y
+2
+)q
+1
+Φ(1)
+12
+These invariants are algebraically independent and generate the field I . Let us choose a
+3,0
+simpler basis of the field. One easily sees the following relations:
+ι(q˜ )ι(q˜ ) = Φ(2)Φ(3),
+2 3 23 23
+ι(p˜ ) = Φ(1)Φ(3) −ι(q˜ ),
+3 13 13 3
+ι(p˜ )ι(q˜ ) = Φ(1)Φ(3)Φ(2)
+2 3 13 23 12
+These relations allow us to introduce new, simpler invariants:
+ζ(2) = Φ(1)Φ(2), ζ(3) = Φ(1)Φ(3), ζ(3) = Φ(2)Φ(3), τ = Φ(1)Φ(3)Φ(2),
+1 12 12 1 13 13 2 23 23 13 23 12
+which are related to the invariants ι(p˜ ),ι(q˜ ),ι(p˜ ),ι(q˜ ) via a non-degenerate transformation.
+2 2 3 3
+Therefore, the functional independence of ι(p ),ι(q ),ι(p ),ι(q ) is equivalent to the functional
+2 2 3 3
+independence of ζ2,ζ3,ζ3,τ, which proves the structure of the field I . □
+1 1 2 3,0
+Although the invariance of the given expressions is ensured by the moving frame method
+itself, it is useful to see the mechanism of its appearance — a simple mutual cancellation of the
+multipliers of the projective action. Direct computation shows that
+c x +c x +1
+g(Φ(i)) = 1 i 2 i Φ(i),
+i,j c x +c x +1 i,j
+1 j 2 j
+c x +c x +1
+g(Φ(j)) = 1 j 2 j Φ(j).
+i,j c x +c x +1 i,j
+1 i 2 i
+Hence, the invariance of the required combinations follows immediately due to mutual can-
+cellation of the multipliers, for example:
+c x +c x +1 c x +c x +1
+g(τ) = g(Φ(1))g(Φ(3))g(Φ(2)) = 1 1 2 1 · 1 3 2 3 ×
+13 23 12 c x +c x +1 c x +c x +1
+1 3 2 3 1 2 2 2
+c x +c x +1
+× 1 2 2 2 ·Φ(1)Φ(3)Φ(2) = Φ(1)Φ(3)Φ(2).
+c x +c x +1 13 23 12 13 23 12
+1 1 2 1
+
+[PAGE 9]
+JOINT PROJECTIVE INVARIANTS 9
+In the paper [12], using a geometric approach, an almost identical polynomial basis of the
+field I is found in the form of determinants:
+3,0
+(cid:12) (cid:12)
+(cid:12) p 1 q 1 −p 1 x 1 −q 1 y 1 (cid:12)
+(cid:12) (cid:12)
+ζ(2) = (cid:12) p q −p x −q y (cid:12),
+1 (cid:12) 2 2 2 2 2 2 (cid:12)
+(cid:12) (cid:12)
+(cid:12) y −y x −x x y −x y (cid:12)
+1 2 2 1 1 2 2 1
+(cid:12) (cid:12)
+(cid:12) p 2 q 2 −p 2 x 2 −q 2 y 2 (cid:12)
+(cid:12) (cid:12)
+ζ(3) = (cid:12) p q −p x −q y (cid:12),
+2 (cid:12) 3 3 3 3 3 3 (cid:12)
+(cid:12) (cid:12)
+(cid:12) y −y −x +x x y −x y (cid:12)
+2 3 2 3 2 3 3 2
+(cid:12) (cid:12)
+(cid:12) p 1 q 1 −p 1 x 1 −q 1 y 1 (cid:12)
+(cid:12) (cid:12)
+ζ(3) = (cid:12) p q −p x −q y (cid:12),
+1 (cid:12) 3 3 3 3 3 3 (cid:12)
+(cid:12) (cid:12)
+(cid:12) y −y x −x x y −x y (cid:12)
+1 3 3 1 1 3 3 1
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)p q p x +q y (cid:12) (cid:12)x y 1(cid:12)
+1 1 1 1 1 1 1 1
+(cid:12) (cid:12) (cid:12) (cid:12)
+τ′ = (cid:12)p
+2
+q
+2
+p
+2
+x
+2
++q
+2
+y 2(cid:12)·(cid:12)x
+2
+y
+2
+1(cid:12).
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)p 3 q 3 p 3 x 3 +q 3 y 3(cid:12) (cid:12)x 3 y 3 1(cid:12)
+It can be shown that τ′ is expressed via the basis as
+ζ(2)ζ(3)ζ(3)
+τ′ = τ + 1 1 2 .
+τ
+Thus, both bases — the geometric one from [12] and the one obtained by the moving frame
+method — generate the same field I .
+3,0
+3.3. The Case n = 4. For four points in general position, we have:
+trdegI = 8.
+4,0
+The four invariants constructed in the case n = 3,
+ζ(2), ζ(3), ζ(3), τ,
+1 2 1
+remain invariantsalso for n = 4. The additional four invariants are obtained by invariantization
+of the coordinates of the fourth block:
+ι(x ), ι(y ), ι(p ), ι(q ),
+4 4 4 4
+which can be expressed via determinants and the functions Φ. We have:
+δ
+234
+ι(x ) = ,
+4 δ +δ Φ(1)
+234 123 1,4
+δ Φ(1)
+124 1,3
+ι(y ) = ,
+4 δ +δ Φ(1)
+234 123 1,4
+(δ +δ Φ(1))(Φ(4)Φ(1) −Φ(4))
+234 123 1,2 1,4 1,2 2,4
+ι(p ) = ,
+4 δ Φ(1)
+123 1,2
+(δ +δ Φ(1))(Φ(1)Φ(4) +δ (p q −p q ))
+234 123 1,2 1,4 2,3 234 1 4 4 1
+ι(q ) = .
+4 δ Φ(1)Φ(1)
+123 1,2 1,3
+
+[PAGE 10]
+10 LEONID BEDRATYUK
+It is convenient to rewrite the first two formulas as:
+1 δ δ
+= 1+ 123 Φ(1), ι(y ) = 124 Φ(1)ι(x ),
+ι(x ) δ 14 4 δ 13 4
+4 234 234
+and the last one in terms of ι(p ):
+4
+Φ(1)Φ(4) +δ (p q −p q )
+ι(q ) = 14 23 234 1 4 4 1 ι(p ).
+4 Φ(1)(cid:0) Φ(4)Φ(1) −Φ(4)(cid:1) 4
+13 14 12 24
+Let us introduce notation for the four new (rational) invariants:
+δ δ (cid:0) δ +δ Φ(1)(cid:1)(cid:0) Φ(4)Φ(1) −Φ(4)(cid:1)
+ζ(4) = 123 Φ(1), ζ(4) = 124 Φ(1), ζ(4) = 234 123 12 14 12 24 ,
+1 δ 234 14 2 δ 234 13 3 δ 123 Φ( 1 1 2 )
+Φ(1)Φ(4) +δ (p q −p q )
+ζ(4) = 14 23 234 1 4 4 1 .
+4 Φ(1)(cid:0) Φ(4)Φ(1) −Φ(4)(cid:1)
+13 14 12 24
+By construction, on the domain of general position, these four quantities are functionally inde-
+pendent and, together with the basis for n = 3, form a complete generating set for the field of
+invariants.
+This leads to the following description of the field of invariants:
+Theorem 2. The field of absolute first-order joint projective invariants is the purely transcen-
+dental field
+I =
+R(cid:0)
+ζ ,ζ ,ζ
+,τ,ξ(4),ξ(4),ξ(4),ξ(4)(cid:1)
+.
+4,0 12 13 14 1 2 3 4
+The eight listed invariants are algebraically independent and form a transcendence basis for the
+field I .
+4,0
+The asymmetry in the indices 1,2,3 is due to the choice of cross-section (normalization of
+three points and one pair of derivatives).
+3.4. The Case n ≥ 4. To construct a transcendence basis for the field of absolute joint
+projective invariants of n points in general position, we proceed inductively, following the
+pattern observed in the cases n ≤ 4. We introduce the following families of 4n−8 invariants:
+Z = {ζ },
+2 12
+Z := {ζ , ζ ,τ},
+3 12 23
+Z := {ξ(k),ξ(k),ξ(k),ξ(k)}, k = 4,...,n,
+k 1 2 3 4
+where
+δ Φ(1) δ Φ(1)
+ξ(k) = 123 1,k, ξ(k) = 12k 1,3 ,
+1 δ 2 δ
+23k 23k
+(δ +δ Φ(1))(Φ(k)Φ(1) −Φ(k))
+ξ(k) = 23k 123 1,2 1,k 1,2 2,k ,
+3 δ Φ(1)
+123 1,2
+(Φ(1)Φ(k) +δ (p q −p q ))
+ξ(k) = 1,k 2,3 23k 1 k k 1 ,
+4 Φ(1)(Φ(k)Φ(1) −Φ(k))
+1,3 1,k 1,2 2,k
+
+[PAGE 11]
+JOINT PROJECTIVE INVARIANTS 11
+Denote
+n
+(cid:91)
+G := Z .
+n k
+k=2
+Then we have the following theorem.
+Theorem 3. Let n ≥ 4. Then the set G of 4n−8 invariants is algebraically independent and
+n
+forms a transcendence basis for the field I :
+n,0
+I =
+R(cid:0)
+G
+(cid:1)
+.
+n,0 n
+In [12], the same fields of invariants are described using a geometric approach: the cases
+n = 4,5,6 and n ≥ 7 are considered separately, and explicit systems of polynomial generators
+are constructed. Our approach unifies these cases using the method of moving frames: the
+same cross-section K and invariantization of the blocks (x ,y ,p ,q ) provide a unified formula
+k k k k
+for all n ≥ 4. Moreover, the invariants Z coincide with the geometric ones (up to a rational
+3
+change of variables), and the new blocks Z (k ≥ 4) are rationally equivalent to the invariants
+k
+appearing in [12] upon addition of each new point.
+4. Field of Relative Invariants
+The structure of the field I of relative first-order joint projective invariants under the di-
+n
+agonal action of the projective group PGL(3,R) was completely described by direct geometric
+methods in [12]. It was established that I is a simple algebraic extension of I , and an
+n n,0
+explicit form of a primitive element of this extension was found for all n.
+In this section, we reproduce this result purely by the method of moving frames, in particular
+obtaining the primitive element of the extension as the invariantization of the Jacobian via the
+moving frame.
+4.1. What is already known about the field of relative invariants. A rational function
+F ∈ O(M) = R(x ,y ,p ,q | i = 1,...,n) is called a relative invariant of weight ω ∈ Q with a
+i i i i
+multiplier µ : G×M → R× if
+F(gx) = µ(g,x)ωF(x)
+for all g ∈ G,x ∈ M.
+In this section, we consider the case where µ(g,x) = J(g,x), where J(g,x) is the Jacobian
+determinant of the projective transformation defined by g at the point x = (x ,y ,p ,q | i =
+i i i i
+1,...,n).
+Explicitly,
+Dn
+J(g,x) = , s = c x +c y +1.
+n i 1 i 2 i
+(cid:89)
+s3
+i
+i=1
+In [12], it was shown that I is a simple extension of the field of absolute invariants:
+n
+I = I (z )
+n n,0 n
+for some primitive element z of weight 1, where g = gcd(n,3).
+n g
+
+[PAGE 12]
+12 LEONID BEDRATYUK
+An explicit form of the primitive element z , for n ≥ 5, was also ”guessed” in that article:
+n
+ n 1
+(cid:16)(cid:89) (cid:17)3
+(cid:0) (cid:1)n−3
+g
+∆ ∆ ∆
+ 12i 134 234 
+z =   i=5   .
+n
+
+(cid:0)
+∆ ∆
+(cid:1)2n−9
+
+ 123 124 
+Note that z is a rational expression for all n. Here, we will find a new expression for the
+n
+primitive element of the field using the moving frame method.
+4.2. Invariantization of the Jacobian. In the previous section, we constructed a right mov-
+ing frame
+ρ : X −→ G, ρ(g·x) = ρ(x)g−1,
+and introduced the invariantization operator for functions on the manifold X by the rule
+(cid:0) (cid:1)
+ι(F)(x) := F ρ(x)·x .
+Whenthefunctiondependsnotonlyonthepointbutalsoonthegroupelement, F : G×X →
+R, wemustnormalizethegroup argumentbysubstitutingtheparametersdefinedbythemoving
+frame. That is, the invariantization takes the form:
+(cid:0) (cid:1)
+ι(F)(g,x) = F ρ(x), x . (1)
+We now define the function C(x) as the result of invariantizing the Jacobian:
+(cid:0) (cid:1)
+C(x) = J ρ(x), x .
+We show that the invariantized Jacobian is a relative invariant of weight −1.
+Theorem 4. For all g ∈ G and x ∈ X, we have
+C(g·x) = J(g,x)−1C(x).
+Proof. We use the multiplicative property of the Jacobian (chain rule): for all g ,g ∈ G and
+1 2
+x ∈ X,
+(cid:0) (cid:1)
+J(g g ,x) = J g , g ·x ·J(g ,x). (2)
+1 2 1 2 2
+Taking g = ρ(x) and g = g−1 at the point g ·x yields
+1 2
+(cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1)
+J ρ(x)g−1, g ·x = J ρ(x), x ·J g−1, g ·x . (3)
+By the definition of the right moving frame, we have ρ(g ·x) = ρ(x)g−1, hence
+(cid:0) (cid:1) (cid:0) (cid:1)
+C(g ·x) = J ρ(g ·x), g ·x = J ρ(x)g−1, g ·x .
+Substituting (3), we obtain
+(cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1)
+C(g ·x) = J ρ(x), x ·J g−1, g ·x = C(x)·J g−1, g ·x .
+From (2), taking g = g, g = g−1, and using J(1,x) = 1, we get
+1 2
+(cid:0) (cid:1)
+J g−1, g ·x = J(g,x)−1.
+Thus,
+C(g ·x) = J(g,x)−1C(x),
+which completes the proof. □
+
+[PAGE 13]
+JOINT PROJECTIVE INVARIANTS 13
+Now, for each n, define
+z′ =
+(cid:0)
+C(x)
+(cid:1)−
+g
+1
+.
+n
+By construction, z′ is a relative invariant of weight −1 and is therefore the desired primitive
+n g
+element of the extension of the field of absolute invariants:
+I = I (z′).
+n n,0 n
+To complete the argument rigorously, we still need to verify that z′ is a rational expression
+n
+for all n. We address this in the next subsection by computing z′ explicitly.
+n
+4.3. Explicit formula for the primitive element. We now compute the invariantized Ja-
+cobian and write down explicit formulas for the primitive element of the algebraic extension of
+the field of absolute invariants.
+In practice, invariantization (normalization of the group argument) amounts to substituting
+the parameters from the moving frame g ← ρ(x) into the expression for the Jacobian:
+(cid:0) (cid:1)n
+D ρ(x)
+(cid:0) (cid:1)
+C(x) := J ρ(x),x = .
+n
+(cid:89)(cid:16)
+(cid:0) (cid:1) (cid:0) (cid:1)
+(cid:17)3
+c ρ(x) x +c ρ(x) y +1
+1 i 2 i
+i=1
+(cid:0) (cid:1)
+Here D(g), c (g), c (g) are the parametric functions of g ∈ PGL(3), and c ρ(x) means “the
+1 2 j
+value of the parameter c for the element g = ρ(x)”.
+j
+Direct computation yields, up to sign,
+(cid:32) (cid:33)
+D3
+ι = δ−3, s = c x +c y +1,
+(cid:81)3 s3 123 i 1 i 2 i
+i=1 i
+and for i > 3 we have
+(cid:18)
+D
+(cid:19) Φ(1)Φ(1)δ2
+ι = 1,2 1,3 123 .
+s3 (cid:16) (cid:17)3
+i δ +δ Φ(1)
+23i 123 1,i
+Hence, for any n ≥ 3,
+C(x) = ι (cid:0) J(g,x) (cid:1) = 1 (cid:89) n Φ( 1 1 ,2 )Φ( 1 1 ,3 )δ 1 2 23 = δ2n−9 (cid:0) Φ(1)Φ(1)(cid:1)n−3(cid:89) n 1 .
+δ3 (cid:16) (cid:17)3 123 1,2 1,3 (cid:16) (cid:17)3
+123 i=4 δ 23i +δ 123 Φ( 1 1 ,i ) i=4 δ 23i +δ 123 Φ( 1 1 ,i )
+Thus we obtain the expression for the primitive element:
+ −1
+g
+n
+z′ = δ2n−9
+(cid:0) Φ(1)Φ(1)(cid:1)n−3(cid:89) 1
+ .
+n  123 1,2 1,3 (cid:16) (cid:17)3
+i=4 δ 23i +δ 123 Φ( 1 1 ,i )
+Since g takes only two values, 1 or 3, it is easy to see that when n ≡ 0 (mod 3) the expression
+in parentheses is a perfect cube of a rational expression, so z′ is a rational expression, as
+n
+required.
+The identity (2) holds for an arbitrary multiplier µ (see, in particular, [21]), not only for the
+Jacobian. Accordingly, Theorem 4 remains valid in this more general setting: invariantization
+of the multiplier produces a relative invariant of weight −1 of the field I(µ).
+n
+
+[PAGE 14]
+14 LEONID BEDRATYUK
+5. Invariantization Contracting Homotopy
+For a free action of a topological group, the standard bar–cochain complex of continuous
+cochains is contractible, and therefore all higher cohomologies are trivial.
+The goal of this section is to give a constructive proof of the triviality of Hm(G,M×), where
+M× = Map(X,R×), G = PGL(3,R), and m ≥ 1, by constructing an explicit contracting
+homotopy on the cochain complex C•(G,M×), using the global right moving frame built in the
+previous sections
+ρ : M −→ G, ρ(g·x) = ρ(x)g−1.
+In particular, using the moving frame, we define operators
+hm : Cm −→ Cm−1 (m ≥ 1),
+for which the multiplicative identity
+dm−1hm · hm+1dm = id
+Cm
+holds. It follows immediately that for every m–cocycle c ∈ Zm(G,M×) we have
+(cid:0) (cid:1)
+c = dm−1 hmc ,
+thatis,invariantization via themoving frame providesanexplicit (m−1)–coboundarygenerating
+the given m–cocycle, and hence Zm = Bm for all m ≥ 1.
+Below we fix the multiplicative definitions of the cochain complex, the differentials, and
+normalization, following the additive conventions of [22], and then explicitly implement the
+described invariantization–homotopy construction.
+5.1. Multiplicative cochain complex for the action of the projective group. Let
+M× := Map(M,R×),
+the multiplicative abelian group (under pointwise multiplication) of all nonzero rational func-
+tions on M. We consider the standard inhomogeneous multiplicative cochain complex with
+coefficients in M×:
+(C•,d•) : C0 − d → 0 C1 − d → 1 C2 − d → 2 ··· , Cm := Map (cid:0) Gm ×M,R× (cid:1) .
+For the action of G on M the boundary operators are given by
+c(g·x)
+(d0c)(g,x) = , c ∈ C0 = M×,
+c(x)
+c(g ,g ·x)c(g ,x)
+(d1c)(g ,g ,x) = 1 2 2 , c ∈ C1,
+1 2
+c(g g ,x)
+1 2
+and in general, for m ≥ 1 and c ∈ Cm,
+(dmc)(g ,...,g ;x) =
+1 m+1
+m
+(cid:89)
+= c(g ,...,g ;x)· c(g ,...,g g ,...,g ;x)(−1)i ·c(g ,...,g ;g ·x)(−1)m+1. (4)
+2 m+1 1 i i+1 m+1 1 m m+1
+i=1
+As usual:
+Zm(G,M×) = kerdm, Bm(G,M×) = Imdm−1, Hm(G,M×) = Zm/Bm.
+We have
+Z0(G,M×) = {c ∈ M× : c(g·x) = c(x) ∀g,x} = (M×)G,
+
+[PAGE 15]
+JOINT PROJECTIVE INVARIANTS 15
+that is, exactly the field of absolute invariants of the action of G on M, explicitly described in
+Section 2. Hence
+H0(G,M×) = (M×)G.
+The group B1(G,M×) consists of 1–coboundaries, that is, functions of the form
+c(g·x)
+µ(g,x) = (d0c)(g,x) = , c ∈ M×.
+c(x)
+Such µ are interpreted as multipliers of a relative invariant c of the group G, i.e. c(g·x) =
+µ(g,x)c(x).
+The group Z1(G,M×) consists of 1–cocycles b : G×M → K× satisfying
+c(g g ,x) = c(g , g ·x)c(g ,x), c(1,x) = 1, ∀g ,g ∈ G, x ∈ M. (5)
+1 2 1 2 2 1 2
+In particular, the Jacobian of the prolonged action J(g,x) is a 1–cocycle.
+A contracting homotopy of the cochain complex (C•,d•) is a family of maps h• = {hm :
+Cm → Cm−1} satisfying, in multiplicative notation,
+m≥1
+(cid:0) (cid:1) (cid:0) (cid:1)
+dm−1 ◦hm · hm+1 ◦dm = id (m ≥ 1). (6)
+Cm
+From the existence of a contracting homotopy it follows immediately that the complex is acyclic
+in all degrees m ≥ 1, that is,
+Hm(G,M×) = 1.
+5.2. Triviality of H1(G,M×). Fix a global right moving frame
+ρ : M −→ G, ρ(g·x) = ρ(x)g−1,
+and define the invariantization operator for 1–cochains
+(cid:0) (cid:1)
+ι : C1 −→ C0, ι(λ)(x) := λ ρ(x),x . (7)
+Theorem 5. For every 1–cocycle b ∈ Z1(G,M×) the function
+1
+B (x) := ι(b)(x)−1 = ∈ M×
+ρ (cid:0) (cid:1)
+b ρ(x),x
+satisfies
+B (g·x)
+(d0B )(g,x) = ρ = b(g,x) ∀g ∈ G, x ∈ M.
+ρ
+B (x)
+ρ
+Hence b = d0B , that is, Z1(G,M×) = B1(G,M×) and, in particular, H1(G,M×) = 1.
+ρ
+Proof. By definition,
+b(ρ(g·x), g·x)−1 b(ρ(x), x)
+(d0B )(g,x) = = .
+ρ b(ρ(x), x)−1 b(ρ(x)g−1, g·x)
+The cocycle condition (5) for the pair (ρ(x),g−1) gives
+b(ρ(x)g−1, g·x) = b(ρ(x), x)b(g−1, g·x).
+Therefore
+(d0B )(g,x) = b(g−1, g·x)−1 = b(g,x),
+ρ
+where the last equality follows from (5) with h = g−1. □
+
+[PAGE 16]
+16 LEONID BEDRATYUK
+For an arbitrary λ ∈ C1, not necessarily a cocycle, from (7) we obtain an explicit “defect”
+formula:
+λ(ρ(x),x)
+(d0ι(λ)−1)(g,x) = = λ(g,x)·
+(cid:0)
+d1λ
+(cid:1)(cid:0)
+ρ(gx),g;x
+(cid:1)−1
+,
+λ(ρ(x)g−1, g·x)
+or
+(cid:0) (cid:1)(cid:0) (cid:1)
+(d0ι(λ)−1)(g,x)· d1λ ρ(gx),g;x = λ(g,x). (8)
+Thus d0ι(λ)−1 = λ if and only if λ ∈ Z1(G,M×).
+For any a ∈ C0 (that is, λ = d0a ∈ B1) invariantization is compatible with d0 in the sense
+that
+(cid:0) (cid:1)
+a ρ(x)·x
+ι(d0a)(x) = ,
+a(x)
+so the composition ι◦d0 recovers a up to a factor from (M×)G = kerd0.
+Let
+s : Z1 −→ C0, s(b) := ι(b)−1 = b
+(cid:0)
+ρ(x),x
+(cid:1)−1
+.
+Then by Theorem 5 we have d0 ◦s = id . This is compactly expressed by the commutative
+Z1
+diagram
+Z1
+s id
+(cid:122)(cid:122) (cid:36)(cid:36)
+C0 (cid:47)(cid:47) Z1
+d0
+that is,
+d0 ◦s = id .
+Z1
+Let π : C0 → C0/(M×)G be the natural projection modulo kerd0. Then for B1 = Imd0 we
+have the commutative square
+C0 d0 (cid:47)(cid:47) B1
+π π◦s
+(cid:15)(cid:15) (cid:15)(cid:15)
+C0/(M×)G (cid:47)(cid:47) C0/(M×)G
+id
+that is,
+(π ◦s◦d0)(a) = π(a) ∀a ∈ C0.
+For better insight we now consider the case m = 2, in which the patterns of the general
+acyclicity proof already become visible.
+5.3. Triviality of H2(G,M×). Define the homotopy operators h2,h3, which are based on
+“freezing” the first argument of a cochain using the value of the moving frame. For c ∈ C2 set
+(cid:0) (cid:1) (cid:0) (cid:1)
+h2: C2 → C1, h2c (g;x) := c ρ(g ·x), g; x . (9)
+Similarly, for Λ ∈ C3 define
+(cid:0) (cid:1) (cid:0) (cid:1)
+h3: C3 → C2, h3Λ (g ,g ;x) := Λ ρ(g g ·x), g , g ; x . (10)
+1 2 1 2 1 2
+We now show that (9)–(10) satisfy the condition
+d1h2 · h3d2 = id ,
+C2
+whichisthefragmentofthecontractinghomotopyh• ontheentirecochaincomplexC•(G,M×).
+
+[PAGE 17]
+JOINT PROJECTIVE INVARIANTS 17
+Theorem 6. For an arbitrary cochain c ∈ C2 the following multiplicative identity holds:
+(cid:0) (cid:1)
+(d1h2c)(g ,g ;x)· h3d2c (g ,g ;x) = c(g ,g ;x), ∀g ,g ∈ G, x ∈ M. (11)
+1 2 1 2 1 2 1 2
+Proof. To simplify notation introduce an auxiliary symbol for the value of the moving frame at
+the shifted point:
+R = ρ(g g ·x).
+1 2
+From the equivariance property of the moving frame we have R = ρ(x)(g g )−1, hence Rg =
+1 2 1
+ρ(x)g−1 = ρ(g ·x).
+2 2
+Then, by the definition of the coboundary d1 and the operator h2, we have
+(h2c)(g ; g ·x)·(h2c)(g ;x)
+(d1h2c)(g ,g ;x) = 1 2 2 =
+1 2 (h2c)(g g ;x)
+1 2
+(cid:0) (cid:1) (cid:0) (cid:1)
+c ρ(g g ·x), g ; g ·x ·c ρ(g ·x), g ; x c(R, g ; g ·x)·c(Rg , g ; x)
+1 2 1 2 2 2 1 2 1 2
+= = .
+(cid:0) (cid:1)
+c ρ(g g ·x), g g ; x c(R, g g ; x)
+1 2 1 2 1 2
+Nowcomputetheresultofapplyingthehomotopytothecoboundary(h3d2c). Bydefinitionof
+the operator h3 (see (10)), this is the value of the 2–coboundary (d2c) at the triple of arguments
+(R, g , g ):
+1 2
+c(g ,g ; x)·c(R, g g ; x)
+(h3d2c)(g ,g ;x) = (d2c)(R, g , g ; x) = 1 2 1 2 .
+1 2 1 2
+c(Rg , g ; x)·c(R, g ; g ·x)
+1 2 1 2
+Multiplying the obtained expressions for (d1h2c)(g ,g ;x) and (h3d2c)(g ,g ;x) yields the
+1 2 1 2
+required result. □
+As a consequence we immediately obtain the triviality of H2(G,M×).
+5.4. Contracting Homotopy for Arbitrary m. For each m ≥ 1 define the homotopy oper-
+ator hm: Cm → Cm−1 by
+(cid:0) (cid:1) (cid:0) (cid:1)
+hmc (g ,...,g ;x) := c ρ(g ···g ·x), g ,...,g ; x , c ∈ Cm. (12)
+1 m−1 1 m−1 1 m−1
+For m = 2,3 this agrees with the previously introduced definitions of h2,h3.
+Theorem 7. For every m ≥ 1 and any cochain c ∈ Cm the following multiplicative identity
+holds:
+(cid:0) (cid:1) (cid:0) (cid:1)
+dm−1hmc (g ,...,g ;x) · hm+1dmc (g ,...,g ;x) = c(g ,...,g ;x).
+1 m 1 m 1 m
+Proof. Fix m ≥ 1, a point x ∈ M, and set
+R = ρ(g ···g ·x) ∈ G.
+1 m
+From the equivariance property of the moving frame we have R = ρ(x)(g g ···g )−1, and
+1 2 m
+therefore obtain the key relation
+Rg = ρ(x)(g ···g )−1 = ρ(g ···g ·x). (13)
+1 2 m 2 m
+We first compute the factor hm+1dmc. By definition (12),
+(cid:0) (cid:1) (cid:0) (cid:1)(cid:0) (cid:1)
+hm+1dmc (g ,...,g ;x) = dmc ρ(g ···g ·x), g ,...,g ;x = (dmc)(R,g ,...,g ;x) =
+1 m 1 m 1 m 1 m
+= c(g ,...,g ;x)·c(Rg ,...,g g ,...,g ;x)−1×
+1 m 1 i i+1 m
+m
+(cid:89)
+× c(R,g ,...,g g ,...,g ;x)(−1)i ·c(g ,...,g ;g ·x)(−1)m+1.
+1 i i+1 m 1 m−1 m
+i=2
+
+[PAGE 18]
+18 LEONID BEDRATYUK
+Now compute the factor dm−1hmc.
+m−1
+(cid:0) dm−1hmc (cid:1) (g ,...,g ;x) = (hmc)(g ,...,g ;x)· (cid:89) (hmc)(g ,...,g g ,...,g ;x)(−1)i
+1 m 2 m 1 i i+1 m
+i=1
+× (hmc)(g ,...,g ;g ·x)(−1)m.
+1 m−1 m
+We now expand each of the factors using (13).
+For the first factor:
+(hmc)(g ,...,g ;x) = c(ρ(g ···g ·x),g ,...,g ;x) = c(Rg ,g ,...,g ;x),
+2 m 2 m 2 m 1 2 m
+and this same factor occurs in the expansion of hm+1dmc.
+Similarly, for 1 ≤ i ≤ m − 1, noting that the product g ···g g ···g coincides with
+1 i i+1 m
+g ···g , we get
+1 m
+(hmc)(g ,...,g g ,...,g ;x)(−1)i = c(ρ(g ···g ·x),g ,...,g g ,...,g ;x)(−1)i
+1 i i+1 m 1 m 1 i i+1 m
+= c(R,g g ,...,g ;x)(−1)i.
+i i+1 m
+Finally,
+(hmc)(g ,...,g ;g ·x)(−1)m = c(ρ(g ···g ·x),g ,...,g ;g ·x)(−1)m
+1 m−1 m 1 m 1 m−1 m
+= c(R,g ,...,g ;g ·x)(−1)m.
+1 m−1 m
+Thus, in the product
+(cid:0) (cid:1) (cid:0) (cid:1)
+dm−1hmc (g ,...,g ;x) · hm+1dmc (g ,...,g ;x)
+1 m 1 m
+all terms cancel pairwise, leaving only the single factor
+c(g ,...,g ;x),
+1 m
+which proves the required identity.
+□
+As a consequence we obtain
+Hm(G,M×) = 1, m ≥ 1.
+References
+[1] Halphen, M. (1878). Sur les invariants differentiels [Doctoral dissertation]. Paris.
+[2] Lovett, E. O. (1898). Certain invariants of a quadrangle by projective transformation. Annals of Mathe-
+matics, 12(1/6), 79–86.
+[3] Lovett, E. O. (1899). Note on differential invariants of a system of m points by projective transformation.
+American Journal of Mathematics, 21(2), 168–174.
+[4] Wilczynski, E. J. (1906). Projective differential geometry of curves and ruled surfaces. Leipzig - Teubner.
+[5] Bouton, C. L. (1898). Some examples of differential invariants. Bulletin of the American Mathematical
+Society, 4(7), 313–322.
+[6] Flusser, J., Suk, T., & Zitova, B. (2017). 2D and 3D image analysis by moments. John Wiley & Sons.
+[7] Olver, P. J. (2023). Projective invariants of images. European Journal of Applied Mathematics, 34(5),
+936–946.
+[8] Wang, Y. B., Wang, X. W., Zhang, B., & Wang, Y. (2015). Projective invariants of D-moments of 2D
+grayscale images. Journal of Mathematical Imaging and Vision, 51(2), 248–259.
+[9] Wang, Y. B., Wang, X. W., Zhang, B., & Wang, Y. (2015). Projective invariants of D-moments of 2D
+grayscale images. Journal of Mathematical Imaging and Vision, 51(2), 248–259.
+[10] Li,E.,Mo,H.,Xu,D.,&Li,H.(2019).Imageprojectiveinvariants.IEEETransactionsonPatternAnalysis
+and Machine Intelligence, 41, 1144–1157.
+
+[PAGE 19]
+JOINT PROJECTIVE INVARIANTS 19
+[11] Li,E.,Mo,H.,Xu,D.,&Li,H.(2019).Imageprojectiveinvariants.IEEETransactionsonPatternAnalysis
+and Machine Intelligence, 41, 1144–1157.
+[12] Bedratyuk, L.(2025).Firstorderjointdifferentialprojectiveinvariants.Communications in Algebra, 1–20.
+https://doi.org/10.1080/00927872.2025.2569449
+[13] Fels, M., & Olver, P. J. (1999). Moving coframes. II. Regularization and theoretical foundations. Acta
+Applicandae Mathematicae, 55, 127–208.
+[14] Olver, P. J. (1999). Classical invariant theory (Vol. 44). Cambridge University Press.
+[15] Olver, P. J. (2007). Generating differential invariants. Journal of Mathematical Analysis and Applications,
+333, 450–471.
+[16] Olver, P. J. (2011). Lectures on moving frames. In D. Levi, P. Olver, Z. Thomova, & P. Winternitz (Eds.),
+Symmetries and integrability of difference equations (pp. 207–246). Cambridge University Press.
+[17] Mansfield, E. L. (2010). A practical guide to the invariant calculus (Vol. 26). Cambridge University Press.
+[18] Rothe, I., Susse, H., & Voss, K. (1996). The method of normalization to determine invariants. IEEE
+Transactions on Pattern Analysis and Machine Intelligence, 18(4), 366–376.
+[19] Rosenlicht, M. (1963). A remark on quotient spaces. Anais da Academia Brasileira de Ci?ncias, 35, 487–
+489.
+[20] Springer, T. A. (1977). Invariant theory (Vol. 585). Springer.
+[21] Fels, M., & Olver, P. J. (1997). On relative invariants. Mathematische Annalen, 308(4), 701–730.
+[22] Brown, K. S. (1982). Cohomology of groups (Vol. 87). Springer-Verlag.
+Khmelnytsky National University, Ukraine
+Email address: leonidbedratyuk@khmnu.edu.ua

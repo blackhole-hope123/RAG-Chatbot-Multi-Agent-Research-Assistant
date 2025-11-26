@@ -1,0 +1,813 @@
+[PAGE 1]
+Lie Group Approach to Envelope Surfaces
+Michal Molnára, Zbyněk Šíra, Jana Vráblíkováb,∗
+aCharles University, Faculty of Mathematics and Physics
+Sokolovská 83, Prague 186 75, Czech Republic.
+bCentre Inria d’Université Côte d’Azur
+2004 Route des Lucioles, B.P. 93, Sophia Antipolis, 06902, France.
+Abstract
+Inthispaper,wedevelopanewandefficientapproachtothecomputationofenvelopesurfaces.
+Weinterpretone-parametersystemsofsurfacesascurvesinthehomogeneousspacesofsuitable
+Lie groups. Using the formalism of Lie groups and Lie algebras, we rigorously capture the
+inherent symmetry and linearity in the computation of envelopes. In particular, the possible
+set of characteristic curves (which constitute the envelope surface) can be precomputed as the
+intersection of a fixed canonical surface and a low-dimensional set of its possible “derivatives.”
+To demonstrate the effectiveness of our approach, we present several examples of surfaces
+undergoing transformations from various Lie groups. As a remarkable side result, we show
+that the characteristic curves and the envelopes of cones undergoing rational motions are
+themselves rational. Furthermore, we provide an explicit rational parameterization of these
+envelopes and use it to solve the trimming problem.
+Keywords: envelope surface, characteristic curve, Lie group, homogeneous space, tangent
+mapping, rational parameterization
+1. Introduction
+The main topic of this paper is the connection between envelope surfaces and Lie groups.
+Lie groups and their homogeneous spaces are two of the most widely used mathematical con-
+cepts, see e.g. [1, 2, 9] for an accessible introduction. They are universally applicable for
+expressing the symmetries that occur in virtually any scientific domain. Kinematics [9] and
+mathematical physics [17], in particular, are largely based on Lie group theory. To a smaller
+extent, they have also found applications in geometric modeling, see e.g. [11, 20]. Envelope
+surfaces have been well studied for both their theoretical aspects and their applications. In-
+deed, they are considered a standard topic in differential geometry [19]. Envelopes are used as
+auxiliary constructions for various purposes, see e.g. [4, 16]. Various special envelope surfaces
+have been studied in geometric modeling, such as canal surfaces [10] and developable surfaces
+[6]. The envelopes of moving (truncated) cones are of a great interest due to their applications
+in CNC machining [5, 18].
+Our paper contributes to the research effort to find analytical expressions and parame-
+terizations of the envelope surfaces, see e.g. [3, 7, 12]. Although Lie groups are occasionally
+∗Corresponding author
+Email addresses: mysymol@mmolnar.sk (Michal Molnára), zbynek.sir@mff.cuni.cz (Zbyněk Šíra),
+jana.vrablikova@inria.fr (Jana Vráblíkováb,∗)
+5202
+voN
+42
+]GD.htam[
+1v37981.1152:viXra
+
+[PAGE 2]
+mentioned in this context, their structure is not systematically and generally exploited. In
+this regard, our results in Section 3 are original. The application to canal surfaces in Section
+4 provides a new, compact proof of the well–known fact that they are rational as envelopes
+of a one–parameter system of spheres that depend rationally on the parameter [10]. The ra-
+tionality of the envelopes of moving cones is stated and proven in [3, 8, 12, 13, 14, 15]. In all
+cases, however, a dual approach is used, and no explicit formula is provided. In this paper,
+we provide an explicit rational parameterizations of these envelopes and use them to solve the
+trimming problem efficiently.
+The remainder of the paper is organized as follows: Section 2 gathers the necessary def-
+initions and properties of envelope surfaces, Lie groups, and their homogeneous spaces. In
+Section 3 we show that all surfaces of a certain fixed type naturally form a homogeneous
+space of a suitable Lie group. This space is then represented in a vector space of implicit
+functions. One–parameter systems of surfaces appear naturally as curves in the homogeneous
+space. We exploit the symmetry of the homogeneous space and the linearity of its tangent
+space to simplify the description of the characteristic curves. Section 4 applies this general
+approach to pipe and canal surfaces, freely changing ellipsoids, and, most importantly, cones
+undergoing Euclidean motions. In the latter case, we provide rational parameterizations of
+the characteristic curves and the envelope and use it to solve the trimming problem. Finally,
+we conclude the paper.
+2. Preliminaries
+This paper focuses on the interconnection between envelope surfaces and Lie groups. This
+section summarizes both topics. In particular, we address envelope computation for one-
+parametersystemsofimplicitlydescribedsurfacesinR3. Tobetterexplainallthefundamental
+concepts, weprovideanexamplethatrunsthroughoutthepaper. RegardingLiegrouptheory,
+we first provide a general definition and then focus on the special Euclidean group SE(3), its
+Lie algebra, and its homogeneous spaces.
+2.1. Envelope surfaces
+Let us consider a one–parameter system of surfaces F embedded in R3 and indexed by a
+t
+parameter t over a real interval I, and their envelope surface χ. While the previous sentence
+is intuitive, the key notions of surface and envelope are often not handled precisely in the
+research literature. By surface, a smooth 2-dimensional manifold embedded in R3 is mostly
+meant. However, due to the usefulness of implicitly defined algebraic surfaces, sets of singular
+points (of measure zero) are typically permitted.
+The intrinsic difficulty of the definition arises from two natural views on the envelope. The
+first view defines the envelope surface χ as the boundary of the union over t of the volumes
+delimited by F for each t. However, it is difficult to define these volumes in a general way
+t
+and avoid unwanted overlaps. The second approach defines the envelope χ as the maximal
+set (surface) such that χ∩F is one–dimensional for generic t, the two surfaces are tangent
+t
+along this intersection curve, and a generic point of the envelope χ belongs to precisely one
+F . This approach is difficult to handle because of the non–generic points and the additional
+t
+unwanted intersections of F and the envelope. In [10], a formally rigorous definition is given
+t
+in the context of canal surfaces that can be generalized to algebraic implicit surfaces.
+The strategy presented in this paper is relevant for the generally considered systems of
+surfaces and their envelopes. However, its computational aspect is most efficient for implicitly
+2
+
+[PAGE 3]
+defined systems. For this reason, we will not elaborate on the definition of the envelope and,
+like many other authors, will rely on the following characterization, see e.g. [7, 19].
+Proposition 1. Let a one–parameter system of surfaces be given by the implicit equations
+F = {[x,y,z] ∈ R3; f(x,y,z,t) = 0}, t ∈ I , (1)
+t
+where f(x,y,z,t) is a smooth function. Then the characteristic curves are given as
+∂f
+χ = {[x,y,z] ∈ R3;f(x,y,z,t) = 0∧ (x,y,z,t) = 0} (2)
+t
+∂t
+(cid:91)
+and the envelope surface as their union χ = χ .
+t
+t∈I
+We now present an example of a system of quadratic surfaces that depends rationally on
+t. For an idea of the computational complexity involved, we provide not only figures, but also
+equations.
+Figure1: Oneparametersystemofsurfaceswiththeircharacteristics(black)andtheenvelopesurface, which
+consists of two sheets (red and blue). The green cone shows the element of F for t= 1.
+t 2
+Example 2. Consider the one–parameter system of surfaces F , t ∈ [0,1], given implicitly by
+t
+(1) with
+f(x,y,z,t)=
+x2(107430976t4+233406592t3+157385824t2+10446368t+4338116)
++y2(108682304t4+195440768t3+186419296t2+68579872t+21322564)
++z2(24508864t4−86590592t3+2451616t2+80672992t+26727964)
++xy(29392896t4−78061568t3−12087296t2+61155328t+22004736)
++xz(77635584t4−45606912t3−291359744t2−125152768t−289536)
+(3)
++yz(−74400768t4−43902976t3+118962688t2+61441536t+142272)
++x(−750809344t5−1016063680t4−311980800t3+121132640t2+43314320t−23582412)
++y(−487677312t5−925983040t4−1463723200t3−1064846880t2−424846840t−54543076)
++z(−79122048t5+589686720t4+561255360t3−47853600t2−245226120t−79820724)
++1601008384t6+2264876032t5+2216961040t4+1726892960t3
++1173047560t2+482773672t+91188121 ,
+3
+
+[PAGE 4]
+see Figure 1. By the direct differentiating we get
+∂f
+(x,y,z,t)=
+∂t
+x2(429723904t3+700219776t2+314771648t+10446368)
++y2(434729216t3+586322304t2+372838592t+68579872)
++z2(98035456t3−259771776t2+4903232t+80672992)
++xy(117571584t3−234184704t2−24174592t+61155328)
++xz(310542336t3−136820736t2−582719488t−125152768) (4)
++yz(−297603072t3−131708928t2+237925376t+61441536)
++8x(5414290+30283160t−116992800t2−508031840t3−469255840t4)
++8y(−304798320t4−462991520t3−548896200t2−266211720t−53105855)
++8z(−49451280t4+294843360t3+210470760t2−11963400t−30653265)
++8(1200756288t5+1415547520t4+1108480520t3+647584860t2+293261890t+60346709) .
+Figure2: ThesurfaceF fort= 1 (green),thecorrespondingderivativesurface(yellow),andthecharacteristic
+t 2
+curve χ (black) as their intersection.
+t
+For a fixed t ∈ [0,1], the characteristic curve χ on F is obtained as the set of all points
+t t
+[x,y,z] ∈ R3 satisfying
+∂f
+f(x,y,z,t) = 0 and (x,y,z,t) = 0 , (5)
+∂t
+see Figure 2. This curve is a priori not rational. The envelope of the system (see Figure 1)
+can most easily be obtained implicitly by eliminating the parameter t from the equations (5).
+In this example, we were able to perform this elimination using the Gröbner basis technique.
+However, the resulting implicit equation is too long to include in the paper.
+Clearly, providing an efficient description of the envelope is not a trivial task. The implicit
+description is computationally involved and not entirely suitable, as it does not allow simple
+restriction to a given interval for t, nor efficient trimming of the surfaces F . For this reason,
+t
+parameterizingtheindividualcharacteristiccurves, atleastapproximately, ishighlydesirable.
+The following simple observation is useful for this purpose.
+Lemma 3. The characteristic curves given by the formula (2) are identical for the sur-
+faces defined as the zero sets of the implicit functions f(x,y,z,t) and the implicit functions
+4
+
+[PAGE 5]
+fλ(x,y,z,t) := λ(t)f(x,y,z,t) where λ(t) is a smooth function that is non–zero for t ∈ I.
+Consequently, the envelope surfaces are identical as well.
+Proof : The proof follows from direct computation. For any fixed values of x,y,z ∈ R and
+t ∈ I, the equations
+fλ(x,y,z,t) = λ(t)f(x,y,z,t) = 0 ,
+∂fλ ∂f
+(x,y,z,t) = λ′(t)f(x,y,z,t)+λ(t) (x,y,z,t) = 0
+∂t ∂t
+clearly define the same surfaces as the equations
+∂f
+f(x,y,z,t) = 0, (x,y,z,t) = 0 ,
+∂t
+because λ(t) ̸= 0. □
+WhilethepreviousLemmamerelyconfirmstheintuitionthatanynon–zeromultipleofthe
+respective equations equally well represents the implicitly given surfaces, it is interesting to
+observe that, by suitably setting the values of λ(t) and λ′(t) for a specific t ∈ I, the derivative
+surface
+∂fλ
+(x,y,z,t) = 0(yellowinFigure2)canbeanysurfaceofthepencilgivenbythetwo
+∂t
+surfaces f(x,y,z,t) = 0 and ∂f(x,y,z,t) = 0. We plan to formally study such characteristic
+∂t
+pencils in our future research.
+2.2. Lie groups and their homogeneous spaces
+Let us now briefly review the essential concepts of Lie groups and their homogeneous
+spaces. This is a standard topic, and we refer the reader to [1, 9] for more details.
+Definition 4. A real smooth manifold G of dimension n with a binary operation ◦ is called
+Lie group if
+1. (G,◦) is a group.
+2. The mappings G ×G → G : (x,y) → x◦y and G → G : x → x−1 are smooth.
+The tangent space to G at its unit element T G is called the associated Lie algebra g.
+1
+In other words, Lie groups combine the algebraic structure (that of a group) and the ana-
+lytical structure (that of a smooth manifold) in a coherent way. The Lie algebra is equipped
+with a binary operation called the Lie bracket, which will not be used here. The most natural
+non–trivial examples of Lie groups are transformation groups, such as the group of all isome-
+tries, the group of all affine transformations, and the group of all conformal transformations,
+among others.
+Example 5. As a prime example, consider the group of all direct isometries of the Euclidean
+space R3, which is sometimes called the special Euclidean group. This group has dimension 6
+and is denoted SE(3). All the direct isometries are of the form
+   
+x x
+y → Ay+p , (6)
+z z
+5
+
+[PAGE 6]
+where A is a rotation 3×3 matrix such that AAT = I, detA = 1, and p ∈ R3 is a translation
+vector. Thus, the pairs (A,p) represent all the elements of SE(3). The composition rule is
+given simply by composing the transformations:
+       
+x x x
+y → BAy+p+q = BAy+(Bp+q) ,
+z z z
+i.e., (B,q)◦(A,p) = (BA,Bp+q). This group can be embedded into the group of regular
+4×4 matrices via
+ 
+ A p 
+(A,p) →   .
+ 
+0 0 0 1
+The isometry in coordinates is then expressed as
+    
+x x
+y  A p y
+  →    .
+z  z
+1 0 0 0 1 1
+This embedding enables us to describe explicitly the corresponding Lie algebra
+  
+0 −a −b e
+ 
+ 
+g = se(3) =    a 0 −c f  : a,b,c,e,f,g ∈ R  , (7)
+b c 0 g
+
+ 
+ 0 0 0 1 
+see [9] for more details.
+As we will see later, the theory of homogeneous spaces provides the proper framework for
+describing systems of surfaces of a fixed type.
+Definition 6. A non–empty set H is called a homogeneous space of a Lie group G if G acts
+transitively on H. More precisely, there is a group homomorphism Φ : G → Aut(H) such that
+∀x,y ∈ H ∃g ∈ G : Φ(g)(x) = y . (8)
+In this context, Aut(X) denotes either the group of all the bijections of X or its subgroup
+consisting of bijections that preserve some structure of X. Thus, it contains only continuous,
+smooth, or other such bijections. The action mapping Φ is often omitted from the notation.
+That is, we write g(x) instead of Φ(g)(x).
+UnlikeLiegroups, homogeneousspaceshavenoalgebraicstructure. Conversely, theaction
+of the Lie group expresses the symmetry of the homogeneous space. There are no exceptional
+elements in H (such as the unit element); they are all equivalent because the group’s action is
+transitive. However, it does have the structure of a smooth manifold, which it inherits from
+the Lie group. Due to the transitivity condition, we have
+H ≃ G/G ,
+x
+6
+
+[PAGE 7]
+where G is the subgroup of the stabilizers of some fixed x ∈ H,
+x
+G = {g ∈ G : g(x) = x} .
+x
+As a trivial example, consider the affine space, which is the principal homogeneous space
+of the associated vector space. The term principal means that precisely one g ∈ G realizes the
+transitivity in (8).
+The group SE(3) acts naturally on R3, making it its homogeneous space. The stabilizer of
+the point (0,0,0)T ∈ R is the group of the orthonormal matrices with positive determinant,
+3
+SO(3). Therefore, R ≃ SE(3)/SO(3).
+3
+More importantly, the group SE(3) acts transitively on sets of mutually–isomorphic ob-
+jects. For example, the set of all straight lines, the set of all planes, and the set of all spheres
+of a fixed radius are all homogeneous spaces of the group SE(3).
+3. Systems of surfaces as curves in homogeneous spaces
+In this section, we show that all possible instances of a changing surface form a homoge-
+neous space that can be embedded in a linear space of implicit equations. This embedding is
+a crucial step that allows us to fully exploit the symmetry and linearity in the computation
+of the characteristic curves.
+Definition 7. Let G be a Lie group acting on R3 and let H be its homogeneous space such
+that ∃F¯ ∈ H satisfying
+H = {g(F¯) : g ∈ G} .
+Let F be a one–parameter system of surfaces. We say that F is contained in H if F ∈ H for
+t t t
+all t ∈ I. The surface F¯ is called an elementary surface.
+In other words, the homogeneous space H of a group G is the set of all transformations of
+one elementary surface F¯ by elements of the group, and the group is large enough to produce
+the surfaces F for all t ∈ I. Due to the nature of homogeneous spaces, any element of H can
+t
+be taken as elementary. However, for computational purposes, we usually fix one particular
+surface F¯. The choice of G and F¯ so that H contains a particular one-parameter system of
+surfacesisusuallystraightforward,becausewetypicallydealwithsomekindoftransformation
+of a surface from the beginning.
+Example 8. In Example 2, all surfaces in the system F were constructed as cones of revolu-
+t
+tion with an angle α = arctan(1) between the axis and the straight lines (generators) of the
+5
+surface. Thesesurfacesarethusmutuallyrelatedviadirectisometries. Inotherwords, system
+F is contained in the homogeneous space H with the Lie group G = SE(3) and a suitable
+t
+elementary surface F¯, say
+1
+F¯ = {[x,y,z] : x2+y2− z2 = 0} . (9)
+25
+Let us stress that the surface F¯ does not need (and in fact it does not) belong to the system
+F , see Figure 3, left.
+t
+7
+
+[PAGE 8]
+Figure3: ThemutualpositionoftheoneparametersystemofconesandtheelementaryconeF¯ (purple). The
+cone F for t = 1 is highlighted in green (left). Characteristic curves are transformations of curves on the
+t 2
+elementary surface (right).
+In the previous example, we saw that the group of direct Euclidean isometries was large
+enoughtocontainthesystemF . However,ifthesystemincludedgeneralcones,alargergroup
+t
+(e.g., an affine group) would be necessary. For computational reasons, it is best to choose the
+smallest possible Lie group.
+The next step is to describe a one–parameter system of surfaces solely within the group G.
+Definition 9. We say that a smooth parametric curve c : I → G : t → g is a smooth lift of
+t
+the one–parameter system F if F = g (F¯) for all t ∈ I.
+t t t
+A smooth lift is not unique because there are usually many elements g ∈ G such that
+g(F¯) = F for a t ∈ I. It does not need to exist globally, but the theory of homogeneous
+t
+spaces shows that a lift exists locally. Moreover, this is usually not an issue because we often
+start with g to describe the system F , e.g., in the context of CNC manufacturing. In fact,
+t t
+the system F in Examples 2 and 8 was constructed by taking F = g (F¯), where
+t t t
+ −468t2−788t+123 928t2+848t+192 384t2−736t−464 3 +2t 
+1108t2+788t+517 1108t2+788t+517 1108t2+788t+517 2
+ 864t2+944t+256 588t2+268t+387 −368t2+272t+228 1 +3t 
+g =  1108t2+788t+517 1108t2+788t+517 1108t2+788t+517 2  ∈ SE(3)
+t   −512t2+608t+432 144t2−496t−284 −972t2−1292t−3 3 +3t  
+1108t2+788t+517 1108t2+788t+517 1108t2+788t+517 2
+0 0 0 1
+is a smooth parametric curve in SE(3) and F¯ is the cone (9).
+To fully exploit the differential structure of the Lie groups, the last ingredient required is
+an embedding of the homogeneous space H into a space of implicit functions.
+Definition 10. Let H be a homogeneous space of a a Lie group G such that H = {g(F¯) : g ∈
+G} for aF¯ ∈ H. Let f¯(x,y,z) be an implicit equation of F¯, i.e., F¯ = {[x,y,z] : f¯(x,y,z) = 0}.
+We define the linear space Q of the functions in three variables as
+Q = Span{f(x,y,z) := f¯(g−1(x,y,z)),g ∈ G}.
+This space is called the implicit representation space of the homogeneous space H. There is
+also a natural smooth mapping
+ϕ : G → Q
+g (cid:55)→ f¯◦g−1 (10)
+8
+
+[PAGE 9]
+called the implicit representation mapping.
+The implicit representation space Q is constructed to contain the implicit equations of all
+the surfaces in the homogeneous space H. Indeed, H consists of surfaces g(F¯) and clearly
+[x,y,z] ∈ g(F¯) ⇔ g−1(x,y,z) ∈ F¯ ⇔ f¯(g−1(x,y,z)) = 0 .
+The implicit representation space may be infinite–dimensional for general surfaces. However,
+if F¯ is algebraic, the space Q has a finite dimension.
+InExample8, theelementarysurfaceF¯ isthezerosetofthefunctionf¯(x,y,z) = x2+y2−
+1 z2. All its transformations f¯(g−1(x,y,z)), where g ∈ SE(3), are quadratic and therefore
+25
+Q = Span{1,x,y,z,x2,y2,z2,xy,xz,yz} ≃ R10 .
+The same implicit representation space arises for any quadratic surface F¯.
+Followingdirectlyfromthedefinition,ifaone–parametersystemofsurfacesF iscontained
+t
+in the homogeneous space H, then each surface F has its implicit equation in Q. Using
+t
+the formalism of the implicit representation mapping (10), it is the zero set of the function
+ϕ(g ) ∈ Q.
+t
+In Examples 2, 8 the equation ϕ(g) has the form (3) only multiplied by the factor
+1
+λ(t) = .
+100(1108t2+788t+517)2
+Such a factor does not influence the envelope computation due to Lemma 3. The non–
+uniqueness of the implicit representation suggests a projective construction. More precisely,
+the implicit representation space could be the projective space P(Q). However, exploiting the
+differential structure of the set of curves would be more difficult in this case. For this reason,
+we plan to pursue this approach in future research.
+Wearenowreadytoformulateandprovethemainproposition. First,letussummarizethe
+representations that we defined. Given a one–parameter system F of surfaces, we constructed
+t
+a suitable space H, which is a homogeneous space of a Lie group G. We lifted F to the
+t
+group G as g . We defined a linear space of functions Q together with the smooth mapping
+t
+ϕ, such that ϕ(g ) is the implicit function of F . The representation mapping ϕ is typically
+t t
+not injective due to a symmetry of F¯. In fact, Im(ϕ) ≃ H because every surface of H has its
+equation in Q.
+Proposition 11. Let F , t ∈ I, be a one parameter system of implicitly represented surfaces
+t
+and χ its characteristic curves. Let F¯ = (cid:8) [x,y,z] ∈ R3;f¯(x,y,z) = 0 (cid:9) be an elementary
+t
+surface and suppose F is contained in a homogeneous space H = {g(F¯) : g ∈ G} for a Lie
+t
+group G. Let g be the lift of F into G. Then for any t ∈ I there exists an element γ ∈ g of
+t t t
+the Lie algebra so that
+χ = g (χ ), where χ = {[x,y,z] ∈ R3;f¯(x,y,z) = 0∧dϕ (γ )(x,y,z) = 0} . (11)
+t t γ γ 1 t
+Proof : Recall that dϕ denotes the tangent mapping to ϕ taken at the unit element of G.
+1
+Because ϕ(1) = f¯, the domains and co–domain of this linear tangent mapping are as follows:
+dϕ : T G → T Q .
+1 1 f¯
+9
+
+[PAGE 10]
+However, by definition, T G is the Lie algebra g, and the space Q is linear and therefore
+1
+identical to its tangent space at any point. We can therefore write
+dϕ : g → Q ,
+1
+and expression (11) is formally consistent.
+For the sake of the proof, let us rename the fixed value of the parameter in (11) from t
+to t . This is because the parameter t must remain free for the system description and its
+0
+differentiation. First, note that F = g (F¯), and therefore the characteristic curve χ ⊂ F
+t0 t0 t0 t0
+is an image of some curve on F¯ under g . We will show that it is, in fact, the intersection of
+t0
+F¯ with the zero set of a function of the form dϕ (γ ).
+1 t0
+To show this, we define the curve γ(t) := g−1g for t ∈ I. It is simply a transformation of
+t0 t
+the lifted curve g within the group G, such that γ(t ) = 1. We claim that the element γ′(t )
+t 0 0
+satisfies the formula (11). Clearly, γ′(t ) ∈ g because it is the derivative of a curve in G at its
+0
+value corresponding to the unit element. Moreover,
+f(x,y,z,t) = ϕ(g ) = ϕ(g γ(t))
+t t0
+is the implicit function of F . Differentiating this equation with respect to t at the value t = t
+t 0
+yields
+(cid:12)
+∂f(x,
+∂
+y
+t
+,z,t)(cid:12)
+(cid:12) (cid:12) = dϕ 1 (γ′(t 0 ))◦g t − 0 1 ,
+t=t0
+whichconcludestheproof,becausetheright-handsideequationispreciselythetransformation
+bythemappingg oftheimplicitequationdϕ (γ′(t )),whichrepresentsthederivativesurface.
+t0 1 0
+□
+Although the previous proposition may appear complicated due to its great generality,
+its meaning its meaning is quite easy to explain. All possible characteristic curves are trans-
+formations of intersections of one surface, f¯(x,y,z) = 0, and surfaces from the linear space,
+Im(dϕ ), seeFigure3, right. Thedimensionofthislinearspaceisoftenrelativelylow. Indeed,
+1
+the dimension is equal to the dimension of the Lie group minus the dimension of the surface
+symmetries. This result leads to elegant computations in Section 4.
+4. Applications to envelope parameterization
+In this section, we apply the previous theory to several systems of surfaces. First, we focus
+on moving cones, where we provide an explicit rational parameterization of the envelope and
+wesolvethetrimmingproblem. Next, weconsiderfurtherexamplesofone–parametersystems
+generated from different elementary surfaces by various Lie groups.
+4.1. Rational parameterization of the envelope of moving cones
+Let us continue the analysis of the parametric systems of cones considered in Example 2
+and Example 8. However, we generalize the setup to consider the Euclidean isometries of an
+arbitrary cone of revolution.
+Example 12. Consider the Lie group G = SE(3), fix the parameter r ∈ R , and define
++
+F¯ = {[x,y,z] : x2+y2−r2z2 = 0} ,
+(cid:124) (cid:123)(cid:122) (cid:125)
+f¯
+10
+
+[PAGE 11]
+whichisaconeofrevolutionwithanangleα = arctan(r)betweentheaxisandthegenerators.
+The Lie algebra g = se(3), see (7), is spanned by the elements
+     
+0 0 0 0 0 0 −1 0 0 −1 0 0
+ 0 0 −1 0   0 0 0 0   1 0 0 0 
+γ 1 =  0 1 0 0   , γ 2 =  1 0 0 0   , γ 3 =  0 0 0 0   , (12)
+0 0 0 0 0 0 0 0 0 0 0 0
+which correspond to rotations about the three axes, and
+     
+0 0 0 1 0 0 0 0 0 0 0 0
+ 0 0 0 0   0 0 0 1   0 0 0 0 
+γ 4 =  0 0 0 0   , γ 5 =  0 0 0 0   , γ 6 =  0 0 0 1   , (13)
+0 0 0 0 0 0 0 0 0 0 0 0
+which correspond to translations along the axes. Direct computation yields the implicit
+representation mapping ϕ, and its tangent mapping is given by
+dϕ (γ ) = 2(1+r2)yz,
+1 1
+dϕ (γ ) = 2(1+r2)xz,
+1 2
+dϕ (γ ) = 0,
+1 3 (14)
+dϕ (γ ) = −2x,
+1 4
+dϕ (γ ) = −2y,
+1 5
+dϕ (γ ) = 2r2z.
+1 6
+Let us explain how these results are computed for the case of γ . It is sufficient to consider
+1
+a curve in the group G representing the tangent element γ . For example, if we take
+1
+ 
+1 0 0 0
+γ(t)=   0 cos(t) −sin(t) 0  ∈SE(3) ,
+ 0 sin(t) cos(t) 0 
+0 0 0 1
+we clearly have γ′(0) = γ . To obtain dϕ (γ ), we just differentiate f¯◦γ(t)−1 at t = 0.
+1 1 1
+The fact that dϕ (γ ) = 0 indicates that F¯ is symmetric with respect to rotations about
+1 3
+the z-axis. The homogeneous space H is of dimension 5 and is isomorphic to the quotient
+SE(3)/S1.
+The previous computations lead to the following elegant result.
+Proposition 13. The characteristic curve of any one–parameter rigid motion of a cone of
+revolution F¯ = {[x,y,z] : x2+y2−r2z2 = 0} is directly isometric to a curve of the form
+χ = {[x,y,z] : x2+y2−r2z2 = 0∧h(x,y,z) = 0}, where h(x,y,z) ∈ Span{x,y,z,xz,yz} .
+h
+(15)
+Consequently, the characteristic curves are always rational in this case. If the motion is
+rational, then the envelope surface is also rational.
+Proof : The term rigid motion of F¯ merely says that the one–parameter system of surfaces is
+containedinthehomogeneousspaceHwiththegroupSE(3)andtheelementarysurfaceF¯. For
+thisspacewecomputedtheimagesofabasisofse(3)underthemappingdϕ , see(14). Sincer
+1
+is a positive constant and the mapping dϕ is linear we obtain Im(dϕ ) = Span{x,y,z,xz,yz}
+1 1
+and the expression (15) follows directly from Proposition 11.
+The rationality of χ (and consequently of any χ ) follows from the fact that the surface
+h t
+h(x,y,z) = 0containsthevertexoftheconeF¯. Moreover, wewereabletoperformanexplicit
+11
+
+[PAGE 12]
+parameterization. If h(x,y,z) = k x+k y+k z +k xz +k yz ∈ Span{x,y,z,xz,yz}, then
+1 2 3 4 5
+χ can be parameterized as
+h
+ 
+−
+(u2−1)(k1ru2−2k2ru−k1r+k3u2+k3 )
+
+(u2+1)(k4u2−2k5u−k4)
+
+χ
+h
+(u) = 
+
+2u(k1ru2−2k2ru−k1r+k3u2+k3 ) 
+
+. (16)
+
+(u2+1)(k4u2−2k5u−k4)
+
+−k1ru2−2k2ru−k1r+k3u2+k3
+r(k4u2−2k5u−k4)
+Finally, for rational systems F , the lifting g is rational in t as well as the coefficients k .
+t t i
+Consequently, g (χ (u)) is a rational parameterization of the envelope surface. □
+t h
+We were able to compute the rational envelope parameterization g (χ(u)) for our running
+t
+Example 2. Its analytical expression is too long, but we used it to plot the envelope figures
+through this paper. It is also very useful in analyzing the case of a moving trimmed cone
+which is crucial for the applications in the CNC manufacturing.
+Figure 4: Truncated elementary cone (left) and the exact envelope of its rigid motion (right).
+4.2. The trimming problem
+In applications the tool is, of course, bounded. We consider the elementary cone trimmed
+by two parallel planes perpendicular to the z axis. The resulting envelope then consists of two
+surface patches (see Fig. 4), each of which is a part of the envelope for the full cone.
+The parameterization (16) can easily be converted into an industrial format. In our exam-
+ple, it can be expressed as a rational Bézier surface, but in general applications some spline
+motion would be used, resulting in a NURBS envelope surface. Considering some standard
+domain such as the square t,u ∈ [0,1], this representation will produce a piece of surface
+which does not correspond to a trimmed cone, see Fig 5, left.
+In order to obtain the correct result, the variable u needs to be bounded depending on
+the variable t. Our explicit rational parameterization allows us to achieve this very efficiently.
+In the most general case, this leads to the trimmed NURBS format, consisting of a NURBS
+control points together with NURBS curve trimming, which lives in the domain of the said
+surface.
+In our example, we obtain the bounding quadratic inequalities for the variable u:
+k ru2−2k ru−k r+k u2+k
+1 2 1 3 3
+2 < − < 5 .
+r(k u2−2k u−k )
+4 5 4
+They describe the precise domain displayed in Fig. 6, left. The boundaries can be very
+efficiently approximated via a functional C1 interpolation by a spline curve displayed in Fig.
+12
+
+[PAGE 13]
+Figure 5: Surface patch corresponding to the square domain (left) and to the domain trimmed by a B-spline
+curve (center; right).
+6, right. This way a patch in the trimmed NURBS format is obtained (see Fig. 5, right) which
+is widely used in the CAD related applications.
+1.0 1.0
+0.8 0.8
+0.6 0.6
+u u
+0.4 0.4
+0.2 0.2
+0.0 0.0
+0.0 0.2 0.4 0.6 0.8 1.0 0.0 0.2 0.4 0.6 0.8 1.0
+t t
+Figure 6: The trimming curve corresponding to one of the envelope patches.
+4.3. Examples
+We present three more examples, where the one–parameter systems are obtained by Eu-
+clideanandaffinetransformationsofaunitsphereandaparaboloid. Theseexamplesarequite
+generalbecausetheyrepresententireclassesofone–parametersystemsofsurfaces, ratherthan
+particular ones.
+Example 14. Let us briefly revisit the well–studied case of pipe and canal surfaces, i.e., the
+envelopesofone–parametersystemsofmovingsphereswithfixedorvaryingradii,respectively.
+In both cases, we choose the unit sphere as the elementary surface,
+F¯ = {[x,y,z] : x2+y2+z2−1 = 0} . (17)
+Any element of the one–parameter system of spheres whose envelope is a pipe surface can
+be generated from F¯ by the three dimensional group of translations. The corresponding Lie
+algebra g is spanned by the elements γ ,γ and γ , see (13).
+4 5 6
+We compute the images of these elements under the tangent mapping dϕ and obtain
+1
+dϕ (γ ) = −2x,
+1 4
+dϕ (γ ) = −2y, (18)
+1 5
+dϕ (γ ) = −2z .
+1 6
+13
+
+[PAGE 14]
+The derivative surface is thus always a plane h(x,y,z) = k x + k y + k z = 0 for some
+1 2 3
+k ,k ,k ∈ R. This plane passes through the center of the sphere and consequently, the
+1 2 3
+characteristic curves of pipe surfaces are the great circles on the spheres, see Fig 7, left.
+In order to generate a system of spheres whose envelope is a canal surface, we need to
+consider one more transformation, which is the expansion mapping of the form
+ et 0 0 0 
+ 0 et 0 0 
+γ(t) =  .
+ 0 0 et 0 
+0 0 0 1
+Computing the image under dϕ of the corresponding element in the Lie algebra, we get
+1
+dϕ (γ′(0)) = 2(x2+y2+z2) = 2 .
+1
+Therefore,thederivativesurfaceh(x,y,z) = k x+k y+k z+k = 0forsomek ,k ,k ,k ∈ R
+1 2 3 4 1 2 3 4
+can be any plane and the characteristic curves for the canal surfaces can be any circles on the
+spheres, possibly degenerating into a point or an empty set, see Fig 7, right.
+Figure 7: Pipe (left) and canal (right) surfaces as envelopes of one–parameter systems of spheres.
+Example 15. Consider again the unit sphere (17) as the elementary surface, and a one–
+parameter system of ellipsoids generated from F¯ by affine transformations. The affine group
+Aff(R3)hasdimension12andcanbegeneratedbythethree–dimensionalgroupoftranslations,
+by expansion mappings of the form
+ et 0 0 0   1 0 0 0   1 0 0 0 
+ 0 1 0 0   0 et 0 0   0 1 0 0 
+γ e1 (t) =   0 0 1 0   , γ e2 (t) =   0 0 1 0   , γ e3 (t) =   0 0 et 0   ,
+0 0 0 1 0 0 0 1 0 0 0 1
+and by shear transformations of the form
+     
+1 t 0 0 1 0 t 0 1 0 0 0
+ 0 1 0 0   0 1 0 0   0 1 t 0 
+γ s1 (t) =   0 0 1 0   , γ s2 (t) =   0 0 1 0   , γ s3 (t) =   0 0 1 0   ,
+0 0 0 1 0 0 0 1 0 0 0 1
+     
+1 0 0 0 1 0 0 0 1 0 0 0
+ t 1 0 0   0 1 0 0   0 1 0 0 
+γ s4 (t) =   0 0 1 0   , γ s5 (t) =   t 0 1 0   , γ s6 (t) =   0 t 1 0   .
+0 0 0 1 0 0 0 1 0 0 0 1
+14
+
+[PAGE 15]
+By applying dϕ to the corresponding elements in the Lie algebra aff(R3), we obtain
+1
+dϕ (γ′ (0)) = −2x2, dϕ (γ′ (0)) = −2y2, dϕ (γ′ (0)) = −2z2,
+1 e1 1 e2 1 e3
+dϕ (γ′ (0)) = −2xy, dϕ (γ′ (0)) = −2xz, dϕ (γ′ (0)) = −2yz,
+1 s1 1 s2 1 s3
+dϕ (γ′ (0)) = −2xy, dϕ (γ′ (0)) = −2xz, dϕ (γ′ (0)) = −2yz.
+1 s4 1 s5 1 s6
+Including the images of the elements corresponding to translations, see (18), we see that the
+homogeneousspaceHhasdimension9. Allthequadraticfunctionsinx,y,zformalinearspace
+of dimension 10 but one dimension is lost because of the possible non–zero scalar multiple.
+Consequently, any quadratic surface of the form
+{[x,y,z] : h(x,y,z) = 0} , where h(x,y,z) ∈ Span{x,y,z,xy,xz,yz,x2,y2,z2} ,
+can appear as the derivative surface, and the characteristic curves are typically non-rational
+curves of degree 4. It is however possible to restrict the allowed transformations and obtain
+a computationally simpler case. For example Figure 8 shows a one–parameter system of
+ellipsoidsobtainedfromtheunitspherebyasubgroupofAff(R3)generatedbythetranslations
+and the shear mapping γ . The derivative surfaces are transformations of a quadratic surface
+s1
+of the form
+{[x,y,z] : k x+k y+k z+k xy = 0,k ,k ,k ,k ∈ R} .
+1 2 3 4 1 2 3 4
+Figure 8: Characteristic curves and the envelope of a one–parameter system of ellipsoids.
+Example 16. Finally, consider an elliptical paraboloid
+x2 y2
+F¯ = {[x,y,z] : + −z = 0, a,b ̸= 0} ,
+a2 b2
+as the elementary surface, and the affine group Aff(R3). We compute the generators of the
+homogeneous space H:
+dϕ (γ′ (0)) = −2ax2, dϕ (γ′ (0)) = −2by2, dϕ (γ′ (0)) = z,
+1 e1 1 e2 1 e3
+dϕ (γ′ (0)) = −2axy, dϕ (γ′ (0)) = −2axz, dϕ (γ′ (0)) = −2byz,
+1 s1 1 s2 1 s3
+dϕ (γ′ (0)) = −2bxy, dϕ (γ′ (0)) = x, dϕ (γ′ (0)) = y,
+1 s4 1 s5 1 s6
+dϕ (γ ) = −2ax, dϕ (γ ) = −2by, dϕ (γ ) = 1,
+1 4 1 5 1 6
+where the last line corresponds to the translations along axes, as in (13). The homoge-
+neous space has again dimension 9, and the derivative surfaces are affine transformations of a
+quadratic surface of the form
+{[x,y,z] : h(x,y,z) = 0} , where h(x,y,z) ∈ Span{1,x,y,z,xy,xz,yz,x2,y2} .
+15
+
+[PAGE 16]
+If we consider the group SE(3) of Euclidean isometries, the corresponding Lie algebra is
+generated by γ ,γ ,γ (corresponding to rotations) and γ ,γ ,γ (corresponding to transla-
+1 2 3 4 5 6
+tions), see (12) and (13). Computing the images of γ ,γ ,γ under dϕ yields
+1 2 3 1
+dϕ (γ ) = y+2byz, dϕ (γ ) = x+2axz, dϕ (γ ) = 2(a−b)xy.
+1 1 1 2 1 3
+The homogeneous space has then dimension 6, and the derivative surfaces are isometric to
+a quadratic surface of the form
+{[x,y,z] : h(x,y,z) = 0} , where h(x,y,z) ∈ Span{1,x,y,xy,xz,yz} .
+We notice that if a = b, i.e., if F¯ is a paraboloid of revolution, the dimension drops to 5,
+because F¯ is stabilized by rotations about the z-axis, see Fig. ??.
+Figure 9: Characteristic curves and the envelope of a one–parameter system of paraboloids of revolution.
+5. Conclusion
+We connected the theory of Lie groups and their homogeneous spaces to the description of
+envelope surfaces. Using the formalism of Lie groups and Lie algebras, we precisely expressed
+the inherent symmetry and linearity in computing the characteristic curves. For this purpose,
+we presented several general definitions in Section 3 and formulated the general result in
+Proposition 11.
+In Section 4, we applied this theory to several examples. In particular, we showed that the
+characteristic curves and envelopes of cones undergoing rational motion are always rational.
+While this result is not entirely novel (see the introduction), we provided not only a new,
+concise proof, but also an explicit method for obtaining the rational parameterization of the
+envelope.
+In the future, we intend to apply the explicit parametrization presented in the proof
+of Proposition 13 to surface modelling. This will allow us to obtain surfaces that can be
+manufactured using CNC machining with the flank method and standard conical tools. We
+also plan to apply the general method to other envelope surfaces. Lastly, we would like to
+extend the current description to a projective setup.
+References
+[1] A. Arvanitogeorgos. An Introduction to Lie Groups and the Geometry of Homogeneous
+Spaces. American Mathematical Society, 2003.
+16
+
+[PAGE 17]
+[2] A. Baker. Matrix Groups: An Introduction to Lie Group Theory. Springer, 2002.
+[3] Q. Bi, L. Zhu, W. Yuhan, and H. Ding. Analytical envelope surface representation of
+a conical cutter undergoing rational motion. The International Journal of Advanced
+Manufacturing Technology, 47:719–730, 2009.
+[4] M. Bizzarri, M. Lávička, and J. Kosinka. Skinning and blending with rational envelope
+surfaces. Computer-Aided Design, 87:41–51, 2017.
+[5] P. Bo, M. Bartoň, and H. Pottmann. Automatic fitting of conical envelopes to free-form
+surfaces for flank cnc machining. Computer-Aided Design, 91, 2017.
+[6] L. Fernández-Jambrina. Bézier developable surfaces. Computer Aided Geometric Design,
+55:15–28, 2017.
+[7] J. Flaquer, G. Garate, and M. Pargada. Envelopes of moving quadric surfaces. Comput.
+Aided Geom. Des., 9:299–312, 1992.
+[8] B.Jüttler and M.G.Wagner. Rationalmotion-basedsurfacegeneration. Computer-Aided
+Design, 31(3):203–213, 1999.
+[9] A. Karger and J. Novák. Space Kinematics and Lie Groups. Routledge, 1985.
+[10] G. Landsmann, J. Schicho, and F. Winkler. The parametrization of canal surfaces and
+the decomposition of polynomials into a sum of two squares. Journal of Symbolic Com-
+putation, 32(1):119–132, 2001.
+[11] F. C. Park and B. Ravani. Bézier curves on Riemannian manifolds and lie groups with
+kinematics applications. Journal of Mechanical Design, 117:36–40, 1995.
+[12] M. Peternell. Rational Parametrizations for Envelopes of Quadric Families. Dissertation,
+University of Technology, Vienna, 2004.
+[13] M. Peternell. Rational two-parameter families of spheres and rational offset surfaces.
+Journal of Symbolic Computation, 45:1–18, 2010.
+[14] M. Peternell, B. Odehnal, and M. L. Sampoli. On quadratic two-parameter families of
+spheres and their envelopes. Computer Aided Geometric Design, 25(4):342–355, 2008.
+[15] H. Pottmann and M. Peternell. Envelopes – Computational theory and applications. In
+B. Falcidieno, editor, Spring Conference on Computer Graphics, pages 3–23, Bratislava,
+2000. Comenius University.
+[16] Z. Šír R. T. Farouki. Mapping rational rotation-minimizing frames from polynomial
+curves on to rational curves. Computer Aided Geometric Design, 78:101833, 2020.
+[17] D. H. Sattinger and O. L. Weaver. Lie Groups and Algebras with Applications to Physics,
+Geometry, and Mechanics. Springer, 1986.
+[18] M. Skopenkov, P. Bo, M. Bartoň, and H. Pottmann. Characterizing envelopes of moving
+rotational cones and applications in cnc machining. Computer Aided Geometric Design,
+83:101944, 2020.
+17
+
+[PAGE 18]
+[19] D. J. Struik. Lectures on Classical Differential Geometry. Courier Corporation, 1961.
+[20] J. Wallner and N. Dyn. Convergence and c1 analysis of subdivision schemes on mani-
+folds by proximity. Computer Aided Geometric Design, 22(7):593–622, 2005. Geometric
+Modelling and Differential Geometry.
+18

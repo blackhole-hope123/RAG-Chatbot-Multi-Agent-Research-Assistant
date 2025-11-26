@@ -1,0 +1,1322 @@
+[PAGE 1]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC
+CR-SINGULARITIES IN M ⊂ Cn
+HARSHITH ALAGANDALA
+Contents
+1. Introduction 1
+2. Background 4
+2.1. Polynomial Convexity 5
+2.2. CR-singularities 6
+2.3. Preliminary inequalities 7
+3. Local polynomially convexity of Mk ⊂ Cn for k < n 9
+4. Proof of Theorem 1.1 10
+5. Hyperbolic points in M2 ⊂ C2 15
+5.1. Polynomial convexity of S and S 15
+1 2
+5.2. Polynomial convexity of S ∪S 17
+1 2
+6. Flat hyperbolic point 19
+6.1. The set of CR-singularities 19
+6.2. Slices of M 20
+6.3. Normal form representation of two-dimensional slices 20
+6.4. Local polynomial convexity at a flat hyperbolic point 21
+References 23
+1. Introduction
+LetM bearealk-dimensionalsmoothsubmanifoldofCn. ThepresenceofCR-singularities
+is often governed by the topology of M: not every compact surface has a totally real em-
+bedding in C2, e.g., a sphere embedded in C2 will have CR-singularities (Bishop [1]). The
+structure of CR-singularities depends on Euler characteristic and Pontryagin numbers for
+a generically embedded manifold M (Lai [11], Webster [16], Domrin [3]). When n < ⌊3k⌋,
+2
+there are k-dimensional manifolds which do not have totally real embedding in Cn (Ho, Ja-
+cobowitz, and Landweber [9]). Such a manifold will have CR-singularities where it fails to
+be totally real.
+Date: November 25, 2025.
+1
+5202
+voN
+22
+]VC.htam[
+1v09181.1152:viXra
+
+[PAGE 2]
+2 HARSHITH ALAGANDALA
+It is of interest to study polynomially convex embeddings of a manifold in Cn. There
+are global results for certain dimensions: a non-maximal (k < n) totally real embedding of
+M in Cn can be deformed via a small perturbation into a polynomially convex one. When
+⌊3k⌋ ≤ n, any k-dimensional compact real manifold admits a totally real embedding into
+2
+Cn. Stronger bounds exist (Gupta and Shafikov [7], [8], [6]). We are interested in the local
+polynomial convexity of M. For a generic embedding Mk ⊂ Cn where k < n, we will show
+in Section 3 that M is locally polynomially convex at a generic CR-singular point p ∈ M of
+order 1 (Definition 2.10). For k > n, if M does not contain any proper submanifolds of the
+same CR dimension, then a family of analytic discs can be attached to M which obstructs
+polynomial convexity (Tumanov [15]). This paper will focus at the maximal case when
+k = n. Then M is locally polynomially convex at p when the point is not a CR-singularity
+(as M is totally real at p). Can we asses the local polynomial convexity at CR-singularities?
+When k = n and n ≤ 7, only order 1 CR-singularities may occur for a generic embedding
+(Webster [16, Proposition 2.1], Lai [11]). When n ≥ 8, higher order CR-singularities may
+exist, but order 1 CR-singularities will still be present. Further, given an order 1 CR-
+singularity in M, there exists a neighbourhood of that point where the CR-singularities of
+M are of order 1.
+In this paper, we assess the local polynomial convexity of Mn ⊂ Cn at order 1 CR-
+singularities. For this, we use the classification given by Bishop [1]: let Mn ⊂ Cn be a
+smooth manifold with an order 1 CR-singularity at 0 ∈ M. Then after a biholomorphic
+change of coordinates, M can be parametrized near 0 as
+z = t +if (t ,...,t ,w,w¯),
+1 1 1 1 n−2
+.
+.
+.
+(1) z = t +if (t ,...,t ,w,w¯),
+n−2 n−2 n−2 1 n−2
+z = w = u+iv,
+n−1
+z = ww¯ +γ(w2 +w¯2)+F(t ,...,t ,w,w¯),
+n 1 n−2
+where (t ,...,t ) ∈ [−T,T]n−2 for some T > 0, w ∈ B (0) ⊂ C for some r > 0, f :
+1 n−2 r j
+[−T,T]n−2 ×B (0) → R are smooth functions that vanish to order two at zero for 1 ≤ j ≤
+r
+n−2, F : [−T,T]n−2×B (0) → C is a smooth function that vanishes to order three at zero,
+r
+and γ ≥ 0.
+Note that γ is independent of the biholomorphic coordinate change chosen. We will refer
+to equation (1) as the normal form of an order 1 CR-singularity. An order 1 CR-singularity
+p ∈ M can be classified as elliptic, parabolic or hyperbolic point. We can bring M to the
+normal form (1) centered at p. If γ < 1, then p is elliptic. If γ = 1, then it is parabolic.
+2 2
+And if γ > 1, then it is hyperbolic. This classification can also be obtained without the use
+2
+of a normal form (Webster [16]).
+
+[PAGE 3]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 3
+Bishop [1] has shown that Mn ⊂ Cn is not locally polynomially convex at an elliptic point
+by attaching a family of analytic discs around the point. For a generic embedding, the set of
+parabolic points is nowhere dense in the set of CR-singularities. Further, existence of elliptic
+pointsnearparabolicpointswillpreventlocalpolynomialconvexityofM atparabolicpoints.
+Forstneriˇc and Stout [5] have shown that for a two dimensional submanifold M2 ⊂ C2, M
+is polynomially convex at hyperbolic complex points. In this paper, we will look at local
+polynomial convexity at hyperbolic points of Mn ⊂ Cn when n ≥ 3.
+The first result will impose a condition on F in equation (1).
+Theorem 1.1. Let p be a hyperbolic point of Mn ⊂ Cn. Let equation (1) be the normal form
+of M centered at p (p = 0). If F(t,w,w¯) vanishes to order two in w (Definition 4.1), then
+M is locally polynomial convex at p. Further, P(K) = C(K) is satisfied on some compact
+neighbourhood K ⊂ M of p.
+The second result will impose a condition on f . A hyperbolic point p ∈ M will be called
+j
+flat if f in the normal form (1) do not depend on t ,...,t ,w,w¯. Equivalently M can
+j j+1 n−2
+be parametrized centered at p as
+z = t +if (t ),
+1 1 1 1
+z = t +if (t ,t ),
+2 2 1 1 2
+.
+.
+.
+(2)
+z = t +if (t ,...,t ),
+n−2 n−2 n−2 1 n−2
+z = w = u+iv,
+n−1
+z = ww¯ +γ(w2 +w¯2)+F(t ,...,t ,w,w¯),
+n 1 n−2
+where (t ,...,t ) ∈ [−T,T]n−2, w = u + iv ∈ B (0), f : [−T,T]j → R are smooth
+1 n−2 r j
+functions that vanish to order two at zero for j = 1,...,n−2, F : [−T,T]n−2 ×B (0) → C
+r
+is a smooth function that vanishes to order three at zero, and γ ≥ 1.
+2
+Theorem 1.2. (Flat hyperbolic point) Let p be a hyperbolic point of Mn ⊂ Cn which is flat,
+i.e., M can be represented locally at p by the above equation (2). Then M is locally poly-
+nomially convex at p. Further, P(K) = C(K) is satisfied on some compact neighbourhood
+K ⊂ M of p.
+For the proof of the above theorem, we will prove a result of independent interest.
+Forstneriˇc and Stout [5] assert the local polynomial convexity of M2 ⊂ C2 at hyperbolic
+points. We will give a quantitative size for a polynomially convex neighbourhood of a hy-
+perbolic point in M2 ⊂ C2 that depends on the normal form (3).
+Theorem 1.3. Let M ⊂ C2 be a manifold given by
+(3) z = z z¯ +γ(z2 +z¯2)+F(z ,z¯ ),
+2 1 1 1 1 1 1
+
+[PAGE 4]
+4 HARSHITH ALAGANDALA
+where γ > 1, z ∈ D (0) ⊂ C, and a smooth function F : D (0) → C that vanishes to order
+2 1 R R
+three at 0 ∈ M.
+Choose r ∈ (0,R] such that
+(2γ −1)3
+(4) ∥F∥ ≤ .
+C2(Br(0)) 214γ3
+Define M = M ∩ (B (0) × C). Then M is polynomially convex and satisfies P(M ) =
+r r r r
+C(M ).
+r
+It is evident that the size of the neighbourhood decreases as γ approaches 1. Conversely,
+2
+if F ≡ 0, then the size of the neighbourhood can be arbitrarily large.
+Theorem 1.1 and Theorem 1.2 do not cover all possible hyperbolic points. The following
+is an example of a hyperbolic point that does not satisfy the condition for both theorems:
+set γ > 1 and consider the manifold N3 ⊂ C3 given by the parametric equation:
+2
+z =t+i(w2 +w¯2),
+1
+z =w,
+2
+z =ww¯ +γ(w2 +w¯2)+t2(w¯ +w),
+3
+where t ∈ [−T,T] and w ∈ B (0) where T,r > 0. This manifold can also be represented as
+r
+the solution to equations:
+y =z2 +z¯2,
+1 2 2
+(5) z =z z¯ +γ(z2 +z¯2)+x2(z¯ +z ),
+3 2 2 2 2 1 2 2
+y =0.
+3
+The point 0 ∈ N is a hyperbolic point. We do not know whether N is locally polynomially
+convex at 0.
+InSection2,wewillrecallmachinerytoassesspolynomialconvexity,reviewCR-singularities,
+and prove some technical inequalities. In Section 3, we will investigate the local polynomial
+convexity of Mk ⊂ Cn for k < n by making use of the Coffman [2] normal form. Then we
+proceed to prove Theorem 1.1 in Section 4. In Section 5, we will give a quatitative estimate
+on the size of polynomially convex neighbourhood at a hyperbolic point of M2 ⊂ C2 (The-
+orem 1.3). Finally, in Section 6, we will prove local polynomial convexity at flat hyperbolic
+points (Theorem 1.2).
+I would like to express my deepest gratitude to Professor Rasul Shafikov, whose guidance,
+knowledge, and support were instrumental in completing this research.
+2. Background
+In this section, we gather background material on polynomial convexity, CR-singularities,
+and prove some technical inequalities.
+
+[PAGE 5]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 5
+2.1. Polynomial Convexity.
+Definition 2.1 (Polynomial Convexity). A compact subset K ⊂ Cn is polynomially convex
+if for any point w ∈ Cn \K, there exists a (holomorphic) polynomial P : Cn → C such that
+|P(w)|> sup|P(z)|.
+z∈K
+Let C(K) denote the set of continuous functions on a compact subset K ⊂ Cn. This
+set forms a Banach algebra when equipped with the norm ∥P∥ := sup |P(z)|. Define
+K z∈K
+P(K) as the uniform closure in C(K) of the set of polynomials restricted to K. The
+following theorem relates function algebras to polynomial convexity.
+Theorem 2.2 ([14, Theorem 1.2.10]). A compact subset K ⊂ Cn is polynomially convex if
+C(K) = P(K).
+Definition 2.3 (Local Polynomial Convexity). A compact subset K is locally polynomially
+convex at p if there exists a compact polynomially convex neighbourhood U of p in K.
+Lemma 2.4. A compact set K is locally polynomially convex at p, if and only if, there exists
+a polynomially convex neighbourhood basis of p in K.
+Proof. ( =⇒ ) Take the intersection of K with sufficiently small closed balls. ( ⇐= ) Follows
+by definition of local polynomial convexity. □
+Remark. If there exists a compact neighbourhood K of p in M such that C(K) = P(K),
+then M is locally polynomially convex at p.
+The polynomial convexity of a set can be determined by the polynomial convexity of slices
+formed by taking fibers over a real-value function:
+Theorem 2.5 ([14, Theorem 1.2.16]). If X ⊂ Cn is compact and if P(X) contains a real-
+valued function f, then X is polynomially convex if and only if each fiber f−1(t), t ∈ R,
+is polynomially convex. If X is polynomially convex, then P(X) = C(X) if and only if
+P(f−1(t)) = C(f−1(t)) for each t ∈ R.
+Remark. The set R can be replaced by any arc in C.
+We know that a compact subset K of Rn ⊂ Cn is polynomially convex and satisfies
+P(K) = C(K). The same holds if Rn is replaced by a totally real plane. The following
+theorem determinates the polynomial convexity of perturbations of a totally real plane:
+Theorem 2.6 ([14,Corollary1.6.12]). Let X be a compact subset of Rn, let R = (R ,...,R ) :
+1 n
+X → Cn be a map that satisfies the Lipschitz condition |R(z) − R(z′)|< c|z − z′| for all
+z,z′ ∈ X and some fixed c ∈ [0,1). Consider the set X defined as
+R
+X = {(z ,...,z ,z¯ +R (z),...,z¯ +R (z)) : z ∈ X}.
+R 1 n 1 1 n n
+Then P(X ) = C(X ), and X is polynomially convex in C2n.
+R R R
+
+[PAGE 6]
+6 HARSHITH ALAGANDALA
+Example 2.6.1 (Totally real manifold). Let M ⊂ Cn be a smooth k-dimensional manifold
+for k < n. If M is totally real at p, then M is locally polynomially convex at p [14, Corollary
+1.6.15]. There exists a compact neighbourhood K ⊂ M of p which satisfies C(K) = P(K).
+Arbitrary intersection of polynomially convex sets is polynomially convex. On the other
+hand, the polynomial convexity of the union of polynomial convex sets is a difficult question.
+We will use the following version of Kallin’s lemma [10], [14, Theorem 1.6.19]:
+Theorem 2.7 (Kallin’s lemma). Let K and K be compact polynomially convex sets in Cn.
+1 2
+Let P : Cn → C be a polynomial such that
+P(K ) ⊂ {x+iy ∈ C : y > 0}∪{(0,0)},
+1
+P(K ) ⊂ {x+iy ∈ C : y < 0}∪{(0,0)}.
+2
+If P−1(0)∩(K ∪K ) is polynomially convex in Cn, then K ∪K is polynomially convex.
+1 2 1 2
+Further, if P(K ) = C(K ) and P(K ) = C(K ), then P(K ∪K ) = C(K ∪K ).
+1 1 2 2 1 2 1 2
+Under a holomorphic map F : Cn → Cn, the pre-image of a polynomially convex set is
+polynomially convex if the pre-image is compact: let K ⊂ Cn be polynomially convex. If
+x ∈ Cn\F−1(K), then F(x) ∈ Cn\K, and we have a polynomial P such that P(F(x)) = 1
+and ∥P∥ < 1. The function P ◦ F is entire and P ◦ F(x) = 1 with ∥P ◦F∥ < 1.
+K F−1(K)
+Hence, F−1(K) is polynomially convex. In addition, if the map is proper, we have [14,
+Theorem 1.6.24]:
+Theorem 2.8 (Proper holomorphic mapping). Let F : Cn → Cn be a holomorphic map that
+is proper. Then K is polynomially convex if and only if F−1(K) is polynomially convex, and
+P(K) = C(K) if and only if P(F−1(K)) = C(F−1(K)).
+A map is called proper if the pre-image of a compact set is compact. In particular,
+polynomial convexity is preserved under biholomorphic maps from Cn to Cn.
+2.2. CR-singularities. Let M be a real k-dimensional smooth submanifold of Cn. At a
+point p ∈ M, we study the structure of the tangent space T M ⊂ T Cn. Let J be the almost
+p p
+complex structure on T Cn and define the vector space
+p
+H M := {X ∈ T M : J(X) ∈ T M} = T M ∩JT M.
+p p p p p
+The almost complex structure J turns H M into a complex vector space. Then H M is
+p p
+the maximal complex vector space that is a subset of T M. We have dim T M = k and
+p R p
+dim JT M = k. By the pigeon-hole principle, dim H M ≥ max{k −n,0}.
+R p C p
+Definition 2.9. The CR-dimension of M at p is defined as dim H M. The manifold
+C p
+M ⊂ Cn is called a CR-submanifold if p (cid:55)→ dim H M is constant on M. The manifold M
+C p
+is said to be totally real at a point p if dim H M = 0. The manifold M is called totally real
+C p
+if M is totally real at p for all p ∈ M.
+
+[PAGE 7]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 7
+For a generic embedding M ⊂ Cn and a generic point p ∈ M, the CR-dimension is equal
+to max{k −n,0}. When n = k, the CR-dimension of M is zero at a generic point.
+Definition 2.10. A point p ∈ M is a CR-singularity of order µ ∈ Z+ if
+dim H M = max{k −n,0}+µ.
+C p
+For a generically embedded M and k ≤ n, the set of CR-singularities of order µ given by
+{p ∈ M : CR-dim M = µ} forms a (non-closed) submanifold of codimension 2µ(n−k +µ)
+p
+in M [3].
+2.3. Preliminary inequalities. Similar to the Bernoulli’s inequality for real numbers, we
+require the following for complex numbers:
+Lemma 2.11. For the principle branch of square root,
+(cid:12) √ (cid:12) 10
+(cid:12)1− 1+z(cid:12) ≤ |z|
+(cid:12) (cid:12) 11
+when |z|< 1.
+4
+√
+Proof. Let z ∈ C such that |z|< 1, and q(z) = 1− 1+z. Then z = q(z)(q(z)−2).
+4
+Let z = reiθ = r(cos(θ) + isin(θ)) where 0 ≤ r ≤ 1/4 and θ ∈ (−π,π]. Then 1 + z =
+(1 + rcos(θ)) + i(rsin(θ)). Write 1 + z in polar coordinates as 1 + z = |1 + z|eiϕ = |1 +
+z|(cos(ϕ)+isin(ϕ)) where ϕ ∈ (−π,π].
+(cid:112)
+We can compute |1+z|2= |(1+rcos(θ))+i(rsin(θ))|2= 1+r2 +2rcos(θ). This yields
+the inequality
+(6) 3/4 < (1−r) ≤ |1+z|≤ (1+r) ≤ 5/4.
+We get
+(cid:32) (cid:33)
+(cid:18) (cid:19)
+rsin(θ) 1+rcos(θ)
+ϕ = arctan = arccos ,
+(cid:112)
+1+rcos(θ) 1+r2 +2rcos(θ)
+√
+(cid:112)
+and 1+z = |1+z|(cos(ϕ/2)+isin(ϕ/2)). As r ≤ 1/4, we can show
+(cid:114)
+4
+(7) cos(ϕ/2) ≥ .
+5
+√
+(cid:12) (cid:12)2 (cid:112)
+We simplify (cid:12)1− 1+z(cid:12) = 1+|1+z|−2 |1+z|cos(ϕ/2).
+From equation (6) and (7), we have
+(cid:12) √ (cid:12)2 4
+(cid:12)1− 1+z(cid:12) < .
+(cid:12) (cid:12) 5
+Hence, |q(z)|< 9/10.
+Using this inequality with z = q(z)(q(z)−2):
+10
+|q(z)|≤ |z|
+11
+
+[PAGE 8]
+8 HARSHITH ALAGANDALA
+when |z|≤ 1.
+4
+□
+In then following lemmas, F and F denote the partial derivatives of F with respect to
+w w¯
+w and w¯ respectively.
+Lemma 2.12. If F : D (0) → C is a smooth function, then
+r
+(cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)F
+w
+(w′)(cid:12) (cid:12)F
+w¯
+(w′)(cid:12) (cid:12)F(w′)(cid:12)
+(cid:12) (cid:12) ≤ 4∥F∥ ; (cid:12) (cid:12) ≤ 4∥F∥ ; (cid:12) (cid:12) ≤ 8∥F∥
+(cid:12) w′ (cid:12) C2 (cid:12) w′ (cid:12) C2 (cid:12) (w′)2 (cid:12) C2
+for w′ ∈ D (0).
+r
+Proof. By the Mean Value Theorem for real-valued function ReF , we have a point w on
+x o
+the line segment joining w′ and 0 such that
+ReF (w′)−0 = ReF (w )Re(w′ −0)+ReF (w )Im(w′ −0),
+x xx o xy o
+|ReF (w′)|≤ |F (w )||w′|+|F (w )||w′|≤ 2∥F∥ |w′|.
+x xx o xy o C2
+Similarly, we get
+|ImF (w′)|≤ 2∥F∥ |w′|.
+x C2
+Hence,
+|F (w′)|= |ImF (w′)|+|ReF (w′)|≤ 4∥F∥ |w′|
+x x x C2
+and
+1 1
+|F (w′)|≤ |F (w′)|+ |F (w′)|≤ 4∥F∥ |w′|.
+w
+2
+x
+2
+y C2
+Similarly,
+|F (w′)|≤ 4∥F∥ |w′|.
+w¯ C2
+For the final inequality, apply then Mean Value Theorem on the real function ReF: we
+have a point v on the line segment joining w′ and 0 such that
+ReF(w′)−0 = ReF (v)Re(w′ −0)+ReF (v)Im(w′ −0).
+x y
+By taking the absolute value, we get
+|ReF(w′)|≤ |ReF (v)||w′|+|ReF (v)||w′|.
+x y
+As shown before, |ReF (v)|≤ 2∥F∥ |v|. Since v is in the line segment joining w′ and 0, we
+x C2
+have |v|≤ |w′| and
+|ReF(w′)|≤ 4∥F∥ |w′|2.
+C2
+Hence,
+|F(w′)|= |ReF(w′)|+|ImF(w′)|≤ 8∥F∥ |w′|2.
+C2
+□
+
+[PAGE 9]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 9
+Lemma 2.13. Let f : D (0) → C be a C1-smooth function and r,k > 0. If |f (w )|≤ k and
+r w o
+|f (w )|≤ k for all w ∈ D (0), then
+w¯ o o r
+|f(w′)−f(w′′)|≤ 8k|w′ −w′′|
+for all w′,w′′ ∈ D (0).
+r
+Proof. We have
+|f (w )|= |f (w )+f (w )|≤ |f (w )|+|f (w )|≤ 2k.
+x o w o w¯ o w o w¯ o
+Similarly, |f (w )|≤ 2k. By the Mean Value Theorem for real valued function, we have a
+y o
+point w on the line segment joining w′ and w′′ such that
+o
+Ref(w′)−Ref(w′′) = Ref (w )Re(w′ −w′′)+Ref (w )Im(w′ −w′′).
+x o y o
+Taking the absolute value gives
+|Ref(w′)−Ref(w′′)|≤ |Ref (w )Re(w′ −w′′)|+|Ref (w )Im(w′ −w′′)|
+x o y o
+≤ |f (w )||(w′ −w′′)|+|f (w )||(w′ −w′′)|≤ 4k|w′ −w′′|.
+x o y o
+Similarly,
+|Imf(w′)−Imf(w′′)|≤ 4k|w′ −w′′|.
+Now we split the following into real and imaginary parts
+|f(w′)−f(w′′)|≤ |Ref(w′)−Ref(w′′)|+|Imf(w′)−Imf(w′′)|≤ 8k|w′ −w′′|.
+□
+3. Local polynomially convexity of Mk ⊂ Cn for k < n
+When⌊3k⌋ ≤ n, Mk admitsapolynomiallyconvexembedding, andthesetofpolynomially
+2
+convex embeddings are dense in the set of all smooth embeddings (see Løw and Wold [12],
+Forstneriˇc and Rosay [4]).
+Let 2(n+1) ≤ k < n. In [2], Coffman introduced a nondegeneracy condition for order 1
+3
+CR-singular points of a generically embedded smooth manifold Mk ⊂ Cn. This nondegener-
+acy holds on a dense open subset of CR-singular point according to Gupta and Shafikov [6].
+At such a point, Coffman constructed a normal form ([2, Proposition 3.3]): when M is real
+analytic, there is a local biholomorphic change of coordinates centered at a nondegenrate
+CR-singular point p ∈ M where M is given by
+(8) y = 0 for s = 2,...,k −1,
+s
+z = z¯ (z +iz ) for t = k,...,n−2,
+t 1 2(t−k+2)+1 2(t−k+2)+1
+z = z¯2,
+n−1 1
+z = z¯ (z +x +ix ).
+n 1 1 2 3
+The following proof is inspired by Gupta and Shafikov [7, Lemma 3.1]
+
+[PAGE 10]
+10 HARSHITH ALAGANDALA
+Theorem 3.1. Let Mk ⊂ Cn be a real analytic manifold and p ∈ M be a CR-singularity of
+order 1 that satisfies the nondegeneracy condition [2]. Then M is locally polynomially convex
+at p. Further, there exists a compact neighbourhood K of p such that P(K) = C(K).
+Proof. We will consider the Coffman normal form (8) for M at centered at p.
+Let K = M ∩(B1(0)×Cn−1) where ϵ > 0 is small. Consider the map G ˜ : Cn → Ck−2 as
+ϵ ϵ
+the projection on the coordinates (z ,...,z ) (cid:55)→ (z ,...,z ). The restriction of G := G|
+1 n 2 k−1 Kϵ
+takes values in Rk−2 as y = 0 for s = 2,...,k −1. By the iterated version of Theorem 2.5,
+s
+we have K is polynomially convex if and only if for each t = (t ,...,t ) ∈ Rk−2, the fiber
+ϵ 2 k−1
+M2 := G−1(t ,...,t ) is polynomially convex.
+t 2 k−1
+We can parametrize M2 with one complex variable ζ ∈ B1(0). Set z = ζ and fix z = t
+t ϵ 1 j j
+for j = 2,...,k − 1 in the normal form (8). Let this parametrization be ϕ : B1(0) → K .
+ϵ ϵ
+Note that π ◦ϕ(ζ) = ζ and π ◦ϕ(ζ) = ζ
+¯2.
+Hence, the algebra
+1 n−1
+A := {P ◦ϕ|P : Cn → C polynomial }
+contains the algebra generated by ζ,ζ ¯2 on B1(0). For ϵ small, this algebra equals C(B1(0))
+ϵ ϵ
+[13]. By pulling back continuous function, we get C(M2) = P(M2): if f ∈ C(M2), then
+t t t
+f ◦ ϕ ∈ C(B1(0)). So f ◦ ϕ ∈ A and there is a sequence of polynomials {P } such that
+ϵ n
+P ◦ϕ limits to f ◦ϕ uniformly on B1(0). Hence, {P } limits to f uniformly on M2. Which
+n ϵ n t
+implies M2 is polynomially convex for each t. Hence, M is polynomially convex. Now
+t
+P(K ) = C(K ) follows from the second part of Theorem 2.5. □
+ϵ ϵ
+4. Proof of Theorem 1.1
+We will prove Theorem 1.1 in this section.
+Definition 4.1. We say a smooth function F : [−T,T]n−2 ×B (0) vanishes to order two in
+r
+w if
+|F(t,w,w¯)|
+lim = 0,
+(t,w)→0
+|w|2
+w̸=0
+where t = (t ,...,t ).
+1 n−2
+First, we look at M3 ⊂ C3. Let p ∈ M be a hyperbolic point. We have holomorphic
+coordinates z ,z ,z of C3 and smooth local parametrization (t,u,v) of M such that M is
+1 2 3
+represented centered at p in the normal form (1):
+z = t+ih(t,u,v),
+1
+(9) z = u+iv,
+2
+z = ww¯ +γ(w2 +w¯2)+F(t,w,w¯),
+3
+
+[PAGE 11]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 11
+where w = u+iv, γ > 1, (t,u,v) are real parameters, h : R3 → R is a real-valued smooth
+2
+function that vanishes to order two at zero and F : R3 → C is a complex-valued smooth
+function that vanishes to order three at zero.
+Remark. In the normal form, F vanishes to order three at zero. Therefore, its Taylor
+expansion is of the form
+k−1
+(cid:88) (cid:88)
+F(t,w,w¯) = C tawbw¯c +F (t,w,w¯),
+a,b,c k
+j=3 a+b+c=j
+where F vanishes to order k at zero and C are constants, i.e.,
+k a,b,c
+|F (t,w,w¯)|
+k
+lim = 0.
+(t,w)→0
+∥(t,w,w¯)∥k
+Remark. If F vanishes to order two in w at zero, then its Taylor expansion near zero has
+the form
+k−1
+(cid:88) (cid:88)
+F(t,w,w¯) = C tawbw¯c +F (t,w,w¯),
+a,b,c k
+j=3 a+b+c=j
+b+c≥2
+where F vanishes to order k near zero and vanishes to order two in w. Therefore, F omits
+k
+terms of the form tjw,tjw¯ and tj.
+Proof of Theorem 1.1. We will consider n = 3 for simplicity. The same proof can be gener-
+alized to any n ≥ 3. For this consider t = (t ,...,t ) ∈ [−T,T]n−2.
+1 n
+Consider the proper holomorphic function P : C3 → C3 given by
+(cid:0) (cid:1)
+P(ζ ,ζ ,ζ ) = ζ ,ζ +iζ ,ζ2 +ζ2 +2γ(ζ2 −ζ2) .
+0 1 2 0 1 2 1 2 1 2
+We can solve for P−1(M) in terms of the parameters t,w = u+iv by setting
+(cid:0) (cid:1)
+P(ζ ,ζ ,ζ ) = t+ih(t,u,v),u+iv,u2 +v2 +2γ(u2 −v2)+F(t,u,v)
+0 1 2
+for t,u,v real. The first coordinate gives us ζ = t + ih(t,u,v). The second coordinate
+0
+gives the relation ζ + iζ = u + iv. The last coordinate gives ζ2 + ζ2 + 2γ(ζ2 − ζ2) =
+1 2 1 2 1 2
+u2 +v2 +2γ(u2 −v2)+F(t,u,v). The last two equations give a quadratic equation in ζ .
+1
+Solving the quadratic equation yields:
+(cid:112)
+(2γ −1)(u+iv) ((2γ +1)u−(2γ −1)iv)2 +4γF(t,u,v)
+ζ = ± ,
+1
+4γ 4γ
+(10)
+(cid:112)
+(2γ −1)w± (2γw¯ +w)2 +4γF(t,w,w¯)
+ζ = .
+1
+4γ
+
+[PAGE 12]
+12 HARSHITH ALAGANDALA
+When w ̸= 0, we can simplify the discriminant as follows:
+(cid:115)
+(cid:18) (cid:19)
+(cid:112) 4γF(t,w,w¯)
+(11) (2γw¯ +w)2 +4γF(t,w,w¯) = (2γw¯ +w)2 1+ .
+(2γw¯ +w)2
+We have two solutions corresponding to each branch as
+(cid:115)
+√ (cid:18) 4γF(t,w,w¯) (cid:19)
++ D = +(2γw¯ +w) 1+ ,
+(2γw¯ +w)2
+(12)
+(cid:115)
+√ (cid:18) 4γF(t,w,w¯) (cid:19)
+− D = −(2γw¯ +w) 1+ .
+(2γw¯ +w)2
+As F vanishes to order two in w at zero and γ > 1, we have
+2
+|4γF(t,w,w¯)| |4γF(t,w,w¯)|
+lim ≤ lim = 0.
+(t,w)→0 |(2γw¯ +w)|2 (t,w)→0 |w|2(2γ −1)2
+w̸=0
+√
+So 4γF(t,w,w¯) is small in a neighbourhood of zero. Hence, D is well-defined as it is a
+(2γw¯+w)2 √
+compostion of 1+z which is well-defined near 0 ∈ C with 4γF(t,w,w¯) which is small near
+(2γw¯+w)2
+(t,w) = 0.
+Define f(t,w,w¯) as
+(cid:112)
+f(t,w,w¯) = (2γw¯ +w)2 +4γF(t,w,w¯)−(2γw¯ +w).
+It follows that f is well-defined, and we can show that
+f(t,w,w¯)
+lim = 0,
+(t,w)→0 w
+|w|̸=0
+and show that f is C1-smooth function with its first partial derivative vanishing at zero.
+Now write ζ in terms of f:
+1
+(2γ −1)(u+iv)±((2γ +1)u−(2γ −1)iv +f(t,u,v))
+ζ = .
+1
+4γ
+We can rewrite the solutions in terms of f as
+(cid:26)(cid:18) (cid:19) (cid:27)
+f(t,u,v) if(t,u,v)
+P−1(M) = t+ih(t,u,v),u+ ,v + : t,u,v real
+4γ 4γ
+(cid:91)(cid:110)(cid:16) −u+(2γ −1)iv f(t,u,v) −(2γ −1)iu+v if(t,u,v)(cid:17) (cid:111)
+t+ih(t,u,v), − , − : t,u,v real .
+2γ 4γ 2γ 4γ
+
+[PAGE 13]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 13
+Denote the first set of solutions as V and the second set of solutions as V . Then
+1 2
+(cid:26) (cid:18) (cid:19) (cid:27)
+f(t,u,v) if(t,u,v)
+V1 = (t,u,v)+ ih(t,u,v), , : t,u,v real ,
+4γ 4γ
+(cid:110)(cid:16) −u+(2γ −1)iv −(2γ −1)iu+v(cid:17)
+V2 = t, ,
+2γ 2γ
+(cid:16) f(t,u,v) if(t,u,v)(cid:17) (cid:111)
++ ih(t,u,v),− ,− : t,u,v real .
+4γ 4γ
+The solutions are C1 perturbations of planes. We can check that the two planes are totally
+real by checking that any basis for each plane is C-linearly independent. This gives us
+local polynomial convexity of V and V at zero as they are C1-small perturbation of totally
+1 2
+real planes (Theorem 2.6). We have r > 0 and r > 0, such that K = V ∩ B (0) and
+1 2 1 1 r1
+K = V ∩ B (0) are polynomially convex. We will show local polynomial convexity of
+2 2 r2
+K ∪K . For this, we use Kallin’s lemma (Theorem 2.7) with the following polynomial:
+1 2
+Q(ζ ,ζ ,ζ ) = ϵ(ζ2 +ζ2)+iζ ζ .
+0 1 2 1 2 1 2
+(cid:16) (cid:17)
+Choose ϵ > 0 small enough so that ϵ −1+ 1 − 1 + 1 < 0. We can ensure this as γ > 1/2.
+γ 2γ 4γ2
+We can compute Q(K ) and represent it as
+1
+2ϵ−1 f2(t,u,v)
+Q(K ) = {ϵu2 +ϵv2 + uf(t,u,v)−
+1 4γ 16γ2
+(13)
+2ϵ+1
++i vf(t,u,v)+iuv : (t,u,v) ∈ U },
+1
+4γ
+where U ⊂ R3 is a compact neighbourhood of zero.
+1
+As f/w vanishes at zero, we have vf/(u2+v2), uf/(u2+v2) and f2/(u2+v2) converge to
+zero as (t,u,v) → 0. Hence, ReQ(K ) is non negative, choosing r > 0 smaller if necessary.
+1 1
+For
+(cid:18) (cid:19)
+f(t,u,v) if(t,u,v)
+s = t+ih(t,u,v),u+ ,v + ∈ K ,
+1
+4γ 4γ
+if ReQ(s) = 0, then u = 0 and v = 0, and hence, Q(s) = 0. Analogously, for Q(K ):
+2
+Q(K ) = {
+2
+(cid:18) (cid:18) (cid:19) (cid:19) (cid:18) (cid:18) (cid:19) (cid:19)
+1 1 1 1 1 1
++u2 ϵ −1− − − +v2 ϵ −1+ − +
+γ 2γ 4γ2 γ 2γ 4γ2
+f2 (cid:18) ϵu u u (cid:19)
+(14) − +f − − −
+16γ2 2γ 4γ 4γ2
+(cid:18) (cid:18) (cid:19) (cid:19)
+fv 2uv fv fv uv
++i ϵ − − +uv + − −
+2γ γ 4γ 4γ2 2γ2
+: (t,u,v) ∈ U },
+2
+
+[PAGE 14]
+14 HARSHITH ALAGANDALA
+where U ⊂ R3 is a compact neighbourhood of zero. The coefficients of u2 and v2 are
+2
+negative. Take r > 0 smaller if necessary, to ensure ReQ(K ) is non positive. For
+2 2
+(cid:18) (cid:19)
+−u+(2γ −1)iv f(t,u,v) −(2γ −1)iu+v if(t,u,v)
+s = t+ih(t,u,v), − , − ∈ K ,
+1
+2γ 4γ 2γ 4γ
+if ReQ(s) = 0, then u = 0 and v = 0, and hence, Q(s) = 0.
+The image Q(K ) lies in the right half plane except at 0, and Q(K ) lies in the left half
+1 2
+(cid:92) (cid:92)
+plane except at 0. We can conclude that Q(K )∩Q(K ) = {0}.
+1 2
+Finally, we wish to check the polynomial convexity of Q−1(0)∩(V ∪V ).
+1 2
+Q−1(0)∩K = {s ∈ K : Q(s) = 0}.
+1 1
+With reference to equation (13), this happens only at s ∈ K where u = 0 and v = 0. That
+1
+is,
+Q−1(0)∩K ⊂ {(t+ih(t,0,0),0,0) : (t,0,0) ∈ U }.
+1 1
+Since f vanishes in w, we have f(t,0,0) = 0. Similarly,
+Q−1(0)∩K ⊂ {(t+ih(t,0,0),0,0) : (t,0,0) ∈ U }.
+2 2
+We have Q−1(0)∩(K ∪K ) = {(t+ih(t,0,0),0,0) : (t,0,0) ∈ U ∪U } which is a C1-small
+1 2 1 2
+perturbation of a totally real set. Hence, Q−1(0) ∩ (K ∪ K ) is polynomially convex by
+1 2
+choosing r > 0 and r > 0 smaller if necessary to ensure this.
+1 2
+By Kallin’s lemma (Theorem 2.7), we conclude that K ∪ K is polynomially convex.
+1 2
+Further, as P(K ) = C(K ) for j = 1,2, we have P(K ∪ K ) = C(K ∪ K ). So, every
+j j 1 2 1 2
+compact subset of K ∪K is polynomially convex.
+1 2
+Now we can assess the local polynomial convexity of M at p. We see that P−1(M ∩
+B(0,ϵ)) ⊂ (K ∪ K ) for some small ϵ > 0. This is true as we can show that P defines a
+1 2
+homeomorphism for V and M.
+j
+So P−1(M ∩B ¯ (0,ϵ)) is polynomially convex and satsifies
+P(P−1(M ∩B ¯ (0,ϵ))) = C(P−1(M ∩B ¯ (0,ϵ))).
+¯
+Hence, byTheorem2.8, wecanconcludethatM∩B(0,ϵ)ispolynomiallyconvexandsatisfies
+P(M ∩B ¯ (0,ϵ)) = C(M ∩B ¯ (0,ϵ)).
+In particular, M is locally polynomially convex at p.
+□
+Remark. The condition that F vanishes to order two in w is not necessary. The following
+manifold M3 ⊂ Cn:
+z = t,
+1
+(15) z 2 = u+iv = w,
+z = ww¯ +γ(w2 +w¯2)+t2w¯,
+3
+
+[PAGE 15]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 15
+can be shown to be locally polynomially convex at 0 using another method: consider the
+polynomial f : M → R as f(z ,z ,z ) = z . The continuous function f is real-valued on M
+1 2 3 1
+and is a polynomial. We can show that f−1(t) is polynomially convex as it can be identified
+with M2 ⊂ C2 hyperbolic point for t ∈ (−ϵ,ϵ) for ϵ > 0 small. By the Theorem 2.5, M is
+locally polynomially convex at 0.
+We will generalize the above in Section 6.
+5. Hyperbolic points in M2 ⊂ C2
+We can represent the manifold M ⊂ C2 in Theorem (1.3) by the following
+z = w
+1
+(16)
+z = ww¯ +γ(w2 +w¯2)+F(w,w¯),
+2
+where γ > 1, w ∈ D (0) ⊂ C, and a smooth function F : D (0) → C that vanishes to order
+2 R R
+three at 0 ∈ M.
+The following proof is inspired by the work of Forstneriˇc and Stout [5].
+Proof of Theorem 1.3. Consider P : C2 → C2 a proper holomorphic map given by:
+(cid:0) (cid:1)
+P(z ,z ) = z ,z z +γ(z2 +z2)
+1 2 1 1 2 1 2
+As shown in [5, VI. Theorem], the pre-image P−1(M) can be seen as the union S ∪ S
+1 2
+where
+¯ ¯
+S = {(ζ,ζ +f(ζ,ζ)) : ζ ∈ B (0)},
+1 r
+(cid:26)(cid:18) (cid:19) (cid:27)
+1
+¯ ¯
+S = ζ,− ζ −ζ +g(ζ,ζ) : ζ ∈ B (0) ,
+2 r
+γ
+and f : B (0) → C, g : B (0) → C are C1-smooth functions with df(0) = dg(0) = 0.
+r r
+5.1. Polynomial convexity of S and S . We will show f and g are Lipschitz to apply
+1 2
+Theorem 2.6.
+¯ ¯ ¯ ¯
+As P(S ) ⊂ M, P(ζ,ζ +f(ζ,ζ)) ∈ M for ζ ∈ B (0). So P(ζ,ζ +f(ζ,ζ)) must satisfy the
+1 r
+defining equation (16) of M. Solving this yields:
+ζζ ¯ +γ(ζ2 +ζ ¯2)+F(ζ,ζ ¯ ) = ζ(ζ ¯ +f(ζ,ζ ¯ ))+γ(ζ2 +(ζ ¯ +f(ζ,ζ ¯ ))2)
+¯
+which is a quadratic equation in f(ζ,ζ):
+(17) 0 = γf(ζ,ζ ¯ )2 +(ζ +2γζ ¯ )f(ζ,ζ ¯ )−F(ζ,ζ ¯ ).
+¯
+Solving for f(ζ,ζ) yields:
+1 (cid:18) (cid:113) (cid:19)
+f(ζ,ζ ¯ ) = − (ζ +2γζ ¯ )− (ζ +2γζ ¯ )2 +4γF(ζ,ζ ¯ ) .
+2γ
+Here we choose the root that ensures df(0) = 0.
+
+[PAGE 16]
+16 HARSHITH ALAGANDALA
+To make sense of the square root, consider the following inequality:
+(cid:12) ¯ (cid:12) (cid:12) ¯ (cid:12) (cid:12) ¯ (cid:12)
+(cid:12) 4γF(ζ,ζ) (cid:12) (cid:12) F(ζ,ζ) (cid:12) 4γ (cid:12)F(ζ,ζ)(cid:12) 4γ
+(cid:12) (cid:12) ≤ 4γ(cid:12) (cid:12) ≤ (cid:12) (cid:12) ≤ 8∥F∥
+(cid:12)(ζ +2γζ ¯ )2(cid:12) (cid:12)(ζ +2γζ ¯ )2(cid:12) (2γ −1)2 (cid:12) ζ2 (cid:12) (2γ −1)2 C2
+4γ
+(cid:18)
+(2γ
+−1)3(cid:19) (cid:18)
+(2γ −1)
+(cid:19)
+1
+≤ 8 ≤ < .
+(2γ −1)2 214γ3 29γ2 4
+Here, we have used Lemma 2.12, equation (4), and the assumption γ > 1.
+2
+This function is well defined as we take the square root over the principal branch in the
+inequality above.
+(cid:32) (cid:115) (cid:33)
+¯ ¯
+(ζ +2γζ) 4γF(ζ,ζ)
+¯
+f(ζ,ζ) = − 1− 1+
+2γ (ζ +2γζ ¯ )2
+(cid:12) (cid:115) (cid:12)
+(cid:12) (cid:12) f(ζ,ζ ¯ ) (cid:12) (cid:12) 1 (cid:12) 4γF(ζ,ζ ¯ ) (cid:12)
+(18) (cid:12) (cid:12) = (cid:12)1− 1+ (cid:12)
+(cid:12)ζ +2γζ ¯ (cid:12) 2γ (cid:12) (ζ +2γζ ¯ )2(cid:12)
+(cid:12) (cid:12)
+By Lemma 2.11,
+(cid:12) ¯ (cid:12) (cid:12) ¯ (cid:12)
+(cid:12) f(ζ,ζ) (cid:12) 1 10 (cid:12) 4γF(ζ,ζ) (cid:12) 2
+(cid:12) (cid:12) ≤ (cid:12) (cid:12) ≤ 4∥F∥ .
+(cid:12)ζ +2γζ ¯ (cid:12) 2γ 11 (cid:12)(ζ +2γζ ¯ )2(cid:12) (2γ −1)2 C2
+In particular, using equation (4):
+(cid:12) ¯ (cid:12)
+(cid:12) f(ζ,ζ) (cid:12) 1
+(cid:12) (cid:12) ≤ ,
+(cid:12)ζ +2γζ ¯ (cid:12) 8γ
+and
+(cid:12) ¯ (cid:12) (cid:12) ¯ (cid:12)
+(cid:12)F
+z
+(ζ,ζ)(cid:12) 1 (cid:12)F
+z
+(ζ,ζ)(cid:12) 1
+(cid:12) (cid:12) ≤ (cid:12) (cid:12) ≤ 4∥F∥ .
+(cid:12)ζ +2γζ ¯ (cid:12) (2γ −1) (cid:12) ζ (cid:12) (2γ −1) C2
+Applying ∂/∂z to equation (17) and solving for f gives
+z
+¯ F z (ζ,ζ ¯ )−f(ζ,ζ ¯ ) F ζ z + ( 2 ζ γ ,ζ¯ ζ¯ ) − ζ f + (ζ 2 , γ ζ¯ ζ ) ¯
+f (ζ,ζ) = = .
+z 2γf(ζ,ζ ¯ )+(ζ +2γζ ¯ ) 2γf(ζ,ζ¯) +1
+ζ+2γζ¯
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12)Fz(ζ,ζ¯)(cid:12)+(cid:12)f(ζ,ζ¯)(cid:12)
+¯
+(cid:12)ζ+2γζ¯(cid:12) (cid:12)ζ+2γζ¯(cid:12)
+|f (ζ,ζ)|≤ .
+z 1−2γ (cid:12) (cid:12)f(ζ,ζ¯) (cid:12) (cid:12)
+(cid:12)ζ+2γζ¯(cid:12)
+Using the above inequalities, we obtain:
+¯ (2γ 4 −1) ∥F∥ C2 + (2γ− 8 1)2 ∥F∥ C2 16 (cid:18) 2γ +1 (cid:19)
+|f (ζ,ζ)|≤ ≤ ∥F∥
+z 1−2γ 1 3 (2γ −1)2 C2
+8γ
+25γ 25γ (2γ −1)3 (2γ −1)
+≤ ∥F∥ ≤ ≤ .
+(2γ −1)2 C2 (2γ −1)2 214γ3 29γ2
+
+[PAGE 17]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 17
+Similarly, solving for f gives
+z¯
+¯ ¯
+F (ζ,ζ)−2γf(ζ,ζ)
+¯ z¯
+f (ζ,ζ) = .
+z¯ ¯ ¯
+2γf(ζ,ζ)+(ζ +2γζ)
+We obtain
+16 (cid:18) 6γ −1 (cid:19) 25γ 25γ (2γ −1)3 (2γ −1)
+¯
+|f (ζ,ζ)|≤ ∥F∥ ≤ ∥F∥ ≤ ≤ .
+z¯ 3 (2γ −1)2 C2 (2γ −1)2 C2 (2γ −1)2 214γ3 29γ2
+(cid:16) (cid:17) (cid:16) (cid:17)
+Hence, |f (ζ,ζ ¯ )|≤ 1 2γ−1 and |f (ζ,ζ ¯ )|≤ 1 2γ−1 for ζ ∈ B (0).
+z 24 32γ2 z¯ 24 32γ2 r
+¯ ¯ ¯ ¯
+As P(S ) ⊂ M, P(ζ,−ζ/γ −ζ +g(ζ,ζ)) ∈ M for ζ ∈ B (0). So P(ζ,−ζ/γ −ζ +g(ζ,ζ))
+2 r
+must satisfy the defining equation (16) of M:
+ζζ ¯ +γ(ζ2 +ζ ¯2)+F(ζ,ζ ¯ ) = ζ(−ζ/γ −ζ ¯ +g(ζ,ζ ¯ ))+γ(ζ2 +(−ζ/γ −ζ ¯ +g(ζ,ζ ¯ ))2),
+¯
+which is a quadratic equation in g(ζ,ζ):
+(19) 0 = γg(ζ,ζ ¯ )2 −(ζ +2γζ ¯ )g(ζ,ζ ¯ )−F(ζ,ζ ¯ ).
+(cid:16) (cid:17) (cid:16) (cid:17)
+Doing a similar analysis as above: |g (ζ,ζ ¯ )|≤ 1 2γ−1 and |g (ζ,ζ ¯ )|≤ 1 2γ−1 for ζ ∈
+z 24 32γ2 z¯ 24 32γ2
+B (0).
+r
+By Lemma (2.13),
+(cid:18) (cid:19)
+2γ −1
+¯ ¯
+|f(ζ ,ζ )−f(ζ ,ζ )|≤ |ζ −ζ |,
+1 1 2 2 32γ2 1 2
+(20)
+(cid:18) (cid:19)
+2γ −1
+¯ ¯
+|g(ζ ,ζ )−g(ζ ,ζ )|≤ |ζ −ζ |.
+1 1 2 2 32γ2 1 2
+(cid:16) (cid:17)
+We can check that 2γ−1 < 1 for γ > 1. By Proposition 2.6, S and S are polynomially
+32γ2 2 2 1 2
+convex: for S , this follows immediately from the proposition. For S , we must do an
+1 2
+additionalbiholomorphicchangeofcoordinatesz (cid:55)→ z +1z beforeapplyingtheproposition.
+2 2 γ 1
+5.2. Polynomial convexity of S ∪S . WewilluseKallin’slemma(Theorem2.7)toobtain
+1 2
+the polynomial convexity of the union.
+Consider the polynomial ψ : C2 → C given by
+(cid:18) (cid:19)
+1 2γ −1
+ψ(z ,z ) = (z2 −z2)+ z z .
+1 2 4 1 2 16γ2 1 2
+We will show Reψ(S ) is to the right of the y-axis and only touches the y-axis at zero and
+1
+Reψ(S ) is to the left of the y-axis and only touches the y-axis at zero.
+2
+(cid:16) (cid:17)
+From the Lipschitz inequalities in (20), we have |f(ζ,ζ ¯ )|≤ 2γ−1 |ζ| and |g(ζ,ζ ¯ )|≤
+32γ2
+(cid:16) (cid:17) (cid:16) (cid:17) (cid:16) (cid:17)
+2γ−1 |ζ|. Denote 2γ−1 by α, then 2γ−1 = 2α.
+32γ2 32γ2 16γ2
+
+[PAGE 18]
+18 HARSHITH ALAGANDALA
+¯ ¯
+• Compute Reψ(S ): let (ζ,ζ +f(ζ,ζ)) ∈ S .
+1 1
+1
+ψ(ζ,ζ ¯ +f(ζ,ζ ¯ )) = (ζ2 −(ζ ¯ +f(ζ,ζ ¯ ))2)+2α(|ζ|2+ζf(ζ,ζ ¯ ))
+4
+1
+= (ζ2 −ζ ¯2 −f(ζ,ζ ¯ )2 −2ζ ¯ f(ζ,ζ ¯ ))+2α|ζ|2+2αζf(ζ,ζ ¯ ).
+4
+Taking the real part and applying triangle inequality, gives
+(cid:12) (cid:12)
+Reψ(ζ,ζ ¯ +f(ζ,ζ ¯ )) ≥ 2α|ζ|2+ 1 Re(ζ2 −ζ ¯2)− (cid:12) (cid:12) 1 (−f(ζ,ζ ¯ )2 −2ζ ¯ f(ζ,ζ ¯ ))+2αζf(ζ,ζ ¯ ) (cid:12) (cid:12)
+4 (cid:12)4 (cid:12)
+≥ 2α|ζ|2+0− (cid:12) (cid:12) (cid:12) f(ζ,ζ ¯ )2 (cid:12) (cid:12) (cid:12)− (cid:12) (cid:12) (cid:12) ζ ¯ f(ζ,ζ ¯ ) (cid:12) (cid:12) (cid:12)−2α (cid:12) (cid:12)ζf(ζ,ζ ¯ ) (cid:12) (cid:12)
+(cid:12) 4 (cid:12) (cid:12) 2 (cid:12)
+1 1 3
+≥ 2α|ζ|2− α2|ζ|2− α|ζ|2−2α2|ζ|2≥ α|ζ|2.
+4 2 8
+Hence, Reψ(S ) is to the right of the y-axis and touches the y-axis only at zero.
+1
+• Similarly, a computation for Reψ(S ) shows that
+2
+¯ ¯
+ψ(ζ,−ζ/γ −ζ +g(ζ,ζ))
+1
+= (cid:0) ζ2 − (cid:0) ζ2/γ2 +ζ ¯2 +g2(ζ,ζ ¯ )+2ζζ ¯ /γ −2ζ ¯ g(ζ,ζ ¯ )−2ζg(ζ,ζ ¯ )/γ (cid:1)(cid:1)
+4
++2α (cid:0) −ζ2/2−ζζ ¯ +ζg(ζ,ζ ¯ ) (cid:1) .
+Taking the real part, and applying the triangle inequality
+¯ ¯
+Reψ(ζ,−ζ/γ −ζ +g(ζ,ζ))
+(cid:12) (cid:12)
+≤ 1 (cid:12) (cid:12) ζ2 (cid:12) (cid:12)+ 1 (cid:12) (cid:12)g2(ζ,ζ ¯ ) (cid:12) (cid:12)+ 1 (cid:12) (cid:12)ζ ¯ g(ζ,ζ ¯ ) (cid:12) (cid:12)
+4 (cid:12)γ2(cid:12) 4 2
+(cid:12) ¯ (cid:12) (cid:18) (cid:19)
++ 1 (cid:12) (cid:12) ζg(ζ,ζ)(cid:12) (cid:12)+ 2α |ζ2|+2α|ζg(ζ,ζ ¯ )|− 1 +2α |ζ|2
+2 (cid:12) γ (cid:12) γ 2γ
+(cid:18) (cid:19)
+(cid:16)α α (cid:17) 1−2γ
+≤ |ζ|2 + +α+4α+α−2α +|ζ|2
+8 2 4γ2
+(cid:18) (cid:19)
+1−2γ
+≤ |ζ|2 5α+ = |ζ|2(5α−8α) = −|ζ|2(3α).
+4γ2
+Hence, Reψ(S ) is to the left of the y-axis and touches the y-axis only at zero.
+2
+Finally, ψ−1(0) ∩ (S ∪ S ) = {(0,0)} ∈ C2: if (ζ ,ζ ) ∈ S and ψ(ζ ,ζ ) = 0 then
+1 2 1 2 1 1 2
+Reψ(ζ ,ζ ) = 0 and hence, (ζ ,ζ ) = (0,0). Similarly, ψ|−1(0) = {(0,0)}. Hence, by Kallin’s
+lemma
+1
+, S
+2
+∪S is polynomial
+1
+ly c
+2
+onvex and satisfies P(S
+S2
+∪S ) = C(S ∪S ).
+1 2 1 2 1 2
+As P : C2 → C2 was a proper map, we have M is polynomially convex and satisfies
+P(M) = C(M).
+□
+
+[PAGE 19]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 19
+6. Flat hyperbolic point
+6.1. The set of CR-singularities. ThemanifoldM definedinequation(2)matcheslocally
+at zero with the solution of the following equations in Cn with coordinates (z = x +
+1 1
+iy ,...,z = x +iy ):
+1 n n n
+r = y −f (x ) = 0,
+1 1 1 1
+.
+.
+.
+(21) r = y −f (x ,...,x ) = 0,
+n−2 n−2 n−2 1 n−2
+r = x −(2γ +1)x2 −(2γ −1)y2 −ReF(x ,...,x ,x ,y ) = 0,
+n−1 n n−1 n−1 1 n−2 n−1 n−1
+r = y −ImF(x ,...,x ,x ,y ) = 0,
+n n 1 n−2 n−1 n−1
+where R = (r ,...,r ) : U ⊂ Cn → Rn is smooth and U is a neighbourhood of zero.
+1 n
+As shown in Webster [16], consider the smooth function B : M → C given by
+∂r ∧...∧∂r | = B(p)dz ∧...∧dz |
+1 n p 1 n p
+where ∂ = (cid:80)n ∂ dz . A point p ∈ M has a complex tangent in T M if and only if
+j=1 ∂zj j p
+B(p) = 0.
+We can compute B at a point z′ = (x′ +iy′,...,x′ +iy′) ∈ M ⊂ Cn as
+1 1 n n
+1
+(cid:0) (cid:1)
+B(z′) = − (2γ +1)x′ −i(2γ −1)y′ +o(|z′|)
+(2i)n−1 n−1 n−1
+1
+(cid:0) (cid:1)
+= − 2γz¯′ +z′ +o(|z′|).
+(2i)n−1 n−1 n−1
+From equation (2), consider the parametrization as a function P : V → C where V =
+[−T,T]n−2 ×D(r). The composition B ◦P : V → C gives
+1
+B ◦P(t ,...,t ,w,w¯) = − (2γw¯ +w)+O(2).
+1 n−2 (2i)n−1
+Let w = u+iv, and compute the partial derivative
+(cid:12)
+∂2B (cid:12) 1
+(cid:12) = ((2γ)2 −1) ̸= 0.
+∂u∂v(cid:12) (2i)2n−2
+0
+By the Implicit Function theorem, there is a smooth function η : (−T,T)n−2 → D(r)
+choosing T,r smaller if necessary, such that the zero set of B ◦ P is given by the (n − 2)-
+parameter set
+{(t,η(t)) ∈ M : t ∈ [−T,T]k−2}.
+The set of CR-singularities for M is given by the (n−2)-parameter set
+(22) {(t+if ˜ (t),η(t),ϕ(η(t))) ∈ M : t ∈ [−T,T]k−2},
+whereϕ(w) = ww¯+γ(w2+w¯2)+F(t ,...,t ,w,w¯)andf ˜ (t) = (f (t ),...,f (t ,...,t )).
+1 n−2 1 1 n−2 1 n−2
+
+[PAGE 20]
+20 HARSHITH ALAGANDALA
+Observer that
+(cid:12)
+∂ϕ(cid:12)
+(23) (cid:12) = (w+2γw¯)+O(2) = −(2i)n−1B ◦P(t ,...,t ,w,w¯) = 0
+1 n−2
+∂w¯(cid:12)
+(t1,...,tn−2,w)
+Hence, at a point p in [B = 0], we have JP (∂/∂u) = P (∂/∂v) and hence, P (∂/∂u) ∈ H M,
+∗ ∗ ∗ p
+wherew = u+iv. Itfollowsthatthecomplextangentiscontainedinthelasttwocoordinates.
+The dimension dimH M = 1 for all q in a neighbourhood of zero of [B = 0] because 0 ∈ M
+q
+is a CR singularity of order one and dimH M is an upper semi continuous function. Hence,
+p
+span {P (∂/∂u),P (∂/∂v)} = H M.
+R ∗ ∗ p
+6.2. Slices of M. For k ≥ 2 and t ∈ [−T,T]n−k, define Mk as follows:
+t′,...,t′
+1 k
+z = t′ +if (t′),
+1 1 1 1
+.
+.
+.
+z = t′ +if (t′,...,t′ ),
+n−k n−k n−k 1 n−k
+z = t +if (t′,...,t′ ,t ),
+n−k+1 n−k+1 n−k+1 1 n−k n−k+1
+(24)
+.
+.
+.
+z = t +if (t′,...,t′ ,t ,...,t ),
+n−2 n−2 n−2 1 n−k n−k+1 n−2
+z = w,
+n−1
+z = ww¯ +γ(w2 +w¯2)+F(t′,...,t′ ,t ,...,t ,w,w¯),
+n 1 n−k n−k+1 n−2
+where t ∈ [−T,T] for j = n−k+1,...,n−2; w ∈ D (0). Then Mk is a k-dimensional
+j r t′,...,t′
+1 k
+smooth submanifold of M.
+6.3. Normal form representation of two-dimensional slices. Fix t ∈ [−T,T]n−2, we
+will parametrize M2 centered at CR singularity (t + if ˜ (t),η(t),ϕ(η(t)) as per the normal
+t
+form of a two-dimensional manifold in [1].
+Note that M2 can be realized as a manifold in C2 as the first n−2 coordinates are fixed.
+t
+The point (η(t),ϕ(η(t)) ∈ M2 is a complex point as seen in equation (23).
+t
+Write the Taylor expansion of ϕ (w) := ϕ(t,w) about the complex point η(t). Set ζ =
+t
+w−η(t).
+ϕ (w) = βt +βt ζ +βt ζζ ¯ +βt ζ2 +βt ζ ¯2 +G (ζ),
+t 0,0 1,0 1,1 2,0 0,2 t
+where w ∈ B (0),
+r
+(cid:12)
+βt =
+∂i+jϕ
+t (cid:12) (cid:12) ,
+i,j ∂wi∂w¯j(cid:12)
+w=η(t)
+and G : B (−η(t)) → C is smooth and vanishes to order three in ζ.
+t r
+
+[PAGE 21]
+LOCAL POLYNOMIAL CONVEXITY AT HYPERBOLIC CR-SINGULARITIES IN M ⊂Cn 21
+Then M2 is parametrized by
+t
+z = ζ +η(t),
+2
+z = βt +βt ζ +βt ζζ ¯ +βt ζ2 +βt ζ ¯2 +G (ζ),
+3 0,0 1,0 1,1 2,0 0,2 t
+where ζ ∈ B (−η(t)).
+r
+Consider the following biholomorphic change of coordinates: z → z − η(t) and z →
+2 2 3
+z −β −β z . In the new coordinates M2 is parametrized by:
+3 0,0 1,0 2 t
+z = ζ,
+2
+z = βt ζζ ¯ +βt ζ2 +βt ζ ¯2 +G (ζ).
+3 1,1 2,0 0,2 t
+Followed by biholomorphic coordinate change z → z3 and parameter change ζ → eiθζ such
+3 βt
+1,1
+that (βt /βt )e−i2θ > 0. Define γ := (βt /βt )e−i2θ = |βt /βt |, then another coordinate
+0,2 1,1 t 0,2 1,1 0,2 1,1
+βt
+change z → z +(γ − 2,0ei2θ)z2 gives:
+3 3 t βt 2
+1,1
+z = ζ,
+2
+z = ζζ ¯ +γ (ζ2 +ζ ¯2)+G ˆ (ζ),
+3 t t
+where G ˆ (ζ) = 1 G (eiθζ) and ζ ∈ B (−eiθη(t)). Here, G ˆ vanishes to order three in ζ and
+t βt t r t
+1,1
+γ = |βt /βt |.
+t 0,2 1,1
+The C2-norm of G ˆ varies continuously with t as
+t
+G (ζ) = ϕ (w)−βt −βt ζ −βt ζζ ¯ −βt ζ2 −βt ζ ¯2
+t t 0,0 1,0 1,1 2,0 0,2
+is a smooth function.
+6.4. Local polynomial convexity at a flat hyperbolic point.
+Proof of Theorem 1.2. Fix t ∈ [−T,T]n−2. Consider the two-dimensional slice M2 as shown
+t
+in equation (24).
+As shown in Section 6.3, after a biholomorphic coordinate change we can represent this
+two-dimensional slice as
+z = ζ,
+n−1
+z = ζζ ¯ +γ (ζ2 +ζ ¯2)+G ˆ (ζ),
+n t t
+ˆ
+where G vanishes to order three in ζ.
+t
+Choose r > 0 small enough such that
+(cid:13) (cid:13) (2γ −1)3
+(cid:13)G ˆ (cid:13) ≤ 0 .
+(cid:13) 0(cid:13) C2 214γ3
+0
+ˆ
+We can do this since G vanishes to order three at zero.
+0
+
+[PAGE 22]
+22 HARSHITH ALAGANDALA
+Notice that G varies continuously with t. Choose T > 0 small enough such that for
+t
+t ∈ [−T,T]n−2,
+(cid:13) (cid:13) (2γ −1)3
+(cid:13)G ˆ (cid:13) ≤ t .
+(cid:13) t(cid:13) C2 214γ3
+t
+By Theorem 1.3, each two-dimensional slice M2 produced by fixing t ∈ [−T,T]n−2 is poly-
+t
+nomially convex and satisfies P(M2) = C(M2). Induction hypothesis: assume that for
+t t
+dimension k ≥ 2 slices Mk are polynomially convex for all t′ = (t′,...,t′ ) ∈ [−T,T]n−k.
+t′ 1 n−k
+We will show that Mk+1 is polynomially convex for all to = (t′,...,t′ ) ∈ [−T,T]n−k−1.
+to 1 n−k−1
+Fix to = (t′,...,t′ ) ∈ [−T,T]n−k−1. The set Mk+1 is parametrized by
+1 n−k−1 to
+z = t′ +if (t′),
+1 1 1 1
+.
+.
+.
+z = t′ +if (t′,...,t′ ),
+n−k−1 n−k−1 n−k 1 n−k−1
+z = t +if (t′,...,t′ ,t ),
+n−k n−k n−k 1 n−k−1 n−k
+(25) z = t +if (t′,...,t′ ,t ,t ),
+n−k+1 n−k+1 n−k+1 1 n−k−1 n−k n−k+1
+.
+.
+.
+z = t +if (t′,...,t′ ,t ,...,t ),
+n−2 n−2 n−2 1 n−k n−k+1 n−2
+z = w,
+n−1
+z = ww¯ +γ(w2 +w¯2)+F(t′,...,t′ ,t ,...,t ,w,w¯).
+n 1 n−k n−k+1 n−2
+Consider the function p : Mk+1 → C defined by projection z (cid:55)→ z . Let A =
+s to n−k
+p (Mk+1). Then the fibers of p are given by
+n−k to n−k
+p−1 (a) = Mk
+n−k (t′,...,t′ ,Rea)
+1 n−k−1
+for a ∈ A. We know that Mk is polynomially convex by the induction hypoth-
+(t′,...,t′ ,Rea)
+1 n−k−1
+esis. By Theorem 2.5, we have Mk+1 is polynomially convex.
+to
+Hence, the manifold Mn = M is polynomially convex when T,r are chosen sufficiently
+small. The induction also implies C(M) = P(M).
+□
+
+[PAGE 23]
+REFERENCES 23
+References
+[1] Errett Bishop. “Differentiable manifolds in complex Euclidean space”. In: (1965).
+[2] Adam Coffman. “Analytic stability of the CR cross-cap”. In: Pacific J. Math. 226.2
+(2006), pp. 221–258. issn: 0030-8730,1945-5844. doi: 10.2140/pjm.2006.226.221.
+url: https://doi.org/10.2140/pjm.2006.226.221.
+[3] A. V. Domrin. “A description of characteristic classes of real submanifolds in complex
+manifoldsintermsofRC-singularities”.In:Izv. Ross. Akad. NaukSer. Mat.59.5(1995),
+pp. 19–40. issn: 1607-0046,2587-5906. doi: 10.1070/IM1995v059n05ABEH000039. url:
+https://doi.org/10.1070/IM1995v059n05ABEH000039.
+[4] Franc Forstneriˇc and Jean-Pierre Rosay. “Approximation of biholomorphic mappings
+by automorphisms of Cn”. In: Invent. Math. 112.2 (1993), pp. 323–349. issn: 0020-
+9910,1432-1297. doi: 10.1007/BF01232438. url: https://doi.org/10.1007/
+BF01232438.
+[5] Franc Forstneriˇc and Edgar Lee Stout. “A new class of polynomially convex sets”. In:
+Arkiv f¨or Matematik 29.1 (1991), pp. 51–62.
+[6] Purvi Gupta and Rasul Shafikov. “Polynomially convex embeddings and CR singu-
+larities of real manifolds”. In: (2025). arXiv: 2504.01895 [math.CV]. url: https:
+//arxiv.org/abs/2504.01895.
+[7] PurviGuptaandRasulShafikov.“Polynomiallyconvexembeddingsofeven-dimensional
+compact manifolds”. In: Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) 21 (2020), pp. 1649–
+1666. issn: 0391-173X,2036-2145. doi: 10.2422/2036-2145.201811\_008. url:
+https://doi.org/10.2422/2036-2145.201811_008.
+[8] PurviGuptaandRasulShafikov.“Polynomiallyconvexembeddingsofodd-dimensional
+closed manifolds”. In: J. Reine Angew. Math. 777 (2021), pp. 273–299. issn: 0075-
+4102,1435-5345. doi: 10.1515/crelle-2021-0021. url: https://doi.org/10.1515/
+crelle-2021-0021.
+[9] Pak Tung Ho, Howard Jacobowitz, and Peter Landweber. “Optimality for totally real
+immersions and independent mappings of manifolds into CN”. In: New York J. Math.
+18 (2012), pp. 463–477. issn: 1076-9803. url: http://nyjm.albany.edu:8000/j/
+2012/18_463.html.
+[10] Eva Kallin. “Polynomial convexity: The three spheres problem”. In: Proc. Conf. Com-
+plexAnalysis(Minneapolis,1964).Springer,Berlin-Heidelberg-NewYork,1965,pp.301–
+304.
+[11] Hon Fei Lai. “Characteristic classes of real manifolds immersed in complex manifolds”.
+In: Trans. Amer. Math. Soc. 172 (1972), pp. 1–33. issn: 0002-9947,1088-6850. doi:
+10.2307/1996329. url: https://doi.org/10.2307/1996329.
+
+[PAGE 24]
+24 REFERENCES
+[12] Erik Løw and Erlend Fornæss Wold. “Polynomial convexity and totally real mani-
+folds”.In:Complex Var. Elliptic Equ.54.3-4(2009),pp.265–281.issn:1747-6933,1747-
+6941. doi: 10.1080/17476930902759395. url: https://doi.org/10.1080/
+17476930902759395.
+[13] StevenMinsker.“SomeapplicationsoftheStone-Weierstrasstheoremtoplanarrational
+approximation”.In:Proc. Amer. Math. Soc.58(1976),pp.94–96.issn:0002-9939,1088-
+6826. doi: 10.2307/2041365. url: https://doi.org/10.2307/2041365.
+[14] Edgar Lee Stout. Polynomial convexity. Vol. 261. Springer Science & Business Media,
+2007.
+[15] A. E. Tumanov. “Extension of CR-functions into a wedge from a manifold of finite
+type”. In: Mat. Sb. (N.S.) 136(178).1 (1988), pp. 128–139. issn: 0368-8666. doi: 10.
+1070/SM1989v064n01ABEH003298.url:https://doi.org/10.1070/SM1989v064n01ABEH003298.
+[16] S. M. Webster. “The Euler and Pontrjagin numbers of an n-manifold in Cn”. In:
+Comment. Math. Helv. 60.2 (1985), pp. 193–216. issn: 0010-2571,1420-8946. doi: 10.
+1007/BF02567410. url: https://doi.org/10.1007/BF02567410.

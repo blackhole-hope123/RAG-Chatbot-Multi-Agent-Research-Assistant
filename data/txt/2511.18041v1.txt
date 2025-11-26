@@ -1,0 +1,1282 @@
+[PAGE 1]
+A-COMPACT HOLOMORPHIC LIPSCHITZ MAPPINGS
+ON THE UNIT BALL OF A BANACH SPACE
+A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+Abstract. Let X andY becomplexBanachspaces, B betheopenunitballof X andHL (B ,Y)
+X 0 X
+be the Banach space of all holomorphic Lipschitz maps f: B → Y such that f(0) = 0, endowed
+X
+withtheLipschitznorm. GivenaBanachoperatoridealA,weusethepropertyofA-compactness
+byCarlandStephanitointroduceandstudythesubclassofthosefunctionsinHL (B ,Y)forwhich
+0 X
+itsLipschitzimageisarelativelyA-compactsubsetofY. Wefocusourattentiononitsstructureas
+acompositionBanachholomorphicLipschitzidealbyusingitsconnectionwithA-compactlinear
+operatorsthroughlinearization/transpositiontechniques.
+Introductionandpreliminaries
+Let X and Y be complex Banach spaces and let B be the open unit ball of X. If Lip (B ,Y)
+X 0 X
+denotesthesetofallzero-preservingLipschitzmapsfrom B intoY andH∞(B ,Y)standsforthe
+X X
+setofallboundedholomorphicmapsfrom B intoY,let
+X
+HL (B ,Y) := Lip (B ,Y)∩H∞(B ,Y)
+0 X 0 X X
+be the Banach space of all holomorphic Lipschitz maps f : B → Y such that f(0) = 0, endowed
+X
+withtheLipschitznorm
+(cid:40) (cid:41)
+∥f(x)− f(y)∥
+L(f) = sup : x,y ∈ B , x (cid:44) y .
+∥x−y∥ X
+ThelittleholomorphicLipschitzspaceHl (B ,Y)istheclosedsubspaceofHL (B ,Y)consisting
+0 X 0 X
+ofallthosemappings f : B → Y whichsatisfythefollowingproperty:
+X
+∥f(x)− f(y)∥
+∀ε > 0, ∃δ > 0: x,y ∈ B , 0 < ∥x−y∥ < δ ⇒ < ε.
+X ∥x−y∥
+WewillwriteHL (B )andHl (B )insteadofHL (B ,C)andHl (B ,C),respectively.
+0 X 0 X 0 X 0 X
+Recently,thelinearizationofsuchholomorphicLipschitzmappingshasbeenaddressedbyAron
+et al. in [5]. Using the Dixmier–Ng Theorem, they not only showed that HL (B ,Y) is indeed a
+0 X
+dual space, but that there exist a complex Banach space G (B ) and a map δ ∈ HL (B ,G (B ))
+0 X X 0 X 0 X
+satisfying the following universal property: for every complex Banach space Y and every map
+f ∈ HL (B ,Y), there exists a unique operator T ∈ L(G (B ),Y) such that T ◦δ = f. In fact,
+0 X f 0 X f X
+G (B ) = lin(δ (B )) ⊆ HL (B )∗ and δ : B → G (B ) is the isometry defined by δ (x)(g) =
+0 X X X 0 X X X 0 X X
+Date:November25,2025.
+2020MathematicsSubjectClassification. 46T25,46E50,46T20,47L20.
+Keywordsandphrases. Vector-valuedholomorphicLipschitzmapping,linearization,A-compactoperator,opera-
+torideal,factorizationtheorems.
+This research was partially supported by Junta de Andaluc´ıa grant FQM194. The first author was supported by
+MinisteriodeCienciaeInnovacio´ngrantPID2021-122126NB-C31(fundedbyMICIU/AEI/10.13039/501100011033
+andbyERDF/EU);andthesecondauthorbyanFPUpredoctoralfellowshipoftheSpanishMinistryofUniversities
+(FPU23/03235).
+1
+5202
+voN
+22
+]AF.htam[
+1v14081.1152:viXra
+
+[PAGE 2]
+2 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+g(x) for all x ∈ B and g ∈ HL (B ). Furthermore, the map f (cid:55)→ T is an isometric isomorphism
+X 0 X f
+fromHL (B ,Y)ontoL(G (B ),Y).
+0 X 0 X
+GivenaBanachoperatoridealA,ourobjectiveinthispaperistostudytheA-compactnessand
+theA-boundednessofholomorphicLipschitzmapsfrom B intoY.
+X
+Carl and Stephani [8] introduced a refinement of the notion of compactness involved to a given
+Banach operator ideal [A,∥·∥ ]. For a Banach space X, a set K ⊆ X is said to be relatively A-
+A
+compactifthereexistaBanachspaceY,anoperatorT ∈ A(Y,X)andarelativelycompactset M ⊆
+Y such that K ⊆ T(M). We denote by K (X) the collection of all relatively A-compact subsets
+A
+of X. Lassalle and Turco [19] proposed a measure of the size of A-compactness of K ∈ K (X)
+A
+definingm (K) = inf{∥T∥ },wheretheinfimumistakenoverallsuchY,T and M asabove.
+A A
+The A-compactness yields the so-called A-compact operators that are those T ∈ L(X,Y) satis-
+fyingthatT(B )isarelativelyA-compactsubsetofY,where B denotestheclosedunitballof X.
+X X
+ThesetofsuchoperatorsisdenotedasK (X,Y),and[K ,∥·∥ ]isaBanachoperatoridealwith
+A A KA
+thenorm
+∥T∥ = m (T(B )) (T ∈ K (X,Y))
+KA A X A
+(see [19, Section 2]). Some examples of operator ideals K are particularly interesting. For p ∈
+A
+[1,∞), the ideal of p-compact operators, – introduced by Sinha and Karn [24] – , coincides with
+the ideal of N -compact operators, where N is the ideal of right p-nuclear operators (see [23]).
+p p
+Moreover, Ain, Lillemets and Oja [2, 3] generalized the ideal of p-compact operators introducing
+the ideal of (p,q)-compact operators for p ∈ [1,∞] and q ∈ [1,p∗], which in this case coincides
+withtheidealofN -compactoperators,whereN standsfortheidealof(p,1,q∗)-nuclear
+(p,1,q∗) (p,1,q∗)
+operators(see[22,18.1.1]).
+The Banach ideals of A-compact operators, polynomials and holomorphic functions and their
+related approximation properties have been studied in [17, 19, 20, 26]. In particular, the ideals of
+p-compactand(p,q)-compactoperatorshavebeenextendedtodifferentnon-linearcontextsas,for
+example,holomorphic[6,18],bounded-holomorphic[13,14],polynomial[7],andLipschitz[1].
+We have divided this paper into three sections. Section 1 contains some preliminary results
+where we introduce the concept of ideal of holomorphic Lipschitz maps (Subsection 1.1) and
+present both procedures to generate new Banach holomorphic Lipschitz ideals by composition
+(Subsection 1.2) and duality (Subsection 1.3). In particular, the transposition of functions per-
+mit us to identify in Corollary 1.11 the space HL (B ,Y) with the space of all weak*-to-weak*
+0 X
+continuouslinearoperatorsfromY∗ intoHL (B ).
+0 X
+Given an operator ideal A, our objective in Section 2 is to introduce a variant for holomorphic
+Lipschitzmaps ofthe conceptof A-compactlinearoperators betweenBanach spaces[8, 19]. Itis
+important to note that we do not use the global range of a map f ∈ HL (B ,Y), but its Lipchitz
+0 X
+image
+(cid:40) (cid:41)
+f(x)− f(y)
+Im (f) := : x,y ∈ B , x (cid:44) y ⊆ Y.
+L ∥x−y∥ X
+So,amap f ∈ HL (B ,Y)issaidtobeA-compactholomorphicLipschitzifIm (f)isarelatively
+0 X L
+A-compact subset of Y. In Propositions 2.2 and 2.3, we obtain some immediate characterizations
+ofA-compactholomorphicLipschitzmapsapplyingthedifferentdescriptionsofA-compactssets
+obtained in [8, 19]. Theorem 2.4 provides a useful characterization of such maps in terms of their
+linearizations. In particular, interesting descriptions of K-compact and K -compact holomorphic
+p
+Lipschitzmapsintermofthecontinuityandcompactnessoftheirtransposesarestated(seeTheo-
+rem2.8,andPropositions2.9-2.10).
+
+[PAGE 3]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 3
+TheA-compactnessisgeneralizedbythepropertyofA-boundednessduetoStephani[25]. An
+extension of this property to the holomorphic Lipschitz setting is presented in Section 3. This ap-
+proach permits us to study some new classes of holomorphic Lipschitz maps that are not covered
+by the A-compactness such as weakly compact, Rosenthal, Banach–Saks, Asplund, finite-rank
+andapproximableholomorphicLipschitzmaps. Somevariantsofclassicalresultsonidealsoffac-
+torizableoperatorsareestablishedfortheassociateidealsofholomorphicLipschitzmappings(see
+Theorems 3.3-3.5). By transposition, we identify certain spaces of holomorphic (little) Lipschitz
+mapsfrom B intoY withsomedistinguishedspacesoflinearoperatorsbetweenY∗ andHL (B )
+X 0 X
+equippedbothwithsuitabletopologies(seePropositions2.9-2.10-3.6andTheorems3.8-3.10). For
+futurereference,weconcludethepaperwithanappealtotheapproximationpropertyofHL (B ).
+0 X
+1. Preliminaryresults
+Notation. Throughout this paper, X and Y will be complex Banach spaces. We denote by
+L(X,Y), F(X,Y), W(X,Y), K(X,Y) and F(X,Y) the spaces of all bounded, finite-rank bounded,
+weakly compact, compact and approximable linear operators from X to Y, respectively, endowed
+with the canonical operator norm ∥·∥. As usual, X∗ and X∗∗ stand for the topological dual and the
+topological bidual of X, respectively. We denote by B and B the open unit ball and the closed
+X X
+unit ball of X, respectively. Given A ⊆ X, co(A), abco(A) and abco(A) represent the convex hull,
+the absolutely convex hull and the norm-closed absolutely convex hull of A in X. For any x ∈ X
+and x∗ ∈ X∗, we will use the notation ⟨x∗,x⟩ = x∗(x). We denote by HL (B ,B ) the set of all
+0 X Y
+zero-preservingholomorphicLipschitzmapsfrom B into B .
+X Y
+If E and F are locally convex Hausdorff spaces, L(E;F) stands for the linear space of all con-
+tinuouslinearoperatorsfrom E into F. Unlessstatedotherwise,if E and F areBanachspaces,we
+willunderstandthattheyareendowedwiththenormtopology. Werefertothemonograph[21]for
+definitions and main properties of the weak* topology w∗, the weak topology w and the bounded
+weak*topologybw∗. Therestofthenecessarynotationwillbeintroducedthroughoutthepaper.
+1.1. Ideals of holomorphic Lipschitz mappings. Based on the notion of operator ideal intro-
+ducedbyPietsch[22,1.1],wepresentaversionofthisconceptforholomorphicLipschitzmaps.
+Definition 1.1. An ideal of holomorphic Lipschitz maps (also called holomorphic Lipschitz ideal)
+isasubclassAHL0 ofHL suchthatforanycomplexBanachspaces X andY,thecomponents
+0
+AHL0(B ,Y) := HL (B ,Y)∩AHL0
+X 0 X
+satisfythefollowingconditions:
+(I1) AHL0(B ,Y)isalinearsubspaceofHL (B ,Y).
+X 0 X
+(I2) Givenh ∈ HL (B )andy ∈ Y,themaph·y : B → Y,definedas(h·y)(x) = h(x)yforall
+0 X X
+x ∈ B ,isinAHL0(B ,Y).
+X X
+(I3) The ideal property: if W and Z are complex Banach spaces, f ∈ AHL0(B ,Y), T ∈
+X
+L(Y,W)andg ∈ HL (B ,B ),thenwehavethatT ◦ f ◦g ∈ AHL0(B ,W).
+0 Z X Z
+IfweendowthissubclassAHL0 withafunction∥·∥
+AHL0
+: AHL0 → R+
+0
+satisfyingtheproperties:
+(N1) (AHL0(B
+X
+,Y),∥·∥
+AHL0
+)isa(s-Banach) s-normedspacewith s ∈ (0,1]and L(f) ≤ ∥f∥
+AHL0
+forall f ∈ AHL0(B ,Y),
+X
+(N2) ∥h·y∥ = L(h)∥y∥forallh ∈ HL (B )andy ∈ Y,
+AHL0 0 X
+(N3) ∥T ◦ f ◦g∥
+AHL0
+≤ ∥T∥∥f∥
+AHL0
+L(g)if f ∈ AHL0(B
+X
+,Y),T ∈ L(Y,W)andg ∈ HL
+0
+(B
+Z
+,B
+X
+),
+thenwesaythat[AHL0,∥·∥
+AHL0
+]isa(s-Banach) s-normedholomorphicLipschitzideal.
+
+[PAGE 4]
+4 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+If[AHL0,∥·∥
+AHL0
+]and[BHL0,∥·∥
+BHL0
+]are s-normedholomorphicLipschitzideals,wewillwrite
+[AHL0,∥·∥ ] ≤ [BHL0,∥·∥ ]
+AHL0 BHL0
+wheneverAHL0 ⊆ BHL0 and∥f∥
+BHL0
+≤ ∥f∥
+AHL0
+forall f ∈ A(B
+X
+,Y).
+Note that this concept of holomorphic Lipschitz ideal is closely related to the notion of hyper-
+ideal of polynomials since it contains finite-rank holomorphic Lipschitz mappings but this does
+nothappenwithpolynomialidealsingeneral.
+Influenced by [22, 8.1], we now introduce a method to construct new s-normed holomorphic
+Lipschitzidealsfromgivenones.
+Definition1.2. AholomorphicLipschitzprocedureisacorrespondence
+[AHL0,∥·∥ ] (cid:55)→ [(AHL0)new,∥·∥new ]
+AHL0 AHL0
+thatmapsan s-normedholomorphicLipschitzideal[AHL0,∥·∥
+AHL0
+]toan s-normedholomorphic
+Lipschitzideal[(AHL0)new,∥·∥new ]. Ifwenote
+AHL0
+[AHL0,∥·∥ ]new := [(AHL0)new,∥·∥new ],
+AHL0 AHL0
+aholomorphicLipschitzprocedureiscalled:
+(M) Monotone if [AHL0,∥·∥
+AHL0
+] ≤ [BHL0,∥·∥
+BHL0
+] implies [AHL0,∥·∥
+AHL0
+]new ≤ [BHL0,∥·
+∥ ]new.
+BHL0
+(I) Idempotentif([AHL0,∥·∥
+AHL0
+]new)new = [AHL0,∥·∥
+AHL0
+]new.
+(H) Hullifitismonotone,idempotentand[AHL0,∥·∥
+AHL0
+] ≤ [AHL0,∥·∥
+AHL0
+]new.
+Definition1.3. LetX andY becomplexBanachspaces. ForanormedholomorphicLipschitzideal
+[AHL0,L(·)],weset
+(cid:26) (cid:27)
+(AHL0)clos(B ,Y) = f ∈ HL (B ,Y) | ∃(f )∞ ⊆ AHL0(B ,Y): lim L(f − f) = 0 ;
+X 0 X n n=1 X n
+n→∞
+andforan s-normedholomorphicLipschitzideal[AHL0,∥·∥
+AHL0
+],wedefine
+(cid:110) (cid:111)
+(AHL0)reg(B ,Y) = f ∈ HL (B ,Y): κ ◦ f ∈ AHL0(B ,Y∗∗) ,
+X 0 X Y X
+whereκ : Y → Y∗∗ isthecanonicalisometriclinearembedding.
+Y
+Thefollowingresultcanbeprovedeasily.
+Proposition1.4. Thecorrespondences
+[AHL0,L(·)] (cid:55)→ [(AHL0)clos,L(·)]
+and
+[AHL0,∥·∥ ] (cid:55)→ [AHL0,∥·∥ ]reg
+AHL0 AHL0
+are hull holomorphic Lipschitz procedures. The holomorphic Lipschitz spaces (AHL0)clos(B ,Y)
+X
+and(AHL0)reg(B ,Y)arecalledtheclosedhullandregularhullofAHL0(B ,Y),respectively. □
+X X
+Theprecedingresultmotivatestheintroductionofthefollowingconcepts.
+Definition1.5. AnormedholomorphicLipschitzideal[AHL0,L(·)]iscalledclosedif[AHL0,L(·)] =
+[(AHL0)clos,L(·)], that is, every component AHL0(B ,Y) is a closed subspace of HL (B ,Y) with
+X 0 X
+thetopologyinducedbytheLipschitznorm.
+an s-normedholomorphicLipschitzideal[AHL0,∥·∥
+AHL0
+]iscalledregularif[AHL0,∥·∥
+AHL0
+] =
+[AHL0,∥·∥
+AHL0
+]reg, that is, if f ∈ HL
+0
+(B
+X
+,Y) and κ
+Y
+◦ f ∈ AHL0(B
+X
+,Y∗∗), then f ∈ AHL0(B
+X
+,Y)
+with∥f∥ = ∥κ ◦ f∥ .
+AHL0 Y AHL0
+
+[PAGE 5]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 5
+1.2. Composition ideals of holomorphic Lipschitz mappings. We now introduce the composi-
+tionproceduretogenerate s-normedholomorphicLipschitzideals.
+Definition 1.6. Let [A,∥·∥ ] be an s-normed operator ideal. For any complex Banach spaces X
+A
+andY,define
+A◦HL (B ,Y) = {f ∈ HL (B ,Y) | ∃S ∈ A(Z,Y), ∃h ∈ HL (B ,Z): f = S ◦h},
+0 X 0 X 0 X
+and
+∥f∥ = inf{∥S∥ L(h)},
+A◦HL0 A
+wheretheinfimumextendsoverallfactorizationsof f asabove.
+ThebelongingofaholomorphicLipschitzmaptoA◦HL maybecharacterizedbymeansofits
+0
+linearizationasfollows. Thisresultcanbecomparedto[4,Theorem3.2]forboundedholomorphic
+functions.
+Theorem 1.7. Let [A,∥·∥ ] be an s-normed operator ideal and f ∈ HL (B ,Y). The following
+A 0 X
+statementsareequivalent:
+(i) f belongstoA◦HL (B ,Y).
+0 X
+(ii) T belongstoA(G (B ),Y).
+f 0 X
+Insuchacase,∥f∥ = ∥T ∥ .
+A◦HL0 f A
+Proof. (i) ⇒ (ii): Assumethat f ∈ A◦HL (B ,Y). Then f = S ◦h,whereZ isacomplexBanach
+0 X
+space,S ∈ A(Z,Y)andh ∈ HL (B ,Z). By[5,Proposition2.3(c)],thereexistT ∈ L(G (B ),Y)
+(cid:13) 0(cid:13) X f 0 X
+and T h ∈ L(G 0 (B X ),Z) with (cid:13) (cid:13)T f (cid:13) (cid:13) = L(f) and ∥T h ∥ = L(h) such that f = T f ◦δ X and h = T h ◦δ X .
+ItfollowsthatT ◦δ = S ◦T ◦δ ,andsincelin(δ (B ))isadenselinearsubspaceofG (B )by
+f X h X X X(cid:13) (cid:13) 0 X
+[5,Proposition2.3(b)],wededucethatT f = S ◦T h and (cid:13) (cid:13)T f (cid:13) (cid:13) A ≤ ∥S∥ A L(h). Bytheidealproperty
+of A, we conclude that T ∈ A(G (B ),Y), and passing to the infimum over all the factorizations
+f (cid:13) (cid:13)0 X
+of f asabove,weobtainthat (cid:13) (cid:13)T f (cid:13) (cid:13) A ≤ ∥f∥ A◦HL0 .
+(ii) ⇒ (i): Assume that T ∈ A(G (B ),Y). Notice that f = T ◦ δ ∈ A ◦ HL (B ,Y) since
+f 0 X f X 0 X
+δ ∈ HL (B ,G (B ))with L(δ ) = 1by[5,Proposition2.3(a)]. Moreover,
+X 0 X 0 X X
+∥f∥ = ∥T ◦δ ∥ ≤ ∥T ∥ L(δ ) = ∥T ∥ .
+A◦HL0 f X A◦HL0 f A X f A
+□
+SomepropertiesofanoperatoridealAcanbeinheritedbyA◦HL asweseebelow.
+0
+Corollary1.8. If[A,∥·∥ ]isan s-normedoperatorideal,then[A◦HL ,∥·∥ ]isan s-normed
+A 0 A◦HL0
+holomorphic Lipschitz ideal called the holomorphic Lipschitz composition ideal of A. Moreover,
+[A◦HL ,∥·∥ ]isclosed(resp., s-Banach,regular)whenever[A,∥·∥](resp.,[A,∥·∥ ])isso.
+0 A◦HL0 A
+Proof. We first prove that A ◦ HL (B ,Y) is a linear subspace of HL (B ,Y). Let λ ∈ C and
+0 X 0 X
+f,g ∈ A ◦ HL (B ,Y). Then T ,T ∈ A(G (B ),Y) by Theorem 1.7. Hence T = λT and
+0 X f g 0 X λf f
+T = T + T belongs to A(G (B ),Y) by [5, Proposition 2.3 (c)] and the ideal property of A.
+f+g f g 0 X
+Thisimpliesthatλf, f +g ∈ A◦HL (B ,Y)againbyTheorem1.7,asrequired.
+0 X
+WenowprovetheconditionsrequiredinDefinition1.1.
+(I1-N1): UsingTheorem1.7and[5,Proposition2.3(c)],weobtainthat∥·∥ isa s-normon
+A◦HL0
+A◦HL (B ,Y)since
+0 X
+(cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13)
+∥λf∥ A◦HL0 = (cid:13) (cid:13)T λf (cid:13) (cid:13) A = (cid:13) (cid:13)λT f (cid:13) (cid:13) A = |λ|(cid:13) (cid:13)T f (cid:13) (cid:13) A = |λ|∥f∥ A◦HL0 ,
+(cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13)
+∥f +g∥ A s ◦HL0 = (cid:13) (cid:13)T f+g
+(cid:13)
+(cid:13) (cid:13) A s
+(cid:13)
+= (cid:13) (cid:13)T f +T g (cid:13) (cid:13) A s ≤ (cid:13) (cid:13)T f (cid:13) (cid:13) A s +(cid:13) (cid:13)T g (cid:13) (cid:13) A s = ∥f∥ A s ◦HL0 +∥g∥ A s ◦HL0 ,
+∥f∥ A◦HL0 = 0 ⇒ (cid:13) (cid:13)T f (cid:13) (cid:13) A = 0 ⇒ T f = 0 ⇒ f = T f ◦δ X = 0.
+
+[PAGE 6]
+6 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+Using [5, Proposition 2.3 (c)], the fact that [A,∥·∥ ] is an s-normed operator ideal and Theorem
+(cid:13) (cid:13) (cid:13) (cid:13) A
+1.7,wededucethat L(f) = (cid:13) (cid:13)T f (cid:13) (cid:13) ≤ (cid:13) (cid:13)T f (cid:13) (cid:13) A = ∥f∥ A◦HL0 forall f ∈ A◦HL 0 .
+(I2-N2): Let h ∈ HL (B ) and y ∈ Y. It is easy to prove that h·y ∈ HL (B ,Y) with L(h·y) =
+0 X 0 X
+L(h)∥y∥. NotethatT = T ·ysinceT ·y ∈ L(G (B ),Y)and
+h·y h h 0 X
+(h·y)(x) = h(x)y = T (δ (x))y = (T ·y)(δ (x)) = ((T ·y)◦δ )(x)
+h X h X h X
+for all x ∈ B . By the ideal property of [A,∥ · ∥ ], we have that T ∈ A(G (B ),Y) with
+(cid:13) (cid:13) X A h·y 0 X
+(cid:13) (cid:13)T h·y (cid:13) (cid:13) A = ∥T h ∥∥y∥ = L(h)∥y∥. Hence h · y ∈ A ◦ HL 0 (B X ,Y) with ∥h·y∥ A◦HL0 = L(h)∥y∥ by
+Theorem1.7.
+(I3-N3): Let W,Z be complex Banach spaces, f ∈ A ◦ HL (B ,Y), T ∈ L(Y,W) and g ∈
+0 X
+HL (B ,B ). In light of [5, p. 3033], we can take gˆ := T ∈ L(G (B ),G (B )) such that
+0 Z X δY ◦g 0 Z 0 X
+gˆ ◦δ = δ ◦gwith∥gˆ∥ = L(g). Notethat
+Z X
+T ◦ f ◦g = T ◦(T ◦δ )◦g = (T ◦T ◦gˆ)◦δ ,
+f X f Z
+where T ◦T ◦gˆ ∈ A(G (B ),W) by the ideal property of A and δ ∈ HL (B ,G (B )). Hence,
+f 0 Z Z 0 Z 0 Z
+T ◦ f ◦g ∈ A◦HL (B ,W)and
+0 Z
+∥T ◦ f ◦g∥ ≤ ∥T ◦T ◦gˆ∥ L(δ ) ≤ ∥T∥∥T ∥ ∥gˆ∥ = ∥T∥∥f∥ L(g).
+A◦HL0 f A Z f A A◦HL0
+Hence, [A ◦ HL ,∥·∥ ] is an s-normed holomorphic Lipschitz ideal. To see that the s-
+0 A◦HL0
+norm ∥·∥ is complete whenever ∥·∥ is so, it suffices to note that f (cid:55)→ T is an isometric
+A◦HL0 A f
+isomorphism from (A ◦ HL (B ,Y),∥·∥ ) onto (A(G (B ),Y),∥·∥ ) by [5, Proposition 2.3
+0 X A◦HL0 0 X A
+(c)]andTheorem1.7.
+Assumethat[A,∥·∥]isclosedandletusshowthatsois[A◦HL ,∥·∥ ]. Let f ∈ HL (B ,Y)
+0 A◦HL0 0 X
+and let (f ) be a sequence in A ◦ HL (B ,Y) satisfying lim L(f − f) = 0. By Theorem
+n 0 X n→∞ n
+1.7 and [5, Proposition 2.3 (c)], we have that T ∈ A(G (B ),Y) and ∥T − T ∥ = ∥T ∥ =
+fn 0 X fn f fn −f
+L(f − f) → 0asn → ∞. HenceT ∈ A(G (B ),Y)andreapplyingTheorem1.7weconcludethat
+n f 0 X
+f ∈ A◦HL (B ,Y).
+0 X
+Finally, to prove the regularity, let us suppose that [A,∥·∥ ] is regular. Let f ∈ HL (B ,Y) and
+A 0 X
+assumethatκ ◦ f ∈ A◦HL (B ,Y∗∗). Clearly,T = κ ◦T . SinceT ∈ A(G (B ),Y∗∗)by
+Y 0 X κY ◦f Y f κY ◦f 0 X
+Theorem 1.7 and [A,∥·∥ ] is regular, it follows that T ∈ A(G (B ),Y) with ∥T ∥ = ∥κ ◦T ∥ .
+A f 0 X f A Y f A
+Hence, f ∈ A◦HL (B ,Y)and
+0 X
+∥f∥ = ∥T ∥ = ∥κ ◦T ∥ = ∥T ∥ = ∥κ ◦ f∥ .
+A◦HL0 f A Y f A κY ◦f A Y A◦HL0
+□
+1.3. Dual ideal of holomorphic Lipschitz mappings. Let [A,∥·∥ ] be an s-normed operator
+A
+ideal. Following[22,4.2],[Adual,∥·∥ ]determinesan s-normedoperatorideal,–calledthedual
+Adual
+idealofA–,whosecomponentsarethespaces
+Adual(X,Y) = {T ∈ L(X,Y) : T∗ ∈ A(Y∗,X∗)}
+foranyBanachspaces X andY,equippedwiththe s-normgivenby
+∥T∥ = ∥T∗∥ (T ∈ Adual(X,Y)).
+Adual A
+The introduction of a version of this concept for ideals of holomorphic Lipschitz maps requires
+anequivalentofthenotionofadjointoperatorinthissetting,asfollows.
+Definition 1.9. Given f ∈ HL (B ,Y), the holomorphic Lipschitz transpose of f is the map
+0 X
+ft: Y∗ → HL (B )givenby ft(y∗) = y∗ ◦ f forally∗ ∈ Y∗.
+0 X
+
+[PAGE 7]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 7
+To show that ft satisfies the desired properties, let us recall that HL (B ) is isometrically iso-
+0 X
+morphictoG (B )∗ throughoutthemapΛ : HL (B ) → G (B )∗ definedas
+0 X X 0 X 0 X
+Λ (g) = T (g ∈ HL (B )).
+X g 0 X
+Proposition 1.10. Let f ∈ HL (B ,Y). Then ft ∈ L(Y∗,HL (B )) with ∥ft∥ = L(f) and ft =
+0 X 0 X
+Λ−1 ◦(T )∗.
+X f
+Proof. Giveny∗ ∈ Y∗,notethat(y∗◦ f)(0) = 0andy∗◦ f ∈ H∞(B ,Y)with(y∗◦ f)′ = y∗◦ f′ and
+X
+∥y∗ ◦ f∥ ≤ ∥y∗∥∥f∥ . Moreover,forall x,y ∈ B with x (cid:44) y,wehave
+∞ ∞ X
+|(y∗ ◦ f)(x)−(y∗ ◦ f)(y)| ∥f(x)− f(y)∥
+≤ ∥y∗∥ ≤ ∥y∗∥L(f),
+∥x−y∥ ∥x−y∥
+and thus y∗ ◦ f ∈ HL (B ,Y) with L(y∗ ◦ f) ≤ ∥y∗∥L(f). It follows that ft ∈ L(Y∗,HL (B ))
+0 X 0 X
+with ∥ft∥ ≤ L(f). On the other hand, let ε ∈ (0,L(f)) and consider x,y ∈ B satisfying ∥f(x) −
+X
+f(y)∥/∥x−y∥ > L(f)−ε. By the Hahn–Banach Theorem, there is z∗ ∈ Y∗ with ∥z∗∥ = 1 such that
+|z∗(f(x)− f(y))| = ∥f(x)− f(y)∥. Thus,
+L(ft(y∗)) L(z∗ ◦ f) |z∗(f(x))−z∗(f(y))|
+∥ft∥ ≥ sup ≥ ≥
+∥y∗∥ ∥z∗∥ ∥x−y∥
+y∗(cid:44)0
+∥f(x)− f(y)∥
+= > L(f)−ε.
+∥x−y∥
+Justdoingε → 0weconcludethat∥ft∥ = L(f). Furthermore,
+⟨(Λ ◦ ft)(y∗),δ (x)⟩ = ⟨Λ (y∗ ◦ f),δ (x)⟩ = ⟨T ,δ (x)⟩
+X X X X y∗◦f X
+= ⟨y∗ ◦T ,δ (x)⟩ = ⟨(T )∗(y∗),δ (x)⟩
+f X f X
+forally∗ ∈ Y∗ and x ∈ B . SinceG (B ) = lin(δ (B )),weconcludethat ft = Λ−1 ◦(T )∗. □
+X 0 X X X X f
+HL (B ,Y) can be identified with the subspace of L(Y∗,HL (B )) consisting of all weak*-to-
+0 X 0 X
+weak*continuouslinearoperatorsfromY∗ intoHL (B )).
+0 X
+Corollary 1.11. The correspondence f (cid:55)→ ft is an isometric isomorphism from HL (B ,Y) onto
+0 X
+L((Y∗,w∗);(HL (B ),w∗)).
+0 X
+Proof. Let f ∈ HL (B ,Y). Hence ft = Λ−1 ◦(T )∗ ∈ L((Y∗,w∗);(HL (B )),w∗) by Proposition
+0 X X f 0 X
+1.10 and [21, Theorem 3.1.11]. We have ||ft|| = L(f), and in order to prove that the map in the
+statement is onto, let T ∈ L((Y∗,w∗);(HL (B )),w∗). Then Λ ◦ T ∈ L((Y∗,w∗);(G (B )∗,w∗))
+0 X X 0 X
+and therefore S∗ = Λ ◦ T for some S ∈ L(G (B ),Y). By [5, Proposition 2.3 (c)], there exists
+X 0 X
+f ∈ HL (B ,Y)suchthatT = S andweconcludethatT = Λ−1 ◦(T )∗ = ft. □
+0 X f X f
+WenowintroduceanotionofholomorphicLipschitzdualidealofanoperatoridealasdesired.
+Definition 1.12. Let [A,∥·∥ ] be an s-normed operator ideal. Given complex Banach spaces X
+A
+andY,define
+AHL0-dual(B ,Y) = {f ∈ HL (B ,Y): ft ∈ A(Y∗,HL (B ))},
+X 0 X 0 X
+and
+∥f∥ = ∥ft∥ (f ∈ AHL0-dual(B ,Y)).
+AHL0-dual A X
+The pair [AHL0-dual,∥·∥
+AHL0-dual
+] is an s-normed operator ideal of composition type called the
+holomorphicLipschitzdualidealofA. Tobemoreprecise,wehavethefollowing.
+Theorem1.13. Let[A,∥·∥ ]bean s-normedoperatorideal. Then
+A
+[AHL0-dual,∥·∥ ] = [Adual ◦HL ,∥·∥ ].
+AHL0-dual 0 Adual◦HL0
+
+[PAGE 8]
+8 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+Proof. If f ∈ AHL0-dual(B ,Y), then ft ∈ A(Y∗,HL (B )). By [5, Proposition 2.3 (c)], there exists
+X 0 X
+T ∈ L(G (B ),Y) such that f = T ◦ δ . Since (T )∗ = Λ ◦ ft by Proposition 1.10, the ideal
+f 0 X f X f X
+propertyofAallowsustoensurethat(T )∗ ∈ A(Y∗,G (B )∗)with∥(T )∗∥ ≤ ∥Λ ∥∥ft∥ = ∥ft∥ .
+f 0 X f A X A A
+Hence,T ∈ Adual(G (B ),Y)with∥T ∥ = ∥(T )∗∥ . Weconcludethat f ∈ Adual◦HL (B ,Y)
+f 0 X f Adual f A 0 X
+with∥f∥ = ∥T ∥ byTheorem2.4andthus∥f∥ ≤ ∥f∥ .
+Adual◦HL0 f Adual Adual◦HL0 AHL0-dual
+Conversely,if f ∈ Adual◦HL (B ,Y),then f = T◦h,whereT ∈ Adual(Z,Y)andh ∈ HL (B ,Z)
+0 X 0 X
+forsomecomplexBanachspaceZ. Noticethat ft = ht ◦T∗ since
+ft(y∗) = (T ◦h)t(y∗) = y∗ ◦(T ◦h) = (y∗ ◦T)◦h
+= T∗(y∗)◦h = ht(T∗(y∗)) = (ht ◦T∗)(y∗)
+for all y∗ ∈ Y∗. Hence ft ∈ A(Y∗,HL (B )) by the ideal property of A since T∗ ∈ A(Y∗,Z∗).
+0 X
+Therefore f ∈ AHL0-dual(B ,Y),andfromtheinequality
+X
+∥f∥ = ∥ft∥ = ∥ht ◦T∗∥ ≤ ∥ht∥∥T∗∥ = L(h)∥T∥ ,
+AHL0-dual A A A Adual
+weinferthat∥f∥ ≤ ∥f∥ bytakingtheinfimumoverallsuchrepresentationsof f. □
+AHL0-dual Adual◦HL0
+2. A-CompactholomorphicLipschitzmappings
+Following the comments in [20, p. 1094], the original definitions of A-compactness and its
+measure m were given in [8, 19] for normed operator ideals, but they can be easily extended for
+A
+s-normedoperatoridealswith s ∈ (0,1]andtheirpropertiesalsoholdwithslightmodifications.
+Given an s-normed operator ideal A, our aim in this section is to introduce a variant for holo-
+morphic Lipschitz maps of the concept of A-compact linear operators between Banach spaces
+[8,19]. Towardsthisend,wedenotetheLipschitzimageofamap f : B → Y by
+X
+(cid:40) (cid:41)
+f(x)− f(y)
+Im (f) := : x,y ∈ B , x (cid:44) y ⊆ Y.
+L ∥x−y∥ X
+Notice that f is Lipschitz if and only if Im (f) is a bounded subset of Y. This motivates the
+L
+following.
+Definition2.1. Let[A,∥·∥ ]bean s-normedoperatorideal. GivencomplexBanachspaces X and
+A
+Y, a map f ∈ HL (B ,Y) is said to be A-compact holomorphic Lipschitz if Im (f) is a relatively
+0 X L
+A-compact subset of Y. If we denote by HLKA(B ,Y) the set of all A-compact holomorphic
+0 X
+Lipschitzmapsfrom B intoY,wedefine
+X
+∥f∥ = m (Im (f)) (f ∈ HLKA(B ,Y)).
+HL KA A L 0 X
+0
+The following characterizations of A-compact holomorphic Lipschitz maps are immediate in
+lightof[8,Lemma1.1andTheorem1.1].
+Letusrecall(see[8,Definition1.2andLemma1.2])thatasequence(x )∞ inXiscalledA-null
+n n=1
+if there is a Banach space Y, an operator T ∈ A(Y,X) and a null sequence (y )∞ in Y satisfying
+n n=1
+that x = T(y )foralln ∈ N.
+n n
+Proposition2.2. Let[A,∥·∥ ]bean s-normedoperatorideal. Thefollowingareequivalent:
+A
+(i) f ∈ HLKA(B ,Y).
+0 X
+(ii) ThereareacomplexBanachspaceZ andanoperatorT ∈ A(Z,Y)sothatforeveryε > 0,
+thereexists(yε)kε inY suchthatIm (f) ⊆ (cid:83) kε {yε +εT(B )}.
+j j=1 L j=1 j Z
+(iii) ThereisanA-nullsequence(y )∞ inY sothatIm (f) ⊆ co((y )∞ ).
+n n=1 L n n=1
+□
+
+[PAGE 9]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 9
+We also omit the proof of the following since it is a direct application of [19, Theorem 1.2,
+Proposition1.8andCorollary1.9].
+Proposition2.3. Let[A,∥·∥ ]bean s-normedoperatorideal. Thefollowingareequivalent:
+A
+(i) f ∈ HLKA(B ,Y).
+0 X
+(ii) There are a complex Banach space Z, two operators T ∈ A(Z,Y) and R ∈ F(ℓ ,Z) and a
+1
+relativelycompactset K ⊆ B sothatIm (f) ⊆ (T ◦R)(K).
+ℓ1 L
+(iii) ThereareanoperatorT ∈ A(ℓ ,Y)andarelativelycompactsetK ⊆ B sothatIm (f) ⊆
+1 ℓ1 L
+T(K).
+K
+(iv) f ∈ HL A◦F(B ,Y).
+0 X
+Insuchacase,wehave
+∥f∥ = inf{∥T∥ ∥R∥ : T ∈ A(Z,Y), R ∈ F(ℓ ,Z), K ⊆ B , Im (f) ⊆ (T ◦R)(K)}
+HL KA A 1 ℓ1 L
+0
+= inf{∥T∥ : T ∈ A(ℓ ,Y), K ⊆ B , Im (f) ⊆ T(K)}
+A 1 ℓ1 L
+= m (Im (f)).
+A◦F L
+□
+Another useful characterization of A-compact holomorphic Lipschitz mappings can be estab-
+lishedintermsoftheirlinearizations. Compareittoitspolynomialversion[26,Proposition1].
+Theorem 2.4. Let [A,∥·∥ ] be an s-normed operator ideal and f ∈ HL (B ,Y). The following
+A 0 X
+areequivalent:
+(i) f belongstoHLKA(B ,Y).
+0 X
+(ii) T belongstoK (G (B ),Y).
+f A 0 X
+In such a case, ∥f∥ = ∥T ∥ . As a consequence, f (cid:55)→ T is an isometric isomorphism from
+HL KA f KA f
+0
+(HLKA(B ,Y),∥·∥ )onto(K (G (B ),Y),∥·∥ ).
+0 X HL KA A 0 X KA
+0
+Proof. Notefirstthatanapplicationof[5,Propositions2.3and2.6]yieldstherelations:
+Im (f) = T (Im (δ )) ⊆ T (abco(Im (δ ))) = T (B )
+L f L X f L X f G 0(BX)
+⊆ abco(T (Im (δ ))) = abco(Im (f)).
+f L X L
+(i) ⇒ (ii): If f ∈ HLKA(B ,Y), then Im (f) is a relatively A-compact subset of Y. A look
+0 X L
+at [20, p. 1094] shows that abco(Im (f)) is relatively A-compact in Y with m (abco(Im (f))) =
+L A L
+m (Im (f)). Hence there exist a complex Banach space Z, an operator T ∈ A(Z,X) and a com-
+A L
+pact set M ⊆ Z such that abco(Im (f)) ⊆ T(M). By the second inclusion in the above chain of
+L
+relations,weobtainthatT (B ) ⊆ T(M)andthusT (B )isrelativelyA-compactinY and
+f G 0(BX) f G 0(BX)
+m (T (B )) ≤ m (abco(Im (f))). ThereforeT ∈ K (G (B ),Y)and
+A f G 0(BX) A L f A 0 X
+∥T ∥ = m (T (B )) ≤ m (Im (f)) = ∥f∥ .
+f KA A f G 0(BX) A L HL KA
+0
+(ii) ⇒ (i): AssumethatT ∈ K (G (B ),Y),thatis,T (B )isarelativelyA-compactsubset
+f A 0 X f G 0(BX)
+of Y. Now, by the first inclusion in the cited chain, it follows that Im (f) is relatively A-compact
+L
+inY withm (Im (f)) ≤ m (T (B )),thatis, f ∈ HLKA(B ,Y)and∥f∥ ≤ ∥T ∥ .
+A L A f G 0(BX) 0 X HL KA f KA
+0
+Applying what we have just proved and [5, Proposition 2.3 (c)], the last assertion of the state-
+mentisdeduced. □
+
+[PAGE 10]
+10 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+ThecombinationofTheorems1.7and2.4showsthat[HLKA,∥·∥ ]isan s-normedholomor-
+0 HL KA
+0
+phic Lipschitz ideal of composition type which inherits the properties of [K ,∥·∥ ] by Corollary
+A KA
+1.8.
+Corollary2.5. Let[A,∥·∥ ]bean s-normedoperatorideal. Then
+A
+[HLKA,∥·∥ ] = [K ◦HL ,∥·∥ ].
+0 HL KA A 0 KA◦HL0
+0
+Moreover,[HLKA,∥·∥ ]is s-Banach(resp.,regular)whenever[K ,∥·∥ ]isso. □
+0 HL KA A KA
+0
+Let [A,∥·∥ ] be an s-normed operator ideal. Recall by [22, 4.7 and 8.5] that the surjective hull
+A
+ofAisdefinedforanyBanachspaces X andY by
+Asur(X,Y) = {T ∈ L(X,Y): T ◦Q ∈ A(ℓ (B ),Y)},
+X 1 X
+where Q : ℓ (B ) → X isthecanonicalmetricsurjectiondefinedby
+X 1 X
+(cid:88) (cid:16) (cid:17)
+Q ((λ ) ) = λ x (λ ) ∈ ℓ (B ) .
+X x x∈BX x x x∈BX 1 X
+x∈BX
+Moreover,[Asur,∥·∥ ]generatesan s-normedoperatoridealifweset
+Asur
+∥T∥ = ∥T ◦Q ∥ (T ∈ Asur(X,Y)).
+Asur X A
+MoredescriptionsofA-compactholomorphicLipschitzmappingscanbegivenbycomposition
+withbothK and(A◦F)sur.
+A◦F
+Corollary2.6. Let[A,∥·∥ ]bea s-Banachoperatorideal. Then
+A
+[HLKA,∥·∥ ] = [K ◦HL ,∥·∥ ]
+0 HL 0 KA A◦F 0 K A◦F ◦HL0
+= [(A◦F)sur ◦HL ,∥·∥ ].
+0 (A◦F)sur◦HL0
+Proof. Let f ∈ HL (B ,Y). Just applying Theorem 2.4, Theorem 1.7 and [19, Proposition 2.1],
+0 X
+wehave
+f ∈ HLKA(B ,Y) ⇔ T ∈ K (G (B ),Y)
+0 X f A 0 X
+⇔ f ∈ K ◦HL (B ,Y)
+A 0 X
+⇔ f ∈ K ◦HL (B ,Y)
+A◦F 0 X
+⇔ f ∈ (A◦F)sur ◦HL (B ,Y),
+0 X
+and
+∥f∥ = ∥T ∥ = ∥f∥ = ∥f∥ = ∥f∥ .
+HL KA f KA KA◦HL0 K A◦F ◦HL0 (A◦F)sur◦HL0
+0 □
+Applying Corollary 2.5, [19, Corollary 2.4] and Theorem 1.13, we also can describe the holo-
+morphic Lipschitz ideal
+HLKA
+as a dual ideal as follows. A version of this result was established
+0
+inthepolynomialsettingin[26,Proposition2].
+Corollary2.7. Let[A,∥·∥ ]bean s-normedoperatorideal. Then
+A
+[HLKA,∥·∥ ] = [K ◦HL ,∥·∥ ]
+0 HL KA A 0 KA◦HL0
+0
+= [
+(cid:16)
+Kdual
+(cid:17)dual
+◦HL ,∥·∥ ]
+A 0 (K
+A
+dual)dual◦HL0
+= [(Kdual)HL0-dual,∥·∥ ].
+A (Kdual)HL0-dual
+A
+□
+
+[PAGE 11]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 11
+WenowprovidesomecharacterizationsofK-compactholomorphicLipschitzmapsintermsof
+thecontinuityandcompactnessoftheirtransposes.
+From[19,p. 2455],itiswellknownthattherelativelyK-compactandtherelativelyF-compact
+sets coincide with the relatively compact sets and, consequently, [K ,∥·∥ ] = [K,∥·∥] if A =
+A KA
+K,F. Forthisreason,theelementsof
+[HL K K,∥·∥ ] := [HLK,L(·)]
+0 HL KK 0
+0
+will be referred to as compact holomorphic Lipschitz maps. The characterizations given below
+should be compared with [19, Proposition 2.5]. Note that the first equivalence in the next result
+providesaversionofSchauderTheoremforholomorphicLipschitzmaps.
+Theorem2.8. Let f ∈ HL (B ,Y). Thefollowingstatementsareequivalent:
+0 X
+(i) f : B → Y iscompactholomorphicLipschitz.
+X
+(ii) ft: Y∗ → HL (B )iscompact.
+0 X
+(iii) ft: Y∗ → HL (B )isbounded-weak*-to-normcontinuous.
+0 X
+(iv) ft: Y∗ → HL (B )iscompactandbounded-weak*-to-weakcontinuous.
+0 X
+(v) ft: Y∗ → HL (B )iscompactandweak*-to-weakcontinuous.
+0 X
+Proof. (i) ⇔ (ii): Applying Theorem 2.4, the Schauder Theorem, Proposition 1.10 and the ideal
+propertyofK,onehas
+f ∈ HLK(B ,Y) ⇔ T ∈ K(G (B ),Y)
+0 X f 0 X
+⇔ (T )∗ ∈ K(Y∗,G (B )∗)
+f 0 X
+⇔ ft = Λ−1 ◦(T )∗ ∈ K(Y∗,HL (B )).
+X f 0 X
+(i) ⇔ (iii): Similarly,
+f ∈ HLK(B ,Y) ⇔ T ∈ K(G (B ),Y)
+0 X f 0 X
+⇔ (T )∗ ∈ L((Y∗,bw∗);G (B )∗)
+f 0 X
+⇔ ft = Λ−1 ◦(T )∗ ∈ L((Y∗,bw∗);HL (B )),
+X f 0 X
+byTheorem2.4and[21,Theorem3.4.16].
+(iii) ⇔ (iv) ⇔ (v): Itfollowsfrom[16,Proposition3.1]. □
+In the line of Corollary 1.11, the transposition now identifies HLK(B ,Y) with the space of all
+0 X
+bounded-weak*-to-normcontinuouslinearoperatorsfromY∗ intoHL (B ).
+0 X
+Proposition2.9. Thecorrespondence f (cid:55)→ ft isanisometricisomorphismfromHLK(B ,Y)onto
+0 X
+L((Y∗,bw∗);HL (B )).
+0 X
+Proof. Let f ∈ HLK(B ,Y). Then ft ∈ L((Y∗,bw∗);HL (B )) by Theorem 2.8 and ||ft|| = L(f)
+0 X 0 X
+by Proposition 1.10. To prove the surjectivity, take T ∈ L((Y∗,bw∗);HL (B )). Then Λ ◦ T ∈
+0 X X
+L((Y∗,bw∗);G (B )∗). Then κ (γ) ◦ Λ ◦ T ∈ L((Y∗,bw∗);C) for all γ ∈ G (B ) and, by
+0 X G 0(BX) X 0 X
+[21, Theorem 2.7.8], κ (γ) ◦ Λ ◦ T ∈ L((Y∗,w∗);C) for all γ ∈ G (B ), that is, Λ ◦ T ∈
+G 0(BX) X 0 X X
+L((Y∗,w∗);(G (B )∗,w∗))by[21,Corollary2.4.5]. HenceΛ ◦T = S∗forsomeS ∈ L(G (B ),Y).
+0 X X 0 X
+Note that S∗ ∈ L((Y∗,bw∗);G (B )∗) and this means that S ∈ K(G (B ),Y). Now, S = T for
+0 X 0 X f
+some f ∈ HLK(B ,Y)byTheorem2.4. Finally,wehaveT = Λ−1 ◦S∗ = Λ−1 ◦(T )∗ = ft. □
+0 X X X f
+For p ∈ [1,∞), consider the ideals K , N and QN of p-compact operators, right p-nuclear
+p p p
+operators and quasi p-nuclear operators between Banach spaces, respectively (see [9, 10, 23, 24]
+fordefinitionsandproperties).
+
+[PAGE 12]
+12 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+From[19,Remarks1.3and1.7],notethattherelativelyN -compactsetsandtherelativelyK -
+p p
+compact sets coincide with the relatively p-compact sets, and thus [K ,∥·∥ ] = [K ,∥·∥ ] if
+A KA p K p
+A = N ,K .
+p p
+TheapplicationofTheorem2.4,[10,Corollary2.7]andProposition1.10withtheidealproperty
+ofQN providesthefollowingcharacterizationsofN -compactholomorphicLipschitzmaps.
+p p
+Proposition2.10. Let f ∈ HL (B ,Y). Thefollowingassertionsareequivalent:
+0 X
+K
+(i) f ∈ HL p(B ,Y).
+0 X
+(ii) T ∈ K (G (B ),Y).
+f p 0 X
+(iii) (T )∗ ∈ QN (Y∗,G (B )∗).
+f p 0 X
+(iv) ft ∈ QN (Y∗,HL (B )).
+p 0 X
+Insuchacase,∥f∥ = ∥T ∥ = ∥(T )∗∥ = ∥ft∥ forall f ∈ HL K p(B ,Y). □
+HL Kp f K p f QN p QN p 0 X
+0
+3. A-BoundedholomorphicLipschitzmappings
+GivenaBanachoperatorideal[A,∥·∥ ],thepropertyofA-compactnessduetoCarlandStephani
+A
+[8]correspondstoaparticularcaseofthepropertyofA-boundednessintroducedbyStephani[25]
+(seealso[11]).
+For a Banach space X, a set B ⊆ X is said to be A-bounded if there exist a Banach space Z
+and an operator T ∈ A(Z,Y) such that B ⊆ T(B ). We denote by C (X) the collection of all
+Z A
+A-bounded subsets B of X. In such a case, a measure of the size of A-boundedness of B can be
+givenbyn (K) = inf{∥T∥ },wheretheinfimumistakenoverallsuchZ andT asabove.
+A A
+Furthermore,anoperatorT ∈ L(X,Y)issaidtobeA-boundedwheneverT(B )isanA-bounded
+X
+subset of Y. The set of all such operators is denoted as C (X,Y), and [C ,∥ · ∥ ] is a Banach
+A A CA
+operatoridealwiththenorm
+∥T∥ = n (T(B )) (T ∈ C (X,Y)).
+CA A X A
+TheversionofA-boundedlinearoperatorsforholomorphicLipschitzmapsreadsasfollows.
+Definition 3.1. Let [A,∥·∥ ] be an s-normed operator ideal. Given complex Banach spaces X
+A
+and Y, a map f ∈ HL (B ,Y) is said to be A-bounded holomorphic Lipschitz if Im (f) is an A-
+0 X L
+bounded subset of Y. If HLCA(B ,Y) stands for the set of all A-bounded holomorphic Lipschitz
+0 X
+mapsfrom B intoY,weset
+X
+∥f∥ = n (Im (f)) (f ∈ HLCA(B ,Y)).
+HL CA A L 0 X
+0
+A proof similar to that Theorem 2.4 provides us the following result. See [11] for a complete
+listofclosedoperatoridealswhicharesurjective.
+Theorem3.2. Let[A,∥·∥ ]beaclosed(inthetopologyoftheoperatornorm) s-normedsurjective
+A
+idealand f ∈ HL (B ,Y). Thefollowingareequivalent:
+0 X
+(i) f belongstoHLCA(B ,Y).
+0 X
+(ii) T belongstoC (G (B ),Y).
+f A 0 X
+In such a case, ∥f∥ = ∥T ∥ . As a consequence, f (cid:55)→ T is an isometric isomorphism from
+HL CA f CA f
+0
+(HLCA(B ,Y),∥·∥ )onto(C (G (B ),Y),∥·∥ ). □
+0 X HL CA A 0 X CA
+0
+Proof. FromtheproofofTheorem2.4,onehasthat
+Im (f) ⊆ T (B ) ⊆ abco(Im (f)).
+L f G 0(BX) L
+
+[PAGE 13]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 13
+(i) ⇒ (ii): If f ∈ HLCA(B ,Y), then Im (f) is an A-bounded subset of Y. By [11, Proposition
+0 X L
+3], abco(Im (f)) is A-bounded in Y with n (abco(Im (f))) = n (Im (f)). Hence we can take a
+L A L A L
+complex Banach space Z and an operator T ∈ A(Z,X) such that abco(Im (f)) ⊆ T(B ). Now, the
+L Z
+second inclusion above yields that T (B ) ⊆ T(B ), and thus T (B ) is A-bounded in Y
+f G 0(BX) Z f G 0(BX)
+withn (T (B )) ≤ n (abco(Im (f))). WeconcludethatT ∈ C (G (B ),Y)and
+A f G 0(BX) A L f A 0 X
+∥T ∥ = n (T (B )) ≤ n (Im (f)) = ∥f∥ .
+f CA A f G 0(BX) A L HL CA
+0
+(ii) ⇒ (i): If T ∈ C (G (B ),Y), then T (B ) is an A-bounded subset of Y. Now, the first
+f A 0 X f G 0(BX)
+inclusion above gives that Im (f) is A-bounded in Y with n (Im (f)) ≤ n (T (B )), that is,
+L A L A f G 0(BX)
+f ∈ HLCA(B ,Y)and∥f∥ ≤ ∥T ∥ . □
+0 X HL CA f CA
+0
+Since W-bounded sets coincide with weakly compact sets, the elements of HL C W(B ,Y) :=
+0 X
+HLW(B ,Y)maybecalledweaklycompactholomorphicLipschitz.
+0 X
+ThefollowingresultprovidesversionsofGantmacher,Gantmacher–NakamuraandDavis–Figiel–
+Johnson–Pełczyn´skiTheoremsforweaklycompactholomorphicLipschitzmappings.
+Theorem3.3. Let f ∈ HL (B ,Y). Thefollowingareequivalent:
+0 X
+(i) f : B → Y isweaklycompactholomorphicLipschitz.
+X
+(ii) T : G (B ) → Y isweaklycompact.
+f 0 X
+(iii) ft: Y∗ → HL (B )isweaklycompact.
+0 X
+(iv) ft: Y∗ → HL (B )isweak*-to-weakcontinuous.
+0 X
+(v) There exist a reflexive Banach space Z, an operator T ∈ L(Z,Y) and a mapping g ∈
+HL (B ,Z)suchthat f = T ◦g.
+0 X
+Proof. (i) ⇔ (ii)followsfromTheorem3.2;(ii) ⇔ (iii)byGantmacherTheorem,Proposition1.10
+andtheidealpropertyofW;and(iii) ⇔ (iv)byGantmacher–NakamuraTheorem.
+If (ii) holds, then the Davis–Figiel–Johnson–Pełczyn´ski Theorem provides a reflexive Banach
+spaceZ andoperatorsR ∈ L(Z,Y)andS ∈ L(G (B ),Z)suchthatT = R◦S. By[5,Proposition
+0 X f
+2.3 (c)], we can find a map g ∈ HL (B ,Z) such that S = T . Hence T = R ◦ T = T , this
+0 X g f g R◦g
+implies that f = R ◦ g, and this proves (v). Finally, (v) implies (i) because Im (f) = R(Im (g)),
+L L
+where R is weak-to-weak continuous by [21, Theorem 2.5.11] and Im (g) is relatively weakly
+L
+compactinY sinceitisaboundedsubsetofthereflexiveBanachspaceY. □
+Motivated by the closed surjective ideals of Rosenthal, Banach–Saks or Asplund operators (see
+[11]andthereferencesthereinforthedefinitionsandmainproperties),weintroducetheassociate
+holomorphicLipschitzmaps.
+Definition 3.4. Given complex Banach spaces X and Y, a map f ∈ HL (B ,Y) is said to be
+0 X
+Rosenthal (resp., Banach–Saks, Asplund) if Im (f) is a Rosenthal (resp., Banach–Saks, Asplund)
+L
+subsetofY.
+WithaproofsimilartothatofTheorem3.3,wemayobtainthefollowing.
+Theorem3.5. Let f ∈ HL (B ,Y). Thefollowingareequivalent:
+0 X
+(i) f : B → Y isaRosenthal(resp.,Banach–Saks,Asplund)holomorphicLipschitzmap.
+X
+(ii) T : G (B ) → Y isaRosenthal(resp.,Banach–Saks,Asplund)operator.
+f 0 X
+(iii) There exist a Banach space Z which contains a copy of ℓ (resp., has the Banach–Saks
+1
+property, is Asplund), an operator T ∈ L(Z,Y) and a mapping g ∈ HL (B ,Z) such that
+0 X
+f = T ◦g.
+
+[PAGE 14]
+14 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+□
+We next identify HLW(B ,Y) with the space of all weak*-to-weak continuous linear operators
+0 X
+fromY∗ intoHL (B ).
+0 X
+Proposition3.6. Thecorrespondence f (cid:55)→ ft isanisometricisomorphismfromHLW(B ,Y)onto
+0 X
+L((Y∗,w∗);(HL (B ),w)).
+0 X
+Proof. We only need to show that such map is surjective. Let T ∈ L((Y∗,w∗);(HL (B ),w)).
+0 X
+ThenΛ ◦T ∈ L((Y∗,w∗);(G (B )∗,w))andthislastsetiscontainedinL((Y∗,w∗);(G (B )∗,w∗)).
+X 0 X 0 X
+It follows that Λ ◦ T = S∗ for some S ∈ L(G (B ),Y). Hence S∗ ∈ L((Y∗,w∗);(G (B )∗,w))
+X 0 X 0 X
+and, by the Gantmacher–Nakamura Theorem, S ∈ W(G (B ),Y). Now, S = T for some f ∈
+0 X f
+HLW(B ,Y)byTheorem3.3. Finally,T = Λ−1 ◦S∗ = Λ−1 ◦(T )∗ = ft,asdesired. □
+0 X X X f
+In some cases we also can identify the holomorphic little Lipschitz space Hl (B ,Y) with the
+0 X
+spaceofbounded-weak*-to-normcontinuouslinearoperatorsfromY∗ toHl (B ). Initsproofwe
+0 X
+willapplythefollowingcriterionforcompactnessinHl (B ).
+0 X
+Lemma 3.7. Let X be a finite dimensional complex Banach space. A set K ⊆ Hl (B ) is compact
+0 X
+ifandonlyifitisclosed,bounded,andsatisfies
+|f(x)− f(y)|
+lim sup = 0.
+∥x−y∥→0 f∈K ∥x−y∥
+Proof. Supposethat K ⊆ Hl (B )iscompact. Clearly, K isclosedandbounded. Letε > 0andwe
+0 X
+can assume that K ⊆ ∪n B(f ,ε/2) with f ,..., f ∈ K for some n ∈ N. There exists δ > 0 such
+k=1 k 1 n
+that
+|f (x)− f (y)| ε
+k k
+<
+∥x−y∥ 2
+whenever x,y ∈ B with0 < ∥x−y∥ < δandk ∈ {1,...,n}. If f ∈ K,wehavethat L(f − f ) < ε/2
+X k
+forsomek ∈ {1,...,n}andthus
+|f(x)− f(y)| |f (x)− f (y)|
+≤ L(f − f )+ k k < ε
+∥x−y∥ k ∥x−y∥
+if x,y ∈ B with0 < ∥x−y∥ < δ,andthisestablishesthatthelimitinthestatementis0.
+X
+Conversely,assumethat K isaclosedboundedsubsetofHl (B )suchthat
+0 X
+|f(x)− f(y)|
+lim sup = 0.
+∥x−y∥→0 f∈K ∥x−y∥
+Let(f )beasequenceinK. ByMontel’sTheoremand[15,Lemma2.5]thereexistsasubsequence
+n
+(f ) which converges pointwise on B (in fact, uniformly on compact subsets of B ) to some
+nk X X
+function f ∈ HL (B ). Letε > 0. Thereisaδ > 0suchthatforallk ∈ N,
+0 X
+|f (x)− f (y)| ε
+nk nk
+<
+∥x−y∥ 2
+if x,y ∈ B with0 < ∥x−y∥ < δ,takinglimitswithk → ∞yields
+X
+|f(x)− f(y)| ε
+≤
+∥x−y∥ 2
+if x,y ∈ B with0 < ∥x−y∥ < δ,andthus
+X
+|(f − f)(x)−(f − f)(y)|
+nk nk
+< ε
+∥x−y∥
+
+[PAGE 15]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 15
+if x,y ∈ B with0 < ∥x−y∥ < δ. Ontheotherhand,sincetheset
+X
+K = {(x,y) ∈ B × B : ∥x−y∥ ≥ δ}
+δ X X
+iscompactin X2 withtheproducttopology,thereexistsk ∈ Nsuchthatifk ≥ k ,then
+0 0
+(cid:12) (cid:12) ε
+(cid:12) (cid:12)f nk (x)− f(x) (cid:12) (cid:12) < δ
+2
+forall x ∈ B suchthat(x,y) ∈ K forsomey ∈ B . Therefore,forallk ≥ k ,wehavethat
+X δ X 0
+|(f − f)(x)−(f − f)(y)|
+nk nk
+< ε
+∥x−y∥
+if x,y ∈ B and ∥x−y∥ ≥ δ. It follows that L(f − f) ≤ ε for all k ≥ k . By the arbitrariness of ε,
+X nk 0
+wededucethatlim L(f − f) = 0. Since K isclosed,itfollowsthat f ∈ K. Thisprovesthat K
+k→∞ nk
+iscompact. □
+Theorem 3.8. If X is a finite dimensional complex Banach space, then f (cid:55)→ ft is an isometric
+isomorphismfromHl (B ,Y)ontoL((Y∗,bw∗);Hl (B )).
+0 X 0 X
+Proof. Let f ∈ Hl (B ,Y). Weclaimthat ft ∈ L((Y∗,bw∗);Hl (B )). Indeed,notefirstthat
+0 X 0 X
+∥f(x)− f(y)∥ |y∗(f(x)− f(y))| |ft(y∗)(x)− ft(y∗)(y)|
+= sup = sup
+∥x−y∥ ∥x−y∥ ∥x−y∥
+y∗∈B Y∗ y∗∈B Y∗
+for every x,y ∈ X with x (cid:44) y. For each y∗ ∈ B , it follows that ft(y∗) ∈ Hl (B ) with L(ft(y∗)) ≤
+Y∗ 0 X
+L(f). Hence ft(B )isaboundedsubsetofHl (B ),andsince
+Y∗ 0 X
+|ft(y∗)(x)− ft(y∗)(y)| ∥f(x)− f(y)∥
+lim sup = lim = 0,
+∥x−y∥→0y∗∈B
+Y∗
+∥x−y∥ ∥x−y∥→0 ∥x−y∥
+Lemma 3.7 assures that ft(B ) is relatively compact in Hl (B ), that is, ft ∈ K(Y∗,Hl (B )).
+Y∗ 0 X 0 X
+Moreover, ft belongstoL((Y∗,w∗);(HL (B ),w∗))byCorollary1.11. Hence
+0 X
+Λ ◦ ft ∈ K(Y∗,G (B )∗)∩L((Y∗,w∗);(G (B )∗,w∗)).
+X 0 X 0 X
+Then there is an S ∈ L(G (B ),Y) for which S∗ = Λ ◦ ft. Thus S∗ ∈ K(Y∗,G (B )∗) and, by
+0 X X 0 X
+the Schauder Theorem, S ∈ K(G (B ),Y). Then ft = Λ−1 ◦ S∗ ∈ L((Y∗,bw∗);HL (B )). Since
+0 X X 0 X
+ft(Y∗) ⊆ Hl (B ),ourclaimisproved.
+0 X
+By Proposition 1.10, the mapping of the statement is a linear isometry. To prove that it is onto,
+let T ∈ L((Y∗,bw∗);Hl (B )). By Proposition 2.9, there is a f ∈ HLK(B ,Y) such that T = ft.
+0 X 0 X
+Wenowshow f ∈ Hl (B ,Y). SinceT ∈ K(Y∗,HL (B ))byTheorem2.8andT(Y∗) ⊆ Hl (B ),
+0 X 0 X 0 X
+wededucethatT ∈ K(Y∗,Hl (B )). ThenLemma3.7yields
+0 X
+∥f(x)− f(y)∥ |y∗(f(x)− f(y))|
+lim = lim sup
+∥x−y∥→0 ∥x−y∥ ∥x−y∥→0y∗∈B
+Y∗
+∥x−y∥
+|T(y∗)(x)−T(y∗)(y)∥
+= lim sup = 0,
+∥x−y∥→0y∗∈B
+Y∗
+∥x−y∥
+andthus f ∈ Hl (B ,Y). □
+0 X
+WefinishthispaperwithotherelementarysubclassesofholomorphicLipschitzmaps.
+Definition 3.9. A map f ∈ HL (B ,Y) is said to have finite-rank if lin(Im (f)) is a finite dimen-
+0 X L
+sional subspace of Y. The dimension of this space will be denoted by HL -rank(f), and the set of
+0
+allsuchmapsbyHLF(B ,Y).
+0 X
+A map f ∈ HL (B ,Y) is said to be approximable if it is the limit in the Lipschitz norm L(·) of
+0 X
+asequenceoffinite-rankholomorphicLipschitzmapsofHL (B ,Y).
+0 X
+
+[PAGE 16]
+16 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+We denote by HLF(B ,Y) and HLF(B ,Y) the spaces of finite-rank holomorphic Lipschitz
+0 X 0 X
+mapsandapproximableholomorphicLipschitzmaps f from B intoY suchthat f(0) = 0,respec-
+X
+tively.
+Applying both linearization and transposition, we describe finite-rank holomorphic Lipschitz
+mapsasfollows.
+Theorem3.10. Let f ∈ HL (B ,Y). Thefollowingassertionsareequivalent:
+0 X
+(i) f ∈ HLF(B ,Y).
+0 X
+(ii) T ∈ F(G (B ),Y).
+f 0 X
+(iii) ft ∈ F(Y∗,HL (B )).
+0 X
+Insuchacase,wehave
+HL -rank(f) = rank(T ) = rank(ft).
+0 f
+Moreover,themaps f (cid:55)→ T and f (cid:55)→ ft areisometricisomorphismsfrom(HLF(B ,Y),L(·))onto
+f 0 X
+(F(G (B ),Y),∥·∥)andonto(F(Y∗,HL (B )),∥·∥),respectively.
+0 X 0 X
+Proof. Firstnotethatlin(Im (f)) = lin(f(B )).
+L X
+(i) ⇒ (ii): If f ∈ HLF(B ,Y), then lin(Im (f)) is finite dimensional. Applying [5, Proposition
+0 X L
+2.3(b)-(c)],wededucethat
+T (G (B )) = T (lin(δ (B ))) ⊆ T (lin(δ (B )))
+f 0 X f X X f X X
+= lin(T (δ (B ))) = lin(f(B )) = lin(f(B )),
+f X X X X
+andthusT ∈ F(G (B ),Y)withrank(T ) ≤ HL -rank(f).
+f 0 X f 0
+(ii) ⇒ (i): IfT ∈ F(G (B ),Y),then
+f 0 X
+lin(f(B )) = lin(T (δ (B ))) = T (lin(δ (B )))
+X f X X f X X
+⊆ T (lin(δ (B ))) = T (G (B )),
+f X X f 0 X
+andso f ∈ HLF(B ,Y)withHL -rank(f) ≤ rank(T ).
+0 X 0 f
+(ii) ⇔ (iii) and rank(T ) = rank(ft) follow from Proposition 1.10 and the fact that the operator
+f
+ideal[F,∥·∥]iscompletelysymmetric[22,4.4.7]. □
+AnapplicationofTheorems1.7,1.13and3.10yieldsthefollowing.
+Corollary3.11. Wehave
+[HLF,L(·)] = [F ◦HL ,∥·∥ ] = [Fdual ◦HL ,∥·∥ ] = [FHL0-dual,∥·∥ ].
+0 0 F◦HL0 0 Fdual◦HL0 FHL0-dual
+□
+Theorem 3.10 shows the connection of an approximable holomorphic Lipschitz map with its
+linearization:
+Corollary 3.12. Let f ∈ HL (B ,Y). Then f ∈ HLF(B ,Y) if and only if T ∈ F(G (B ),Y).
+0 X 0 X f 0 X
+Moreover, the map f (cid:55)→ T is an isometric isomorphism from HLF(B ,Y) onto F(G (B ),Y).
+f 0 X 0 X
+□
+NotethatHLF(B ,Y)isalinearsubspaceofHLK(B ,Y). Infact,wehavealittlemore:
+0 X 0 X
+Corollary 3.13. Every approximable holomorphic Lipschitz map from B to Y is compact holo-
+X
+morphicLipschitz.
+
+[PAGE 17]
+A-COMPACTHOLOMORPHICLIPSCHITZMAPPINGS 17
+Proof. Let f ∈ HLF(B ,Y). Thenthereisasequence(f )inHLF(B ,Y)suchthat L(f − f) → 0
+0 X n (cid:13) 0 X(cid:13) (cid:13) (cid:13) n
+as n → ∞. Since T fn ∈ F(G 0 (B X ),Y) by Theorem 3.10 and (cid:13) (cid:13)T fn −T f (cid:13) (cid:13) = (cid:13) (cid:13)T fn −f (cid:13) (cid:13) = L(f n − f) for
+all n ∈ N, we deduce that T ∈ K(G (B ),Y) since [K,∥·∥] is a closed ideal of [L,∥·∥], and so
+f 0 X
+f ∈ HLK(B ,Y)byTheorem2.8. □
+0 X
+LetusrecallthataBanachspaceX hastheapproximationpropertyifgivenacompactsetK ⊆ X
+and ε > 0, there is an operator T ∈ F(X,X) such that ∥T(x)− x∥ < ε for every x ∈ K. We refer to
+[5,Section3]forsomeresultsontheapproximationpropertyofholomorphicLipschitzmaps.
+Grothendieck [12] proved that a dual Banach space X∗ has the approximation property if and
+only if given a Banach space Y, an operator S ∈ K(X,Y) and ε > 0, there is an operator T ∈
+F(X,Y) such that ∥T −S∥ < ε. Since HL (B ) is a dual space, combining the Grothendieck’s
+0 X
+resultwithTheorems2.8and3.10,weproposethenextcharacterization.
+Corollary3.14. HL (B )hastheapproximationpropertyifandonlyif,foreachcomplexBanach
+0 X
+spaceY,ε > 0and f ∈ HLK(B ,Y),thereexistsg ∈ HLF(B ,Y)suchthat L(f −g) < ε. □
+0 X 0 X
+References
+[1] D.Achour,E.DahiaandP.Turco,Lipschitz p-compactmappings,Monatsh.Math.189(2019),no.4,595–609.
+[2] K.Ain,R.LillemetsandE.Oja,Compactoperatorswhicharedefinedbyℓ -spaces,Quaest.Math.35(2012),no.
+p
+2,145–159.
+[3] K.AinandE.Oja,On(p,r)-nullsequencesandtheirrelatives,Math.Nachr.288(2015),1569–1580.
+[4] R.M.Aron,G.Botelho,D.PellegrinoandP.Rueda,Holomorphicmappingsassociatedtocompositionidealsof
+polynomials,AttiAccad.Naz.LinceiRed.LinceiMat.Appl.21(2010),no.3,261–274.
+[5] R.M.Aron,Vero´nicaDimant,LuisC.Garc´ıa-LirolaandManuelMaestre,LinearizationofholomorphicLipschitz
+functions,Math.Nachr.297(2024),no.8,3024–3051.
+[6] R.M.Aron,ManuelMaestreandPilarRueda, p-Compactholomorphicmappings,Rev.R.Acad.Cienc.Exactas
+F´ıs.Nat.Ser.AMat.RACSAM104(2010),no.2,353–364.
+[7] R.M.AronandPilarRueda, p-Compacthomogeneouspolynomialsfromanidealpointofview,Contemp.Math.
+547(2011),61–71.
+[8] B.CarlandI.Stephani,OnA-compactoperators,generalizedentropynumbersandentropyideals,Math.Nachr.
+199(1984),77–95.
+[9] J.M.Delgado,C.Pin˜eiroandE.Serrano,Operatorswhoseadjointsarequasi p-nuclear,Stud.Math.197(2010)
+291–304.
+[10] D.Galicer,S.LassalleandP.Turco,Theidealof p-compactoperators: atensorproductapproach,Stud.Math.
+2828(2012)269–286.
+[11] M.Gonza´lezandJ.Gutie´rrez,Surjectivefactorizationofholomorphicmappings,Comment.Math.Univ.Carolin.
+41(3),469–476(2000).
+[12] A.Grothendieck,Produitstensorielstopologiquesetespacesnucle´aires,Mem.Amer.Math.Soc.16(1955).
+[13] A. Jime´nez-Vargas, On holomorphic mappings with relatively p-compact range, Filomat 37 (2023), no. 24,
+8067–8077.
+[14] A. Jime´nez-Vargas and D. Ruiz-Casternado, (p,q)-Compactness in spaces of holomorphic mappings, Open
+Math.22(2024),no.1,articlenumber: 20230183.
+[15] A. Jime´nez-Vargas and Moise´s Villegas-Vallecillos, Compact composition operators on noncompact Lipschitz
+spaces,J.Math.Anal.Appl.398(2013)221–229
+[16] J.M.Kim,Onspacesofweak*toweakcontinuouscompactoperators,Bull.KoreanMath.Soc.50(1)(2013),
+161–173.
+[17] J. M. Kim, Some results of the K -approximation property for Banach spaces, Glasgow Math. J. 61 (2019)
+A
+545–555
+[18] S.LassalleandP.Turco,On p-compactmappingsandthe p-approximationproperty,J.Math.Anal.Appl.389
+(2012),no.2,1204–1221.
+[19] S. Lassalle and P. Turco, The Banach ideal of A-compact operators and related approximation properties, J.
+Funct.Anal.265(2013),no.10,2452–2464.
+
+[PAGE 18]
+18 A.JIME´NEZ-VARGASANDD.RUIZ-CASTERNADO
+[20] S.LassalleandP.Turco,PolynomialsandholomorphicfunctionsonA-compactsetsinBanachspaces,J.Math.
+Anal.Appl.463(2018),no.2,1092–1108.
+[21] R.E.Megginson,AnintroductiontoBanachspacetheory,Springer-Verlag,NewYork,1998.
+[22] A. Pietsch, Operator ideals, North-Holland Mathematical Library, vol. 20, North-Holland Publishing Co.,
+Amsterdam-NewYork,1980.TranslatedfromGermanbytheauthor.
+[23] R.Ryan,IntroductiontotensorproductsofBanachspaces,SpringerMonographsinMathematicsed.,Springer-
+Verlag,LondonLtd,London,2002.
+[24] D.P.SinhaandA.K.Karn,Compactoperatorswhoseadjointsfactorthroughsubspacesofℓ ,Studia.Math.151
+p
+(2002),17–33.
+[25] I.Stephani,Generatingsystemsofsetsandquotientsofsurjectiveoperatorideals.Math.Nachr.99,13–27(1980).
+[26] P. Turco, A-compact mappings, Rev. R. Acad. Cienc. Exactas F´ıs. Nat. Ser. A Mat. RACSAM 110 (2016),
+863–880.
+(A.Jime´nez-Vargas)DepartamentodeMatema´ticas,UniversidaddeAlmer´ıa,Ctra. deSacramentos/n,04120La
+Can˜adadeSanUrbano,Almer´ıa,Spain
+Emailaddress: ajimenez@ual.es
+(D.Ruiz-Casternado)DepartamentodeMatema´ticas, UniversidaddeAlmer´ıa, Ctra. deSacramentos/n, 04120
+LaCan˜adadeSanUrbano,Almer´ıa,Spain
+Emailaddress: drc446@ual.es

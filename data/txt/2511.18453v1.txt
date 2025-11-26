@@ -1,0 +1,1098 @@
+[PAGE 1]
+On Endomorphisms of Projective Algebraic Varieties
+Sami al-Asaad
+23.11.2025
+Abstract
+We study the algebraic dynamics of endomorphisms of projective varieties. First, we charac-
+terizetheiriteratedimages, i.e. theintersectionoftheimagesoftheiriterates. Next, weexplore
+the Stein factorizations of the iterates, proving some stability phenomena they exhibit. Finally,
+we study endomorphisms whose iterates lie in a finite union of connected components of the
+endomorphism scheme, thereby completing a result of Brion [Bri14b, Proposition 3(i)].
+Contents
+1 Introduction of Main Results 1
+1.1 Iterated Images . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2
+1.2 Dynamical Stein Factorizations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3
+1.3 Algebraic Endomorphisms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2 Proofs of Statements About Iterated Images 7
+2.1 Proof of Theorem 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+2.2 Proof of Proposition 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+3 Proofs of Statements About Dynamical Stein Factorizations 11
+3.1 Proof of Proposition 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+3.2 Proof of Proposition 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+4 Proofs of Statements About Algebraic Endomorphisms 13
+4.1 Proof of Theorem 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+4.2 Proof of Theorem 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+4.3 Proof of Proposition 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+4.4 Proof of Theorem 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18
+1 Introduction of Main Results
+We adopt the following conventions throughout this article: all schemes and morphisms of
+schemes are assumed to be over a fixed ground field k of arbitrary characteristic. All schemes
+are assumed separated. A variety is a geometrically integral scheme of finite type. A curve is a
+variety of dimension one. We use [Har77] as a general reference for algebraic geometry.
+Asemigroup isasetendowedwithanassociativelawofcomposition. Anelementeofasemigroup
+is called idempotent if e2 = e. A monoid is a semigroup having a neutral element (whose uniqueness
+is then evident). A subset G of a monoid M is called a subgroup of M if G is a group under the law
+of M (hence the neutral element of G may differ from that of M).
+1
+5202
+voN
+32
+]GA.htam[
+1v35481.1152:viXra
+
+[PAGE 2]
+A group scheme is a group object in the category of schemes. Monoid schemes and semigroup
+schemes are defined similarly. We denote the neutral component of a group scheme G by G0. A
+(locally) algebraic group is a group scheme (locally) of finite type. (Locally) algebraic monoids and
+semigroups are defined in a similar way.
+Let X be a projective variety, and let f : X → X be an endomorphism of X. The pair (X,f)
+is called an (algebraic) dynamical system. In this article, we explore some stability phenomena that
+the iterates fn exhibit for n large enough.
+1.1 Iterated Images
+As a first example, note that the following decreasing chain of closed subvarieties of X:
+X ⊇ f(X) ⊇ f2(X) ⊇ f3(X) ⊇ ···
+must stabilize. We call the closed subvariety of X at which this chain stabilizes the iterated image
+of f or of (X,f). We collect some basic properties in the following
+Lemma 1. Let Y be the iterated image of the dynamical system (X,f).
+1. We have Y = fm(Y) for all m.
+2. f induces a surjective and finite endomorphism fm|Y ◦i : Y → X → Y, where fm|Y and i are
+the corestriction of fm to its image and the inclusion, respectively.
+3. Denoting fm|Y ◦i by fm, we have fm = (f )m and fm◦fn = fm+n for all m,n.
+Y Y Y Y Y Y
+It follows readily that every projective variety Y arises as the iterated image of some dynamical
+system (X,f): simply take X = Y and f = id . We are thus naturally led to impose additional
+X
+conditions; we shall consider projective varieties Y satisfying the following property:
+Y is the iterated image of some dynamical system (X,f), with X normal. (I)
+Theorem1. AprojectivevarietyY satisfiesProperty (I)ifandonlyifthereexistsafinitemorphism
+Y → Y˜ to the normalization Y˜.
+Property (I) has a more explicit characterization in the case of singular curves over an alge-
+braically closed field of characteristic zero:
+Proposition 1. Suppose k is algebraically closed and of characteristic zero. Let Y be a projective
+curve, singular of geometric genus g, and let ν : Y˜ → Y be the normalization morphism.
+1. If there exists a finite morphism h : Y → Y˜, then either g = 0 or g = 1.
+2. In the case g = 0, there exists a finite morphism h : Y → Y˜.
+3. In the case g = 1:
+(a) If Y admits a finite morphism h : Y → Y˜, then there exists a k-rational point y ∈ Y˜(k)
+such that h◦ν is an isogeny of the elliptic curve (Y˜,y), and every fiber of ν is contained
+in a translate of ker(h◦ν).
+(b) Let F ,...,F ⊆ Y˜(k) be mutually disjoint (set-theoretic) fibers of ν (all of which must
+1 m
+be finite since ν is finite). Then Y admits a finite morphism h : Y → Y˜ if and only if
+there exists a finite subgroup F ⊆ Y˜(k) such that each F is contained in a translate of F.
+i
+Proposition 1 does not hold in positive characteristic as Example 2 will demonstrate.
+2
+
+[PAGE 3]
+1.2 Dynamical Stein Factorizations
+Recall from [Har77, Corollary III.11.5] that every morphism f : X → Y of projective varieties
+factors uniquely as
+f : X g Z h Y (1)
+where g is a contraction, i.e. g O = O , and h is finite. We call (1) the Stein factorization of f,
+∗ X Z
+and it follows that g is projective with geometrically connected fibers, Z = Specf O , and Z is the
+∗ X
+normalization of Y in X. It turns out that examining the Stein factorizations of the iterates in a
+given dynamical system reveals further stability phenomena.
+Definition 1. Let (X,f) be a dynamical system. We call the Stein factorization of the iterate fn
+the nth Stein factorization of f or of (X,f).
+fn : X gn Z hn X (2)
+n
+Moreover, we call Z the nth Stein factor of f or of (X,f).
+n
+It may be observed from (2) and the surjectivity of g that h (Z ) = h (g (X)) = fn(X).
+n n n n n
+Hence, denoting by h′ the corestriction of h to its image, we can “sharpen” (2) as follows:
+n n
+fn
+X X
+(3)
+gn
+h′
+Z n fn(X)
+n
+with h′ finite and surjective. In particular, dimZ = dimfn(X), and the sequence of images
+n n
+(h (Z )) = (h′ (Z )) stabilizes (at the same time the chain (fn(X)) does). In Propositions 2 and
+n n n n
+3, we describe the behavior of the sequences (g ), (Z ), and (deg(h′ )).
+n n n
+Proposition 2. Let (X,f) be a dynamical system, and consider its sequence of Stein factorizations
+(3). Then the sequences (g ) and (Z ) of contractions and Stein factors, respectively, stabilize.
+n n
+In this case, we call the Stein factor at which the chain (Z ) stabilizes the iterated Stein factor
+n
+of f or of (X,f).
+Proposition 3. Let (X,f) be a dynamical system, with iterated image Y and iterated Stein factor
+Z.
+1. For every n ≫ 1, we have a commutative triangle
+Z
+h′
+n
+h′
+n+1
+Y
+fY
+Y
+where f is the endomorphism induced by f, introduced in Lemma 1. In particular, the nu-
+Y
+merical sequence (deg(h′ )) is eventually geometric, and dimZ = dimY.
+n
+3
+
+[PAGE 4]
+2. For every n ≫ 1, there exists an endomorphism φ : Z → Z lifting fn, making the square
+n Y
+Z
+φn
+Z
+h′ h′
+n n
+fn
+Y Y Y
+commute. In particular, deg(φ ) = deg(f )n.
+n Y
+1.3 Algebraic Endomorphisms
+Some generalities are in order. Given a projective variety X, the contravariant functor sending
+a scheme S to the monoid of S-endomorphisms of X × S, is representable by a locally algebraic
+k
+monoid, denoted by End , and called the endomorphism scheme of X (see [Fan+05, Theorem 5.23]
+X
+forthisrepresentabilityresultunderthemoregeneralassumptionthatX beaprojectiveschemeover
+an arbitrary noetherian ground scheme). We have in particular End (k) = End(X). By [DG70, I,
+X
+§4, 6.5], there exist an étale scheme π End , called the scheme of connected components of End ,
+0 X X
+and a morphism q : End → π End , called the canonical projection, satisfying the following
+EndX X 0 X
+universal property: for every étale scheme E and every morphism f : End → E, there is a unique
+X
+morphism g : π End → E such that f = g◦q . Furthermore, q is faithfully flat, and its
+0 X EndX EndX
+fibers are the connected components of End . It is not hard to show that q is of finite type.
+X EndX
+Similarly, we have the automorphism scheme Aut ; a locally algebraic group, as well as a
+X
+canonical projection q : Aut → π Aut , which is the restriction of q to Aut by [Bri14a,
+AutX X 0 X EndX X
+Remark 15(i)].
+Finally, there exists a degree map deg : End → N that is locally constant (this is a consequence
+X
+of the pronciple of conservarion of number, see [Ful13, §10.2]), and such that Aut = deg−1(1).
+X
+On the abstract-algebraic level, recall that given a semigroup S and a ∈ S, the set {an | n ≥ 1}
+is a subsemigroup of S, denoted by ⟨a⟩ and called the cyclic (or monogenic) subsemigroup of S
+generated by a. The order of a is defined as the cardinality of ⟨a⟩. By [CP61, §1.6], there are
+exactly two possibilities:
+• For every i ̸= j we have ai ̸= aj. Then ⟨a⟩ is isomorphic to the additive semigroup N∗. In
+particular, ⟨a⟩ contains no idempotents.
+• There exists a smallest positive integer s such that as = ar for some r < s. Then we can write
+(cid:97)
+⟨a⟩ = {a,a2,...,ar−1} K ,
+a
+where a,a2,...,ar−1 are pairwise distinct, and K := {ar,ar+1,...,as−1} is a cyclic group.
+a
+In particular, ⟨a⟩ contains a unique idempotent, namely the neutral element of the group K .
+a
+We call the integers r and s−r the index and period of a, respectively. It follows that ⟨a⟩ is
+determined (up to isomorphism) by the index and period of a.
+With the above setting, we formulate
+Definition 2. Let (X,f) be a dynamical system.
+• Theschematicclosureofthecyclicsubsemigroup⟨f⟩inEnd isareducedclosedsubsemigroup
+X
+scheme of End , that we denote by S(f). If f is an automorphism, we denote by G(f) the
+X
+schematic closure of the cyclic subgroup ⟨f⟩ in Aut .
+X
+4
+
+[PAGE 5]
+• Wesaythatf isalgebraic (orbounded)ifanyofthefollowingequivalentconditionsissatisfied:
+1. f belongs to an algebraic subsemigroup of End .
+X
+2. The iterates fn all belong to a finite union of connected components of End .
+X
+3. The subsemigroup scheme S(f) of End is algebraic.
+X
+If f is an automorphism, we say it is algebraic (as an automorphism) if the subgroup scheme
+G(f) of Aut is algebraic.
+X
+The notion of algebraic endomorphism was first introduced in [Bri14b, Definition 1].
+Clearly, both S(f) and G(f) are commutative. Moreover, G(f) = S(f)∩Aut for every f ∈
+X
+Aut (k). Since deg(fn) = 1 for all n, we have deg| = 1 by continuity of the degree map and
+X S(f)
+density of ⟨f⟩ in S(f). Hence S(f) ⊆ Aut and G(f) = S(f). It also follows at once that every
+X
+algebraic automorphism is an algebraic endomorphism, as one would expect.
+As an example, let (X,f) be a dynamical system, with f finite, of degree no less than two. Then
+the iterates fn belong to infinitely many connected components of End , and f is not algebraic:
+X
+indeed, deg(fn) = deg(f)n → ∞ in the limit n → ∞, and the degree remains the same on each
+connected component of End . In particular, the algebraic endomorphisms of a curve are exactly
+X
+those of degree no greater than one, i.e. the constant endomorphisms as well as the automorphisms.
+See Lemmas 6 and 7 and Remark 3 for more examples.
+Asweshallseeshortly,thestructureofS(f)iscloselyrelatedtothatofacertaintypeofalgebraic
+groups known as monothetic. We use [FPS07] as a reference, noting that Definition 3 differs slightly
+from the (more general) definition introduced therein; however, our definition will be sufficient for
+the subsequent applications.
+Definition 3. AnalgebraicgroupGiscalledmonothetic ifthereexistsg ∈ G(k)suchthatthecyclic
+subgroup ⟨g⟩ of G is schematically dense in G. The k-rational point g is then called a generator of
+G.
+For instance, if f is an algebraic automorphism, the algebraic group G(f) is monothetic with
+generator f.
+Remark 1. It follows immediately that a monothetic algebraic group G is commutative. Moreover,
+G is geometrically reduced by [Mil17, Proposition 2.48], and hence smooth by [Mil17, Proposition
+1.26]. Finally, the structure of G is given in the main theorem of [FPS07].
+Theorem 2. Let (X,f) be a dynamical system, with f algebraic.
+1. There exists a unique idempotent e in S(f).
+2. The subsemigroup scheme eS(f) ⊆ S(f) is a closed algebraic subgroup of End , denoted by
+X
+G, whose neutral element is e. We have fn ∈ G for all n ≫ 1.
+3. Let m be the smallest positive integer such that fn ∈ G for all n ≥ m. Then
+(cid:97)
+S(f) = {f,f2,...,fm−1} G, (4)
+wheretheiteratesf,f2,...,fm−1 arepairwisedistinct. Inparticular, Gisaunionofconnected
+components of S(f).
+4. The algebraic group G is monothetic: we have
+G = S(ef) = {(ef)ℓ | ℓ ≥ 0} = {(ef)ℓ | ℓ ∈ Z}.
+In particular, G is smooth.
+5
+
+[PAGE 6]
+5. G is the smallest closed algebraic subgroup of End containing fn for all n ≫ 1.
+X
+In this case, we call G = eS(f) the monothetic group associated with f or with (X,f).
+Theorem 3.
+1. Let (X,f) be a dynamical system, with f algebraic, and let e be the unique idempotent in S(f).
+The algebraic semigroup S(f) is uniquely determined by the triple (G,g,m) consisting of the
+monothetic group G = eS(f) associated with f, the k-rational generator g = ef ∈ G(k), and
+the smallest positive integer m such that fn ∈ G for all n ≥ m.
+2. Conversely, given a triple (H,h,p), where H is a monothetic algebraic group with generator
+h ∈ H(k), and p is a positive integer, there exists a dynamical system (X,f) (with f algebraic)
+such that H contains fn for all n ≥ p, with p being the smallest positive integer having this
+property, and H is the monothetic group associated to f.
+TheproofoftheabovetheoremusesaCayley-styleresultforalgebraicgroups: namely,thatevery
+algebraic group is isomorphic to a subgroup of the automorphism scheme Aut of some projective
+X
+variety X; this is established in Proposition 5.
+ThenextresultdescribestheiteratedimageandthedynamicalSteinfactorizationofanalgebraic
+endomorphism. First we recall that an idempotent endomorphism e of X is a retraction r onto its
+image,i.e. erestrictstotheidentityonitsimage: r◦i = id withi : e(X) → X beingtheinclusion.
+e(X)
+Conversely, given a retraction r : X → Y to a closed subvariety i : Y → X, the composition i◦r is
+an idempotent endomorphism of X.
+Proposition 4. Let (X,f) be a dynamical system, with f algebraic, and let e be the unique idem-
+potent in S(f). Write e = i◦r with r and i as above, and set Y = e(X). Let m be the smallest
+positive integer such that fn ∈ G = eS(f) for all n ≥ m.
+1. We have fn(X) = Y for all n ≥ m. In particular, Y is the iterated image of f.
+2. For any n ≥ m, the following diagram is the nth Stein factorization of (X,f):
+fn
+X X
+r i
+fn
+Y Y Y
+In particular, Y is the iterated Stein factor of (X,f).
+3. We have m ≤ dimX.
+Finally, we relate the algebraicity of an endomorphism f to that of the induced endomorphism
+f of the iterated image:
+Y
+Theorem 4. Let (X,f) be a dynamical system, with iterated image Y. The following assertions are
+equivalent:
+1. f is algebraic.
+2. All iterates of f are algebraic.
+3. Some iterate of f is algebraic.
+4. The induced endomorphism f : Y → Y is an algebraic automorphism.
+Y
+In this case, the monothetic group G associated with f is isomorphic to G(f ); an algebraic subgroup
+Y
+of Aut . In particular, dimG ≤ dimAut .
+Y Y
+6
+
+[PAGE 7]
+2 Proofs of Statements About Iterated Images
+2.1 Proof of Theorem 1
+We begin by recalling that for a projective variety X, the quotient of the free abelian group
+generated by curves on X, by numerical equivalence, is denoted by N (X). The group N (X) is free
+1 1
+of finite rank; this rank is called the Picard number of X. Every dominant morphism f : X → Y of
+projective varieties induces a Q-linear map f
+∗
+: N
+1
+(X)Q → N
+1
+(Y)Q , where N
+1
+(X)Q := N
+1
+(X)⊗Z Q.
+We shall also need the following two lemmas:
+Lemma 2. If such a morphism f is surjective, then so is the induced Q-linear map f .
+∗
+Proof. Let C be a curve on Y, and consider the (surjective) restriction f−1(C) → C of f. Then
+dimf−1(C) ≥ dimC = 1. Denote by X ,...,X the irreducible components of f−1(C), then f
+1 r
+has to surject some X onto C. Choosing two distinct closed points f(a) and f(b) on C with
+i
+a,b ∈ X , there exists a curve C′ on X that passes through a and b (by a special case of [CP16,
+i i
+Corollary 1.9]). Hence f(C′) = C, and f C′ = nC for some nonzero n. Passing to classes, we have
+∗
+[C] = (1/n)f [C′] = f [(1/n)C′]. ■
+∗ ∗
+Lemma 3. Let (X,f) be a dynamical system. If f is surjective, then it is finite.
+We note that the converse is true and its proof is straightforward.
+Proof. Suppose f is surjective but not finite, then f contracts some curve C on X to a point. Thus
+f
+∗
+[C] = 0, where we view [C] as an element of the Q-vector space N
+1
+(X)Q . On the other hand,
+we have [C] ̸= 0 since X is projective, contradicting the fact that f
+∗
+: N
+1
+(X)Q → N
+1
+(X)Q is an
+automorphism (following from Lemma 2). ■
+Proof of Theorem 1. Supposethereexistsadynamicalsystem(X,f),withX normal,whoseiterated
+image is Y. Fix n such that fn(X) = Y. Consider the normalization ν : Y˜ → Y, as well as the
+unique morphism g : X → Y˜ such that ν ◦g = fn (which exists by virtue of the universal property
+of ν). We have the following commutative diagram, with i : Y → X being the inclusion:
+f Y n Y
+fn
+Y i X ν
+g
+g◦i Y(cid:101)
+We show that the morphism g◦i : Y → Y˜ is finite and surjective. Since ν is finite, the finiteness
+of g◦i is equivalent to that of fn = fn ◦i [EGAII, Proposition 6.1.5]. But the latter is surjective,
+Y
+hence finite by Lemma 3. Surjectivity of g◦i follows directly, bearing in mind that dimY = dimY˜.
+Another way to prove that g ◦i is surjective is noting that it is dominant (as fn = ν ◦(g ◦i) is
+Y
+surjective and ν is birational).
+Conversely, suppose that Y admits a finite morphism h : Y → Y˜. Fix a closed immersion
+j : Y → Pm and set X = Y˜ × Pm. Then X is a projective variety, normal by [EGAIV , Proposition
+k k k 2
+6.14.1]. By the universal property of the fibered product X, there exists a unique morphism
+ψ : Y → X, ψ(y) = (h(y),j(y)),
+7
+
+[PAGE 8]
+which must be an immersion since j is. In what follows, we view Y as a subvariety of X via ψ. We
+have an endomorphism
+f : X → X, f(y˜,z) = (h(ν(y˜)),j(ν(y˜))).
+We show the inclusions f(X) ⊆ Y ⊆ f(Y) ⊆ f(X) (the last of which is clear), which will imply that
+f(X) = Y and that Y is the iterated image of f.
+h
+Y
+∃!ψ ν
+X = Y˜ × Pm Y˜
+k k
+j
+Pm Spec(k)
+k
+First, note that for any closed point (y˜,z) ∈ X we have f(y˜,z) = ψ(ν(y˜)), where ν(y˜) ∈ Y, yielding
+f(X) ⊆ Y. Next, let y ∈ Y, then y = ν(y˜) for some y˜∈ Y˜ (since ν is surjective), and y˜= h(w) for
+some w ∈ Y (since h is surjective as well), thus y = ν(h(w)) and
+ψ(y) = (h(y),j(y)) = (h(ν(h(w))),j(ν(h(w)))) = f(h(w),z),
+for any z ∈ Pm. We can in particular write ψ(y) = f(h(w),j(w)), hence ψ(y) = f(ψ(w)) and
+k
+y ∈ f(Y). ■
+We conclude this subsection with the following natural questions posed by Lucy Moser-Jauslin:
+given a projective variety X, determine all closed subvarieties Y of X occuring as iterated images of
+endomorphisms of X. Does the condition that Y admits a finite morphism Y → Y˜ still characterize
+such iterated images?
+2.2 Proof of Proposition 1
+We shall need a construction known as pinching, for which we use [Fer03] as a reference.
+Definition 4. Let X be a scheme, let Y be a closed subscheme of X, and let g : Y → Y′ be an
+affine morphism of schemes. The amalgamated sum X⨿ Y′ exists in the category of ringed spaces
+Y
+[Fer03, Paragraph 4.2 and Scolie 4.3], forming a cocartesian square
+Y g Y′
+(5)
+i u
+X p X ⨿ Y′
+Y
+If X ⨿ Y′ is a scheme, p is affine, and u is a closed immersion, then we call X ⨿ Y′ the pinching
+Y Y
+of X along Y by g .
+Theorem 5. Let X be a scheme, let Y be a closed subscheme of X, and let g : Y → Y′ be a finite
+morphism of schemes. Consider the cocartesian square (5). If the schemes X and Y′ satisfy the
+property that every finite subset of points is contained in an affine open, then
+8
+
+[PAGE 9]
+1. the ringed space X ⨿ Y′ is a scheme;
+Y
+2. every finite subset of points of X ⨿ Y′ is contained in an affine open;
+Y
+3. the square (5) is cartesian;
+4. the morphism p is finite;
+5. the morphism u is a closed immersion;
+6. p induces an isomorphism X \Y → (X ⨿ Y′)\Y′.
+Y
+In particular, X ⨿ Y′ is the pinching of X along Y by g.
+Y
+Proof. See [Fer03, Théorème 5.4]. ■
+Example 1. Every variety is a pinching of its normalization. This follows from [Fer03, Théorème
+5.1] together with the fact that the conductor can be defined globally as an ideal sheaf.
+We recall the following notation and existence result, both of which will be used in the proof of
+Proposition 1. Let E be an elliptic curve.
+• The multiplication-by-n morphism n : E → E,x (cid:55)→ nx is an isogeny of degree n2, whose
+E
+kernel is denoted by E[n]; a finite subgroup scheme of E.
+• Let F be a finite subgroup scheme of E. There exist a unique elliptic curve E′ and an isogeny
+f : E → E′ with kernel F. The elliptic curve E′ is called the quotient of E by F, and denoted
+by E/F. See [Sil09, Proposition III.4.12].
+Proof of Proposition 1. 1. Consider the composition
+Y˜ ν Y h Y˜.
+Then deg(h◦ν) = deg(h)·deg(ν) = deg(h) ≥ 2 (where the last inequality follows from the
+assumption that Y is singular). It follows that g ≤ 1: indeed, if g ≥ 2, then every nonconstant
+endomorphisms of X is an automorphism by [Har77, Example IV.2.5.4].
+2. By projective Noether normalization, there exists a finite morphism Y → P1. (This argument
+k
+holds more generally for k infinite and of any characteristic.)
+3. (a) Choosing a k-rational point 0 ∈ Y˜(k) as origin, we get the elliptic curve (Y˜,0). Then we
+canwrite(inauniqueway)h◦ν = τ ◦f, whereτ isthetranslationbysomez ∈ Y˜(k),
+z0 z0 0
+and f is an endomorphism of Y˜ fixing 0. Hence (h◦ν)(z) = f(z)+z for all z ∈ Y˜(k).
+0
+Next we claim that h ◦ ν fixes some y ∈ Y˜(k). Indeed, the equality (h ◦ ν)(y) = y is
+equivalent to f(y)−y = −z , i.e. (f −id )(y) = −z . Since
+0 Y˜ 0
+2 ≤ deg(h◦ν) = deg(τ )·deg(f) = deg(f),
+z0
+we get f ̸= id , so that f −id is nontrivial, hence surjective. The claim follows. We
+Y˜ Y˜
+have thus shown that h◦ν is an isogeny of the elliptic curve (Y˜,y); its kernel is a finite
+subgroup scheme of Y˜.
+Finally,weshowthatforeveryy ∈ Y,thereexistsz ∈ Y˜ suchthatν−1(y) ⊆ z+ker(h◦ν).
+Indeed, let x ∈ Y˜ be such that y = ν(x), then h(y) = (h◦ν)(x). Since ν is surjective,
+y = ν(z) for some z ∈ Y˜. Therefore, (h◦ν)(z) = (h◦ν)(x), i.e. x−z ∈ ker(h◦ν).
+9
+
+[PAGE 10]
+(b) If there exists a finite morphism h : Y˜ → Y, then it follows from the previous point (a)
+that each F is contained in some translate of ker(h◦ν). Conversely, the diagram
+i
+Y˜ i F (cid:96) ··· (cid:96) F Spec(k) (cid:96) ··· (cid:96) Spec(k)
+1 m
+(with i being the inclusion, and the other arrow being induced by the structural mor-
+phisms F → Spec(k)) can be completed into a cocartesian square, by Theorem 5, as
+i
+follows
+(cid:96) (cid:96) (cid:96) (cid:96)
+F ··· F Spec(k) ··· Spec(k)
+1 m
+(6)
+i
+Y˜ p Y
+We note that the pinching morphism p : Y˜ → Y coincides with the normalization ν
+of Y: indeed, p is integral (being finite by Theorem 5), and birational (by the same
+theorem, as p induces an isomorphism between the open subschemes Y˜ \(F (cid:96) ··· (cid:96) F )
+1 m
+and Y \(Spec(k) (cid:96) ··· (cid:96) Spec(k)).
+On the other hand, since F is a finite subgroup of Y˜(k), it must be n-torsion for some
+n ≥ 1. In other words, F ⊆ Y˜[n]. We thus get a commutative triangle of isogenies
+Y˜ Y˜/F
+g
+Y˜/Y˜[n] ∼
+=
+Y˜
+Consider the morphisms g : Y˜ → Y˜ (in the above triangle) and (cid:96)m Spec(k) → Y˜
+j=1
+arisingfromthefactthateachinclusionF → Y˜ factorsthroughthestructuralmorphism
+j
+F → Spec(k). By the universal property of the cocartesian square (6), there exists a
+j
+unique morphism h : Y → Y˜ making the following diagram commute
+(cid:96)m
+F
+(cid:96)m
+Spec(k)
+j=1 j j=1
+i
+Y˜ ν Y h Y˜/Y˜[n] ∼ = Y˜
+g
+Finally, since g = h◦ν is quasi-finite, it follows directly that h is quasi-finite, hence finite
+(a proper morphism is finite if and only if it is quasi-finite). ■
+Example 2. Suppose char(k) = p > 0, and let Y˜ be a smooth curve defined over F for some r;
+pr
+in other words, Y˜ ∼ = X ×F pr Spec(k) for some smooth curve X over F pr . Let Z be a fat point of Y˜
+of degree no less than two such that O(Z)pr = k. By Theorem 5, we have a (nontrivial) pinching
+diagram
+Z σ Spec(k)
+i
+Y˜ p Y = Y˜ ⨿ Spec(k)
+Z
+10
+
+[PAGE 11]
+where σ is the structural morphism of Z, i is the inclusion, and p is the pinching morphism (which
+coincides with the normaliztion ν : Y˜ → Y). Consider the morphism Spec(k) → Y˜ through which
+i factors, as well as the relative Frobenius morphism F : Y˜ → Y˜(pr). We have Y˜(pr) ∼ = Y˜. By
+Y˜/k,r
+the universal property of pinching, there exists a unique morphism h : Y → Y˜ making the following
+diagram commute
+Z σ Spec(k)
+i
+Y˜ p Y h Y˜ ∼ = Y˜(pr)
+F Y˜/k,r
+Finally, note that h is finite.
+3 Proofs of Statements About Dynamical Stein Factorizations
+3.1 Proof of Proposition 2
+Recall that the cone of curves (or the Mori cone) of a projective variety X is the convex cone
+(cid:40) m (cid:41)
+(cid:88)
+NE(X) := a [C ] | m ∈ N,a ∈ R ,[C ] ∈ N (X) is the class of a curve C ⊆ X
+i i i ≥0 i 1 i
+i=1
+in N
+1
+(X)R := N
+1
+(X) ⊗Z R. If π : X → Y is a morphism to a projective variety Y, then the
+relative cone of π, denoted by NE(π), is the convex subcone of NE(X) generated by the classes of
+curves on X contracted by π. By [Deb01, Proposition 1.14], NE(π) is extremal in NE(X): for any
+a,b ∈ NE(X), if a+b ∈ NE(π) then a,b ∈ NE(π).
+The following convex-geometric lemma will also be of use.
+Lemma 4. Let σ be a closed convex cone in Rd.
+1. The linear span of σ is Span(σ) = {x−y | x,y ∈ σ}.
+2. If τ is an extremal subcone of σ, then τ = σ∩Span(τ). In particular, τ is closed in σ.
+3. Every increasing chain of closed extremal subcones of σ:
+τ ⊆ τ ⊆ τ ⊆ ··· (7)
+1 2 3
+stabilizes.
+Proof. 1. The set {x − y | x,y ∈ σ} is a subspace of Rd since it contains 0, is closed under
+multiplication by −1, and since σ is closed under addition and positive scalar multiplication.
+Moreover, this subspace contains σ (as x = x−0 for all x ∈ σ), hence Span(σ) ⊆ {x−y |
+x,y ∈ σ}. The other inclusion follows readily as x−y ∈ Span(σ) for all x,y ∈ σ.
+2. One containment follows from τ ⊆ σ and τ ⊆ Span(τ). Conversely, let x ∈ σ ∩ Span(τ),
+then x ∈ Span(τ) implies, by the previous point, that x = z − y for some y,z ∈ τ, hence
+x+y = z ∈ τ. Since τ is an extremal subcone of σ, and since x,y ∈ σ, we get x ∈ τ.
+11
+
+[PAGE 12]
+3. By the previous point, τ = σ∩Span(τ ) for all i (it can thus be observed that τ and Span(τ )
+i i i i
+determine one another). The chain (7) corresponds to an increasing chain of subspaces
+Span(τ ) ⊆ Span(τ ) ⊆ ··· ⊆ Rd,
+1 2
+which stabilizes for dimension reasons. Hence (7) stabilizes as well. ■
+Lemma 5. Let (X,f) be a dynamical system. Consider the nth Stein factorization (3) of f, as well
+as the relative cones NE(fn) and NE(g
+n
+) in the cone of curves NE(X) ⊆ N
+1
+(X)R ∼ = Rρ, where ρ is
+the Picard number of X.
+1. The closures NE(fn) in Rρ form a chain, which starts increasing, and eventually stabilizes.
+2. We have NE(fn) = NE(g ) for every n.
+n
+Proof. 1. Iffn contractsacurvetoapoint, thenfn+1 contractsthatcurveaswell, i.e. NE(fn) ⊆
+NE(fn+1). Passing to closures, we see that the chain
+NE(f) ⊆ NE(f2) ⊆ NE(f3) ⊆ ...
+stabilizes by the third point of Lemma 4.
+2. Since h′ is finite, it contracts no curves. Hence the curves contracted by fn are exactly those
+n
+contracted by g . ■
+n
+We are now ready to provide the
+Proof of Proposition 2. By Lemma 5, we have NE(fn) = NE(g ), and the chain
+n
+NE(g ) ⊆ NE(g ) ⊆ NE(g ) ⊆ ...
+1 2 3
+stabilizes, hence so does the chain
+NE(g )∩NE(X) ⊆ NE(g )∩NE(X) ⊆ ...,
+1 2
+where NE(g )∩NE(X) is the closure of NE(g ) in NE(X) by basic topology. But each NE(g ) is
+n n n
+closed in NE(X) by [Deb01, §1.12], so we get NE(g )∩NE(X) = NE(g ), hence
+n n
+NE(g ) ⊆ NE(g ) ⊆ NE(g ) ⊆ ...
+1 2 3
+stabilizes. As g is a contraction, it is determined by NE(g ), showing that the sequence (g )
+n n n
+stabilizes. It follows from the surjectivity of the g that the sequence (Z ) stabilizes as well. ■
+n n
+Remark 2. Let (X,f) be a dynamical system, and consider its sequence of Stein factorizations (3).
+Denote by N and N the smallest positive integers at which the sequences (fn(X)) and (Z )
+image Stein n
+stabilize, respectively. Then
+N ≤ min{N ,dimX}.
+image Stein
+Indeed, as fn(X) = h (Z ), the chain (fn(X)) stabilizes once the sequence (Z ) does, hence
+n n n
+N ≤ N . Moreover, we see from the following chain of closed subvarieties of X:
+image Stein
+X ⫌ f(X) ⫌ f2(X) ⫌ ··· ⫌ fNimage(X)
+that N ≤ dimX.
+image
+12
+
+[PAGE 13]
+3.2 Proof of Proposition 3
+We will show that both statements of Proposition 3 hold for any n ≥ N .
+Stein
+1. Consider the following diagram
+X
+fn
+gn=gn+1
+h′
+Z = Z = Z n fn(X) = Y X
+n n+1
+h′
+fY f
+n+1
+fn+1(X) = Y X
+combining the Stein factorizations of fn and fn+1, with h′ and h′ finite and surjective.
+n n+1
+The bottom left triangle yields deg(h′ ) = deg(f )·deg(h′ ).
+n+1 Y n
+2. Concatenating two copies of the nth Stein factorization of (X,f) as follows
+fn fn
+X X X
+gn i
+i gn
+h′ h′
+Z n Y Z n Y
+we get the commutative diagram
+fn fn
+Y Y Y Y Y
+gn◦i h′
+n
+gn◦i h′
+n
+Z Z
+which in turn yields the desired commutative square with φ = g ◦i◦h′ . ■
+n n n
+4 Proofs of Statements About Algebraic Endomorphisms
+We record some basic results about algebraic endomorphisms, before moving to the main results.
+Lemma 6. Suppose k is separably closed. Let (X,f) be a dynamical system, and consider the
+canonical projections q : End → π End and q : S(f) → π (S(f)).
+EndX X 0 X S(f) 0
+1. We have q (S(f)) = ⟨q (f)⟩ = {q (f)n | n ≥ 1}.
+EndX EndX EndX
+2. Similarly, we have π (S(f)) = ⟨q (f)⟩ = {q (f)n | n ≥ 1}.
+0 S(f) S(f)
+3. The following statements are equivalent:
+(a) f is algebraic.
+(b) q (S(f)) is finite.
+EndX
+(c) π (S(f)) is finite.
+0
+13
+
+[PAGE 14]
+In this case, we have |π (S(f))| ≥ |q (S(f))|.
+0 EndX
+4. All finite cyclic subsemigroups of the monoid (π End )(k) are of the form ⟨q (g)⟩ for some
+0 X EndX
+algebraic g ∈ End (k).
+X
+Proof. 1. As ⟨f⟩ is dense in S(f), the image q (⟨f⟩) = ⟨q (f)⟩ is dense in q (S(f)),
+EndX EndX EndX
+which has the discrete topology. The result follows.
+2. This is done exactly as in the previous point, bearing in mind that π (S(f)) = q (S(f)).
+0 S(f)
+3. We first show (a) ⇔ (b). If S(f) is of finite type, it has finitely many connected com-
+ponents, so that q (S(f)) is finite. Conversely, if q (S(f)) = {a ,...,a }, then
+q−1 (q (S(f)))
+En
+=
+dX(cid:83)m
+q−1 (a ) is a union of connec
+E
+te
+n
+d
+dX
+components of
+1
+End
+m
+and con-
+ta E i n n d sX S( E f n ) d , X hence the latt i e = r 1 is E o nd fXfini i te type. X
+To show (c) ⇒ (b), consider the inclusion i : S(f) → End ; we have
+X
+q (S(f)) = q (i(S(f))) = (π i)(q (S(f))) = (π i)(π (S(f))). (8)
+EndX EndX 0 S(f) 0 0
+Hence, if π (S(f)) is finite, then so is q (S(f)).
+0 EndX
+S(f) i End
+X
+q S(f) q EndX
+π (S(f))
+π0i
+π End
+0 0 X
+Finally, we show (a) ⇒ (c): if S(f) is of finite type, then the induced morphism π i :
+0
+π (S(f)) → π End has finite fibers (i.e. π i is finite-to-one), hence π (S(f)) is finite by
+0 0 X 0 0
+(8) since q (S(f)) is finite.
+EndX
+4. Considerafinitesubsemigroup⟨a⟩of(π End )(k). Thena = q (g)forsomeg ∈ End (k),
+0 X EndX X
+and, by the previous point, g must be algebraic. ■
+Lemma 7. Let (X,f) be a dynamical system.
+1. If f ∈ Aut0 (k), then f is algebraic.
+X
+2. Conversely, if f ∈ Aut (k) is algebraic, then some iterate of f belongs to Aut0 (k).
+X X
+Proof. 1. We have G(f) ⊆ Aut0 as Aut0 is closed, hence f is algebraic. See Example 3.
+X X
+2. Recall that q is the restriction of q to Aut . The image f = q (f) has finite order
+AutX EndX X EndX
+in π Aut , hence there exists m ≥ 1 such that
+0 X
+q (fm) = fm = f m = id = q (id ),
+EndX X EndX X
+implying fm ∈ Aut0 (k). ■
+X
+Remark 3. The set of all algebraic endomorphisms of a projective variety X is generally not closed
+under composition. For instance, consider the abelian surface X = E× E; the square of an elliptic
+k
+curve E, then (π Aut )(k) contains a copy of GL (Z): indeed, the following action of GL (Z) on
+0 X 2 2
+X
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+a b x ax+by
+· =
+c d y cx+dy
+14
+
+[PAGE 15]
+gives rise to automorphisms of X fixing 0 = (0 ,0 ). Now there exist elements f,g ∈ GL (Z) of
+X E E 2
+finite order such that fg has infinite order. For example, taking
+(cid:18) (cid:19) (cid:18) (cid:19)
+−1 1 −1 0
+f = and g = ,
+0 1 0 1
+we get f2 = g2 = id and (fg)n = (1 n) for every n. On the other hand, it is straightforward that
+0 1
+the set of algebraic endomorphisms of X is closed under conjugation by automorphisms. Finally,
+Theorem 4 implies that the set of algebraic endomorphisms of X is closed under taking powers and
+roots.
+4.1 Proof of Theorem 2
+The argument uses an intermediate result that we record in the following lemma, the proof of
+which can be found in [Bri14b, Proposition 3]; we provide it here for the sake of completeness.
+Lemma 8. Let (X,f) be a dynamical system, with f algebraic.
+1. The family Φ = {S(fn) | n ≥ 1} of closed subsemigroups of S(f) has a smallest (i.e. least)
+element, which we denote by S(fn0).
+2. The semigroup S(fn0) is a connected algebraic group.
+Proof. 1. BynoetherianityofS(f)(followingfromf beingalgebraic),thefamilyΦhasaminimal
+element S(fn0). As Φ is down-directed: S(fm)∩S(fn) ⊇ S(fmn) for all m,n ≥ 1, we see that
+S(fn0) is the smallest element in Φ.
+2. Consider the canonical projection
+q = q
+S(fn0)
+: S(fn0) → π
+0
+S(fn0),
+and set a = q(fn0). Then q(S(fn0)) = ⟨a⟩; a finite semigroup. Let ah = q(fn0h) be the unique
+idempotent element in ⟨a⟩, then q−1(ah) is a closed connected subsemigroup of S(fn0), and
+contains fn0h. We thus have S(fn0h) ⊆ q−1(ah) ⊆ S(fn0), implying, by minimality of S(fn0),
+that
+S(fn0h) = q−1(ah) = S(fn0).
+In particular, S(fn0) is connected.
+We show that S(fn0) is a group: by the first point of [Bri14b, Proposition 2], since S(fn0) is
+commutative, it must contain a unique idempotent, denote it by e. By the second point of the
+same proposition, S(fn0) is isomorphic to its closed subsemigroup eS(fn0), and the latter is a
+group scheme. ■
+We now turn to the
+Proof of Theorem 2. 1. Using the notation of Lemma 8, we show that the neutral element e in
+S(fn0) is the only idempotent in S(f). If e
+1
+is idempotent in S(f), then e
+1
+= en
+1
+0 ∈ S(fn0) is
+idempotent in S(fn0), hence e
+1
+= e.
+15
+
+[PAGE 16]
+2. As S(f) is commutative, we have eS(f) = eS(f)e; this is a closed submonoid of S(f) with
+neutral element e and, by the previous point, has no other idempotents. Hence eS(f) is a
+closed algebraic subgroup of S(f) by [Bri14a, Proposition 3(iii)], denote it by G. For any
+ℓ ≥ 0, we have
+fn0+ℓ = fn0fℓ = (efn0)fℓ = fn0(efℓ) = fn0(ef)ℓ ∈ G (9)
+since fn0 = efn0 ∈ G and ef ∈ G. In other words, fn ∈ G for all n ≥ n
+0
+.
+3. We have
+S(f) = {fn | n ≥ 1} = {f,f2,...,fm−1}∪{fn | n ≥ m}
+= {f,f2,...,fm−1}∪{fn | n ≥ m}
+⊆ {f,f2,...,fm−1}∪G ⊆ S(f).
+Hence S(f) = {f,f2,...,fm−1} ∪ G. Note that {f,f2,...,fm−1} and G are disjoint: if
+fi ∈ G for some i ≤ m−1, then fi+ℓ ∈ G for all ℓ ≥ 0 as in (9), contradicting the choice
+of m. Also note that the iterates f,f2,...,fm−1 are pairwise distinct: if fi = fj for some
+1 ≤ i < j ≤ m−1, then
+G ∋ fm = fj+(m−j) = fjfm−j = fifm−j = fm−(j−i) ∈ {f,f2,...,fm−1},
+contradicting the aforementioned disjointness.
+4. Again, just as in (9), we have for all ℓ ≥ 0 that fm+ℓ = fm(ef)ℓ. Thus
+G = {fm+ℓ | ℓ ≥ 0} = {fm(ef)ℓ | ℓ ≥ 0} = {(ef)ℓ | ℓ ≥ 0},
+where the last equality follows from fm⟨ef⟩ = ⟨ef⟩. Smoothness of G follows from Remark 1.
+5. Let H be a closed subgroup of End such that fn ∈ H for all n ≥ n (with n a positive
+X 1 1
+integer), then H ⊇ S(fn1). Additionally, S(fn1) ⊇ S(fn0) by minimality of the latter. In
+particular, the neutral element of H is e. If h is the inverse of fn1 in H, then hfn1 = e, which
+implieshfn1+1 = ef ∈ H, henceG ⊆ H since ef isa generatorof Gby thepreviouspoint. ■
+Remark 4. We note the following in connection with the fourth point of Theorem 2. Let G =
+{gn | n ∈ Z} be a monothetic algebraic group, and consider the closed subsemigroup scheme S =
+{gn | n ≥ 0} of G. It follows by [Bri14b, Lemma 9] that S is a closed subgroup scheme of G. Since
+S also contains g, we get G = S.
+4.2 Proof of Theorem 3
+The following result is well known for G an affine algebraic group or an abelian variety, but the
+general case seems to be unrecorded.
+Proposition 5. Let G be an algebraic group. There exists a projective variety X on which G acts
+faithfully.
+Proof. By [Bri15, Theorem 4.7], we can write G = H·G , where H is an affine closed subgroup of
+ant
+G, and G is the largest anti-affine (i.e. O(G ) = k) closed subgroup of G.
+ant ant
+We show that the quotient G/H is an abelian variety. By the proof of the aforementioned
+theorem, H contains a subgroup N of G such that G/N is proper, implying that G/H is proper
+(being the image of G/N by the morphism G/N → G/H). Moreover, as
+G/H = H ·G /H = G /(G ∩H)
+ant ant ant
+16
+
+[PAGE 17]
+and G is commutative, smooth, and connected (by [Mil17, Corollary 8.14, Proposition 8.37]), the
+ant
+quotient G/H has a structure of smooth (by [Mil17, Corollary 5.26]) connected algebraic group.
+Since G/H is proper, it is an abelian variety. In particular, G/H is projective, and the quotient
+morphism G → G/H is an H-torsor [Mil17, Definition 2.66].
+On the other hand, being affine, H is isomorphic to a closed subgroup of some general linear
+group GL
+n
+, which in turn is a closed subgroup of PGL
+n+1
+= AutPn . We thus get a faithful action
+k
+of H on Pn. Let H act on G by h·g = h−1g and on G× Pn by h·(g,y) = (h−1g,hy), then the
+k k k
+projection pr : G× Pn → G is equivariant for these actions. It follows from [Mum65, Proposition
+1 k k
+7.1] that there exists a quotient X = (G× Pn)/H and this quotient is a variety. Moreover, X is
+k k
+projective over G/H, and the latter is projective over k.
+Finally, G acts faithfully on X via multiplication on itself. ■
+Proof of Theorem 3. 1. As shown in Theorem 2, we have
+(cid:97) (cid:97)
+S(f) = {f,...,fm−1} G = {f,...,fm−1} {(ef)ℓ | ℓ ≥ 0}.
+The multiplication of S(f) is given as follows: for any a,b ∈ S(f), we have
+• If a,b ∈ G, then ab ∈ G, i.e. multiplication is performed within G.
+• If a = fi, with 1 ≤ i ≤ m−1, and b ∈ G, then
+ab = fib = fi(eb) = (efi)b = (ef)ib. (10)
+• If a = fi and b = fj with 1 ≤ i,j ≤ m−1, then ab = fi+j whenever i+j ≤ m−1,
+otherwise we can write i+j = qm+r with q ≥ 0 and 0 ≤ r ≤ m−1, then
+ab = frfqm = fr(efqm) = fr(ef)qm = (ef)r+qm = (ef)i+j,
+where the second to last equality follows from (10).
+2. By Proposition 5, there exists a projective variety Y such that Aut ⊇ H. Consider the
+Y
+projective variety X = (P1)p× Y, and define the endomorphism
+k k
+f : X → X, f(x ,...,x ,y) = (0,x ,...,x ,h(y)).
+1 p 1 p−1
+Then fp(x ,...,x ,y) = (0,...,0,hp(y)), and fn ∈ H for all n ≥ p, which implies that f is
+1 p
+algebraic. Evidently, p is minimal. To show the last assertion, consider the endomorphism
+e : X → X, e(x ,...,x ,y) = (0,...,0,y).
+1 p
+Then e is idempotent, and is the neutral element in eS(f). (One can check by hand that
+efn = fn = fne for all n ≥ p.) Finally, as ef = h we have by virtue of the fourth point of
+Theorem 2 that eS(f) = H. ■
+4.3 Proof of Proposition 4
+1. Let n ≥ m. Since e is the neutral element of G, we have fn = efn, implying fn(X) ⊆ Y.
+Moreover, fn has an inverse g = g(n) ∈ G, so that e = fng, and hence Y ⊆ fn(X).
+2. This follows from
+fn = fne = (fni)r = (ifn)r,
+Y
+knowing that r is a contraction (being a retraction) and i◦fn is finite.
+Y
+17
+
+[PAGE 18]
+3. We will show that
+m = N = N ≤ dimX.
+image Stein
+First, efNimage = fNimage as e is the identity on Y = fNimage(X), yielding fNimage ∈ eS(f) = G,
+hence m ≤ N by the choice of m. Next, we have N ≤ N by Remark 2, and
+image image Stein
+N ≤ m by the previous point. Finally, N ≤ dimX by Remark 2 once again. ■
+Stein image
+4.4 Proof of Theorem 4
+Theimplication1 ⇒ 2followsfromS(fn) ⊆ S(f),and2 ⇒ 3iscommonsense. Weshow3 ⇒ 1:
+suppose fn is algebraic for some n. By the third point of Theorem 2, we have a decomposition
+(cid:97)
+S(fn) = {fn,f2n,...,f(p−1)n} H,
+with H the monothetic group associated with fn, and p the smallest positive integer such that
+(fn)k = fnk ∈ H for all k ≥ p. Let ℓ ≥ 1, and write ℓ = (np)q+r with 0 ≤ q and 0 ≤ r < np, then
+fℓ = (fnp)qfr.
+• If q = 0, then (fnp)q = id and fℓ ∈ (cid:83)np−1{fr}.
+X r=0
+• If q > 0, then (fnp)q ∈ H and fℓ ∈ (cid:83)np−1frH.
+r=0
+Hence for every ℓ ≥ 1, we have
+np−1 np−1
+(cid:91) (cid:91)
+fℓ ∈ {fr}∪ frH
+r=0 r=0
+and f is algebraic.
+For 1 ⇒ 4, let e be the unique idempotent in S(f), then Y = e(X) by the first point of
+Proposition 4. Write e = i◦r, with r : X → Y a retraction and i : Y → X the inclusion, and let m
+be the smallest positive integer such that fn ∈ G = eS(f) for all n ≥ m.
+Let us first show that f is an automorphism. Let n > m, and let g ∈ G be the inverse of fn,
+Y
+i.e. fng = gfn = e. Note that fn stabilizes Y (first point of Lemma 1), and so does g: we have
+Y = e(X) = g(fn(X)) = g(Y). Restricting to Y, we get
+fng = g fn = id ,
+Y Y Y Y Y
+so that fn is an automorphism. Moreover, f is an automorphism since f (fn−1g ) = id and
+Y Y Y Y Y Y
+(g fn−1)f = (fn−1g )f = id , where the first equality follows from the fact that fn−1,g ∈ G
+Y Y Y Y Y Y Y
+commute, and hence so do their restrictions to Y.
+e
+g fn
+X X X
+i i i
+Y Y Y
+gY fn
+Y
+idY
+Now we show that f is algebraic. Consider the morphism of monoid schemes
+Y
+θ : eEnd e → End , g (cid:55)→ rgi.
+X Y
+18
+
+[PAGE 19]
+Then θ is an isomprphism: its inverse is given by h (cid:55)→ ihr. As S(f) is commutative, ef = efe, so
+that
+θ(ef) = θ(efe) = refei = rfi = f .
+Y
+Moreover, for any n ≥ m, we have efne = efn = fn (the last equality holds since fn ∈ G and e is
+the neutral element in G). Then
+θ(fn) = θ((ef)n) = θ(ef)n = (f )n = fn.
+Y Y
+Note that θ restricts to an isomorphism (eEnd e)× → Aut between the respective unit group
+X Y
+schemes. Also, the monothetic group G is an algebraic subgroup of (eEnd e)×: indeed, since
+X
+θ(ef) = f is an automorphism, we have ef ∈ (eEnd e)×, hence G ⊆ (eEnd e)×. Finally, since
+Y X X
+fn ∈ G for all n ≥ m, we get fn = θ(fn) ∈ θ(G) ⊆ Aut , where θ(G) ∼ = G; an algebraic group,
+Y Y
+proving f is algebraic.
+Y
+We show 4 ⇒ 3. Note that fℓ ∈ Aut0 (k) for some ℓ ≥ 1 by the second point of Lemma 7.
+Y Y
+Consider the commutative triangle
+fℓ
+X Y
+fℓ
+Y
+f2ℓ
+Y
+Then fℓ and f2ℓ belong to the same connected component in End . Hence all the iterates fnℓ
+X
+belong to the same connected component in End . In particular, fℓ is algebraic.
+X
+For the last assertion, note that
+G(f ) = {fn | n ≥ 0}
+Y Y
+= {θ(ef)n | n ≥ 0} ∼ = {(ef)n | n ≥ 0} = S(ef) = G. ■
+Remark 5. Let (X,f) be a dynamical system, with f algebraic of iterated image Y. By Theorem 4,
+we have deg(f ) = 1, so Proposition 3 implies that the numerical sequence (deg(h′ )) is eventually
+Y n
+constant, and that the induced endomorphism φ of the iterated Stein factor Z is an automorphism
+n
+for all n ≥ N .
+Stein
+Remark 6. Let (X,f) be a dynamical system. The following assertions are equivalent:
+1. f is an algebraic automorphism.
+2. All iterates of f are algebraic automorphisms.
+3. Some iterate of f is an algebraic automorphism.
+This follows from Theorem 4 together with the fact that if fn is an automorphism for some n, then
+f is an automorphism.
+Example 3. If f ∈ End (k) satisfies fn ∈ Aut0 for some n ≥ 1 (for example, fn = id ; a torsion
+X X X
+endomorphism), then f is an algebraic automorphism by Remark 6.
+We conclude with Examples 4 and 5 illustrating the existence of connected semigroup schemes
+that are not algebraic. This situation does not occur with connected group schemes by [DG70, II,
+§5, 1.1].
+Example 4. Let P be a pencil of infinitely many copies of the multiplicative affine line A1 sharing
+k
+the same origin. For every x,y in P, define x⋆y to be the usual product xy if x and y lie on the
+same copy of A1, and to be zero otherwise. Then P is a connected semigroup scheme. Note that P
+k
+is not locally algebraic.
+19
+
+[PAGE 20]
+Example 5. Consider an infinite zigzag Z obtained as a union of copies of the multiplicative affine
+line A1 indexed by Z, such that for every n ∈ Z, we make the following identifications:
+k
+• If n is even, then the point 0 of the nth copy is identified with the point 0 in the next.
+• If n is odd, then the point 1 of the nth copy is identified with the point 1 in the next.
+Define x ⋆ y to be the usual product xy if x and y lie on the same copy of A1, and to be zero
+k
+otherwise. Then Z is a connected locally algebraic semigroup (clearly not algebraic). See Figure 1.
+1 1 1
+0 0 0 0
+Figure 1: An infinite zigzag of affine lines
+References
+[Bri14a] Michel Brion. “On algebraic semigroups and monoids”. In: Algebraic monoids, group
+embeddings, and algebraic combinatorics. Springer, 2014, pp. 1–54.
+[Bri14b] Michel Brion. “On automorphisms and endomorphisms of projective varieties”. In: Au-
+tomorphisms in Birational and Affine Geometry: Levico Terme, Italy, October 2012.
+Springer, 2014, pp. 59–81.
+[Bri15] Michel Brion. “On extensions of algebraic groups with finite quotient”. In: Pacific J.
+Math 279.1-2 (2015), pp. 135–153.
+[CP16] François Charles and Bjorn Poonen. “Bertini irreducibility theorems over finite fields”.
+In: Journal of the American Mathematical Society 29.1 (2016), pp. 81–94.
+[CP61] Alfred H Clifford and Gordon B Preston. The Algebraic Theory of Semigroups, Volume
+I. Mathematical Surveys 7. Providence, Rhode Island: American Mathematical Society,
+1961.
+[Deb01] Olivier Debarre. Higher-dimensional algebraic geometry. Springer Science & Business
+Media, 2001.
+[DG70] Michel Demazure and Peter Gabriel. Groupes algébriques. Vol. 1. Masson et Cie, 1970.
+[FPS07] GiovanniFalcone,PeterPlaumann,andKarlStrambach.“Monotheticalgebraicgroups”.
+In: Journal of the Australian Mathematical Society 82.3 (2007), pp. 315–324.
+[Fan+05] BarbaraFantechietal.Fundamental algebraic geometry: Grothendieck’s FGA explained.
+American Mathematical Society Providence, RI, 2005.
+[Fer03] Daniel Ferrand. “Conducteur, descente et pincement”. In: Bulletin de la société mathé-
+matique de France 131.4 (2003), pp. 553–585.
+[Ful13] William Fulton. Intersection theory. Vol. 2. Springer Science & Business Media, 2013.
+[EGAII] Alexander Grothendieck. “Éléments de géométrie algébrique : II. Étude globale élémen-
+taire de quelques classes de morphismes”. In: Publications Mathématiques de l’IHÉS 8
+(1961), pp. 5–222. url: http://www.numdam.org/item/PMIHES_1961__8__5_0/.
+20
+
+[PAGE 21]
+[EGAIV ] Alexander Grothendieck. “Éléments de géométrie algébrique : IV. Étude locale des sché-
+2
+mas et des morphismes de schémas, Seconde partie”. In: Publications Mathématiques de
+l’IHÉS 24 (1965), pp. 5–231. url: http://www.numdam.org/item/PMIHES_1965__24_
+_5_0/.
+[Har77] Robin Hartshorne. Algebraic geometry. English. Vol. 52. Grad. Texts Math. Springer,
+Cham, 1977.
+[Mil17] James S. Milne. Algebraic groups: the theory of group schemes of finite type over a field.
+Vol. 170. Cambridge University Press, 2017.
+[Mum65] D. Mumford. Geometric invariant theory. English. Vol. 34. Ergeb. Math. Grenzgeb.
+Springer-Verlag, Berlin, 1965.
+[Sil09] Joseph H Silverman. The arithmetic of elliptic curves. Vol. 106. Springer, 2009.
+21

@@ -1,0 +1,1330 @@
+[PAGE 1]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS
+MA´TYA´S DOMOKOS AND BARNA SCHEFLER
+Abstract. LetGbeafinitegroupandK afieldcontaininganelementofmultiplicative
+order |G|. It is shown that if G has a cyclic subgroup of index at most 2, then the
+separating Noether number over K of G coincides with the Noether number over K of
+G. The same conclusion holds when G is the direct product of a dihedral group and the
+2-element group. On the other hand, the smallest non-abelian groups G are found for
+which the separating Noether number over K is strictly less than the Noether number
+over K. Along the way the exact value of the separating Noether number is determined
+forallgroupsoforderatmost16. Theresultsshowinparticularthatunliketheordinary
+Noether number, the separating Noether number of a non-abelian finite group may well
+be equal to the separating Noether number of a proper direct factor of the group.
+1. Introduction
+The separating Noether number over a field K of a finite group G is the minimal pos-
+itive integer d such that for any finite dimensional K-linear representation of G, any two
+dictinct G-orbits can be distinguished by a polynomial G-invariant of degree at most d.
+For a finite dimensional vector space V over K we write K[V] for the coordinate ring
+of V identified with the n-variable polynomial algebra K[x ,...,x ], where the variables
+1 n
+x ,...,x represent the coordinate functions on V with respect to a chosen basis. Let G
+1 n
+be a finite group, and ρ : G → GL(V) a representation of G on V. We shall say that
+(V,ρ) is a KG-module in this case; mostly we shall suppress ρ from the notation and we
+will say that V is a KG-module. Sometimes we write V instead of V when we want
+K
+to make explicit the actual base field. The action of G on V induces an action on K[V]
+via K-algebra automorphisms, such that the variables x ,...,x span a KG-submodule
+1 n
+isomorphic to V∗ (the G-module dual to V), and K[V] is the symmetric tensor algebra of
+V∗. Consider
+K[V]G = {f ∈ K[V] | ∀g ∈ G : g ·f = f},
+the subalgebra of G-invariants in K[V]. For v ∈ V we shall denote by G·v the G-orbit of
+v, and by Stab (v) := {g ∈ G | gv = v} the stabilizer subgroup in G of v.
+G
+It is well known that for v,w ∈ V with G·v ̸= G·w, there exists an invariant f ∈ K[V]G
+with f(v) ̸= f(w) (see for example [15, Theorem 3.12.1], [31, Theorem 16] or [22, Lemma
+3.1]). Therefore the general notion of a ”separating set of invariants” (see [15, Definition
+2.4.1]) reduces to the following in the case of finite groups:
+2020 Mathematics Subject Classification. Primary 13A50; Secondary 13P15, 20C15.
+Key words and phrases. polynomial invariants, separating sets, degree bounds, finite groups, Noether
+number.
+1
+5202
+voN
+12
+]CA.htam[
+1v91771.1152:viXra
+
+[PAGE 2]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 2
+Definition 1.1. A subset S of K[V]G is called a separating set if for any v,w ∈ V,
+f(v) = f(w) for all f ∈ S implies that v and w have the same G-orbit.
+The result mentioned before Definition 1.1 implies that every generating set of the alge-
+bra K[V]G is a separating set. In the structural study of algebras of polynomial invariants
+of finite groups the focus on separating sets (instead of the more special generating sets)
+turned out to be useful in finding strengthened versions of known theorems in the invari-
+ant theory of finite groups, see for example [23], [24]. Considering explicit computations of
+invariants, the class of modular representations for which generators of the corresponding
+algebra of invariants is known is very limited. On the other hand, in several such cases
+explicit finite separating sets are known, see for example [47], [35]. The minimal possible
+size of a separating set is investigated in [25]. In the non-modular case, an explicit separat-
+ing set of multisymmetric polynomials is given in [37]. The systematic study of separating
+invariants over finite fields began recently in [32], [36].
+1.1. Degree bounds. Endow K[V] with the standard grading, so the variables x ,...,x
+1 n
+span the degree 1 homogeneous component of K[V]. We shall denote by deg(f) the degree
+ofanon-zerohomogeneouselementofK[V]. Obviously, K[V]G isspannedbyhomogeneous
+elements, so it inherits the grading from K[V] = (cid:76)∞ K[V] . We shall write K[V]G for
+d=0 d ≤d
+thesumofthehomogeneouscomponentsofdegreeatmostd. Degreeboundsforgenerators
+of algebras of invariants have always been in the focus of invariant theory (see e.g. [48]).
+We set
+β(G,V) := min{d ∈ N | K[V]G generates the K-algebra K[V]G},
+0 ≤d
+βK(G) := sup{β(G,V) | V is a finite dimensional KG-module}.
+The quantity βK(G) is called the Noether number of G (over K) because of the classical
+inequality βC(G) ≤ |G| due to E. Noether [38] (the inequality was extended to the non-
+modular case in [27], [28]). Its systematic study was initiated in [45]. The results of [45]
+were improved first in [19], [46] and later in [10], [11]. In particular, [14, Table 1] gives the
+exact value of the Noether number for all non-abelian groups of order less than 32, and
+[11] gives the Noether number for all groups containing a cyclic subgroup of index two.
+Following [34, Definition 2] (see also [31]) we set
+β (G,V) := min{d ∈ N | K[V]G is a separating set},
+sep 0 ≤d
+and
+βK (G) := sup{β (G,V) | V is a finite dimensional G-module over K}.
+sep sep
+We shall refer to the above quantities as the separating Noether number of G over K. As
+different orbits of a finite group can be separated by polynomial invariants, we have the
+obvious inequality β (G,V) ≤ β(G,V) for any V, and hence
+sep
+(1) βK (G) ≤ βK(G).
+sep
+A major difference between the Noether number and its separating version is that if the
+characteristic of the base field K divides the order of G, then βK(G) = ∞ by [40], whereas
+βK (G) ≤ |G| also in the modular case (see for example the proof of [15, Theorem 3.12.1],
+sep
+
+[PAGE 3]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 3
+[31, Theorem 16] or [22, Lemma 3.1]). For some results on degree bounds on separating
+invariants in the modular case see [34, Theorem C], [26]. However, in the present paper
+our focus is on the non-modular setup, when the characteristic of the base field does not
+divide the order of G. Interest in these degree bounds (over the real or complex field) arose
+also in recent applications for data science and machine learning, see [1], [5], [6], [7]. We
+mention also that problems in signal processing motivated the study of a variant of the
+Noether number for rational invariants in [4] (see [2] for a very recent result on this).
+In this non-modular context an interesting and generally open question is the following:
+Question 1.2. To what extent is the change from ”generating sets” to ”separating sets”
+reflected in the corresponding degree bounds?
+It is proved in [17, Corollary 3.11] that for an abelian group G and a field K containing
+an element of multiplicative order exp(G), typically βK (G) is strictly smaller than βK(G).
+sep
+It is natural to expect similar typical behavior for non-abelian finite groups as well, but
+as far as we know, the only information in the literature concerning this question is in [9],
+where the separating Noether number of the non-abelian groups of order 3p for some prime
+p congruent to 1 modulo 3 is determined. One of the obstacles is that the exact value of
+the Noether number is known only for a limited class of groups. This is the case already
+for abelian groups, whose Noether number equals their Davenport constant. However, the
+separating Noether number was determined recently for classes of abelian groups whose
+Noether number (Davenport constant) is not known, see [42], [44]. This may be a hint that
+perhaps the separating Noether number can be computed also for groups whose Noether
+number is out of reach. As a natural start one should first compute the separating Noether
+number at least for those groups whose Noether number is known. This is done in [43],
+[44] in the case of abelian groups, and we begin this project for non-abelian groups in the
+present paper. The Noether numbers of all the groups with a cyclic subgroup of index at
+most 2 and for the remaining groups of order less than 32 were computed in [11] and [14],
+respectively.
+HerewedeterminetheseparatingNoethernumbersforthegroupswithacyclicsubgroup
+of index at most 2 (as well as for the direct product of a dihedral group and the 2-element
+group),andforallgroupsoforderatmost16,workingoverabasefieldK havinganelement
+whose multiplicative order equals the order of the group (note that it turns out that the
+smallest non-abelian groups G with β (G) < β(G) have order 16). Our arguments do not
+sep
+relyoncomputercalculations(seeSection7forcommentsonpossibleuseofcomputersand
+its theoretical limitations in computation of the separating Noether number for concrete
+groups). The present work is a shortened version of our preprint [20], whose other results
+(covering the remaining groups of order less than 32) will be published elsewhere.
+Running assumption. Throughout this paper G will stand for a finite group, and K
+for a field. Unless explicitly stated otherwise, it is assumed that the characteristic of K
+does not divide |G|.
+
+[PAGE 4]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 4
+2. Main results
+Our first result builds on [11] (see the equality (9)) and shows that for a group with a
+cyclic subgroup of index 2 (their classification will be recalled in Section 4) the inequality
+(1) holds with equality, namely:
+Theorem 2.1. Let G be a non-cyclic finite group with a cyclic subgroup of index 2, and
+assume that K contains an element of multiplicative order |G|. Then we have the equality
+(cid:40)
+1 2 if G = Dic , m > 1;
+βK (G) = |G|+ 4m
+sep 2 1 otherwise.
+Using [11, Corollary 5.5] we are able to determine the separating Noether number for
+another infinite sequence of non-abelian finite groups:
+Theorem 2.2. For n ≥ 2 even consider the direct product G := D ×C of the dihedral
+2n 2
+group of order 2n and the cyclic group C of order 2. Assume that K has an element with
+2
+multiplicative order n. Then we have
+βK (D ×C ) = n+2.
+sep 2n 2
+There are 16 non-abelian groups of order less than 32 not covered by Theorem 2.1 or
+Theorem 2.2. We discuss them in the following theorem:
+Theorem 2.3. Let G be a group of order at most 16 that does not contain a cyclic subgroup
+of index at most 2, and G is not isomorphic to D × C . Assume that K contains an
+2n 2
+element of multiplicative order |G|. The value of βK (G) is given in the following table:
+sep
+GAP G βK(G) βK (G) reference for βK (G)
+sep sep
+(8,5) C ×C ×C 4 4 [17, Theorem 3.10]
+2 2 2
+(9,2) C ×C 5 4 [42, Theorem 1.2]
+3 3
+(12,3) A 6 6 Theorem 5.2
+4
+(16,2) C ×C 7 6 [42, Theorem 1.2]
+4 4
+(16,3) (C ×C )⋊C = (C ×C )⋊ C 6 6 Theorem 5.3
+2 2 4 4 2 ψ 2
+(16,4) C ⋊C 7 6 Theorem 6.14
+4 4
+(16,10) C ×C ×C 6 6 [17, Theorem 3.10]
+2 2 4
+(16,12) Dic ×C 7 6 Theorem 6.8
+8 2
+(16,13) (Pauli) = (C ×C )⋊ C 7 7 Theorem 5.4
+4 2 ϕ 2
+(16,14) C ×C ×C ×C 5 5 [17, Theorem 3.10]
+2 2 2 2
+The first column in the above table contains the identifier of G in the Small Groups
+LibraryofGAP(see[29]); thatis,apairoftheform(order, i),wheretheGAPcommand
+SmallGroup(order,i) returns the i-th group of order order in the catalogue. The second
+column gives G in a standard notation or indicates its structure as a direct product or
+semidirect product (the symbol ⋊ always stands for a semidirect product that is not
+a direct product, and ψ and ϕ in the rows (16,3) and (16,13) stand for two different
+involutive automorphisms of C ×C ). The presentation of G in terms of generators and
+4 2
+relations can be found in the beginning of the section that contains the theorem referred to
+
+[PAGE 5]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 5
+in the last column for the value of βK (G). The third column of the table contains βK(G);
+sep
+these values are taken from [14]. The fourth column contains βK (G).
+sep
+Note that in some cases the value for βK (G) given in the table holds under weaker
+sep
+restrictions on K than the restrictions stated in Theorem 2.3. The exact conditions on K
+needed for the validity of our arguments are contained in the statement quoted in the last
+column of the table.
+2.1. Comments on the base field. We would like to stress that the separating Noether
+number is more sensitive for the choice of the base field than the Noether number. It is
+shown in [33, Corollary 4.2] that the Noether number of a finite group depends only on
+the characteristic of the base field, so
+(cid:40)
+βF p(G) if char(K) = p > 0;
+βK(G) =
+βC(G) if char(K) = 0.
+Moreover, by[33, Theorem4.7], forallbutfinitelymanyprimespwehaveβF p(G) ≥ βC(G).
+On the other hand, the behavior of the separating Noether number in this respect is
+very different. For example, it is proved in [18] that for any prime order group C we have
+p
+βQ (C ) = 3 (except for p = 2, when βQ (C ) = 2), whereas it is well known and easy to
+sep p sep 2
+see that βC (C ) = p (and also βR (C ) = p by [4, Proposition 3.13]).
+sep p sep p
+However, let us record some general facts relating the dependence of the separating
+Noether number on the base field.
+Lemma 2.4. Let F be a subfield of a field L, and let V be an FG-module.
+F
+(i) For any non-negative integer d, the L-vector space L[V ]G is spanned by its subset
+L d
+F[V ]G.
+F d
+(ii) We have the inequality β (G,V ) ≤ β (G,V ).
+sep F sep L
+(iii) We have the inequality βF (G) ≤ βL (G).
+sep sep
+Proof. (i) It is well known, and follows from the fact that the space of solutions over L of
+a system of homogeneous linear equations with coefficients in F is spanned by the subset
+of solutions over F.
+(ii) Take any v,v′ ∈ V ⊆ V with G·v ̸= G·v′. Then there exists an f ∈ L[V ]G with
+F L L d
+d ≤ β (G,V ) such that f(v) ̸= f(v′). It follows by (i) that there exists an h ∈ F[V]G
+sep L d
+with h(v) ̸= h(v′). This clearly shows the desired inequality.
+(iii) is an immediate consequence of (ii). □
+Proposition 2.5. Let G be a finite abelian group. Then we have
+(2) βK (G) ≤ β C (G), with equality when K contains an element
+sep sep
+whose multiplicative order equals the exponent of G.
+Proof. In [17, Corollary 2.6], a characterization purely in terms of G (and not referring
+to K) is given for βK (G), valid when K contains an element whose multiplicative order
+sep
+equals the exponent of G (in fact [17] assumes that the base field is algebraically closed,
+but the proof of the quoted result works verbatim under the present weaker assumption
+
+[PAGE 6]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 6
+on K). So βK (G) = βC (G) when K contains an element of multiplicative order |G|. In
+sep sep
+particular, for any K we have βK (G) = βC (G), where K is the algebraic closure of K
+sep sep
+(recall the running assumption that |G| is invertible in K). Note finally that by Lemma 2.4
+(iii) we have βK (G) ≤ βK (G). □
+sep sep
+2.2. Failure of strict monotonicity. For a normal subgroup N of G, all representations
+of G/N can be viewed as a representation of G whose kernel contains N. Therefore we
+have the obvious inequalities
+(3) βK(G) ≥ βK(G/N) and βK (G) ≥ βK (G/N).
+sep sep
+Moreover, both the Noether number and the separating Noether number are monotone for
+subgroups as well; that is, for any subgroup H of a finite group G we have
+(4) βK(G) ≥ βK(H) (see [45]) and βK (G) ≥ βK (H) (see [34, Theorem B]).
+sep sep
+The first inequality (4) was sharpened in [12, Theorem 1.2], where the following strict
+monotonicity of the Noether number was proved:
+(5) βK(G) > βK(H) for any subgroup H ̸= G;
+βK(G) > βK(G/N) for any normal subgroup N ̸= {1 } of G.
+G
+The results of Theorem 2.1 and Theorem 2.3 show that the analogues of (5) (i.e. strict
+monotonicity) does not hold for the separating Noether number. Indeed, for K as in the
+cited theorems, we have
+βK (Dic ) = 6 = βK (Dic ×C ),
+sep 8 sep 8 2
+and Dic ×C has a proper direct factor isomorphic to Dic . Similar examples exist among
+8 2 8
+the abelian groups. For example, we have
+βK (C ⊕C ⊕C ) = 12 = βK (C ⊕C ⊕C )
+sep 6 6 6 sep 6 6 3
+by [42, Theorem 6.1].
+2.3. Comments on the methods used. We make an essential use of the known results
+on exact values of the Noether numbers (as summarized in [14]) of the groups considered
+here. In particular, in each case when the Noether number and the separating Noether
+number happen to coincide, we just need to come up with a representation and two points
+with distinct orbits that can not be separated by invariants of strictly smaller degree
+than the Noether number. In all such cases it turns out that rather small dimensional
+representations suffice to provide such examples. On the other hand, to settle the cases
+when the separating Noether number is strictly smaller than the Noether number requires
+elaborate work: we need a thorough analysis of concrete representations, discussions of
+stabilizers, group automorphisms, construction of invariants and relative invariants, as well
+as several ad hoc ideas that help to undertand the set of solutions of systems of polynomial
+equations. What makes these computations feasible is that by general principles (see the
+
+[PAGE 7]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 7
+notionofHellydimensionandLemma6.2below)itissufficienttodealwithrepresentations
+having a small number of irreducible summands.
+2.4. Organization of the paper. In Section 3 we introduce notation and collect general
+facts used throughout the paper. We turn in Section 4 to the proof of Theorem 2.1 and
+Theorem 2.2. In Section 5 we deal with the remaining groups of order less than or equal to
+16 for which the separating Noether number equals the Noether number, namely with the
+alternating group A , the non-abelian semi-direct product (C ×C )⋊C , and the Pauli
+4 2 2 4
+group. In Section 6 we discuss the smallest non-abelian groups whose separating Noether
+number is strictly smaller than the Noether number, namely Dic × C and C ⋊ C .
+8 2 4 4
+In Section 7 we sketch an algorithm (implemented in SageMath) that can compute the
+separating Noether number of a small group G over the algebraic closure of a chosen base
+field K (and hence provides an upper bound for the separating Noether number βK (G)).
+sep
+3. Preliminaries
+3.1. Notational convention. Denote by G(cid:98) the group of characters of G (i.e. the group
+of homomorphisms G → K×, written multiplicatively). For χ ∈ G(cid:98) denote by U the 1-
+χ
+dimensional vector space K endowed with the representation χ; that is, g ·λ = χ(g)λ for
+g ∈ G and λ ∈ K. In several cases we shall deal with a KG-module
+(6) V = W ⊕U, W = W ⊕···⊕W , U = U ⊕···⊕U ,
+1 l χ1 χm
+where the W are pairwise non-isomorphic irreducible KG-modules of dimension at least 2,
+i
+the χ ,...,χ are distinct characters of G. We shall denote by x ,x ,... the coordinate
+1 m 1 2
+functions on W , by y ,y ,... the coordinate functions on W , z ,z ,... the coordinate
+1 1 2 2 1 2
+functions on W , etc., and denote by t the coordinate function on U . Usually we shall
+3 χ χ
+specify a concrete representation of G (in other words, a KG-module) by giving a group
+homomorphismψ : G → GL (K). Theunderlyingvectorspaceisthenthespaceofcolumn
+n
+vectors V = Kn, on which g ∈ G operates via multiplication by the matrix ψ(g). The
+action of G on the variables x ,...,x (which form a basis in the dual space V∗ of V) is
+1 n
+given explicitly by the following formula:
+n
+(cid:88)
+g ·x = ψ(g−1) x ,
+j ji i
+i=1
+whereas we have g ·t = χ(g−1)t . Associated to the above direct sum decomposition of
+χ χ
+V is an Nl+m-grading on K[V]: this corresponds to the action of the torus (K×)l+m given
+0
+by (λ ,...,λ )·(w ,...,w ,u ,...,u ) = (λ w ,...,λ u ). The phrase ‘multihomo-
+1 l+m 1 l 1 m 1 1 l+m m
+geneous’ will refer to this multigrading. Since the above torus action commutes with the
+G-action on V, the algebra K[V]G is spanned by multihomogenous elements. In particular,
+for v,v′ ∈ V and a positive integer d, we have that
+(7) v,v′ can be separated by a homogeneous invariant of degree d
+⇐⇒ v,v′ can be separated by a multihomogeneous invariant of degree d.
+We shall write AT for the transpose of the matrix (e.g. row vector) A.
+
+[PAGE 8]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 8
+3.2. Relative invariants. An element f ∈ K[V] is a relative invariant of weight χ ∈ G(cid:98)
+if g ·f = χ(g−1)f for all g ∈ G (so f(gv) = χ(g)f(v) for all g ∈ G and v ∈ V). We set
+K[V]G,χ := {f ∈ K[V] | f is a relative invariant of weight χ}.
+For example, if V is as in (6), then the variable t is a relative invariant of weight χ. Any
+χ
+multihomogeneous element in K[V] is of the form ft, where f ∈ K[W] and t =
+(cid:81)m
+t
+nj.
+j=1 χj
+Note that t is a relative invariant of weight
+(cid:81)m
+χ
+nj.
+So ft is a G-invariant if and only if
+j=1 j
+f is a relative invariant whose weight is the inverse of the weight of t.
+4. Groups with a cyclic subgroup of index two
+Denote by C the cyclic group of order n. We use the notation for semidirect products
+n
+C ⋊ C = ⟨a,b | am = 1,bn = 1,bab−1 = ad⟩ where d ∈ N is coprime to m.
+m d n
+We need the following classification of finite groups with a cyclic subgroup of index 2 (see
+[11, Section 10] for details and references):
+Proposition 4.1. Any finite group containing a cyclic subgroup of index two is isomorphic
+to
+(8) C ×(C ⋊ H)
+s r −1
+where r,s are coprime odd integers, C ⋊ H is the semidirect product where the kernel of
+r −1
+the action of H on C contains an index two cyclic subgroup ⟨a⟩ of H, b ∈ H\⟨a⟩ acts via
+r
+inversion on C (i.e. bxb−1 = x−1 for all x ∈ C ), and H is one of the following 2-groups:
+r r
+(i) C (n ≥ 1);
+2n
+(ii) C ×C (n ≥ 2);
+2n−1 2
+(iii) M := C ⋊ C , d = 2n−2 +1 (n ≥ 3);
+2n 2n−1 d 2
+(iv) D := C ⋊ C (n ≥ 4);
+2n 2n−1 −1 2
+(v) SD := C ⋊ C , d = 2n−2 −1 (n ≥ 4);
+2n 2n−1 d 2
+(vi) Dic := ⟨a,b | a2n−1 = 1,b2 = a2n−2,bab−1 = a−1⟩ (n ≥ 3).
+2n
+Among the groups listed in Proposition 4.1 are the dicyclic groups. For a positive integer
+m > 1, the dicyclic group is
+(cid:40)
+C ⋊ Dic for m = 2n−2r even
+r −1 2n
+Dic =
+4m C ⋊ C for m > 1 odd.
+m −1 4
+Note that Dic is the quaternion group of order 8.
+8
+Proposition 4.2. Let G be a non-cyclic group with a cyclic subgroup of index two. Assume
+that K has an element of multiplicative order |G|. Then
+(cid:40)
+1 2 if G = Dic , m > 1;
+βK (G) ≥ |G|+ 4m
+sep 2 1 otherwise.
+
+[PAGE 9]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 9
+Proof. Let G be a group as in (8) in Proposition 4.1, where H is a semidirect product of a
+cyclic group and the two-element group (so H is C or H is of type (ii), (iii), (iv), or (v)
+2
+from Proposition 4.2). Then G has a matrix representation generated by the matrices
+       
+0 1 0 ξ 0 0 ρ 0 0 ε 0 0
+1 0 0 , 0 ξk 0, 0 ρ−1 0, 0 ε 0,
+0 0 −1 0 0 1 0 0 1 0 0 1
+where k is some positive integer coprime to 2n−1 depending on the type of H, and ξ, ρ,
+ε are roots of 1 of multiplicative order 2n−1, r, s. Consider the corresponding algebra
+K[x ,x ,t]G, where x ,x ,t are the coordinate functions on the vector space K3, on which
+1 2 1 2
+the group G acts via the given matrix representation. Setting m := sr2n−1, the monomials
+xm and xm are fixed by the cyclic index two subgroup A of G generated by the second,
+1 2
+third, and fourth matrices above. Moreover, they are interchanged by the first matrix. It
+follows that (xm−xm)t is a G-invariant. This degree m+1 invariant takes different values
+1 2
+on the vectors v := [1,0,1]T and v′ := [1,0,−1]T in K3.
+Note that our representation is the direct sum of a 2-dimensional and a 1-dimensional
+representation. So by (7) it is sufficient to show that v and v′ can not be separated by a
+multihomogeneous invariant of degree at most m. Suppose for contradiction that f(v) ̸=
+f(v′), where f is a multihomogeneous invariant of degree at most m. So f = tdf (x ,x ).
+1 1 2
+Since the projections of these two vectors in the x ,x coordinate plane are the same,
+1 2
+no invariant depending only on x and x can separate them. Thus we have d > 0. The
+1 2
+invariantsdependingonlyontarethepolynomialsint2, whichtakethesamevalue(namely
+1) on these vectors, hence deg(f ) > 0. Since t is A-invariant, f (x ,x ) ∈ K[x ,x ]A, so f
+1 1 1 2 1 2 1
+is a K-linear combination of A-invariant monomials in x and x . The monomials having
+1 2
+positive degree in x vanish on both v and v′. It follows that f must have an A-invariant
+2 1
+monomial depending only on x . The only such monomials are the powers of xm. Thus
+1 1
+deg(f) ≥ m+d > m, a contradiction.
+Assume next that G is a dicyclic group Dic . It is isomorphic to the matrix group
+4m
+generated by
+(cid:20) (cid:21) (cid:20) (cid:21)
+0 i ρ 0
+,
+i 0 0 ρ−1
+where i is an element of K with multiplicative order 4 (so i2 = −1) and ρ is an element of
+K of multiplicative order 2m. It is an easy exercise to show that the corresponding algebra
+of invariants is generated by x2m −x2m, (x x )2, (x2m +x2m)x x when m is odd, and by
+1 2 1 2 1 2 1 2
+x2m +x2m, (x x )2, (x2m −x2m)x x when m is even. If m is odd, the vectors [1,1]T and
+1 2 1 2 1 2 1 2
+[1,−1]T are separated by the degree 2m+2 generator, but all the smaller degree generators
+agree on them. By assumption K has an element ν of multiplicative order 4m = |G|. For
+even m the vectors [ν,1]T and [ν,−1]T are separated by the degree 2m + 2 generator,
+whereas the smaller degree generators coincide on them.
+
+[PAGE 10]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 10
+A matrix representation of C × Dic (where s > 1 is odd and is co-prime to m) is
+s 4m
+generated by
+     
+0 i 0 ρ 0 0 ε 0 0
+i 0 0 , 0 ρ−1 0, 0 ε 0,
+0 0 −1 0 0 1 0 0 1
+where ρ and ε are roots of 1 with multiplicative order 2m and s. The vectors v := [1,0,1]T
+and v′ := [1,0,−1]T are separated by the invariant (x2ms −x2ms)t when m is odd and by
+1 2
+(x2ms +x2ms)t when m is even. On the other hand, any invariant of degree at most 2ms
+1 2
+takes the same value on v and v′ (this can be seen similarly to the argument in the second
+paragraph of the proof).
+It remains to deal with the case when G ∼ = C ×(C ⋊ C ) where n ≥ 3. A matrix
+s r −1 2n
+representation of this group is generated by
+     
+0 ω 0 ρ 0 0 ε 0 0
+ω 0 0 , 0 ρ−1 0, 0 ε 0,
+0 0 −1 0 0 1 0 0 1
+where ω, ρ and ε are roots of 1 with multiplicative order 2n, r, and s. The square of the
+first matrix together with the second and the third generate a cyclic subgroup A of G of
+order m := 2n−1rs, acting on the line spanned by [1,0,0]T via a character of order m.
+The invariant (xm +xm)t separates v := [1,0,1]T and v′ := [1,0,−1]T, and any invariant
+1 2
+of degree at most m takes the same value on v and v′ (this can be seen similarly to the
+argument in the second paragraph of the proof). □
+Proof of Theorem 2.1. The Noether number βK(G) was computed for all groups with a
+cyclic subgroup of index 2 in [11, Theorem 10.3], where (as a special case of a statement
+on the so-called generalized Noether number) it was shown that if G is a non-cyclic group
+with a cyclic subgroup of index two and char(K) is not a divisor of |G|, then
+(cid:40)
+1 2 if G = Dic , m > 1;
+(9) βK(G) = |G|+ 4m
+2 1 otherwise.
+ThereforethedesiredresultontheseparatingNoethernumberisanimmediateconsequence
+of Proposition 4.2, the obvious inequality βK (G) ≤ βK(G), and (9). □
+sep
+4.1. The groups D ×C . In this section n ≥ 2 is even, and
+2n 2
+G = D ×C = ⟨a,b,c | an = b2 = c2 = 1, bab = a−1, ac = ca, bc = cb⟩.
+2n 2
+Proposition 4.3. Assume that K contains an element of multiplicative order n. Then we
+have the inequality βK (G) ≥ n+2.
+sep
+Proof. Let ρ denote an element of K of multiplicative order n. Take the direct sum of the
+representations
+(cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21)
+ρ 0 0 1 1 0
+a (cid:55)→ , b (cid:55)→ , c (cid:55)→ ,
+0 ρ−1 1 0 0 1
+a (cid:55)→ 1, b (cid:55)→ −1, c (cid:55)→ −1 and a (cid:55)→ 1, b (cid:55)→ 1, c (cid:55)→ −1.
+
+[PAGE 11]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 11
+Recall that x ,x stand for the standard coordinate functions on the 2-dimensional sum-
+1 2
+mand, and t ,t stand for the coordinate functions on the 1-dimensional summands. The
+1 2
+invariant (xn −xn)t t separates the points v := ([1,0]T,1,1) and v′ := ([1,0]T,1,−1) in
+1 2 1 2
+K4. It is sufficient to show that v and v′ can not be separated by an invariant of de-
+gree at most n + 1. Suppose for contradiction that h(v) ̸= h(v′) for some homogeneous
+h ∈ K[x ,x ,t ,t ]G of degree at most n+1. We may assume by (7) that h is multihomo-
+1 2 1 2
+geneous (so it is homogeneous both in t and t ), and has minimal possible total degree.
+1 2
+So h = tk1tk2h (x ,x ). Since the (x ,x ,t )-coordinates of v and v′ are the same, we have
+1 2 1 1 2 1 2 1
+k > 0. Since h is ⟨c⟩-invariant, k +k must be even. Moreover, K[t ,t ]G = K[t2,t2], and
+2 1 1 2 1 2 1 2
+t2(v) = 1 = t2(v′), t2(v) = 1 = t2(v′), so deg(h ) > 0, and (since h has minimal possible
+1 1 2 2 1
+degree) h = t t h . Thus h is a relative G-invariant of degree at most n − 1, on which
+1 2 1 1
+G acts via the character a (cid:55)→ 1, b (cid:55)→ −1, c (cid:55)→ 1. The action of G on K2 factors through
+∼
+the action of the dihedral group D = G/⟨c⟩, and it is well known (and easy to see) that
+2n
+the smallest degree relative invariant in K[x ,x ] with the above weight is xn − xn. We
+1 2 1 2
+reached the desired contradiction. □
+Proof of Theorem 2.2. We have the isomorphism
+D ×C ∼ = (C ×C )⋊ C .
+2n 2 n 2 −1 2
+Therefore by [11, Corollary 5.5] we have
+βK(D ×C ) = D(C ×C )+1,
+2n 2 n 2
+where D(C ×C ) is the Davenport constant of the abelian group C ×C (the maximal
+n 2 n 2
+length of an irreducible product-one sequence over C ×C ). By [39] we have D(C ×C ) =
+n 2 n 2
+n + 1, implying in turn that βK (D × C ) ≤ n + 2. The reverse inequality holds by
+sep 2n 2
+Proposition 4.3. □
+5. Further groups with order ≤ 16
+5.1. The alternating group A .
+4
+Proposition 5.1. For n ≥ 4 we have the inequality βK (A ) ≥ n(n−1)/2.
+sep n
+Proof. Our running assumption that char(K) does not divide |G| forces for G = A that
+n
+|K| ≥ n if n ≥ 4. Therefore K has n distinct elements v ,...,v . The vectors v :=
+1 n
+[v ,v ,v ,...,v ]T and v′ := [v ,v ,v ,v ,...,v ]T belong to the same orbit under the
+1 2 3 n 2 1 3 4 n
+symmetricgroupS actingonKn viapermutingthecoordinates,butv andv′ havedifferent
+n
+orbits with respect to the alternating subgroup A . It is well known that the corresponding
+n
+algebra of invariants is
+K[x ,...,x ]An = K[x ,...,x ]Sn ⊕∆K[x ,...,x ]Sn,
+1 n 1 n 1 n
+(cid:80)
+where ∆ := (x − x ). This shows that all A -invariants of degree less than
+1≤i<j≤n i j n
+n(n − 1)/2 are in fact S -invariants. So they can not separate v and v′, which have
+n
+different A -orbits. □
+n
+
+[PAGE 12]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 12
+It is known that βK(A ) = 6 (see [10, Theorem 3.4]), hence Proposition 5.1 has the
+4
+following consequence:
+Theorem 5.2. We have the equality βK (A ) = 6.
+sep 4
+5.2. The non-abelian group (C ×C )⋊C . In this section
+2 2 4
+G := ⟨a,b,c | a2 = b2 = c4 = 1, ab = ba, cac−1 = b, cbc−1 = a⟩.
+Theorem 5.3. Assume that K has an element i of multiplicative order 4. Then we have
+the equality βK ((C ×C )⋊C ) = 6.
+sep 2 2 4
+Proof. The equality βK(G) = 6 is proved in [14, Proposition 3.10], so it is sufficient to
+prove that βK (G) ≥ 6. The element c2 belongs to the center of G, and the factor group
+sep
+G/⟨c2⟩ is isomorphic to the dihedral group D . The representation
+8
+(cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21)
+0 1 0 −1 1 0
+a (cid:55)→ , b (cid:55)→ , c (cid:55)→
+1 0 −1 0 0 −1
+has c2 in its kernel and gives the defining representation of D as the group of symmetries
+8
+of a square in the euclidean plane. The element ab also belongs to the center of G, and
+∼
+the factor group G/⟨ab⟩ = C ×C is generated by the coset of c and the coset of a. Thus
+4 2
+G has the 1-dimensional representations
+a (cid:55)→ 1, b (cid:55)→ 1, c (cid:55)→ i and a (cid:55)→ −1, b (cid:55)→ −1, c (cid:55)→ i.
+Take the direct sum of the above 2-dimensional and 1-dimensional representations, and
+denote by x ,x the standard coordinate functions on the 2-dimensional summand, and
+1 2
+by t ,t the coordinate functions on the 1-dimensional summands. The corresponding
+1 2
+ring K[x ,x ,t ,t ]G of invariants contains the invariant h := (x2−x2)t3t , separating the
+1 2 1 2 1 2 1 2
+pointsv := ([1,0]T,1,1)andv′ := ([1,0]T,1,−1)inK4. By (7), inordertoproveβK (G) ≥
+sep
+6, it is sufficient to show that v and v′ can not be separated by a multihomogeneous
+invariant of degree at most 5. Suppose for contradiction that f(v) ̸= f(v′), where f is a
+multihomogeneous invariant of degree at most 5. It has positive degree in t , because the
+2
+(x ,x ,t ) coordinates of v and v′ are the same. Any G-invariant depending only on t and
+1 2 1 1
+t is a polynomial in t4, t2t2, t4, and all these polynomials take the value 1 both at v and
+2 1 1 2 2
+v′. So f = tk1tk2f (x ,x ), where 0 < k +k ≤ 4, deg(f ) > 0, and k is odd. Note that
+1 2 1 1 2 1 2 1 2
+tk1tk2 is a relative G-invariant, hence f (x ,x ) must be a relative G-invariant, on which
+1 2 1 1 2
+G acts by the inverse character. Since c2 fixes f , it must fix also tk1tk2, so k +k is even.
+1 1 2 1 2
+Consequently, (k ,k ) ∈ {(1,1),(3,1),(1,3)}, and f ∈ K[x ,x ] is a relative D ∼ = G/⟨c2⟩-
+1 2 1 1 2 8
+invariant of degree at most 5 − (k + k ). There is no degree 1 relative G-invariant in
+1 2
+K[x ,x ], hence tk1tk2 = t t , and so f is a relative invariant of degree at most 3. It is easy
+1 2 1 2 1 2
+to see that up to non-zero scalar multiples, the only relative G-invariants in K[x ,x ]
+1 2 ≤3
+with non-trivial weight are x x and x2 − x2, but none of x x t t or (x2 − x2)t t is a
+1 2 1 2 1 2 1 2 1 2 1 2
+G-invariant. We arrived at the desired contradiction, finishing the proof. □
+
+[PAGE 13]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 13
+5.3. The Pauli group. Assume that the field K has an element i of multiplicative order
+4. In this section G stands for the subgroup of GL(K2) generated by the matrices
+(cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21)
+0 1 0 −i 1 0
+, , .
+1 0 i 0 0 −1
+Theorem 5.4. Assume that K has an element of multiplicative order 4. We have the
+equality βK (G) = 7.
+sep
+Proof. SinceGisgeneratedbyreflectionsonthespaceK2,bytheSheppard-Todd-Chevalley
+Theorem (see e.g. [3, Theorem 7.2.1] or [15, Section 3.9.4]), K[x ,x ]G is a polynomial
+1 2
+algebra with two generators. In fact it is generated by x4+x4 and (x x )2. Moreover, the
+1 2 1 2
+factor of K[x ,x ] modulo the Hilbert ideal (the ideal generated by x4 +x4 and (x x )2)
+1 2 1 2 1 2
+is isomorphic to the regular representation of G (see [8]). The element f := (x4−x4)x x
+1 2 1 2
+has the property that g ·f = −f where g is any of the above three generators of G. One
+can easily see that f does not belong to the Hilbert ideal. Take an extra indeterminate
+t and extend the action of G to K[x ,x ,t] by setting g · t = −t for any of the above
+1 2
+three generators of G. Then ft is a degree 7 G-invariant separating v := [1,1,1]T and
+v′ := [1,1,−1]T. We claim that v and v′ can not be separated by an invariant of degree
+at most 6. Suppose for contradiction that h is a multihomogeneous G-invariant of degree
+at most 6 with h(v) ̸= h(v′) (cf. (7)). Then h is homogeneous in t. Since v and v′ have
+the same (x ,x ) coordinates, any element of K[x ,x ] takes the same value on them, so
+1 2 1 2
+h has positive degree in t. Moreover, since t2 is G-invariant, we may assume that h = th
+1
+for some h ∈ K[x ,x ], where h is homogeneous of degree at most 5. By G-invariance of
+1 1 2 1
+h we must have that g ·h = −h for any of the above three generators g of G. However,
+1 1
+this 1-dimensional representation of G occurs only once as a summand in the factor of
+K[x ,x ] modulo the Hilbert ideal, and we found already one occurrence in the degree
+1 2
+6 homogeneous component. This contradiction proves the inequality βK (G) ≥ 7. The
+sep
+reverse inequality βK (G) ≤ 7 follows from the equality βK(G) = 7 proved in [13, Example
+sep
+5.4]. □
+6. The smallest non-abelian groups with βK (G) < βK(G)
+sep
+6.1. Reduction to multiplicity-free representations and the Helly dimension.
+We record a consequence of the results of [22] and Lemma 2.4:
+Lemma 6.1. Let V ,...,V be a complete irredundant list of representatives of the iso-
+1 q
+morphism classes of simple KG-modules. Assume that
+|K| > (max{dim(V ) | j = 1,...,q}−1)|G|.
+j
+Then we have the equality
+βK (G) = β (G,V ⊕···⊕V ).
+sep sep 1 q
+Proof. An arbitrary KG-module V is isomorphic to Vm1 ⊕···⊕V mq, where Wm stands
+1 q
+for the direct sum W ⊕ ··· ⊕ W of m copies of W. By [22, Corollary 2.6] we have
+β (G,V) ≤ β (G,Vdim(V1) ⊕ ··· ⊕ V dim(Vq) ), and by [22, Theorem 3.4 (ii)] and [22,
+sep sep 1 q
+Proposition 3.3 (ii)] we have β (G,Vdim(V1)⊕···⊕V dim(Vq) ) = β (G,V ⊕···⊕V ). □
+sep 1 q sep 1 q
+
+[PAGE 14]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 14
+ThereforetocomputeβK (G)itissufficienttodealwithmultiplicity-freerepresentations
+sep
+of G (unless possibly if K is a finite field with too few elements). Lemma 6.1 can be
+improved for groups whose Helly dimension is ’small’. The Helly dimension κ(G) is the
+minimal positive integer k having the following property: any set of cosets in G with empty
+intersection contains a subset of at most k cosets with empty intersection; this quantity
+was introduced in [16, Section 4]. Here we introduce a refinement, yielding sharper results
+in the present applications. Let V = V ⊕···⊕V be a KG-module with a fixed direct sum
+1 n
+decomposition. Denote by κ(G,V) the minimal positive integer k such that if C ,...,C
+1 n
+are cosets in G, where C is a left coset with respect to the stabilizer subgroup in G of some
+i
+element v in V , and ∩n C = ∅, then there exists 1 ≤ i < ··· < i ≤ n with ∩k C = ∅.
+i i i=1 i 1 k j=1 ij
+Clearly κ(G,V) ≤ κ(G). The following statement is a variant of [21, Lemma 4.1].
+Lemma 6.2. Under the assumptions and notation of Lemma 6.1, there exists a k ≤
+κ(G,V ⊕···⊕V ) and 1 ≤ j < ··· < j ≤ q with βK (G) = β (G,V ⊕···⊕V ).
+1 q 1 k sep sep j1 j k
+Proof. By Lemma 6.1 we have βK (G) = β (G,V), where V = V ⊕···⊕V .
+sep sep 1 q
+Assume that d ≥ β (G,V ⊕···⊕V ) for all 1 ≤ i < ··· < i ≤ q, where k = κ(G,V).
+sep i1 i
+k
+1 k
+Take v = (v ,...,v ) and v′ = (v′,...,v′) such that f(v) = f(v′) for all f ∈ K[V]G . Then
+1 q 1 q ≤d
+(v ,...,v ) and (v′ ,...,v′ ) belong to the same G-orbit in V ⊕···⊕V by the choice of
+i1 i k i1 i k i1 i k
+d. In particular, G·v = G·v′ for j = 1,...,q. Set C := {g ∈ G | g·v = v′}, then C is
+j j j j j j
+a left coset in G with respect to the stabilizer subgroup in G of v . Moreover, ∩k C ̸= ∅
+j j=1 ij
+(an element g with g·(v ,...,v ) = (v′ ,...,v′ ) belongs to this intersection). This holds
+i1 i k i1 i k
+for all 1 ≤ i < ··· < i ≤ q, hence by definition of κ(G,V) we conclude that ∩q C ̸= ∅.
+1 k j=1 j
+For g ∈ ∩q C ̸= ∅ we have g · v = v′. This shows the inequality β (G,V) ≤ d. In
+j=1 j sep
+particular,
+(10) β (G,V) ≤ β (G,V ⊕···⊕V ),
+sep sep j1 j
+k
+where β (G,V ⊕···⊕V ) = max{β (G,V ⊕···⊕V ) | 1 ≤ i < ··· < i ≤ q}.
+sep j1 j
+k
+sep i1 i
+k
+1 k
+The projection of V onto its direct summand V ⊕···⊕V induces a degree-preserving
+j1 j
+k
+embedding of K[V ⊕···⊕V ]G into K[V]G, hence β (G,V ⊕···⊕V ) ≤ β (G,V),
+j1 j
+k
+sep j1 j
+k
+sep
+showing the reverse inequality to (10). □
+In view of Lemma 6.2, it is helpful to find upper bounds on the Helly dimension. By
+[16, Lemma 4.2] we have the inequality
+(11) κ(G) ≤ µ(G)+1,
+where µ(G) stands for the maximal size of an intersection independent set of subgroups
+of G. Recall that a set of subgroups of G is intersection independent if none contains the
+intersection of the others.
+Lemma 6.3. If a set S of intersection independent subgroups in a group contains a cyclic
+subgroup of prime power order, then |S| ≤ 2.
+Proof. LetS beanintersectionindependentsetofsubgroupsofagroupGwith|S| ≥ 2and
+H ∈ S cyclic with |H| a prime power. Take J ∈ S with J ∩H of minimal possible order.
+Since the lattice of subgroups of H is a chain, for any L ∈ S we have L∩H ⊇ H∩J, hence
+
+[PAGE 15]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 15
+in particular L ⊇ H ∩J. Since S is intersection independent, it follows that L ∈ {H,J}.
+As L ∈ S was arbitrary, it means that S = {H,J}. □
+6.2. The use of automorphisms. The natural action of the automorphism group of G
+on the isomorphism classes of representations of G helps to save some computations later,
+thanks to the following statements:
+Lemma 6.4. Let (V,ρ) be a KG-module and α an automorphism of the group G.
+(i) For any χ ∈ G(cid:98) we have
+K[(V,ρ)]G,χ = K[(V,ρ◦α)]G,χ◦α.
+In particular,
+K[(V,ρ)]G = K[(V,ρ◦α)]G.
+(ii) We have
+β(G,(V,ρ)) = β(G,(V,ρ◦α)) and β (G,(V,ρ)) = β (G,(V,ρ◦α)).
+sep sep
+∼
+(iii) Assume that (V,ρ) = (V,ρ ◦ α) as KG-modules, so there exists a K-vector space
+isomorphism T : V → V with T ◦ ρ(g) = (ρ ◦ α)(g) ◦ T for all g ∈ G. Then the
+map f (cid:55)→ f ◦T induces a K-vector space isomorphism
+K[(V,ρ)]G,χ ∼ = K[(V,ρ)]G,χ◦α.
+Proof. (i)and(ii): Thesubsetρ(G)ofGL(V)coincideswiththesubset(ρ◦α)(G)ofGL(V),
+therefore the representations ρ and ρ◦α yield the same partition of V into the union of
+G-orbits, andthesamepolynomialsinK[V]areinvariants(respectivelyrelativeinvariants)
+for the G-action given by ρ as for the G-action given by ρ◦α. Moreover, if f ∈ K[(V,ρ)]G,χ,
+g ∈ G and v ∈ V, then f((ρ◦α)(g)(v)) = f(ρ(α(g))(v) = χ(α(g))f(v) = (χ◦α)(g)f(v).
+So if a relative invariant f ∈ K[V] has weight χ with respect to ρ, then it has weight χ◦α
+with respect to ρ◦α. This explains both statements.
+(iii): For each g ∈ G we have
+(f◦T)(gv) = f((T◦ρ(g))(v)) = f((ρ◦α)(g)(T(v)) = χ(α(g))f(T(v)) = (χ◦α)(g)(f◦T)(v).
+□
+6.3. The group Dic ×C . In this section
+8 2
+G = Dic ×C = ⟨a,b | a4 = 1, b2 = a2, ba = a3b⟩×⟨c | c2 = 1⟩
+8 2
+is the direct product of the quaternion group of order 8 and the group of order 2. Assume
+thatK hasanelementiofmultiplicativeorder4. ThenGhastwoirreducible2-dimensional
+representations (up to isomorphism), namely
+(cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21)
+i 0 0 −1 1 0
+ψ : a (cid:55)→ , b (cid:55)→ , c (cid:55)→
+1 0 −i 1 0 0 1
+
+[PAGE 16]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 16
+(this is the only 2 dimensional representation of Dic lifted to G by the projection from G
+8
+to its direct factor C ), and
+2
+(cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21)
+i 0 0 −1 −1 0
+ψ : a (cid:55)→ , b (cid:55)→ , c (cid:55)→ ,
+2 0 −i 1 0 0 −1
+therepresentationψ tensoredwiththenon-trivialrepresentationc (cid:55)→ −1ofC . Theother
+1 2
+irreducible representations of G are 1-dimensional, and can be labeled by the elements of
+the subgroup G(cid:98) := {±1} × {±1} × {±1} of K× × K× × K× as follows: identify χ =
+(χ ,χ ,χ ) ∈ G(cid:98) with the representation χ : G → K× given by
+1 2 3
+χ : a (cid:55)→ χ , b (cid:55)→ χ , c (cid:55)→ χ .
+1 2 3
+Denote by W the vector space K2 endowed with the representation ψ for j = 1,2, and
+j j
+for χ ∈ G(cid:98) denote by U the vector space K endowed with the representation χ. Set
+χ
+(cid:77)
+U := U .
+χ
+χ∈G(cid:98)
+The coordinate functions on W are denoted by x ,x , the coordinate functions on W are
+1 1 2 2
+y ,y , and the coordinate function on U is t for χ ∈ G(cid:98) (see Section 3.1).
+1 2 χ χ
+Proposition 6.5. For i = 1,2 we have β(G,W ⊕U) = 6.
+i
+Proof. First we deal with the case i = 1. It is well known (see for example the proof of
+Proposition 4.2) that
+(12) K[W ]G = K[(x x )2, x4 +x4, x x (x4 −x4)].
+1 1 2 1 2 1 2 1 2
+DenotebyH(G,W )theidealinK[W ]generatedbytheabovethreegeneratorsofK[W ]G
+1 1 1
+(called the Hilbert ideal). It is easy to verify that a Gro¨bner basis with respect to the
+lexicographic term order induced by x > x of the Hilbert ideal H(G,W ) is x2x2, x4+x4,
+1 2 1 1 2 1 2
+x6, x x5. Using this Gro¨bner basis one can show that setting
+2 1 2
+s := x x , s := x2 +x2, s := x2 −x2,
+(1,−1,1) 1 2 (−1,1,1) 1 2 (−1,−1,1) 1 2
+a KG-module direct complement in K[x ,x ] of the Hilbert ideal H(G,W ) is
+1 2 1
+K ⊕Span {x ,x }⊕Ks ⊕Ks ⊕Ks ⊕Span {x3,x3}
+K 1 2 (1,−1,1) (−1,1,1) (−1,−1,1) K 1 2
+⊕Span {x2x ,x x2}⊕Ks s ⊕Ks s
+K 1 2 1 2 (1,−1,1) (−1,1,1) (1,−1,1) (−1,−1,1)
+⊕Ks s ⊕Span {x5,x5}.
+(−1,1,1) (−1,−1,1) K 1 2
+ThedirectsummandsaboveareminimalG-invariantsubspaces,ands ∈ K[W ]G,χ. Recall
+χ 1
+that every multihomogeneous element of K[W ⊕U]G is of the form ft, where f ∈ K[W ]
+1 1
+and t = (cid:81) t nχ is a monomial. It follows that K[W ⊕U]G is generated over K[W ]G by
+χ∈G(cid:98) χ 1 1
+products of elements from
+(13) {s
+χ
+, t
+χ′
+| χ ∈ {(1,−1,1),(−1,1,1),(−1,−1,1)}, χ′ ∈ G(cid:98)},
+with no G-invariant proper subproduct. Moreover, it is sufficient to consider products
+from (13) with at most two factors of the form s , because any product of three factors of
+χ
+
+[PAGE 17]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 17
+the form s can be rewritten modulo the Hilbert ideal H(G,W ) as a linear combination
+χ 1
+of shorter products of the s . Any unordered sequence of 5 elements from G(cid:98) has a proper
+χ
+product-onesubsequence, sincetheDavenportconstantofthegroupG(cid:98) is4(forinformation
+about the Davenport constant and its relevance for the invariant theory of abelian groups
+see for example [13]). Thus the algebra K[W ⊕ U]G is generated by the generators of
+1
+K[W ]G and the products in (13) with at most two factors of the form s , and with at
+1 χ
+most 4 factors in total. All these polynomials have degree at most 6.
+Thecasei = 2isessentiallythesame. Indeed, themapx (cid:55)→ y , x (cid:55)→ y extendstoaK-
+1 1 2 2
+algebraisomorphismbetweenK[W ]andK[W ], whichisalsoaDic -moduleisomorphism.
+1 2 8
+The subgroup ⟨c⟩ acts trivially on K[W ], and acts by multiplication by −1 of the variables
+1
+y ,y in K[W ]. Therefore replacing x by y and x by y in the corresponding formulae
+1 2 2 1 1 2 2
+above, wegetthegeneratorsofK[W ]G, aswellasadirectsumdecompositionintominimal
+2
+G-invariant subspaces of a KG-module direct complement in K[W ] of the Hilbert ideal.
+2
+So in the same way as in the above paragraph, we get the conclusion β(W ⊕U) = 6. □
+2
+Proposition 6.6. We have β(G,W ⊕W ) = 6.
+1 2
+Proof. The element a2 ∈ G multiplies each of the indeterminates x ,x ,y ,y by −1. Since
+1 2 1 2
+G-invariants are a2-invariant, they must involve only monomials of even degree. Thus
+β(G,W ⊕ W ) is even. On the other hand, βK(G) = 7 by [14, Proposition 3.2]. We
+1 2
+conclude that β(G,W ⊕W ) ≤ 6. Note also that β(G,W ⊕W ) ≥ β(G,W ), and we saw
+1 2 1 2 1
+in the course of the proof of Proposition 6.5 that β(G,W ) = 6 (the third generator in (12)
+1
+is not symmetric in x and x , hence can not be expressed by the first two). □
+1 2
+Proposition 6.7. Let v := (w ,w ) ∈ W ⊕W with w ̸= 0 and w ̸= 0. Then for any
+1 2 1 2 1 2
+χ ∈ G(cid:98) there exists a relative invariant f of weight χ such that deg(f) ≤ 4 and f(v) ̸= 0.
+Proof.
+χ relative invariants
+(−1,1,1) f := x2 +x2, f := x x (x2 −x2)
+1 1 2 2 1 2 1 2
+(−1,1,−1) f := x y +x y , f := x x (x y −x y ), f := x3y −x3y
+1 1 1 2 2 2 1 2 1 1 2 2 3 2 1 1 2
+(1,1,−1) f := x y −x y , f := x x (x y +x y ), f := x3y +x3y
+1 1 2 2 1 2 1 2 1 2 2 1 3 2 2 1 1
+A row in the above table contains a character χ ∈ G(cid:98) and relative invariants of weight χ of
+degree at most 4, such that the common zero-set of these relative invariants is contained
+in the union of W ⊕{0} and W ⊕{0}. For the other non-trivial weights the result can
+1 2
+be deduced without further computation using Lemma 6.4. Indeed, the automorphism
+group of G contains the automorphism group of its subgroup Dic as a subgroup. The
+8
+automorphism group of Dic acts (on the right) therefore on G(cid:98) (an automorphism α sends
+8
+χ to χ◦α), and any non-trivial χ ∈ G(cid:98) is in the orbit of one of the three weights in the above
+table. Moreover, for an automorphism α of Dic (viewed as an automorphism of G) we
+8
+∼ ∼
+have that ψ ◦α = ψ and ψ ◦α = ψ . Observe that for (w ,w ) ∈ W ⊕W , the condition
+1 1 2 2 1 2 1 2
+that none of w (i = 1,2) is zero is equivalent to the condition that {g ·(w ,w ) | g ∈ G}
+i 1 2
+spans W ⊕W as a K-vector space. Therefore by Lemma 6.4 (iii), no (w ,w ) with w ̸= 0,
+1 2 1 2 1
+
+[PAGE 18]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 18
+w ̸= 0 is contained in the common zero locus V(f | f ∈ K[W ⊕W ]G,χ◦α, deg(f) ≤ 4) if
+2 1 2
+no such element of W ⊕W is contained in V(f | f ∈ K[W ⊕W ]G,χ, deg(f) ≤ 4).
+1 2 1 2
+Note finally that for the trivial weight (1,1,1) ∈ G(cid:98) we may take f = 1 ∈ K[W ⊕
+1
+W ]G. □
+2
+Theorem 6.8. Assume that K contains an element of multiplicative order 8. Then we
+have βK (Dic ×C ) = 6.
+sep 8 2
+Proof. By Theorem 2.1 we know that βK (Dic ) = 6, and since Dic is a direct factor of
+sep 8 8
+G, we have βK (G) ≥ βK (Dic ) = 6.
+sep sep 8
+Now we turn to the reverse inequality. By Lemma 2.4 (iii) it is sufficient to deal with
+the case when |K| is large enough so that we can apply Lemma 6.1. Therefore it remains
+to prove that β (G,V) ≤ 6 where V = W ⊕W ⊕U. That is, we have to show that if
+sep 1 2
+all invariants of degree at most 6 take the same value on v,v′ ∈ V, then G·v = G·v′. So
+v = (w ,w ,u | χ ∈ G(cid:98)) and v′ = (w′,w′,u′ | χ ∈ G(cid:98)). It follows from Proposition 6.6 that
+1 2 χ 1 2 χ
+replacing v′ by an appropriate element in its G-orbit, we may assume that w = w′ and
+1 1
+w = w′. If w = 0 or w = 0, then v and v′ belong to the same orbit by Proposition 6.5.
+2 2 1 2
+For any χ ∈ G(cid:98) there exists a relative invariant f ∈ K[W ⊕W ]G,χ−1 with deg(f) ≤ 4 and
+1 2
+f(w ,w ) ̸= 0 by Proposition 6.7. Consider the invariant ft ∈ K[V]G: it has degree at
+1 2 χ
+most 5, and so from (ft )(v) = (ft )(v′) we deduce u = u′ . This holds for all χ ∈ G(cid:98),
+χ χ χ χ
+thus we showed v = v′, as claimed. □
+6.4. The group C ⋊C . In this section
+4 4
+G = C ⋊C = ⟨a,b | a4 = 1 = b4, bab−1 = a3⟩.
+4 4
+Assume that K has an element i of multiplicative order 4. Then G has two irreducible
+2-dimensional representations (up to isomorphism), namely
+(cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21) (cid:20) (cid:21)
+i 0 0 1 i 0 0 −1
+ψ : a (cid:55)→ , b (cid:55)→ , ψ : a (cid:55)→ , b (cid:55)→ .
+1 0 −i 1 0 2 0 −i 1 0
+The other irreducible representations of G are 1-dimensional, and can be labeled by the
+elements of the subgroup G(cid:98) := {±1} × {±1,±i} of K× × K× as follows: identify χ =
+(χ ,χ ) ∈ G(cid:98) with the representation χ : G → K× given by
+1 2
+χ : a (cid:55)→ χ , b (cid:55)→ χ .
+1 2
+Denote by W the vector space K2 endowed with the representation ψ for j = 1,2, and
+j j
+for χ ∈ G(cid:98) denote by U the vector space K endowed with the representation χ. Set
+χ
+U := (cid:76) U . Note that none of ψ or ψ is faithful: ker(ψ ) = ⟨b2⟩, G/ker(ψ ) ∼ = D ,
+χ∈G(cid:98) χ 1 2 1 1 8
+and ψ is the lift to G of the only 2-dimensional representation of D . On the other hand,
+1 8
+ker(ψ ) = ⟨a2b2⟩, G/ker(ψ ) ∼ = Dic , and ψ is the lift to G of the only 2-dimensional
+2 2 8 2
+irreducible representation of the quaternion group. The coordinate functions on W are
+1
+denoted by x ,x , the coordinate functions on W are y ,y , and the coordinate function
+1 2 2 1 2
+on U is t for χ ∈ G(cid:98). It is well known and easy to see that
+χ χ
+K[x ,x ]G = K[x x ,x4 +x4],
+1 2 1 2 1 2
+
+[PAGE 19]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 19
+K[y ,y ]G = K[(y y )2, y4 +y4, y y (y4 −y4)].
+1 2 1 2 1 2 1 2 1 2
+Consider the following relative invariants (their index indicates their weight):
+r := x2 +x2, r := x2 −x2, r := r r = x4 −x4
+(−1,1) 1 2 (−1,−1) 1 2 (1,−1) (−1,1) (−1,−1) 1 2
+s := y y , s := y2 +y2, s := y2 −y2.
+(1,−1) 1 2 (−1,1) 1 2 (−1,−1) 1 2
+Using the above observations, one can prove by arguments similar to the proof of Propo-
+sition 6.5 the following:
+Proposition 6.9. For i = 1,2 we have β(G,W ⊕U) = 6.
+i
+Proposition 6.10. We have β(G,W ⊕W ) ≤ 6.
+1 2
+Proof. We know that βK(G) ≤ 7 by [14, Proposition 3.1]. On the other hand, the element
+a2 ∈ GactsonW ⊕W asmultiplicationbythescalar−1, henceanyhomogeneouselement
+1 2
+of K[W ⊕W ]G has even degree. It follows that β(G,W ⊕W ) is an even number, less
+1 2 1 2
+than or equal to 7. Consequently, β(G,W ⊕W ) ≤ 6. □
+1 2
+Proposition 6.11. We have β (W ⊕W ⊕U ) ≤ 6.
+sep 1 2 (1,i)
+Proof. Let v = (w ,w ,u) ∈ V and v′ = (w′,w′,u′) ∈ V such that f(v) = f(v′) for all
+1 2 1 2
+f ∈ K[V]G with deg(f) ≤ 6 (here w , w′ ∈ W and u,u′ ∈ U). We need to show that
+i i i
+v and v′ have the same G-orbit. By Proposition 6.10, (w ,w ) and (w′,w′) are in the
+1 2 1 2
+same G-orbit. Replacing v by an appropriate element in its G-orbit, we may assume that
+w = w′ and w = w′. If w = 0 or w = 0, then we have G·v = G·v′ by Proposition 6.9.
+1 1 2 2 1 2
+From now on we assume that none of w or w is zero. Set
+1 2
+r(1) := x y +ix y , r(2) := x y3 −ix y3, r := x y −ix y .
+(1,−i) 1 2 2 1 (1,−i) 1 1 2 2 (1,i) 1 2 2 1
+Then r(1) , r(2) , t3 are relative invariants of weight (1,−i) ∈ G(cid:98), whereas r , t are
+(1,−i) (1,−i) (1,i)
+relative invariants of weight (1,i). Therefore we have the invariants
+f := t4, f := r(1) t, f := r(2) t, f := r t3.
+1 2 (1,−i) 3 (1,−i) 4 (1,i)
+All of the above invariants have degree at most 5. By assumption, f (v) = f (v′) for
+j j
+j = 1,2,3,4. The equality t4(v) = t4(v′) implies that u′ ∈ {u,−u,iu,−iu}. In particular,
+if u = 0, then u′ = 0, and hence v = v′. It remains to deal with the case u ̸= 0. Moreover,
+u = u′ if and only if t(v) = t(v′) if and only if t3(v) = t3(v′). Suppose for contradiction
+that u ̸= u′. Then f (v) = f (v′) for j = 2,3,4 and (w ,w ) = (w′,w′) imply that
+j j 1 2 1 2
+0 = r(1) (v) = r(2) (v) = r (v).
+(1,−i) (1,−i) (1,i)
+From 0 = r(1) (v) = r (v) we conclude 0 = x (v)y (v) = x (v)y (v). Taking into
+(1,−i) (1,i) 1 2 2 1
+account that w ̸= 0 and w ̸= 0, we conclude that 0 = x (v) = y (v) or 0 = x (v) = y (v).
+1 2 1 1 2 2
+Then r(2) (v) = 0 yields that both x (v)y (v) and x (v)y (v) are zero. We deduce w = 0
+(1,−i) 1 1 2 2 1
+or w = 0, a contradiction. □
+2
+Proposition 6.12. We have β (G,W ⊕W ⊕U ) ≤ 6 and β (G,W ⊕W ⊕U ) ≤
+sep 1 2 (−1,1) sep 1 2 (1,−1)
+6.
+
+[PAGE 20]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 20
+Proof. First we deal with V := W ⊕ W ⊕ U . Let v = (w ,w ,u) ∈ V and
+1 2 (−1,1) 1 2
+v′ = (w′,w′,u′) ∈ V such that f(v) = f(v′) for all f ∈ K[V]G with deg(f) ≤ 6. We
+1 2
+need to show that v and v′ have the same G-orbit. In the same way as in the proof of
+Proposition 6.11, we may assume that w = w′, w = w′ and none of w or w is zero. It
+1 1 2 2 1 2
+follows that
+r = x2 +x2, r s = (x2 −x2)y y , s = y2 +y2
+(−1,1) 1 2 (−1,−1) (1,−1) 1 2 1 2 (−1,1) 1 2
+can not all vanish at v. Suppose that f is one of the above polynomials, with f(v) ̸= 0.
+Since f is a relative invariant of weight (−1,1) of degree at most 4, we get that ft ∈ K[V]G
+has degree at most 5. Moreover, the equality (ft)(v) = (ft)(v′) implies u = u′, hence
+v = v′.
+The proof for V = W ⊕W ⊕U is similar, the only difference is that we use the
+1 2 (1,−1)
+relative invariants
+s = y y , s r = (y2 +y2)(x2 −x2), s r = (y2 −y2)(x2 +x2).
+(1,−1) 1 2 (−1,1) (−1,−1) 1 2 1 2 (−1,−1) (−1,1) 1 2 1 2
+□
+Proposition 6.13. We have µ(G) ≤ 2, and hence κ(G) ≤ 3.
+Proof. Let S be an intersection independent set of subgroups of G with |S| = µ(G).
+Clearly G ∈/ S. If S contains a cyclic subgroup of prime power order, then |S| ≤ 2 by
+Lemma 6.3. From now on assume that S contains no cyclic subgroup of prime power order.
+All such proper subgroups of G contain the subgroup ⟨a2,b2⟩. If ⟨a2,b2⟩ ∈ S, then |S| = 1.
+Otherwise S consists of two order 8 subgroups of G. In either case, |S| ≤ 2. The inequality
+µ(G) ≤ 2 is proved, and hence κ(G) ≤ 1+µ(G) ≤ 3 holds by (11). □
+Theorem 6.14. Assume that K has an element of multiplicative order 8. Then we have
+β (C ⋊C ) = 6.
+sep 4 4
+Proof. The factor group of G modulo its central normal subgroup ⟨a2b2⟩ is isomorphic to
+the quaternion group Dic of order 8. Therefore βK (G) ≥ βK (Dic ) = 6 (in fact we have
+8 sep sep 8
+β (G,W ) = 6, as we saw in Section 4).
+sep 2
+To prove the reverse inequality, by Lemma 2.4 we may assume that K is large enough so
+that Lemma 6.1 applies and we can reduce to the study of multiplicity-free representations.
+By Proposition 6.13 we have κ(G) ≤ 3, and therefore by Lemma 6.2 it is sufficient to show
+that β (V) ≤ 6 if V is the direct sum of three pairwise non-isomorphic KG-modules.
+sep
+Assume that V is such a KG-module. By Proposition 6.10, Proposition 6.9 we know
+that β (G,V) ≤ β(G,V) ≤ 6, unless V = W ⊕W ⊕U for some non-trivial character
+sep 1 2 χ
+χ ∈ G(cid:98). The cases when χ ∈ {(1,i), (−1,1), (1,−1)} are covered by Proposition 6.11,
+Proposition 6.12. The remaining representations are of the form ρ◦α, where ρ is one of
+the above three representations, and α is an automorphism of G. So the proof is complete
+by Lemma 6.4. □
+7. Comments on computational aspects
+It is not possible to obtain the results of this paper on small groups by computer for two
+reasons. They are valid in infinitely many different characteristics and there are no known
+
+[PAGE 21]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 21
+general principles for relating the separating Noether numbers of a group over fields of
+different characteristic (unlike for the Noether number, for which some interesting results
+in this direction can be found in [33, Theorem 4.7]). Moreover, our results are proved
+also over fields that are not algebraically closed. While by Lemma 2.4 (iii) one can get
+an upper bound on the separating Noether number by passing to the algebraic closure of
+the base field, there seems to be no algorithm for finding the exact value of the separating
+Noether number over an infinite algebraically non-closed base field (in other words, our
+arguments giving lower bound for separating Noether numbers can not be replaced by
+computer calculations). Note that for algebraically closed base fields and not necessarily
+finite reductive groups, an algorithm to compute a separating set of invariants is given in
+[30] (without a prior computation of a generating set of invariants).
+However, one can in principle verify by computer for chosen base fields that our claimed
+valueisatleastanupperboundfortheseparatingNoether numberasfollows. Wecanpass
+to the algebraic closure of the base field, and by Lemma 2.4 (iii) the separating Noether
+number for the algebraic closure is an upper bound for the separating Noether number over
+the original base field. There are computer algebra packages that can compute minimal
+systems of generators for rings of invariants of finite groups. Using a minimal homogeneous
+generating system of K[V]G as input, assuming that K is algebraically closed, a simple
+algorithm computes β (G,V), based on the following statement.
+sep
+Proposition 7.1. Let V be a KG-module, where K is algebraically closed. Let A be
+a minimal homogeneous generating system of K[V]G = K[x ,...,x ]G. Take additional
+1 n
+variables y ,...,y , and denote by δ : K[x ,...,x ] → K[x ,...,x ,y ,...,y ] the map
+1 n 1 n 1 n 1 n
+f (cid:55)→ f(x ,...,x )−f(y ,...,y ). For a positive integer d we have that β (G,V) ≤ d if
+1 n 1 n sep
+and only if for all f ∈ A with deg(f) > d we have that δ(f) is contained in the radical of
+the ideal (δ(h) | h ∈ A, deg(h) ≤ d). Consequently,
+(cid:112)
+β (G,V) = min{d | ∀f ∈ A: δ(f) ∈ (δ(h) | h ∈ A, deg(h) ≤ d)}.
+sep
+Proof. This is a straightforward consequence of Definition 1.1, the definition of β (G,V),
+sep
+and Hilbert’s Nullstellensatz. □
+We have implemented in SageMath an algorithm based on Proposition 7.1. In the case
+K = C, we verified the values of βK (G) for the non-abelian groups given in Theorem 2.3
+sep
+using the online CoCalc platform [41] and some good apriori upper bounds on the Helly
+dimension κ(G) or κ(G,V) (cf. Section 6.1).
+Declarations
+Ethical Approval: not applicable
+Funding: ThisresearchwassupportedbytheHungarianNationalResearch, Development
+and Innovation Office, NKFIH K 138828.
+Availability of data and materials: not applicable
+
+[PAGE 22]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 22
+References
+[1] A. S. Bandeira, B. Blum-Smith, J. Kileel, J. Niles-Weed, A. Perry, A. S. Wein, Estimation under
+group actions: recovering orbits from invariants, Appl. Comput. Harmon. Anal. 66 (2023), 236-319.
+[2] B.Blum-Smith,H.Derksen,Genericorbits,normalbases,andgenerationdegreeforfieldsofrational
+invariants, arXiv:2506.05650.
+[3] D. J. Benson, Polynomial Invariants of Finite Groups, London Math. Society. Lecture Notes Series
+190, Cambridge University Press, 1993.
+[4] B. Blum-Smith, T. Garcia, R. Hidalgo, C. Rodriguez, Degree bounds for fields of rational invariants
+of Z/pZ and other finite groups, J. Pure Appl. Algebra 228 (2024), Article ID 107693.
+[5] J. Cahill, A. Contreras, A. C. Hip, Stable separation of orbits for finite abelian group actions, J.
+Fourier Anal. Appl. 30 (2024), Paper No. 12, 16 p.
+[6] J.Cahill,J.W.Iverson,D.G.Mixon,Towardsabilipschitzinvarianttheory,Appl.Comput.Harmon.
+Anal. 72 (2024), Article ID 101669, 27 p.
+[7] J. Cahill, J. W. Iverson, D. G. Mixon, D. Packer, Group-invariant max filtering, Foundations of
+Computational Mathematics (2024), https://doi.org/10.1007/s10208-024-09656-9
+[8] C.Chevalley, Invariantsoffinitegroupsgeneratedbyreflections, Amer.J.Math.77(1955), 778-792.
+[9] K. Cziszter, The Noether number of the non-abelian group of order 3p, Period. Math. Hung. 68
+(2014), 150-159.
+[10] K. Cziszter and M. Domokos, Groups with large Noether bound, Ann. Inst. Fourier (Grenoble) 64,
+no. 3 (2014), 909-944.
+[11] K. Cziszter, M. Domokos, The Noether number for the groups with a cyclic subgroup of index two,
+J. Algebra 399 (2014), 546-560.
+[12] K. Cziszter, M. Domokos, Lower bounds on the Noether number, Transform. Groups 24 (2019),
+823-834.
+[13] K.Cziszter,M.Domokos,A.Geroldinger,Theinterplayofinvarianttheorywithmultiplicativeideal
+theory and with arithmetic combinatorics, in: Scott T. Chapman, M. Fontana, A. Geroldinger, B.
+Olberding (Eds.), Multiplicative Ideal Theory and Factorization Theory, Springer-Verlag, 2016, pp.
+43-95.
+[14] K. Cziszter, M. Domokos, I. Sz¨oll˝osi, The Noether numbers and the Davenport constants of the
+groups of order less than 32, J. Algebra 510 (2018), 513-541.
+[15] H. Derksen, G. Kemper, Computational Invariant Theory, Second Edition, Encyclopaedia of Math-
+ematical Sciences 130, Invariant Theory of Algebraic Transformation Groups VIII, Springer-Verlag,
+Berlin, Heidelberg, 2015.
+[16] M. Domokos, Typical separating invariants, Transform. Groups 12 (2007), 49-63.
+[17] M. Domokos, Degree bound for separating invariants of finite abelian groups, Proc. Amer. Math.
+Soc. 145 (2017), 3695-3708.
+[18] M. Domokos, Separating polynomial invariants over non-closed fields of finite abelian groups,
+rXiv:2506.22889
+[19] M. Domokos, P. Hegedu˝s, Noether’s bound for polynomial invariants of finite groups, Arch. Math.
+74 (2000), 161-167.
+[20] M. Domokos, B. Schefler, The separating Noether number of small groups, arXiv:2412.08621v2
+[21] M. Domokos, E. Szab´o, Helly dimension of algebraic groups, J. London Math. Soc. (2) 84 (2011),
+19-34.
+[22] J.Draisma,G.Kemper,D.Wehlau,Polarizationofseparatinginvariants,Canad.J.Math.60(2008)
+556-571.
+[23] E. Dufresne, Separating invariants and finite reflection groups, Adv. Math. 221 (2009), 1979-1989.
+[24] E. Dufresne, J. Elmer, M. Kohls, The Cohen-Macaulay property of separating invariants of finite
+groups, Transform. Groups 14 (2009), 771-785.
+[25] E.Dufresne,J.Jeffries,Separatinginvariantsandlocalcohomology,Adv.Math.270(2015),565-581.
+
+[PAGE 23]
+SEPARATING VERSUS ORDINARY NOETHER NUMBERS 23
+[26] J. Elmer, M. Kohls, Zero-separating invariants for finite groups, J. Algebra 411 (2014), 92-113.
+[27] P. Fleischmann, The Noether bound in invariant theory of finite groups, Adv. Math. 156 (2000),
+23-32.
+[28] J. Fogarty, On Noether’s bound for polynomial invariants of a finite group, Electron. Res. Announc.
+Amer. Math. Soc. 7 (2001), 5-7.
+[29] The GAP Group: GAP – Groups, Algorithms, and Programming, Version 4.12.2; 2022, https:
+//www.gap-system.org.
+[30] G. Kemper, Computing invariants of reductive groups in positive characteristic, Transform. Groups
+8 (2003), 159-176.
+[31] G. Kemper, Separating invariants, J. Symb. Comput. 44 (2009),1212-1222.
+[32] G. Kemper, A. Lopatin, F. Reimers, Separating invariants over finite fields, J. Pure Appl. Algebra
+226 (2022), paper no. 106904
+[33] F. Knop, On Noether’s and Weyl’s bound in positive characteristic, in ”Invariant Theory in All
+Characteristics”, (Ed.: H. E. A. Eddy Campbell and D. L. Wehlau), CRM Proceedings and Lecture
+Notes 35, Amer. Math. Soc., Providence, Rhode Island, pp. 175-188, 2004.
+[34] M. Kohls, H. Kraft, Degree bounds for separating invariants, Math. Res. Lett. 17 (2010), 1171-1182.
+[35] M. Kohls, M. Sezer, Separating invariants for the Klein four group and cyclic groups, Int. J. Math.
+24 (2013), Article ID 1350046.
+[36] A. Lopatin, P. A. Muniz, Separating invariants for two-dimensional orthogonal groups over finite
+fields, Lin. Alg. Appl. 692 (2024), 71-83.
+[37] A. Lopatin, F. Reimers, Separating invariants for multisymmetric polynomials, Proc. Amer. Math.
+Soc. 149 (2021), 497-508.
+[38] E. Noether, Der Endlichkeitssatz der Invarianten endlicher Gruppen, Math. Ann. 77 (1916), 89-92.
+[39] J.E.Olson,AcombinatorialproblemonfiniteabeliangroupsII,J.NumberTheory1(1969),195-199.
+[40] D. R. Richman, Invariants of finite groups over fields of characteristic p, Adv. Math. 124 (1996),
+25-48.
+[41] Sagemath, Inc., CoCalc – Collaborative Calculation and Data Science, 2020, https://cocalc.com.
+[42] B. Schefler, The separating Noether number of the direct sum of several copies of a cyclic group,
+Proc. Amer. Math. Soc. 153 (2025), 69–79.
+[43] B. Schefler, The separating Noether number of abelian groups of rank two, J. Comb. Theory, Ser. A
+209 (2025), Paper no. 105951.
+[44] B. Schefler, K. Zhao, Q. Zhong, On the separating Noether number of finite abelian groups,
+arXiv:2503.01296v2
+[45] B. J. Schmid, Finite groups and invariant theory, in “Topics in invariant theory” (M.-P. Malliavin,
+ed.), Lecture notes in mathematics, no. 1478, Springer, 1989-90, pp. 35-66.
+[46] M. Sezer, Sharpening the generalized Noether bound in the invariant theory of finite groups, J.
+Algebra 254 (2002), 252-263.
+[47] M.Sezer,ExplicitseparatinginvariantsforcyclicP-groups,J.Comb.Theory,Ser.A(2011),681-689.
+[48] D. L. Wehlau, The Noether number in invariant theory, C. R. Math. Acad. Sci., Soc. R. Can. 28
+(2006), 39-62.
+HUN-REN Alfre´d Re´nyi Institute of Mathematics, Rea´ltanoda utca 13-15, 1053 Bu-
+dapest, Hungary, ORCID iD: https://orcid.org/0000-0002-0189-8831
+Email address: domokos.matyas@renyi.hu
+Eo¨tvo¨s Lora´nd University, Pa´zma´ny Pe´ter se´ta´ny 1/C, 1117 Budapest, Hungary
+Email address: scheflerbarna@yahoo.com

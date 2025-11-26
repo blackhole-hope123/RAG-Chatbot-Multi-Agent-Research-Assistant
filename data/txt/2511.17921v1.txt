@@ -1,0 +1,1075 @@
+[PAGE 1]
+WEIGHTED GRAPHS IN THE SENSE OF JOHN AND
+A GLOBAL POINCARE´ INEQUALITY
+FERNANDOLO´PEZ-GARC´IAANDJOHNRODRIGUEZ
+ABSTRACT. Inthispaper,weestablishaconditiononweightedgraphswithfinitemeasure
+thatguaranteesthevalidityofaglobalPoincare´inequality.Thisconditioncanbeviewedasa
+discreteanalogueofthecriterionintroducedbyJ.Bomanin1982forWhitneycubes,which
+inturncharacterizestheconditionoriginallyproposedbyF.Johninhisseminal1961work.
+1. INTRODUCTION
+The class of John domains in Rn is the largest class of domains, under very general as-
+sumptions, forwhichthe improvedPoincare´ inequality andthe Sobolev-Poincare´ inequality
+hold, together with many related results. For details, we refer the readers to [1,4,7,12] and
+the references therein. This class of domains was introduced by Fritz John in 1961 (see [8])
+viathetwistedconecondition,whichassertsthatanypointxinthedomaincanbeconnected
+to a fixed base point x by a path such that, at any point along the path, the distance to the
+0
+boundary is comparable to the distance traveled from x. In 1982, J. Boman provided in [3]
+an equivalent formulation in terms of chains of Whitney cubes. Later, the first author of
+this manuscript introduced in [11] another equivalent definition of John domains, similar to
+that in [3], where chains are replaced by a tree structure. In this paper, we adapt the notion
+from[11]toweightedgraphs. ThisformulationwillbedevelopedinSection3;however,for
+convenience,weincludethedefinitionhere. GivenaconnectedgraphG = (V,E),equipped
+withapositivevertexfunctionµ : V → R,weareinterestedingraphsforwhichthereexists
+a rooted spanning tree (V,E ) of G (i.e. a connected and acyclic subgraph that contains
+T
+everyvertexinV withadistinguishedelementaasitsroot)andaconstantc ≥ 1suchthat
+µ(S ) ≤ cµ(t) forallt ∈ V, (1.1)
+t
+where S := {s ∈ V : s ⪰ t} is the shadow of t. In this definition, we say that s ⪰ t if the
+t
+uniquepathinthespanningtreefromstotherootacontainst.
+Following the Euclidean case, we show that this condition implies a global version of
+the Poincare´ inequality. This implication is obtained through a local-to-global argument
+studied in [10], which is based on decomposition of functions. In addition, we provide an
+estimate for the constant appearing in the Poincare´ inequality in terms of the constant in
+(1.1). These estimates are of particular interest for bounding the first nonzero eigenvalue
+of the Laplacian. This relationship is well known in both continuous and discrete settings;
+see[5,6]andreferencesthereinfordetails.
+Date:November25,2025.
+2020MathematicsSubjectClassification. Primary: 26D15;Secondary: 05C75,05C22,05C63,05C05.
+Keywordsandphrases. Analysisonweightedgraphs,Johndomains,Poincare´ inequality,local-to-global,
+trees.
+1
+5202
+voN
+22
+]AC.htam[
+1v12971.1152:viXra
+
+[PAGE 2]
+2 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+Thenotionofderivativesweusehereisstandardanddefinedasfollows. Givenafunction
+f : V → R,thelengthofthegradient off isthemap|∇f| : V → R givenby
+≥0
+(cid:88)
+|∇f|(t) = |f(t)−f(s)| forallt ∈ V,
+s:s∼t
+wheres ∼ tindicatesthattheverticessandtareadjacentinthegraphG = (V,E).
+Asaslightabuseofnotation,wewrite(V,µ)fortheweightedgraph(V,E,µ).
+Ourmainresultisthefollowing:
+Theorem. Let(V,µ)beaweightedgraphthatsatisfiestheconditioninDefinition3.1,whose
+spanning tree has degree uniformly bounded. Also, let p ∈ [1,∞). Then, there exists a
+constantC > 0suchthattheinequality
+P
+∥f∥ ≤ C ∥|∇f|∥
+ℓp(V,µ) P ℓp(V,µ)
+holdsforanyf ∈ ℓp(V,µ)thatsumszerowithrespecttoµonV.
+The paper is organized as follows. In Section 2, we study the continuity of a Hardy-type
+operator, which plays a central role in our approach. Section 3 is devoted to a function
+decomposition that allows us to pass the validity of the Poincare´ inequality on edges to the
+entireweightedgraph. Finally,inSection4,weestablishtheglobalPoincare´ inequality.
+2. SOME BASIC DEFINITIONS AND AN AVERAGING OPERATOR ON GRAPHS WITH
+ROOTED SPANNING TREES
+Letusrecallsomebasicandwell-knowndefinitionsongraphsandintroduceanaveraging
+operatorthatweuselater.
+AgraphGisapair(V,E),whereV isasetofvertices,i.e.,anarbitrarysetwhoseelements
+arecalledvertices,andE isasetofedgeswheretheelementsofE areunorderedpairs(x,y)
+of vertices x,y ∈ V. We write x ∼ y if (x,y) ∈ E and say that x is adjacent to y. The edge
+(x,y) is also denoted by xy, and x,y are called the endpoints of this edge. In this work, we
+assumethatthevertexsetV iscountable.
+AchaininGisafinitesequenceofverticest ,t ,...,t suchthatt isadjacenttot for
+0 1 n i i−1
+any 1 ≤ i ≤ n.The graph G = (V,E) is connected if for any s,t ∈ V there exists a chain
+connectingstot.
+AgraphGiscalledlocallyfiniteifeveryvertexxhasfinitelymanyadjacentvertices. The
+degree of a vertex x, denoted deg(x), is the number of edges incident to x. We say that G
+has bounded degree if there exists an integer M such that deg(x) ≤ M for all x ∈ V. A
+graphGiscalledfiniteifthenumberofitsverticesisfinite.
+A graph is a tree if it is connected and has no cycles. A rooted tree is a tree with a
+distinguished vertex a, called the root. If G is a rooted tree, it is possible to define a partial
+order ⪰ on V by declaring that s ⪰ t if the unique path from s to the root a contains t. We
+writes ≻ tifs ⪰ tands ̸= t.
+A vertex k is the parent of a vertex t if t ≻ k and k is adjacent to t. For simplicity, we
+writek = t . Analogously,tisachild ofk ifk = t .
+p p
+Finally,aspanningtreeofaconnectedgraphG = (V,E)isaminimalconnectedsubgraph
+ofGthatincludesallverticesandhasnocycles. Weusethefollowingnotation:
+G := (V,E ), (2.1)
+T T
+where E ⊆ E is the edge set of the spanning tree. In this case, we say x ∼ y if the pair
+T T
+(x,y) ∈ E . Naturally,ifx ∼ y thenx ∼ y.
+T T
+
+[PAGE 3]
+GRAPHSINTHESENSEOFJOHN 3
+A weighted graph is a graph G = (V,E) provided with a positive function µ : V → R.
+By abuse of notation, we denote weighted graphs by G = (V,µ). We say that (V,µ) has
+finitemeasureif
+(cid:88)
+µ(V) = µ(s) < ∞.
+s∈V
+Furthermore,letΩ ⊆ V. Thenafunctionf : V → RsumszerowithrespecttoµonΩif
+(cid:88)
+f(s)µ(s) = 0.
+s∈Ω
+The space ℓq(V,µ), or simply ℓq(V), for 1 ≤ q < ∞, consists of all functions f : V → R
+suchthat
+(cid:32) (cid:33)1/q
+(cid:88)
+∥f∥ := |f(s)|qµ(s) < ∞.
+q
+s∈V
+For q = ∞, the space ℓ∞(V) is defined as the set of all bounded functions f : V → C, with
+norm
+∥f∥ := sup|f(s)|.
+∞
+s∈V
+Noticethatinweightedgraphswithfinitemeasureℓq(V) ⊆ ℓ1(V),forany1 ≤ q ≤ ∞.
+Finally, let us define the following averaging operator; also known in this manuscript as a
+Hardy-typeoperator.
+Definition 2.1. Let (V,E,µ) be a weighted, connected graph with finite measure and a
+distinguishedspanningtree(V,E )thatinducesapartialorder⪰onthevertices. Wedefine
+T
+thefollowingHardy-typeoperatorT onℓ1(V,µ)
+1 (cid:88)
+Tf(t) := |f(s)|µ(s),
+µ(S )
+t
+s:s⪰t
+forallt ∈ V,whereS := {s ∈ V : s ⪰ t}iscalledtheshadowofthevertext.
+t
+Remark2.2. NoticethatthisaveragingoperatorT dependsonthechosenspanningtree.
+ThefollowingtheoremsstatethattheoperatorT definedaboveisstrong(∞,∞)andweak
+(1,1)continuous. Wethenprovethestrong(q,q)continuityofT,for1 < q < ∞,usingthe
+Marcinkiewiczinterpolationtechniquefrom[14].
+Theorem 2.3. The Hardy-type operator T in Definition 2.1 is strong (∞,∞) continuous,
+withconstantC = 1. Namely,
+∥Tf∥ ≤ ∥f∥ ,
+ℓ∞(V) ℓ∞(V)
+foranyf ∈ ℓ∞(V).
+Proof. This result follows from the fact that T is an averaging operator. Indeed, given a
+functionf ∈ ℓ∞(V),weacquirethefollowing
+∥Tf∥ = sup|Tf(t)|
+ℓ∞(V)
+t∈V
+1 (cid:88)
+= sup |f(s)|µ(s)
+µ(S )
+t∈V t
+s⪰t
+1 (cid:88)
+≤ ∥f∥ sup µ(s)
+ℓ∞(V)
+µ(S )
+t∈V t
+s⪰t
+
+[PAGE 4]
+4 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+µ(S )
+t
+= ∥f∥ sup
+ℓ∞(V)
+µ(S )
+t∈V t
+= ∥f∥ .
+ℓ∞(V)
+Therefore,T isboundedwith∥T∥ ≤ 1,andthusstrong(∞,∞)continuous. □
+ℓ∞(V)→ℓ∞(V)
+We proceed by proving the following lemma, which is used in the argument to conclude
+theweak(1,1)continuityofT.
+Lemma 2.4. Let G = (V,E) be a graph with a rooted spanning tree (V,E ) that induces
+T
+onV thepartialorder⪰. Lett ,t ∈ V. IfS ∩S ̸= ∅,theneitherS ⊆ S orS ⊆ S .
+1 2 t1 t2 t1 t2 t2 t1
+Proof. SinceS ∩S ̸= ∅,thereexistst ∈ S ∩S . Itfollowsthatt ⪰ t andt ⪰ t . Now,
+t1 t2 t1 t2 1 2
+let us assume, to the contrary, that t ̸⪰ t and t ̸⪰ t . Then the path from t through t to
+1 2 2 1 1
+therootaisdistinctfromthepathfromtthrought totheroota. Theexistenceofthesetwo
+2
+distinctpathsfromttotherootaimpliestheexistenceofacycle,whichcontradictsthefact
+thatthepartialorderisdefinedbyaspanningtree. Therefore,eithert ⪰ t ort ⪰ t which
+1 2 2 1
+givesthatt ∈ S ort ∈ S . ItfollowsthatS ⊆ S orS ⊆ S . □
+1 t2 2 t1 t1 t2 t2 t1
+Now,weprovetheweak(1,1)continuityofT.
+Theorem 2.5. The Hardy-type operator T in Definition 2.1 is weak (1,1) continuous with
+constantC = 1. Namely,forallf ∈ ℓ1(V,µ)andλ > 0,
+1
+µ(V (λ)) < ∥f∥ ,
+Tf
+λ
+ℓ1(V,µ)
+wherethesubsetofverticesV (λ) := {t ∈ V : |Tf(t)| > λ}.
+Tf
+Proof. LetusdefinethesubsetofminimalverticesM (λ) ⊆ V (λ)as
+Tf Tf
+M (λ) := {t ∈ V (λ) : s ̸∈ V (λ)foralla ⪯ s ≺ t}.
+Tf Tf Tf
+Itfollowsfromitsdefinitionthat
+(cid:91)
+V (λ) ⊆ S .
+Tf t
+t∈M (λ)
+Tf
+Consequently,
+ 
+(cid:91) (cid:88)
+µ(V Tf (λ)) ≤ µ S t = µ(S t ).
+t∈M (λ) t∈M (λ)
+Tf Tf
+ThelastidentityisjustifiedbyLemma2.4andbythedefinitionofthesetofminimalvertices
+M (λ). Morespecifically,notwoshadowsofverticesinM (λ)intersect.
+Tf Tf
+Now,sinceM (λ) ⊆ V (λ),wefindthat
+Tf Tf
+(cid:88)
+µ(V (λ)) ≤ µ(S )
+Tf t
+t∈M (λ)
+Tf
+(cid:88) Tf(t)
+< µ(S )
+t
+λ
+t∈M (λ)
+Tf
+1 (cid:88) (cid:88)
+= |f(s)|µ(s)
+λ
+t∈M (λ) s⪰t
+Tf
+1
+≤ ∥f∥ .
+λ
+ℓ1(V,µ)
+
+[PAGE 5]
+GRAPHSINTHESENSEOFJOHN 5
+WeconcludethatT isweak(1,1)continuous. □
+Now, let us prove the strong (q,q) continuity of T. This is commonly shown through
+the Marcinkiewicz interpolation technique. We have not found its discrete version in the
+literature,soweadapttheprooffrom[14]toourcase.
+Theorem 2.6. The Hardy-type operator T in Definition 2.1 is strong (q,q) continuous for
+1 < q < ∞. Moreover,forallf ∈ ℓq(V,µ),
+(cid:18) 2qq (cid:19)1/q
+∥Tf∥ ≤ ∥f∥ .
+ℓq(V,µ) ℓq(V,µ)
+q −1
+Proof. Letf ∈ ℓq(V,µ)andλ ∈ (0,∞). ThenanapplicationofHo¨lder’sinequalitygives
+(cid:88)
+∥f∥ = |f(t)|µ(t)1/q+1/p
+ℓ1(V,µ)
+t∈V
+(cid:32) (cid:33)1/q(cid:32) (cid:33)1/p
+(cid:88) (cid:88)
+≤ |f(t)|qµ(t) µ(t)
+t∈V t∈V
+= ∥f∥ µ(V)1/p, (2.2)
+ℓq(V,µ)
+where 1/q + 1/p = 1. Thus, using that (V,µ) has finite measure, we can conclude that
+∥f∥ < ∞. Now,wedecomposethefunctionf intotwoparts:
+ℓ1(V,µ)
+f (t) = f(t)χ (t) and f (t) = f(t)χ (t),
+1 V (λ/2) 2 V\V (λ/2)
+f f
+defined for all t ∈ V, where V (λ) = {t ∈ V : |f(t)| > λ}. Hence, (2.2) and the fact that
+f
+f is a restriction of f imply that ∥f ∥ < ∞. Then, from the weak continuity of the
+1 1 ℓ1(V,µ)
+operatorT inℓ1(V,µ),statedinTheorem2.5,itfollowsthat
+2
+µ(V (λ/2)) < ∥f ∥ . (2.3)
+Tf1
+λ
+1 ℓ1(V,µ)
+Also notice that ∥f ∥ ≤ λ/2 < ∞ by the definitionof f . Sothrough an application of
+2 ℓ∞(V) 2
+thestrongcontinuityoftheoperatorT inℓ∞(V),provedinTheorem2.3,wehave
+λ
+Tf (t) ≤ supTf (t) = ∥Tf ∥ ≤ ∥f ∥ ≤ .
+2 2 2 ℓ∞(V) 2 ℓ∞(V)
+2
+t∈V
+for all t ∈ V. Hence, no vertex t satisfies that Tf (t) > λ/2. Hence, µ(V (λ/2)) = 0. It
+2 Tf2
+is also important to note that f = f +f and T is a sublinear operator which follows from
+1 2
+thetriangleinequality. Thus,
+Tf(t) ≤ Tf (t)+Tf (t),
+1 2
+for each t ∈ V. The inequality above now implies V (λ) ⊆ V (λ/2)∪V (λ/2). This
+Tf Tf1 Tf2
+factcoupledwith(2.3)andthatV (λ/2)istheemptysetimplythat
+Tf2
+µ(V (λ)) ≤ µ(V (λ/2)∪V (λ/2))
+Tf Tf1 Tf2
+≤ µ(V (λ/2))+µ(V (λ/2))
+Tf1 Tf2
+2
+≤ ∥f ∥ . (2.4)
+λ
+1 ℓ1(V,µ)
+
+[PAGE 6]
+6 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+Observe that for all λ ∈ (0,∞), xq =
+(cid:82)∞
+qλq−1χ (x,λ)dλ where χ (x,λ) is the
+0 {x>λ} {x>λ}
+characteristicfunctionovertheset{(x,λ) ∈ R2 : x > λ}. Indeed,wehave
+>0
+(cid:90) ∞ (cid:90) x
+qλq−1χ (x,λ)dλ = qλq−1dλ = xq.
+{x>λ}
+0 0
+Notice in the following lines, we have a countable sum and an integral of positive functions
+sowecaninterchangethem. Thus,
+(cid:88)
+∥Tf∥q = |Tf(t)|qµ(t)
+ℓq(V,µ)
+t∈V
+(cid:18)(cid:90) ∞ (cid:19)
+(cid:88)
+= qλq−1χ (t,λ)dλ µ(t)
+{Tf(t)>λ}
+0
+t∈V
+(cid:32) (cid:33)
+(cid:90) ∞
+(cid:88)
+= qλq−1 χ (t,λ)µ(t) dλ
+{Tf(t)>λ}
+0
+t∈V
+ 
+(cid:90) ∞
+(cid:88)
+= qλq−1  µ(t) dλ
+0
+t:Tf(t)>λ
+(cid:90) ∞
+= qλq−1µ(V (λ))dλ.
+Tf
+0
+Recall that ∥f ∥ < ∞. Hence, the following integral and sum, which arise from (2.4),
+1 ℓ1(V,µ)
+maybeinterchanged,allowingustoachieveourfinalestimate:
+(cid:90) ∞ (cid:90) ∞ (cid:18) 2 (cid:19)
+∥Tf∥q = qλq−1µ(V (λ))dλ ≤ qλq−1 ∥f ∥ dλ
+ℓq(V,µ) Tf λ 1 ℓ1(V,µ)
+0 0
+(cid:32) (cid:33)
+(cid:90) ∞
+(cid:88)
+= 2 qλq−2 |f(t)|χ (t,λ)µ(t) dλ
+V (λ/2)
+f
+0
+t∈V
+(cid:18)(cid:90) ∞ (cid:19)
+(cid:88)
+= 2 |f(t)| qλq−2χ (t,λ)dλ µ(t)
+{|f(t)|>λ/2}
+0
+t∈V
+(cid:32) (cid:33)
+(cid:90) 2|f(t)|
+(cid:88)
+= 2 |f(t)| qλq−2dλ µ(t)
+0
+t∈V
+wherewenowobtain
+2q(2q−1) (cid:88)
+∥Tf∥q ≤ |f(t)||f(t)|q−1µ(t)
+ℓq(V,µ) (q −1)
+t∈V
+2qq (cid:88)
+= |f(t)|qµ(t)
+q −1
+t∈V
+q
+= 2q ∥f∥q .
+q −1 ℓq(V,µ)
+Therefore,weachievetheboundontheoperatorT givenby
+(cid:18)
+q
+(cid:19)1/q
+∥Tf∥ ≤ 2 ∥f∥ .
+ℓq(V,µ) ℓq(V,µ)
+q −1
+
+[PAGE 7]
+GRAPHSINTHESENSEOFJOHN 7
+Hence,theHardy-typeoperatorT isstrong(q,q)continuousforq ∈ (1,∞). □
+Thecontinuityofthisoperator,whichisfundamentalinthislocal-to-globalmethodology,
+wasalsostudiedin[13]fordifferentweights.
+3. A DECOMPOSITION OF FUNCTIONS TECHNIQUE
+Inthiswork,weusealocal-to-globalargumenttoprovethevalidityofacertainPoincare´-
+type inequality on weighted graphs, relying on the fact that they are valid on segments or
+edges. This technique requires writing functions with vanishing mean value on the entire
+graphassumsoffunctionssupportedonsegmentsthatalsohavevanishingmeanvalue. The
+continuityofthisdecompositiondependsonthefollowinggeometricconditiononthegraph:
+Definition 3.1. Let G = (V,µ) be a weighted, connected, and locally finite graph with a
+summable weight function µ : V → R . In this work, we are interested in graphs G for
+>0
+whichthereexistarootedspanningtreeandapositiveconstantcsuchthat
+µ(S ) ≤ cµ(t) forallt ∈ V, (3.1)
+t
+whereS := {s ∈ V : s ⪰ t}istheshadowoft.
+t
+This geometric definition on graphs is inspired by the equivalent definition of John do-
+mainsprovedin[11]onEuclideandomains.
+It is also important to note that weighted graphs (V,µ) satisfying condition (3.1) have
+finitemeasure,since
+µ(V) = µ(S ) ≤ cµ(a) < ∞,
+a
+whereadenotestherootofthespanningtree.
+Also,noticethatanyfiniteweightedgraph(V,µ)satisfies(3.1)withaconstant
+µ(V)
+c = .
+min µ(t)
+t∈V
+Next, we present two weighted graphs: the first one satisfies (3.1), whereas the second
+doesnot.
+Examples 3.2. Let (V,µ) be a weighted rooted k-ary tree (i.e. a tree where each vertex
+has k children), where the weight is defined by µ(t) = αdist(t,a), for every t ∈ V, for some
+0 < α < 1/k. Here, dist(t,a) denotes the number of edges in the chain that connects t to
+theroota. Then(V,µ)isJohn. Indeed,foranyt ∈ V,wehavethefollowingestimate:
+µ(S ) (cid:80) µ(s) (cid:80) αdist(s,a) (cid:88) (cid:88)
+t = s∈St = s⪰t = αdist(s,a)−dist(t,a) = αdist(s,t)
+µ(t) µ(t) αdist(t,a)
+s⪰t s⪰t
+where the last line holds since s ⪰ t and therefore contains t on its unique path to the root
+a. Now, (V,µ) is a k-ary tree, so each vertex has k children. Namely, we can continue the
+estimationinthefollowingway:
+µ(S ) (cid:88) (cid:88) (cid:88) 1
+t = αdist(s,t) ≤ knαn = (kα)n = .
+µ(t) 1−kα
+s⪰t n≥0 n≥0
+So k-ary trees, with the weight introduced above, verify condition (3.1) with a constant esti-
+matedby1/(1−kα).
+
+[PAGE 8]
+8 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+Examples 3.3. Given a bounded domain Ω ⊂ Rn and a Whitney decomposition {Q } ,
+t t∈V
+we define the graph G = (V,E), where the vertices correspond to the Whitney cubes, and
+two vertices t and s are adjacent in G if and only if Q and Q intersect along an (n−1)-
+t s
+dimensionalfaceofoneofthem. Wereferthereaderto[15]fordetailsontheexistenceand
+propertiesofWhitneycubes. Furthermore,wedefinetheweightµ : V → RastheLebesgue
+measureofeachWhitneycube(i.e. µ(t) := |Q |).
+t
+Now,itwasshownin[11]thatifΩisaJohndomaininthesenseofFritzJohnthereexists
+a Whitney decomposition and a spanning tree (V,E ) of the graph of Whitney cubes such
+T
+that
+Q ⊆ KQ
+s t
+for any s,t ∈ V, with s ⪰ t, where KQ is a K-dilation of Q . Hence, using that Whitney
+t t
+cubeshavedisjointinteriors,weconcludethat
+(cid:88) (cid:88)
+µ(S ) = µ(s) = |Q |
+t s
+s⪰t s⪰t
+(cid:12) (cid:12)
+(cid:12)(cid:91) (cid:12)
+= (cid:12) Q (cid:12) ≤ |KQ | = Kn|Q | = Knµ(t).
+(cid:12) s(cid:12) t t
+(cid:12) (cid:12)
+s⪰t
+Therefore,thisgraphsatisfiestheconditioninDefinition3.1withconstantc = Kn.
+As we mentioned, every weighted graph that satisfies the condition in Definition 3.1 has
+finitemeasure. However,noteveryweightedgraphoffinitemeasuresatisfiescondition(3.1).
+Letusshowanexampleofthisfact.
+Examples3.4. Let(V,µ)betheweightedpathgraphonV = N ,whereadjacencyisgiven
+≥2
+byconsecutiveintegers. Theweightisdefinedbyµ(n) = n−1ln(n)−γ foralln ∈ N ,where
+≥2
+γ > 1.
+Now, let us consider the function f(x) = x−1ln(x)−γ. Observe that f(x) is continuous,
+positive,anddecreasingin[2,∞). Sincethisholds,theintegraltestimpliesthat
+(cid:88) (cid:88) 1
+µ(V) = µ(N ) = µ(n) = < ∞.
+≥2 n(ln(n))γ
+n≥2 n≥2
+So(V,µ)hasafinitemeasure. Now,letn ∈ N andobservethat
+≥2
+(cid:80) 1
+µ(S n ) = k≥n k(ln(k))γ = n(ln(n))γ (cid:88) 1 .
+µ(n) 1 k(ln(k))γ
+n(ln(n))γ k≥n
+Theintegralofthefunctionf(x)previouslymentionedprovidesalowerestimateforthesum
+aboveinthefollowingway:
+µ(S ) (cid:88) 1
+n = n(ln(n))γ
+µ(n) k(ln(k))γ
+k≥n
+(cid:90) ∞ 1
+≥ n(ln(n))γ dx
+x(ln(x))γ
+n
+1
+= n(ln(n))γ
+(γ −1)(ln(n))γ−1
+nln(n)
+= .
+γ −1
+Hence,µ(S )/µ(n)isnotuniformlyboundedand(V,µ)doesnotsatisfy(3.1).
+n
+
+[PAGE 9]
+GRAPHSINTHESENSEOFJOHN 9
+Now,letusdefinethedecompositionoffunctionsthatweuseinthislocal-to-globalargu-
+menttoprovetheℓp(V,µ)-Poincare´ inequalityfor1 ≤ p < ∞.
+Definition3.5. Let(V,µ)beaweightedgraphwithfinitemeasurewithrespecttoµ,andlet
+itbeequippedwitharootedspanningtreethatdefinesapartialorder⪰. Givenf ∈ ℓ1(V,µ),
+we introduce the collection of functions {f } , where V∗ = V \ {a}. For each t ∈ V∗,
+t t∈V∗
+thefunctionf : V → Risdefinedby
+t
+
+0 s ̸= tands ̸= t ,
+ p
+
+  1 (cid:88)
+ f(t)+ f(k)µ(k) s = t,
+f (s) := µ(t) (3.2)
+t k≻t
+  1 (cid:88)
+    − µ(t ) f(k)µ(k) s = t p ,
+p
+k⪰t
+foranys ∈ V.
+Observethatthiscollectionoffunctionsiswelldefinedsincef ∈ ℓ1(V,µ). Thefollowing
+resultsstatesomeotherpropertiesthatthefunctionsin(3.2)verify.
+Theorem3.6. Let(V,µ)beaweightedgraphsatisfyingtheassumptionsstatedinDefinition
+3.5. Now, let f ∈ ℓ1(V,µ), a function with sum zero with respect to µ on V. Then the func-
+tionsf inthecollection{f } presentedin(3.2)describeadecompositionoff supported
+t t t∈V∗
+(cid:80)
+on the segments {t,t } such that f = f and f sums zero with respect to µ on V for
+p t∈V∗ t t
+everyt ∈ V∗.
+Proof. Notice that f is indeed supported on the segment {t,t } for each t ∈ V∗. Now, let s
+t p
+beavertexotherthantheroot. Then,byusing(3.2),weattainthefollowing
+(cid:88) (cid:88)
+f (s) = f (s)
+t t
+t∈V∗ t:s=tors=tp
+(cid:88)
+= f (s)+ f (s)
+s t
+t:s=tp
+(cid:32) (cid:33)
+1 (cid:88) (cid:88) 1 (cid:88)
+= f(s)+ f(k)µ(k)+ − f(k)µ(k) .
+µ(s) µ(s)
+k≻s t:s=tp k⪰t
+Furthermore,thesumoverallverticestsuchthats = t convergessincetheshadowofeach
+p
+vertextisdisjointandf ∈ ℓ1(V,µ). Wenowderivethefollowing
+(cid:88) 1 (cid:88) 1 (cid:88) (cid:88)
+f (s) = f(s)+ f(k)µ(k)− f(k)µ(k)
+t
+µ(s) µ(s)
+t∈V∗ k≻s t:s=tp k⪰t
+1 (cid:88) 1 (cid:88)
+= f(s)+ f(k)µ(k)− f(k)µ(k)
+µ(s) µ(s)
+k≻s k≻s
+= f(s).
+If s is the root, that is s = a, then f (a) = 0 for each t that is not a child of the root a.
+t
+Additionally,
+(cid:88) (cid:88)
+f (s) = f (a)
+t t
+t∈V∗ t:a=tp
+
+[PAGE 10]
+10 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+(cid:32) (cid:33)
+(cid:88) 1 (cid:88)
+= − f(k)µ(k)
+µ(a)
+t:a=tp k⪰t
+1 (cid:88) (cid:88)
+= − f(k)µ(k)
+µ(a)
+t:a=tp k⪰t
+1 (cid:88)
+= − f(k)µ(k)
+µ(a)
+k≻a
+= f(a),
+wherethelastlineholdssincef hassumzerowithrespecttoµonV. Whence,weconclude
+thatf canbedecomposedbyf fort ∈ V∗. Wenowaimtoshowthateachf sumszerowith
+t t
+respecttoµonV. Tothatend,lett ∈ V∗. Then
+(cid:88) (cid:88)
+f (s)µ(s) = f (s)µ(s)
+t t
+s∈V s:s=tors=tp
+(cid:32) (cid:33) (cid:32) (cid:33)
+1 (cid:88) 1 (cid:88)
+= f(t)+ f(k)µ(k) µ(t)− f(k)µ(k) µ(t )
+p
+µ(t) µ(t )
+p
+k≻t k⪰t
+(cid:88) (cid:88)
+= f(k)µ(k)− f(k)µ(k) = 0,
+k⪰t k⪰t
+asdesired. □
+Notice that the previous proof does not require the validity of condition (3.1); however,
+this condition is used in the proof of the following result. The next corollary follows from
+thecontinuityoftheHardy-typeoperatorT.
+Corollary 3.7. Let (V,µ) be a weighted graph that satisfies (3.1), whose spanning tree has
+degree bounded by M. Then, for every g ∈ ℓq(V,µ), with q ∈ (1,∞), the collection of
+functions{g } definedin(3.2)satisfiesthefollowingestimate:
+t t∈V∗
+(cid:88) 2qq
+∥g ∥q ≤ cqM ∥g∥q , (3.3)
+t ℓq(V,µ) q −1 ℓq(V,µ)
+t∈V∗
+wherecistheconstantthatappearsinDefinition3.1.
+Proof. Webeginourestimationargumentasfollows:
+(cid:88) (cid:88)
+∥g ∥q = |g (t)|qµ(t)+|g (t )|qµ(t ), (3.4)
+t ℓq(V,µ) t t p p
+t∈V∗ t∈V∗
+wherewewishtoestimatebothg (t)andg (t )bytheHardy-typeoperatorinDefinition2.1.
+t t p
+Thestrong(q,q)continuityofT impliesthefinalestimation. Thus,weproceedasfollows:
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12) 1 (cid:88) (cid:12) (cid:12) 1 (cid:88) (cid:12) µ(S ) 1 (cid:88)
+|g (t)| = (cid:12)g(t)+ g(k)µ(k)(cid:12) = (cid:12) g(k)µ(k)(cid:12) ≤ t |g(k)|µ(k).
+t (cid:12) µ(t) (cid:12) (cid:12)µ(t) (cid:12) µ(t) µ(S )
+(cid:12) (cid:12) (cid:12) (cid:12) t
+k≻t k⪰t k⪰t
+Then |g (t)| ≤ cTg(t), where c is the constant in Definition 3.1. Similarly, we give a bound
+t
+for|g (t )|:
+t p
+(cid:12) (cid:12)
+|g (t )| = (cid:12) (cid:12)− 1 (cid:88) g(k)µ(k) (cid:12) (cid:12) ≤ µ(S tp ) 1 (cid:88) |g(k)|µ(k).
+t p (cid:12) µ(t ) (cid:12) µ(t ) µ(S )
+(cid:12) p
+k⪰t
+(cid:12) p tp
+k⪰tp
+
+[PAGE 11]
+GRAPHSINTHESENSEOFJOHN 11
+Hence, |g (t )| ≤ cTg(t ). Now, observe that Theorem 2.6 and the fact that g ∈ ℓq(V,µ)
+t p p
+impliesthatTg ∈ ℓq(V,µ). Hence,from(3.4)wecanconcludethat
+(cid:88) (cid:88) (cid:88)
+∥g ∥q ≤ cq |Tg(t)|qµ(t)+cq |Tg(t )|qµ(t )
+t ℓq(V,µ) p p
+t∈V∗ t∈V∗ t∈V∗
+(cid:88) (cid:88)
+= cq |Tg(s)|qµ(s)+cq |Tg(s)|qµ(s)#{t ∈ V∗: t = s}
+p
+s∈V∗ s∈V
+(cid:88)
+= cqM |Tg(s)|qµ(s)
+s∈V
+2qq
+≤ cqM ∥g∥q ,
+q −1 ℓq(V,µ)
+whichconcludestheproof. □
+4. A GLOBAL WEIGHTED POINCARE´ INEQUALITY ON GRAPHS WITH ROOTED
+SPANNING TREES
+Inthissection,weprovethevalidityofaglobalℓp(V,µ)-Poincare´ inequalityonweighted
+graphs (V,µ), that satisfy the condition in Definition 3.1, via a local-to-global argument.
+This technique requires us to prove that the ℓp(V,µ)-Poincare´ inequality is satisfied locally.
+In particular, we prove that it is satisfied on any edge of a general weighted graph (V,µ).
+We prove this fact since the collection of decomposed functions {g } in Definition 3.5
+t t∈V∗
+is supported exactly on the segments {t,t } ⊆ V for a spanning tree in the graph. Through
+p
+a dual argument, we are able to utilize the decomposition and thus the validity of the local
+Poincare´ inequalitytoprovetheglobalPoincare´ inequality.
+Before we lead to the proofs of the local and global ℓp(V,µ)-Poincare´ inequalities, we
+recallthenotionofgradientthatweuseinthiswork.
+Definition 4.1. Given a locally finite graph G = (V,E) and a function f : V → R, we
+definethelengthofthegradientoff asthefunction|∇f| : V → R definedby
+≥0
+(cid:88)
+|∇f|(t) = |f(s)−f(t)| forallt ∈ V. (4.1)
+s:s∼t
+This is a standard notion on analysis on graphs and it plays the role that gradients play in
+analysis on metric spaces [9]. Now, we denote the average of a function f : V → R on a
+subsetofverticesΩ ⊆ V withfinitemeasureby
+1 (cid:88)
+f = f(t)µ(t).
+Ω
+µ(Ω)
+t∈Ω
+Webeginourdiscussionbyprovingthataℓp(V,µ)-Poincare´ inequalityissatisfiedlocally
+onthesegments{t,t } ⊆ V.
+p
+Lemma 4.2. Let G = (V,µ) be a weighted graph with a distinguished spanning tree that
+defines on V a partial order ⪯. Now, given a function f ∈ ℓp(V,µ), p ∈ [1,∞), that sums
+zerowithrespecttoµoneverysegment{t,t } ⊆ V forcertaint ∈ V,itfollowsthat
+p
+∥f∥ ≤ ∥|∇(f| )|∥ .
+ℓp({t,tp},µ) {t,tp} ℓp({t,tp},µ)
+Proof. Let t ∈ V and suppose that the hypotheses are satisfied. Since f sums zero with
+respect to µ on {t,t }, we have f(t)µ(t) + f(t )µ(t ) = 0. Now the weight function µ is
+p p p
+
+[PAGE 12]
+12 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+positive, so without loss of generality, f(t) > 0 and f(t ) < 0. This implies that |f(t)| ≤
+p
+|f(t)−f(t )|and|f(t )| ≤ |f(t)−f(t )|. Therefore,wecanattainthefollowing
+p p p
+∥f∥p = |f(t)|pµ(t)+|f(t )|pµ(t )
+ℓp({t,tp},µ) p p
+≤ |f(t)−f(t )|pµ(t)+|f(t)−f(t )|pµ(t )
+p p p
+= ||∇(f| )|(t)|pµ(t)+||∇(f| )|(t )|pµ(t )
+{t,tp} {t,tp} p p
+= ∥|∇(f| )|∥p
+{t,tp} ℓp({t,tp},µ)
+asdesired. □
+Theorem 4.3. Let (V,µ) be a weighted graph that satisfies the condition in Definition 3.1,
+whose spanning tree has degree bounded by M. Also, let p ∈ [1,∞). Then, there exists a
+constantC > 0suchthattheinequality
+P
+∥f∥ ≤ C ∥|∇f|∥ (4.2)
+ℓp(V,µ) P ℓp(V,µ)
+holdsforanyf ∈ ℓp(V,µ)thatsumszerowithrespecttoµonV. Furthermore,theconstant
+inthePoincare´ inequalityisupperboundedbyamultipleofthegeometricconstantin(3.1).
+Indeed,
+C ≤ cM 2p1−1/p ifp ∈ (1,∞)
+P
+C ≤ c2 ifp = 1,
+P
+wherecistheconstantthatappearsinDefinition3.1.
+Proof. First,letusconsiderthecasep > 1. Weestimate∥f∥ byadualargument. That
+ℓp(V,µ)
+is,wehave
+(cid:88)
+∥f∥ = sup f(s)g(s)µ(s),
+ℓp(V,µ)
+∥g∥ ℓq(V,µ) ≤1 s∈V
+where1/p+1/q = 1.
+Furthermore,thefactthatf sumszerowithrespecttoµonV impliesthat
+(cid:88) (cid:88) (cid:88) (cid:88)
+f(s)(g(s)−g )µ(s) = f(s)g(s)µ(s)−g f(s)µ(s) = f(s)g(s)µ(s).
+V V
+s∈V s∈V s∈V s∈V
+Thus,
+(cid:88)
+∥f∥ = sup f(s)(g(s)−g )µ(s),
+ℓp(V,µ) V
+∥g∥ ℓq(V,µ) ≤1 s∈V
+whereg −g sumszerowithrespecttoµonV. Moreover,noticethat
+V
+∥g −g ∥ ≤ ∥g∥ +∥g ∥ = ∥g∥ +|g |µ(V)1/q
+V ℓq(V,µ) ℓq(V,µ) V ℓq(V,µ) ℓq(V,µ) V
+(cid:88)
+≤ ∥g∥ +µ(V)1/q−1 |g(s)|µ(s)
+ℓq(V,µ)
+s∈V
+≤ ∥g∥ +µ(V)1/q−1µ(V)1/p∥g∥ ≤ 2∥g∥ ≤ 2.
+ℓq(V,µ) ℓq(V,µ) ℓq(V,µ)
+Therefore,usingTheorem3.6,wecandecomposeg−g accordingto(3.2). Forsimplicity,
+V
+wewritethedecomposedfunctionsasg fort ∈ V∗. Thus,
+t
+(cid:32) (cid:33)
+(cid:88) (cid:88) (cid:88) (cid:88)
+∥f∥ = sup f(s) g (s) µ(s) = sup f(s)g (s)µ(s).
+ℓp(V,µ) t t
+∥g∥ ℓq(V,µ) ≤1 s∈V t∈V∗ ∥g∥ ℓq(V,µ) ≤1 s∈V t∈V∗
+(4.3)
+
+[PAGE 13]
+GRAPHSINTHESENSEOFJOHN 13
+Notice that the double sum stated above is absolutely convergent. In fact, we use the
+supportofeachfunctiong and(3.3):
+t
+(cid:88) (cid:88) (cid:88) (cid:88)
+|f(s)||g (s)|µ(s) = |f(s)||g (s)|µ(s)
+t t
+s∈V t∈V∗ t∈V∗s:s=tor
+s=tp
+ 1/p 1/q
+(cid:88) (cid:88) (cid:88) (cid:88)
+≤  |f(s)|pµ(s)  |g (s)|qµ(s)
+   t 
+t∈V∗s:s=tor t∈V∗s:s=tor
+s=tp s=tp
+(cid:32) (cid:33)1/q
+(cid:88)
+= M1/p∥f∥ ∥g (s)∥q .
+ℓp(V,µ) t ℓq(V,µ)
+t∈V∗
+Observe in the middle line that each term |f(s)|pµ(s), with s ∈ V such that s = t or
+s = t for some t ∈ V∗, appears multiple times. Actually, the number of repetitions equals
+p
+the number of children plus its parent if there is one. Therefore, the double sum in (4.3)
+convergesabsolutely,andwemayinterchangethesums. Now,notethatf istheaverage
+{t,tp}
+of f on the segment {t,t } and so f − f sums zero with respect to µ on the segment
+p {t,tp}
+{t,t }. Withthesenotes,weproceedfrom(4.3)asfollows
+p
+(cid:88) (cid:88)
+∥f∥ = sup f(s)g (s)µ(s)
+ℓp(V,µ) t
+∥g∥ ℓq(V,µ) ≤1 t∈V∗s∈V
+(cid:88)
+= sup f(s)g (s)µ(s)
+t
+∥g∥ ℓq(V,µ) ≤1 t∈V∗
+(cid:88) (cid:88)
+= sup (f(s)−f )g (s)µ(s)
+{t,tp} t
+∥g∥ ℓq(V,µ) ≤1 t∈V∗s:s=tor
+s=tp
+(cid:88)
+≤ sup ∥f −f ∥ ∥g ∥ . (4.4)
+{t,tp} ℓp({t,tp},µ) t ℓq({t,tp},µ)
+∥g∥ ℓq(V,µ) ≤1 t∈V∗
+The third equality holds because g has zero sum with respect to µ on V by Theorem 3.6;
+t
+hence, g also has zero sum with respect to µ on the segment {t,t }. The last line follows
+t p
+fromHo¨lder’sinequality. Now,usingLemma4.2,weobtain
+(cid:12)
+|∇((f −f )(cid:12) )|(s) = |(f(t)−f )−(f(t )−f )|
+{t,tp} {t,tp} {t,tp} p {t,tp}
+= |f(t)−f(t )| = |∇(f| )|(s),
+p {t,tp}
+for s = t or s = t . Henceforth, using the local Poincare´ inequality in Lemma 4.2, Ho¨lder’s
+p
+inequalityandCorollary3.7,wecanconcludethat
+(cid:88)
+∥f∥ ≤ sup ∥|∇(f| )|∥ ∥g ∥
+ℓp(V,µ) {t,tp} ℓp({t,tp},µ) t ℓq({t,tp},µ)
+∥g∥ ℓq(V,µ) ≤1 t∈V∗
+(cid:32) (cid:33)1/p(cid:32) (cid:33)1/q
+(cid:88) (cid:88)
+≤ sup ∥|∇(f| )|∥p ∥g ∥q
+{t,tp} ℓp({t,tp},µ) t ℓq({t,tp},µ)
+∥g∥ ℓq(V,µ) ≤1 t∈V∗ t∈V∗
+(cid:18) 2qq (cid:19)1/q
+(cid:32)
+(cid:88)
+(cid:33)1/p
+≤ cM1/q ∥|∇(f| )|∥p
+q −1 {t,tp} ℓp({t,tp},µ)
+t∈V∗
+
+[PAGE 14]
+14 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+(cid:18) 2qq (cid:19)1/q
+(cid:32)
+(cid:88)
+(cid:33)1/p
+= cM1/q |f(t)−f(t )|pµ(t)+|f(t)−f(t )|pµ(t )
+p p p
+q −1
+t∈V∗
+(cid:18) 2qq (cid:19)1/q
+(cid:32)
+(cid:88) (cid:88)
+(cid:33)1/p
+= cM1/q |f(s)−f(k)|pµ(k)
+q −1
+k∈V s:s∼Tk
+(cid:18) 2qq (cid:19)1/q
+(cid:32)
+(cid:88)
+(cid:32)
+(cid:88)
+(cid:33)p (cid:33)1/p
+≤ cM1/q M |f(s)−f(k)| µ(k)
+q −1
+k∈V s:s∼Tk
+(cid:18) 2qq (cid:19)1/q
+(cid:32)
+(cid:88)
+(cid:33)1/p
+≤ cM (|∇f|(k))pµ(k) .
+q −1
+k∈V
+Recallthats ∼ k meansthatsandk areadjacentinthespanningtree(V,E )thatappears
+T T
+inDefinition2.1. Thelastestimatefollowsfromthefactthats ∼ kimpliess ∼ k. Actually,
+T
+we prove a slightly stronger result where the length of the gradient in the original graph
+(V,E) is replaced by that on the spanning tree (V,E ), which is smaller since E ⊆ E.
+T T
+Hence,thiscompletestheprooffor1 < p < ∞.
+Finally, consider the case p = 1. We begin as we did in the case p > 1 and estimate
+∥f∥ byadualargument. Thatis,considerthefollowing
+ℓ1(V,µ)
+(cid:88) (cid:88)
+∥f∥ = sup f(s)g(s)µ(s) = sup f(s)(g(s)−g )µ(s),
+ℓ1(V,µ) V
+∥g∥ ℓ∞(V) ≤1 s∈V ∥g∥ ℓ∞(V) ≤1 s∈V
+where, similarly to the first case, Ho¨lder’s inequality and the fact that f sums zero with
+respect to µ on V imply that the two sums above are equal. Observe that g −g sums zero
+V
+with respect to µ on V as in the previous case. Thus, according to Theorem 3.6, we can
+decomposeg −g following(3.2)andwritingg forsimplicity. Hence,wehave
+V t
+(cid:32) (cid:33)
+(cid:88) (cid:88) (cid:88) (cid:88)
+∥f∥ = sup f(s) g (s) µ(s) = sup f(s)g (s)µ(s).
+ℓ1(V,µ) t t
+∥g∥ ℓ∞(V) ≤1 s∈V t∈V∗ ∥g∥ ℓ∞(V) ≤1 s∈V t∈V∗
+Next,sincethedoublesumconvergesabsolutely(asinthecasep > 1),wemayinterchange
+theorderofsummation. Thatis,
+(cid:88) (cid:88)
+∥f∥ = sup f(s)g (s)µ(s)
+ℓ1(V,µ) t
+∥g∥ ℓ∞(V) ≤1 t∈V∗s∈V
+(cid:88) (cid:88)
+= sup f(s)g (s)µ(s)
+t
+∥g∥ ℓ∞(V) ≤1 t∈V∗s:s=tor
+s=tp
+(cid:88) (cid:88)
+= sup (f(s)−f )g (s)µ(s)
+{t,tp} t
+∥g∥ ℓ∞(V) ≤1 t∈V∗s:s=tor
+s=tp
+(cid:88)
+≤ sup ∥f −f ∥ ∥g ∥ ,
+{t,tp} ℓ1({t,tp},µ) t ℓ∞({t,tp})
+∥g∥ ℓ∞(V) ≤1 t∈V∗
+wherethethirdlineholdssinceg sumszerowithrespecttoµonV andthusonthesegment
+t
+{t,t }. WenowinvokeLemma4.2tocontinuethisstringofinequalitiesbywriting
+p
+(cid:88)
+∥f∥ ≤ sup ∥|∇(f| )|∥ ∥g ∥
+ℓ1(V,µ) {t,tp} ℓ1({t,tp},µ) t ℓ∞(V)
+∥g∥ ℓ∞(V) ≤1 t∈V∗
+
+[PAGE 15]
+GRAPHSINTHESENSEOFJOHN 15
+(cid:32) (cid:33)
+(cid:18) (cid:19)
+(cid:88)
+≤ sup ∥|∇(f| )|∥ sup∥g ∥ .
+{t,tp} ℓ1({t,tp},µ) t ℓ∞(V)
+∥g∥ ℓ∞(V) ≤1 t∈V∗ t∈V∗
+Before we proceed, we must estimate sup ∥g ∥ . We note that |g (s)| ≤ c|T(g −
+t∈V∗ t ℓ∞(V) t
+g )(s)|foralls ∈ V. Hence,
+V
+∥g ∥ ≤ c∥T(g −g )∥ ≤ c∥g −g ∥ ≤ c(∥g∥ +∥g ∥ ),
+t ℓ∞(V) V ℓ∞(V) V ℓ∞(V) ℓ∞(V) V ℓ∞(V)
+wherethesecondinequalityfollowsfromTheorem2.3,thestrong(∞,∞)continuityofthe
+HardyoperatorT. Furthermore,
+(cid:32) (cid:33)
+1 (cid:88)
+∥g ∥ ≤ c ∥g∥ + g(s)µ(s) ≤ c(2∥g∥ ).
+t ℓ∞(V) ℓ∞(V) ℓ∞(V)
+µ(V)
+s∈V
+Thisholdsforallt ∈ V∗,soweadjustourestimateof∥f∥ asfollows
+ℓ1(V,µ)
+(cid:32) (cid:33)
+(cid:88) (cid:0) (cid:1)
+∥f∥ ≤ c sup ∥|∇(f| )|∥ 2∥g∥
+ℓ1(V,µ) {t,tp} ℓ1({t,tp},µ) ℓ∞(V)
+∥g∥ ℓ∞(V) ≤1 t∈V∗
+(cid:88) (cid:16) (cid:17)
+≤ 2c |∇(f| )|(t)µ(t)+|∇(f| )|(t )µ(t )
+{t,tp} {t,tp} p p
+t∈V∗
+(cid:88)
+= 2c (|f(t)−f(t )|µ(t)+|f(t )−f(t)|µ(t ))
+p p p
+t∈V∗
+(cid:88) (cid:88)
+= 2c |f(s)−f(k)|µ(k)
+k∈V s:s∼Tk
+(cid:88) (cid:88)
+≤ 2c |f(s)−f(k)|µ(k)
+k∈V s:s∼k
+(cid:88)
+= 2c |∇f(t)|µ(t) = 2c∥|∇f|∥ .
+ℓ1(V,µ)
+t∈V
+Hence,C ≤ 2cinthespecialcasewhenp = 1,andtheproofiscomplete. □
+P
+Remark 4.4. Notice that the weighted k-ary trees described in Example 3.2, where the
+weight depends on α < 1/k, satisfy the condition in Definition 3.1 with constant 1 .
+1−kα
+Therefore, we can assert that the global ℓp(V,µ)-Poincare´ inequality stated in Theorem 4.3
+issatisfiedfor1 ≤ p < ∞andtheconstantcanbeestimatedby
+
+2(k +1)p1−1/p
+  ifp > 1,
+C ≤ 1−kα
+P 2
+  ifp = 1.
+1−kα
+Remark 4.5. Theorem 4.3 is shown in [2, Lemma 2.2], where the vertices of the graph are
+the natural numbers and consecutive numbers are adjacent. This version of the discrete
+Poincare´ inequalitywasusedtoestablishthevalidityofacertainweightedversionofKorn’s
+inequalityonboundeddomainsinRn withaboundarysingularity.
+Remark 4.6. A natural problem that arises after this theorem is determining whether the
+validity of the Poincare´ inequality stated in (4.2) implies (3.1). An analogous question was
+studied by S. Buckley and P. Koskela in [4], who proved that, under general geometric as-
+sumptionsondomainsinRn,thevalidityoftheSobolev–Poincare´ inequalityimpliesthatthe
+domainisaJohndomain.
+
+[PAGE 16]
+16 F.LO´PEZ-GARC´IAANDJ.RODRIGUEZ
+ACKNOWLEDGEMENTS
+The first author gratefully acknowledges Prof. Ojea, the Departamento de Matema´tica
+of the Universidad de Buenos Aires, and the Instituto de Investigaciones Matema´ticas Luis
+A. Santalo´ (IMAS, CONICET–UBA) for their warm hospitality during his 2025 sabbatical
+visit,whenthismanuscriptwaspartiallywritten.
+REFERENCES
+[1] GabrielAcosta,RicardoG.Dura´n,andMar´ıaA.Muschietti.SolutionsofthedivergenceoperatoronJohn
+domains.Adv.Math.,206(2):373–401,2006.
+[2] GabrielAcostaandIgnacioOjea.Korn’sinequalitiesforgeneralizedexternalcusps.Math.MethodsAppl.
+Sci.,39(17):4935–4950,2016.
+[3] JanBoman.Lp-estimatesforverystronglyellipticsystems.TechnicalReportReportNo.3,Department
+ofMathematics,UniversityofStockholm,1982.
+[4] S.BuckleyandP.Koskela.Sobolev-Poincare´ impliesJohn.Math.Res.Lett.,2(5):577–593,1995.
+[5] FanR.K.Chung.Spectralgraphtheory,volume92ofCBMSRegionalConferenceSeriesinMathemat-
+ics. Conference Board of the Mathematical Sciences, Washington, DC; by the American Mathematical
+Society,Providence,RI,1997.
+[6] AlexanderGrigor’yan.IntroductiontoAnalysisonGraphs.UniversityLectureSeries.AmericanMathe-
+maticalSociety,2018.
+[7] RitvaHurri-Syrja¨nen.AnimprovedPoincare´ inequality.Proc.Amer.Math.Soc.,120(1):213–222,1994.
+[8] FritzJohn.Rotationandstrain.Comm.PureAppl.Math.,14:391–413,1961.
+[9] M. Levi, F. Santagati, A. Tabacco, and M. Vallarino. Poincare´ Inequalities on Graphs. Anal. Math.,
+49(2):529–544,2023.
+[10] Fernando Lo´pez-Garc´ıa. ADecomposition Technique for IntegrableFunctions with Applications to the
+DivergenceProblem.JournalofMathematicalAnalysisandApplications,418:1–19,082013.
+[11] FernandoLo´pez-Garc´ıa.WeightedKorninequalityonJohndomains.StudiaMathematica,241:1–23,12
+2016.
+[12] FernandoLo´pez-Garc´ıa.WeightedgeneralizedKorninequalitiesonJohndomains.Math.MethodsAppl.
+Sci.,41(17):8003–8018,2018.
+[13] FernandoLo´pez-Garc´ıaandIgnacioOjea.WeightedDiscreteHardyInequalitiesonTreesandApplica-
+tions.PotentialAnalysis,59:1–29,012022.
+[14] Tuan Anh Nguyen. An Lp comparison, p ∈ (1,∞), on the Finite Differences of a Discrete Harmonic
+FunctionattheBoundaryofaDiscreteBox.PotentialAnalysis,56:1–56,122020.
+[15] EliasM.Stein.Singularintegralsanddifferentiabilitypropertiesoffunctions,volumeNo.30ofPrinceton
+MathematicalSeries.PrincetonUniversityPress,Princeton,NJ,1970.
+DEPARTMENT OF MATHEMATICS AND STATISTICS, CALIFORNIA STATE POLYTECHNIC UNIVERSITY
+POMONA,POMONA,CA91768,US
+Emailaddress: fal@cpp.edu
+DEPARTMENTOFMATHEMATICS,UNIVERSITYOFWASHINGTON,SEATTLE,WA98195,US
+Emailaddress: jrodri7@uw.edu

@@ -1,0 +1,2117 @@
+[PAGE 1]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE
+AFFINE VERTEX ALGEBRA
+QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+Abstract. Vafa–Witten [43] observed that Yoshioka’s blow-up formula [45,
+46] for the Euler characteristics of rank r instantons on an algebraic surface
+coincides with the character of the Wess–Zumino–Witten model for SU(r) at
+level 1, and raised the question of finding a rational conformal field theory
+explanation for this striking coincidence. In this work, we provide an answer
+tothisquestionbyconstructingandanalyzingtheaffinegl actiononvarious
+r
+cohomology theories, including the Grothendieck group of coherent sheaves,
+Hochschild homology, Chow groups, and Hodge cohomology, of the moduli
+spaceofstablesheavesonablown-upsurface.
+Akeyingredientinourproofisarepresentation-theoreticreformulationof
+thetheoryofGrassmanniansofTor-amplitude[0,1]-perfectcomplexesstudied
+by the first-named author in terms of the spin representation of the finite-
+dimensional Clifford algebra. This may be viewed as a finite analog of the
+questionofVafa–WittenviatheBoson–Fermioncorrespondence.
+1. Introduction
+1.1. The main results of the paper. In [28], Nakajima invented the Nakajima
+quiver varieties and started the study of the relation between the moduli space
+of instantons and vertex operator algebras (VOA for short). In [43], Vafa–Witten
+found unexpected links between the supersymmetric Yang-Mills theory with the
+2-dimensionalconformalfieldtheory(2dCFTforshort), inspiredbymathematical
+works [27, 37, 39, 45, 46, 16, 28] and the S-duality. In this paper, we answer a
+question in Vafa–Witten’s paper [43], which relates Yoshioka’s blow-up formula
+with the WZW models of SU(r) at level 1. It is one of the oldest open problems
+relating the moduli space of instantons and VOA.
+Let S be a smooth projective surface and Sˆ :=Bl S be the blow-up of S along
+o
+a closed point o, with the exceptional curve C and the projection map p : Sˆ → S.
+Let H be an ample line bundle on S. Given a total Chern class c = (r,c ,n), let
+1
+M (c) be the moduli space of Gieseker stable sheaves on S with the total Chern
+H
+class c. For any 1 ≫ ϵ > 0, the pullback p∗H −ϵC is also Q-ample. Moreover,
+given a total Chern class cˆon Sˆ, the moduli space M (cˆ) is fixed as ϵ → 0,
+p∗H−ϵC
+which is denoted by M (cˆ). In [45, 46], Yoshioka proved a blow-up formula for
+H∞
+the Betti numbers of M (c) and M (cˆ), which was generalized by the second-
+H H∞
+namedauthorandQin[21,20]andNakajima–Yoshioka[34,36]tothevirtualHodge
+numbers where the moduli space can be singular. The formula is closely related to
+modular forms. For example, for the rank 2 case we have
+(cid:80) hi,j(M (2,p∗c −a[C],n))xiyjqn+a/4
+n H∞ 1 =q1/12Z (x,y,q), a=0,1,
+(cid:80) hi,j(M (2,c ,n))xiyjqn a
+n H 1
+1
+5202
+voN
+42
+]GA.htam[
+1v95981.1152:viXra
+
+[PAGE 2]
+2 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+where hi,j is the (virtual) Hodge number and
+Z (x,y,q)= (cid:80) n∈Z (xy) (2n+a)2 2 −(2n+a) q(2n+a)2/4 , (1.1)
+a q1/12(cid:81) (1−(xy)2nqn)2
+n≥1
+such that Z (x,1/x,q)= θa(q) is the Jacobi theta function θ (q):= (cid:80) qn2
+a η(q)2 a n∈Z+a/2
+divided by the Dedekind eta function η(q):=q1/24(cid:81) (1−qn).
+n≥1
+Vafa–Witten [43] observed that Z (x,1/x,q) is related to the character of the
+a
+WZWmodelofSU(r)atlevel1foranyr >0,andhighlightedtheunresolvedmys-
+teryoftheappearanceofa2dCFTinthiscontext(see§1,3,4,6of[43]fortheprecise
+formulations). Nakajima–Yoshioka [32] studied the setting for the equivariant co-
+homology groups of the moduli space of framed sheaves over P2, and constructed
+a basis representation of the affine Lie algebra gˆl on the blow-up through the
+r
+localization. It provided a rational CFT construction for S = P2, as there is a
+correspondencebetweentheWZWmodelandthebasicrepresentationthroughthe
+affine vertex algebra (we refer to [5] for details of this correspondence). For the
+general case, including the unframed moduli space of stable coherent sheaves on
+any surface and non-equivariant cohomology, it remains unsolved.
+In our paper, we give a full answer to this question by providing a geometric
+construction of this affine Lie algebra gˆl action for any surface S and many dif-
+r
+ferent cohomology theories. All the algebras in our paper are defined over Z. The
+basicrepresentationF(r)isdefinedthroughtheBoson-Fermioncorrespondence(see
+Theorem8.2forthedetails)anddecomposesasthedirectsumofirreduciblerepre-
+sentationsF(r) ,wherel isthecentralchargeoftherepresentation. Itisperiodic,
+l,•
+which means that for any l∈Z, we have F(r) ∼ =F(r) . Now, we fix r and c .
+l,• l+r,• 1
+Let H∗ be one of the (co)homology theories, including the Grothendieck group of
+coherentsheaves, theHochschildhomologygroup, theChowgroup, andtheHodge
+cohomology group.
+Theorem 1.1 (Theorem8.1). If gcd(r,c ·H)=1, then for any l∈Z, we have an
+1
+identification of gˆl -representations:
+r
+(cid:77) H∗(cid:0) M (r,p∗c +l[C],n− l(l+1) ) (cid:1)∼ = (cid:77) H∗(cid:0) M (r,c ,n) (cid:1) ⊗F(r) . (1.2)
+H∞ 1 2 H 1 l,•
+n∈Z n∈Z
+Here, an extra smooth assumption (2.2) will be needed for the Hochschild homology
+group, the Chow group, and the Hodge cohomology group.
+Our gˆl acts trivially on the factor (cid:76) H∗(M (r,c ,n)) on the right-hand
+r n∈Z H 1
+side, which is one of the main differences from the previous work [29, 38]. For the
+Hochschild homology group, the action preserves the homological degrees, which
+explains why Z (x,1/x,q) is independent of x in (1.1).
+a
+1.2. Moduli of instantons, the conformal field theory and some related
+work. Since [28, 43], substantial advances have been made by both mathemati-
+cians and physicists in understanding the relationship between the moduli space
+of instantons and the VOA. A pivotal first step was taken by Nakajima [29] and
+Grojnowski [9], who proved that the cohomology groups of the Hilbert schemes of
+points on an algebraic surface are the Fock space of a (super)-Heisenberg algebra.
+Lehn [19] constructed the Virasoro algebra and the second named author, Qin and
+
+[PAGE 3]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 3
+Wang [22] constructed the W -algebra action on the cohomology groups of the
+1+∞
+Hilbert schemes of points on an algebraic surface.
+The breakthrough on quiver varieties was also obtained by Nakajima [30, 33],
+where he constructed the action of affine Kac-Moody algebra and quantum loop
+algebra actions on the equivariant cohomology group and Grothendieck group of
+coherent sheaves over the Nakajima quiver varieties. Varagnolo constructed the
+Yangian action on the equivariant cohomology group of quiver varieties [44].
+The Hilbert scheme of points is also the moduli space of rank 1 stable coherent
+sheavesonasurface. Forthehigherrankgeneralization,oneofthemostimportant
+advances is the Alday–Gaiotto–Tachikawa correspondence [1], which asserts that
+the equivariant cohomology of the moduli space of framed sheaves on P2 is the
+Verma module of the W-algebra. It was established by Schiffmann–Vasserot [40],
+Maulik–Okounkov[26],andBraverman–Finkelberg–Nakajima[3]andaK-theoretic
+generalization for any algebraic surface was developed by Negut [38].
+,
+Besides the above novel breakthroughs, there are two works that directly in-
+spiredourapproach. ThefirstworkisbyKoseki[17],whereheconstructedasemi-
+orthogonal decomposition (SOD for short) of the derived category Db (cid:0) M (cˆ) (cid:1)
+coh H∞
+using a theorem of Toda [42], under a smoothness assumption. When the third-
+named author was working at IPMU, Nakajima suggested that the third-named
+author consider its relation to representation theory, which became the starting
+point of this paper. The results in [17] are not immediately applicable to represen-
+tationtheory, astheexplicitFourier–Mukaikernelsbythesecond-namedauthorin
+[13] is essential for the proof of Theorem 1.1, which was not provided in [17, 42].
+ThesecondworkisbyBershtein–Feigin–Litvinov[2],wheretheyexplained(part
+of) the rank 2 Nakajima–Yoshioka’s blow-up equations [35] on S = P2 as an iso-
+morphism of conformal blocks, using a different approach from ours. Their vertex
+algebra is the same as us but the conformal vector is different. To compare the
+different conformal vectors, one has to study the variation of Donaldson invariants
+under the geometric correspondences, which will be pursued in our future work.
+1.3. Strategy of the proof of Theorem 1.1. The basic idea of proving (1.2) is
+to consider some Hecke modifications along the (−1)-curve C by coherent sheaves
+on Sˆ such as:
+0→E →E →O →0. (1.3)
+0 1 C
+There are two difficulties in this approach. First, the Hecke modification changes
+thefirstChernclasswhilethegˆl -actionpreservesit. Itrequiresusconsideringthe
+r
+action on a larger space
+(cid:77)(cid:77) H∗(cid:0) M (r,p∗c +l[C],n− l(l+1) ) (cid:1)
+H∞ 1 2
+l∈Zn∈Z
+withrespecttoaninfinite-dimensionalCliffordalgebraaction(see(6.2)forthedef-
+inition). The gˆl -action will be obtained from the Boson–Fermion correspondence
+r
+[6]. The second difficulty is considerably more challenging: the Hecke modification
+along (−1)-curve C will change the stability of E and E . This is a significant
+0 1
+difference from the previous work [29, 38], in which only 0-dimensional coherent
+sheaves are modified.
+Instead of directly studying the moduli space of stable sheaves, Nakajima–
+Yoshioka [36] introduced a notion of stable perverse coherent sheaf. Any stable
+
+[PAGE 4]
+4 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+perverse coherent sheaf E on Sˆ is a Hecke modification of p∗E by copies of O or
+C
+O (−1) respectively (in different directions), where E is a stable sheaf on S. Let
+C
+M0(l,n)bethemodulispaceofstableperversecoherentsheavesonSˆparametrized
+by two parameters l,n ∈ Z, where l represents the shift of the first Chern class
+by ℓ copies of the exceptional class [C] and n represents the second Chern class.
+Then the Hecke modification induces two descriptions of M0(l,n) in terms of the
+Grassmannian of a Tor-amplitude [0,1]-perfect-complex:
+M0(l,n)∼ =Gr (U ,−l), M0(l,n)∼ =Gr (U∨[1],−l),
+MH(r,c1,n) o MH(r,c1,n−l) o
+where U is the restriction of the universal sheaf to M (r,c ,n)×{o}. Here a
+o H 1
+Tor-amplitude [0,1]-perfect complex E is a perfect complex locally resolved by a
+morphism of two locally free sheaves E ∼ = {V −→ s W}. The rank of E is defined as
+rank(W)−rank(V),whichisalocallyconstant. Thedualmorphisms∨ :W∨ →V∨
+alsogluestoformaTor-amplitude[0,1]-perfectcomplex,whichiscalledtheshifted
+derived dual E∨[1]. For the defintion of the Grassmannian, we follow the notion of
+Grothendieck to consider the moduli space of quotients instead of subspaces. For
+any connective perfect complex E over a scheme X, we define the Grassmannian
+Gr (E,d) as the moduli space which parametrizes quotients h0(E) ↠ Q, where Q
+X
+is a rank d locally free sheaf.
+Our first major observation is a surprising isomorphism of graded Cl(r) repre-
+sentations for a rank r >0 Tor-amplitude [0,1]-complex over a scheme X:
+(cid:77) H∗(Gr (E,d))∼ = (cid:77) H∗(Gr (E∨[1],d))⊗F(r). (1.4)
+X X
+d∈Z d∈Z
+Here Cl(r) (defined in § 3) is the Clifford algebra generated by contraction and
+wedging operators p ,q for 0 ≤ i ≤ r−1 and acts on the exterior algebra space
+i i
+F(r) := (cid:76)r ∧iZr by p := ∂ and q := v ∧−. As the Boson-Fermion corre-
+i=0 i ∂vi i i
+spondence, g := p q for 0 ≤ i,j ≤ r−1 form a basis of the Lie algebra gl and
+ij i j r
+identify F(r) as the direct sum of all fundamental representations, and thus can
+be regarded as a finite analog of the Boson-Fermion correspondence. We refer to
+Theorem 5.5, Theorem 4.1, and Theorem 5.7 for the detailed formulations and the
+extra technical assumptions of (1.4). In particular, if E is locally free of rank r,
+(1.4) gives an explicit identification of the cohomology of Grassmannian bundles
+with the Grassmann algebra through Clifford algebra representations:
+r
+(cid:77) H∗(Gr (E,d))∼ =H∗(X)⊗ (cid:77) ∧iZr.
+X
+d∈Z i=0
+Ourconstructionfor(1.4)alsoinvolvesanimportantinsight: anSODofaderived
+category(∞-stablecategory)canbereinterpretedasacategoricalrepresentationof
+an associative algebra and naturally linked to the representation theory. We refer
+to Theorems 3.3 and 5.1 for more details.
+By (1.4), there is a Cl(r)-action on (cid:76) H∗(M0(l,n)), which can be extended
+l,n∈Z
+to the action of a bigger algebra E(r) with two more generators e,f where p e=0
+i
+and fq = 0 for all 0 ≤ i ≤ r − 1, and fe = 1 and ef =
+(cid:81)r−1p
+q , by the
+i j=0 j j
+identificationofM0(l,n)withGr (U∨[1],−l). By[36],M0(l,n)isrelated
+MH(r,c1,n−l) o
+to the moduli space of stable coherent sheaves on Sˆ by the colimit for m≫0:
+M (cid:0) r,p∗c +l[C],n− l(l+1)(cid:1)∼ =M0(cid:0) l−mr,n−ml+ m(m−1) r (cid:1) . (1.5)
+H∞ 1 2 2
+
+[PAGE 5]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 5
+Our second major observation is a surprising Morita equivalence H from the
+∞
+categoryofE(r)-representationstoasubcategoryoftheinfinitedimensionalClifford
+algebrarepresentations, suchthattheimageof (cid:76) H∗(cid:0) M0(l,n))arebothisomor-
+l,n
+phic to (cid:76) H∗(M (r,p∗c +l[C],n− l(l+1)) (cid:1) and (cid:76) H∗(cid:0) M (r,c ,n) (cid:1) ⊗F(r)
+l,n H∞ 1 2 n H 1
+respectively. HenceTheorem1.1follows. WerefertoTheorem6.2andTheorem7.7
+for more details.
+1.4. The organization of the paper and some notations. In§2,werecallthe
+moduli space of stable perverse coherent sheaves of Nakajima–Yoshioka [36]. The
+most technical part of our paper is proving (1.4) and their cohomological variants,
+which takes up three sections from § 3 to § 5. In § 6, we constructed the E(r)
+actiononthealgebraicK-theory/cohomologyofthemodulispaceofstableperverse
+coherent sheaves on the blow-up, and define the functor H . In § 7, we prove that
+∞
+H ( (cid:76) H∗(M0(l,n))) has two representations in term of the cohomology groups
+∞ l,n
+of the moduli space of coherent sheaves on blow-ups and the Fermion Fock space
+respectively. We recall the Boson-Fermion correspondence and prove the main
+theorem in § 8.
+Let R be a unital associative algebra. We denote the opposite ring of R by Rop
+and call a left R-module also as an R-representation. Moreover, given x,y ∈R, we
+write [x,y] := xy −yx and {x,y} := xy +yx. Given a finite family of elements
+{a } inaunitalringR,ifS hasatotalorderP,wesortalla asa ,a ,...,a
+i i∈S i i1 i2 i|S|
+such that i < i < ···< i , and define the ordered product
+1 P 2 P P |S|
+P |S|
+(cid:89) (cid:89)
+a := a .
+i ij
+i∈S j=1
+Givenanytwoelementsa,binasetS,weusetheKroneckerdeltasymbolδ =1
+a,b
+if a=b and δ =0 if a̸=b.
+a,b
+AsTheorem1.1,weuseH∗ todenoteoneofthe(co)homologytheories,including
+the Grothendieck group of coherent sheaves, the Hochschild homology group, the
+Chow group, and the Hodge cohomology group.
+We follow the convention of Grothendieck to denote the moduli space of d-
+dimensional quotient spaces of Cr by Gr(r,d).
+1.5. Acknowledgment. As discussed in § 1.2, this work originated from our dis-
+cussions with Hiraku Nakajima. We would like to thank him for suggesting this
+problem and, moreover, for the precious guidance since working in this field. Y.Z.
+would like to thank Mikhail Bershtein, Bin Gui, Henry Liu, Andrei Negu¸t, and
+Xin Sun for many helpful discussions and the Bernoulli Center, EPFL for the in-
+vitation to the conference ”Representations, Moduli and Duality”. Q. J. would
+also like to thank Naoki Koseki and Sasha Minets for helpful conversations. Q. J.
+was supported by the Hong Kong Research Grants Council ECS grant (Grant No.
+26311724). W.P. Li is supported by GRF grants 16305125 and 16306222.
+2. Perverse coherent sheaves on the blow-ups
+In this section, we briefly review the moduli space of stable perverse coherent
+sheaves on the blow-up surface constructed by Nakajima–Yoshioka [36].
+Let S be a smooth projective surface over C, with an ample divisor H and
+(r,c ) ∈ Z ×NS(S) such that gcd(r,c ·H) = 1. Let M (n) be the moduli
+1 >0 1 H
+
+[PAGE 6]
+6 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+space of H-stable coherent sheaves on S with total Chern class (r,c ,n), which is
+1
+a projective scheme. The universal sheaf U over M (n)×S, regarded as a perfect
+H
+complex, is a Tor-amplitude [0,1]-perfect complex of rank r (we refer to [11] and
+[38] for references). We fix a closed point o ∈ S. Let U := U| be the
+o MH(n)×{o}
+restriction of U to the fiber M (n)×{o}.
+H
+Let Sˆ := Bl S be the blow-up of S at o with the exceptional divisor C and
+o
+the projection map p : Sˆ → S. Then NS(Sˆ) = p∗NS(S)⊕Z[C] where [C] is the
+fundamental class of C in Sˆ. For any rational number 1 ≫ ϵ > 0, p∗H −ϵC is
+Q-ample. Given l,n∈Z, the moduli spaces of (p∗H −ϵC)-stable coherent sheaves
+on Sˆ with the total Chern class
+(cid:0) r,p∗c +l[C],n− l(l+1) )∈Z ×NS(Sˆ(cid:1) ×Z (2.1)
+1 2 >0
+are all isomorphic when ϵ is sufficiently small, which are denoted by M (l,n).
+H∞
+The corresponding Chern character of (2.1) is (r,p∗c
+1
++l[C],−n+
+2
+l + c
+2
+2 1).
+Nowwerecallthedefinitionofthestableperversecoherentsheaf. Foranym∈Z,
+let O (m) := O (−mC)| . A coherent sheaf E on Sˆ is called a stable perverse
+C Sˆ C
+coherent sheaf if p E is H-stable on S with the vanishing conditions
+∗
+Hom(E,O (−1))=0, Hom(O ,E)=0,
+C C
+and is called m-stable if E ⊗O(−mC) is a stable perverse coherent sheaf. Given
+l,n ∈ Z, we define Mm(l,n) as the moduli space of m-stable perverse coherent
+sheaves on Sˆ with the total Chern class (2.1).
+Theorem 2.1 (Proposition3.1of[18],Lemma3.4andTheorem4.1of[36]). Given
+E in M0(l,n) and a = 0,1, the higher direct image Rip E(aC) = 0 for all i > 0,
+∗
+and the pushforward p E(aC) is H-stable. Moreover, let
+∗
+ζ :M0(l,n)→M (n−l) η :M0(l,n)→M (n)
+H H
+be the morphisms which map E to p E and p (E(C)) respectively. Then ζ and η
+∗ ∗
+are identified with the natural projections from Gr (U∨[1],−l) to M (n−l)
+MH(n−l) o H
+and from Gr (U ,−l) to M (n) respectively.
+MH(n) o H
+By Theorem 2.1, we have M0(0,n)∼ =M (n) for any n∈Z.
+H
+Theorem 2.2 (Proposition 3.37 of [36]). Fixing integers l,n, for m≫0 we have
+M0(cid:0) l−mr,n−ml+ m(m−1) r (cid:1)∼ =Mm(l,n)∼ =M (l,n).
+2 H∞
+Proof. The second isomorphism Mm(l,n) ∼ = M (l,n) when m ≫ 0 is precisely
+H∞
+Proposition 3.37 of [36]. For the first isomorphism, we only need to notice that
+given E ∈Mm(l,n), E⊗O(−mC) is 0-stable with the Chern character
+(cid:18) m2 l c2(cid:19)
+r,p∗c +(l−mr)[C],−n+ml− r+ + 1
+1 2 2 2
+and hence is in M0(l−mr,n−ml+ m(m−1)r). □
+2
+Theorem 2.3 (Lemma 3.22 of [36] and Lemma 3.3 of [17]). Assume
+K ∼ =O or K ·H <0, (2.2)
+S S S
+
+[PAGE 7]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 7
+which is always satisfied when S is a K3 surface, an abelian surface, or a del Pezzo
+surface. Foranyl,n∈Z, M0(l,n)iseitheremptyorasmoothvarietyofdimension
+const+2rn−l(l+r),
+where const:=(1−r)c2−(r2−1)χ(O )+h1(O ) only depends on S, r and c .
+1 S S 1
+Remark 2.4. We remind the reader that our convention is slightly different from
+[36],wheretheyconsideredtheCherncharacter(r,p∗c
+1
+−l[C],−n+
+2
+l+c
+2
+2 1),whereas
+our convention is chosen to fit with the extended Clifford algebra action in § 6.
+3. Grassmannians of complexes and the Clifford algebra
+For any integer r > 0, let the rank r Clifford algebra Cl(r) be the unital
+associative Z-algebra generated by elements p and q for i ∈ [r], subject to the
+i i
+relations p2 =q2 =0 for all i∈[r], and
+i i
+{p ,p }=0, {q ,q }=0, {p ,q }=δ ·1 for all i,j ∈[r].
+i j i j i j ij
+Let F(r):= (cid:76)r ∧d(Zr) be the exterior algebra and {v |i∈[r]} be the standard
+d=0 i
+basis of Zr. Then F(r) is the spin representation of Cl(r) by the action
+∂
+p := , q :=v ∧−. (3.1)
+i ∂v i i
+i
+In this section, we first sketch a Cl(r)-action on (cid:76)r H∗(Gr(r,d)) for some
+d=0
+(co)homology theory H∗. We only need an identification of Z-modules
+r
+(cid:77) H∗(Gr(r,d))∼ =F(r). (3.2)
+d=0
+We notice that the basis of F(r) is parametrized by all the subsets of [r], and
+(cid:80)
+for any I ⊂ [r], we define the weight and length of I as wt(I) := i and
+i∈I
+(cid:80)
+len(I) := 1. Recall that a partition λ is a sequence of positive integers
+i∈I
+λ = (λ ≥ λ ≥ ··· ≥ λ ). Given any two integers a,b ≥ 0, let B be the set of
+1 2 l a,b
+partitionswithl≤aandλ ≤b. BytheSchubertcalculus,thebasisofH∗(Gr(r,d))
+1
+can be parametrized by all partitions in B . Let P be the disjoint union of all
+d,r−d r
+B for 0 ≤ d ≤ r. On the other hand, let [r] := {0,··· ,r−1} be the set of r
+d,r−d
+elements. Then (3.2) is naturally induced from the bijection ι from all the subsets
+of [r] to P
+r
+ι:(i <i <···<i )→(i −d+1≥···≥i ). (3.3)
+0 1 d−1 d−1 0
+From§3to§5,wegeneralize(3.2)totheGrassmanniansofTor-amplitude[0,1]-
+complexes and also to different (co)homology theories. In particular, we construct
+an isomorphism of graded Cl(r)-representations:
+(cid:77) H∗(cid:0) Gr (E,d) (cid:1)∼ = (cid:77) H∗(cid:0) Gr (E∨[1],d) (cid:1) ⊗F(r), (3.4)
+X X
+d∈Z d∈Z
+whereH∗ canbetheChowgroups(Theorem4.1),Hodgecohomologygroups(The-
+orem 4.1), Grothendieck group of coherent sheaves (Theorem 5.5) and Hochschild
+homology groups (Theorem 5.7). The main tool for constructing (3.4) arises from
+thesemi-orthogonaldecompositioninderivedcategories,whereitnaturallyinduces
+
+[PAGE 8]
+8 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+adecompositionoftheGrothendieckgroupswhichishowevergenerallynotorthog-
+onal and needs an orthogonalization. Surprisingly, we find that this orthogonaliza-
+tion is particularly useful for constructing Cl(r)-representations to be explained in
+this section. The geometric correspondences are given in § 4 and § 5.
+Remark 3.1. Unlikegl wherethereareinfinitemanyirreduciblerepresentations,
+r
+F(r)istheuniqueirreduciblerepresentationofCl(r)(seeTheorem3.2foraproof).
+We will return to this perspective in § 8, via the Boson–Fermion correspondence.
+3.1. The orthogonalization and Cl(r) representations. In Cl(r) we define
+p =q =1 and for any subset I =(a <...<a )⊂[r] we define
+∅ ∅ 0 k
+p :=p p ···p , q :=q q ···q .
+I ak ak−1 a0 I a0 a1 ak
+(cid:84)
+Lemma 3.2. Let V be a Cl(r)-representation and let W := ker(p ). Then
+i∈[r] i
+we have the isomorphism of Cl(r)-representations
+W ⊗F(r)→V, w⊗v (cid:55)→q w. (3.5)
+I I
+Proof. As F(r)∼ = (cid:78)r F(1) as Z-modules, by induction we only need to prove the
+i=1
+case that r =1. In this case, Im(p )⊂W and the following morphism
+0
+V →W ⊗F(1) v →p v⊗v +p q v⊗v .
+0 [1] 0 0 ∅
+is the inverse of (3.5) by direct computations. □
+By Theorem 3.2, many properties of a Cl(r)-representation V can be reduced to
+the computations on F(r). For example, for any Cl(r)-representation V, we have
+(p q )| =Id, (q p )| =Id, (3.6)
+[r] [r] (∩i∈[r]ker(pi)) [r] [r] (∩i∈[r]ker(qi))
+(cid:80)
+and q p q p = Id . Regarding Cl(r) as a Cl(r)-representation via left
+I⊂[r] I [r] [r] I V
+multiplication, in Cl(r) we have
+(cid:88)
+q p q p =1. (3.7)
+I [r] [r] I
+I⊂[r]
+Now let W and V be two Z-modules and P be a total order on the set of all
+subsets I ⊂ [r]. Given morphisms e : W → V and f : V → W for all I ⊂ [r], we
+I I
+say that they are semi-orthogonal with respect to P if
+f e =δ ·id for all I ≥ J.
+I J IJ W P
+We define their orthogonalization as
+P
+(cid:89)
+e :=e , f :=f (Id −e f ). (3.8)
+I I I I V J J
+J>PI
+We collect all morphisms e and f and define the morphisms
+I I
+eˆ:W ⊗F(r)→V, x⊗v (cid:55)→e x, (3.9)
+I I
+fˆ:V →W ⊗F(r), y (cid:55)→ (cid:88) f y⊗v .
+I I
+I⊂[r]
+The surprising fact is that the morphism eˆ (or fˆ) is an isomorphism of Cl(r)-
+representations if and only if Γ :=
+(cid:81)P
+(Id −e f ) acts as 0 on V.
+P J⊂[r] V J J
+Proposition 3.3. The following are equivalent:
+(1) The morphism eˆ(resp. fˆ) is bijective.
+
+[PAGE 9]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 9
+(2) We have Γ =0.
+P
+(3) There exists a Clifford algebra Cl(r) representation on V such that
+e =q e, f =fp , (3.10)
+I I I I
+p e=0, fq =0, fe=Id , ef =p q , (3.11)
+i i W [r] [r]
+where
+e:=e :W →V, f :=f :V →W.
+∅ ∅
+Proof. By direct computations, the morphisms e and f in (3.8) satisfy
+I I
+f e =δ for all I ⊂[r], (3.12)
+J I IJ
+(cid:88)
+Γ =1− e f . (3.13)
+P I I
+I⊂[r]
+By (3.12) and (3.13) we have fˆeˆ = Id and eˆfˆ = Id − Γ . Hence (1), (2) are
+P
+equivalent. If (3) holds, then by (3.7)
+(cid:88) (cid:88)
+e f = q p q p =1
+I I I [r] [r] I
+I⊂[r] I⊂[r]
+andhence(2)holds. If(1)and(2)hold,weconsidertheV asaCl(r)-representation
+induced from the isomorphism eˆ. To verify (3.10) and (3.11), by Theorem 3.2 we
+only need to verify the case that W ∼ =Z and V ∼ =F(r), where e maps 1 to v . It
+I I
+follows from direct computations. □
+Remark 3.4. By Theorem 3.3, the operators e and f can be expressed in terms
+I I
+of the orthogonalized operators e,f,p ,q , and vice versa. Specifically, given the
+i i
+orthogonalized operators e,f,p ,q , we define e and f via (3.10). Conversely,
+i i I I
+given the operators e and f such that (3.12) and (3.13) hold, by checking the
+I I
+actions on F(r), the operators p and q can be written as
+i i
+p :=
+(cid:88) (−1)len(I<i)e
+f , q :=
+(cid:88) (−1)len(I<i)e
+f ,
+i I I∪{i} i I∪{i} I
+I⊆[r]\{i} I⊆[r]\{i}
+where I<i :={j ∈I |j <i}, I≥i :={j ∈I |j ≥i}.
+3.2. The dual representation and the grading. The isomorphism (3.9) has a
+duality property: let e ,f satisfy the equations (3.11). Then the operators
+I I
+e˜:=e , f˜:=f , p˜ :=q , q˜ :=p
+[r] [r] i i i i
+alsosatisfy(3.11). Moreover,lete˜ :=e . Thene˜ alsosatisfy(3.10)and(3.11).
+I [r]−I I
+Hence it induces another isomorphism of Cl(r)-representations
+eˆ˜:W ⊗F(r)∼ =V, w⊗v (cid:55)→e˜ w.
+I I
+which is called the dual representation of V. Moreover, eˆ˜is the composition of
+eˆwith the Hodge star operator:
+∗:F(r)→F(r), v (cid:55)→s v .
+I I [r]−I
+where s ∈{±1} is a sign depending on I.
+I
+NowweconsiderthegradedCl(r)-representations. Theweightandlengthfunc-
+tion on the subsets I ⊂ [r] naturally induce the length grading and weight
+grading on F(r). With respect to the Hodge star operator action, we define the
+dual length grading (resp. dual weight grading) on F(r) by letting v have
+I
+
+[PAGE 10]
+10 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+degree r−len(I) (resp. r(r−1)− (cid:80) i). Given an isomorphism of representations
+2 i∈I
+(3.9)withgradedZ-modulesW andV,bydirectcomputationwehavethefollowing
+condition to let (3.9) be an isomorphism of graded Cl(r)-representations.
+Lemma3.5. GivenanisomorphismofCl(r)-representationseˆin (3.9)andagrad-
+ing on W and V respectively, the following are equivalent:
+(1) ThemorphismeˆisanisomorphismofgradedCl(r)-representationswithrespect
+to the length grading (resp. weight grading) on F(r);
+(2) The dual representation eˆ˜ is an isomorphism of graded Cl(r)-representations
+with respect to the dual length grading (resp. dual weight grading) on F(r).
+(3) The operators e,f,p ,q shift the degree by 0,0,−1,1 (resp. 0,0,−i,i).
+i i
+(4) Theoperatorse˜,f˜,p˜,q˜ shiftthedegreebyr,−r,1,−1(resp. r(r−1),−r(r−1),i,−i),
+i i 2 2
+(5) The operators e shift the degree by len(I) (resp. wt(I)) for all I ⊂[r].
+I
+(6) The operators e˜ shift the degree by r−len(I) (resp. r(r−1) −wt(I)) for all
+I 2
+I ⊂[r].
+Remark 3.6. We will abuse the notation to use e,f,p ,q to denote e˜,f˜,p˜,q˜ on
+i i i i
+the dual representation if there is no confusion.
+4. The Chow correspondences on Grassmannians of complexes
+LetX beasmoothvarietyoverCandE bearankr Tor-amplitude[0,1]-perfect
+complex. Now we state the cohomological and Chow-theoretical version of (3.4).
+We have to impose a G-smoothness assumption, to say that E is a G-smooth
+complex if for any d ≥ 0, the Grassmannians Gr (E,d) and Gr (E∨[1],d) are all
+X X
+smooth varieties (if not empty), and their dimensions are dim(X)−d(d−r) and
+dim(X)−d(d+r)respectively. ThecomplexU overM (n)undertheassumption
+o H
+(2.2) is G-smooth by Theorem 2.3.
+Theorem 4.1. Let E be a G-smooth complex on a smooth variety X. If r =
+rank(E)>0, we define the grading shift for all integers m:
+CHl + (m):=CHl−1 2 m(m−1)(cid:0) Gr X (E,m) (cid:1) , CH + := (cid:77) CHl + (m)
+l,m∈Z
+CHl − (m):=CHl−1 2 m(m−1)−mr(cid:0) Gr X (E∨[1],m) (cid:1) , CH − := (cid:77) CHl − (m).
+l,m∈Z
+Then we have an isomorphism of bigraded Cl(r)-representations
+CH ∼ =CH ⊗F(r)
++ −
+where the grading by the rank of quotients on the Grassmannians is compatible
+with the length grading on F(r), and the Chow group grading is compatible with the
+weight grading on F(r). A similar argument also holds for the Hodge cohomology
+theory, if we replace the cohomological grading with the bi-grading.
+In§4.1, wewillgivethegeometriccorrespondences. Givenaclassα∈CH∗(X),
+(cid:82)
+let α∈Z be the push-forward of α to a closed point.
+X
+4.1. GeometriccorrespondencesandtheCliffordalgebraaction. Forevery
+rank n locally free sheaf E on X, let c (E)∈CHi(X) be the i-th Chern class of E
+i
+and c (E) := c (E) be the top Chern class. For any partition λ, we define the
+top n
+Schur class
+∆ (E):=det (cid:0) c (E) (cid:1) | ∈CHsize(λ)(X),
+λ λi−i+j 1≤i,j≤l
+
+[PAGE 11]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 11
+where size(λ):= (cid:80) λ . Given a partition λ∈B (defined in § 3), the comple-
+i∈Z i a,b
+ment λc and transpose λt are defined as
+λc :=(b−λ ,b−λ ,··· ,b−λ )∈B , λt :=(λt,··· ,λt)∈B ,
+a a−1 1 a,b 1 b b,a
+where λt is the number of elements in λ with value ≥i. We notice that
+i
+(λt)t =λ, (λc)c =λ, (λc)t =(λt)c.
+We recall the bijection ι in (3.3). For any set I ⊂[r], let Ic :={r−1−i|i∈I} so
+thatι(I)c =ι(Ic)forallI ⊂[r]. Underthebijectionι, theweightfunctionsatisfies
+len(I)(len(I)−1)
+wt(I)=size(ι(I))+ (4.1)
+2
+Given integers a,b≥0, let the partition (ab) be (a,a,··· ,a).
+(cid:124) (cid:123)(cid:122) (cid:125)
+btimes
+Now we define the geometric correspondences. Let E be a G-smooth complex
+such that r := rank(E) > 0. Given integers d ,d ≥ 0, we consider the incidence
+− +
+variety as the (classical) fiber product
+Inc (E,d ,d ):=Gr (E∨[1],d )× Gr (E,d ).
+X − + X − X X +
+By Theorem 1.3 of [47], Inc (E,d ,d ) is a locally complete intersection variety
+X − +
+and its dimension is
+(cid:0) (cid:1)
+dim Inc (E,d ,d ) =dim(X)−d (d −r)−d (r+d )+d d (4.2)
+X − + + + − − + −
+Foranyintegersd ,d ≥0,letU betheuniversalquotientbundleonGr (E,d ).
+− + + X +
+WeconsiderthefundamentalclassofInc (E,d ,d )inGr (E∨[1],d )×Gr (E,d ):
+X − + X − X +
+[Inc (E,d ,d )]∈CHdim(X)−d−d+(Gr (E∨[1],d )×Gr (E,d )). (4.3)
+X − + X − X +
+Definition 4.2. Given d≥0 and 0≤j ≤r, for any subset I ⊂[r], we define
+ΦI :=∆ (U )∩[Inc (E,d−len(I),d)],
+ι(I)t + X
+as a correspondence in CH∗(Gr (E∨[1],d−len(I))×Gr (E,d)). We also define
+X X
+the correspondence ΨI as ΦIc, but shift the order and regard it as a correspondence
+in CH∗(Gr (E,d)×Gr (E∨[1],d−len(I))).
+X X
+The following lemma follows from direct computations:
+Lemma 4.3. For any I ⊂[r], the cohomological degree of ΦI and ΨI are
+len(I)(len(I)−1)
+dim(X)−d(d−len(I))− +wt(I),
+2
+len(I)(len(I)+1)
+dim(X)−d(d−len(I))+len(I)r− −wt(I)
+2
+respectively. Moreover, after the grading shift, ΨI maps CHl (d) to CHl−wt(I)(d−
+∗ + −
+len(I)) and ΦI maps CHl (d−len(I)) to CHl+wt(I)(d).
+∗ − +
+The key point of proving Theorem 4.1 is the following semi-orthogonal relation,
+which will be proved in § 4.2.
+
+[PAGE 12]
+12 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+Proposition 4.4. Let P be a total order on {I|I ⊂[r]} such that if I ≥ J, then
+P
+wt(I)≥wt(J). Following identities hold:
+ΨI ◦ΦJ =δ Id if I ≥ J, (4.4)
+IJ P
+P
+(cid:89)
+(1−ΦIΨI)=0. (4.5)
+I⊂[r]
+Proof of Theorem 4.1. We let e and f be the orthogonalization of ΨI and ΦI for
+I I ∗ ∗
+all I ⊂[r]. Then Theorem 4.1 directly follows from Theorem 3.3 and Theorem 4.4.
+The compatibility of gradings follows from the Theorem 3.5 and Theorem 4.3.
+For the Hodge cohomology groups, we notice that the cycle class map Hdg :
+CHp(X) → Hp,p(X,Q) for smooth projective varieties are compatible with the
+correspondences. HencewegettheTheorem4.1forHodgecohomologygroups. □
+Remark 4.5. We should remark that we will use the dual representation on CH+
+more often. The reason is that for the dual representation, the operators
+e:CHl (m)→CH l+1 2 r(r−1) (m+r), f :CH l+1 2 r(r−1) (m+r)→CHl (m)
+− + + −
+are correspondences between birational varieties Gr (E∨[1],m) and Gr (E,X) in-
+X X
+duced by the fundamental class
+[Ind (E,m,m+r)]∈CH∗(cid:0) Gr (E∨[1],m)×Gr (E,X) (cid:1) .
+X X X
+4.2. The semi-orthogonal relations. The proof of Theorem 4.4 is similar to
+[29], where the key point is a dimension estimate on the incidence varieties. First,
+we recall the relation between the G-smooth property and the degeneracy loci:
+Lemma 4.6 (Part of Theorem 1.3 of [47]). If E is a G-smooth complex of rank r,
+for any d∈Z, we consider the d-th (Fitting) degeneracy locus
+X≥d(E):={x∈X |rank(h0(E ))≥d}, X=d(E):=X≥d(E)\X≥d+1(E).
+x
+Then for any d≥0, X=d(E) is a locally complete intersection variety and
+min{dim(X)−d(d−r),dim(X)}=dim(X=d(E))=dim(X≥d(E)).
+Corollary 4.7. If E is a G-smooth complex of rank r, then for any d≥max{r,0},
+X≥d(E) is non-empty if and only if X=d(E) is non-empty.
+Proof. We only need to notice that when d≥max{r,0}, dim(X≥d(E))=dim(x)−
+d(d−r) is a strictly decreasing function on d. □
+Proof of Theorem 4.4. Assuming (4.4), to prove (4.5), we first prove that
+P
+(cid:89)
+(1−ΦIΨI)=0. (4.6)
+∗ ∗
+I⊂[r]
+By Theorem 3.3, we only need to know that the morphism
+r
+(cid:77) (cid:77) CHl−wt(I)(d−j)− Φ −→ I ∗ CHl (d)
+− +
+j=0I⊂[r],len(I)=j
+isanisomorphismforanyd∈Z. ItispreciselyTheorem1.1in[14]. Tolift(4.6)to
+(4.5), we notice that for any smooth variety T, E is G-smooth over X×T, where
+T
+
+[PAGE 13]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 13
+E is the pullback of E from X to X ×T. Hence (4.5) follows from (4.6) and the
+T
+Manin’s identity principle (Theorem 4.8).
+Now we prove (4.4). We assume that wt(I)≥wt(J). Let d :=d−len(J),d :=
+1 2
+d−len(I). By Theorem 4.2 and direct computation, the homological degree of the
+correspondence ΨIΦJ is
+d2+d2 d −d
+β :=dim(X)− 1 2 + 1 2 −d r+wt(J)−wt(I).
+1 2 2 1
+On the other hand, we prove that dim(Gr (E∨[1],d )× Gr (E∨[1],d )) is
+X 1 X X 2
+β :=dim(X)−d2−d2+d d −max{d ,d }r. (4.7)
+2 2 1 2 1 1 2
+if the fiber product is not empty. By Theorem 4.7, we can assume that the variety
+X=max{d1,d2}(E∨[1]) is non-empty. We consider the projection
+Gr (E∨[1],d )× Gr (E∨[1],d )→X.
+X 1 X X 2
+ThefiberoverX=k(E)isnotemptyonlyifk ≥max{d ,d },whereitisaGr(k,d )×
+1 2 1
+Gr(k,d )-bundle, and hence by Theorem 4.6 has dimension
+2
+dim(X)−k(k+r)+d (k−d )+d (k−d ) (4.8)
+1 1 2 2
+which is a strictly decreasing function on k when k ≥ max{d ,d }. Hence the
+1 2
+maximum dimension is attained when k = max{d ,d }, and (4.7) is proved. We
+1 2
+notice that β −β is
+1 2
+(d −d )2 (d −d )
+1 2 + 1 2 −(d −max{d ,d })r+wt(J)−wt(I)≥0,
+2 2 1 1 2
+and the equality holds if and only if d = d and wt(I) = wt(J). Hence we have
+1 2
+ΨIΦJ =0 unless len(I)=len(J) and wt(I)=wt(J).
+Nowweassumethatlen(I)=len(J)andwt(I)=wt(J). Stillby(4.8),wenotice
+that the image of the diagonal map
+∆ :Gr (E∨[1],d )→Gr (E∨[1],d )× Gr (E∨[1],d )
+d1 X 1 X 1 X X 1
+is the only irreducible component which has dimension β . Hence there exists an
+2
+integer a such that
+IJ
+ΨIΦJ =a Id.
+IJ
+Finally we compute the constant a . Let λ = ι(J)t and µ = ι(I)t, where
+IJ
+λ,µ ∈ B
+r−d+d1,d−d1
+. We can assume that X≥d1(E∨[1]) ̸= ∅. Otherwise, we have
+Gr (E∨[1],d )=∅ and a can be any integer. By Theorem 4.7, we can choose a
+X 1 IJ
+closed point x ∈ X=d1(E∨[1]) = X=(d1+r)(E). To compute a
+IJ
+, we can replace X
+byanyopenneighborhoodU ⊂X,asE| isalsoG-smoothoverU. Itiswell-known
+U
+(we refer to Proposition 22.53 of [8]) that there is a neighborhood U of x such that
+E| is quasi-isomorphic to a two-term complex
+U
+Od1 −→ β Od1+r,
+U U
+where β is a d ×(d +r) matrix over O(U) such that β| = 0. Thus we have a
+1 1 x
+morphismfromU totheaffinespaceHom(Cd1,Cd1+r)suchthatE|
+U
+isthepull-back
+of the universal complex
+E :Od1 →Or+d1
+r,d1
+
+[PAGE 14]
+14 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+from Hom(Cd1,Cd1+r) to U. Moreover, by dimension counting in (4.2), there is no
+excess bundles for the Cartesian diagrams:
+Inc (E| ,d ,d ) Inc (E ,d ,d )
+U U − + Hom(Cd1,Cd1+r) r,d1 − +
+U Hom(Cd1,Cd1+r)
+for all d ,d ≥0. Thus, to compute the multiplicity a , we can replace U by the
+− + IJ
+affine space V
+r,d1
+:=Hom(Cd1,Cr+d1). In this case, we have
+Gr (E∨[1],d )={0}, Gr (E,d)∼ =Tot (S⊕d1),
+Vr,d1 1 Vr,d1 Gr(d1+r,d)
+Inc (E,d ,d)∼ =Gr(d +r,d),
+Vr,d1 1 1
+where S is the universal subbundle on Gr(d +r,d):
+1
+0→S →Or+d1 →U →0.
+The projection map from Inc (E,d ,d) to Gr (E,d) is the inclusion of the
+Vr,d1 1 Vr,d1
+zerosectionofthetotalspace. BytheexcessintersectionformulaandtheSchubert
+calculus, we have
+(cid:90)
+a
+IJ
+= (∆
+λ
+(U)∆
+µc
+(U)·c
+top
+(Od1 ⊗S∨))
+Gr(d1+r,d)
+(cid:90)
+= (∆ (S∨)∆ (S∨)·∆ (S∨)),
+λt µct (r+d1−d)d1
+Gr(d1+r,d)
+(cid:90)
+= (∆ (S∨)∆ (S∨))=δ =δ .
+λt µct λt,µt IJ
+Gr(r,d−d1)
+□
+Theorem 4.8 (Manin’s identity principle [25]). Let X and Y be two smooth pro-
+jective varieties, and f ∈CH∗(X×Y) be a correspondence. Then f =0 if and only
+if for any smooth variety T, (f ×id) =0 for the correspondence
+∗
+(f ×id) :CH∗(X×T)→CH∗(Y ×T).
+∗
+5. Derived Categories of Derived Grassmannians
+In this section, we prove the Grothendieck group and Hochschild homology ver-
+sion of (3.4). The method is different from § 4. The semiorthogonal decomposition
+of Db (Gr (E)) established by the first-named author in [13] will induce several
+coh X
+categorical equations. By considering their decategorification, we uncover the un-
+derlying representation-theoretic structures through the lens of Clifford algebra
+representations.
+Throughout this section, we work in the setting of derived algebraic geometry
+andwithstable∞-categories, asdevelopedin[24,7,23]. Inparticular, thederived
+categoriesoflocallybounded(pseudo-)coherentsheaves,Db (X),andperfectcom-
+coh
+plexes,Perf(X),onascheme(or,moregenerally,aderivedstack)X areunderstood
+asstable∞-categories. Accordingly,allfunctors,suchasthepullbackf∗ andpush-
+forward f for a morphism f: X →Y, are interpreted in the derived sense. Given
+∗
+a (derived) scheme X, let G (X) (resp. K (X)) denote its Grothendieck group of
+0 0
+(pseudo-)coherent sheaves (resp. perfect complexes).
+
+[PAGE 15]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 15
+5.1. Semiorthogonal decompositions and categorical equations. We begin
+by describing how semiorthogonal decompositions can be expressed in terms of
+categorical equations.
+A semiorthogonal decomposition of a stable ∞-category D, denoted by
+D =⟨D ,D ,...,D ⟩,
+1 2 n
+is a sequence of stable ∞-subcategories D ,...,D satisfying:
+1 n
+(1) Hom(D ,D )∼ =0 for all D ∈D , D ∈D , whenever j >i.
+j i i i j j
+(2) For any D ∈D, there is a sequence
+0=D →D →···→D →D =D
+n n−1 1 0
+in D such that cone(D →D )∈D for each 1≤j ≤n.
+j j−1 j
+ThesequenceD ,...,D iscalledsemiorthogonalifonlycondition(1)isrequired.
+1 n
+Now, let A ,...,A be stable ∞-categories and consider functors
+1 n
+Φ : A →D.
+j j
+Suppose that each Φ admits a left adjoint ΦL. The adjunction yields natural unit
+j j
+and counit maps:
+id →Φ ΦL, ΦLΦ →id .
+D j j j j Aj
+Set R :=cone
+(cid:0)
+id →Φ
+ΦL(cid:1)
+[−1], the homotopy fiber of the unit map.
+j D j j
+We now reformulate the defining conditions for a semiorthogonal decomposition
+in terms of the following categorical equations:
+cone(ΦLΦ →id )∼ =0 (5.1)
+j j Aj
+ΦL◦Φ ∼ =0 for all j >i (5.2)
+i j
+R ◦···◦R ∼ =0 (5.3)
+n 1
+Proposition 5.1. For each j, the functor Φ is fully faithful if and only if (5.1)
+j
+holds. If all Φ are fully faithful, the sequence of essential images
+j
+Φ (A ), Φ (A ), ..., Φ (A )
+1 1 2 2 n n
+is semiorthogonal if and only if (5.2) holds. Moreover, if the above conditions are
+satisfied, the sequence of essential images of Φ forms a semiorthogonal decompo-
+j
+sition of D if and only if (5.3) holds.
+Proof. Thesestatementsareimplicitlyprovedin[13,Theorem3.2]. Specifically,the
+firsttwostatementsfollowfromadjunctionandthedefinitionofsemiorthogonality.
+For the last statement, set Fil =id: D →D. For each 1≤j ≤n, define:
+0
+Fil :=R ◦R ◦···◦R : D →D, pr :=ΦL◦R ◦···◦R : D →A .
+j j j−1 1 j j j−1 1 j
+These fit into a canonical diagram in the stable ∞-category Fun(D,D):
+Fil Fil ··· Fil Fil :=id
+n n−1 1 0
+Φ ◦pr Φ ◦pr Φ ◦pr ,
+n n n−1 n−1 1 1
+whereeachtriangleisanexacttriangle. Thus,thefunctorsΦ induceasemiorthog-
+j
+onal decomposition of D if and only if Fil ∼ =0. □
+n
+
+[PAGE 16]
+16 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+Remark 5.2. Dually, suppose that each Φ admits a right adjoint ΦR (and not
+j j
+necessarily a left adjoint), define L := cone(Φ ΦR → id), the cone of the counit.
+j j j
+Then, by a similar argument, the lemma holds with (5.1) to (5.3) replaced by:
+cone(id →ΦRΦ )∼ =0, (5.1′)
+Aj j j
+ΦR◦Φ ∼ =0 for all j >i, (5.2′)
+j i
+L ◦···◦L ∼ =0. (5.3′)
+1 n
+Remark 5.3. For any integer n≥1, we consider the unital algebra generated by
+m ,ψ ,ϕ for 1≤i≤n and m with relations
+i i i ∞
+m m =δ m , ϕ m =δ ϕ , m ψ =δ ψ , for all i,j ∈[1,n]∪{∞}
+i j ij i i j ij i i j ij j
+m ϕ =ϕ , ψ m =ψ , m ϕ =0, ψ m =0 for all 1≤i,j ≤n
+∞ i i i ∞ i j i i j
+ψ ϕ =δ m , for 1≤i≤j ≤n,
+i j ij j
+n
+(cid:88)
+m =(1−ϕ ψ )···(1−ϕ ψ )=1−m .
+i 1 1 n n ∞
+i=1
+Then by Theorem 5.1, any semi-orthogonal decomposition of a stable ∞-category
+Dintoncomponentscanbeformulatedasacategoricalrepresentationoftheabove
+algebra, where m acts as the projection to the i-th component, and m acts as
+i ∞
+the projection to D.
+5.2. DerivedGrassmanniansofperfectcomplexes. Next,wefocusonderived
+Grassmannians of perfect complexes and their incidence correspondences [12, 13].
+Let X be a scheme (or, more generally, a derived stack), and let E be a perfect
+complex on X of Tor amplitude in [0,1] and rank r ≥0. For an integer d ≥0, we
++
+consider the (rank d ) derived Grassmannian
++
+Gr (E,d )→X
+X +
+of the complex E over X as defined in [12]. It assigns to any morphism T → X
+(with T a derived scheme) the space of quotients ρ : E ↠ Q , where Q is a
++ T + +
+vector bundle on T of rank d , and ρ induces a surjection on zeroth homology.
++ +
+Here, E denotes the derived pullback of E to T. It is a derived enhancement of
+T
+the classical Grassmannian of quotients of the sheaf h0(E), i.e. they have the same
+scheme structure, but different derived structures.
+By convention, we set Gr (E,0)=X and Gr (E,d )=∅ for d <0. The pro-
+X X + +
+jection Gr (E,d ) → X is representable, proper, and quasi-smooth, with virtual
+X +
+relative dimension d (r−d ) (see [12, Corollary 4.47]).
++ +
+The shifted derived dual E∨[1] is also a perfect complex of Tor amplitude [0,1],
+now with rank −r. For any d ∈Z, we similarly have the derived Grassmannian
+−
+Gr (E∨[1],d )→X,
+X −
+which is proper and quasi-smooth, with virtual relative dimension −d (r+d ).
+− −
+Given d ,d ∈Z, the derived incidence scheme defined in [12, §2.2],
++ −
+Inc (E,d ,d )→X,
+X + −
+has the same underlying classical scheme as the derived fiber product
+Gr (E∨[1],d )× Gr (E,d ),
+X − X X +
+
+[PAGE 17]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 17
+butwithadifferentderivedstructure. Explicitly,foranyT →X (withT aderived
+scheme), the space of T-points of Inc (E,d ,d ) are triples
+X + −
+(cid:16) (cid:17)
+ρ : E ↠Q , ρ : E∨[1]↠Q , γ ,
++ T + − T −
+whereρ andρ areT-pointsofGr (E,d )andGr (E∨[1],d ),respectively,and
++ − X + X −
+γ is a homotopy between the composition
+Q∨[1]− ρ − ∨ −− [1 → ] E − ρ −→+ Q
+− T +
+and zero. The “convolution” of the composition yields a canonical perfect complex
+cone (cid:16) cone (cid:0) Q∨[1]− ρ − ∨ −− [1 → ] E (cid:1) − ρ −→+ Q (cid:17) [−1]∈D (T).
+− T + perf
+This defines a universal perfect complex
+Euniv ∈D (Inc (E,d ,d ))
+d+,d− perf X + −
+on Inc (E,d ,d ) of Tor amplitude in [0,1] and rank r−d +d .
+X + − + −
+By construction, we have a correspondence diagram
+Inc (E,d ,d )
+X + −
+r+ r−
+Gr (E,d ) Gr (E∨[1],d )
+X + X −
+where the projections r , r , and Inc (E,d ,d ) → X are proper and quasi-
++ − X + −
+smooth, with virtual relative dimensions
+d (d −r−d ), d (r+d −d ), and d (r−d )−d (r+d )+d d ,
+− + − + − + + + − − − +
+respectively ([13, Lemma 2.10]).
+5.3. SemiorthogonaldecompositionsandCliffordalgebrarepresentations.
+We now relate the semiorthogonal decompositions of derived Grassmannians to
+Clifford algebra representations, completing the construction of the Grothendieck
+group and Hochschild homology version of (3.4).
+Throughout, for any scheme or derived stack Y, we let D(Y) denote one of the
+following derived categories:
+D (Y), Db (Y), D (Y),
+qc coh perf
+namely, the (∞-categorical) derived category of quasi-coherent sheaves, locally
+bounded (pseudo-)coherent complexes, or perfect complexes, respectively.
+Continuing with the previous subsection, we consider the unions
+(cid:97) (cid:97)
+Gr (E,•)= Gr (E,d ), Gr (E∨[1],•)= Gr (E∨[1],d ).
+X X + X X −
+d+∈Z d−∈Z
+and their corresponding derived categories:
+(cid:77) (cid:77)
+D(Gr (E,•))= D(Gr (E,d )), D(Gr (E∨[1],•))= D(Gr (E∨[1],d )).
+X X + X X −
+d+∈Z d−∈Z
+
+[PAGE 18]
+18 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+For each i∈Z, we consider the incidence correspondence diagram
+(cid:96)
+Inc (E,i):= Inc (E,d+i,d)
+X d∈Z X
+r+ r−
+Gr (E,•+i) Gr (E∨[1],•)
+X X
+and the universal perfect complex
+Euniv = (cid:0) Euniv (cid:1) ∈D (Inc (E,i))
+i d+i,d d∈Z perf X
+which has Tor amplitude in [0,1] and rank r−i over Inc (E,i).
+X
+For any subset I ⊂ [r], write I = (i < i < ··· < i ) with len(I) = j. We
+0 1 j−1
+recall the associated partition
+ι(I):=(i −(j−1)≥···≥i −1≥i )∈B
+j−1 1 0 j,r−j
+defined in (3.3). Consider the Fourier–Mukai functor
+ΦI: D(Gr (E∨[1],•)→D(Gr (E,•))
+X X
+which sends an object F ∈D(Gr (E∨[1],d−r+j)) to
+X
+ΦI(F)=r (cid:16) r∗(F)⊗Sι(I)(cid:0) Euniv(cid:1)(cid:17) ⊗det(U )r−j ∈D(Gr (E,d)),
++∗ − r−j + X
+where Sι(I)(−) denotes the derived Schur functor ([12]), Euniv is the universal per-
+r−j
+fectcomplexonInc (E,r−j),andU istheuniversalquotientbundleonGr (E,d).
+X + X
+By [13, Lemma 2.11], the functor ΦI admits a left adjoint
+ΨI: D(Gr (E,•))→D(Gr (E∨[1],•)),
+X X
+which is explicitly given by a Fourier–Mukai kernel supported on Inc (E,r−j).
+X
+Thereisanaturallexicographicorderonsubsetsof[r]: forI ={i <···<i }
+0 j−1
+andJ ={k <···<k },wewriteI < J ifthesequence(i ,...,i ,−1,−1,...)
+0 ℓ−1 lex j−1 0
+precedes (k ,...,k ,−1,−1,...) in the usual lexicographic order. Under the bi-
+ℓ−1 0
+jectionι:{I|I ⊂[r]}→P from(3.3),thislexicographicorder< ispreciselythe
+r lex
+reverse of the total order < on P defined in [13, Notation 3.1], i.e., I < J if and
+r lex
+only if ι(I)>ι(J) in P . Therefore, we have:
+r
+Theorem 5.4 (Cf. [13, Theorem 3.2]). With notation as above:
+(1) For any I ⊂[r], we have cone(ΨIΦI →id)∼ =0.
+(2) For any I,J ⊂[r], we have ΨI ◦ΦJ ∼ =0 whenever J < I.
+lex
+(3) Setting R :=cone(id→ΦIΨI)[−1], we have (cid:81)<lex R ∼ =0.
+I I⊂[r] I
+In particular, all ΦI are fully faithful, and induce a semiorthogonal decomposition
+D(Gr (E,•))= (cid:10) Im(ΦI)|I ⊂[r] (cid:11)
+X
+which is ordered by > , i.e., Hom(Im(ΦJ), Im(ΦI))∼ =0 whenever J < I.
+lex lex
+Consequently, foreachd∈Z, thefullyfaithfulfunctorsΦI induceasemiorthog-
+onal decomposition of the degree-d component:
+D(Gr
+X
+(E,d))= (cid:10) ΦI(cid:0) D (cid:0) Gr
+X
+(E∨[1], d−r+len(I)) (cid:1)(cid:1)(cid:12) (cid:12)I ⊂[r] (cid:11) .
+
+[PAGE 19]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 19
+Theorem 5.5. We have an isomorphism of graded Cl(r)-representations given by
+G -theoretic correspondences
+0
+(cid:77) G (cid:0) Gr (E,m) (cid:1)∼ = (cid:77) G (cid:0) Gr (E∨[1],m) (cid:1) ⊗F(r)
+0 X 0 X
+m∈Z m∈Z
+where F(r) is equipped with the dual length grading. The same statement applies to
+K .
+0
+Proof. InthesettingofTheorem5.4,considerthemorphismsinducedonGrothendieck
+groups (where D denotes either Db or D ):
+coh perf
+e :=[ΦI]: K (cid:0) D(Gr (E,•)) (cid:1) →K (cid:0) D(Gr (E∨[1],•)) (cid:1) ,
+I 0 X 0 X
+f :=[ΨI]: K (cid:0) D(Gr (E∨[1],•)) (cid:1) →K (cid:0) D(Gr (E,•)) (cid:1) .
+I 0 X 0 X
+By Theorem 5.4, the morphisms e and f for all I ⊂[r] are semi-orthogonal with
+I I
+thelexicographicorderP =lex. Lete andf betheorthogonalizationof{e }and
+I I I
+{f }. ThenTheorem5.5directlyfollowsfrom(3)ofTheorem5.4andTheorem4.4.
+I
+The compatibility of gradings follows from the Theorem 3.5. □
+Remark 5.6. Given a derived scheme, by Proposition 3.3 of [15], it has the same
+Grothendieck group of coherent sheaves as its underlying classical scheme. There-
+fore, Theorem 5.5 also holds for the classical Grassmannians.
+A parallel result holds for Hochschild homology
+Theorem 5.7. Suppose E is a G-smooth complex of rank r ≥0 over a smooth pro-
+jective variety X. Then there is an isomorphism of bi-graded Cl(r)-representations
+(cid:77) HH (cid:0) Gr (E,m) (cid:1)∼ = (cid:77) HH (cid:0) Gr (E∨[1],m) (cid:1) ⊗F(r)
+∗ X ∗ X
+m∈Z m∈Z
+where F(r) is equipped with dual length grading and is concentrated in Hochschild
+degree zero. In particular, the operators e,f,p ,q preserve the homological grading.
+i i
+Proof. FortheconstructionofHochschildhomology,wereferto[4],whichassociates
+to each smooth projective complex variety Y a graded vector space HH (Y), and
+∗
+to any Fourier–Mukai transform Φ: Db (Y )→Db (Y ) an induced map
+coh 1 coh 2
+Φ : HH (Y )→HH (Y ),
+HH ∗ 1 ∗ 2
+which preserves the homological degree and is functorial with respect to compo-
+sition and identities; see [4, §4] for details. The remaining proof is the same as
+Theorem 5.5, while the fact that the Cl(r) action preserve the homological grading
+follows from that Φ preserves the homological degree. □
+HH
+Remark5.8. Asimilarresultholdsforcohomology. Specifically,thecompatibility
+of the Mukai vector with Fourier–Mukai transforms (see [10, Cor. 5.29, Lem. 5.32])
+implies that the induced maps on cohomology satisfy the same relations as those
+on K-theory. Thus, we obtain an isomorphism of Cl(r)-representations:
+(cid:77) H∗(cid:0) Gr (E,m),Q (cid:1)∼ = (cid:77) H∗(cid:0) Gr (E∨[1],m),Q (cid:1) ⊗F(r).
+X X
+m∈Z m∈Z
+However,thisisomorphismcannotbeliftedtoanisomorphismofgradedrepresen-
+tationsforthecohomologicalgrading,asthecorrespondencesarenothomogeneous.
+
+[PAGE 20]
+20 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+6. The perverse stable sheaves on blow-ups, the extended algebra
+E(r) and the Morita equivalence
+Now we recall M0(l,n) in § 2. For any n,l ∈ Z, by Theorem 2.1, we have
+isomorphisms
+M0(l,n)∼ =Gr (U ,−l), M0(l,n+l)∼ =Gr (U∨[1],−l).
+MH(n) o MH(n) o
+By Theorem 5.5 and Theorem 3.3, for any n ∈ Z, we have a Cl(r) action on
+⊕ H∗(M0(l,n)) and maps
+n∈Z
+e:H∗(cid:0) M0(l+r,n+l+r) (cid:1) →H∗(cid:0) M0(l,n) (cid:1) ,
+f :H∗(cid:0) M0(l,n) (cid:1) →H∗(cid:0) M0(l+r,n+l+r) (cid:1)
+such that (3.11) holds. Thus e,f induce endomorphisms on (cid:76) H∗(M0(l,n)).
+l,n∈Z
+Let E(r) be the extended algebra over Cl(r) with two additional elements e and f
+with the relations (3.11)
+p e=0, fq =0, fe=1, ef =p q .
+i i [r] [r]
+Then by the above explanation, the algebra E(r) naturally acts on
+E(r)↷ (cid:77) H∗(cid:0) M0(l,n) (cid:1) . (6.1)
+l,n∈Z
+On the other hand, we can also obtain E(r) via Morita theory. Let the infinite-
+dimensional Clifford algebra E(r) be the unital algebra generated by elements
+P ,Q ,a∈Z,i∈[r] and an invertible element E with the relations
+a,i a,i
+P2 =0, Q2 =0, EP =P E, EQ =Q E for all a,i
+a,i a,i a,i a−1,i a,i a−1,i
+(6.2)
+{P ,P }=0, {Q ,Q }=0, {P ,Q }=δ δ for all a,b,i,j,
+a,i b,j a,i b,j a,i b,j ij ab
+Let F :=E−1. In this section, we will prove that
+Proposition 6.1. Let Λ be the E(r)-left module with a generator 1 and with
+r Λr
+the relation
+P |1 =0, ∀a>0,i∈[r].
+a,i Λr
+Then we have E(r) ∼ = End (Λ )op. Moreover, let ModR be the abelian category
+E(r) r ∞
+of right-admissible left E(r)-modules (which will be defined in § 6.1 ), then Λ is a
+r
+small projective generator of ModR.
+∞
+As a right E(r)-module, Λ is generated by Fl1 with the relation Fl1 −
+r Λr Λr
+Fl+11 e=0 for all l∈Z.
+Λr
+Let Mod (resp. Mod ) be the abelian category of left E(r)-modules (resp. left
+0 ∞
+E(r)-modules). By the Morita theory (see Theorem 2.5 of [41]), there is a Morita
+equivalence between Mod and ModR by the functors:
+0 ∞
+H :Mod →Mod , V (cid:55)→Λ ⊗ V,
+∞ 0 ∞ r E(r)
+H :Mod →Mod , W (cid:55)→Hom (Λ ,W).
+0 ∞ 0 C(r) r
+
+[PAGE 21]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 21
+6.1. Thebimodulestructure. WefirstgivethedefinitionofadmissibleleftE(r)-
+modules. For any I =(d <d ···<d )⊂[r] and a,b∈Z, let
+0 1 k
+P :=P P ···P , Q :=Q Q ···Q .
+a,I a,dk a,dk−1 a,d0 b,I b,d0 b,d1 b,dk
+For V ∈Mod , let
+∞
+(cid:92) (cid:92)
+H (V):= ker(P ), K (V):= ker(Q ).
+m a,i m a,i
+a>m,i∈[r] a≤m,i∈[r]
+(cid:91) (cid:91)
+H (V):= H (V), K (V):= K (V).
+∞ m −∞ m
+m∈Z m∈Z
+We notice that H (V) and K (V) are also C(r) sub-representations of V. The
+∞ −∞
+representation V is defined to be right admissible (resp. left admissible, ad-
+missible)ifH (V)=V (resp. K (V)=V,H (V)∩K (V)=V). LetModR
+∞ −∞ ∞ −∞ ∞
+be the full subcategory of Mod consisting of right admissible representations.
+∞
+BeforeprovingTheorem6.1, wegivethefollowingcorollary, whichdescribesthe
+functors H and H explicitly.
+0 ∞
+Corollary 6.2. For any left E(r)-module W, we have
+H (W)∼ ={w ∈W |P w =0,∀a>0,i∈[r]};
+0 a,i
+and for any left E(r)-module V, we have the colimit
+H (V)= lim (taV) (6.3)
+∞ −→
+a→+∞
+where taV is a copy of V for every a∈Z and the morphism from taV to ta+1V is
+given by tav →ta+1·(ev). In particular, taV is a Z-submodule of H (V).
+∞
+Proof. The formula of H (W) follows from the definition of Λ . The formula (6.3)
+0 r
+follows from that as a right E(r)-module, Λ can be written as
+r
+Λ := (cid:77) taE(r)/⟨ta−ta+1e,a∈Z⟩∼ = lim (taE(r)) (6.4)
+∞,r −→
+a∈Z a→+∞
+where taE(r) is a copy of E(r) for every a ∈ Z and the morphism from taE(r) to
+ta+1E(r) is given by tav →ta+1·(e·v) for every v ∈E(r). □
+The key of proving Theorem 6.1 is the identification of Λ and Λ as a E(r)−
+r ∞,r
+E(r) bimodule.
+Lemma 6.3. Let Λ(cid:101)r be the E(r)−E(r)-bimodule with a generator 1
+Λ(cid:101)r
+and the
+relations
+P 1 =0, ∀a>0,i∈[r], (6.5)
+a,i Λ(cid:101)r
+1 e=E1 , 1 f =FP Q 1 ,
+Λ(cid:101)r Λ(cid:101)r Λ(cid:101)r 0,[r] 0,[r] Λ(cid:101)r
+1 p =P 1 , 1 q =Q 1 .
+Λ(cid:101)r i 0,i Λ(cid:101)r Λ(cid:101)r i 0,i Λ(cid:101)r
+Then Λ(cid:101)r ∼ =Λ
+r
+as a left E(r)-module and Λ(cid:101)r ∼ =Λ
+∞,r
+as a right E(r)-module.
+Proof. AsaleftE(r)-module, Λ(cid:101)r isgeneratedby1
+Λ(cid:101)r
+andhenceisaquotientofΛ
+r
+.
+Toprovethequotientmapisanisomorphism,weonlyneedtoprovethatthereisa
+right E(r)-structure on Λ such that (6.5) also holds if we replace 1 by 1 . Let
+r Λ(cid:101)r Λr
+
+[PAGE 22]
+22 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+J(r) be the left ideal of E(r) generated by P for all a > 0 and i ∈ [r]. Then we
+a,i
+have Λ ∼ =E(r)/J(r). Moreover, by direct computation, for x∈J(r), we have
+r
+xP ∈J(r), xQ ∈J(r), xE ∈J(r), xFP Q ∈J(r). (6.6)
+0,i 0,i 0,[r] 0,[r]
+In particular, the operators given by right multiplication,
+e:=E, f :=FP Q , p :=P , q :=Q
+0,[r] 0,[r] i 0,i i 0,i
+define a right E(r)-module structure on Λ .
+r
+As a right E(r)-module, Λ(cid:101)r is generated by Fa1
+Λ(cid:101)r
+for all a∈Z, as every mono-
+mial element in E(r) can be written in the form
+FaP Q P Q ···P Q
+b1,I1 b1,J1 b2,I2 b2,J2 bk,Ik bk,Jk
+with b
+1
+< b
+2
+< ··· < b
+k
+and I
+j
+,J
+j
+⊂ [r] for 1 ≤ j ≤ k. Hence Λ(cid:101)r is a quotient of
+Λ as right E(r)-modules. To prove that the quotient map is an isomorphism,
+∞,r
+we only need to prove that there exists a E(r)-left module structure on Λ such
+∞,r
+that Fta =ta+1 for all a∈Z and
+P t0 =0 for all a>0,i∈[r], t0p =P t0, t0q =Q t0. (6.7)
+a,i i 0,i i 0,i
+To construct the E(r)-left module structure on Λ , we first inductively define
+∞,r
+p ,q ∈E(r) for all a≤0 by p =p and q =q and
+a,i a,i 0,i i 0,i i
+(cid:88) (cid:88)
+p := (−1)len(I)e p f , q := (−1)len(I)e q f , (6.8)
+a,i I a+1,i I a,i I a+1,i I
+I⊂[r] I⊂[r]
+for a < 0, where e and f for all I ⊂ [r] are defined by (3.10). By direct compu-
+I I
+tation, for all a≤0, we have
+ep =p e, fp =p f, eq =q e, fq =q f. (6.9)
+a,i a−1,i a−1,i a,i a,i a−1,i a−1,i a,i
+Now we prove that for all a,b≤0 we have
+p2 =q2 =0, {p ,p }={q ,q }=0, {p ,q }=δ δ . (6.10)
+a,i a,i a,i b,j a,i b,j a,i b,j i,j a,b
+By (3.7) and (6.8), we can reduce to the case that a = 0. If b = 0, (6.10) just
+follows from the definition of E(r). If b<0, for any J ⊂[r], we notice that
+(cid:40) (cid:40)
+0 i̸∈J, 0 i∈J,
+p e = q e =
+0,i J (−1)|{j∈J|j<i}|e i∈J, 0,i J (−1)|{j∈J|j<i}|e i̸∈J.
+J−{i} J+{i}
+We have {p ,p }e f =0 for all J ⊂[r], as if i̸∈J we have
+0,i b,j J J
+p p e f =(−1)len(J)p e p f =0, p p e f =0,
+0,i b,j J J 0,i J b+1,j J b,j 0,i J J
+and if i∈J we have
+p p e f =(−1)|{j∈J|j≥i}|e p f ,
+0,i b,j J J J−i b+1,j J
+p p e f =(−1)|{j∈J|j>i}|e p f .
+b,j 0,i J J J−i b+1,j J
+(cid:80)
+As 1= e f , we have {p ,p }=0. Other formulas follow from a similar
+J⊂[r] J J 0,i b,j
+computation.
+Now we come back to Λ . For any a∈Z, taE(r) in (6.4) is a E(r)-submodule
+∞,r
+of Λ as the map from taE(r) to ta+1E(r) is injective . Moreover, by the colimit
+∞,r
+property, for any integer a ∈ Z, Λ is the union of all tmE(r) for m ≥ a. The
+∞,r
+operatorsE,F on (cid:76) taE(r)definedbyE(tm·v)=tm−1·vandF(tm·v)=tm+1·v
+a∈Z
+
+[PAGE 23]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 23
+for any m∈Z and v ∈E(r) descend to operators on Λ . By (6.9), for all m≥a,
+∞,r
+the operators P and Q on tmE(r), defined by
+a,i a,i
+P (tm·v):=tm·p v, Q (tm·v):=tm·q v, (6.11)
+a,i a−m,i a,i a−m,i
+descendtowell-definedoperatorsonΛ . Moreover,by(6.9)and(6.10),theoper-
+∞,r
+ators P ,Q ,E,F form a left C(r)-module structure on Λ with the generator
+a,i a,i ∞,r
+t01. By the direct computation, (6.7) also holds. Thus, we finish the proof. □
+Proof of Theorem 6.1. The right E(r)-structure on Λ follows from Theorem 6.3.
+r
+Now we prove that E(r) ∼ = End (Λ )op. We apply the equivalence Λ ∼ = Λ
+E(r) r r ∞,r
+and notice that
+Hom (Λ ,Λ )∼ ={x∈Λ |P x=0 for all a>0,i∈[r]} (6.12)
+E(r) r r ∞,r a,i
+whichcontainst0E(r)by (6.7). Ontheotherhand,letw =tmv in(6.12)form>0
+and v ∈E(r). Then by (3.7), we have v =P Q v and thus
+m,[r] m,[r]
+w =P Q (tm·v)=tm·(p q v)=tm·(efv)=tm−1·(fv),
+m,[r] m,[r] [r] [r]
+and hence is in the image of tm−1E(r). Thus by induction w ∈t0E(r).
+Finally, we prove that Λ is a small projective generator of ModR. Firstly, by
+r ∞
+definition, Λ is a right admissible left E(r)-module. Moreover, since Λ is finitely
+r r
+presented as a left E(r)-module, it is a small (i.e., compact) object in Mod , and
+∞
+thus also in ModR. Secondly, we prove that Λ is projective in ModR. We only
+∞ r ∞
+need to prove that given right admissible left E(r)-modules W ⊂ W , for any
+1 2
+w ∈ W such that P w ∈ W for all a > 0,i ∈ [r], there exists v ∈ W such that
+2 a,i 1 1
+P (w−v) = 0 for all a > 0,i ∈ [r]. Taking a > 0 such that P w = 0 for all
+a,i 0 a,i
+l≥l , and we define
+0
+v :=w−P Q P Q ···P Q w.
+a0−1,[r] a0−1,[r] a0−2,[r] a0−2,[r] 1,[r] 1,[r]
+Then v ∈W and P (w−v)=0 for all a>0,i∈[r] by induction and (3.7).
+1 a,i
+WestillneedtoprovethatΛ isageneratorofModR. ForanyW ∈ModR and
+r ∞ ∞
+any w ∈ W, there exists a > 0 such that P w = 0 for all a ≥ a ,i ∈ [r]. Then
+0 a,i 0
+we have a morphism ϕ:Λ
+r
+→W by sending 1
+Λr
+to Ea0−1w such that w is in the
+image of ϕ. Hence W is a quotient of a direct sum of copies of Λ . □
+r
+6.2. A precise formulation of (6.1). Nowwegiveapreciseformulationof (6.1)
+and their cohomological variants. In particular, we will formulate the degree shift
+of the action under different gradings, which can be induced through direct com-
+putations.
+Proposition 6.4. There exists a E(r)-representation on
+(cid:77) G (cid:0) M0(l,n) (cid:1)
+0
+l,n∈Z
+with two gradings induced by l and n, which we call the first and second grading.
+The operators e,f,p ,q shift the first degree and second degree by
+i i
+−r,r,−1,1 and −l,l+r,0,0 (6.13)
+respectively. Moreover, if (2.2) is satisfied, there exists a E(r) action on
+(cid:77) HH (cid:0) M0(l,n) (cid:1)
+∗
+l,n∈Z
+
+[PAGE 24]
+24 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+which is triplely graded by the first and second grading and the homological grading.
+The degree shift on the first and second gradings are the same as (6.13) and the
+homological grading is preserved under the action.
+Proposition 6.5. Still assuming (2.2), let
+CHm(cid:0) M0(l,n) (cid:1) :=CHm− 2 1(l(l+1))(cid:0) M0(l,n) (cid:1) .
+Then there exists a E(r)-action on
+(cid:77) CH∗(cid:0) M0(l,n) (cid:1)
+l,n
+which is triplely graded by the first, second grading and the cohomological grading.
+The degree shift on the first and second gradings are the same as (6.13) and the
+homological grading is preserved under the action, and the operators e,f,p ,q shift
+i i
+the cohomology degree by
+1 1
+−rl+ r(r−1),r(l+r)− r(r−1),i,−i.
+2 2
+The similar arguments also work for Hodge cohomology groups if we replace the
+grading by the bigrading.
+Proof. We remark that different from Theorem 6.4, here we considering the dual
+representation of the representation in Theorem 4.5. The degree shift will follow
+from Theorem 3.5. □
+7. The admissible representation of C(r) and the colimit
+In this section, we study the image of (cid:76) H∗(M0(l,n)) under the functor H .
+l,n ∞
+In particular, we need to prove the following two isomorphisms
+H (cid:0)(cid:77) H∗(M0(l,n)) (cid:1)∼ = (cid:77) H∗(cid:0) M (l,n) (cid:1) , (7.1)
+∞ H∞
+l,n
+H (cid:0)(cid:77) H∗(M0(l,n)) (cid:1)∼ = (cid:77) H∗(cid:0) M (n) (cid:1) ⊗F(r),
+∞ H
+l,n n∈Z
+as Z-modules and E(r)-representations respectively, where we define the Fermionic
+Fock space F(r) in a way compatible with our geometric correspondences:
+Definition 7.1. An r-Maya diagram I is defined as a sequence of subsets of [r]
+(···I ,I ,I ,···)∈(2[r])Z
+m−1 m m+1
+where I ⊂[r] for all m∈Z such that I =[r] for m≪0, and I =∅ for m≫0.
+m m m
+The Fermionic Fock space F(r) is defined as the free Z-module generated by
+formal variables v for all r-Maya diagrams I. For any r-Maya diagram I, we
+I
+formally write v as the infinite tensor product v :=···⊗v ⊗v ⊗v ⊗···.
+I I I−1 I0 I1
+7.1. The admissible representations. TheCl(r)-representationonF(r)in(3.1)
+induces a natural E(r)-representation on F(r) where Ev :=v , Fv :=v such
+I I− I I+
+that the i-th term of I± is defined as the (i∓1)-th term of I and
+P a,i v I :=(−1) (cid:80) k>l len(Ik)···⊗v Ia−1 ⊗(p i v Ia )⊗v Ia+1 ··· ,
+Q a,i v I :=(−1) (cid:80) k>l len(Ik)···⊗v Ia−1 ⊗(q i v Ia )⊗v Ia+1 ··· .
+
+[PAGE 25]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 25
+Moreover, given an automorphism T on a Z-module W, F(W,T):=W ⊗F(r) has
+a canonical C(r)-action by
+E(w⊗v ):=T(w)⊗v , F(w⊗v ):=T−1(w)⊗v ,
+I I− I I+
+P (w⊗v ):=w⊗P v , Q (w⊗v ):=w⊗Q v .
+l,i I l,i I l,i I l,i I
+We prove that any admissible C(r)-representation is the form of F(W,T).
+Proposition 7.2. Given V ∈Mod , then the operators
+∞
+E :=Q E and F :=P F =FP
+[r] 0,[r] [r] 1,[r] 0,[r]
+are both closed on W :=H (V)∩K (V), and their restriction to W are invertible
+0 0
+to each other. Moreover, let T := E | , there is a canonical isomorphism of
+[r] W
+C(r)-representations F(W,T)∼ =K (V)∩H (V) given by
+−∞ ∞
+w⊗v →λ ···Q Q P P ···w (7.2)
+I I 2,I2 1,I1 0,[r]−I0 −1,[r]−I−1
+where λ I :=(−1)((cid:80)0 k=−∞ kr(r−len(Ik))) is a sign in {±1}.
+Proof. For any w ∈K (V), a≤0 and i∈[r], we have
+0
+(cid:40)
+0 a=0,
+Q Q Ew =
+a,i 0,[r] (−1)rQ EQ w =0 a<0,
+0,[r] a+1,i
+Q P Fw =(−1)rP FQ w =0.
+a,[i] 1,[r] 1,[r] a−1,i
+and hence K (V) is closed under E = Q E and F = P F. Similarly,
+0 [r] 0,[r] [r] 1,[r]
+H (V) is also closed under E and F . Moreover, by (3.6) we have
+0 [r] [r]
+(Q P )| =Id =(P Q )|
+0,[r] 0,[r] W W 1,[r] 1,[r] W
+and hence E and F are invertible to each other on W.
+[r] [r]
+By (3.5), for any integer a, the homomorphisms
+H (V)⊗F(r)→H (V), w⊗v →Q w,
+a−1 a I a,I
+K (V)⊗F(r)→K (V), w⊗v →P w
+a a−1 I a,[r]−I
+are isomorphisms of Cl(r)-representations, where the action on the right sides is
+given by the action of P and Q . Thus by induction, (7.2) is an isomorphism
+l,i l,i
+of Z-modules and the operators P ,Q for all i,j ∈ [r],l,n ∈ Z are compatible
+l,i n,j
+with (7.2). We only need to check that the action of the shifting operators E and
+F are compatible with (7.2). It follows from direct computation and that over W
+we have E| =(P T)| and F| =(Q T−1)| . □
+W 0,[r] W W 1,[r] W
+Remark 7.3. As Theorem 6.1, one can also show an equivalence between the
+abelian category of Z[t,t−1]-modules and the abelian category of admissible C(r)-
+representations. The point is that the module F(r)[t,t−1] is the module generated
+by a vacuum vector |0⟩ with the relation P |0⟩ = 0 for all a > 0,i ∈ [r] and
+a,i
+Q |0⟩=0forallb≤0,i∈[r]. Moreover,F(r)[t,t−1]isasmallprojectivegenerator
+b,i
+of the abelian category of admissible C(r)-representations.
+
+[PAGE 26]
+26 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+7.2. Bounded bigraded E(r)-representations and the parabolic colimit.
+For a r-Maya diagram I, we define the central charge and the weight as
+(cid:88) (cid:88)
+c := len(I )− (r−len(I )),
+I l l
+l∈Z>0 l∈Z≤0
+(cid:88) (cid:88)
+w := l·len(I )− l(r−len(I )).
+r,I l l
+l∈Z>0 l∈Z≤0
+They induce a bigrading on F(r) by
+(cid:77)
+F(r)= F(r) , F(r) =⟨v |c =l,w =m⟩.
+l,m l,m I I r,I
+l,m∈Z
+Let F(r)≤0 := H (F(r)), which is the free Z-module generated by all Maya
+0
+diagrams I such that I = ∅ for all m > 0. There is a canonical bigraded E(r)-
+m
+action on F(r)≤0 induced from the functor H . By direct computation, the opera-
+0
+tors p ,q ,e,f,e ,f shift the central charge degree and the weight degree on
+0,i 0,i [r] [r]
+F(r)≤0 = (cid:76) F(r)≤0 respectively by
+l,• m∈Z l,m
+−1,1,−r,r,0,0, and 0,0,−l,l+r,l,−l, (7.3)
+which is similar to the degree shift in Theorem 6.4 and Theorem 6.5. Morover, for
+any l > 0, we have H∗(M0(l,n)) = 0 for all n ∈ Z by Theorem 2.1 and F(r)≤0 =
+l,n
+0 by the definition of central charge. Giving n ≪ 0, the by the Bogomolov–
+Gieseker inequality (and also Theorem 2.1) and the defintion of the weight, we
+have H∗(M0(l,n)) = 0 and F(r)≤0 = 0 for all l ∈ Z. We summarize the above
+l,n
+similarities to give the definition of a bounded bigraded E(r)-representation:
+Definition 7.4. Given V ∈ Mod , we say that V is bounded and bigraded if
+0
+thereexistsabigradingbytwodegreeswhicharecalledthecentralchargeandweight
+degrees respectively
+V ∼ = (cid:77) V ,
+l,n
+l,n∈Z
+suchthatthereexistsn ∈ZsuchthatV =0holdsforalll>0orn<n , andon
+0 l,n 0
+V the operators p ,q ,e,f shift the central charge and the weight degree by the
+l,n l,i l,i
+formula (7.3). If V is bounded and bigraded, the bigrading on tmV for all m ∈ Z
+by tmV :=V induces a bigrading on H (V) by Theorem 6.2.
+l,n l−mr,n−ml+m(m−1)r ∞
+2
+Given a bounded bigraded E(r)-representation V, the operator E,F,P ,Q
+0,i 0,i
+shift the central charge degree and weight degree by −r,r,−1,1 and −l,l+r,0,0
+on H (V) respectively.
+∞ l,n
+Proposition 7.5. For any bounded and bigraded E(r)-representation V, we have
+isomorphisms of bigraded E(r) and E(r) representations
+V ∼ =V ⊗F(r)≤0, H (V)∼ =V ⊗F(r), (7.4)
+0,• ∞ 0,•
+(cid:76)
+whereV := V . Moreover,foranyl,n∈Z,wehavetheparabolicproperty
+0,• n∈Z 0,n
+H (V) ∼ =V if m≫0. (7.5)
+∞ l,n l−rm,n−ml+1(m−1)mr
+2
+Proof. By Theorem 7.2, the key point is proving that H (V) is admissible and
+∞
+(H ∩K )(H (V))=V . (7.6)
+0 0 ∞ 0,•
+
+[PAGE 27]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 27
+We first prove the admissibility of H (V). Any w ∈ H (V) can be written as
+∞ ∞
+w =tmvforsomem∈Zandv ∈V forsomeintegersl,n. Whena≤m,by(6.11)
+l,n
+we have Q tmv =tmq v. By (6.8) and the induction, q v ∈V ,
+a,b a−m,b a−m,b l+1,n−a+m
+which is 0 when a ≪ 0 due to the boundedness property of V. Hence H (V) is
+∞
+admissible. Next, we prove (7.6). We notice that
+(H ∩K )(H (V))={x∈V |q x=0 for all a≤0,i∈[r]}
+0 0 ∞ a,i
+where q is defined in (6.11). It obviously contains V . On the other hand,
+a,i 0,•
+(H ∩K )(H (V)) is closed under f and by (3.6) and (3.11)
+0 0 ∞ [r]
+e f | =(q p )2| =id.
+[r] [r] (H0∩K0)(H∞(V)) [r] [r] (H0∩K0)(H∞(V))
+Hence for any v ∈(H ∩K )(H (V)), we have
+0 0 ∞
+v =e f v =e2 f2 v =···=emfmv···
+[r] [r] [r] [r] [r] [r]
+and thus v ∈V , as the action of f is nilpotent on V for any l<0.
+0,• [r] l,n
+The isomorphisms (7.4) follows from (7.6) and Theorem 7.2. To prove (7.5), by
+(7.4) we can assume that V ∼ = F(r)≤0. What we need to prove is that for any
+integers l,n, when m≫0,
+F(r)≤0 =F(r) .
+l−rm,n−ml+ 2 1(m−1)mr l−rm,n−ml+1 2 (m−1)mr
+Let F(r)≤m :=H (F(r)). Then under the action of Em, we have
+m
+F(r) ∼ =F(r) , F(r)≤m ∼ =F(r)≤0 .
+l,n l−rm,n−ml+1 2 (m−1)mr l,n l−rm,n−ml+ 2 1(m−1)mr
+Hence we only need to prove that for any integers l,n, F≤m(r) = F(r) when
+l,n l,n
+m≫0. It follows from direct computation on the Maya diagrams. □
+Remark 7.6. More information about the bounded bigradedE(r)-representations
+can be found in § A, where we provide a visualization for most of the morphisms
+introducedinthissubsectionandhowtheparabolictrajectoriesappearintheaction
+of e.
+7.3. The verification of (7.1). Nowweverify(7.1)andtheircohomologicalvari-
+ants. Due to the rigidity of Theorem 7.5, we can prove much stronger statements.
+Proposition 7.7. We have an isomorphism of E(r) representations
+(cid:77) G (cid:0) M0(l,n) (cid:1)∼ = (cid:77) G (cid:0) M (n) (cid:1) ⊗F(r)≤0. (7.7)
+0 0 H
+l,n∈Z n∈Z
+Moreover, under the functor H , we have an isomorphism of C(r)-representations
+∞
+(cid:77)
+G
+(cid:0)
+(M (l,n)
+(cid:1)∼
+=
+(cid:77)
+G
+(cid:0)
+M (n)
+(cid:1)
+⊗F(r). (7.8)
+0 H∞ 0 H
+l,n∈Z n∈Z
+Theisomorphismsofrepresentationsarebigraded, wherethegradingl iscompatible
+with the central charge grading, and the grading n is compatible with the weight
+grading. The similar statement holds for the Hochschild homology if we assume the
+(2.2) and in this case F(r) has the homological degree 0.
+Proof. It directly follows from Theorem 6.4 and Theorem 7.5. We only need to
+remind that (7.8) follows from Theorem 2.2 and (7.5). □
+
+[PAGE 28]
+28 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+Toformulate thecohomological variants ofTheorem 7.7, weneedto definea co-
+homologicalgradingonF(r)suchthattheoperatorsp ,q ,e,f,e ,f onF(r)≤0
+0,i 0,i [r] [r]
+shift the cohomological grading by
+1 1
+i,−i,−rl+ r(r−1),r(l+r)− r(r−1),lr,−lr,
+2 2
+which matches the degree shift in Theorem 4.1. The grading is given by
+(cid:88) r(r−1) (cid:88)
+coho := ( −wt(I ))− wt(I )+rw . (7.9)
+I 2 m m r,I
+m∈Z≤0 m∈Z>0
+for any r-Maya diagram I. The proof of the following statement is similar to that
+of Theorem 7.7.
+Proposition 7.8. Let
+CHm(cid:0) M0(l,n) (cid:1) :=CHm−1 2 (l(l+1))(cid:0) M0(l,n) (cid:1) ,
+CHm(cid:0) M H∞ (l,n) (cid:1) :=CHm− 2 1(l(l+1))(cid:0) M H∞ (l,n) (cid:1) .
+Then there is an isomorphism of bounded triplely graded E(r) representations on
+the Chow groups
+(cid:77) CH∗(cid:0) M0(l,n) (cid:1)∼ = (cid:77) CH∗(cid:0) M (n) (cid:1) ⊗F(r)≤0.
+H
+l,n∈Z n∈Z
+Here, the gradings on l and n are the same as Theorem 7.7 and the cohomological
+gradingonF(r)isinducedby (7.9). UndertheH functor,wehaveanisomorphism
+∞
+of C(r)-representations
+(cid:77) CH∗(cid:0) M (r,c ,n) (cid:1) ⊗F(r)∼ = (cid:77) CH∗(cid:0) M (l,n) (cid:1) .
+H 1 H∞
+n∈Z l,n∈Z
+A similar statement holds for the Hodge cohomology if we replace the cohomology
+grading by bigrading.
+8. The proof of main theorems and the Boson-Ferimon
+correspondence
+Now we state our main theorems. We follow the notations in § 7 for the repre-
+sentation theory and § 2 for moduli space of stable coherent sheaves and assume
+that gcd(r,c ·H)= 1. Given r ≥ 0, the affine Lie algebra gˆl is defined by the
+1 r
+generators em,m∈Z,i,j ∈[r], centralizer K and a derivation d such that
+ij
+[ea,eb ]=(δ ea+b−δ ea+b)+aδ δ δ K, (8.1)
+ij kl jk il il kj il jk a,−b
+[d,el ]=lel , [d,d]=0. (8.2)
+ij ij
+Theorem 8.1 (Theorem 1.1). We have an isomorphism of bounded bigraded gˆl -
+r
+representations where the bi-grading on F(r) is given by the central charge and the
+weight grading:
+(cid:77) G (M (l,n))∼ = (cid:77) G (M (n))⊗F(r). (8.3)
+0 H∞ 0 H
+l,n∈Z n∈Z
+If the (2.2) is satisfied, then a similar statement also holds for the Hochschild ho-
+mology, where F(r) always has homological degree 0.
+
+[PAGE 29]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 29
+Still assuming (2.2), we consider the degree shift
+CHm(M H∞ (l,n)):=CHm−1 2 (l(l+1))(M H∞ (l,n)).
+We have an isomorphism of triple graded gˆl representations
+r
+(cid:77) CH∗(M (r,c ,n))⊗F(r)∼ = (cid:77) CH∗(M (l,n)) (8.4)
+H 1 H∞
+n∈Z l,n∈Z
+where the bi-grading on l,n is given by the central charge and the weight grading,
+andthecohomologicalgradingisgivenby (7.9). Thesimilarstatementsholdforthe
+Hodge cohomology as long as we replace the cohomological grading by a bi-grading.
+We notice that (8.3) and (8.4) have been proved as an isomorphism of C(r)-
+representations in Theorems 7.7 and 7.8. The remaining is to induce the gˆl -
+r
+representation from the C(r) action. It comes from the famous Boson-Fermion
+correspondence of I. Frenkel [6], where the Fermionic Fock space F(r) can also be
+decomposed as the direct sum of basic representations gˆl with different central
+r
+charges:
+Theorem 8.2 (Boson–Fermion correspondence, Theorem I 4.7 of [6]). Consider
+the following operators over F(r):
+(cid:88)
+ea := :Q P :i,j ∈[r],a∈Z,
+ij m,i m+a,j
+m∈Z
+where
+(cid:40)
+Q P , if n>0,
+:Q P := m,i n,j
+m,i n,j
+−P Q , if n≤0.
+n,j m,i
+WithidentityoperatorK andaderivationoperatord, theoperatorsea,d,K forma
+ij
+representation of the affine Lie algebra gˆl . In particular, the central charge degree
+r
+is preserved in this representation. Moreover, the space
+(cid:77)
+F(r) := F(r)
+l,• l,n
+n∈Z
+is the basic representation of affine gl with central charge l.
+r
+Appendix A. Visualizations of bounded bigraded E(r)-representations
+This appendix presents visualizations of bounded bigraded E(r)-representations
+(cid:77)
+V = V ,
+l,n
+l≤0,n∈Z
+in § 7.2 by placing the graded pieces on the affine (n,−l)-plane and tracing the
+parabolic trajectories generated by the e-action, with particular attention to the
+geometric case V =H∗(M0(l,n)).
+l,n
+A.1. The affine (n,−l)-plane. Let M0(l,n) denote the moduli of stable perverse
+coherent sheaves from § 2. Then each M0(l,n) fits into a diagram
+M0(l,n)
+η ζ
+M (n) M (n−l)
+H H
+
+[PAGE 30]
+30 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+where η and ζ are Grassmannian of rank (−l) associated to the complexes U and
+0
+U∨[1] (see Theorem 2.1). We visualize all the moduli spaces M0(l,n) by placing
+0
+each M0(l,n) at the lattice point on the affine (x,y)=(n,−l)-plane as in Figure 1;
+lattice points on the n-axis precisely correspond to M0(0,n)=M (n).
+H
+With this coordinate choice (so the −l-direction appears at 45◦), the diagonal
+arrows record the geometric maps: the left-down 45◦ arrow from (n,l) to (n,0)
+represents η, and the right-down 45◦ arrow from (n,l) to (n−l,0) represents ζ.
+y =−l
+M0(l−r,n−l)
+e
+M0(l,n)
+e
+ζ η
+e ζ η
+x=n
+M (n) M (n−l)
+H H
+Figure 1. The affine (n,−l)-plane. The red dashed curve indi-
+cates the parabolic trajectory passing through M0(l,n).
+A.2. Parabolic trajectories of the e-action. More generally, let
+(cid:77)
+V = V
+l,n
+l≤0,n∈Z
+beabigradedE(r)-representationasin§7. WecansimilarlyvisualizeV byplacing
+each Z-module V at the lattice point on the affine (n,−l)-plane, as in Figure 1.
+l,n
+Iterating the action of e∈E(r) then produces
+V −→ e V −→ e V −→ e ···−→ e V(m) −→ e V(m+1) −→ e ··· ,
+l,n l−r,n−l l−2r,n−2l+r l,n l,n
+where
+V(m) :=V
+l,n m(m−1)
+l−mr,n−ml+ r
+2
+corresponds to tmV(l,n) from Theorem 7.4. Thus the orbit
+O(l,n):={V(m) |m∈Z }
+l,n ≥0
+is represented by the sequence of lattice points lying on the parabola
+1
+(x−n)= (y+l)(y−r−l)
+2r
+in the (x,y) = (n,−l)-plane; see Figure 1. We call such a sequence O(l,n) a
+parabolictrajectory. NotethattheparabolictrajectoriesO(l,n)andO(−r−l,n)
+lie on the same parabola, but they are disjoint unless l≡−r−l (mod r).
+Every Z-module V lies on a unique trajectory O(l,n) with 1−r ≤l≤0 and
+l′,n′
+n ∈ Z, and distinct trajectories O(l,n) with 1−r ≤ l ≤ 0 are disjoint. Hence the
+lattice labeled by V is foliated by the parabolic trajectories O(l,n), indexed by
+l,n
+n∈Z and 1−r ≤l≤0.
+In the geometric situation where V = H∗(M0(l,n)), the Bogomolov–Gieseker
+l,n
+inequality yields boundedness: there exists n such that V = 0 for all n <
+0 l,n
+
+[PAGE 31]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 31
+n . Moreover, the Chern class of the sheaves parametrized by M0(l,n) satisfy
+0
+the Bogomolov–Gieseker inequality if and only if the Chern class of the sheaves
+parametrized by
+Mm(l,n)∼ =M0(cid:0) l−mr, n−ml+ m(m−1)r (cid:1)
+2
+does. Consequently, the potentially nonempty moduli M0(l,n) occur precisely at
+lattice points lying on the parabolic trajectories O(l,n) with n ≥ n and 1−r ≤
+0
+l≤0; see Fig. 2 for an illustration when r =2.
+−l
+n n +1 ··· n
+0 0
+Figure 2. Visualization for a bounded bigraded E(r)-
+representation V in the case r = 2. Each Z-module V is
+l,n
+placed at the lattice point (n,−l). Points with l ≡ 0 (mod 2) are
+shown in red, and those with l ≡ 1 (mod 2) in blue. The region
+of potentially nonzero V is foliated by parabolic trajectories
+l,n
+O(l,n) with l ∈ {−1,0} (and n ≥ n in the geometric situation
+0
+V = H∗(M0(l,n))). Parabolic trajectories O(l,n) with l = 0 are
+l,n
+drawn in red, and those with l=−1 in blue.
+A.3. The E(r)-action. Theactionsofe(andhencef)areshowninFigures1and
+2. In particular, e moves forward along each parabolic trajectory O(l,n), while f
+movesbackward. Inthesefigures,thefamilyofoperatorsq witha≤0from(6.8)
+a,i
+canbedepictedasfollows,exhibitingapatternsimilartodifferentialsonsuccessive
+pages of a spectral sequence:
+V
+l,n
+··· q−2,i
+q−1,i q0,i
+···
+V V V
+l+1,n−2 l+1,n−1 l+1,n
+The operators p act in the directions opposite to the corresponding q .
+a,i a,i
+A.4. Stable colimits and E(r)-action. By Theorem 7.5, if V is a bounded bi-
+graded E(r)-representation, then each parabolic trajectory O(l,n) stabilizes after
+finitely many steps:
+H (V) ∼ =V(m) for all m≫0.
+∞ l,n l,n
+In the geometric setting V = H∗(M0(l,n)), Theorem 7.7 identifies the stable
+l,n
+colimit as H (V) =H∗(M (l,n)).
+∞ l,n H∞
+
+[PAGE 32]
+32 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+In the colimit H (V), the operator e is (formally) invertible, so each stabilized
+∞
+parabolic orbit as in Figure 2 extends to the negative direction {H (V)(m)} ,
+∞ l,n m∈Z
+and all transition maps along the orbit are isomorphisms. The operators E and
+F move forward and backward, respectively, along each stabilized parabolic orbit.
+Moreover, the operators p and q for m ≤ 0 descend to well-defined operators
+a,i a,i
+P and Q on the colimit. Similar to q , the operators Q for a ≥ 0 can be
+a,i a,i a,i a,i
+visualized as follows:
+H (V)
+∞ l,n
+Q
+2,i ···
+Q
+Q
+0,i 1,i
+···
+H (V) H (V) H (V)
+∞ l+1,n ∞ l+1,n+1 ∞ l+1,n+2
+The operators P act in the directions opposite to the corresponding Q .
+a,i a,i
+References
+[1] Alday,Luis;Gaiotto,Davide;andTachikawa,Yuji.Liouvillecorrelationfunctionsfromfour-
+dimensionalgaugetheories.Letters in Mathematical Physics,91(2):167–197,Feb2010.
+[2] Bershtein, Mikhail; Feigin, Boris; Litvinov, Alexei. Coupling of two conformal field theories
+and Nakajima–Yoshioka blow-up equations. Letters in Mathematical Physics, 106(1):29–56,
+2016.
+[3] Braverman,Alexander;Finkelberg,Michael;Nakajima,Hiraku.Instantonmodulispacesand
+W-algebras.Asterisque,(385):1–128,2016.
+[4] Caldararu, Andrei; Willerton, Simon. The Mukai pairing. I. A categorical approach. New
+York J. Math.16(2010),61–98.
+[5] Di Francesco, Philippe; Mathieu, Pierre; S´en´echal, David. Conformal field theory. Springer
+Science & Business Media,2012.
+[6] Frenkel, Igor. Two constructions of affine Lie algebra representations and Boson-Fermion
+correspondenceinquantumfieldtheory.JournalofFunctionalAnalysis,44(3):259–327,1981.
+[7] Gaitsgory,Dennis;Rozenblyum,Nick.AStudyinDerivedAlgebraicGeometry.Vol.I:Corre-
+spondencesandDuality.Mathematical Surveys and Monographs, vol. 221, American Math-
+ematical Society, Providence, RI, 2017.
+[8] G¨ortz,Ulrich;Wedhorn,Torsten.AlgebraicgeometryI:schemes.Springer,2020.
+[9] Grojnowski,Ian.InstantonsandaffinealgebrasI:TheHilbertschemeandvertexoperators.
+Mathematical Research Letters,3(2):275–291,1996.
+[10] Huybrechts, Daniel. Fourier-Mukai transforms in algebraic geometry. Oxford University
+Press,2006.
+[11] Huybrechts, Daniel; Lehn, Manfred. The geometry of moduli spaces of sheaves. Cambridge
+MathematicalLibrary.CambridgeUniversityPress,secondedition,2010.
+[12] Jiang, Qingyuan. Derived Grassmannians and derived Schur functors. arXiv preprint
+arXiv:2212.10488,2022.
+[13] Jiang, Qingyuan. Derived categories of derived Grassmannians. arXiv preprint
+arXiv:2307.02456,2023.
+[14] Jiang, Qingyuan.OntheChowtheoryofQuotschemesoflocallyfreequotients.Journal of
+Pure and Applied Algebra,229(1):107782,2025.
+[15] Khan,Adeel.K-theoryandG-theoryofderivedalgebraicstacks.JapaneseJournalofMath-
+ematics,17.1: 1-61,2022.
+[16] Klyachko,Alexander.Moduliofvectorbundlesandnumbersofclasses.Funct Anal Its Appl
+25,67–69,1991.
+[17] Koseki, Naoki. Categorical blow-up formula for Hilbert schemes of points. arXiv preprint
+arXiv:2110.08315,2021.
+[18] Kuhn, Nikolas; Tanaka, Yuuji. A blowup formula for virtual enumerative invariants on pro-
+jectivesurfaces.arXiv preprint arXiv:2107.08155,2021.
+
+[PAGE 33]
+INSTANTONS ON THE BLOWN-UP SURFACE AND THE AFFINE VERTEX ALGEBRA 33
+[19] Lehn,Manfred.ChernclassesoftautologicalsheavesonHilbertschemesofpointsonsurfaces.
+Invent math136,157–207,1999.
+[20] Li, Wei-Ping; Qin, Zhenbo. On blowup formulae for the S-duality conjecture of Vafa and
+WittenII:Theuniversalfunctions.Mathematical Research Letters,5:439–453,1998.
+[21] Li, Wei-Ping; Qin, Zhenbo. On blowup formulae for the S-duality conjecture of Vafa and
+Witten.Inventiones mathematicae,136(2):451–482,Apr1999.
+[22] Li,Wei-Ping;Qin,Zhenbo;Wang,Weiqiang.HilbertschemesandW-algebras,International
+Mathematics Research Notices,Volume2002,Issue27,Pages1427–1456,2002.
+[23] Lurie, Jacob. Higher algebra. September 2017. Available online at https://www.math.ias.
+edu/~lurie/.
+[24] Lurie,Jacob.Spectralalgebraicgeometry.February2018.Availableonlineathttps://www.
+math.ias.edu/~lurie/.
+[25] Manin, Yuri. Correspondences, motifs and monoidal transformations. Mathematics of the
+USSR-Sbornik,6(4):439,1968.
+[26] Maulik,Davesh;Okounkov,Andrei.Quantumgroupsandquantumcohomology.Ast´erisque,
+(408):ix+209,2019.
+[27] Mukai, Shigeru. Finite groups of automorphisms of K3 surfaces and the Mathieur group.
+Invent Math94,183–221,1988.
+[28] Nakajima, Hiraku. Instantons on ALE spaces, quiver varieties, and Kac-Moody algebras.
+Duke Mathematical Journal,76(2):365–416,1994.
+[29] Nakajima, Hiraku.HeisenbergalgebraandHilbertschemesofpointsonprojectivesurfaces.
+Annals of mathematics,145(2):379–388,1997.
+[30] Nakajima, Hiraku. Quiver varieties and Kac-Moody algebras. Duke Mathematical Journal,
+91(3):515–560,1998.
+[31] Nakajima,Hiraku.LecturesonHilbertschemesofpointsonsurfaces,volume18ofUniversity
+Lecture Series.1999.
+[32] Nakajima, Hiraku. Moduli of sheaves on blown-up surfaces (proceedings of the workshop”
+algebraic geometry and integrable systems related to string theory”). RIMS Kokyuroku,
+1232:29–33,2001.
+[33] Nakajima,Hiraku.Quivervarietiesandfinitedimensionalrepresentationsofquantumaffine
+algebras.Journal of the American Mathematical Society,14(1):145–238,2001.
+[34] Nakajima, Hiraku; Yoshioka, Kota. Lectures on instanton counting. arXiv preprint
+math/0311058,2003.
+[35] Nakajima,Hiraku.;Yoshioka,K.Instantoncountingonblowup.I.4-dimensionalpuregauge
+theory.Invent. math.162,313–355,2005.
+[36] Nakajima, Hiraku; Yoshioka, Kota. Perverse coherent sheaves on blow-up. II. wall-crossing
+andBettinumbersformula.Journal of Algebraic Geometry,20(1):47–100,2010.
+[37] Nakashima, Tohru. Moduli of stable rank two bundles with amplec 1 on K3 surfaces. Arch.
+Math61,100–104,1993.
+[38] Negu¸t, Andrei. Hecke correspondences for smooth moduli spaces of sheaves. Publications
+Math´ematiques. Institut de Hautes E´tudes Scientifiques,135(1):337–418,2022.
+[39] Qin,Zhenbo.Moduliofsimplerank-2sheavesonK3-surfaces.ManuscriptaMath79,253–265,
+1993.
+[40] Schiffmann, Olivier; Vasserot, Eric.Cherednikalgebras, W-algebrasandtheequivariantco-
+homology of the moduli space of instantons on A2. Publications Math´ematiques. Institut de
+Hautes E´tudes Scientifiques,118:213–342,2013.
+[41] Schwede, Stefan. Morita theory in abelian, derived and stable model categories. Structured
+ring spectra315(2004): 33-86.
+[42] Toda,Yukinobu.DerivedcategoriesofQuotschemesoflocallyfreequotientsviacategorified
+Hallproducts.Math. Res. Lett.,30(1):239-265,2023.
+[43] Vafa, Cumrun; Witten, Edward. A strong coupling test of S-duality. Nuclear Physics B,
+Volume431,Issues1–2,3-77,1994.
+[44] Varagnolo, Michela. Quiver varieties and Yangians. Letters in Mathematical Physics 53,
+273–283,2000.
+[45] Yoshioka,Kota.TheBettinumbersofthemodulispaceofstablesheavesofrank2onaruled
+surface.Mathematische Annalen,302(3):519–540,1995.
+[46] Yoshioka, Kota. Chamber structure of polarizations and the moduli of stable sheaves on a
+ruledsurface.Internat. J. Math,7no.3,411-431,1996.
+
+[PAGE 34]
+34 QINGYUANJIANG,WEI-PINGLI,ANDYUZHAO
+[47] Zhao, Yu. The degeneracy loci for smooth moduli of sheaves. arXiv preprint
+arXiv:2408.14021,2024.
+DepartmentofMathematics,TheHongKongUniversityofScienceandTechnology,
+Clearwater Bay, Kowloon, Hong Kong.
+Email address: jiangqy@ust.hk
+DepartmentofMathematics,TheHongKongUniversityofScienceandTechnology,
+Clearwater Bay, Kowloon, Hong Kong.
+Email address: mawpli@ust.hk
+School of Mathematics and Statistics, Beijing Institute of Technology, Haidian,
+Beijing, China
+Email address: zy199402@live.com

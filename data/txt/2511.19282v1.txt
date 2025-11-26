@@ -1,0 +1,1345 @@
+[PAGE 1]
+Point Objects and Derived Equivalences of Twisted Derived
+Categories of Abelian Varieties
+Ruoxi Li
+November 25, 2025
+Abstract
+We study the notion of 1-twisted semi-homogeneous vector bundles on G -gerbes over abelian vari-
+m
+eties, and classify point objects in the twisted derived categories of abelian varieties. As an application,
+we classify the twisted Fourier-Mukai partners of abelian varieties.
+1 Introduction
+Let k be a field of characteristic 0, let X{k be a torsor under an abelian variety A{k of dimension d, and let
+p: X Ñ X be the G -gerbe over X corresponding to a class α P BrpXq. Let A_ denote the dual abelian
+m
+variety of A and let DpXqp1q denote the bounded derived category of 1-twisted coherent sheaves on X;
+more concretely, it is the category of objects F P DpXq for which the action of the inertia group G on
+m
+the cohomology sheaves is the standard action. The category DpXqp1q is often denoted DpX,αq and can be
+described in terms of Azumaya algebras, see [1]. In this paper, we classify twisted Fourier-Mukai partners
+of abelian varieties and generalize several results in [2] and [3] to the twisted setting. The key to our work
+in this paper is the following notion:
+Definition 1.1. Ifk isalgebraicallyclosed, a1-twistedvectorbundleE onX iscalledsemi-homogeneous
+if for every σ PAut0 Xpkq there exists a 0-twisted line bundle L such that
+σ˚E –E bL
+For general k, we call a 1-twisted vector bundle semi-homogeneous if its base change to an algebraic closure
+k¯ of k is semi-homogeneous.
+The group space Aut0 is defined as following.
+X
+ut
+LetA X bethefiberedcategoryoverkwhichtoanyk-schemeSassociatesthegroupoidofisomorphisms
+ut
+X Ñ X inducing the identity on the stabilizer group G m (ie. isomorp u h t ism of G m -gerbes). Let A 0 X be
+its neutral connected component and let Aut0 be the coarse space of A 0 . By [4, Theorem 1.1], the map
+X X
+ut
+A 0
+X
+ÑAut0
+X
+is a G
+m
+-gerbe and in our setting (X is a G
+m
+-gerbe over an abelian variety X,) Aut0
+X
+is an
+abelian variety.
+Remark 1.2. We can think of σ P Aut0 Xpkq as the set of isomorphism classes of automorphisms of X
+ut
+since Aut0 is the coarse space of A 0 .
+X X
+One of the key ingredients in studying point objects on abelian varieties is the nice properties of semi-
+homogeneous vector bundles on abelian varieties proved by Mukai. The idea of semi-homogeneous vector
+bundles on the gerbes is generalizing the classical results on abelian varieties [2], which can also be viewed
+as the case on the trivial G -gerbe over an abelian variety.
+m
+Remark 1.3. We expect the chark “0 assumption can be removed.
+1
+5202
+voN
+42
+]GA.htam[
+1v28291.1152:viXra
+
+[PAGE 2]
+1.1 Basic Properties of Semi-Homogeneous Vector Bundles on Gerbes over
+Abelian Varieties
+On G -gerbes, we still get basic properties of semi-homogeneous vector bundles, proven in the untwisted
+m
+case in [2]. Over an algebraically closed field, we see that semi-homogeneous vector bundles still behave
+nicely under pullback and pushforward along isogenies. More importantly, we have the following structural
+results:
+Theorem1.4(Theorem3.5). Assumek¯ “k. IfE issimple(recallthatE iscalledsimpleifHompE,Eq“k,)
+there exists an isogeny f :X1 ÑX such that X1 :“X ˆ X1 –BG and E –f˜ L for some 1 twisted
+X mX1 ˚
+line bundle on X1 where f˜is the base change of f under p:X ÑX.
+Theorem 1.5 (ThÀeorem 3.12). Assume k¯ “ k. A 1-twisted vector bundle E on X is semi-homogeneous
+if and only if E –
+E i
+UX,E
+i
+where UX,E
+i
+has a filtration whose successive quotients are isomorphic to a
+fixed E and E ’s are non-isomorphic simple semi-homogeneous vector bundles such that all δpE q:“ detpE iq
+i i i rkpE iq
+are equal in NSpXqbQ, and only finitely many UX,E
+i
+‰0.
+Remark 1.6. δpEq is well-defined for 1-twisted vector bundles E on X. Indeed, detpEq is a line bundle
+on the trivial G -gerbe over X since we have rkpEqα “ 0 P BrpXq. On the trivial gerbe the category of
+m
+0-twisted coherent sheaves and the category of 1-twisted sheaves are equivalent, so we can view detpEq as a
+line bundle on X.
+1.2 Point Objects in Twisted Derived Categories over Abelian Varieties
+Using the results of semi-homogeneous vector bundles, we can analyze the behavior of semi-homogeneous
+complexesonG -gerbesoverabelianvarieties,whichleadstoaclassificationofpointobjects. Thebasicidea
+m
+is similar to the non-twisted case in [3]. This gives us our second main result, generalizing the classification
+of point objects on abelian varieties by de Jong and Olsson, [3, Theorem 1].
+Theorem 1.7 (Section 5). Let FPDpX,αq be an object that satisfies the following:
+1. ExtipF,Fq“0 for all iă0;
+2. The k-vector space Ext0pF,Fq has dimension 1;
+3. the k-vector space Ext1pF,Fq has dimension ďd.
+Then
+F–˜i Errs
+˚
+where r is an integer, i: Z ãÑÝ X is a torsor under a sub-abelian variety H ĂA, and˜i is the base change of
+i under p, and E is a semi-homogeneous vector bundle on Z :“X ˆ Z.
+X
+Conversely, if i: Z ãÑÝ X is a torsor under a sub-abelian variety H ĂA,˜i is the base change of i under p,
+and E is a semi-homogeneous vector bundle on Z :“X ˆ Z, then F“˜i E satisfies the conditions above.
+X ˚
+Definition 1.8. Any FPDpXqp1q that satisfies the conditions in Theorem 1.7 is said to be a point object.
+1.3 Twisted Fourier Mukai Partners with Abelian Varieties
+The main application of Theorem 1.7 is the following. See Theorem 6.9 for a slighty stronger statement
+which concretely classifies the Fourier-Mukai partners of an abelian variety.
+Theorem 1.9 (Section6). Let X be a torsor under an abelian variety A, and Y a smooth projective variety.
+Let α P BrpXq,β P BrpYq. If DpX,αq – DpY,βq, then Y is also a torsor under an abelian variety of
+dimension dimA.
+Remark 1.10. The non-twisted case is studied in [5, Theorem 2.4] and [6, proposition 3.3].
+2
+
+[PAGE 3]
+1.4 Acknowledgment
+This work was partially funded by the Simons Collaboration on Perfection in Algebra, Geometry, and
+Topology.
+Thanks to Martin Olsson and Noah Olander for many helpful comments and conversations.
+2 Representable Functors
+2.1 Moduli of Complexes
+In this subsection, let X Ñ S be a proper smooth morphism of finite presentation between schemes. Let
+X Ñ X be a G m -gerbe corresponding to α P BrpXq. Let D X be the fibered category which to any
+T Ñ S associates the groupoid of objects E P DpXqp1q which are relatively perfect over T and such that
+ExtipE ,E q“0 for all geometric points sÑS and all iă0.
+s s
+Proposition 2.1. D X is an algebraic stack.
+Proof. By [7, Theorem 6.2], for any T{S, DpX qp1q is a X linear semi-orthogonal component of DpY q for
+T T T
+some Y a Brauer Severi variety over X (and hence Y is a Brauer Severi variety over X ) that corresponds
+T T
+to α´1 PBrpXq,
+DpY q–ăDpX q,DpX ,α´1q,¨¨¨ ,DpX ,αqą
+T T T T
+This decomposition is functorial, hence we have an embedding D X ãÑD Y .
+Note that each component in the semi-orthogonal decomposition is finitely generated over X , call these
+S
+generators G on Y.
+i
+By [8, Theorem 4.2.1] D is an algebraic stack.
+Y
+Let F be the universal object on Y ˆD Y , then for any T1 ÑD Y over S, rF| T1 sPD X if and only if
+Rq RHompF| ,G | q“0
+˚ S i S
+for all i where q :Y ˆS ÑS.
+This implies that D X ãÑD Y is an open immersion. So we have D X is algebraic.
+2.2 Discussion on Φ XpEq When E is a Simple Vector Bundle
+Following Mukai, the following analysis will be key to our classification of vector bundles. The subgroup of
+XˆPic0 , tpa,LqPXˆX_|t˚E –EbLu, playsanimportantroleintheclassicaltheory. Hereweconsider
+X a
+the analogous functor in our setting.
+As discussed in the introduction, since X Ñ X is a G -gerbe over an abelian variety, we know that
+ut m
+A 0
+X
+ÑAut0
+X
+is a G
+m
+-gerbe over an abelian variety by [4, Theorem 1.1].
+Let Φ Ą XpEq be the fibered category over k which to any scheme T associates the groupoid whose objects
+ut
+are tσ P A 0pX q| there exists tU Ñ Tu an etale cover s.t. σ˚E – E u, and whose morphisms are
+natural transforma
+T
+tions between the o
+i
+bjects (inherited from A
+ut
+0
+X
+i
+).
+U
+Φ
+Ąi
+XpEq
+Ui
+is a substack of A
+ut
+0
+X
+. In the
+next subsection we show that when E is a simple vector bundle, Φ Ą XpEq is an algebraic stack, and we define
+ΦXpEq as the coarse space of Φ Ą XpEq.
+Thereisak-morphismΦ Ą XpEqÑA ut 0
+X
+. OurstrategytoshowtherepresentabilityofΦXpEqistoshow
+that it is indeed a locally closed subscheme of Aut0 .
+X
+2.3 Proof of Representability When E is a Simple Vector Bundle
+This subsection shows that functors like Φ Ą XpEq are a G
+m
+-gerbe over a scheme. In fact, we study the more
+general functor W defined below.
+Definition 2.2. Let S ÑS be a G -gerbe over a k-scheme S. Denote V :“X ˆ S. Given p1,0q-twisted
+m k
+locally free sheaves F and G that are universally simple (i.e. EndpF q“k and EndpG q“k for any T{k)
+T T
+on X ˆ S, let W be the fibered category over S which to any S-scheme T to the groupoid of tPSpTq such
+k
+that F –G etale locally on T.
+T T
+3
+
+[PAGE 4]
+Remark2.3. NotethatΦ Ą XpEqisthespecialcaseofW whenS “A ut 0
+X
+,F “σ˜˚E
+A
+ut
+0
+,andG“E
+A
+ut
+0
+ut T X X
+with σ˜ being the universal object on X ˆA 0
+X
+.
+Lemma 2.4. Let f: X Ñ k be a proper flat universally integral morphism, let q : S Ñ S be a G -gerbe
+S m
+over S, q : X ÑX be a G -gerbe over X, hence q: X ˆ S ÑXˆ S is a G ˆG -gerbe over Xˆ S.
+X m k k m m k
+Let F and G be p1,0q-twisted locally free sheaves on X ˆS. There exists a coherent O -module A and an
+S
+isomorphism of functors on quasi-coherent O -modules M:
+S
+om om
+g˜ pH pF,Gqb Mq–H pA,Mq.
+˚ O V˜ OS OS
+where g :“f ˝q.
+om
+Proof. For any p1,0q-twisted F and G, H pF,Gq is 0-twisted and hence descends to the coarse space
+O V˜
+XˆS.
+So
+om om
+g H pF,Gqb Mq–f pH pF,Gqb Mq
+˚ OXˆS OS ˚ OXˆS OS
+Then the result follows from [9, 7.7.6].
+In particular, given any morphism α:T ÑS, letting M“α O , we see that
+˚ T
+om om
+α g pH pF ,G q–H pA,α O q,
+˚ T˚ OXˆSˆST T T OS ˚ T
+Hom pF ,G q–Hom pA,α O q
+OXˆSˆST T T OS ˚ T
+for some O -module A.
+S
+Let Z be the scheme-theoretic support of A, and let W be the set ts P S|F – G u (similarly as
+s s
+in [2, Proposition 1.5], W is a constructible set.) As topological spaces, W ĂZ.
+When G is S-simple, as in [2, Proposition 1.7], we see that for every point s P W, the isomorphism
+F –G extends to an isomorphism in an open neighborhood, so W is an open subset of Z, which gives W
+s s
+a natural open subscheme structure of Z.
+Proposition 2.5. W ÑW is a G -gerbe.
+m
+Proof. We first show that the map W ÑS factors through W, that is, to show that for any T ÑW over S,
+we have T ÑW over S (ie. W is a fibered category over W.)
+Given any α : T Ñ W (we may assume α is affine), we see that there exists an etale cover of tU Ñ Tu
+i
+such that F – G . This implies that there exists a line bundle on T such that F – G b N on
+Ui Ui T T OT
+X ˆS ˆ T. So we have
+S
+om om
+H pF ,G q–H pG ,G qb N´1.
+OXˆSˆST T T OXˆSˆST T T OT
+This implies that we have an injection
+om
+g˚N´1 ãÑH pF ,G q.
+T OXˆSˆST T T
+Applying g T˚ with the fact that g T˚ OX ˆSˆST –O T , we get
+om
+N´1 ãÑg H pF ,G q.
+T˚ OXˆSˆST T T
+Since α is affine,
+om
+α N´1 ãÑα g H pF ,G q.
+˚ ˚ T˚ OXˆSˆST T T
+So the annihilator of A annihilates α N. Since N is an invertible sheaf on T, we see that T ÑS factors
+˚
+through W.
+NowweshowthatW isaindeedaG -gerbeoverW byverifyingtheconditionsin[10,Definition12.2.2].
+m
+The fact that G2 and G3 hold is straightforward because S is a gerbe over S. To show G1, it suffices to
+showthatthereexistsacoverofW,tW ÑWu,suchthatWpW qisnonemptyforeveryi. Aswementioned
+i i
+in the last proof, for every point x P W, F ,– G extends to an isomorphism F – G where W is an
+x x Wx Wx x
+open neighborhood of x. Ranging over all the topological points of W, tW u is the desired cover.
+x xPW
+4
+
+[PAGE 5]
+ut
+In particular, when E is simple, apply the proposition to S “ Aut0 X and S “ A 0 X , we see that
+ΦXpEqisasubgroupschemeofAut0pXq,andΦ˜ XpEqÑΦXpEqisaG
+m
+-gerbe. LetΦ0
+X
+0pEqbetheneutral
+connected component of ΦXpEq.
+Remark 2.6. ΦXpEq defined here is the twisted version of what Mukai studied in [2, Section 3]. Indeed, if
+X –BG , our definition aligns with [2, Definition 3.5]. The slightly unusual-looking notation Φ00 is to
+m,X X
+be consistent with [2, Definition 3.10].
+2.4 ΦpEq when E is not simple
+In [2], Φ00 pEq is defined also for vector bundles E that are not simple. In this subsection, we discuss the
+situation
+BG
+w m it ,X hout the assumption that E is a simple vector bundle.
+ut
+Let E P DpXqp1q, let S “ Aut0 X and S “ A 0 X , V “ X ˆ k S, so V is a G m -gerbe over X ˆ k S and
+X ˆ S is a G -gerbe over V.
+k m ut
+Let F “σ˜˚E
+A
+ut
+0
+, G“E
+A
+ut
+0
+with σ˜ being the universal object on X ˆA 0
+X
+.
+X X
+Since F and G are p1,0q-twisted on X ˆ S, they can be viewed as objects in DpVqp1q. By Proposition
+k
+2.1 and [11, Tag 045G], we see that the functor Isom which sends T{S to the set Isom pF ,G q is an
+VT T T
+algebraic space locally of finite presentation over S. Denote its structure morphism by h:IsomÑS.
+Definition 2.7. For E PDpXqp1q,
+Φ0 XpEq“tsPS|FX
+ˆtsu
+–GX
+ˆtsu
+u.
+We omit the subscript X when there’s no ambiguity.
+Remark 2.8. For k-points, we see that Φ0pEqpkq consists of points σ PAutXpkq such that σ˚E –E. From
+this, we see that Φ0pEqpkq is a subgroup of Aut0 Xpkq. By the next proposition, Φ0pEq is a closed subspace
+of S, so we can define the scheme structure on it as the reduced subscheme structure of S. We denote the
+neutral connected component of Φ0pEq by Φ00pEq.
+Proposition 2.9. Φ0pEq is a closed subset of S. Equip it with the reduced structure, Φ0pEq is a closed
+subgroup of Aut0 .
+X
+Proof. Φ0pEq is the image of a map from the etale cover of Isom to S, which is constructible.
+We also know that Φ0pEqpkq is closed under multiplication, so Φ0pEqpkq is a subgroup of Spkq. Let
+Φ0 pEq be the closure with the reduced structure. Since k “ k¯, k-points of the constructible set Φ0pEq is
+X
+dense, so the closure Φ0pEqˆΦ0pEq“Φ0pEqpkqˆΦ0pEqpkq in S. This implies that Φ0pEq is closed under
+multiplication, that is, m factors through Φ0pEq ãÑ S (since Φ0pEqˆΦ0pEq is reduced.) So
+Φ0pEqˆΦ0pEq
+Φ0pEq is a closed subgroup scheme of S. We see that Φ0pEq contains a dense open set U in Φ0pEq, so the
+translations of this open dense subset covers the k-points of Φ0pEq.
+WeclaimthatUUpkq:“mpU,Uqpkq“Φ0pEqpkq. Givenanyg PΦ0pEqpkq,gU´1 isopen,sogU´1XU ‰
+∅. This implies that there exists u,v PUpkq such that gu´1 “v, so g “uv.
+Together with the fact that Φ0pEqpkq is closed under multiplication, this shows ΦpEqpkq “ Φ0pEqpkq.
+Φ0pEq is constructible, so Φ0pEq contains a dense open subset containing all the k-points, and since k “k¯,
+we conclude that Φ0pEq“Φ0pEq.
+Remark 2.10. When E is a simple vector bundle under the condition that chark “ 0, Φ00pEq agrees with
+the definition Φ00pEq in the last subsection.
+X
+When E is not a simple vector bundle, it is not necessarily true that Φ0 with the reduced subscheme (of
+E
+Aut0 ) structure represents the functor we discussed at the beginning of the section. The notion is still a
+X
+useful notion, as they agree set-theoretically, which leads to the following proposition.
+Proposition 2.11. A1-twistedvectorbundleE onX issemi-homogeneousifandonlyifdimpΦ0 pEqq“d.
+X
+Proof. We see that kerpΦ00pEq Ñ Xq is contained in the group of rkpHipEqq-torsion line bundles on X,
+which is a finite group scheme, so Φ00pEqÑX is surjective if and only if dimΦ0pEq“dimΦ00pEq“d.
+5
+
+[PAGE 6]
+We also see that E is semi-homoegenous if and only if Φ0pEqÑX is surjective on k-points. Since both
+Φ0pEq and X are proper, surjectivity on k-points implies surjectivity. Since Φ0pEq is a group scheme, this
+is equivalent to the surjectivity of Φ00pEqÑX.
+Therefore, E on X is semi-homogeneous if and only if dimpΦ0 pEqq“d.
+X
+3 Semi-homogeneous Vector Bundles
+In this section we assume k “ k¯, charpkq “ 0. So by choosing a k-point of X, X – A as abelian varieties.
+Many of the tools used in this section come from [2].
+3.1 Behavior under Isogenies
+Proposition 3.1 (direct summand of semi-homogeneous is semi-homogeneous). If E – E ‘¨¨¨‘E is
+1 n
+semi-homogeneous, then E is semi-homogeneous for all i.
+i
+Proof. NoticefirstthatΦ00pEqXΦ00pE
+i
+q‰HforallisincetheyallcontaintheidentityelementinAut0 Xpkq.
+If Φ00pEqĆΦ00pE q, then there exists an infinite sequence σ ,σ ,¨¨¨ of elements in Φ00pEqpkq such that
+i 1 2
+they are in different cosets of Φ00pE qpkq in Φ00pEqpkq.
+i
+We see that given any σ and σ in this sequence, σ˚E fl σ˚E , as otherwise pσ ´ σ q˚E – E ,
+s t s i s i s t i i
+which would imply that σ and σ are in the same coset of Φ00pE q. This means that we have infinitely
+s t i
+many non isomorphic direct summands of E, namely σ˚pE q,σ˚pE q,¨¨¨, which contradicts Krull-Schmidt
+1 i 2 i
+theorem [12, Theorem 1].
+Remark 3.2. The Krull-Schmidt theorem applies in our setting because CohpXqp1q satisfies the conditions
+in [12, Corollary of Lemma 3]. And the exact proof of [12, Lemma 9] shows that any direct factor of a locally
+free 1-twisted sheaf on X is also locally free.
+Let π : Y Ñ X be an isogeny, let Y “ X ˆ Y, and let π˜ : Y Ñ X be the base change of π under
+X
+p:X ÑX. For simplicity, we sometimes abuse the notation and use π for π˜.
+Proposition 3.3. Given 1-twisted vector bundles E on X and F on Y, π˜˚E is semi-homogeneous if and
+only if E is semi-homogeneous, and π˜ F on Y is semi-homogeneous if and only if F is semi-homogeneous.
+˚
+Proof. The first step is to show that the pushforward and pullback of a semi-homogeneous vector bundle is
+semi-homogeneous,thatis,ifE (resp. F)issemi-homogeneous,thenπ˜˚E (resp. π˜ F)issemi-homogeneous.
+˚
+Given any σ P Aut0 Ypkq with image t
+a
+P Aut0
+Y
+pkq, let γ be a lift of t
+πpaq
+P Aut0 Xpkq. We see that σ and
+π˚pγq are both mapped to t
+a
+P Aut0 Ypkq, so by [4, Theorem 1.1], given any sheaf F, there exists some line
+bundle L PPic0pkq such that
+Y
+σ˚F –pπ˚pγqq˚F bL .
+So we have
+σ˚pπ˜˚Eq–pπ˜˚pγqq˚π˜˚E bL –π˜˚γ˚E bL –π˜˚pE bNqbL –π˜˚E bpπ˜˚N bLq
+for some N PPic0 . This shows that π˜˚E is semi-homogeneous.
+X
+When F is semi-homogeneous, given any σ PAut0 Ypkq we know that there exist some L PPic0
+Y
+pkq such
+that σ˚F –F bL, since π_: Pic0 pkqÑPic0pkq is an isogeny, we know that there exists some 0-twisted
+X Y
+line bundle M on X such that σ˚F –F bπ˜˚M.
+Given any γ PAut0 Xpkq, we can find a σ PAut0 Ypkq such that
+γ˚π˜ F –π˜ σ˚F “π˜ pF bπ˜˚Mq–π˜ F bM
+˚ ˚ ˚ ˚
+This shows that π˜ F is semi-homogeneous.
+˚
+Now we assume π˜˚E is semi-homogeneous. To show that E is semi-homogeneous, we see that π˜ π˜˚E –
+˚
+‘LPkerpπ_q E bL is semi-homogeneous, so as a summand, E is semi-homogeneous.
+6
+
+[PAGE 7]
+Finallyweshowthatifπ˜
+˚
+F issemi-homogeneous,thenF issemi-homogeneous. NoticethatY ˆX Y –
+Y ˆkerpπq where the two projection maps are projection, p to Y, and the twisted action of kerπ on Y,
+m|Y
+ˆkerpπq
+to Y (see the remark below.) So we have
+π˜˚π˜ F –p m˚F –‘ a¨F –‘ t˚F bδ
+˚ ˚ aPkerπpkq aPkerπpkq a a
+for some line bundle δ in Pic0 pkq. The second isomorphism is by the fact that chark “ 0 hence kerπ_
+a X
+is etale. The last isomorphism is by [4, 8.11]. By what we showed above and the assumption, we see that
+π˜˚π˜ F is semi-homogeneous, so as a direct summand (when a “ 0, δ “ O ), F is semi-homogeneous as
+˚ a Y
+desired.
+Remark 3.4. For π˜ :Y ÑX, the descent action of kerπ on π˜˚F is twisted by a line bundle δ . More
+kerπ
+concretely, when kerπ is etale, for any F on X, aPkerπpkq, a¨π˜˚F –t˚π˜˚F bδ . This is by [4, 8.11].
+a a
+Theorem3.5. IfE isa1-twistedsimplesemi-homogeneousvectorbundle(recallthatsimplemeansHompE,Eq“
+k,) there exists an isogeny f : X1 Ñ X such that X1 :“ X ˆ X1 – BG and E – f L for some 1-
+X m,X1 ˚
+twisted line bundle on X1 (here we also denote the base change of f under π :X ÑX by f.)
+Proof. Let Φ pEq“kerph:Φ00pEqÑXq. Φ pEq is a subgroup scheme of X_ and Φ pEqpkq is the group of
+0 0 0
+line bundles L such that E bL – L. Let G be a simple subgroup of Φ pEq, let Y :“ pX_{Gq_, and let
+0
+X1 :“Y_. Since we have the isogeny X_ ÑY, we get the map X1 ÑX by dualizing.
+We know that the order of G, l, is prime.
+We have
+f
+˚
+f˚E –f
+˚
+pOX1 bf˚Eq–E bf
+˚
+f˚OX1 –‘LPkerf_pkq E bL –E‘l
+This implies that HomX1 pf˚E,f˚Eq – HomXpf
+˚
+f˚E,Eq – ‘LPkerf_pkq HomXpE bL,Eq which is iso-
+morphic to krxs{pxl´1q as k-algebras (since l is prime, kerf_pkq–Z{lZ). So we have
+f˚E –E ‘¨¨¨‘E
+1 l
+for simple non-isomorphic E ’s. This shows that we also have
+i
+f f˚E –f E ‘¨¨¨‘f E .
+˚ ˚ 1 ˚ l
+By Krull-Schmitz theorem, we have f E –E for all i.
+˚ i
+Lemma 3.6. ordpΦ 0,X1 pE i qqď ordp o Φ rd 0, p X G p q Eqq.
+Proof. Note that all groups schemes in the statement are discrete, so it suffices to show the inequality for
+the k-points.
+Given any L PSX1 pE
+i
+q, L –f˚N for some N PPic0X. We have that
+f pE bLq–f pE bf˚Nq–f E bN –E bN –E –f E
+˚ i ˚ i ˚ i ˚ i
+Here we think of L,N as 0-twisted line bundles on X and X1 resp. This implies that N bE –E, and
+we know that there are precisely ordpGq many such N in Pic0X in the preimage of tLu.
+Repeating the process of quotienting out by simple subgroups of Φ pE q, using the lemma one can see
+0 i
+that after finitely many times we get an isogeny such that Φ pE q“0.
+0 i
+Then we conclude the theorem by the following lemma:
+Lemma 3.7. If Φ pEq“0 and E is simple, then E is a line bundle.
+0
+Proof. We see that Φ pEq “ kerph : Φ00pEq Ñ Xq, so the assumption that Φ pEq “ 0 implies that h is an
+0 0
+isomorphism. Now, Let α˜ be the morphism gotten by pulling back the universal object on X ˆ X via
+h k
+ph,pq, which is an automorphism of Φ00pEqˆ X. Consider the following commutative diagram:
+k
+7
+
+[PAGE 8]
+Φ00pEqˆ BG Φ00pEqˆ X α˜h Φ00pEqˆ X X
+k m k k
+Φ00pEq pid,0q Φ00pEqˆ X Φ00pEqˆ X P2 X
+k k
+αh“pid Φ00pEq ,h`idXq
+Now since the composition of the morphisms in the bottom row is h, which is an isomorphism, we see
+that there exists a section X ÑX, hence X –Xˆ BG . We then conclude by [2, Lemma 5.7].
+k m
+Corollary 3.8. Let E be a 1-twisted simple semi-homogeneous vector bundle, f the isogeny in the theorem
+and L be the line bundle such that E – f L. Then t˚L bδ fl L for all nontrivial a P kerpfqpkq. In
+˚ a a
+other words, λL :X ÑX_ defined by λLpaq“t˚
+a
+L bL´1 is injective on kerf.
+Proof. We have that à
+f˚E –f˚f L – pt˚L bδ q.
+˚ a a
+aPkerpfq
+As showed in Theorem 3.5, we also have
+f˚E –L ‘L ¨¨¨L
+1 2 l
+where all summands are simple and distinct. Then by the Krull-Schimidt theorem for locally free sheaves,
+we know that the first decomposition is a direct sum of l distinct simple sheaves, hence t˚L bδ fl L for
+a a
+all 0‰aPkerpfqpkq.
+3.2 Decompositions
+Let π : Y Ñ X be an isogeny such that Y :“ X ˆ Y is the trivial G -gerbe over Y. For simplicity, we
+X,π m
+abuse the notation and also denote π :Y ÑX.
+m
+Y ˆ
+k
+kerpπq – Y ˆX Y Y
+p
+Y X
+Let C be category that consists of objects and morphisms on Y with descent data to X. Concretely,
+objects in C are pairs pF,γq where F is a 1-twisted coherent sheaf on Y and γ : m˚E – p˚E a descent
+data that satisfies the cocycle conditions (cf. [10, 4.2.1.1]); morphisms in C are the sheaf morphisms that
+respectthedescentdata,thatis,pF,γqÑpF1,γ1qisamorphismf :F ÑF1 onY suchthatthefollowing
+diagram commutes.
+m˚F γ p˚F
+m˚pfq p˚pfq
+m˚F1 γ1 p˚F1
+Remark 3.9. In the case where π is separable (eg. chark “ 0,) since kerπ is a finite group scheme, it is
+discrete. So we can equivalently define the objects in C as pF,tγ u q, where γ : t˚F bδ Ñ F on
+a aPkerπpkq a a a
+Y and satisfies γ ˝γ “γ . And correspondingly, morphisms pF,tγ u qÑpF1,tγ1u q are
+a b ab a aPkerπpkq a aPkerπpkq
+f :F ÑF1 such that the following diagram commutes.
+t˚F bδ γa F
+a a
+t˚
+a
+pfqbδa f
+t˚F1bδ γ a 1 F1
+a a
+8
+
+[PAGE 9]
+Definition 3.10. We say F P CohpXqp1q is semi-stable if F bχ´1 P CohpXq is semi-stable (c.f [13,
+Definition 1.2.4].) Here, χ denotes the weight of the inertia action.
+We define the reduced Hilbert polynomial of F to be ppFq:“ppF bχ´1q.
+Proposition 3.11. Given any E PC semi-stable, there is a filtration
+0“F ĂF Ă¨¨¨ĂF “E
+0 1 n
+such that
+1. All of F and E :“F {F with compatible descent data with E are in C;
+i i i i´1
+2. F ’s and E ’s are semi-stable with ppF q “ ppE q “ ppEq where pp´q denotes the reduced Hilbert
+i i i i
+polynomial on Y (c.f [13, Definition 1.2.3]);
+3. E ’s are simple in C (ie. Hom pE ,E q“k.)
+i C i i
+Proof. If Hom pE,Eq“k, we are done.
+C
+If not, there exists a f : E Ñ E in C that is neither surjective (injective) or 0. Indeed, if f is surjective
+(injective)or0,wewouldhavethatf isanisomorphismorthezeromap. Sincek “k¯,andEnd pEqisfinite
+C
+dimensional over k, this would imply that Hom pE,Eq“k.
+C
+Let F “ Imf, we have F P C. By [13, Proposition 1.2.6], ppFq ě ppEq. By [2, Proposition 6.13],
+E is semi-stable, we then have ppFq “ ppEq. E is semi-stable, hence pure, we see that since kerf fl 0,
+rkpkerfq‰0, so rkF ărkE.
+Let F˜ be the saturation of F Ă E. Since F˜ {F is torsion, we have ppEq “ ppFq ď ppF˜ q. Since E is
+semi-stable, we have ppF˜ q“ppFq, which implies that F˜ {F “0, hence F˜ “F. Therefore, Q“E {F is
+torsion free and ppE {Fq“ppFq“ppEq.
+Now we show that Q “ E {F is semi-stable. We already showed that it is torsion free, so it suffices to
+showthatforanynontrivialsubsheafQ1 ĂQwithrkQ1 ărkQ, whereppQ1qďppQq. Foranysuchsubsheaf
+Q1 ĂQ with rkQ1 ărkQ, there is an exact sequence
+0ÑF ÑQ˜1 ÑQ1 Ñ0
+for some Q˜1 ĂE. Since Q is torsion free, rkQ1 ą0. So ppFq“ppEqěppQ˜1q, we then have ppFqěppQ˜1qě
+ppQ1q. So ppQq“ppFqěppQ1q as desired.
+We now have 0ĂF ĂE such that F ãÑÝ E, and hence E {F, are in C and semi-stable with ppE {Fq“
+ppFq “ ppEq. Repeating this process, we get the desired filtration. Hom pE ,E q “ k since otherwise we
+C i i
+can apply the above process to E to get a refined filtration that satisfies the desired conditions.
+i
+À
+Theorem 3.12. If a 1-twisted vector bundle E on X is semi-homogeneous then E –
+Qσ
+UX,Qσ where
+UX,Qσ isafiltrationwhosesuccessivequotientsareQ
+σ
+,andQ
+σ
+’sarenon-isomorphicsimplesemi-homogeneous,
+all δpQ
+σ
+q:“ d
+r
+e
+k
+t
+p
+p
+Q
+Q
+σ
+σ
+q
+q are equal in NSpXqbZ Q, and only finitely many UX,Qσ ‰0.
+Proof. We fix an isogeny π: Y ÑX that trivializes the gerbe X. We see that δXpE
+i
+q:“ d
+r
+e
+k
+t
+p
+p
+E
+Q
+i
+i
+q
+q are equal
+in NSpXqbZ Q, and only finitely many UX,Qi ‰ 0 implies E being semi-homogeneous. This follows from
+the fact that δYpπ˚Q
+i
+q“π˚δXpQ
+i
+qq, [2, Theorem 6.19] and Proposition 3.3.
+Now we show the forward direction. π˚E issemi-homogeneous, so π˚E bχ´1 is also semi-homogeneous.
+By [2, 6.13], π˚E is semi-stable, and we have a canonical descent data for π˚E.
+By Proposition 3.11, we have a filtration
+0“F ĂF Ă¨¨¨ĂF “π˚pEq
+0 1 n
+that can be refined into the Jordan-Holder filtration of the semi-stable vector bundle π˚E bχ´1 (cf. [13,
+Definition 1.5.1])
+0“F “F ĂF ĂF Ă¨¨¨ĂF “F bχ´1
+0 10 11 12 1m1 1
+“F ĂF Ă¨¨¨ĂF “F bχ´1 Ă¨¨¨ĂF “F bχ´1 “π˚E bχ´1.
+20 21 2m2 2 nmn n
+9
+
+[PAGE 10]
+such that each E :“F {F is stable and ppE q“ppπ˚Eq.
+ij ij ii´1 ij
+As in [2, Proposition 6.15] through [2, Proposition 6.19]. The Jordan-Holder filtration of π˚E bχ´1
+gives the decomposition π˚E bχ´1 –‘ U where E ’s are simple semi-homogeneous with δ pE q“
+Eij Y,Eij ij Y ij
+δ pπ˚E bχ´1q.
+Y
+Thus, we see that F bχ´1 – ‘ U , which is semi-homogeneous by [2, Proposition 6.19]. So F
+is semi-homogeneous on
+s
+Y for all s.
+iďs Y,Eij s
+Since
+0“F ĂF Ă¨¨¨ĂF “π˚pEq
+0 1 n
+is a filtration in C, it descents to a filtration of 1-twsited vector bundles
+0“G ĂG Ă¨¨¨ĂG “E
+0 1 n
+on X1 such that π˚G
+i
+“ F
+i
+. We see that Q
+i
+:“ G
+i
+{G
+i´1
+satisfies π˚Q
+i
+– E
+i
+and δXpQ
+i
+q “ δXpEq. By
+Proposition 3.3, G
+i
+and Q iÀare semi-homogeneous for all i.
+We conclude that E –
+QσPtQiui{–
+UX,Qσ by Corollary 4.14.
+Remark 3.13. We will not use Theorem 3.12 until we show Corollary 4.14. In fact, it is not used anywhere
+in this paper.
+4 Semi-homogeneous Complexes
+Having studied the properties of semi-homogeneous vector bundles in X, we can now proceed to analyze
+the behavior of semi-homogeneous complexes using the structural results proved in Section 3. Many of the
+tools in this section are inspired by [3]. In this section, we assume charpkq“0 and k “k¯.
+Definition 4.1. If k is algebraically closed, an object E PDpXqp1q on X is called semi-homogeneous if
+for every σ PAut0 Xpkq there exists a 0-twisted line bundle L such that
+σ˚E –EbL .
+For general k, we call a E PDpXqp1q semi-homogeneous if its base change to an algebraic closure k¯ of k is
+semi-homogeneous.
+Remark 4.2. When X –BG , this defines semi-homogeneous complexes on X(c.f. [3, Definition 3.2].)
+m,X
+4.1 Analyzing Semi-homogeneous Complexes on a Trivialization of X
+LetFbea1-twistedsemi-homogeneouscomplexonX. TakesomeHipFq‰0,itissemi-homogeneous,hence,
+by Theorem 3.11, there is a simple semi-homogeneous vector bundle E such that δXpEq“δXpHipFqq.
+Proposition 4.3. Let F be a 1-twisted semi-homogeneous complex on X, with HipFq ‰ 0 for some i. If
+there exists a 1-twisted simple semi-homogeneous vector bundle E such that δXpEq“δXpHipFqq, then there
+is an isogeny f : X1 Ñ X and a line bundle N on X1 :“ X ˆ X1 such that X1 Ñ X1 is the trivial
+X,f
+G
+m
+-gerbe and f˚FbNÀ ´1 is homogeneous on X1.
+Moreover, f˚F –
+LPX1_
+UL bL where UL is a homogeneous complex admitting a filtration whose
+successive quotients are of the form O rss for various integers s.
+X1
+Remark 4.4. Since X1 is trivial, tensoring by χ´1 (where χ is the weight 1 for the inertia action) gives
+an equivalence between the 1-twisted coherent sheaves and the 0-twisted ones. So, from now on, we view
+1-twisted sheaves on X1 as sheaves on X1 (that is, for simplicity, we drop ´bχ´1.) This also means that
+the results in [2] and [3] apply.
+Proof. Let f : X1 Ñ X be the base change of the isogeny we get from Theorem 4.8 such that E – f L
+˚
+for some line bundle N on X1.
+SimilarlytoProposition3.3,onecanshowthatf˚Fissemi-homogeneous,whichimpliesthatdimpΦ00 pf˚Fqqě
+X1
+dimpXq by Proposition 2.9.
+10
+
+[PAGE 11]
+Since Φ00 pf˚Fq Ă Φ00 pf˚pHspFqqq is a closed subset, and f˚pHspFqq is semi-homogeneous, by [2,
+X1 X1
+Proposition 5.1], we have Φ00 pf˚Fq“Φ00 pf˚pHspFqqq.
+X1 X1
+By [2, Lemma 6.8], we have Φ00 pf˚HipFqq“Φ00 pf˚Eq, which implies that Φ00 pf˚Fq“Φ00 pf˚Eq.
+X1 X1 X1 X1
+Let K “f˚F. By Theorem 3.5, we know f˚E –N ‘N ‘¨¨¨‘N where l is the order of f and all
+1 l´1
+summands are distinct line bundles. By [2, Lemma 3.11], Φ00 pf˚EqĂΦ00 pNq.
+X1 X1
+We then conclude by the following lemma.
+À
+Lemma 4.5. KbN´1 is homogeneous, hence KbN´1 –
+LPX1t
+UL bL where UL is a homogeneous
+complex admitting a filtration whose successive quotients are of the form O rss for various integers s.
+X1
+Proof. Let λ : X1 Ñ X1_ be λ paq “ t˚N bN´1. By the discussion above, we know that t˚K –
+N N a a
+Kbλ paq for every aPX1pkq. Given any aPX1, we have
+N
+t˚pKbN´1q–Kbλ paqbt˚N´1 –Kbt˚N bN´1bt˚N´1 –KbN´1
+a N a a a
+À
+Hence KbN´1 is homogeneous. By [3, 2.2], KbN´1 –
+LPX1_
+UL bL.
+For any G1 P DpX1qp1q, a P kerfpkq, write a¨G1 :“ t˚G1bδ where δ as in [4, 8.11]. And by [4, 8.11],
+a a a
+when G1 –f˚G for some GPDpXqp1q, this is the descent action.
+For the f and E as in the previous proposition, by Corollary 3.8 this action induces a free action of
+kerfpkq on tN,N ,¨¨¨ ,N u which sends N to some N , that is, we have
+1 l´1 i
+Proposition 4.6. a¨N flN for all nontrivial aPkerpfqpkq.
+Let G:“X1_pkq{ta¨N bN´1u
+aPkerpfqpkq
+, let Σ˜ pFqĂX1t be the line bundles L such that UL ‰0 (UL
+as in the decomposition in Proposition 4.3,) then let ΣpFq be the image of Σ˜ pFq in Gpkq.
+Lemma 4.7. Σ˜ pFq is the preimage of ΣpFq under X1pkqÑGpkq.
+Proof. By descent, a¨f˚E –f˚E, so
+à à
+a¨p UL bL bNq– UL bL bN
+LPX1_ LPX1_
+so à à
+a¨pUL bL bNqãÑÝ a¨p UL bL bNq– UL bL bN
+LPX1_ LPX1_
+and we know
+a¨pULbL bNq–t˚
+a
+pULbL bNqbδ
+a
+–ULbL bpt˚
+a
+N bN´1bδ
+a
+qbN –ULbL bpa¨N bN´1qbN .
+So if UL ‰ 0 then U Lbpa¨NbN´1q ‰ 0, which means Σ˜ pFq is stable under the action of the subgroup we
+quotient out. The statement then follows.
+Proposition 4.8. For the same F and f as in Proposition 4.3, F – f pH bNq for some 0-twisted homo-
+˚
+geneous complex H on X1.
+Proof. Let H :“ ‘
+σPΣ
+pUL
+σ
+b UL
+σ
+q, we see that we have H b N ãÑÝ f˚F. So we have nonzero map
+f H bN ãÑÝ F, which is an isomorphism since it is an isomorphism after applying f˚.
+˚
+Corollary 4.9. For some simple 1-twisted semi-homogeneous E1 ‰E on X with δXpEq“δXpE1q, ΣpEqX
+ΣpE1q“∅.
+Proof. Since δXpEq “ δXpE1q, applying Proposition 4.3 to F “ E1 and E “ E, we see that f˚E1bN´1
+is homogeneous, and E1 – f ˚ p‘ σPΣpE1q UL σ bNq, E – f ˚ N. Note that since E1 is a sheaf, UL σ are also
+sheaves (i.e. concentrated in degree 0.)
+SupposeΣpEqXΣpE1q‰∅. SinceΣpEqonlycontainsoneelement,whichistheclassofN,byProposition
+4.8, we see that E1 has a a direct summand U that is a filtration whose successive quotients are E. Since
+E1 ‰ E, we see that either U is a proper summand of E1, or E Ă U is a proper subsheaf. This contradicts
+the fact that E1 is simple.
+11
+
+[PAGE 12]
+4.2 Properties of Semi-homogeneous Complexes
+Definition 4.10. For F satisfying Proposition 4.3, we say F is homogenized by pf,Nq.
+Lemma 4.11. Let F,F1 PDpXq be semi-homogeneous complexes that are homogenized by the same pf,Nq,
+1. If ΣpFqXΣpF1q“H, then Exts XpF,F1q“0 for all s,
+2. If ΣpFqXΣpF1q‰H, then HomXpF,F1q‰0.
+Proof. Fix representatives of ΣpFq and ΣpF1q in X1pkq. By Proposition 4.8, we see that
+F–f pH bNq
+˚ F
+F1 –f pH bNq
+˚ F1
+where H and H are homogeneous.
+F F1
+By [3, 2.2], we can write H
+F
+– ‘LVL where VL is a filtration whose successive quotients are Lrss for
+various s.
+Similarly as in [3, Lemma 4.3], because of the canonical filtration of F and F1, to show (1), it suffices to
+show for L flL1 we have ExtspL,L1q“0. This is true since similarly to Remark 4.4 we can view L and
+L1 as 0-twisted line bundles on the trivial gerbe X1.
+(2) follows from the same argument and that HomX1 pL,Lq‰0 on X1.
+Remark 4.12. The assumption that F and F1 are homogenized by the same pf,Nq ensures that we can
+define ΣpFq and ΣpF1q by the same isogeny f :X1 ÑX and that they live in the same group G.
+Example 4.13. By our discussion earlier in the section, here are some complexes that are homogenized by
+the same data pf,Nq:
+1. the truncations of some FPDpXqp1q, in particular, F and HspFq;
+2. E and E1 1-twisted vector bundles such that δpEq“δpE1q.
+Corollary 4.14. If E and E1 are 1-twisted simple semi-homogeneous vector bundles with δXpEq“δXpE1q,
+then if E flE1, ExtspE,E1q“0 for any sPZ, and E –E1bM for some 0-twisted line bundle M.
+Proof. By Corollary 4.9, if E ‰E1, then ΣpEqXΣpE1q“∅, so Exts XpE,E1q‰0 for all s.
+om
+For the second statement, consider H :“H XpE,E1q, H is 0-twisted and homogeneous on X. By [2,
+Proposition 4.18 (1)], we see that there exists a line bundle M on X (hence 0-twisted on X) such that
+HomXpE,E1bMq‰0. This implies that E –E1bM by the first statement we showed.
+Consider a closed immersion i : A ãÑÝ B of abelian varieties and p : B Ñ B, a G -gerbe over B. Let
+m
+A :“Aˆ B. We denote the base change of p, A ÑA by p as well.
+B
+Lemma 4.15. Let FPDpBqp1q be a complex on B such that for every aPApkq, we have
+σ˚F–F
+for some σ PAutpBq such that ppσq“ipaq where p:AutpBqÑB. Then
+F–‘ F
+σPΣpFq σ
+where
+ΣpFq:“Y ΣpG qPGpkq
+s s
+and F has the property that HspF q–˜i G where˜i is the base change of i by p.
+σ σ ˚ s
+Remark 4.16. One can think of this lemma as a generalization of Theorem 3.12.
+12
+
+[PAGE 13]
+Proof. The idea of the proof is the same as [3, Lemma 4.6]. Here we mimic the proof via induction. For s
+big enough, for F “0 the conclusion is true. Now for inductive step, we look at the distinguished triangle
+ěs
+˜i G r´s`1s F F ˜i G r´s`2s
+˚ s´1 ěs´1 ěs ˚ s´1
+– – –
+À À À
+˜i G r´s`1s F ˜i G r´s`2s
+σ ˚ s´1,σ σ ěs,σ σ ˚ s´1,σ
+To prove the induction step, it suffices to show that for σ ‰σ1,
+Ext˚pF ,˜i G q“0.
+ěsσ ˚ s´1,σ1
+Considering the canonical filtration of F , this is true because for s‰t
+ěsσ
+Ext˚p˜i G ,˜i G q–Ext˚pL˜i˚˜i G ,G q“0
+˚ t,σ ˚ s,σ1 ˚ t,σ s,σ1
+Indeed, the last equality is true by Lemma 4.11 and the following lemma.
+Lemma 4.17.ŤLet F be a semi-homogeneous vector bundle on A. Then ΣpL˜i˚˜i
+˚
+Fq “ ΣpFq where
+ΣpL˜i˚˜i Fq:“ ΣpHspL˜i˚˜i Fqq.
+˚ ˚
+Proof. By the projection formula, we have
+˜i
+˚
+L˜i˚˜i
+˚
+F –˜i
+˚
+pL˜i˚˜i
+˚
+OAqb
+OA
+F –˜i
+˚
+pL˜i˚˜i
+˚
+p˚O
+A
+qb
+OA
+F –i
+˚
+pp˚Li˚i
+˚
+O
+A
+b
+OA
+Fq
+As shown in [3, Lemma 4.5], HspLi˚i O q – W bO , where W the constant sheaf of some vector space
+˚ A s A s
+W .
+s
+So we have
+˜i HspL˜i˚˜i Fq–˜i p‘ Fq,
+˚ ˚ ˚ rkWs
+hence
+HspL˜i˚˜i Fq–‘ F .
+˚ rkWs
+This shows that ΣpL˜i˚˜i Fq“ΣpFq.
+˚
+Remark 4.18. This lemma can also be shown using [14, Proposition 11.8] and projection formula.
+4.3 Main Tool for Theorem 1.7
+The main goal of this section is to prove the following proposition, which is crucial to conclude that point
+objects(objectsinDpXqp1qthatsatisfiestheconditionsinTheorem1.7)areindeedsemi-homogeneousvector
+bundles on gerbes over the torsors of sub-abelian varieties of X.
+Again, consider a closed immersion i:AãÑÝ B of abelian varieties, p:B ÑB, a G -gerbe over B, and
+m
+its base change p:A ÑA.
+Proposition 4.19. Let FPDpBqp1q be a complex satisfying the following:
+1. for every aPApkq, we have
+σ˚F–F
+for some σ PAutpBq such that ppσq“ipaq where p:AutpBqÑB;
+2. the complex F is set-theoretically supported on A;
+3. EndpFq“k;
+4. ExtipF,Fq“0 for iă0.
+Then there exists a line bundle L such that F – i π Lrss for an integer s, where π is the map gotten by
+˚ ˚
+Theorem 4.8 applied to X “A,X “A.
+13
+
+[PAGE 14]
+Proof. FirstweseethatHipFq’sarescheme-theoreticallysupportedonA :“Bˆ A. Considerthefollowing
+B
+diagram:
+A ˜i X
+A i B B{A
+U
+Let U :“ SpecR be an open neighborhood of the origin in B{A, let B :“ Bˆ U. Since F is
+U B{A
+set-theoretically supported on A, we can view HipFq as on B (ie. it is isomorphic to the pushforward of
+U
+its restriction to B ). To show HipFq is scheme-theoretically supported on A, it suffices to show that the
+U
+maximal ideal mĂR corresponding to the origin in B{A annihilates HipFq. This is true because of the fact
+that R acts on HipFq via the following map:
+RÑHomB pF|B ,F|B q–HomBpF,Fq“k
+U U U
+From the fact that EndpF,Fq “ k and Lemma 4.15, we get HspFq – ˜i G for some G on A with
+˚ s s
+ΣpG q“tσu for all HspFq‰0. G is semi-homogeneous by condition 1.
+s s
+Then we see that F is concentrated in only one degree. Suppose not, let n be the top degree and m be
+the bottom degree. We have that
+Extm´npF,Fq–HompFrn´ms,Fq–Homp˜i
+˚
+G
+m
+,˜i
+˚
+G
+n
+q–HomApG
+m
+,G
+n
+q
+which is nonzero by Lemma 4.11. This contradicts the fact that ExtipF,Fq“0 for all iă0.
+Therefore,weseethatF–˜i G forsomesemi-homogeneousG onA. ThenweconcludebyTheorem3.5.
+˚
+5 Classification of Point Objects
+In this section chark “0, not necessarily algebraically closed.
+Definition5.1. Foranyk-schemeS,wecallaS-perfectcomplexF PDpX qp1q thatsatisfiestheconditions
+S S
+in Theorem 1.7 at every geometric point s¯ÑS a relative point object.
+Recall from section 2 that we have an algebraic stack D X over k, which associates S to the groupoid
+of K P DpX qp1q such that for all geometric point s¯Ñ S we have ExtipK ,K q “ 0 for i ă 0. Let P be
+S s s
+the fibered category over the category of k-schemes which to any S associates the groupoid of relative point
+objects.
+Lemma 5.2. P is a locally closed substack of D X.
+Proof. The condition that HompK s ,K s q defines a locally closed substack of D X by [11, Tag 0BDL], and by
+semi-continuity, the condition dimpExt1pK ,K qq is an open condition.
+s s
+Remark 5.3. This in turn shows that P is a G -gerbe over its coarse space P since any object in P is
+m
+universally simple.
+Proof of Theorem 1.7. Any FPP defines a morphism of stacks
+ϕ: Aut0
+X
+ÑP,σ ÞÑσ˚F.
+Now, given any point object FPDpXqp1q, we show that it has the desired form. Note that it suffices to
+show the result over a algebraic closure k¯ of k, so we assume k “k¯.
+Let SX Ă Aut0 X be the stablizer of the point rFs P P. The tangent space of SX at the origin (the
+identity morphism) is the kernel of the morphism of tangent spaces induced by ϕ. Since the tangent space
+14
+
+[PAGE 15]
+of P at F is dimExt1pF,Fqďd by assumption, we know that the tangent space of SX as a k-vector space,
+hence SX itself as an algebraic space, has dimension some integer g ěd.
+LetS betheimageofS
+X
+0 (i.e. theneutralconnectedcomponentofSX)inX underthemapAutX ÑX,
+and let K be the kernel of S0 ÑS. Note that K ĂPic0 . Let g1 :“dimS.
+X X
+The set-theoretic support of F on X corresponds to a closed topological subspace Z ĂX, equip it with
+thereducedstructure. WeseethatZ isinvariantundertheS action,whichisfree. SinceS isconnectedand
+normalhenceirreducible,bypickingak-pointinZ,wehaveembeddingofS intoanyirreduciblecomponent
+of Z, which would have dimension ěg1.
+Let Z1 be some irreducible component of Z with d1 :“dimZ1 ěg1.
+We know that there is a smooth projective scheme Z˜ that surjects onto Z1, we get Z˜ Ñ X, let T˜ be the
+albanese torsor of Z˜. Since X is its own albanese torsor, we get h: T˜ ÑX with dimImhěd1.
+Takingduals,wegeth_: X_ ÑT˜_,andthedimensionoftheimageofthismapisěd1,sodimkerh_ ď
+d´d1.
+Note also that the neutral connected component of K, K0 Ăkerh_. This is because
+FbL –F
+and there exists some HipFq that is set-theoretically supported on the generic point of Z. So we have
+HipFq| bL | –HipFq| .
+Z˜ Z˜ Z˜
+Let H be the quotient of HipFq| by its torsion subsheaf. Then on the maximal open subset U ĂZ˜ such
+Z˜
+that H| is locally free (note that U ĂZ˜ has codimension at least 2,) we have that
+U
+detH| bLbr| –detH|
+U U U
+which implies that L | is torsion, hence L | is torsion.
+Z˜ T˜
+K0 ÑT˜_ is continuous, since K0 is connected, its image must only contain the structure sheaf.
+So dimpKqďd´d1 hence
+g “dimpSq`dimpKq“g1`pd´d1qďd1`pd´d1q“d
+with equality if and only if g1 “ d1 and dimpKq “ d´d1. Using the inequality g ě d, we conclude that
+d1 “ g1 and Z1 is a S orbit. Since HompF,Fq “ k implies F has connected support, Z is connected, hence
+Z “Z1 and Z is a torsor under S.
+Now, we conclude the forward direction by Proposition 4.19.
+Conversely, for objects of the form F – ˜i Frss, we show that F satisfies the conditions in Theorem
+˚
+1.7.. By Theorem 3.5, F :“ π˜ L for the base change of some isogeny π : Z1 Ñ Z under Z Ñ Z (so
+˚
+F –˜i π˜ Lrss.) We may assume that s “ 0. The fact that ExtmpF,Fq “ 0 for s ă 0 follows from the fact
+˚ ˚
+that F is concentrated in one degree.
+For the other two conditions, first notice that
+Extm Zpπ˜ ˚ L,π˜ ˚ Lq–Extm Z1 pπ˜˚π˜ ˚ L,Lq–Extm Z1 p‘ aPpkerπXZq a¨L,Lq–Extm Z1 pL,Lq.
+The last isomorphism follows from Proposition 4.6. So we have
+HomXpF,Fq–HomXp˜i
+˚
+π
+˚
+Lrss,˜i
+˚
+π˜
+˚
+Lrssq–HomZpπ˜
+˚
+L,π˜
+˚
+Lq–HomZ1 pL,Lq“k.
+And
+Ext1 Zpπ˜
+˚
+L,π˜
+˚
+Lq–Ext1
+Z1
+pL,Lq.
+By [2], Ext1 ZpF,Fq–Ext1pL,Lq has dimension dimZ1 “dimZ.
+Now, consider the distinguished triangle
+H´1pL˜i˚˜i FqÑτ pL˜i˚˜i FqÑF .
+˚ ě´1 ˚
+We see that˜i H´1pL˜i˚˜i Fq–H´1p˜i L˜i˚˜i Fq–H´1p˜i L˜i˚˜i O bFq, so
+˚ ˚ ˚ ˚ ˚ ˚ Z
+H´1pL˜i˚˜i Fq–H´1pL˜i˚˜i O qbF –F‘codimZr1s.
+˚ ˚ Z
+15
+
+[PAGE 16]
+The last isomorphism follows by Lemma 4.17.
+So applying Homp´,Fq to the distinguished triangle, we get the exact sequence
+0ÑExt1 ZpF,FqÑExtXpF,FqÑHomZpF‘codimZ,Fq
+which implies that dimExtXpF,Fqďd where d“dimX.
+6 Twisted Fourier-Mukai Partners with Abelian Varieties
+One of the main application of classifying point objects is to study Fourier-Mukai partners. In our case, it
+shows that any twisted Fourier-Mukai partner of an abelian variety is also be an abelian variety of the same
+dimension.
+6.1 Moduli of Point Objects
+Let M be the fibered category over k which to any scheme T associates the groupoid of pairs pZ,Eq, where
+Z Ă X is a closed subscheme flat over T and E is a 1-twisted vector bundle on Z :“ X ˆ Z such that
+T X
+for every geometric point t¯ãÑT, Z t¯ĂX t¯is a torsor under a subabelian variety S t¯ĂA t¯, and E t¯is a simple
+semi-homogeneous vector bundle on Z .
+t
+Lemma 6.1. Let A be an abelian variety, let Z ãÑÝ A be a closed subscheme of A which is a torsor under
+somesubabelianvarietyS ãÝÑA. Letρ :A{S ÑHilb bethemapρ prasq“rt˚pSqs,thismapiswell-defined
+S A S a
+since Z is a torsor under S. Then ρ is an open and closed embedding.
+S
+Proof. We see that since S is precisely the stablizer of rZs, so ρ is a monomorphism on k-points. To show
+S
+it is an embedding, we show that the map induced on the tangent space T is an isomorphism. By the
+ρS
+normal sequence
+0ÑT ÑT | ÑN Ñ0
+Z A Z Z{A
+where N is the normal bundle of S ĂA.
+S{A
+Since we also have that the tangent space of Hilb at rZs is H0pZ,N q and the tangent space of A{S
+A Z{A
+at every k-point is H0pZ,T | q{H0pZ,T q.
+A Z Z
+Sotakingthelongexactsequenceofthenormalsequence,weseethatthemapH0pZ,T | q{H0pZ,T qÑ
+A Z Z
+H0pZ,N q is the map on the tangent spaces induced by ρ. By the long exact sequence we also see that,
+Z{A
+to conclude, it suffices to show
+H1pZ,T qÑH1pZ,T | q
+Z A Z
+isinjective,whichcanbeseenbynoticingthisisthemapgottenbyapplying´b H1pZ,O qtotheinjection
+k Z
+T pZqãÑÝ T pAq.
+x x
+Remark 6.2. This shows that for each connected component of M, there exists a subabelian variety S ÑA
+and δ P NSpSqQ such that for any pairs pZ,Eq P Mpkq we have Z is a torsor under S and δpEq “ δ. In
+other words, we have that ž
+M “ M .
+pS,δq
+pS,δq
+Proposition 6.3. M is an algebraic stack.
+pS,δq
+Proof. By the discussion above, we see that there is a map M ÑA{S. Let Y be the universal object of
+pS,δq
+A{S, which is, a closed subscheme of Aˆ A{S. Let Y “A ˆ Y.
+k A
+Let V be the fibered category over A{S which to any T Ñ A{S associates the groupoid of simple 1-
+twisted vector bundles E on Y such that δpE q “ δ for all geometric points t Ñ T. By [15, Proposition
+T t
+2.3.1.1] and [11, Tag 0BDL], V is an algebraic stack over A{S, hence an algebraic stack over k.
+We see that M Ñ V is a monomorphism over A{S. By Theorem 1.7, a simple 1-twisted vector
+pS,δq
+bundle on S is semi-homogeneous if and only if dimExt1pE,Eq ď dimS . Semi-continuity implies that
+t t
+M is an open substack of V, which then is an algebraic stack over k.
+pS,δq
+16
+
+[PAGE 17]
+Proposition 6.4. Assume k “k¯. When there exists a simple vector bundle E such that δpEq“δ on S, the
+stack M is a G -gerbe over an abelian variety M which is an extension
+pS,δq m pS,δq
+0ÑS_{Φ Ý d Ñ1 M Ý d Ñ2 A{S Ñ0
+0 pS,δq
+where Φ :“Φ pEq a finite subgroup scheme of S_.
+0 0
+Proof. Corollary 4.14 shows that Φ pEq“Φ pE1q for δpEq“δpE1q, which makes Φ a well-defined notion.
+0 0 0
+Over any T, d˜ : M Ñ A{S maps pZ,Eq to Z which is surjective (locally it is an epimorphism by
+2 pS,δq
+assumption). d˜ induces a surjection d :M Ý d Ñ2 A{S whose kernel is a closed subgroup algebraic space
+2 2 pS,δq
+of M . We know that kerd pkq “ tsemi-homogeneous vector bundlesE with δpEq “ δ on Su and that
+pS,δq 2
+kerd is reduced since it is a group algebraic space in characteristic 0.
+2
+We see that S_{Φ acts on kerd by tensoring, this action is transitive on k´points by Corollary 4.14,
+0 2
+which shows that kerd is a torsor under S_{Φ (for example, by [5, Lemma 1.13].)
+2 0
+Corollary 6.5. In general, every connected component of M, M is a G -gerbe over M , a torsor
+pS,δq m pS,δq
+under an abelian variety.
+Remark 6.6. Note that this proposition shows, in particular, that dimpM q“dimA.
+pB,δq
+6.2 Twisted FM Partners
+TheuniversalobjectonX ˆ M isp1,1q-twisted,henceinducesafunctorΨ:DpM qp´1q ÑDpXqp1q.
+k pS,δq pS,δq
+Remark 6.7. By the discussion below [8, Definition 2.1.2.2], for any X, the category of 1-twisted coherent
+sheaves on some G -gerbe over X corresponding to α P BrpXq is equivalent to the ´1-twisted coherent
+m
+sheaves on the G -gerbe over X corresponding to α´1.
+m
+Proposition 6.8. Ψ is an equivalence.
+Proof. It suffices to show the statement over k¯, without loss of generality, we assume k “ k¯, and therefore
+X –A as abelian varieties.
+By Example 4.13, we see that for any simple semi-homogeneous E and E1 with δpEq “ δpE1q on some
+S torsor Z Ă A, we can define ΣpEq and ΣpE1q via the same isogeny π : S1 Ñ S. Hence Lemma 4.11
+applies. By deformation theory and Lemma 4.11, [5, Theorem A. 40] implies that Ψ is fully faithful (since
+Ψpkpxqbχ´1q is such a point object E.)
+M
+By the same proof as in [14, Remarks 3.37 (ii)], we see that r´dimAs shifting by the dimension of A
+definesaSerrefuntorinbothDpAqp1q andDpM qp´1q, andourΨrespectsthetwoSerrefunctors. Hence
+pS,δq
+by [14, Corollary 1.56], Ψ is an equivalence.
+Theorem 6.9. Suppose Y is a smooth projective variety over k, Y a G ´gerbe over Y corresponding to
+m
+β P BrpYq, A{k an abelian variety, X{k a torsor under A, and X a G ´gerbe over X corresponding to
+m
+α P BrpXq. If there is an equivalence Γ : DpY,βq – DpX,αq, then Y – M for some subabelian variety
+pS,δq
+S ĂA and δ PNSpAqbQ. In particular, Y is a torsor under an abelian variety of dimension dimA.
+Proof. Let P P DpY ˆX,pβ,αqq be the object defining the equivalence Γ. By [16, Theorem 1.1] we know
+such P exists. Up to a shift, we may assume that the lowest degree P is concentrated in is 0.
+Lemma 6.10. P is a locally free sheaf on its scheme-theoreric support, which is flat over Y.
+Proof. We first show that P is a sheaf, it suffices to show this over k¯ so we assume k “ k¯. For any
+y : Speck Ñ Y, P| is non-zero, so since we assume P is concentrated in non-negative degrees, we have
+y
+H0pΓpkpyqbχ´1qq ‰ 0 (right-exactness of pullback.) We also know that Γpkpyqbχ´1q must be a point
+Y Y
+object on X, which then must be a sheaf concentrated in degree zero.
+Now, as in [14, Lemma 3.31], replacing S there by X ˆY, X there by Y, the functor i˚ by ´bpkpyqb
+χ´1q, and spectral sequence [14, (3.10)] by spectral sequence [14, (3.9)], the same proof shows that P must
+Y
+also be concentrated in degree zero (ie. P is a sheaf), and that P is flat over Y.
+17
+
+[PAGE 18]
+We claim that P is locally free on its scheme-theoretic support. This can be checked locally so we may
+assume that α and β are zero, that is, we may replace X by X and Y by Y. Then we have that at any
+closed point y P Y, P is locally free, which would imply that P is locally free on the scheme-theoretic
+Xy
+support of P. Since P is flat over Y, this implies that its scheme-theoretic support is flat over Y.
+By Theorem 1.7, we see that P defines a morphism g˜1 : Y´1 Ñ M where Y´1 is the G -gerbe
+m
+corresponding to β´1 PBrpYq. Since Y´1 is connected,
+g˜1 :Y´1 ÑM
+pS,δq
+for some pS,δq. Note that this is a morphism of gerbes (since the pullback of p1,1q-twisted universal bundle
+is still p1,1q-twisted on X ˆY´1.)
+Let g : Y Ñ M be the map induced on coarse spaces by g˜1. Let M´1 Ñ M be the G -
+pS,δq pS,δq pS,δq m
+gerbe corresponding to γ´1 P BrpM q, where γ corresponds to M . Then the base change of g by
+pS,δq pS,δq
+M´1 ÑM gives a morphism of gerbes
+pS,δq pS,δq
+g˜:Y ÑM´1 .
+pS,δq
+Considering the functor g˜˚ :DpM ,γ´1qÑDpY,βq induced by g˜, we see that Ψ“Γ˝g˜˚.
+pS,δq
+So g˜˚ is an equivalence. Passing to k¯ we see that over all closed points, the fibers of g k¯ are non-empty,
+0-dimensional, connected, and reduced, therefore g k¯ is a surjective embedding, hence an isomorphism. This
+is enough to conclude that g is an isomorphism.
+Corollary 6.11. Under the same assumptions, we have the following commutative diagram:
+Y – M´1
+pS,δq
+Y – M
+pS,δq
+That is, the class β PBrpYq is determined by the class of M ÑM .
+pS,δq pS,δq
+Remark 6.12. Let P be a connected component of P defined in Section 5. Using techniques as in
+σ
+Proposition 6.8, one can show that DpP qp´1q – DpAqp1q. This shows that M ’s are isomorphic to the
+σ pS,δq
+connected components of P.
+Indeed, one can define the moduli of point objects to be the fibered category over k which to any T
+associatesthegroupoidofrelativepointobjects. OurM istheopensubstackofP whoseobjectsarecomplexes
+concentrated in degree 0.
+References
+[1] AndreiC˘ald˘araru. DerivedCategoriesofTwistedSheavesonCalabi-YauManifolds. PhDthesis,Cornell
+University, 2000.
+[2] Shigeru Mukai. Semi-homogeneous vector bundles on an abelian variety. Journal of Mathematics of
+Kyoto University, 18(2):239–272, 1978.
+[3] Aise Johan de Jong and Martin Olsson. Point objects on abelian varieties. arXiv preprint
+arXiv:2209.05553, 2022.
+[4] Martin Olsson. Twisted derived categories and rouquier functors. arXiv preprint arXiv:2501.05599,
+2025.
+[5] TylerLane.Semi-homogeneoussheavesandtwistedderivedcategories.arXivpreprintarXiv:2411.10274,
+2024.
+18
+
+[PAGE 19]
+[6] Riku Kurama. Fourier-mukai partners of abelian varieties and k3 surfaces in positive and mixed char-
+acteristics. arXiv preprint arXiv:2410.14065, 2024.
+[7] Daniel Bergh and Olaf M Schnu¨rer. Decompositions of derived categories of gerbes and of families of
+brauer-severi varieties. Documenta Mathematica, 26:1465–1500, 2021.
+[8] Max Lieblich. Moduli of complexes on a proper morphism. Journal of Algebraic Geometry, 15:175–206,
+2005.
+[9] A. Grothendieck and J. Dieudonn´e. E´l´ements de g´eom´etrie alg´ebrique. III: E´tude cohomologique des
+faisceaux coh´erents, volume 11 of Publications Math´ematiques de l’IHE´S. Institut des Hautes E´tudes
+Scientifiques, Bures-sur-Yvette, 1961. EGA III.
+[10] Martin Olsson. Algebraic spaces and stacks, volume 62. American Mathematical Society, 2023.
+[11] The Stacks project authors. The stacks project. https://stacks.math.columbia.edu, 2025.
+[12] Michael F Atiyah. On the krull-schmidt theorem with application to sheaves. Bulletin de la Soci´et´e
+math´ematique de France, 84:307–317, 1956.
+[13] DanielHuybrechtsandManfredLehn. The geometry of moduli spaces of sheaves. CambridgeUniversity
+Press, 2010.
+[14] Daniel Huybrechts. Fourier-Mukai transforms in algebraic geometry. Clarendon Press, 2006.
+[15] Max Lieblich. Moduli of twisted sheaves. Duke Mathematical Journal, 138:23–118, 2004.
+[16] Alberto Canonaco and Paolo Stellari. Twisted fourier–mukai functors. Advances in mathematics,
+212(2):484–503, 2007.
+19

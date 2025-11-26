@@ -1,0 +1,1713 @@
+[PAGE 1]
+A UNIFORM APPROACH TO COMPLETE INTERPOLATING
+SEQUENCES FOR SMALL FOCK SPACES WITH p > 0
+MIKHAIL MIRONOV
+Abstract. We study complete interpolating sequences in two types of small Fock
+spaces, Fp and Fp, for 0<p⩽∞. One-sided small Fock spaces Fp are well-studied
+α+ α α+
+spaces of entire functions with sub-exponential growth, while Fp are their two-sided
+α
+analogue with a symmetric singularity at the origin.
+For one-sided small Fock spaces Fp , we provide a streamlined, perturbation-type
+α+
+description of complete interpolating sequences that unifies and extends earlier results
+for 1⩽p⩽∞ to the full range 0<p⩽∞.
+Fortwo-sided small Fock spaces Fp,weestablishaparallelcharacterization,revealing
+α
+a curious periodicity phenomenon: complete interpolating sequences for Fp coincide
+α
+exactly for p=1, p=2, and p=∞, but differ for other p⩾1.
+1. Introduction
+In this paper, we consider one-sided and two-sided small Fock spaces. We study the
+problem of characterizing complete interpolating sequences, which belongs to the broader
+theory of sampling and interpolation in analytic function spaces.
+Westartbydefiningone-sidedandtwo-sidedsmallFockspaces, establishwhatitmeans
+for a sequence to be complete interpolating, and present an appropriate notion of distance
+in this setting. Next, we state the central result of this paper, a description of complete
+interpolating sequences, which is in the spirit of the famous 1/4 Kadets–Ingham theorem
+for the Paley-Wiener space.
+1.1. Sampling and interpolation in Fock-type spaces.
+Definition 1. Suppose φ : C → R is an increasing function on [0,∞) such that φ(z) =
+φ(|z|). The Fock-type space for this weight φ and 0 < p ⩽ ∞ is
+F∞ = {f ∈ Hol(C) : ∥f∥ = sup|f(z)|e−φ(z) < ∞}, p = ∞,
+φ F φ ∞ z∈C
+(cid:90)
+Fp = {f ∈ Hol(C) : ∥f∥p = |f(z)|pe−pφ(z)dA(z) < ∞}, 0 < p < ∞,
+φ Fφ p
+C
+where dA is the two-dimensional Lebesgue measure.
+The classical examples of Fock-type spaces are Bargmann-Fock spaces, obtained for
+φ(z) = c|z|2. For them, the problems of sampling and interpolation were completely
+resolved by Seip [Sei92], and Seip and Wallst´en [SW92]. In particular, no complete inter-
+polating sequences exist for Bargmann-Fock spaces. It turns out that similar results hold
+for a much wider class of weights that roughly satisfy φ(z) ≫ log2 |z|, see [LS94; CB95;
++
+MMO03; BDK07]. Borichev and Lyubarskii [BL10] showed that complete interpolating
+sequences for F2 exist exactly for the weights with rates of growth below the threshold
+φ
+φ(z) = log2 |z|. Fock-type spaces with such slowly growing weights are referred to as
++
+small Fock spaces.
+1
+5202
+voN
+32
+]AF.htam[
+1v02681.1152:viXra
+
+[PAGE 2]
+2 MIKHAIL MIRONOV
+1.2. One-sided and two-sided small Fock spaces. In this paper, we are interested
+specifically in the critical weight φ(z) = αlog2 |z|, α > 0. We call Fock-type spaces with
++
+this weight one-sided small Fock spaces, and denote them Fp . Complete interpolating
+α+
+sequences for one-sided small Fock spaces were described by Baranov, Dumont, Hartmann
+and Kellay [BDHK15] for p = 2,∞, and this description was extended to 1 ⩽ p ⩽ ∞ by
+Omari [Oma21], also see [BBB17; KO20] for related results. One of the main results of
+this paper is the simplification of this description, which allows us to extend it to the full
+range 0 < p ⩽ ∞.
+When considering the logarithmic weight, it appears to be natural to symmetrize one-
+sided small Fock spaces. That is, we allow a singularity at the origin. This way, one side
+refers to the singularity at ∞, while the other side refers to the singularity at 0.
+Definition 2. The two-sided small Fock space for α > 0 and 0 < p ⩽ ∞ is
+Fp = {f ∈ Hol(C\{0}) : ∥f∥ = ∥f(z)e−αlog2|z|∥ < ∞}.
+α Fα p Lp(C)
+Note that one-sided small Fock spaces are their subspaces (with equivalent norm) that
+consist of entire functions, and the spaces Fp and Fp are Banach spaces for 1 ⩽ p ⩽ ∞,
+α α+
+while for 0 < p < 1 they are F-spaces. From now on, by φ(z) we mean either αlog2 |z|
++
+or αlog2|z| depending on whether we work in the one-sided or two-sided context.
+Another reason to consider two-sided small Fock spaces is that they are closely related
+to certain problems in Gabor analysis, see Baranov and Belov [BB24]. Two-sided small
+FockspacesalsoappearimplicitlyintheworkofBaranov, Belov, andGr¨ochenig[BBG22],
+where the authors effectively obtain them by gluing together two copies of one-sided small
+Fock spaces.
+1.3. Geometry and complete interpolation. For brevity, we denote C = C\{0}.
+0
+We now introduce an appropriate notion of separation in our setting. Observe that
+R×T ∼ = C via (t,ζ) (cid:55)→ etζ. Hence, one can consider a metric d on C — the product
+0 log 0
+metric on R×T, that is, for z,w ∈ C
+0
+(cid:12) (cid:12)
+(cid:12) z w (cid:12)
+d (z,w) = |log|z|−log|w||+(cid:12) − (cid:12).
+log
+(cid:12)|z| |w|(cid:12)
+Definition 3. We say that Λ ⊂ C is d -separated if there exists d > 0 such that for
+0 log Λ
+any two different λ,λ′ ∈ Λ
+d (λ,λ′) ⩾ d .
+log Λ
+Note that for |z|,|w| ⩾ 1 the d -metric is equivalent to
+log
+|z −w|
+d(z,w) =
+1+min(|z|,|w|)
+for sufficiently close (in either d or d) points z,w, see [BDHK15, Section 1.2] for the
+log
+discussion underlying d(z,w). In particular, away from 0 the notions of separation for
+these two coincide. Hence, in the one-sided case we say that a set Λ ⊂ C is d -separated
+log
++
+if it is d -separated outside of any disc centered at 0 and Euclidean separated inside any
+log
+such disc.
+For a set Λ ⊂ C , consider the restriction operator acting on Fp, 0 < p ⩽ ∞
+0 α
+(cid:16) (cid:17)
+(1) R : f (cid:55)→
+f(λ)|λ|2/pe−αlog2|λ|
+.
+Λ
+λ∈Λ
+Similarly, in the one-sided case, for a set Λ ⊂ C consider the restriction operator on
+Fp , 0 < p ⩽ ∞
+α+
+(cid:16) (cid:17)
+(2) R Λ : f (cid:55)→ f(λ)(1+|λ|)2/pe−αlog2 + |λ| .
+λ∈Λ
+
+[PAGE 3]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 3
+The weights that appear in these operators correspond to the norms of the evaluation
+functionals on small Fock spaces; we prove it in Subsection 2.2.
+We define the main object of our study.
+Definition 4. We say that Λ ⊂ C (resp. C) is a complete interpolating sequence for Fp
+0 α
+(resp. Fp ) if the restriction operator R is an isomorphism between Fp (resp. Fp ) and
+α+ Λ α α+
+ℓp(Λ).
+1.4. Characterization of complete interpolating sequences. Now, we can state the
+main results of this paper. We provide a uniform description of complete interpolating
+sequences for one-sided and two-sided small Fock spaces for all 0 < p ⩽ ∞. This de-
+scription has a perturbative nature, resembling the famous 1/4 Kadets–Ingham theorem
+[Kad64] and Avdonin’s theorem [Avd77, Theorem 1] for the Paley-Wiener space. The
+main difference is that the perturbation-type condition is not only sufficient but also nec-
+essary in the case of small Fock spaces, while in the Paley-Wiener setting the complete
+answer is quite more complicated, see [LS97, Theorem 1] for the relevant discussion.
+For brevity, we state the following theorem for sets Λ ⊂ C , since moving a single point
+0
+does not affect the complete interpolating property.
+Theorem 1. Let 0 < p ⩽ ∞. A set Λ ⊂ C is complete interpolating for Fp if and only
+0 α+
+if the following three conditions are satisfied:
+(i) Λ is d -separated.
+log
++
+In particular, we can enumerate Λ = (λ ) so that |λ | ⩽ |λ | and write
+k k⩾0 k k+1
+λ
+k
+= e k+2
+2
+/
+α
+p+δkeiθ k, δ
+k
+,θ
+k
+∈ R.
+(ii) (δ ) ∈ ℓ∞(N )
+k k⩾0 0
+(iii) There exists N ∈ N and ε > 0 such that
+(cid:12) (cid:12)
+(cid:12) 1 n+ (cid:88) N−1 (cid:12) 1
+sup(cid:12) δ (cid:12) ⩽ −ε.
+n⩾0 (cid:12) (cid:12) N k(cid:12) (cid:12) 2
+k=n
+Note that for p = 2 and p = ∞ we get [BDHK15, Theorems 1.1 and 1.2]. Moreover,
+for 1 ⩽ p ⩽ ∞, after appropriate substitutions we obtain [Oma21, Theorems 1, 2]. In
+this way, Theorem 1 provides us with a uniform description of complete interpolating
+sequences for small Fock spaces Fp for all 1 ⩽ p ⩽ ∞, and extends this description to
+α+
+0 < p < 1 in a natural way.
+We prove a similar result for two-sided small Fock spaces.
+Theorem 2. Let 0 < p ⩽ ∞. A set Λ ⊂ C is complete interpolating for Fp if and only
+0 α
+if the following three conditions are satisfied:
+(i) Λ is d -separated.
+log
+In particular, we can enumerate Λ = (λ ) so that |λ | ⩽ |λ | and write
+k k∈Z k k+1
+λ
+k
+= e k+2
+2
+/
+α
+p+δkeiθ k, δ
+k
+,θ
+k
+∈ R.
+(ii) (δ ) ∈ ℓ∞(Z)
+k k∈Z
+(iii) Up to a shift in numeration there exists N ∈ N and ε > 0 such that
+(cid:12) (cid:12)
+(cid:12) 1 n+ (cid:88) N−1 (cid:12) 1
+sup(cid:12) δ (cid:12) ⩽ −ε.
+(cid:12)N k(cid:12) 2
+n∈Z(cid:12) (cid:12)
+k=n
+
+[PAGE 4]
+4 MIKHAIL MIRONOV
+Remark 1. Note that instead of saying that there exists a shift in numeration we can
+explicitly say that there exists m ∈ Z, N ∈ N and ε > 0 such that
+(cid:12) (cid:12)
+(cid:12) 1 n (cid:88) +N (cid:12) 1
+sup(cid:12) δ +m(cid:12) ⩽ −ε.
+(cid:12)N k (cid:12) 2
+n∈Z(cid:12) (cid:12)
+k=n+1
+Moreover, such an m, if it exists, is unique and, hence, the right shift in numeration is
+also unique.
+For 1 ⩽ p ⩽ ∞, one way to prove this theorem is to realize Fp as two copies of Fp
+α α+
+appropriately glued together. This allows one to obtain Theorem 2 from Theorem 1 by
+the means of Fredholm theory, see the argument in [BBG22, Theorem 1.3].
+In stark contrast to the Paley-Wiener case, there is no obstruction at p = 1, and
+the description even extends to p > 0; it also does not break down at p = ∞. This
+phenomenon is quite different from what happens in the Paley-Wiener spaces due to the
+difference in the behavior of the discrete Hilbert transform, see [Eof95].
+The author finds it quite curious that if 0 < p,q ⩽ ∞ are such that 2/p − 2/q is an
+integer, then, due to Theorem 2, complete interpolating sequences for Fp and Fq are
+α α
+exactly the same. We see that a certain type of periodicity in 2/p takes place in this
+description of complete interpolating sequences. In particular, a sequence is complete
+interpolating for F∞ if and only if it is complete interpolating for F2 if and only if it is
+α α
+complete interpolating for F1.
+α
+Notation. A ≲ B (equivalently B ≳ A) means that there is a constant C > 0 indepen-
+dent of the relevant variables such that A ⩽ CB. We write A ≍ B if both A ≲ B and
+A ≳ B.
+Organization of the paper. Section 2 contains preliminary results involving estimates
+of infinite products and the restriction operator on small Fock spaces. Section 3 and
+Section 4 are devoted to the proofs of Theorem 1 and Theorem 2 respectively.
+2. Preliminaries
+In this section, we establish several properties of small Fock spaces, as well as provide
+the necessary estimates for infinite products, which play a crucial role in the proofs of the
+main results.
+2.1. Canonical products estimates. Westartwithageneralestimateforthecanonical
+products of sequences that grow at least exponentially. It can be found in the proof of
+[BDHK15, Theorem 1.1]. We present a proof here for the reader’s convenience.
+Lemma 1. Let Λ ⊂ C be a d -separated sequence, enumerated (λ ) such that
+0 log n n⩾0
++
+|λ | ⩾ |λ |, then the canonical product
+n+1 n
+(cid:18) (cid:19)
+(cid:89) z
+G (z) = 1−
+Λ
+λ
+k⩾0 k
+satisfies the estimate
+n−1(cid:12) (cid:12)
+|z −λ n | (cid:89)(cid:12) z (cid:12)
+|G (z)| ≍ (cid:12) (cid:12),
+Λ
+|λ | (cid:12)λ (cid:12)
+n k
+k=0
+where λ is the d -closest point to z. Moreover, the multiplicative constants in this
+n log
+estimate are uniform as long as we bound the d -separation constant of Λ from 0.
+log
++
+
+[PAGE 5]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 5
+Remark 2. If we let z → λ , we get an estimate for the derivative of G :
+n Λ
+n−1(cid:12) (cid:12)
+|G′ (λ )| ≍
+1 (cid:89)(cid:12)
+(cid:12)
+λ n(cid:12)
+(cid:12).
+Λ n |λ | (cid:12)λ (cid:12)
+n k
+k=0
+Proof. Take the logarithm of |G (z)|:
+Λ
+(cid:12) (cid:12)
+(cid:88) (cid:12) z (cid:12)
+log|G (z)| = log(cid:12)1− (cid:12).
+Λ
+(cid:12) λ (cid:12)
+k⩾0 k
+We decompose the sum into three parts log|G (z)| = A+B +C, where
+Λ
+n−1 (cid:12) (cid:12) (cid:12) (cid:12) ∞ (cid:12) (cid:12)
+(cid:88) (cid:12) z (cid:12) (cid:12) z (cid:12) (cid:88) (cid:12) z (cid:12)
+A = log(cid:12)1− (cid:12), B = log(cid:12)1− (cid:12), C = log(cid:12)1− (cid:12).
+(cid:12) λ (cid:12) (cid:12) λ (cid:12) (cid:12) λ (cid:12)
+k n k
+k=0 k=n+1
+To complete the proof, it suffices to show that
+(cid:12) (cid:12)
+(cid:12) (cid:88) n−1 (cid:12) (cid:12) z (cid:12) (cid:12) (cid:12)
+(3) (cid:12)A+C − log(cid:12) (cid:12) (cid:12)
+(cid:12) (cid:12)λ (cid:12) (cid:12)
+(cid:12) k (cid:12)
+k=0
+is uniformly bounded.
+First, we claim that |C| is uniformly bounded. If we fix ε > 0, then for any t : 0 ⩽ |t| <
+1−ε we have |log(1+t)| ⩽ c |t| with some c > 1. To apply this asymptotic to C, note
+ε ε
+that since λ is the d -closest point to z, there exist N > 0 and ε > 0 depending only
+n log
+(cid:12) (cid:12)
+on the separation constant of Λ such that (cid:12) z (cid:12) < (1−ε)k−n−N, k > n+N. Therefore,
+(cid:12)λ (cid:12)
+k
+n+N (cid:12) (cid:12) (cid:12)(cid:12) ∞ (cid:12) (cid:12) n+N (cid:12) (cid:12) (cid:12)(cid:12)
+|C| ⩽ (cid:88) (cid:12) (cid:12)log (cid:12) (cid:12)1− z (cid:12) (cid:12) (cid:12) (cid:12)+c (cid:88) (cid:12) (cid:12) z (cid:12) (cid:12) ⩽ (cid:88) (cid:12) (cid:12)log (cid:12) (cid:12)1− z (cid:12) (cid:12) (cid:12) (cid:12)+ c ε (1−ε) .
+ε
+(cid:12) (cid:12) λ (cid:12)(cid:12) (cid:12)λ (cid:12) (cid:12) (cid:12) λ (cid:12)(cid:12) ε
+k k k
+k=n+1 k=n+N+1 k=n+1
+(cid:12) (cid:12)
+Finally, note that for n+1 ⩽ k ⩽ n+N, (cid:12)1− z (cid:12) is uniformly bounded away from 0 and
+(cid:12) λ (cid:12)
+k
+∞. Thus, |C| is uniformly bounded as we claimed.
+Now, the second claim is that
+(cid:12) (cid:12)
+(cid:12) (cid:88) n−1 (cid:12) (cid:12) z (cid:12) (cid:12) (cid:12)
+(cid:12)A− log(cid:12) (cid:12) (cid:12)
+(cid:12) (cid:12)λ (cid:12) (cid:12)
+(cid:12) k (cid:12)
+k=0
+is uniformly bounded. To this end, note that
+(cid:12) (cid:12) (cid:12) (cid:12)
+(cid:12) (cid:12)A− (cid:88) n−1 log (cid:12) (cid:12) (cid:12) z (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) = (cid:12) (cid:12) (cid:88) n−1 log (cid:12) (cid:12) (cid:12)1− λ k (cid:12) (cid:12) (cid:12) (cid:12) (cid:12),
+(cid:12) (cid:12)λ (cid:12) (cid:12) (cid:12) (cid:12) z (cid:12) (cid:12)
+(cid:12) k (cid:12) (cid:12) (cid:12)
+k=0 k=0
+which is uniformly bounded by the same argument that we used for C.
+We conclude that (3) is uniformly bounded and the lemma is proven. ■
+For a sequence Λ that resembles a geometric sequence more closely, we can get a finer
+estimate. The following lemma is essentially a perturbed version of [BL10, Lemma 2.6].
+Lemma 2. Let Λ ⊂ C be a d -separated sequence, enumerated (λ ) such that
+0 log n n⩾0
++
+|λ
+n+1
+| ⩾ |λ
+n
+|. Moreover, λ
+n
+= e n+
+2α
+δneiθn, δ
+n
+,θ
+n
+∈ R with (δ
+n
+)
+n⩾0
+∈ ℓ∞(N
+0
+). Then we
+have the estimate
+eφ(z)dist(z,Λ)
+|G (z)| ≍ ,
+Λ (1+|z|) 1 2 + n+ 1 1 (cid:80)n k=0 δ k
+where λ is the d -closest point to z and φ(z) = αlog2 |z|.
+n log +
+
+[PAGE 6]
+6 MIKHAIL MIRONOV
+Proof. The desired estimate holds for |z| < r with any fixed r > 0. Hence, it is enough
+to prove
+eφ(z)dist(z,Λ)
+|G (z)| ≍ , |z| ⩾ r,
+Λ |z| 1 2 + n+ 1 1 (cid:80)n k=0 δ k
+where r > 1 is chosen so that n ⩾ 1 for any z : |z| ⩾ r. Let us proceed to the proof.
+Lemma 1 gives us
+n−1(cid:12) (cid:12)
+|z −λ n | (cid:89)(cid:12) z (cid:12)
+|G (z)| ≍ (cid:12) (cid:12).
+Λ
+|λ | (cid:12)λ (cid:12)
+n k
+k=0
+Since (δ ) ∈ ℓ∞(N ) we have dist(z,Λ) ≍ |z −λ |, so that
+n n⩾0 0 n
+n−1(cid:12) (cid:12)
+dist(z,Λ) (cid:89)(cid:12) z (cid:12)
+|G (z)| ≍ (cid:12) (cid:12).
+Λ
+|λ | (cid:12)λ (cid:12)
+n k
+k=0
+Thus, we need to show
+1 n (cid:89) −1(cid:12) (cid:12) (cid:12) z (cid:12) (cid:12) (cid:12) ≍ eφ(z) , |z| ⩾ r.
+|λ n | (cid:12)λ k (cid:12) |z| 1 2 + n+ 1 1 (cid:80)n k=0 δ k
+k=0
+We take the logarithm on both sides, so it remains to show the boundedness of
+(cid:12) (cid:12)
+(cid:12) (cid:88) n 1 log|z| (cid:88) n (cid:12)
+L = (cid:12)nlog|z|− log|λ |−φ(z)+ log|z|+ δ (cid:12).
+(cid:12) k 2 n+1 k(cid:12)
+(cid:12) (cid:12)
+k=0 k=0
+Indeed,
+(cid:12) (cid:12)
+(cid:12) (cid:88) n k +δ 1 log|z| (cid:88) n (cid:12)
+L = (cid:12)nlog|z|− k −αlog2|z|+ log|z|+ δ (cid:12)
+(cid:12) 2α 2 n+1 k(cid:12)
+(cid:12) (cid:12)
+k=0 k=0
+(cid:12) (cid:12)
+(cid:12) n(n+1) 1 (cid:88) n 1 log|z| (cid:88) n (cid:12)
+= (cid:12)nlog|z|− − δ −αlog2|z|+ log|z|+ δ (cid:12)
+(cid:12) 4α 2α k 2 n+1 k(cid:12)
+(cid:12) (cid:12)
+k=0 k=0
+(cid:12) (cid:32) (cid:33) (cid:12)
+(cid:12) (cid:16) n (cid:17)2 1 (cid:16) n (cid:17) 1 (cid:88) n (cid:18) n+1 (cid:19) (cid:12)
+= (cid:12)−α log|z|− + log|z|− + δ log|z|− (cid:12)
+(cid:12) 2α 2 2α n+1 k 2α (cid:12)
+(cid:12) (cid:12)
+k=0
+is bounded, since log|z|− n and 1 (cid:80)n δ are bounded due to (δ ) ∈ ℓ∞(N ). This
+2α n+1 k=0 k n n⩾0 0
+completes the proof. ■
+2.2. Evaluation estimates. The following lemma provides crucial estimates on the
+growth of functions in small Fock spaces.
+Lemma 3. We have the following estimates for the value at a point
+eφ(z)
+|f(z)| ≲ ∥f∥ , f ∈ Fp , z ∈ C,
+(1+|z|)2/p F α p + α+
+eφ(z)
+|f(z)| ≲ ∥f∥ , f ∈ Fp, z ∈ C ,
+|z|2/p Fα p α 0
+with φ(z) = αlog2 |z| and φ(z) = αlog2|z| respectively.
++
+The factors that appear in this lemma are exactly the weights in the definition of the
+restriction operators R , (1), (2). Moreover, considering f(z) = zn, it can be argued,
+Λ
+similarly to [BL10, Lemma 2.7], that these expressions are equivalent to the appropriate
+“norms” of the evaluation functionals in small Fock spaces.
+
+[PAGE 7]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 7
+Lemma 3 follows from the following more general result. It can be found in a similar
+form in [BDHK15, Lemma 2.1] and a more general form on the unit disc with the proof
+in [BDK07, Lemma 4.1].
+Lemma 4. For sufficiently small r > 0, and for any holomorphic function f, the following
+estimates hold:
+(1) For any z ∈ C , and any z ∈ C with d (z,z ) < r,
+0 0 0 log 0
+(cid:12) (cid:12)|f(z)|e−φ(z) −|f(z )|e−φ(z0) (cid:12) (cid:12) ≲ d (z,z ) max |f(w)e−φ(w)|.
+0 log 0
+d (z,w)<2r
+log
+(2)
+(cid:90)
+1
+|f(z)|e−φ(z) ≲ |f(w)|e−φ(w)dA(w).
+|z|2
+d (w,z)<r
+log
+The proof in [BDK07, Lemma 4.1] automatically implies the following.
+Remark 3. Let 0 < p < ∞ be arbitrary. For sufficiently small r > 0 and any holomorphic
+function g
+(cid:90)
+1
+|g(z)|pe−pφ(z) ≲ |g(w)|pe−pφ(w)dA(w).
+|z|2
+d (w,z)<r
+log
+Lemma 3 follows from this remark.
+3. Proof of Theorem 1
+The general idea is that the main arguments from [BDHK15, Theorems 1.1] and
+[Oma21, Theorem 1] remain valid even for 0 < p < 1. First, we prove the sufficiency
+of the conditions (i), (ii), (iii) and, second, we prove their necessity. Before proceeding to
+the proof, recall that in the one-sided context φ(z) stands for αlog2 |z|.
++
+3.1. Sufficiency. We need to prove that Λ satisfying properties (i), (ii), (iii) is complete
+interpolating for Fp . We first prove the simpler “complete” part and then tackle the
+α+
+more complicated “interpolating” part.
+3.1.1. Completeness. Let us show that any Λ that satisfies properties (i)-(iii) is a unique-
+ness set for Fp . We prove this by contradiction. Suppose that there is a non-zero
+α+
+function f ∈ Fp such that f| = 0. That implies a factorization f(z) = h(z)G (z) with
+α+ Λ Λ
+some entire function h(z) and the canonical product
+(cid:18) (cid:19)
+(cid:89) z
+G (z) = 1− .
+Λ
+λ
+k⩾0 k
+Lemma 2 gives us an estimate for |G | from below
+Λ
+eφ(z)dist(z,Λ)
+|G (z)| ≳ .
+Λ (1+|z|)1+2/p−ε
+Then, estimating f with Lemma 3, we get
+eφ(z) (1+|z|)1+2/p−ε (1+|z|)1−ε
+|h(z)| ≲ = .
+(1+|z|)2/p eφ(z)dist(z,Λ) dist(z,Λ)
+
+[PAGE 8]
+8 MIKHAIL MIRONOV
+We can consider contours C , n ⩾ 0 around 0 such that C ∩ enD = ∅ on which an
+n n
+estimate dist(z,Λ) ≳ 1+|z| holds. Hence, for a fixed z ∈ C, by the maximum principle,
+for large enough n we get
+(1+|w|)1−ε
+|h(z)| ≲ max ≲ e−εn.
+w∈Cn dist(w,Λ)
+Letting n tend to ∞, we conclude that h(z) = 0, which implies f = 0, a contradiction.
+3.1.2. Base sequence. Before going into the proof of the interpolating property for an
+arbitrary Λ, let us analyze the base unperturbed sequence
+(cid:16) (cid:17)
+k+2/p
+Γ = (γ ) = e .
+k k⩾0 2α
+k⩾0
+The respective generating function is
+(cid:18) (cid:19)
+(cid:89) z
+G (z) = 1− .
+Γ
+γ
+k⩾0 k
+Proposition 1. The sequence Γ is complete interpolating for Fp . Moreover, it stays
+α+
+complete interpolating even if we change the phases of (γ ) in any way.
+k k⩾0
+Proof. Note that we have already proven the fact that Γ is a uniqueness set for Fp , since
+α+
+Γ is Λ with all δ = 0. Hence, we need to prove that Γ is an interpolating sequence for
+k
+Fp .
+α+
+For k ⩾ 0 set
+G (z)
+Γ
+g (z) = .
+k G′ (γ )(z −γ )
+Γ k k
+Suppose that we have a sequence (c ) ∈ ℓp(N ). We claim that
+k k⩾0 0
+(cid:88)
+(4) f(z) = c (1+|γ |)−2/peφ(γ k )g (z)
+k k k
+k⩾0
+belongs to Fp and interpolates this sequence c in the sense that (R f)(γ ) = c , k ⩾ 0.
+α+ Γ k k
+We prove this claim. First, we estimate |G | using Lemma 2:
+Γ
+eφ(z)dist(z,Γ)
+(5) |G (z)| ≍ , z ∈ C,
+Γ (1+|z|)1/2+2/p
+and, in particular,
+eφ(γ)
+(6) |G′ (γ)| ≍ , γ ∈ Γ.
+Γ (1+|γ|)1/2+2/p
+From (6) it follows that the series (4) converges absolutely and is bounded for bounded
+z, hence f is a well-defined entire function. Moreover, from the definition of g , k ⩾ 0 we
+k
+conclude f(γ ) = c . Thus, it remains to show that f ∈ Fp . For p ⩾ 1, this was shown
+k k α+
+in [Oma21, Theorem 2.6]. Here, we first present the argument for 0 < p < 1 and then
+for the sake of completeness provide a short proof for p ⩾ 1. For 0 < p < 1 we can use
+sub-additivity |x+y|p ⩽ |x|p +|y|p to get an estimate
+(cid:90) (cid:90)
+(cid:88)
+∥f∥p = |f(z)|pe−pφ(z)dA(z) ⩽ |c |p (1+|γ |)−2epφ(γ k )|g (z)|pe−pφ(z)dA(z).
+Fp k k k
+α+
+C
+k⩾0
+C
+Thus, to show f ∈ Fp it is sufficient to prove
+α+
+(cid:90)
+I := (1+|γ |)−2epφ(γ k )|g (z)|pe−pφ(z)dA(z) ≲ 1.
+k k k
+C
+
+[PAGE 9]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 9
+Using (5) and (6) to estimate g (z) we get
+k
+dist(z,Γ)eφ(z) (1+|γ |)1/2+2/p
+k
+(7) |g (z)| ≍ ,
+k (1+|z|)1/2+2/p|z −γ k | eφ(γ k )
+hence,
+dist(z,Γ)p(1+|γ |)p/2
+(1+|γ |)−2epφ(γ k )|g (z)|pe−pφ(z) ≍ k ,
+k k (1+|z|)p/2+2|z −γ |p
+k
+which implies
+(cid:90) dist(z,Γ)p(1+|γ |)p/2
+k
+I ≍ dA(z).
+k (1+|z|)p/2+2|z −γ |p
+k
+C
+To estimate this integral, we partition the complex plane C into two parts D = {z : |z| <
+1
+|γ |/2}, D = {z : |γ |/2 ⩽ |z|}, which decomposes I into the sum of respective integrals
+k 2 k k
+I = I(1) +I(2). We then estimate each of them separately:
+k k k
+|γ |/2
+(cid:90) (1+|z|)p(1+|γ |)p/2 (cid:90)k
+I(1) ≍ k dA(z) ≍ (1+|γ |)−p/2 (1+r)p/2−2rdr ≲ 1,
+k (1+|z|)p/2+2(1+|γ |)p k
+k
+|z|<|γ |/2 0
+k
+∞
+(cid:90) (1+|γ |)p/2 (cid:90)
+I(2) ≲ k dA(z) ≍ (1+|γ |)p/2 (1+r)−p/2−2rdr ≲ 1.
+k (1+|z|)p/2+2 k
+|γ |/2⩽|z| |γ |/2
+k k
+We conclude that I ≲ 1, and so f ∈ Fp , which completes the proof for the case
+k α+
+0 < p < 1.
+Now, let us provide an outline for the proof in the case p ⩾ 1. Since we do not have
+sub-additivity, the approach is slightly different. We bound |f(z)| given by (4), using the
+estimate on |g (z)| (7) that is valid for all p ⩾ 0:
+k
+(cid:88) dist(z,Γ)(1+|γ |)1/2
+(8) |f(z)|e−φ(z) ≲ |c | k ,
+k (1+|z|)1/2+2/p|z −γ |
+k⩾0 k
+We claim that
+(cid:88) dist(z,Γ)(1+|γ |)1/2
+k
+(9) ≍ 1.
+(1+|z|)1/2|z −γ |
+k⩾0 k
+The fact that this sum is ≳ 1 is evident by considering the d -closest to z point γ and
+log n
+taking only the k = n term. Then, the bound ≲ 1 follows from dist(z,Γ) ≲ 1+|z| and
+considering separately the sum for k ⩽ n and k > n, estimating |z − γ | ≍ 1 + |z| and
+k
+1 + |γ |, respectively. For p = ∞, (9) directly gives f ∈ Fp . For 1 ⩽ p < ∞, we use
+k α+
+Jensen’s inequality to estimate |f(z)|p:
+(cid:88) dist(z,Γ)(1+|γ |)1/2
+|f(z)|pe−pφ(z) ≲ |c |p(1+|z|)−2 k ,
+k (1+|z|)1/2|z −γ |
+k⩾0 k
+from where we get
+(cid:90) (cid:88) (cid:90) dist(z,Γ)(1+|γ |)1/2
+∥f∥p = |f(z)|pe−pφ(z)dA(z) ≲ |c |p k dA(z).
+Fp k (1+|z|)5/2|z −γ |
+α+
+C
+k⩾0
+C
+k
+Thus, if we define
+(cid:90) dist(z,Γ)(1+|γ |)1/2
+k
+I = dA(z),
+k (1+|z|)5/2|z −γ |
+k
+C
+
+[PAGE 10]
+10 MIKHAIL MIRONOV
+it is sufficient to prove I ≲ 1. The idea is the same as before; we partition the complex
+k
+plane C into two parts D = {z : |z| < |γ |/2}, D = {z : |γ |/2 ⩽ |z|}, and estimate
+1 k 2 k
+dist(z,Γ) ≲ 1+|z| on D and dist(z,Γ) ≲ 1 on D . Integrating separately over D and D
+|z−γ | 1+|γ | 1 |z−γ | 2 1 2
+k k k
+with these estimates we get I ≲ 1. This completes the proof in the case 1 ⩽ p ⩽ ∞.
+k
+We have proven that Γ is complete interpolating for Fp . Finally, note that we are free
+α+
+to add any phases to γ without affecting the proof. ■
+k
+3.1.3. Interpolation. Now, let us prove that an arbitrary Λ satisfying properties (i)-(iii)
+is also interpolating for Fp . Notice that since Λ is d -separated, by Remark 3 the
+α+ log +
+restriction operator R : Fp → ℓp(Λ) is bounded. Consider
+Λ α+
+G (z)
+Λ
+g (z) = .
+k G′ (λ )(z −λ )
+Λ k k
+By Lemma 2 and property (iii) we have
+eφ(z)dist(z,Λ) eφ(z)dist(z,Λ)
+≲ |G (z)| ≲ , z ∈ C,
+(1+|z|)1+2/p−ε Λ (1+|z|)2/p+ε
+(10) eφ(λ)(1+|λ|)−1−2/p+ε ≲ |G′ (λ)| ≲ eφ(λ)(1+|λ|)−2/p−ε, λ ∈ Λ.
+Λ
+which implies that for a fixed k ⩾ 0 we can estimate |g (z)e−φ(z)| ≲ (1+|z|)−2/p−ε, z ∈ C.
+k
+In particular, g ∈ Fp . This means that we can interpolate finite sequences c ∈ ℓp(N )
+k α+ 0
+by finite linear combinations of functions g as follows:
+k
+(cid:88)
+f(z) = c (1+|λ |)−2/peφ(λ k )g (z).
+k k k
+k⩾0
+Suppose that we can prove stability on finite sequences, i.e., ∥f∥ ≲ ∥c∥. Then by passing
+to the limit, which exists and is an entire function by (10), and using Fatou’s lemma, we
+get the desired interpolation property for Λ.
+Now, let us prove stability on finite sequences. The main idea is to use the already
+provenProposition1whichsaysthatΓiscompleteinterpolatingforFp . Thismeansthat
+α+
+instead of proving ∥f∥ ≲ ∥c∥ for finite sequences c, we can prove ∥R f∥ ≲ ∥c∥ for finite
+Γ
+sequences c. This is equivalent to proving the continuity of the Hilbert transform-type
+operator T : ℓp(N ) → ℓp(N )
+0 0
+(cid:88)
+(cid:18)
+1+|γ |
+(cid:19)2/p
+G (γ ) (cid:88)
+(11) (Tc) = m eφ(λ k )−φ(γm) Λ m c = T c ,
+m 1+|λ | G′ (λ )(γ −λ ) k mk k
+k⩾0 k Λ k m k k⩾0
+where (T ) is the matrix corresponding to T. To understand T, we consider the
+mk m,k⩾0
+matrix elements.
+|T | ≍ (cid:12) (cid:12) (cid:12) γ m (cid:12) (cid:12) (cid:12) 2/p eφ(λ k )−φ(γm) (cid:12) (cid:12) (cid:12) G Λ (γ m ) (cid:12) (cid:12) (cid:12).
+mk (cid:12)λ (cid:12) (cid:12)G′ (λ )(γ −λ )(cid:12)
+k Λ k m k
+It follows from Lemma 1 and property (ii) that
+m−1
+dist(γ ,Λ) (cid:89) |γ |
+m m
+|G (γ )| ≍ ,
+Λ m
+|γ | |λ |
+m j
+j=0
+k−1
+1 (cid:89) |λ |
+|G′ (λ )| ≍ k .
+Λ k |λ | |λ |
+k j
+j=0
+
+[PAGE 11]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 11
+Thus, we estimate
+|T | ≍ eφ(λ k )−φ(γm) (cid:12) (cid:12) (cid:12) γ m (cid:12) (cid:12) (cid:12) 2/p−1 dist(γ m ,Λ) m (cid:89) −1 |γ m | k (cid:89) −1 |λ j | .
+mk
+(cid:12)λ (cid:12) |γ −λ | |λ | |λ |
+k m k j k
+j=0 j=0
+Since Λ is fixed, let us choose phases for Γ in such a way that dist(γ ,Λ) ≍ |γ |. Then
+m m
+we get
+
+1, m = k,
+
+
+(12) |T mk | ≍ e4
+1
+α
+(−(m−k)−2(cid:80)m
+j=
+−
+k
+1δj )
+, m > k,
+ e4 1 α (−(k−m)+2(cid:80)k j= − m 1 δj ) , m < k.
+Finally, due to property (iii), there exists a sufficiently large M > 0 such that
+(cid:12) (cid:12)
+(cid:12)m (cid:88) −1 (cid:12) (cid:18) 1 ε (cid:19)
+(cid:12) δ (cid:12) ⩽ − (m−k), m−k ⩾ M,
+(cid:12) j(cid:12) 2 2
+(cid:12) (cid:12)
+j=k
+which means that
+|T | ≲ e− ε |m−k|, m,k ⩾ 0.
+mk 4α
+It follows that the operator T is continuous from ℓp(N ) onto itself, which is what we
+0
+needed to complete the proof.
+3.2. Necessity. Suppose that Λ is complete interpolating. We prove properties (i), (ii),
+(iii).
+3.2.1. Property (i). Suppose that Λ is not d -separated and let us arrive at a contra-
+log
+diction. First, we show that Λ ∩ rD is Euclide + an separated. If not, there is a sequence
+of distinct point pairs λ ,λ ∈ Λ ∩ rD such that |λ − λ | → 0. Consider f to
+nj mj nj mj j
+be the unique solution to the interpolation problem f(λ) = δ , so that ∥f ∥ ≲ 1.
+λ,λnj j F
+α
+p
++
+Evaluating f at the points λ ,λ and taking j → ∞ we arrive at a contradiction to the
+j nj mj
+fact that |f′| ≲ ∥f∥ inside rD, which follows from the mean value property. A similar
+Fp
+α+
+argument shows that Λ \ rD is d -separated. We consider a sequence of distinct point
+log
+pairs λ ,λ ∈ Λ \ rD such that d (λ ,λ ) → 0. Consider f to be the solution to
+nj mj log nj mj j
+the interpolation problem f(λ) = eφ(λ)|λ|−2/pδ , so that ∥f ∥ ≲ 1. Evaluating f
+λ,λnj j F
+α
+p
++
+j
+at the points λ ,λ and taking j → ∞ we arrive at a contradiction to Lemma 4.
+nj mj
+Hence, we have property (i) and so we can enumerate Λ = (λ ) so that |λ | ⩽ |λ |
+k k⩾0 k k+1
+and write
+λ
+k
+= e k+2
+2
+/
+α
+p+δkeiθ k, δ
+k
+,θ
+k
+∈ R.
+Finally, property (i) allows us to choose phases for Γ in such a way that d (λ ,Γ) ≍ 1.
+log k
+3.2.2. Property (ii). For property (ii) we need to show that (δ ) ∈ ℓ∞(N ). Since Λ is
+k k⩾0 0
+complete interpolating that implies that for any k ⩾ 0 there exists g ∈ Fp that uniquely
+k α+
+interpolates g (λ ) = δ , j ⩾ 0, moreover ∥g ∥p ≍ (1+|λ |)2e−pφ(λ k ). It follows from
+k j k,j k Fp k
+α+
+Lemma 3 that g is of order 0, therefore, by the Hadamard factorization theorem, we have
+k
+(cid:18) (cid:19)
+(cid:89) z
+g (z) = 1− .
+k
+λ
+j⩾0,j̸=k j
+In other words,
+G (z)
+Λ
+(13) g (z) = .
+k G′ (λ )(z −λ )
+Λ k k
+
+[PAGE 12]
+12 MIKHAIL MIRONOV
+Now, for contradiction, suppose that δ is not bounded. Then there exists a subsequence
+k
+k such that |δ | → ∞. If we let γ ∈ Γ be the d -closest point to λ , then we get
+j kj mj log kj
+|m − k | → ∞. Our next step is to study the behavior of |g (γ )|. It follows from
+j j kj mj
+Lemma 1 and property (i) that
+|G (γ )| ≍
+k
+(cid:89)
+j−1
+|γ mj |
+,
+Λ mj
+|λ |
+l
+l=0
+|G′ (λ )| ≍ 1
+k
+(cid:89)
+j−1
+|λ kj | .
+Λ kj |λ | |λ |
+kj
+l=0
+l
+From this it follows that
+|g kj (γ mj )| ≍
+(cid:12)
+(cid:12) (cid:12)
+(cid:12)
+γ
+λ
+mj
+(cid:12)
+(cid:12) (cid:12)
+(cid:12)
+kj
+≍ e4 1 α 2kj(mj−kj−δ kj ).
+kj
+At the same time, by Lemma 3, we have
+|g kj (γ mj )| ≲ | e γ φ(γm |2 j / ) p ∥g kj ∥ F α p + ≍ eφ(γmj )−φ(λ kj ) ≍ e4 1 α ((mj+2/p)2−(kj+δ kj +2/p)2) .
+mj
+Combining these two estimates, we get
+(14) e4 1 α (mj−kj−δ kj )(kj−mj−δ kj −4/p) ≲ 1.
+By choosing a subsequence of δ , we can assume that δ → ∞ or δ → −∞. In the case
+kj kj kj
+δ → ∞ we get k −m −δ −4/p → −∞. So, it is enough to decrease all m by one
+kj j j kj j
+sufficiently large integer to get m − k − δ ⩽ −1 to arrive at a contradiction to (14).
+j j kj
+Similarly, in the case δ → −∞, we get k −m −δ −4/p → ∞. So, increasing all m
+kj j j kj j
+by one sufficiently large integer to get m −k −δ ⩾ 1 gives us a contradiction to (14).
+j j kj
+We conclude that δ has to be bounded, which is exactly property (ii).
+k
+3.2.3. Property (iii). Finally, let us prove property (iii). Suppose that it does not hold,
+i.e., for every N > 0
+(cid:12) (cid:12)
+(cid:12) 1 n+ (cid:88) N−1 (cid:12) 1
+sup(cid:12) δ (cid:12) = +ε ,
+n⩾0 (cid:12) (cid:12) N k(cid:12) (cid:12) 2 N
+k=n
+with ε ⩾ 0. Consider again the operator T as in (11). Since Λ is complete interpolating,
+N
+T must be continuous. Moreover, because we established property (ii), the estimate (12)
+holds true, i.e.,
+
+1, m = k,
+
+
+|T mk | ≍ e4
+1
+α
+(−(m−k)−2(cid:80)m
+j=
+−
+k
+1δj )
+, m > k,
+ e4 1 α (−(k−m)+2(cid:80)k j= − m 1 δj ) , m < k.
+First, we show that Nε must be bounded. Suppose that it is not; this means that there
+N
+exists a sequence N such that N ε → ∞. By the definition of ε we can find n such
+j j Nj N j
+that
+(cid:12) (cid:12)
+(cid:12)
+(cid:12) (cid:12) 1
+nj+
+(cid:88)
+Nj−1
+δ
+(cid:12)
+(cid:12) (cid:12) ⩾ 1 +ε − 1 .
+(cid:12)N
+k
+(cid:12) 2
+Nj
+N
+j j
+(cid:12) k=nj (cid:12)
+Considering m = n and k = n +N , we get
+j j j j j
+max(|T mjkj |,|T kjmj |) ≳ e4 1 α (cid:16) −Nj+2|(cid:80)n r= j+ nj Nj−1 δr| (cid:17) ⩾ e Njε 2 N α j −1 → ∞.
+This means that in the matrix (T ) there is a sequence of elements that grows
+mk m,k⩾0
+unboundedly, in contradiction to the fact that T must be a continuous operator on ℓp(N ).
+0
+
+[PAGE 13]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 13
+We conclude that Nε has to be bounded. It remains to see that we cannot have ε ⩾ 0
+N N
+for all N. Consider a sequence N → ∞, we can find n such that
+j j
+(cid:12) (cid:12)
+(cid:12)
+(cid:12) (cid:12) 1
+nj+
+(cid:88)
+Nj−1
+δ
+(cid:12)
+(cid:12) (cid:12) ⩾ 1 +ε − 1 .
+(cid:12)N
+k
+(cid:12) 2
+Nj
+N
+j j
+(cid:12) k=nj (cid:12)
+If we have
+1
+nj+
+(cid:88)
+Nj−1
+1 1
+δ ⩾ +ε − ,
+N
+k
+2
+Nj
+N
+j j
+k=nj
+then for 0 < K < N we get
+j
+(cid:12) (cid:12)
+nj+
+(cid:88)
+Nj−1
+δ ⩾
+nj+
+(cid:88)
+Nj−1
+δ −
+(cid:12)
+(cid:12) (cid:12)
+nj
+(cid:88)
++K−1
+δ
+(cid:12)
+(cid:12) (cid:12) ⩾ N j −K +N ε −Kε −1.
+r r
+(cid:12)
+r
+(cid:12) 2
+j Nj K
+r=nj+K r=nj (cid:12) r=nj (cid:12)
+Thus,
+|T mk | ≳ e2 1 α (NjεNj −KεK−1) ≳ 1,
+for k = n +N and m = n +K with 0 < K < N , i.e., we get a part of the column of
+j j j j
+(T ) with elements bounded away from 0. Similarly, if
+mk m,k⩾0
+1
+nj+
+(cid:88)
+Nj−1
+1 1
+δ ⩽ − −ε + ,
+N
+k
+2
+Nj
+N
+j j
+k=nj
+we get
+|T mk | ≳ e2 1 α (NjεNj −KεK−1) ≳ 1,
+for m = n + N and k = n + K with 0 < K < N , i.e., we get a part of the row of
+j j j j
+(T ) with elements bounded away from 0. In conclusion, we get increasingly long
+mk m,k⩾0
+parts of the rows and columns of (T ) with coefficients uniformly bounded away
+mk m,k⩾0
+from 0, which contradicts the continuity of T on ℓp(N ). This completes the proof of
+0
+Theorem 1. ■
+4. Proof of Theorem 2
+The proof of this theorem follows the same path as the proof of Theorem 1. We go
+over the steps of the proof, highlight the differences, and dive into the details only if the
+difference is major. Recall that in the two-sided context φ(z) stands for αlog2|z|.
+4.1. Sufficiency.
+4.1.1. Completeness. We prove by contradiction that any Λ satisfying properties (i)-(iii)
+is a uniqueness set for Fp. Suppose that there is a non-zero function f ∈ Fp such that
+α α
+f| = 0. As before, we have f(z) = h(z)G (z) except that now with some h ∈ Hol(C )
+Λ Λ 0
+and the canonical product
+(cid:18) (cid:19) (cid:18) (cid:19)
+(cid:89) λ (cid:89) z
+−m
+(15) G (z) = 1− 1− .
+Λ
+z λ
+m⩾1 k⩾0 k
+Lemma 2 with property (iii) gives us
+eφ(z)dist(z,Λ)
+|G (z)| ≳ ,
+Λ |z|1+2/p−ε
+
+[PAGE 14]
+14 MIKHAIL MIRONOV
+and, estimating f with Lemma 3, we get
+|z|1−ε
+|h(z)| ≲ .
+dist(z,Λ)
+Sincehisnotentire,thistimewewillhavetoconsidertwocollectionsofcontoursgoingto0
+and ∞ respectively. We consider contours C ,C′, n ⩾ 0 around 0 such that C ∩enD = ∅
+n n n
+and C′ ⊂ e−nD, e−n−1D∩C′ = ∅, on which an estimate dist(z,Λ) ≳ |z| holds. First, let
+n n
+us show that h does not have a singularity at 0. Consider z : e−n−1 ⩽ |z| < e−n, by the
+maximum principle we get
+|h(z)| ⩽ max |h(w)| ≲ max |w|−ε ⩽ eε(n+1) ≍ |z|−ε.
+w∈C′ ∪C′ w∈C′ ∪C′
+n−1 n+1 n−1 n+1
+This implies that zh(z) is analytic at 0 and vanishes there, which in turn means that h(z)
+is analytic at 0.
+Now that we know that h is entire, the end of the proof is exactly the same. For z ∈ C,
+by the maximum principle, for large enough n we get
+|w|ε
+|h(z)| ≲ max ≲ e−εn.
+w∈Cn dist(w,Λ)
+Letting n tend to ∞, we conclude that h(z) = 0, which implies f = 0, a contradiction.
+4.1.2. Base sequence. In this case, the base unperturbed sequence and its generating
+functions are
+(cid:16) (cid:17)
+k+2/p
+Γ = (γ ) = e ,
+k k∈Z 2α
+k∈Z
+(cid:18) (cid:19)
+(cid:89) (cid:16) γ (cid:17)(cid:89) z
+−m
+G (z) = 1− 1− .
+Γ
+z γ
+m⩾1 k⩾0 k
+Proposition 2. The sequence Γ is complete interpolating for Fp. Moreover, it stays
+α
+complete interpolating even if we change the phases of (γ ) in any way.
+k k∈Z
+Proof. We again only need to prove that Γ is interpolating for Fp. For k ∈ Z set
+α
+G (z)
+Γ
+g (z) = .
+k G′ (γ )(z −γ )
+Γ k k
+We prove that
+(cid:88)
+(16) f(z) = c |γ |−2/peφ(γ k )g (z)
+k k k
+k∈Z
+belongs to Fp and interpolates an arbitrary sequence (c ) ∈ ℓp(Z), i.e., R f = c. We
+α k k∈Z Γ
+estimate |G | using Lemma 2:
+Γ
+eφ(z)dist(z,Γ)
+(17) |G (z)| ≍ , z ∈ C ,
+Γ |z|1/2+2/p 0
+eφ(γ)
+(18) |G′ (γ)| ≍ , γ ∈ Γ.
+Γ |γ|1/2+2/p
+As before f is a well-defined entire function by (18), f(γ ) = c . Thus, it remains to
+k k
+show that f ∈ Fp. Similarly to the one-sided case, we separate two cases: 0 < p < 1 and
+α
+1 ⩽ p ⩽ ∞. For 0 < p < 1
+(cid:90) (cid:90)
+(cid:88)
+∥f∥p = |f(z)|pe−pφ(z)dA(z) ⩽ |c |p |γ |−2epφ(γ k )|g (z)|pe−pφ(z)dA(z).
+Fα p k k k
+C
+k∈Z
+C
+0 0
+
+[PAGE 15]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 15
+Thus, to show f ∈ Fp it is sufficient to prove
+α
+(cid:90)
+I := |γ |−2epφ(γ k )|g (z)|pe−pφ(z)dA(z) ≲ 1.
+k k k
+C
+0
+Using (17) and (18) to estimate g (z) we get
+k
+(cid:90) dist(z,Γ)p|γ |p/2
+k
+I ≍ dA(z).
+k |z|p/2+2|z −γ |p
+k
+C
+0
+We partition C into two parts D = {z : 0 < |z| < |γ |/2}, D = {z : |γ |/2 ⩽ |z|}, which
+0 1 k 2 k
+decomposes I into the sum of respective integrals I = I(1)+I(2). We then estimate each
+k k k k
+of them separately:
+|γ |/2
+(cid:90) |z|p|γ |p/2 (cid:90)k
+I(1) ≍ k dA(z) ≍ |γ |−p/2 rp/2−2rdr ≲ 1,
+k |z|p/2+2|γ |p k
+k
+0<|z|<|γ |/2 0
+k
+∞
+(cid:90) |γ |p/2 (cid:90)
+I(2) ≲ k dA(z) ≍ |γ |p/2 r−p/2−2rdr ≲ 1.
+k |z|p/2+2 k
+|γ |/2⩽|z| |γ |/2
+k k
+We conclude that I ≲ 1, and so f ∈ Fp, which completes the 0 < p < 1 case.
+k α
+For p ⩾ 1, we bound |f(z)| as
+(cid:88) dist(z,Γ)|γ |1/2
+|f(z)|e−φ(z) ≲ |c | k .
+k |z|1/2+2/p|z −γ |
+k∈Z k
+The fact that
+(cid:88) dist(z,Γ)|γ |1/2
+k
+≍ 1
+|z|1/2|z −γ |
+k∈Z k
+similarly follows by considering the d -closest to z point γ and separating the sum into
+log n
+two parts k ⩽ n and k > n. For p = ∞, we immediately get f ∈ Fp. For 1 ⩽ p < ∞, we
+α
+use the Jensen’s inequality to estimate ∥f∥p :
+Fα p
+(cid:90) (cid:88) (cid:90) dist(z,Γ)|γ |1/2
+∥f∥p = |f(z)|pe−pφ(z)dA(z) ≲ |c |p k dA(z).
+Fα p
+C
+k∈Z
+k
+C
+|z|5/2|z −γ
+k
+|
+0 0
+We define
+(cid:90) dist(z,Γ)|γ |1/2
+k
+I = dA(z),
+k |z|5/2|z −γ |
+k
+C
+0
+and prove I ≲ 1. In a similar manner, we partition C into two parts D = {z : 0 <
+k 0 1
+|z| < |γ |/2}, D = {z : |γ |/2 ⩽ |z|}, and estimate dist(z,Γ) ≲ |z| on D and dist(z,Γ) ≲ 1
+k 2 k |z−γ | |γ | 1 |z−γ |
+k k k
+on D . Integrating separately over D and D with these estimates we get I ≲ 1. This
+2 1 2 k
+completes the proof in the case 1 ⩽ p ⩽ ∞.
+We have proven that Γ is complete interpolating for Fp. Note that adding phases to Γ
+α
+does not affect the proof. ■
+
+[PAGE 16]
+16 MIKHAIL MIRONOV
+4.1.3. Interpolation. We prove that Λ satisfying properties (i)-(iii) is also interpolating
+for Fp. Since Λ is d -separated, by Remark 3 the restriction operator R is bounded.
+α log Λ
+Consider
+G (z)
+Λ
+g (z) = .
+k G′ (λ )(z −λ )
+Λ k k
+By Lemma 2 and property (iii) we have
+eφ(z)dist(z,Λ) eφ(z)dist(z,Λ)
+≲ |G (z)| ≲ , z ∈ C ,
+|z|1+2/p−ε Λ |z|2/p+ε 0
+eφ(λ)|λ|−1−2/p+ε ≲ |G′ (λ)| ≲ eφ(λ)|λ|−2/p−ε, λ ∈ Λ.
+Λ
+This implies g ∈ Fp, so we can interpolate finite sequences c ∈ ℓp(Z) by finite linear
+k α
+combinations as follows:
+(cid:88)
+f(z) = c |λ |−2/peφ(λ k )g (z).
+k k k
+k∈Z
+It is sufficient to prove stability on finite sequences. This is equivalent to proving the
+continuity of the Hilbert transform-type operator T : ℓp(Z) → ℓp(Z)
+(19) (Tc) = (cid:88) (cid:12) (cid:12) (cid:12) γ m (cid:12) (cid:12) (cid:12) 2/p eφ(λ k )−φ(γm) G Λ (γ m ) c = (cid:88) T c ,
+m (cid:12)λ (cid:12) G′ (λ )(γ −λ ) k mk k
+k∈Z k Λ k m k k∈Z
+|T | = (cid:12) (cid:12) (cid:12) γ m (cid:12) (cid:12) (cid:12) 2/p eφ(λ k )−φ(γm) (cid:12) (cid:12) (cid:12) G Λ (γ m ) (cid:12) (cid:12) (cid:12).
+mk (cid:12)λ (cid:12) (cid:12)G′ (λ )(γ −λ )(cid:12)
+k Λ k m k
+Lemma 1 and property (ii) give us
+m−1
+dist(γ ,Λ) (cid:89) |γ |
+|G (γ )| ≍ m m , m ⩾ 0,
+Λ m
+|γ | |λ |
+m j
+j=0
+m
+dist(γ ,Λ) (cid:89) |λ |
+|G (γ )| ≍ −m −j , m ⩾ 1,
+Λ −m
+|γ | |γ |
+−m −m
+j=1
+k−1
+1 (cid:89) |λ |
+|G′ (λ )| ≍ k , k ⩾ 0,
+Λ k |λ | |λ |
+k j
+j=0
+k
+1 (cid:89) |λ |
+|G′ (λ )| ≍ −j , k ⩾ 1.
+Λ −k |λ | |λ |
+−k −k
+j=1
+Thus, we estimate
+|T | ≍ eφ(λ k )−φ(γm) (cid:12) (cid:12) (cid:12) γ m (cid:12) (cid:12) (cid:12) 2/p−1 dist(γ m ,Λ) |γ |m|λ |−kP ,
+mk m k mk
+(cid:12)λ (cid:12) |γ −λ |
+k m k
+where
+(cid:81)k−1
+|λ |, m < k,
+  j=m j
+P = 1, m = k,
+mk
+  (cid:81)m−1|λ |−1, m > k.
+j=k j
+We choose phases for Γ so that dist(γ ,Λ) ≍ |γ | and get
+m m
+  e4 1 α (−(k−m)+2(cid:80)k j= − m 1 δj ) , m < k,
+
+(20) |T | ≍ 1, m = k,
+mk
+ e4 1 α (−(m−k)−2(cid:80)m j= − k 1δj ) , m > k.
+
+[PAGE 17]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 17
+Due to property (iii) we obtain
+|T | ≲ e− ε |m−k|, m,k ∈ Z.
+mk 4α
+Thus, the operator T is continuous from ℓp(Z) onto itself, which completes the proof.
+4.2. Necessity. Suppose that Λ is complete interpolating.
+4.2.1. Property (i). We only need the second part of the argument for the two-sided
+case. Suppose that Λ is not d -separated and let us get a contradiction. We consider a
+log
+sequence of distinct point pairs λ ,λ ∈ Λ such that d (λ ,λ ) → 0. Consider f to
+nj mj log nj mj j
+be the solution to the interpolation problem f(λ) = eφ(λ)|λ|−2/pδ , so that ∥f ∥ ≲ 1.
+λ,λnj j Fα p
+Evaluating f at the points λ ,λ and taking j → ∞, we arrive at a contradiction to
+j nj mj
+Lemma 4.
+Hence, we have property (i) and so we can enumerate Λ = (λ ) so that |λ | ⩽ |λ |
+k k∈Z k k+1
+and write
+λ
+k
+= e k+2
+2
+/
+α
+p+δkeiθ k, δ
+k
+,θ
+k
+∈ R.
+Finally, property (i) allows us to choose phases for Γ in such a way that d (λ ,Γ) ≍ 1.
+log k
+4.2.2. Property (ii). For property (ii), we need to show that (δ ) ∈ ℓ∞(Z). Since Λ is
+k k∈Z
+complete interpolating, that implies that for any k ∈ Z there exists g ∈ Fp that uniquely
+k α
+interpolates g (λ ) = δ , j ∈ Z, moreover ∥g ∥p ≍ |λ |2e−pφ(λ k ). The major difference
+k j k,j k Fα p k
+from the one-sided case is that we can make an arbitrary integer shift in the enumeration
+of λ , n ∈ Z and still get a sequence growing in moduli. In particular, we get infinitely
+n
+many different canonical products (15) for each such shift. In contrast to (13), it is not
+clear which canonical product gives us each g , k ∈ Z. We claim that the right choice of
+k
+canonical product exists and it is the same for all k ∈ Z.
+Proposition 3. There exists M ∈ Z such that
+(cid:18)
+z
+(cid:19)M
+G (z)
+(21) g (z) = Λ , k ∈ Z.
+k λ G′ (λ )(z −λ )
+k Λ k k
+Proof. Note that by the complete interpolating property of Λ we have
+z −λ
+g (z) = C 0 g (z), k ∈ Z,
+k k 0
+z −λ
+k
+for some constants C ∈ C . This means that it is sufficient to guarantee (21) for a single
+k 0
+k, e.g., k = 0. Therefore, it suffices to prove that there exists M ∈ Z such that
+(cid:18)
+z
+(cid:19)M
+G (z)
+Λ
+g (z) = .
+0 λ G′ (λ )(z −λ )
+0 Λ 0 0
+Put
+G (z)
+Λ
+f(z) = .
+G′ (λ )(z −λ )
+Λ 0 0
+Consider g (ew) and f(ew). These are two entire functions with the same zeros. Moreover,
+0
+due to Lemma 3, g (ew) is of order 2. Similarly, because Λ is d -separated, by Lemma 1
+0 log
+|G
+Λ
+(z)| ≲ |G
+Γ
+(z)| where Γ
+β
+= (e2 k β)
+k∈Z
+for a large enough β > 0. Hence, by Lemma 2,
+β
+f(ew) is also of order 2. Thus, by the Hadamard factorization theorem, we have
+g (ew) = eaw2+bw+cf(ew),
+0
+for some a,b,c ∈ C. Note that g (ew) and f(ew) are 2πi-periodic. This means that
+0
+eaw2+bw+c is also 2πi-periodic, i.e.,
+eaw2+bw+c = ea(w+2πi)2+b(w+2πi)+c, w ∈ C.
+
+[PAGE 18]
+18 MIKHAIL MIRONOV
+This is equivalent to
+ea(4πiw−4π2)+2πib = 1, w ∈ C.
+It follows that we must have a = 0 and b ∈ Z. Thus, we can take M = b and C = ec ∈ C
+0
+to get
+g (ew) = C(ew)Mf(ew), w ∈ C.
+0
+Hence, we have g (z) = CzMf(z). It remains to note that C = λ−M since g (λ ) =
+0 0 0 0
+f(λ ) = 1. This completes the proof. ■
+0
+Note that (21) is equivalent to
+G (z)
+g (z) = Λ , k ∈ Z,
+k G′ (λ )(z −λ )
+Λ k k
+if we shift the enumeration of Λ by M.
+Let us return to the proof of property (ii). Suppose, for contradiction, that δ is
+k
+unbounded. Then there exists a subsequence k such that |δ | → ∞. If we let γ ∈ Γ
+j kj mj
+be the d -closest point to λ , then we get |m −k | → ∞. Our next step is to study the
+log kj j j
+behavior of |g (γ )|. It follows from Lemma 1 and property (i) that
+kj mj
+|G (γ )| ≍
+k
+(cid:89)
+j−1
+|γ mj |
+,
+Λ mj
+|λ |
+l
+l=0
+|G′ (λ )| ≍ 1
+k
+(cid:89)
+j−1
+|λ kj | ,
+Λ kj |λ | |λ |
+kj
+l=0
+l
+where for k = 0 we take the products to be 1 and for k < 0 we invert the multipliers
+j j
+and take the product from l = k to l = −1. From here it follows that
+j
+|g kj (γ mj )| ≍
+(cid:12)
+(cid:12) (cid:12)
+(cid:12)
+γ
+λ
+mj
+(cid:12)
+(cid:12) (cid:12)
+(cid:12)
+kj
+≍ e4 1 α 2kj(mj−kj−δ kj ).
+kj
+At the same time, by Lemma 3,
+|g kj (γ mj )| ≲ | e γ φ(γm |2 j / ) p ∥g kj ∥ Fα p ≍ eφ(γmj )−φ(λ kj ) ≍ e4 1 α ((mj+2/p)2−(kj+δ kj +2/p)2) .
+mj
+Combining these two estimates, we get
+(22) e4 1 α (mj−kj−δ kj )(kj−mj−δ kj −4/p) ≲ 1.
+By choosing a subsequence of δ , we can assume that δ → ∞ or δ → −∞. In the case
+kj kj kj
+δ → ∞ we get k −m −δ −4/p → −∞. So, it is enough to decrease all m by one
+kj j j kj j
+sufficiently large integer to get m − k − δ ⩽ −1 to arrive at a contradiction to (22).
+j j kj
+Similarly, in the case δ → −∞, we get k −m −δ −4/p → ∞. So, increasing all m
+kj j j kj j
+by one sufficiently large integer to get m −k −δ ⩾ 1 gives us a contradiction to (22).
+j j kj
+We conclude that δ has to be bounded, which is exactly property (ii).
+k
+4.2.3. Property (iii). Finally, let us prove property (iii). Suppose that it does not hold,
+i.e., for every N > 0
+(cid:12) (cid:12)
+(cid:12) 1 n+ (cid:88) N−1 (cid:12) 1
+sup(cid:12) δ (cid:12) = +ε ,
+(cid:12)N k(cid:12) 2 N
+n∈Z(cid:12) (cid:12)
+k=n
+
+[PAGE 19]
+COMPLETE INTERPOLATING SEQUENCES FOR SMALL FOCK SPACES 19
+with ε ⩾ 0. Let us again consider operator T as in (19). Since Λ is complete interpolat-
+N
+ing, T must be continuous. Moreover, because we established property (ii), the estimate
+(20) holds true, i.e.,
+
+1, m = k,
+
+
+|T mk | ≍ e4
+1
+α
+(−(m−k)−2(cid:80)m
+j=
+−
+k
+1δj )
+, m > k,
+ e4 1 α (−(k−m)+2(cid:80)k j= − m 1 δj ) , m < k.
+First, we show that Nε must be bounded. Suppose that it is not; this means that there
+N
+exists a sequence N such that N ε → ∞. By the definition of ε we can find n such
+j j Nj N j
+that
+(cid:12) (cid:12)
+(cid:12)
+(cid:12) (cid:12) 1
+nj+
+(cid:88)
+Nj−1
+δ
+(cid:12)
+(cid:12) (cid:12) ⩾ 1 +ε − 1 .
+(cid:12)N
+k
+(cid:12) 2
+Nj
+N
+j j
+(cid:12) k=nj (cid:12)
+Considering m = n and k = n +N , we get
+j j j j j
+max(|T mjkj |,|T kjmj |) ≳ e4 1 α (cid:16) −Nj+2|(cid:80)n r= j+ nj Nj−1 δr| (cid:17) ⩾ e Njε 2 N α j −1 → ∞.
+This means that in the matrix (T ) there is a sequence of elements that grows
+mk m,k∈Z
+unboundedly, in contradiction to the fact that T must be a continuous operator on ℓp(Z).
+We conclude that Nε has to be bounded. It remains to see that we cannot have ε ⩾ 0
+N N
+for all N. Consider a sequence N → ∞, we can find n such that
+j j
+(cid:12) (cid:12)
+(cid:12)
+(cid:12) (cid:12) 1
+nj+
+(cid:88)
+Nj−1
+δ
+(cid:12)
+(cid:12) (cid:12) ⩾ 1 +ε − 1 .
+(cid:12)N
+k
+(cid:12) 2
+Nj
+N
+j j
+(cid:12) k=nj (cid:12)
+If we have
+1
+nj+
+(cid:88)
+Nj−1
+1 1
+δ ⩾ +ε − ,
+N
+k
+2
+Nj
+N
+j j
+k=nj
+then for 0 < K < N we get
+j
+(cid:12) (cid:12)
+nj+
+(cid:88)
+Nj−1
+δ ⩾
+nj+
+(cid:88)
+Nj−1
+δ −
+(cid:12)
+(cid:12) (cid:12)
+nj
+(cid:88)
++K−1
+δ
+(cid:12)
+(cid:12) (cid:12) ⩾ N j −K +N ε −Kε −1.
+r r
+(cid:12)
+r
+(cid:12) 2
+j Nj K
+r=nj+K r=nj (cid:12) r=nj (cid:12)
+Thus,
+|T mk | ≳ e2 1 α (NjεNj −KεK−1) ≳ 1,
+for k = n +N and m = n +K with 0 < K < N , i.e., we get a part of the column of
+j j j j
+(T ) with elements bounded away from 0. Similarly, if
+mk m,k∈Z
+1
+nj+
+(cid:88)
+Nj−1
+1 1
+δ ⩽ − −ε + ,
+N
+k
+2
+Nj
+N
+j j
+k=nj
+we get
+|T mk | ≳ e2 1 α (NjεNj −KεK−1) ≳ 1,
+for m = n + N and k = n + K with 0 < K < N , i.e., we get a part of the row
+j j j j
+of (T ) with elements bounded away from 0. In conclusion, we get increasingly
+mk m,k∈Z
+long parts of the rows and columns of (T ) with coefficients uniformly bounded
+mk m,k∈Z
+away from 0, which contradicts the continuity of T on ℓp(Z). This completes the proof of
+Theorem 2. ■
+
+[PAGE 20]
+20 MIKHAIL MIRONOV
+Acknowledgment. The author expresses his gratitude to his advisors, Evgeny Abaku-
+mov and Alexander Borichev, for their constant support and guidance. He also thanks
+Yurii Belov for helpful comments and remarks.
+References
+[Avd77] S. A. Avdonin. “Riesz bases of exponential functions in L2”. In: J. Sov. Math. 8.1 (1977),
+pp. 130–131.
+[BB24] A.BaranovandY.Belov.“Irregularsamplingforhyperbolicsecanttypefunctions”.In:Adv.
+Math. 458 (2024), p. 109981.
+[BBB17] A. Baranov, Y. Belov, and A. Borichev. “Fock type spaces with Riesz bases of reproducing
+kernels and de Branges spaces”. In: Studia Math. 236 (2017), pp. 127–142.
+[BBG22] A.Baranov,Y.Belov,andK.Gr¨ochenig.“CompleteinterpolatingsequencesfortheGaussian
+shift-invariant space”. In: Appl. Comput. Harmon. Anal. 61 (2022), pp. 191–201.
+[BDHK15] A. Baranov, A. Dumont, A. Hartmann, and K. Kellay. “Sampling, interpolation and Riesz
+bases in small Fock spaces”. In: J. Math. Pures Appl. 103.6 (2015), pp. 1358–1389.
+[BDK07] A. Borichev, R. Dhuez, and K. Kellay. “Sampling and interpolation in large Bergman and
+Fock spaces”. In: J. Funct. Anal. 242.2 (2007), pp. 563–606.
+[BL10] A. Borichev and Y. Lyubarskii. “Riesz bases of reproducing kernels in Fock-type spaces”.
+In: J. Inst. Math. Jussieu 9.3 (2010), pp. 449–461.
+[CB95] J.O.Cerd`aandB.Berndtsson.“OninterpolationandsamplinginHilbertspacesofanalytic
+functions.” In: J. reine angew. Math 1995.464 (1995), pp. 109–128.
+[Eof95] C.Eoff.“ThediscretenatureofthePaley-Wienerspaces”.In:Proc. Amer. Math. Soc.123.2
+(1995), pp. 505–512.
+[Kad64] M. I. Kadets. “The exact value of the Paley–Wiener constant”. In: Dokl. Akad. Nauk SSSR.
+Vol. 155. 6. 1964, pp. 1253–1254.
+[KO20] K. Kellay and Y. Omari. “Riesz bases of reproducing kernels in small Fock spaces”. In: J.
+Fourier Anal. Appl. 26.1 (2020), p. 17.
+[LS94] Y. Lyubarskii and K. Seip. “Sampling and interpolation of entire functions and exponential
+systems in convex domains”. In: Ark. Mat. 32.1 (1994), pp. 157–193.
+[LS97] Y. Lyubarskii and K. Seip. “Complete interpolating sequences for Paley-Wiener spaces and
+Muckenhoupt’s (Ap) condition”. In: Rev. Mat. Iberoam. 13 (1997).
+[MMO03] N. Marco, X. Massaneda, and J. Ortega-Cerd`a. “Interpolating and sampling sequences for
+entire functions”. In: Geom. Funct. Anal. 13.4 (2003), pp. 862–914.
+[Oma21] Y. Omari. “Complete interpolating sequences for small Fock spaces”. In: J. Funct. Anal.
+281.5 (2021), p. 109064.
+[Sei92] K. Seip. “Density theorems for sampling and interpolation in the Bargmann-Fock space I.”
+In: J. reine angew. Math 429.1992 (1992), pp. 91–106.
+[SW92] K.SeipandR.Wallst´en.“DensitytheoremsforsamplingandinterpolationintheBargmann-
+Fock space. II”. In: J. reine angew. Math 429.1992 (1992), pp. 107–114.
+Mikhail Mironov,
+Univ Gustave Eiffel, Univ Paris Est Cre´teil, CNRS, LAMA UMR8050 F-77447 Marne-la-
+Valle´e, France
+mikhail.mironov2@univ-eiffel.fr

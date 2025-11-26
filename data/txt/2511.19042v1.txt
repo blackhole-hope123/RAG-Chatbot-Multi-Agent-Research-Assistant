@@ -1,0 +1,702 @@
+[PAGE 1]
+SOME ASPECTS OF CHENG-YAU GRADIENT ESTIMATES
+QIXUAN HU 1, CHENGJIE YU2
+Abstract. In this note, we extend the rigidity of Cheng-Yau gradient esti-
+mate in [4] to surfaces with lower Ricci curvature bound. Motivated by these
+sharp Cheng-Yau gradient estimates, pointwise Cheng-Yau gradient estimates
+for higher dimensional Riemannian manifolds are obtained, and as their appli-
+cations, monotonicity formulas for positive harmonic functions are obtained.
+1. Introduction
+In their seminal work [2] (see also [5, 12]), Cheng and Yau established the
+following local gradient estimate of positive harmonic functions:
+(cid:32) √ (cid:33)
+1+ KR
+(1.1) sup ∥∇logu∥ ≤ C
+n
+R
+Bp(R)
+where u is a positive harmonic function on B (2R) in a complete Riemannian
+p
+manifold (Mn,g) with Ricci curvature bounded from below by −(n − 1)K on
+B (2R) for some nonnegative constant K. This estimate plays an important
+p
+role in geometric analysis and is now a fundamental tool in the field which is
+calledtheCheng-Yaugradientestimate. Forexample, itimpliestheclassicalHar-
+nack inequality on Riemannian manifolds and the Liouville theorem for harmonic
+functions on complete Riemannian manifolds with nonnegative Ricci curvature
+directly.
+The Cheng-Yau gradient estimate (1.1) was later refined by Li-Wang [6] to the
+following form:
+√ C
+n
+(1.2) sup ∥∇logu∥ ≤ (n−1) K + .
+R
+Bp(R)
+2020 Mathematics Subject Classification. Primary 58J05; Secondary 35J15.
+Key words and phrases. Cheng-Yau gradient estimate, Harnack inequality, Monotonicity
+formula .
+1 Research partially supported by SRIG from Shantou University with contract no.
+NTF25026T.
+2 Research partially supported by GDNSF with contract no. 2025A1515011144.
+1
+5202
+voN
+42
+]GD.htam[
+1v24091.1152:viXra
+
+[PAGE 2]
+2 QIXUAN HU 1, CHENGJIE YU2
+This estimate is sharp in leading term globally. The lower order term was refined
+to be sharp globally by Munteanu [9]:
+√ C (cid:16) √ (cid:17)
+n
+(1.3) sup ∥∇logu∥ ≤ (n−1) K + exp −C KR
+R
+Bp(R)
+where C is a universal positive constant.
+The estimate (1.3) is only asymptotically sharp when R → +∞ and is not
+sharp locally. In the interesting work [15], Xu considered the problem of Cheng-
+Yau gradient estimate that is sharp locally. Xu first considered the problem on
+Rn and obtained the following result:
+Theorem 1.1 (Xu [15]). Let B(R) be the ball of radius R centered at the origin
+of Rn with n ≥ 2 and u be a positive harmonic function on B(R). Then,
+n−1 1
+(1.4) ∥∇lnu∥(x) ≤ + , ∀x ∈ B(R).
+R−∥x∥ R+∥x∥
+Moreover, the equality of (1.4) holds for some x ∈ B(R) if and only if
+u(·) = λP(·,y)
+for some y ∈ ∂B(R) and λ > 0. Here
+R2 −|x|2
+(1.5) P(x,y) =
+nω R|y −x|n
+n
+is the Poisson kernel of B(R).
+It is then a natural question that if the estimate (1.4) also holds on complete
+Riemannian manifolds with nonnegative Ricci curvature. In [15], Xu also gave
+an affirmative answer to this question when n = 2.
+Theorem 1.2 (Xu [15]). Let (M2,g) be a complete Riemannian surface, p ∈ M.
+and u be a positive harmonic function on B (R). Suppose the Ricci curvature is
+p
+nonnegative on B (R). Then,
+p
+2R
+(1.6) ∥∇logu∥(x) ≤ ∀ x ∈ B (R),
+R2 −r2(x) p
+where r(x) = d(p,x) is the distance between p and x.
+Although the estimate (1.6) is sharp on the Euclidean plane, it is unable to
+characterize its rigidity in [15] because (1.6) was proved in [15] by a complicated
+cut-off argument in similar spirits as the proofs of (1.1), (1.2) and (1.3). In
+[4], joint with Xu, we gave a new proof to (1.6) by maximum principle and
+characterized the rigidity of (1.6).
+
+[PAGE 3]
+SOME ASPECTS OF CHENG-YAU GRADIENT ESTIMATES 3
+Theorem 1.3 (Hu-Xu-Yu [4]). Let the notations be the same as in Theorem 1.2.
+Then, the equality of (1.6) holds for some point in B (R) if and only if B (R) is
+p p
+isometric to a ball of radius R in R2 and u is a positive multiple of the Poisson
+kernel w.r.t. some point in ∂B (R).
+p
+In this paper, we consider the problem of Cheng-Yau gradient estimate that is
+sharp locally for Riemannian manifolds with a Ricci curvature lower bound. By
+using conformal transformations, we are able to extend the results of Theorem
+1.1 to space forms. However, because the Laplacian operator is not conformal in-
+variant when n ≥ 3, we only get sharp Cheng-Yau gradient estimates for positive
+solutions to the conformal Laplacian equation when n ≥ 3.
+Before stating the main results, we first fix some notations. For a constant K,
+we define
+ √
+ sin √ ( Kr) K > 0
+ K
+sn (r) = r K = 0
+K
+√
+  sinh √ ( −Kr) K < 0,
+−K
+and
+√
+
+cos( Kr) K > 0
+
+cs (r) = sn′ (r) = 1 K = 0
+K K √
+ cosh( −Kr) K < 0.
+Theorem 1.4. Let Mn be the space form with constant sectional curvature K,
+K
+p ∈ Mn , and u be a positive solution to the conformal Laplacian equation on Mn :
+K K
+n(n−2)K
+(cid:50) u := −∆ u+ u = 0
+Mn Mn
+K K 4
+on B (R) with R < √ π when K > 0. Then,
+p
+K
+(1.7)
+ 
+(cid:0) (cid:1)
+(cid:13) (cid:16) (cid:16)r(cid:17) (cid:17)(cid:13) cs R n−1 1
+(cid:13) (cid:13) ∇ln csn K −2 2 u (cid:13) (cid:13) (x) ≤ cs K (cid:16) r( 2 x) (cid:17)  2sn (cid:16) R−r(x) (cid:17) + 2sn (cid:16) R+r(x) (cid:17)
+K 2 K 2 K 2
+for any x ∈ B (R), where r(x) = d(p,x). Moreover, the equality of (1.7) holds for
+p
+some point in B (R) if and only if u is a positive multiple of the Poisson kernel
+p
+of (cid:50) for B (R) w.r.t. some point in ∂B (R). In particular, when n = 2,
+Mn p p
+K
+sn (R)
+K
+(1.8) ∥∇lnu∥(x) ≤ , ∀x ∈ B (R).
+(cid:16) (cid:17) (cid:16) (cid:17) p
+2sn R+r(x) sn R−r(x)
+K 2 K 2
+Moreover, the equality of (1.8) holds for some point in B (R) if and only if u is
+p
+a positive multiple of the Poisson kernel for B (R) w.r.t. some point in ∂B (R).
+p p
+
+[PAGE 4]
+4 QIXUAN HU 1, CHENGJIE YU2
+Motivatedby(1.8),weobtainCheng-Yaugradientestimatethatislocallysharp
+for complete Riemannian surfaces with curvature lower bound and characterize
+its rigidity.
+Theorem 1.5. Let (M2,g) be a complete Riemannian surface, p ∈ M and u be
+a positive harmonic function on B (R). Suppose that the Gaussian curvature on
+p
+B (R) is no less than K and R < √ π when K > 0. Then,
+p
+K
+sn (R)
+K
+(1.9) ∥∇lnu∥(x) ≤ ∀x ∈ B (R),
+(cid:16) (cid:17) (cid:16) (cid:17) p
+2sn R+r(x) sn R−r(x)
+K 2 K 2
+where r(x) = d(p,x). Moreover, the equality of (1.9) holds for some point in
+B (R) if and only if B (R) is isometric to a geodesic ball of radius R in M2
+p p K
+and u is a positive multiple of the Poisson kernel for B (R) w.r.t. some point in
+p
+∂B (R).
+p
+Furthermore, motivated by Theorem 1.5, we obtain the following pointwise
+local Cheng-Yau gradient estimate for higher dimensional complete Riemannian
+manifolds with Ricci curvature bounded from below.
+Theorem 1.6. Let (Mn,g) be a complete Riemannian manifold with n ≥ 3,
+p ∈ M and u be a positive harmonic function on B (R). Suppose that the Ricci
+p √
+curvature on B (R) is no less than (n−1)K and R < π/ K when K > 0. Then,
+p
+(2n−3)sn (R)
+K
+(1.10) ∥∇lnu∥(x) ≤ ∀x ∈ B (R),
+(cid:16) (cid:17) (cid:16) (cid:17) p
+2sn R+r(x) sn R−r(x)
+K 2 K 2
+where r(x) = r(p,x).
+Note that when n = 2, the estimate (1.10) becomes (1.9). However, in the
+proof of Theorem 1.6, we need the assumption that n ≥ 3. Moreover, we don’t
+have any rigidity for (1.10) because it is not even sharp in leading term comparing
+to (1.2).
+Finally, by the gradient estimate (1.10), we obtain some monotonicity formulas
+for positive harmonic functions.
+Corollary 1.1. Let (Mn,g) be a complete Riemannian manifold, p ∈ M and u
+be a positive harmonic function on B (R). Suppose that the Ricci curvature on
+p √
+B (R) is no less than (n−1)K and R < π/ K when K > 0. Let
+p
+M (r) = max u(x) and m (r) = min u(x).
+u u
+x∈∂Bp(r) x∈∂Bp(r)
+
+[PAGE 5]
+SOME ASPECTS OF CHENG-YAU GRADIENT ESTIMATES 5
+(cid:18) (cid:19)2n−3 (cid:18) (cid:19)2n−3
+Then,
+snK (R−
+2
+r)
+M (r) is decreasing and
+snK (R+
+2
+r)
+m (r) is increas-
+snK (R+
+2
+r) u snK (R−
+2
+r) u
+ing w.r.t. r ∈ [0,R). In particular,
+ (cid:16) (cid:17)2n−3  (cid:16) (cid:17)2n−3
+sn R−r(x) sn R+r(x)
+K 2 K 2
+(1.11)  (cid:16) (cid:17) u(p) ≤ u(x) ≤  (cid:16) (cid:17) u(p)
+sn R+r(x) sn R−r(x)
+K 2 K 2
+for any x ∈ B (R).
+p
+When n = 2 and K = 0, the Harnack inequality (1.11) was obtained in [15].
+Finally, we would like to mention that there is a similar story for the Li-Yau
+gradientestimate(see[7])forpositivesolutionstotheheatequation. Theclassical
+Li-Yau gradient estimate is sharp for the case that Ricci curvature is nonnegative
+and is not sharp for the general case that the curvature lower bound is nonzero. It
+is a natural problem to find sharp Li-Yau gradient estimate for the general case.
+See [8, 14, 16, 17, 18] for some discussions on this problem. Some important
+monotonicity formulas for positive solutions to heat equations derived from the
+Li-Yau gradient estimate can be also found in [10, 11].
+The rest of the paper is organized as follows. In Section 2, we prove Theorem
+1.4, and Theorem 1.5; In Section 3, we prove Theorem 1.6 and Corollary 1.1.
+Acknowledgement. The authors would like to thank Professor Guoyi Xu from
+Tsinghua University for many helpful discussions.
+2. Sharp gradient estimate on space forms and surfaces
+In this section, we obtain some sharp Cheng-Yau gradient estimates on space
+forms and surfaces. These estimates provide test functions for comparison for the
+general case.
+Let’s recall the conformal Laplacian operator first. Let (Mn,g) be a Riemann-
+ian manifold. The conformal Laplacian operator (see [13]) is defined to be
+n−2
+(2.1) (cid:50) = −∆ + R
+g g g
+4(n−1)
+where R is the scalar curvature of g. The operator (cid:50) is called the conformal
+g g
+Laplacian operator because it satisfies the following identity (see [13]):
+(cid:16) (cid:17)
+(2.2) (cid:50) u = e−n+2f(cid:50) e n−2fu , ∀f,u ∈ C∞(M).
+e2fg 2 g 2
+We now come to prove Theorem 1.4.
+Proof of Theorem 1.4. The case K = 0 is just Theorem 1.1. When K > 0, we
+only need to prove the theorem for K = 1, the general case for K > 0 is then
+clear by re-scaling. Note that Mn = Sn. Let p′ be the antipodal point of p and
+1
+π : Sn\{p′} → Rn the stereoprojection with respect to p′. Then, the geodesic ball
+
+[PAGE 6]
+6 QIXUAN HU 1, CHENGJIE YU2
+B (R) is mapping to the ball B(R(cid:101)) ⊂ Rn with R(cid:101) = tan R. Let g be the standard
+p 2 (cid:101)
+metric on Rn and g = (π−1)∗g . Then
+Sn
+4
+(2.3) g = g
+(cid:101)
+(1+∥y∥2)2
+where ∥y∥ means the Euclidean norm of y ∈ Rn. By (2.2),
+(cid:0) (cid:1)2−n (cid:0) (cid:1)
+(2.4) u(y) = 1+∥y∥2 2 u π−1(y)
+(cid:101)
+is a positive harmonic function on B(R(cid:101)). By Theorem 1.1,
+n−1 1
+(2.5) ∥∇(cid:101) lnu∥(y) ≤ + , ∀y ∈ B(R(cid:101)).
+(cid:101)
+R(cid:101)−∥y∥ R(cid:101)+∥y∥
+Note that
+r(x)
+(2.6) ∥π(x)∥ = tan .
+2
+So, by (2.4),
+(cid:16)r(cid:17)
+(cid:0) (cid:1)
+(2.7) u(y) = cosn−2 u π−1(y) ,
+(cid:101)
+2
+and by (2.3)
+(cid:16)r(cid:17)
+(2.8) ∥∇(cid:101)f∥(y) = 2cos2 ∥∇(f ◦π)∥ (π−1(y))
+g
+2
+for any f ∈ C∞(Rn). Then, substituting (2.6), (2.7) and (2.8) into (2.5) will give
+us (1.7) for K = 1. When the equality of (1.7) holds for some point in B (R),
+p
+we know that equality of (2.5) holds for some point in B(R(cid:101)). Then, by Theorem
+1.1, u is a positive multiple of the Poisson kernel w.r.t. some point in ∂B(R(cid:101)).
+(cid:101)
+Note that the conformal factor is constant on ∂B(R(cid:101)). So, u is a positive multiple
+of the Poisson kernel for (cid:50) w.r.t. some point in ∂B (R). This completes the
+Sn p
+proof of Theorem 1.4 for K = 1.
+When K < 0, we only need to show the case that K = −1. Note that Mn is
+−1
+the unit ball Bn equipped with the metric
+4
+(2.9) g = g.
+(cid:101)
+(1−∥x∥2)2
+Because Mn is homogeneous, without loss of generality, we can assume that p is
+−1
+center of Bn. Note that
+r(x)
+(2.10) ∥x∥ = tanh , ∀ x ∈ Bn
+2
+and
+(cid:18) (cid:19)
+r(x)
+(2.11) ∥∇(cid:101)f∥(x) = 2cosh2 ∥∇f∥(x)
+2
+
+[PAGE 7]
+SOME ASPECTS OF CHENG-YAU GRADIENT ESTIMATES 7
+for any f ∈ C∞(Bn). Then, the same argument as before will give us (1.7) and
+its rigidity for K = −1. This completes the proof of the theorem. □
+We next come to prove Theorem 1.5, a sharp Cheng-Yau gradient estimate on
+Riemannian surfaces with curvature bounded from below.
+Proof of Theorem 1.5. By [5, Lemma 5.6, P.49], one has
+(2.12) Q∆Q−∥∇Q∥2 ≥ 2Q3 +2KQ2
+where Q = ∥∇lnu∥2. Let v = lnQ, then
+(2.13) ∆v ≥ 2ev +2K
+on where Q > 0. Let
+sn (R)
+K
+v = F(r(x)) := 2ln .
+(cid:101) (cid:16) (cid:17) (cid:16) (cid:17)
+2sn R+r(x) sn R−r(x)
+K 2 K 2
+Note that
+sn (r)
+F′(r) = K ≥ 0
+sn (R+r)sn (R−r)
+K 2 K 2
+and
+cs (r)
+K
+∆r ≤
+sn (r)
+K
+on B (R)\cut(p) by the Laplacian comparison, where cut(p) means the cut-locus
+p
+of p. So, on B (R)\cut(p), we have
+p
+∆v =F′′(r)+F′(r)∆r
+(cid:101)
+cs (r)
+≤F′′(r)+F′(r) K
+sn (r)
+K
+(F′(r)sn (r))′
+K
+=
+sn (r)
+K
+2cs (r) sn2 (r)
+= K + K
+sn (R+r)sn (R−r) 2sn2 (R+r)sn2 (R−r)
+K 2 K 2 K 2 K 2
+2cs (r) sn2 (r)−sn2 (R)
+= K + K K +2ev (cid:101)
+sn (R+r)sn (R−r) 2sn2 (R+r)sn2 (R−r)
+K 2 K 2 K 2 K 2
+2[cs (r)−cs (R+r)cs (R−r)]
+= K K 2 K 2 +2ev (cid:101)
+sn (R+r)sn (R−r)
+K 2 K 2
+=2ev (cid:101)+2K
+where we have used the identity:
+cs (α−β) = cs (α)cs (β)+Ksn (α)sn (β)
+K K K K K
+in the last equality.
+
+[PAGE 8]
+8 QIXUAN HU 1, CHENGJIE YU2
+The rest of the proof is then the same as the proof of [4, (1) & (2) of Theorem
+3.1] by using maximum principle and strong maximum principle. This completes
+the proof of the theorem. □
+3. Gradient estimates and monotonicity formulas
+Inthissection, byusingargumentsintheproofofTheorem1.5usingmaximum
+principle, weproveTheorem1.6. Then, asapplicationsoftheCheng-Yaugradient
+estimates derived, we prove Corollary 1.1.
+Proof of Theorem 1.6. By [5, Lemma 5.6, P.49],
+n 2 2(n−2)
+(3.1) Q∆Q− ∥∇Q∥2 ≥ Q3+2(n−1)KQ− ⟨Q∇Q,∇lnu⟩
+2(n−1) n−1 n−1
+where Q = ∥∇lnu∥2. Then,
+n
+Q∆Q− ∥∇Q∥2
+2(n−1)
+2 2(n−2)
+(3.2) ≥ Q3 − Q 3 2 ∥∇Q∥+2(n−1)KQ2
+n−1 n−1
+2 1 (cid:18) (n−2)2 (cid:19)
+≥ Q3 − 2νQ3 + ∥∇Q∥2 +2(n−1)KQ2
+n−1 n−1 2ν
+where ν is a constant in (0,1) to be determined. So,
+2
+(3.3) Q∆Q+q ∥∇Q∥2 ≥ (1−ν)Q3 +2(n−1)KQ2
+ν
+n−1
+where
+(n−2)2 n
+q = − .
+ν
+2(n−1)ν 2(n−1)
+Note that q +1 > 0 when ν ∈ (0,1) and n ≥ 3. Let
+ν
+v = ∥∇lnu∥2(1+qν) = Qqν+1.
+Then, by (3.3),
+2(1−ν)(q +1)
+ν qν+2
+(3.4) ∆v ≥ vqν+1 +2(n−1)(q
+ν
++1)Kv.
+n−1
+Let
+ 2(qν+1)
+C ·sn (R)
+K
+v (cid:101) = F(r(x)) :=  (cid:16) (cid:17) (cid:16) (cid:17)
+2sn R+r(x) sn R−r(x)
+K 2 K 2
+withC somepositiveconstanttobedetermined. Then, byLaplaciancomparison:
+cs (r)
+K
+∆r ≤ (n−1) on B (R)\cut(p),
+p
+sn (r)
+K
+
+[PAGE 9]
+SOME ASPECTS OF CHENG-YAU GRADIENT ESTIMATES 9
+and that
+(q +1)sn (r)
+(3.5) F′(r) = ν K F(r) ≥ 0,
+sn (R+r)sn (R−r)
+K 2 K 2
+we have, on B (R)\cut(p),
+p
+(3.6)
+∆v ≤F′′(r)+F′(r)∆r
+(cid:101)
+cs (r)
+≤F′′(r)+(n−1)F′(r) K
+sn (r)
+K
+cs (r) (cid:18) 3 (cid:19) sn2 (r)
+=n(q +1) K F +(q +1) q + K F
+ν sn (R+r)sn (R−r) ν ν 2 sn2 (R+r)sn2 (R−r)
+K 2 K 2 K 2 K 2
+cs (r) (cid:18) 3 (cid:19) sn2 (r)−sn2 (R)
+=n(q +1) K v +(q +1) q + K K v
+ν sn (R+r)sn (R−r) (cid:101) ν ν 2 sn2 (R+r)sn2 (R−r) (cid:101)
+K 2 K 2 K 2 K 2
+2(q +1)(2q +3)
+ν ν qν+2
++ v (cid:101)qν+1
+C2
+cs (r) 2cs (R+r)cs (R−r)
+=n(q +1) K v −(q +1)(2q +3) K 2 K 2 v
+ν sn (R+r)sn (R−r) (cid:101) ν ν sn (R+r)sn (R−r) (cid:101)
+K 2 K 2 K 2 K 2
+2(q +1)(2q +3)
+ν ν qν+2
++ v (cid:101)qν+1.
+C2
+Note that
+(n−2)2 n (n−2)2 n
+(3.7) 2q +3 = − +3 ≥ − +3 = n−1
+ν
+(n−1)ν n−1 (n−1) n−1
+and
+(3.8) n ≤ 2(n−1)
+when n ≥ 2. So, on B (R)\cut(p),
+p
+2(q +1)(2q +3) cs (r)−cs (R+r)cs (R−r)
+∆v˜ ≤ ν C2 ν v (cid:101)q q ν ν + + 1 2 +2(n−1)(q ν +1) K sn (R+ K r)sn 2 (R− K r) 2 v (cid:101)
+K 2 K 2
+2(q +1)(2q +3)
+ν ν qν+2
+= C2 v (cid:101)qν+1 +2(n−1)(q ν +1)Kv (cid:101)
+2(1−ν)(q +1)
+ν qν+2
+= v (cid:101)qν+1 +2(n−1)(q ν +1)Kv (cid:101) ,
+n−1
+when
+(n−1)(2q +3) (n−2)2 +(2n−3)ν
+(3.9) C2 = ν = .
+1−ν (1−ν)ν
+
+[PAGE 10]
+10 QIXUAN HU 1, CHENGJIE YU2
+Then, the same as in the proof of [4, (1) of Theorem 3.1] by using maximum
+principle and Calabi’s trick [1], one has
+(3.10) v ≤ v.
+(cid:101)
+Finally, note that the minimum value of
+(n−2)2 +(2n−3)ν
+f(ν) =
+(1−ν)ν
+with ν ∈ (0,1) is (2n−3)2 with minimum point ν = n−2 . Then, setting ν = ν
+m 2n−3 m
+and substituting it into (3.10), we complete the proof of the theorem. □
+Finally, we prove Corollary 1.1.
+Proof of Corollary 1.1. Let γ be a normal geodesic starting at p. By Theorem
+1.5 and Theorem 1.6, for any 0 < r < r < R,
+1 2
+|lnu(γ(r ))−lnu(γ(r ))|
+2 1
+(cid:12)
+(cid:12)
+(cid:90) r2 (cid:12)
+(cid:12)
+=(cid:12) dlnu(γ(s))(cid:12)
+(cid:12) (cid:12)
+r1
+(cid:12)
+(cid:12)
+(cid:90) r2 (cid:12)
+(cid:12)
+=(cid:12) ⟨∇lnu(γ(s)),γ′(s)⟩ds(cid:12)
+(cid:12) (cid:12)
+r1
+(cid:90) r2
+≤ ∥(∇lnu)(γ(s))∥ds
+r1
+(cid:90) r2 (2n−3)sn (R)
+K
+≤ ds
+(cid:16) (cid:17) (cid:16) (cid:17)
+r1 2sn
+K
+R+r(
+2
+γ(s)) sn
+K
+R−r(
+2
+γ(s))
+(cid:90) r2 (2n−3)sn (R)
+K
+= ds
+2sn (R+s)sn (R−s)
+r1 K 2 K 2
+sn
+(cid:0)
+R+s
+(cid:1)(cid:12)
+(cid:12)
+r2
+=(2n−3)ln K 2 (cid:12) .
+sn
+(cid:0)
+R−s
+(cid:1)(cid:12)
+K 2 (cid:12) r1
+So,
+(cid:0) (cid:1) (cid:0) (cid:1)
+sn R+r2 sn R+r1
+(3.11) lnu(γ(r ))−(2n−3)ln K 2 ≤ lnu(γ(r ))−(2n−3)ln K 2
+2 sn (cid:0) R−r2 (cid:1) 1 sn (cid:0) R−r1 (cid:1)
+K 2 K 2
+(cid:18) (cid:19)2n−3
+which implies that
+snK (R−
+2
+r)
+M (r) is decreasing, and
+snK (R+
+2
+r) u
+(cid:0) (cid:1) (cid:0) (cid:1)
+sn R+r1 sn R+r2
+(3.12) lnu(γ(r ))+(2n−3)ln K 2 ≤ lnu(γ(r ))+(2n−3)ln K 2
+1 sn (cid:0) R−r1 (cid:1) 2 sn (cid:0) R−r2 (cid:1)
+K 2 K 2
+
+[PAGE 11]
+SOME ASPECTS OF CHENG-YAU GRADIENT ESTIMATES 11
+(cid:18) (cid:19)2n−3
+which implies that
+snK (R+
+2
+r)
+m (r) is increasing. More precisely, let x ∈
+snK (R−
+2
+r) u 0
+∂B (r ) be such that u(x ) = max u(x) and γ be a normal minimal
+p 2 0 x∈∂Bp(r2)
+geodesic joining p to x . Then, by (3.11),
+0
+(cid:32) (cid:0) (cid:1)(cid:33)2n−3 (cid:32) (cid:0) (cid:1)(cid:33)2n−3
+sn R−r2 sn R−r2
+M (r ) K 2 =u(γ(r )) K 2
+u 2 sn (cid:0) R+r2 (cid:1) 2 sn (cid:0) R+r2 (cid:1)
+K 2 K 2
+(cid:32) (cid:0) (cid:1)(cid:33)2n−3
+sn R−r1
+≤u(γ(r )) K 2
+1 sn (cid:0) R+r1 (cid:1)
+K 2
+(cid:32) (cid:0) (cid:1)(cid:33)2n−3
+sn R−r1
+≤M (r ) K 2 .
+u 1 sn (cid:0) R+r1 (cid:1)
+K 2
+(cid:18) (cid:19)2n−3
+So,
+snK (R−
+2
+r)
+M (r) is decreasing. By a similar argument using (3.12),
+snK (R+
+2
+r) u
+(cid:18) (cid:19)2n−3
+snK (R+
+2
+r)
+m (r) is increasing. This completes the proof of the corollary.
+snK (R−
+2
+r) u
+□
+References
+[1] Calabi E., An extension of E. Hopf’s maximum principle with an application to Riemann-
+ian geometry. Duke Math. J. 25 (1958), 45–56.
+[2] ChengS.Y.,YauS.T.,Differential equations on Riemannian manifolds and their geomet-
+ric applications. Comm. Pure Appl. Math. 28 (1975), no. 3, 333–354.
+[3] Gilbarg David, Trudinger Neil S.,Elliptic partial differential equations of second order.
+Secondedition.GrundlehrenderMathematischenWissenschaften[FundamentalPrinciples
+of Mathematical Sciences], 224. Springer-Verlag, Berlin, 1983.
+[4] Hu Q., Xu G., Yu C., The rigidity and stability of gradient estimates. J. Geom. Anal. 32
+(2022), no. 11, Paper No. 279, 13 pp.
+[5] Li P., Geometric analysis. Cambridge Studies in Advanced Mathematics, 134. Cambridge
+University Press, Cambridge, 2012.
+[6] Li P., Wang J., Complete manifolds with positive spectrum. II. J. Differential Geom. 62
+(2002), no. 1, 143–162.
+[7] Li P., Yau S.-T., On the parabolic kernel of the Schr¨odinger operator. Acta Math. 156
+(1986), no. 3-4, 153–201.
+[8] LiJ.,XuX.,DifferentialHarnackinequalitiesonRiemannianmanifoldsI:linearheatequa-
+tion. Adv. Math. 226 (2011), no. 5, 4456–4491.
+[9] Munteanu O., On the gradient estimate of Cheng and Yau. Proc. Amer. Math. Soc. 140
+(2012), no. 4, 1437–1443.
+[10] Ni L., Monotonicity and Li-Yau-Hamilton inequalities. Surveys in differential geometry.
+Vol. XII. Geometric flows, 251–301, Surv. Differ. Geom., 12, Int. Press, Somerville, MA,
+2008.
+[11] Ni L., A monotonicity formula on complete K¨ahler manifolds with nonnegative bisectional
+curvature. J. Amer. Math. Soc. 17 (2004), no. 4, 909–946.
+
+[PAGE 12]
+12 QIXUAN HU 1, CHENGJIE YU2
+[12] SchoenR.,YauS.-T,Lectures ondifferential geometry.LecturenotespreparedbyWeiYue
+Ding,KungChingChang[GongQingZhang],JiaQingZhongandYiChaoXu.Translated
+from the Chinese by Ding and S. Y. Cheng. With a preface translated from the Chinese
+by Kaising Tso. Conference Proceedings and Lecture Notes in Geometry and Topology, I.
+International Press, Cambridge, MA, 1994.
+[13] Parker T., Rosenberg S., Invariants of conformal Laplacians. J. Differential Geom. 25
+(1987), no. 2, 199–222.
+[14] Qian B. Remarks on differential Harnack inequalities. J. Math. Anal. Appl. 409 (2014),
+no. 1, 556–566.
+[15] Xu G., The growth rate of harmonic functions. J. Lond. Math. Soc. (2) 101 (2020), no. 3,
+1298–1319.
+[16] YuC.,ZhaoF.,Sharp Li-Yau-type gradient estimates on hyperbolic spaces.J.Geom.Anal.
+30 (2020), no. 1, 54–68.
+[17] YuC.,ZhaoF.,Li-YauMultiplierSetandOptimalLi-YauGradientEstimateonHyperbolic
+Spaces. Li-Yau multiplier set and optimal Li-Yau gradient estimate on hyperbolic spaces.
+Potential Anal. 56 (2022), no. 2, 191–211.
+[18] Yu C., Zhao F., A note on Li-Yau-type gradient estimate. Acta Math. Sci. Ser. B (Engl.
+Ed.) 39 (2019), no. 4, 1185–1194.
+Qixuan Hu, Department of Mathematics, Shantou University, P. R. China
+Email address: qxhu@stu.edu.cn
+Chengjie Yu, Department of Mathematics, Shantou University, P. R. China
+Email address: cjyu@stu.edu.cn

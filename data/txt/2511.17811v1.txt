@@ -1,0 +1,519 @@
+[PAGE 1]
+INVARIANT AND COINVARIANT MORSE HOMOLOGIES FOR
+ORBIFOLDS
+ERKAOBAOANDLINALIU
+ABSTRACT. In this note, we construct invariant and coinvariant Morse chain
+complexeswithintegercoefficientsforanycompacteffectiveorbifold.Wecon-
+jecture that the homology of the coinvariant chain complex computes the ho-
+mology of the underlying topological space over Z, improving a construction
+of[CH14],whichisisomorphictothehomologyoftheunderlyingtopological
+spaceoverQ.Incontrast,thehomologyoftheinvariantMorsechaincomplexis
+sensitivetotheorbifoldstructureitself.
+1. INTRODUCTION
+Morsehomologyonorbifoldsisaninterestingsubjectinitsownrightandalso
+serves as a prototype for various Floer-type theories, such as cylindrical contact
+homology. However,acompleteandsatisfactoryformulationofMorsehomology
+intheorbifoldsettingremainsunderdeveloped,mainlyduetothefollowingmajor
+challenges:
+(a) Equivarianttransversality: givenaMorsefunctionf onanorbifold,there
+does not, in general, exist a metric g such that the pair (f,g) is Morse–
+Smale;
+(b) EvenwhentheMorse–Smaleconditionholds,themodulispacesofMorse
+flowlinesaretypicallyorbifoldsratherthanmanifolds;
+(c) Somegroupactionsreversetheorientationsofdescendingmanifolds.
+Toaddress(a),onecanemploythemultisectiontechniquebyintroducingmulti-
+valuedmetricsormulti-vectorfields. Thisideaparallelstheuseofmultisectionsin
+the construction of Kuranishi structures around the moduli spaces of pseudoholo-
+morphic curves, as in [FO99]. However, this approach typically leads to a theory
+definedonlyoverQ.
+Theissuein(b)canberesolvedbyworkingwithweightedbranchedmanifolds,
+whichagainusuallyforcesthetheorytobedefinedoverQ.
+Challenge (c) arises when the orbifold is not a global quotient. In [CH14], the
+authors propose discarding the non-orientable critical points. While this circum-
+vents the orientation problem, it fails to recover the homology of the underlying
+topological space with integer coefficients. The following example illustrates this
+limitation.
+Example1.1. LetSn ⊂ Rn+1,andletG = ⟨σ⟩actonSn via
+σ(x ,x ,...,x ) = (x ,−x ,...,−x ).
+0 1 n 0 1 n
+1
+5202
+voN
+12
+]TG.htam[
+1v11871.1152:viXra
+
+[PAGE 2]
+2 ERKAOBAOANDLINALIU
+Considertheglobalquotientorbifold[Sn/G]. Theunderlyingtopologicalspaceis
+homeomorphic to SRPn−1, the suspension of RPn−1, whose homology satisfies
+H (SRPn−1) ≃ Z forallodd1 ≤ k < n. Letf : Sn → RbetheMorsefunction
+k 2
+f(x ,x ,...,x ) = x . The induced Morse function on the quotient orbifold
+0 1 n 0
+[Sn/G] has only two critical points, (1,0,...,0) and (−1,0,...,0). For n large,
+thesetwocriticalpointscannotgeneratethefullhomology.
+There are several related works addressing various aspects related challenges,
+such as [SS10, HLS16, BH21, AB21, BX25], each operating under different as-
+sumptionsandframeworks.
+Inthisnote,weadoptthestabilizationapproachdevelopedin[BL24]. Roughly
+speaking,aMorsecriticalpointpissaidtobestableifitsdescendingmanifoldis
+contained in the fixed locus of the stabilizer of p. In particular, the critical point
+(1,0,...,0) in Example 1.1 is not stable. Given an arbitrary Morse function on
+anorbifold, welocallymodifyitnearnon-stablecriticalpointstointroduceafew
+additionalstableones,therebystabilizingtheoriginalcriticalpoints. Thismodifi-
+cationcanbecarriedoutexplicitly(see[EL]),andbylettingthesizeofthepertur-
+bationtendtozero,onecancomparethemodulispacesofMorseflowlinesforthe
+modified and original Morse functions (see Section 2.4 in [KM07] and [BLL24]
+forspecialcases).
+When all critical points are stable, we show that challenges (a), (b), and (c) all
+disappear.
+WethenconstructtwoMorsechaincomplexesfororbifolds: theinvariantcom-
+plex and the coinvariant complex. The construction is motivated by the global
+quotient case. Suppose our orbifold is of the form [M/G]. The stabilization pro-
+cess yields a Morse chain complex C equipped with a G-action. From this data,
+oneobtains:
+• theinvariantcomplexC ,thesubcomplexofC fixedundertheG-action;
+in
+• thecoinvariantcomplexC ,obtainedbyquotientingCbythesubcomplex
+co
+generatedbyelementsoftheformc−gcforallc ∈ C andg ∈ G.
+Thehomologyofthecoinvariantcomplexcomputesthehomologyofthetopolog-
+ical space M/G, while the homology of the invariant complex reflects aspects of
+theorbifoldstructure.
+For general orbifolds that are not global quotients, the analogue of C is less
+straightforward—onemayneedtoconsidertheorthonormalframebundleequipped
+withtheorthogonalgroupaction. Nevertheless,boththeinvariantandcoinvariant
+chain complexes can still be defined. In this paper, we give precise definitions of
+thesecomplexesandcomputeseveralillustrativeexamples.
+AcknowledgmentsTheauthors thankTylerLawsonfor insightfuldiscussions.
+ThefirstauthorthankCheol-HyunCho,HansolHongandGuangboXuforhelpful
+conversations. Duringpartoftheproject,thesecondauthorwashostedbyMichael
+HutchingsandNancyMaeEaglesatUCBerkeley. Thefirstauthorwassupported
+byNSFGrantDMS-2404529,andthesecondauthorwassupportedbyNSFGRFP
+Grant2237827.
+
+[PAGE 3]
+INVARIANTANDCOINVARIANTMORSEHOMOLOGIESFORORBIFOLDS 3
+2. MORSE FUNCTIONS ON ORBIFOLDS
+LetXbeaneffectiveorbifold,andletXdenoteitsunderlyingtopologicalspace.
+Wereferto[ALR07]forthedefinitionofaneffectiveorbifoldusingorbifoldcharts.
+Anorbifoldchartisdenotedby(V,Γ,ϕ),where:
+(1) V isaconnectedopensubsetofRn;
+(2) ΓisafinitegroupactingsmoothlyandeffectivelyonV;and
+(3) ϕ : V → X is a Γ-invariant continuous map such that the induced map
+V/Γ → XisahomeomorphismontoanopensubsetU ⊂ X.
+Anembeddingoforbifoldchartsisdenotedby
+(ψ ,θ ) : (V,Γ,ϕ) → (V′,Γ′,ϕ′),
+V′V Γ′Γ
+where:
+(1) ψ : V → V′ isanembeddingsatisfyingϕ′◦ψ = ϕ;
+V′V V′V
+(2) θ : Γ → Γ′ isaninjectivegrouphomomorphism;and
+Γ′Γ
+(3) ψ isθ -equivariant.
+V′V Γ′Γ
+Letf : X → Rbeacontinuousfunction,andlet(V,Γ,ϕ)beanorbifoldchart.
+Wewritef := f ◦ϕ : V → R.
+V
+Definition 2.1. A function f : X → R is called Morse if, for every orbifold chart
+(V,Γ,ϕ),thelocalrepresentativef : V → RisaMorsefunction.
+V
+By abuse of notation, we will write f : X → R to emphasize that f is defined
+ontheorbifoldX.
+Theorem2.2. SupposeXiscompact. Foranyintegerk ≥ 2,agenericCk-function
+onXisMorse.
+For orbifolds that are global quotients, this statement follows directly from the
+followingclassicalresult.
+Theorem 2.3 ([Was69]; see also [BL24], Theorem 1.2). Let M be a closed man-
+ifold, and let G be a finite group acting smoothly on M. Then the set of G-
+equivariantCk-MorsefunctionsisgenericinthespaceofG-equivariantCk-functions.
+ToproveTheorem2.2forgeneralorbifolds,werequirethefollowinglocalstate-
+ment.
+Proposition 2.4 ([BL24], Theorem 3.2). Let G be a finite group, and let V be a
+G-inner product space of dimension n, with k ≥ 2. Then, for any G-invariant
+compactsubsetK ⊂ V,thesetofMorsefunctionsisopenanddenseinthespace
+ofG-invariantCk-functionsonK.
+OutlineoftheproofofTheorem2.2. Let f : X → R be a Ck-function. It suffices
+to show that f can be perturbed arbitrarily slightly to become Morse. Cover X
+by finitely many orbifold charts {(V ,Γ ,ϕ )} such that the union of closed disks
+i i i
+D ⊂ ϕ (V ) covers X. Suppose inductively that f has already been perturbed to
+i i i
+beMorseonD ∪···∪D . ByProposition2.4,wecanmakeanarbitrarilysmall
+1 j
+perturbationoff onthechart(V ,Γ ,ϕ )sothatf isMorseonD . Since
+j+1 j+1 j+1 j+1
+
+[PAGE 4]
+4 ERKAOBAOANDLINALIU
+beingMorseisanopenconditiononacompactsubset(see[Mil65],LemmaB),it
+followsthatf isMorseonD ∪···∪D . □
+1 j+1
+Foreachx ∈ X,let(V,Γ,ϕ)beacoordinatechartcontainingx,i.e.,x ∈ ϕ(V),
+andletx˜ ∈ V bealiftofx. Definethestabilizer
+stab(x˜) := {µ ∈ Γ | µx˜ = x˜} ⊂ Γ.
+Let p ∈ X be a critical point of f, and let (V,Γ,ϕ) be an orbifold chart con-
+taining p. Let p˜ ∈ V be a lift of p. We denote by T−V the negative eigenspace
+p˜
+of Hess (p˜), i.e., the subspace of T V spanned by eigenvectors corresponding to
+f p˜
+negativeeigenvalues. Thestabilizerstab(p˜)actslinearlyonT−V.
+p˜
+Definition2.5(Stablecriticalpoint). Acriticalpointp ∈ Xoff issaidtobestable
+ifthereexistsanorbifoldchart(V,Γ,ϕ)containingpandaliftp˜ofpsuchthatthe
+stabilizerstab(p˜) ⊂ ΓactstriviallyonthenegativeeigenspaceT−V.
+p˜
+Remark 2.6. The definition of stability is independent of the choice of orbifold
+chartandliftp˜.
+Definition2.7(StableMorsefunction). AMorsefunctionf : X → Rissaidtobe
+stableifallofitscriticalpointsarestable.
+Foreachcriticalpointpoff,denotebyInd(p)itsMorseindex. Givenastable
+Morsefunctionf,wedefinetheEulernumberofXby
+(cid:88) 1
+χ(X) = (−1)Ind(p) ,
+|stab(p˜)|
+p∈Crit(f)
+where p˜is a lift of p in an orbifold chart containing p, and Ind(p) is the Morse
+index of p. The quantity |stab(p˜)| is independent of the choice of chart and lift.
+ThisdefinitionagreeswithDefinition13.3.3in[Thu22].
+NowwestudythegenericityofstableMorsefunctionsonanorbifold. Westart
+withtheglobalquotientcase. LetM beaclosedmanifold,andGbeafinitegroup
+thatactsonM smoothly.
+Theorem 2.8 ([May89]; [BL24], Theorem 1.7). Given a G-equivariant Morse
+function f on M, there exists a G-equivariant stable Morse function f′ that is
+arbitrarilyclosetof intheC0-topologyandagreeswithf exceptnearthecritical
+pointsoff.
+Themodificationislocal,sowehavethefollowingcorollary.
+Corollary 2.9. Given a Morse function f : X → R, there exists a stable Morse
+function f′ that is arbitrarily close to f in the C0-topology and agrees with f
+exceptnearthecriticalpointsoff.
+Wenowoutlinethemodificationoff nearanon-stablecriticalpointp,ascarried
+out in the proof of Theorem 1.7 in [BL24]. Let (V,Γ,ϕ) be a coordinate chart
+containingp,andletp˜∈ V bealiftofp. ConsiderthenegativeeigenspaceT−V.
+p˜
+LetH = stab(p˜) ⊂ Γ,andlet
+T−V = T−VH ⊕T−V⊥,
+p˜ p˜ p˜
+
+[PAGE 5]
+INVARIANTANDCOINVARIANTMORSEHOMOLOGIESFORORBIFOLDS 5
+whereT−VH isthesubspaceofT−V fixedbyH,andT−V⊥ isthekernelofthe
+p˜ p˜ p˜
+averaging operator ξ (cid:55)→ (cid:80) dρξ. Let S− ⊂ T−V⊥ be the unit sphere with
+ρ∈H p p˜
+respecttoaΓ-equivariantmetriconV.
+ChooseaΓ-equivariantstableMorsefunctionh : S− → R,whoseexistenceis
+p
+guaranteed by Theorem 1.7 of [BL24]. We modify f in a small neighborhood of
+palongthedirectionsofT−V⊥ byaddingaquadratictermsothatp˜becomessta-
+p˜
+ble and new stable critical points are introduced corresponding to Crit(h). These
+satisfy
+Ind (x) = Ind (x)+dimT−V⊥,
+f′ h p˜
+wherex ∈ Crit(h)correspondstoanewstablecriticalpoint,alsodenotedasx,of
+theperturbedfunctionf′.
+3. THE MODULI SPACE OF MORSE FLOW LINES
+Wesayg isaRiemannianmetriconXifitcontainsthefollowingdata:
+(1) foreachorbifoldchart(V,Γ,ϕ),g isaΓ-equivariantRiemannianmetric
+V
+onV;
+(2) for any orbifold chart embedding (ψ ,θ ) : (V,Γ,ϕ) → (V′,Γ′,ϕ′),
+V′V Γ′Γ
+wehaveψ∗ g = g .
+V′V V′ V
+Wedenoteby−grad thenegativegradientvectorfieldoff withrespecttothe
+f
+metric g. As in the manifold case, for each critical points p,q ∈ X of f, we can
+definedescendingorbifoldsD ⊂ X andascendingorbifoldsA ⊂ X intheusual
+p p
+way.
+Definition3.1. Wesaythepair(f,g)isMorse–SmaleifD istransversetoA for
+p q
+allcriticalpointsp,q off.
+It is known that for certain Morse functions f, there does not exist a metric g
+suchthatthepair(f,g)isMorse–Smale. However,iftheMorsefunctionisstable,
+thenthereisnoobstruction.
+Theorem 3.2 (Orbifold Smale theorem). Let k ≥ 1 be an integer, and X be a
+compact effective orbifold. Let f be a stable Morse function on X of class Ck+1.
+Then,foragenericmetricg onXofclassCk,thepair(f,g)isMorse-Smale.
+ThistheoremfollowsdirectlyfromtheproofofTheorem1.8in[BL24], which
+treatstheglobalquotientorbifoldcase.
+Forcriticalpointsp,qoff,wedefinethemodulispaceM(p,q) = (D ∩A )/R,
+p q
+where R is the direction of the flow. Alternatively, we can describe M(p,q) as
+follows. We say a map γ : R → X is a Morse flow line from p to q if, over each
+chartandforeachlocalliftγ˜ ofγ,wehave
+dγ˜
+= −grad (γ˜),
+ds f
+andγ(−∞) = pandγ(+∞) = q. Equivalently, wecandefineM(p,q)tobethe
+setofequivalenceclassesofMorseflowlinesfromptoq,wheretwoflowlinesare
+equivalent if they differ by a translation in the domain R. We denote by M(p,q)
+
+[PAGE 6]
+6 ERKAOBAOANDLINALIU
+thecompactifiedmodulispaceobtainedbyaddingbrokenMorseflowlinesfromp
+toq.
+Lemma 3.3. For any s,s′ ∈ R, let (V,Γ,ϕ) and (V′,Γ′,ϕ′) be orbifold charts
+containingγ(s)andγ(s′), respectively. Aliftγ˜(s) ∈ V canonicallydeterminesa
+lift γ˜(s′) ∈ V′, and stab(γ˜(s)) ⊂ Γ is canonically isomorphic to stab(γ˜(s′)) ⊂
+Γ′.
+Proof. Suppose γ(s) and γ(s′) both lie in the same orbifold chart (V,Γ,ϕ). Let
+γ˜ be a continuous lift of γ over V, and let φt denote the Morse flow on V.
+V V
+Thendφs′−s
+takesT V isomorphicallyontoT V. SincetheMorsefunction
+V γ˜(s) γ˜(s′)
+f is Γ-equivariant, the map
+dφs′−s
+is also Γ-equivariant. Hence stab(γ˜(s)) =
+V
+stab(γ˜(s′)).
+Now suppose γ(s) and γ(s′) lie in orbifold charts (V,Γ,ϕ) and (V′,Γ′,ϕ′),
+respectively, and that (V′,Γ′,ϕ′) embeds into (V,Γ,ϕ) via an embedding ψ :
+VV′
+V′ → V andaninjectivehomomorphismθ : Γ′ → Γ. SinceΓactseffectively
+ΓΓ′
+onV,thestabilizerstab(γ˜ (s′)) ⊂ Γactseffectivelyonaneighborhoodofγ˜ (s′)
+V V
+inV. Thisshowsthatθ mapsstab(γ˜(s′))isomorphicallyontostab(γ˜(s))(See
+ΓΓ′
+Section1.1of[ALR07]).
+In general, we cover the image of γ by finitely many sufficiently small charts,
+andthestatementfollowsinductivelyfromtheaboveargument. □
+Suppose f is stable. For each [γ] ∈ M(p,q), let (V,Γ,ϕ) be an orbifold chart
+containing p, and let p˜be a lift of p. Then stab(p˜) ⊂ Γ fixes T−V. This implies
+p˜
+that for each s ∈ R, stab(γ˜(s)) is canonically isomorphic to stab(p˜). In other
+words,stab(γ˜(s))dependsonlyonp˜andnotonsor[γ]. Takings → ∞,weobtain
+that stab(p˜) is canonically isomorphic to asubgroup of stab(q˜). This implies the
+followinglemma.
+Lemma3.4. Undertheaboveassumption,|stab(p˜)|divides|stab(q˜)|.
+ToorientmodulispacesofMorseflowlines, weneedorientationdata: choices
+oforientationsofthedescendingmanifoldsforeachcriticalpoint.
+Theorem 3.5. Given a stable Morse function f and a metric g such that the pair
+(f,g)isMorse–Smale, thereexistconsistentchoicesoforientationdatasuchthat
+for any critical points p,q of f, the moduli space M(p,q) is a smooth, oriented
+manifoldofdimensionIndp−Indq−1. InthecaseIndp−Indq = 2,thecom-
+pactified moduli space M(p,q) is a one-dimensional manifold whose boundary
+∂M(p,q),asanorientedmanifold,isdiffeomorphicto
+(cid:97)
+M(p,r)×M(r,q).
+r∈Crit(f)
+Ind(r)=Indp−1
+Remark3.6. Withoutthestabilityassumption,ingeneral,transversalityonlyim-
+pliesthatthemodulispacesareorbifolds.
+Example 3.7. Consider the global quotient orbifold X = [S2/C ] obtained by
+2
+takingS2 ⊂ R3 moduloC = ⟨σ⟩,whereσ(x,y,z) = (−x,y,z). Letf : X → R
+2
+
+[PAGE 7]
+INVARIANTANDCOINVARIANTMORSEHOMOLOGIESFORORBIFOLDS 7
+be projection onto the z-component. Let p = (0,0,1) and q = (0,0,−1) be the
+critical points of f. Then with respect to the Euclidean metric, the moduli space
+M(p,q)isdiffeomorphicto[0,1],whichisnotamanifold.
+ProofofTheorem3.5. Foreach[γ] ∈ M(p,q), wecancovertheimageofγ with
+orbifold charts and lift γ to γ˜ over each chart. This also lifts nearby elements
+[γ′] ∈ M(p,q) around [γ]. The Morse–Smale condition implies that the lifted
+neighborhood of [γ] is a smooth manifold. Since each element [γ˜′] has the same
+stabilizerstab(p˜),themodulispaceM(p,q)isamanifold.
+The orientation argument is the same as in the manifold case: we use Equa-
+tion(4.1.2)todeterminetheorientationofthemodulispaces. □
+4. INVARIANT AND COINVARIANT CHAIN COMPLEXES
+Let f be a stable Morse function from here on out. We define invariant and
+coinvariantchaincomplexes.
+4.1. Orientation. ToorientthemodulispacesofMorseflowlines,foreachcriti-
+calpointp ∈ Crit(f)wechooseanorientationo ofthenegativeeigenspaceT−V,
+p˜ p˜
+where(V,Γ,ϕ)isanorbifoldchartaroundp,andp˜∈ V isaliftofp. Theliftsof
+ptoV aregivenbyµp˜forµ ∈ Γ. Wedefinetheorientationo by
+µp˜
+(4.1.1) o = dµ| o .
+µp˜ p˜ p˜
+This definition is independent of the choice of µ. Indeed, if µp˜ = µ′p˜, then
+dµ| o = dµ′| o , since µ−1µ′ ∈ stab(p˜) acts trivially on T−V by the stabil-
+p˜ p˜ p˜ p˜ p˜
+ityofp.
+Remark 4.1. In the unstable case, stab(p˜) may not preserve the orientation of
+T−V. In[CH14],suchcriticalpointsareexcludedfromthechaincomplex.
+p˜
+For any [γ] ∈ M(p,q), choose a continuous lift γ˜ of γ. Let (V,Γ,ϕ) and
+(V′,Γ′,ϕ′) be coordinate charts containing p and q, respectively. We define the
+orientation o of T M(p,q) so that the following isomorphism, given by the
+[γ] [γ]
+linearizationoftheMorseflowalongγ,isorientation-preserving:
+(4.1.2) T−V ≃ T M(p,q)⊕R⟨∂ ⟩⊕T−V′,
+p˜ [γ] s q˜
+wheresdenotesthecoordinateofR. WhenInd(p)−Ind(q) = 1,wehaveo ∈
+[γ]
+{1,−1}.
+4.2. CoinvariantChainComplex. Wenowdefinethecoinvariantchaincomplex.
+Let C = Z⟨Crit(f)⟩, graded by the Morse index. Define the differential ∂ :
+co co
+C → C by
+co co
+(cid:88) (cid:88)
+∂ [p] = o ·[q].
+co [γ]
+q∈Crit(f) [γ]∈M(p,q)
+Ind(q)=Ind(p)−1
+Lemma4.2. ∂2 = 0.
+co
+Proof. ThisfollowsfromTheorem3.5. □
+
+[PAGE 8]
+8 ERKAOBAOANDLINALIU
+ThecoinvarianthomologyisdefinedasHco(X) = ker∂ /im∂ .
+co co
+Conjecture4.3. Hco(X)isisomorphictothehomologyofXoverZ.
+ThisgeneralizesTheorem2.9of[CH14],whichisoverQ.
+4.3. Invariant Chain Complex. We next consider the invariant chain complex.
+Let C = Z⟨Crit(f)⟩, graded by the Morse index. For each critical point p ∈
+in
+Crit(f), denote the corresponding generator in C by p¯. Define the differential
+in
+∂ : C → C by
+in in in
+(cid:88) (cid:88) |stab(q)|
+∂ p¯= o q¯,
+in [γ] |stab(p)|
+q∈Crit(f) [γ]∈M(p,q)
+Ind(q)=Ind(p)−1
+wherestab(p)andstab(q)denotethestabilizergroupsofpandq,respectively.
+Lemma4.4. ∂2 = 0.
+in
+Proof. Let p and r be critical points of f with Ind(p) − Ind(r) = 2. Then we
+computethecoefficentofr¯in∂2p¯:
+in
+|stab(r)| (cid:88) (cid:88) (cid:88)
+⟨∂2p¯,r¯⟩ = o o
+in |stab(p)| [γ] [η]
+q∈Crit(f) [γ]∈M(p,q)[η]∈M(q,r)
+Ind(q)=Ind(p)−1
+|stab(r)|
+= ⟨∂2 [p],[r]⟩
+|stab(p)| co
+= 0.
+□
+WedefinetheinvarianthomologyasHin = ker∂ /im∂ .
+in in
+Example4.5. ConsidertheorbifoldXwhoseunderlyingtopologicalspaceisX =
+S2. It has two orbifold points p and q with stabilizers Z and Z , respectively.
+m n
+Suppose we choose a Morse function f with an index-2 critical point at p and an
+index-0 critical point at q. Then f is unstable at p. We stabilize it by introducing
+an index-2 critical point p′′ and an index-1 critical point p′ near p, as illustrated
+inFigure1(B).Thiscorrespondstoequivariantlyaddingmindex-2criticalpoints
+andmindex-1criticalpointsinS2 nearpasillustratedinFigure1(B).
+TheorbifoldEulercharacteristicisχ(X) = 1/m+1/n.
+Forthecoinvariantchaincomplex,wehave∂ [p′′] = 0sincetherearetwoflow
+co
+lines from p′′ to p′ with opposite orientations as shown in Figure 1(B); ∂ [p′] =
+co
+[p]−[q];and∂ [p] = ∂ [q] = 0. Thisyieldsthehomology
+co co
+Hco(X) = Z, Hco(X) = 0, Hco(X) = Z,
+2 1 0
+whichcoincideswiththehomologyofX.
+For the invariant chain complex, we have ∂ p¯′′ = 0, ∂ p¯′ = mp¯− np¯′, and
+in in
+∂ p¯= ∂ q¯= 0. Thisgives
+in in
+Hin(X) = Z, Hin(X) = 0, Hin(X) = Z⊕Z ,
+2 1 0 ℓ
+
+[PAGE 9]
+INVARIANTANDCOINVARIANTMORSEHOMOLOGIESFORORBIFOLDS 9
+whereℓ = gcd(m,n). NotethatXisaglobalquotientifandonlyifℓ = 1.
+p′′
+p′
+p
+p′ p p′′
+p′
+p′′
+q
+(A) S2 with orbifold points p (B)Negativegradientvectorfieldoftheperturbed
+and q, which are also the crit- Morsefunctionintheorbifoldchartcenteredatp
+ical points of the height func- (casem=3).
+tion.
+FIGURE 1. Stabilizationofthecriticalpointp.
+In the above example, when m = n = 2, the orbifold X is a global quotient.
+NowwecomputetheinvariantandcoinvarianthomologieswithadifferentMorse
+functioninthefollowing:
+Example 4.6. Consider the global quotient orbifold X = [S2/⟨σ⟩], where σ :
+S2 → S2 is the rotation about the z-axis by an angle of π. Embed S2 as a bean-
+shapedsurface, asillustratedinFigure2,andlettheMorsefunctionbetheheight
+function. In this case, there are three critical points p, q, and r. The group action
+reverses the orientation of the descending manifold D . In [CH14], the critical
+q
+point q is omitted from the chain complex. Since q is unstable, we stabilize it by
+addinganindex-1criticalpointq′ nearp,makingtheindexofpequalto0.
+Forthecoinvariantchaincomplex,wehave∂ [p] = 0sincethetwoflowlines
+co
+from p to q′ cancel; ∂ [q′] = [q]−[r]; and ∂ [r] = ∂ [q] = 0. This yields the
+co co co
+homology
+Hco = Z, Hco = 0, Hco = Z.
+2 1 0
+For the invariant chain complex, we have ∂ p¯ = 0, ∂ q¯′ = 2q¯− 2r¯, and
+in in
+∂ r¯= ∂ q¯= 0. Thisyieldsthehomology
+in in
+Hin = Z, Hin = 0, Hin = Z⊕Z .
+2 1 0 2
+REFERENCES
+[AB21] MohammedAbouzaidandAndrewJ.Blumberg.Arnoldconjectureandmoravak-theory,
+2021.
+
+[PAGE 10]
+10 ERKAOBAOANDLINALIU
+p p p p
+q′
+q
+q′
+q
+r r
+FIGURE 2. ThebeanshapedS2 quotientbyπ rotation.
+[ALR07] AlejandroAdem,JohannLeida,andYongbinRuan.Orbifoldsandstringytopology,vol-
+ume171ofCambridgeTractsinMathematics.CambridgeUniversityPress,Cambridge,
+2007.
+[BH21] ErkaoBaoandKoHonda.EquivariantLagrangianFloercohomologyviasemi-globalKu-
+ranishistructures.Algebr.Geom.Topol.,21(4):1677–1722,2021.
+[BL24] Erkao Bao and Tyler Lawson. Morse homology and equivariance, 2024.
+arXiv:2409.04694.
+[BLL24] ErkaoBao, TylerLawson, andLinaLiu.Equivariantmorsehomologyforreflectionac-
+tionsviabrokentrajectories,2024.
+[BX25] ShaoyunBaiandGuangboXu.Anewtransversalityconditiononorbifoldsandinteger-
+valuedgromov-wittentypeinvariants,2025.
+[CH14] Cheol-HyunChoandHansolHong.OrbifoldMorse-Smale-Wittencomplexes.Internat.
+J.Math.,25(5):1450040,35,2014.
+[EL] NancyMaeEaglesandLinaLiu.Modelsofstabilizationinequivariantmorsetheory.in
+preperation.
+[FO99] KenjiFukayaandKaoruOno.ArnoldconjectureandGromov-Witteninvariant.Topology,
+38(5):933–1048,1999.
+[HLS16] KristenHendricks,RobertLipshitz,andSucharitSarkar.Aflexibleconstructionofequi-
+variantFloerhomologyandapplications.J.Topol.,9(4):1153–1236,2016.
+[KM07] Peter Kronheimer and Tomasz Mrowka. Monopoles and three-manifolds, volume 10 of
+NewMathematicalMonographs.CambridgeUniversityPress,Cambridge,2007.
+[May89] Karl Heinz Mayer. G-invariante Morse-Funktionen. Manuscripta Math., 63(1):99–114,
+1989.
+[Mil65] JohnMilnor.Lecturesontheh-cobordismtheorem.PrincetonUniversityPress,Princeton,
+NJ,1965.NotesbyL.SiebenmannandJ.Sondow.
+[SS10] Paul Seidel and Ivan Smith. Localization for involutions in Floer cohomology. Geom.
+Funct.Anal.,20(6):1464–1501,2010.
+[Thu22] William P. Thurston. The geometry and topology of three-manifolds. Vol. IV. American
+MathematicalSociety,Providence,RI,[2022]©2022.EditedandwithaprefacebySteven
+P.KerckhoffandachapterbyJ.W.Milnor.
+[Was69] ArthurG.Wasserman.Equivariantdifferentialtopology.Topology,8:127–150,1969.
+
+[PAGE 11]
+INVARIANTANDCOINVARIANTMORSEHOMOLOGIESFORORBIFOLDS 11
+SCHOOLOFMATHEMATICS,UNIVERSITYOFMINNESOTA,MINNEAPOLIS,MN55455
+Emailaddress:bao@umn.edu
+URL:https://erkaobao.github.io/math/
+SCHOOLOFMATHEMATICS,UNIVERSITYOFMINNESOTA,MINNEAPOLIS,MN55455
+Emailaddress:liu02226@umn.edu
+URL:https://sites.google.com/view/linaliu/

@@ -1,0 +1,4720 @@
+[PAGE 1]
+Self-Similar Radially Symmetric Solutions of the Relativistic
+Euler Equations with Synge Energy
+TommasoRuggeri,FerdinandThein,and
+QinghuaXiao
+November25,2025
+Abstract We consider self-similar, radially symmetric solutions of the relativistic
+Euler equations with constitutive relations from relativistic kinetic theory, based on
+Synge energies for monatomic and its extension to diatomic gases. For the corre-
+spondinginitial–boundaryvalueproblem,includingthesphericalpistonproblem,we
+prove existence and uniqueness of solutions valid for all values of the relativistic
+parameter γ = mc2/(k T), thus covering both the classical limit (γ → ∞) and the
+B
+ultra-relativistic regime (γ → 0). We further establish key structural properties of
+Synge energies, showing the strict negativity of the second derivative with respect
+to pressure at constant entropy and the monotone dependence of the characteristic
+velocity on γ. These results extend the classical theory of self-similar flows to the
+relativisticframeworkwithkinetic-theory-basedconstitutiveequations.
+1 Introduction
+TherelativisticEulersystemgovernsthemotionofanon-dissipativefluidandarises
+from the conservation of particle number and energy–momentum in a relativistic
+framework.Itplaysacentralroleinphysics:inastrophysicsandcosmologyitmodels
+relativisticjets,supernovaexplosions,neutronstarmergers,andtheearlyuniverse;in
+high-energyphysicsitprovidesthebasiccontinuumdescriptionofthequark–gluon
+T.Ruggeri
+DepartmentofMathematicsUniversityofBolognaandAccademiaNazionaledeiLincei,Italy,
+E-mail:tommaso.ruggeri@unibo.it
+F.Thein
+JohannesGutenberg-Universita¨tMainz,InstituteforMathematics,Staudingerweg9,D-55128Mainz,
+Germany,
+E-mail:fthein@uni-mainz.de
+Q.Xiao
+InnovationAcademyforPrecisionMeasurementScienceandTechnology,ChineseAcademyofSciences,
+Wuhan430071,China,
+E-mail:xiaoqh@apm.ac.cn
+5202
+voN
+42
+]PA.htam[
+1v17981.1152:viXra
+
+[PAGE 2]
+2 T.Ruggeri,F.Thein,Q.Xiao
+plasmainrelativisticheavy-ioncollisions.Fromthemathematicalviewpoint,itrep-
+resents a fundamental example of nonlinear hyperbolic PDEs, yet the theory is still
+farlessdevelopedthanfortheclassicalEulerequations.
+SincethepioneeringworkofTaub[1],asubstantialliteraturehasdevelopedon
+the qualitative theory and numerical analysis of relativistic Euler equations, includ-
+ing shock waves, self-similar solutions, and the Riemann problem. In the general-
+relativisticsetting,thecouplingwithEinstein’sfieldequationsintroducesadditional
+challenges that, at present, can only be fully addressed numerically (see, e.g., [2]).
+Numericalstudiesintheultra-relativisticregimehaverecentlybeenpresentedin[3–
+5].
+Acrucialaspectofrelativisticfluiddynamicsistheclosurerelation,namelythe
+constitutive equation linking pressure, energy density, and particle number density.
+In contrast to classical fluid mechanics—where the ideal gas law provides a well-
+establishedmodel—formulatinganaccurateandgeneralequationofstateintherel-
+ativisticcontextisahighlynontrivialtask.Mostcommonlyusedrelationsarevalid
+only in asymptotic regimes: either the classical (non-relativistic) limit or the ultra-
+relativistic regime, where the rest mass of the particles becomes negligible or the
+temperaturebecomesextremelyhigh.AshighlightedbyRuggeri,Xiao,andZhao[6],
+thislimitationconstitutesoneoftheweakestpointsofthecurrenttheoryofrelativistic
+fluids. To overcome it, insights from the mesoscopic scale—particularly relativistic
+kinetictheory—canbeemployed.
+For rarefied gases, Synge [7] derived a constitutive relation based on the equi-
+librium Ju¨ttner distribution, leading to a physically consistent expression involving
+ratios of modified Bessel functions of the second kind. The Synge equation has the
+advantageofreducingtotheclassicalidealgaslawinthelow-temperaturelimitwhile
+approaching simplified ultra-relativistic laws as the temperature grows. Pennisi and
+Ruggeri[8]laterextendedthisframeworktopolyatomicgases,producingSynge-type
+energieswithexplicitformulasinthediatomiccase.Althoughphysicallyconsistent,
+thesemodelsaremathematicallyintricate,andonlyrecentlyhastheRiemannprob-
+lemwithSynge’slawbeenrigorouslysolved[6].
+Thereisalsoalongtraditionofstudyingself-similarsolutionsoftheradialEu-
+lerequations,includingtheimportantsphericalpistonproblem,whichdescribesthe
+motionofasphericalboundaryr = R(t)drivingacompressiblefluidthroughapre-
+scribed radial velocity condition. Classical contributions are due to Guderley [9],
+Taylor[10],andNeumann[11];seealsoCourant–Friedrichs[12]andthesurvey[13].
+Therelativisticextensionhasbeenextensivelyinvestigatedinconnectionwithastro-
+physical phenomena such as supernova explosions and gamma-ray bursts. Taub [1]
+derived the relativistic Rankine–Hugoniot conditions, while the Blandford–McKee
+solution[14]describesultra-relativisticsphericalblastwaves.Generaltreatmentsof
+relativistic piston-driven flows are found in Anile [15] and in subsequent work on
+implodingrelativisticshocks.Morerecently,Lai[16]investigatedself-similarsolu-
+tionsoftheradialrelativisticEulerequationswithclassicalconstitutivelaws,while
+Peng–Lien[17],Ding–Li[18],andothers[19–21]studiedthepistonprobleminvar-
+iousregimes.
+Regardingtheclassicalregimes,severalfurtherremarksareinorder.In[22],self-
+similar solutions to the isentropic Euler system with axisymmetry were analyzed.
+
+[PAGE 3]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 3
+Thanks to the particular structure of the Euler equations, the self-similar variables
+(u,v) satisfy an autonomous system after a suitable transformation, enabling a pre-
+cisestructuralanalysis.Theresultingself-similarsolutionsarecontinuousforgeneral
+initialdatawithu ≥0,andofclassC1inthespecialcasev =0.Themethodof[22]
+0 0
+was extended in [23] to the full Euler system with radial symmetry. For the corre-
+spondinginitial–boundaryvalueproblem,theauthorsconstructedaglobalbounded
+continuoussolutionforu ≥0andadiscontinuousweaksolutionwithashockwave
+0
+foru < 0,providingadetailedanalysisoftheirstructure.Furthercontributionson
+0
+solutions with symmetry or similarity can be found in [24,25]. Smooth self-similar
+solutionstotheEulerequationshavealsobeeninvestigatedinthepreprint[26].
+ThepurposeofthisworkistoextendthesestudiestotherelativisticEulerequa-
+tionswithSyngeenergiesformonoatomicanddiatomicgasesunderradialsymme-
+try. We establish existence and uniqueness theorems for self-similar solutions and
+provestructuralpropertiesofSynge’senergy—mostnotably,thestrictnegativityof
+thesecondderivativewithrespecttopressureatconstantentropy,andthemonotone
+dependenceofthecharacteristicvelocityontherelativistictemperatureparameter.
+Thepaperisorganizedasfollows.Section2introducestherelativisticEulerequa-
+tions.Section3reviewstheconstitutiverelationsfromkinetictheory,withemphasis
+on Synge energies. Section 4 derives the differential system under radial symmetry
+andformulatestheODEsgoverningself-similarsolutions.Themainresultsandtheir
+proofsinthegeneralradiallysymmetriccasearegiveninSection5.Thetheoremand
+itsproofforthesphericalpistonproblemarepresentedinSection6.
+The Appendix collects technical estimates on Synge energies and Bessel func-
+tions,includingtheproofthatthesecondderivativeoftheSyngeenergywithrespect
+topressureatconstantentropysatisfiese <0forallγ>0.
+pp
+2 GoverningEquations
+Relativistic flows are governed by the conservation of particle number and energy–
+momentum[15,27,28,1,7]:
+1
+∂ Vα =0 ⇐⇒ ∂V0+∂Vi =0,
+α c t i
+
+∂ Tαβ =0 ⇐⇒
+ 1
+c
+∂
+t
+T0j+∂
+i
+Tij =0, (2.1)
+α  1
+c
+∂
+t
+T00+∂
+i
+T0i =0.
+Here α,β = 0,...,d and i, j = 1,...,d, where d ∈ {1,2,3} is the space dimension.
+Wewritexα ≡(ct,xj)with
+(cid:32) (cid:33)
+∂ 1
+∂ = ≡ ∂, ∂ ,
+α ∂xα c t xi
+cdenotesthelightvelocitywhile(t,xi)aretimeandspacecoordinates.Theparticle
+fluxandtheenergy–momentumtensorare
+e+p
+Vα =ρUα, Tαβ = UαUβ−pgαβ, (2.2)
+c2
+
+[PAGE 4]
+4 T.Ruggeri,F.Thein,Q.Xiao
+whereρ=nmisthedensity,mtherestmassandntheparticlenumber,Uα ≡Γ(c,vj)
+thefour-velocitywithLorentzfactor
+1
+Γ = (cid:113) ,
+1− v2
+c2
+pisthepressure,gαβtheMinkowskimetric,i.ediagonalwithg00 =+1andtheother
+termsinthediagonalequalto−1.Theenergyreads
+e=ρc2+ρε,
+where ε is the specific internal energy. In space–time form, (2.1) becomes (cf. [15,
+29])
+(cid:32) (cid:33) (cid:32) (cid:33)
+cρ cρvi
+∂ √ +∂ √ =0,
+t i
+c2−v2 c2−v2
+(cid:18) e+p (cid:19) (cid:18) e+p (cid:19)
+∂ vj +∂ vivj+pδij =0, (2.3)
+t c2−v2 i c2−v2
+(cid:32) v2 (cid:33) (cid:32) c2(e+p) (cid:33)
+∂ e+ (e+p) +∂ vi =0.
+t c2−v2 i c2−v2
+Asaconsequenceof(2.3),smoothsolutionsalsosatisfytheentropybalance
+(cid:32) (cid:33) (cid:32) (cid:33)
+cρη cρηvi
+∂ (ρηUα)=0, ⇔ ∂ √ +∂ √ =0, (2.4)
+α t i
+c2−v2 c2−v2
+providedtheGibbsrelation
+p
+Tdη=dε− dρ (2.5)
+ρ2
+holds.Thus,entropyηisconstantalongparticlepaths:
+∂η+v ∂jη=0.
+t j
+3 ConstitutiveequationsandSyngeEnergyformonatomicanddiatomicgas
+Thesystem(2.3)consistsofd+2scalardifferentialequationsford+3fields(ρ,vj,p,e).
+Therefore,aconstitutiveequationisrequiredinordertohaveasmanyequationsas
+unknowns.Forexample,onemayprescribee ≡ e(ρ,p).However,itisusuallymore
+convenienttointroducethetemperatureT asaparameterandtospecifytheso-called
+thermalandcaloricequationsofstate:
+e≡e(ρ,T), p≡ p(ρ,T).
+Starting with Taub in 1949 [1], many authors have associated the relativistic Euler
+equations with classical thermal and caloric equations of state, or with simplified
+constitutive relations in the ultra-relativistic regime. As observed in [6], to obtain
+
+[PAGE 5]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 5
+morerealisticequationsintherelativisticregime,particularlyforrarefiedgases,itis
+necessarytojustifythisassociationatthemesoscopicscaleusingkinetictheory.
+Within the relativistic kinetic framework, we have the Boltzmann–Chernikov
+equation[27]:
+pα∂ f = Q, (3.6)
+α
+where f ≡ f(xα,pβ)isthedistributionfunction, pα isthefour-momentumwiththe
+property pαp =m2c2,andQisthecollisionterm.Inthiscase,VαandTαβaregiven
+α
+asmomentsofthedistributionfunction:
+(cid:90) (cid:90)
+Vα =mc f pαdP⃗, Tαβ =c f pαpβdP⃗, (3.7)
+R3 R3
+where
+dp1dp2dp3
+dP⃗ = .
+p0
+Itiswellknownthattheequilibriumdistributionistheso-calledJu¨ttnerdistribution:
+1 nγ (cid:18) γ (cid:19)
+f = exp − U pβ , (3.8)
+J 4πm3c3 K (γ) mc2 β
+2
+where γ is the dimensionless parameter, some time called relativistic temperature
+parameterorcoldnessparameter(see,e.g.[27])
+mc2
+γ= , (3.9)
+k T
+B
+withk beingtheBoltzmannconstant.Thisparametermeasurestherelativisticchar-
+B
+acterofthefluid:thefluidisrelativisticifγ ≪ 1;theclassicallimitcorrespondsto
+γ→∞;andtheultra-relativisticlimitcorrespondstoγ→0.
+Substituting (3.8) into (3.7) and considering (2.2), we obtain the following ex-
+pressionsforpressureandenergy:
+(cid:32) (cid:33)
+ρc2 k ρc2 1
+p= = BρT, e= K (γ)− K (γ) , (3.10)
+γ m K (γ) 3 γ 2
+2
+whereK(γ)withi≥0denotesthemodifiedBesselfunctionofthesecondkind.The
+i
+expressionfortheenergyin(3.10)isknownastheSyngeenergy[7,15,30].
+Pennisi and Ruggeri [8], drawing an analogy with the classical case first intro-
+duced by C. Borgnakke and P. S. Larsen [31], proposed a generalized Boltzmann–
+Chernikovequation.Thisretainstheformof (3.6)butextendsthedistributionfunc-
+tion f ≡ f(xα,pβ,I)todependonanadditionalvariableI,whichaccountsforthe
+energyduetoamolecule’sinternaldegreesoffreedom.Insteadof(3.7),theyconsid-
+eredthefollowingmoments:
+(cid:90) (cid:90) +∞
+Vα =mc f pαϕ(I)dP⃗dI,
+R3 0
+1
+(cid:90) (cid:90) +∞
+Tαβ = f (mc2+I)pαpβϕ(I)dP⃗dI,
+mc R3 0
+
+[PAGE 6]
+6 T.Ruggeri,F.Thein,Q.Xiao
+wheretheenergy–momentumtensorisinfluencedbytheinternalmodes.Here,ϕ(I)
+isthestatedensityoftheinternalmodes,meaningthatϕ(I)dIrepresentsthenumber
+ofinternalstatesofamoleculewithmicroscopicinternalenergybetweenIandI+
+dI.
+Using the Maximum Entropy Principle (MEP), the generalized Ju¨ttner equilib-
+rium distribution for polyatomic gases was derived in [8] (for more details on the
+MEP,see[29],thehistoricalsurvey[32],andthereferencestherein):
+(cid:32) (cid:32) (cid:33) (cid:33)
+nγ 1 γ I
+f = exp − 1+ U pβ , (3.11)
+E A(γ)K (γ)4πm3c3 mc2 mc2 β
+2
+withA(γ)givenby
+γ (cid:90) +∞ K (γ∗) I
+A(γ)= 2 ϕ(I)dI, γ∗ =γ+ .
+K (γ) γ∗ k T
+2 0 B
+Thepressureandenergyforpolyatomicgases,consistentwiththedistributionfunc-
+tion(3.11),aregivenby[8]:
+ρc2 k
+p= = BρT,
+γ m
+nmc2
+(cid:90) +∞(cid:32)
+1
+(cid:33) (3.12)
+e= K (γ∗)− K (γ∗) ϕ(I)dI.
+A(γ)K (γ) 3 γ∗ 2
+2 0
+We note that the expression for pressure is the same for both monatomic and poly-
+atomicgases,while(3.12) generalizestheSyngeenergytopolyatomicgases.
+2
+Formally,ifwetakethemeasureϕ(I)tobetheDiracdeltafunction,ϕ(I)=δ(I),
+allintegralsreducetothoseofthemonatomicSyngetheory.Inparticular,thecaloric
+and thermal equations of state in (3.12) reduce to those of a monatomic gas (3.10).
+Ontheotherhand,intheclassicallimitγ→∞,themacroscopicinternalenergy
+e
+ε= −c2
+ρ
+convergestothatofaclassicalpolyatomicgas:
+Dk
+lim ε= BT,
+γ→∞ 2 m
+provided we choose the measure ϕ(I) = Ia, with exponent a = (D−5)/2, where
+D = 3+ fi isthetotalnumberofmoleculardegreesoffreedom,givenbythethree
+translationaldimensionsplustheinternaldegreesoffreedom fi ≥ 0associatedwith
+rotation and vibration. For monatomic gases, D = 3 and a = −1. In [33], it was
+proventhatequation(3.12)convergestotheSyngeequation(3.10)asa→−1.
+The evaluation of the integral in (3.12) is required to determine the polyatomic
+energy.However,in[6]itwasshownthat,fordiatomicgases(D=5,i.e.,a=0),the
+integraladmitsanexplicitexpression,reducing(3.12)to
+(cid:32) (cid:33)
+ρc2 k 3 K (γ)
+p= = BρT, e =ρc2 + 0 . (3.13)
+γ m diat γ K (γ)
+1
+
+[PAGE 7]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 7
+Asobservedin[6],theSyngeenergyformonatomicgasesin(3.10)canbewrittenin
+aformanalogoustothatfordiatomicgasesin(3.13),namely
+(cid:32) (cid:33)
+3 K (γ)
+e =ρc2 + 1 . (3.14)
+mono γ K (γ)
+2
+Thisallowsmonatomicanddiatomicgasestobetreatedinaunifiedway,usingthe
+followingconstitutiveequations:
+ρc2 3 K(γ)
+p= , e= pγΦ(γ), Φ(γ)= +h(γ), h(γ)= i , (i=0,1). (3.15)
+γ i i γ i i K i+1 (γ)
+Fori=1,thegasismonatomic(3.14),whilefori=0itisdiatomic(3.13).
+3.1 Changeofvariablesfrom(ρ,T)to(η,γ)
+Nowitisconvenienttotake(p,η)asindependentvariablesforconstitutiveequations.
+Letusnowcalculate
+(cid:32) (cid:33) (cid:32) (cid:33)
+∂e ∂2e
+e = , e = .
+p ∂p pp ∂p2
+η η
+Tothisend,theGibbsequation(2.5)canberewrittenas
+1 e+p
+Tdη= de− dρ. (3.16)
+ρ ρ2
+Therefore,forconstantη,wehave
+e+p
+de= dρ. (3.17)
+ρ
+From(3.15) ,itfollowsthat
+1
+(cid:32) (cid:33)
+dρ dγ
+dp= p − . (3.18)
+ρ γ
+Differentiatingefrom(3.15) andcomparingitwith(3.17)forη=const.,weobtain
+2
+dρ=ργΦ′dγ.
+i
+Insertingthisidentityinto(3.18),wefind
+dγ 1 p 1
+p = dp, ⇒ γ = . (3.19)
+γ γ2Φ′−1 γ p γ2Φ′−1
+i i
+Then,from(3.15) and(3.19),weobtain
+2
+γ2Φ′(cid:0) γΦ +1 (cid:1)
+e = i i . (3.20)
+p γ2Φ′−1
+i
+Takingintoaccount(3.15) ,wehavefrom[6]that
+3
+e =3+σ(γ), (3.21)
+p i
+
+[PAGE 8]
+8 T.Ruggeri,F.Thein,Q.Xiao
+with
+γh +4
+σ(γ)= i +γh +1, (3.22)
+i g i
+i
+and
+g =γ2h′−4. (3.23)
+i i
+Sincee isonlyafunctionofγ,using(3.21)and(3.19),wededuce
+p
+γσ′(γ)
+pe = i . (3.24)
+pp g
+i
+Similarly,from(3.15) wecancalculatedρanddp.Then,insertingintotheGibbs
+1,2
+equation(3.16)andtaking pconstant,wededuce
+(cid:32) (cid:33)
+∂γ m γ
+γ = = ,
+η ∂η k g
+p B i
+andfrom(3.21)weobtain
+m γσ′ m
+e = i = pe . (3.25)
+pη k g k pp
+B i B
+In particular, from (A.72) we can express all K (γ) as a combination of only two
+j
+Besselfunctions.Therefore,using(3.15) ,(A.73),and(A.72),weobtain
+4
+(2i+1)h
+h′(γ)=h2+ i −1, (3.26)
+i i γ
+andthenfrom(3.23)
+g =γ2(h2−1)+(2i+1)γh −4. (3.27)
+i i i
+After straightforward but lengthy algebraic manipulations, we deduce from (3.22)
+and(3.27)that
+(cid:32) 1 (cid:33) (γh +4) (cid:0) q(2γh +2i+1)−2γ (cid:1)
+σ′ =q 1− − i i i , (3.28)
+i i s s2
+i i
+with
+q =h(γh +2(i+1))−γ, s =γ2(1−h2)−γh(2i+1)+4.
+i i i i i i
+Therefore,using(3.21),(3.22),(3.24),(3.26),and(3.28),wecanobtainexplicitex-
+pressionsfore and pe ,whichdependonlyonγandarenon-dimensionalquanti-
+p pp
+ties.Inparticular,fori=1andi=0,weobtain
+−γ2+γ3h3−γ3h +4γ2h2
+e =3+ 1 1 1,
+p|mono −γ2+γ2h2+3γh −4
+1 1
+−γ2+γ3h3−γ3h +2γ2h2−2γh
+e =3+ 0 0 0 0 ,
+p|diat −γ2+γ2h2+γh −4
+0 0
+
+[PAGE 9]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 9
+and
+γ2I (γ)I (γ)I (γ)
+pe = 1 2 3 , (3.29)
+pp|mono (cid:2) −γ2+γh (γh +3)−4 (cid:3)3
+1 1
+γf
+pe = dia . (3.30)
+pp|dia (cid:2) γ(γ(h2−1)+h )−4 (cid:3)3
+0 0
+Here,
+I (γ)=−γ2+γh (γh +2)−8, I (γ)=−γ+h (γh +4)−1,
+1 1 1 2 1 1
+I (γ)=−γ+h (γh +4)+1,
+3 1 1
+and
+f =γ5(cid:0) h2−1 (cid:1)3+4γ4h (cid:0) h2−1 (cid:1)2−32γ2h (cid:0) h2−1 (cid:1) −24γh2
+dia 0 0 0 0 0 0
++γ3(cid:0) −4h4+11h2−7 (cid:1)+16h .
+0 0 0
+Theseexpressionsarenotnew,astheywerepreviouslyderivedseparatelyformonatomic
+anddiatomicgasesin[6].However,thisunifiedtreatmentnowmakesitpossibleto
+establishanimportantnewinequalityvalidforbothtypesofgases.
+3.2 Proofofe <0
+pp
+In[6]itwasprovedthate >3foranyγ>0.Therefore,from(3.21)wededucethat
+p
+σ >0.Asaconsequenceof(B.87)and(B.90),weobtainforanyγ≥0:
+i
+g <0.
+i
+Moreover,[6]verifiedthatthemaximalcharacteristicvelocityoftheEulersystem
+intherestframe,denotedbyλˆ,whenexpressedinunitsofthespeedoflight,isgiven
+by
+λˆ 1 1
+λ˜ = = √ = √ . (3.31)
+c e
+p
+3+σ
+i
+Thisquantitydepend√sonlyonγandattainsitsmaximumvalueintheultra-relativistic
+limit,whereλ˜ =1/ 3.
+To prove rigorously that λ˜ decreases monotonically with γ, it suffices to show
+from(3.31)thatσ′ > 0.From(3.24),thisisequivalenttoprovingthat pe isneg-
+i pp
+ative.Thiscondition,however,appearsnottohavebeenestablishedintheliterature
+fortheSyngeenergy,andisinfactstrongerthantheinequalityprovedin[6],namely
+(e+p)e −2e (e −1)<0.
+pp p p
+The inequality e < 0 plays a crucial role in our two main theorems. Its rigorous
+pp
+proofisrathertechnicalandwillbepresentedinAppendixB.
+
+[PAGE 10]
+10 T.Ruggeri,F.Thein,Q.Xiao
+4 Radialsymmetryandself-similarity.
+Forradiallysymmetricflowswithvelocity
+x
+v(t,x)=u(t,r)n, r=|x|, n= , |n|=1,
+r
+system(2.3)reducesto
+(cid:32) (cid:33) (cid:32) (cid:33)
+cρ cρu d−1 cρu
+∂ √ +∂ √ =− √ ,
+t c2−u2 r c2−u2 r c2−u2
+(cid:18) e+p (cid:19) (cid:18) e+p (cid:19) d−1 e+p
+∂ u +∂ u2+p =− u2, (4.32)
+t c2−u2 r c2−u2 r c2−u2
+(cid:32) u2 (cid:33) (cid:32) c2(e+p)u (cid:33) d−1c2(e+p)u
+∂ e+ (e+p) +∂ =− .
+t c2−u2 r c2−u2 r c2−u2
+Thecorrespondingentropylaw(2.4)becomes:
+(cid:32) (cid:33) (cid:32) (cid:33)
+cρη cρηu d−1 cρηu
+∂ √ +∂ √ =− √ ,
+t c2−u2 r c2−u2 r c2−u2
+andhence
+0=∂η+u∂ η.
+t r
+Ifinadditiontheflowisself-similar,i.e.variablesdependon(t,r)onlythrough s =
+t/r,then(4.32)reducestotheODEsystem
+du (d−1)u(c2−u2)(u−sc2)
+= ,
+ds g
+dp (d−1)uc2(us−1)(e+p)
+= ,
+ds g (4.33)
+dη
+−s(us−1) =0,
+ds
+g=c2e (us−1)2−(u−sc2)2.
+p
+Note that for relativistic flows 0 ≤ ξ ≤ c, where ξ = 1/s. The derivation parallels
+[16],withadaptednotation.
+5 Mainresultandproofforthegeneralradiallysymmetriccase
+Theorem5.1 Let(u (r),p (r),η (r))∈(−c,c)×R ×R beaninitialdatumsuch
+0 0 0 >0 >0
+that
+(u,p,η)(0,r)=(u ,p ,η ),
+0 0 0
+andconsideringthefollowingboundarycondition:
+(e(p,η)u)(t,0)=0.
+Thenthesystem(4.32)admitsauniqueself-similarentropysolution.
+
+[PAGE 11]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 11
+– Ifu ∈[0,c),thesolutioniscontinuousandfreeofshocks.
+0
+– Ifu ∈(−c,0),thesolutioncontainsasingleshockfollowedbyaconstantstate.
+0
+TheproofofTheorem5.1ispresentedinthesequelthroughtheproofsofseveral
+lemmas. Subsection 5.1 begins with an analysis of the denominator of (4.33). The
+argumentisthendividedintotwocases: s ∈ (0,1/c],treatedinSubsection5.2,and
+s > 1/c. For s > 1/c, the structure of the solution depends crucially on the initial
+velocity u , and three possible cases for u ∈ (0,c) are distinguished in Subsection
+0 0
+5.4.Finally,foru ∈(−c,0)shocksappear,andtheproofiscompletedinSubsection
+0
+5.5.
+5.1 Investigationofthedenominatorg
+FortheproofofThm.5.1,itiscrucialtodiscussthedenominatorggivenby(4.33)
+4
+duetoitsoccurrenceintheODEsofvelocityandpressureinsystem(4.33).Wefirst
+studythedenominator(4.33) for|u|<cands∈(0,1/c].Weobtain
+4
+2 1
+g=c2e (us−1)2−(u−sc2)2 = c2e (us−1)2+ c2e (us−1)2−(u−sc2)2
+p p p
+3 3
+(3 > .21) 2 c2e (us−1)2+c2(us−1)2−(u−sc2)2 = 2 c2e (us−1)2+(u2−c2)(c2s2−1)
+p p (cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)
+3 3 (cid:124) (cid:123)(cid:122) (cid:125)(cid:124) (cid:123)(cid:122) (cid:125)
+|u|<c cs≤1
+<0 ≤0
+2 (3.21)
+≥ c2e (us−1)2 > 2c2(us−1)2 >0. (5.34)
+p
+3
+Forthecases>1/c,werewritegasfollows:
+g=c2e (us−1)2−(u−sc2)2 = A·B,
+p
+√ √ √
+A:=c e (us−1)−(u−sc2)=(c e s−1)u−(c e −sc2), (5.35)
+p p p
+√ √ √
+B:=c e (us−1)+(u−sc2)=(c e s+1)u−(c e +sc2).
+p p p
+Furtherwehavetherelations
+A≤0 ⇒ B<0 ⇒ g≥0,
+(5.36)
+B≥0 ⇒ A>0 ⇒ g≥0.
+Thus,wecanconcludethat
+g<0 ⇔ A>0 ∧ B<0.
+Additionally,wedefinefunctions
+√ √
+c e −sc2 c e +sc2
+φ (s)= √ p , φ (s)= √ p . (5.37)
+A c e s−1 B c e s+1
+p p
+Fors>1/c,wehaveforbothdenominators
+√ √ √ 1
+c e s+1>c e s−1>c 3 −1>0,
+p p c
+
+[PAGE 12]
+12 T.Ruggeri,F.Thein,Q.Xiao
+andthereforewecandirectlyconclude
+   
+A
+
+
+<
+=
+>
+0
+0
+0
+,
+, ⇔ u
+
+
+<
+=
+>
+φ
+φ
+φ
+A
+A
+,
+, and B
+
+
+<
+=
+>
+0
+0
+0
+,
+, ⇔ u
+
+
+<
+=
+>
+φ
+φ
+φ
+B
+B
+,
+,. (5.38)
+A B
+Astraightforwardcalculationexploitstherelationbetweenφ ,φ ,and1/s,thatis,
+A B
+  φ A − 1 s = s(c 1 √ − e
+p
+s s 2c − 2 1) ,
+⇒
+  φ A (s)=φ B (s)=c, s=1/c,
+. (5.39)
+ φ B − 1 s = s(c s √ 2c e 2− s+ 1 1) ,  φ A (s)< 1 s <φ B (s), s∈(1/c,∞)
+p
+We hence can conclude that g > 0 for s ∈ (0,1/c] and g ≤ 0 may only occur for
+s ∈ (1/c,∞).Thediscussionofgguidesthewayfortheproofofthemaintheorem
+and we will split the proof into the cases for s ∈ (0,1/c] and s ∈ (1/c,∞) due to
+(5.39).
+5.2 Thecases∈(0,1/c]
+Lemma1 Let (u ,p ,η ) be an initial datum with p > 0 and 0 < |u | < c. Then
+0 0 0 0 0
+(4.33)admitsauniquesolutionfors∈(0,1/c],whichfurthermoresatisfies
+p(s)>0, |u(s)|<c foralls∈(0,1/c].
+Proof Due to the differentiability of the RHS and because of (5.34), for the initial
+datum satisfying 0 < |u | < c and s < 1/c, we have a unique local solution of the
+0
+ODE system (4.33). We further want to show that the solution satisfies p > 0 and
+0<|u|<cfors∈(0,1/c].Thiswillbedoneusingacontradictionargument.
+Assumethatthereexistsapoints∗ ∈(0,1/c]suchthat|u(s)|<cforalls∈(0,s∗)
+and|u(s∗)|=c.Then,from(4.33) ,weintegrateon(s∗−ε,s∗)forε>0toobtain
+1
+du (d−1)u(c2−u2)(u−sc2)
+=
+ds g
+1 du (d−1)u(u−sc2)
+⇔ =
+c2−u2 ds g
+(cid:90) u(s∗) du (cid:90) s∗ (d−1)u(u−sc2)
+⇔ = ds.
+c2−u2 g
+u(s∗−ε) s∗−ε
+TheLHSbecomesinfinite,whereastheRHSstaysboundedandthuswehaveacon-
+tradiction.
+In an analogous way, we assume that there exists a s∗ ∈ (0,1/c] such that the local
+
+[PAGE 13]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 13
+solutionsatisfies|u(s)| > 0forall s ∈ (0,s∗)andu(s∗) = 0.Then,byintegrationon
+(s∗−ε,s∗)forε>0,weobtainfrom(4.33) that
+1
+du (d−1)u(c2−u2)(u−sc2)
+=
+ds g
+1du (d−1)(c2−u2)(u−sc2)
+⇔ =
+uds g
+(cid:90) u(s∗) du (cid:90) s∗ (d−1)(c2−u2)(u−sc2)
+⇔ = ds.
+u g
+u(s∗−ε) s∗−ε
+Again,theLHSbecomesinfinite,whereastheRHSstaysboundedandthuswehave
+acontradiction.
+With similar arguments, we show the positivity of the pressure. Let us assume that
+wehavealocalsolutionon(0,1/c],andassumethereexistsa s∗ ∈(0,1/c]suchthat
+p(s∗)=0.Thenweobtainbyintegrationon(s∗−ε,s∗)forε>0from(4.33)
+2
+dp (d−1)uc2(us−1)(e+p)
+=
+ds g
+1 dp (d−1)uc2(us−1)
+⇔ =
+e+p ds g
+(cid:90) p(s∗) gdp (cid:90) s∗
+⇔ = (d−1)uc2(us−1)ds.
+e+p
+p(s∗−ε) s∗−ε
+Obviously,theintegrationontheRHSisfinite.Nowweestimatetheintegrationon
+theLHS.Notethatfor|u|<cands∈(0,s∗],
+(cs∗−1)2 <(us−1)2 <(cs∗+1)2,
+whichtogetherwith(5.34)impliesthat
+2 2
+c2(cs∗−1)2e < c2e (us−1)2 <g<c2e (us−1)2 <c2(cs∗+1)2e
+p p p p
+3 3
+Thus g is bounded from above and below by e with appropriate constants and we
+p
+hencestudytheintegrandontheLHSwithe replacingg.Accordingto(3.15),(3.19),
+p
+(3.20),and(3.26),onehasdp= p dγand
+γ
+e p p = γ2Φ′ i (1+γΦ i ) γ2Φ′ i −1 =γΦ′ =γ (cid:16) h2−1 (cid:17) +(2i+1)h − 3 . (5.40)
+e+p γ γ2Φ′−1 γ(1+γΦ) i i i γ
+i i
+Sinceγ → ∞as p → 0theintegrandontheleftbasicallybehavesas−1/γ andwe
+referto(A.84)foradetailedasymptoticexpansion.Thistogetherwith(5.40)implies
+thattheintegrationontheLHSbecomesminusinfinityandthusleadstocontradiction
+sincetheRHSstaysbounded.Thisconcludetheproof.
+Notethatforu =0,thesolutionisconstantintimeandgivenby(0,p ,η ).
+0 0 0
+
+[PAGE 14]
+14 T.Ruggeri,F.Thein,Q.Xiao
+5.3 Thecases∈(1/c,∞)
+Themainoutcomeofthepreviousdiscussionforthecases∈(0,1/c]isthat0<|u|<
+cfor0<|u |<c.Thuswehave
+0
+ (cid:32) (cid:33) 
+u ∈
+ (0,c),
+⇔ u
+1
+∈
+ (0,c),
+.
+0 (−c,0) c (−c,0)
+Thefollowinglemmaisimportantasitsuggeststodistinguishthecasesofpositive
+andnegativeinitialvelocityfortheremainderofthemainproof.
+Lemma2 Assumeu > 0and p > 0for s ∈ (1/c,∞).Thenu < φ ,andhenceg > 0
+A
+on(1/c,∞).
+Forthesakeofbrevity,weprovidetheproofofLem.2intheappendix.Considering
+thepreviousresult,wesplitthefollowingpartoftheproofintotwocasesu ∈ (0,c)
+0
+andu ∈(−c,0).
+0
+5.4 Thecaseu ∈(0,c)
+0
+(a) CaseI:Solutionincludingvacuumforlargeu ,i.e.,closetoc.
+0
+(b) CaseII:Solutionbecomingstationaryforsmallu ,i.e.,closetozero.
+0
+(c) CaseIII:Solutionforintermediateregion.
+This particular classification is due to the observation that for u = 0, the solution
+0
+isstationary.Moreover,itisshownin[6]thatexpansionintovacuumbyrarefaction
+wavesispossibleifthedifferenceoftheinitialvelocitiesexceedsacertainthreshold.
+CaseI:Solutionincludingvacuumforlargeu .
+0
+Lemma3 Letu >u>0,whereuisgivenby(5.44).Thenthereexistss∗ >1/csuch
+0
+that
+0<u(s)<φ (s) fors∈(1/c,s∗),
+A
+andmoreover
+1
+u(s∗)=φ (s∗)= , p(s∗)=0.
+A s∗
+Proof From the proof of Lemma 2, we have 0 < g and 0 < u(s) < φ (s) for s ∈
+A
+(1/c,s∗). Due to (5.39), we can conclude that us−1 < 0 for s ∈ (1/c,s∗). On the
+otherhand,fors>1/c,wehave
+u−sc2 <u−c<0.
+Thus we can directly verify that u(s) and p(s) are monotonically decreasing for
+s∈(1/c,s∗). Moreover, we can conclude from u < φ that A < 0 and hence we
+A
+yield
+√ √ u−sc2
+0> A=c e (us−1)−(u−sc2) ⇔ c e > . (5.41)
+p p us−1
+
+[PAGE 15]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 15
+From(4.33) and(4.33) ,weobtain
+1 2
+1 us−1
+p′(s)= u′(s)
+c2(e+p) (c2−u2)(u−sc2)
+andthustogetherwith(5.41)weyield
+√ √
+e p p′(s)= c e p (us−1) u′(s)< 1 u′(s) (5.42)
+c(e+p) (c2−u2)(u−sc2) c2−u2
+duetou′(s)<0.Lets∈(0,1/c)bedefinedbyLemma8andhence
+
+u(s)−sc2
+ ≥0, s∈(0,s],
+.
+
+<0, s∈(s,∞)
+Furtherletσ∈(s,s∗)andtherefore,duetothemonotonicityofthefunctions, p′(s)<
+0on(0,s∗),u′(s)>0on(0,s)andu′(s)<0on(s,s∗)weget
+√ √ √
+(cid:90) s∗ e (cid:90) σ e (cid:90) σ e
+p p′(s)ds< p p′(s)ds< p p′(s)ds
+c(e+p) c(e+p) c(e+p)
+0 0 s
+(5 < .42)
+(cid:90) σ u′(s)
+ds<
+(cid:90) σ u′(s)
+ds+
+(cid:90) s u′(s)
+ds=
+(cid:90) σ u′(s)
+ds.
+c2−u2 c2−u2 c2−u2 c2−u2
+s s (cid:32)0(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) 0
+(cid:124) (cid:123)(cid:122) (cid:125)
+>0
+Inparticularwehave
+√
+(cid:90) p(σ) e p (cid:90) u(σ) 1
+dp< du. (5.43)
+c(e+p) c2−u2
+p0 u0
+Wewanttocommentontheintegral
+√
+I :=
+(cid:90) p0 e
+p dp
+p c(e+p)
+0
+andwillshowthatI isalsoboundedfromabove.Firstly,bytheaidof(3.15),(3.19),
+p
+and(3.20)weget
+e
+√
++
+e p
+p
+=
+p(γΦ(
+1
+γ)+1)
+  γ2Φ′ i
+γ
+(
+2
+γ
+Φ
+)(
+′
+γ
+(γ
+Φ
+)
+i (
+−
+γ)
+1
++1)   1 2
+i i
+= γ
+γ
+p (
+(cid:112)
+γ
+γ
+2Φ
+Φ
+′ i
+i
+(
+(
+γ
+γ
+)
+)
+−
++
+1
+1
+)  
+γ2
+γ
+Φ
+2
+′ i
+Φ
+(γ
+′ i (
+)
+γ
+−
+)
+1
+  1 2 =−γ
+p
+  (γ2Φ
+γ
+′ i
+Φ
+(γ
+i
+)
+(γ
+−
+)
+1
++
+)Φ
+1
+′ i (γ)   2 1
+sinceγ2Φ′(γ)−1<0by(B.87)and(B.90).Thusweobtainwithγ <0and(A.86)
+i p
+that
+0<I
+p
+= (cid:90) p0
+c(e
+√
++
+e p
+p)
+dp=− 1
+c
+(cid:90) p0   (γ2Φ
+γ
+′ i
+Φ
+(γ)
+(γ
+−
+)
+1
++
+)Φ
+1
+′ i (γ)   2 1 γ
+p
+dp
+0 0 i
+=
+1
+c
+(cid:90) ∞   (γ2Φ
+γ
+′
+i
+Φ
+(γ)
+(γ
+−
+)
+1
++
+)Φ
+1
+′
+i
+(γ)   2 1
+dγ<+∞.
+γ0 i
+
+[PAGE 16]
+16 T.Ruggeri,F.Thein,Q.Xiao
+Obviously, the bounded integral I increases w.r.t. p . Let us define the value u¯ as
+p 0
+follows
+(cid:90) u¯ 1 exp(2I )−1
+du=I ⇔ u¯ =c p ∈(0,c). (5.44)
+c2−u2 p exp(2I )+1
+0 p
+Sinceu >u,wehave
+0
+√
+(cid:90) u0 1
+du>
+(cid:90) u 1
+du
+(5=.44)
+I ≥
+(cid:90) p0 e p
+dp
+(5
+>
+.43) (cid:90) u0 1
+du.
+c2−u2 c2−u2 p c(e+p) c2−u2
+0 0 p(σ) u(σ)
+Clearly, the pressure must be zero prior to the velocity (both are decreasing func-
+tions),sinceotherwisetheinequalitywouldbeviolatedandthushave p(s∗) = 0and
+u(s∗) > 0. From (4.33) , we conclude that p′(s) = 0 for s ≥ s∗, i.e., the pressure
+2
+remainszero.Duetothefacte →∞as p→0,wefurtherobtain
+p
+sc
+√ 1− √
+limφ (s)= lim c √ e p −sc2 = lim e p = 1 .
+s→s∗ A s→s∗ c e
+p
+s−1 s→s∗
+s− √
+1 s∗
+c e
+p
+Therefore,itremainstoshowthatu(s∗)=1/s∗.Sincee →∞as p→0for s→ s∗,
+p
+thereexistsanε>0suchthatforalls∈(s∗−ε,s∗),wehave
+g (u−sc2)2 1
+=(us−1)2− > (us−1)2.
+c2e c2e 2
+p p
+Weintegrate(4.33) fors∈(s∗−ε,s∗)alongthesolution,assumingthatu(s∗)<1/s∗,
+2
+andthusyield
+(cid:90) p(s∗) c2e (cid:90) s∗ c2(d−1)u(us−1) (cid:90) s∗ 2c2(d−1)u
+p dp= ds> ds. (5.45)
+p(s∗−ε)
+e+p
+s∗−ε
+(us−1)2−
+(u−sc2)2
+s∗−ε
+us−1
+c2e
+p
+Fortheleftintegral,wehavewith p(s∗)=0
+(cid:90) p(s∗) c2e (cid:90) ∞
+p dp=c2 γΦ′(γ)dγ=−∞.
+e+p i
+p(s∗−ε) γ(s∗−ε)
+Howeverthiscontradictswiththelowerboundin(5.45)whichhasafinitevaluefor
+u(s∗)<1/s∗.Thuswehaveu(s∗)=1/s∗.
+CaseII:Solutionbecomingstationaryforsmallu .
+0
+Lemma4 Foru >0sufficientlysmall,thereexistsans∗suchthat
+0
+1
+0<u(s)<φ (s)< , s∈(1/c,s∗), u(s∗)=φ (s∗)=0.
+A s A
+
+[PAGE 17]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 17
+Proof -Sincetheright-handsideoftheODEsystem(4.33)issmooth,thesolution
+dependscontinuouslyontheinitialdatumfor s ∈ (0,1/c].Wecomparethetwoso-
+lutionsat s=1/ccorrespondingtotheinitialdata(u ,p ,η )and(0,p ,η ),respec-
+0 0 0 0 0
+tively. Note that the latter yields a stationary solution, and that the entropy remains
+constantforsmoothsolutions.Forthispurpose,thevelocityisscaledby1/c,while
+theremainingquantitiesarescaledbytheircorrespondinginitialvalues.Wethusob-
+tainforthescaledquantities
+(cid:13)   (cid:13) (cid:13)   (cid:13)
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+ p u ( ( 1 1 / / c c ) ) / / p c
+0
+ −  p
+0
+0 /p
+0
+ (cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+≤C˜ (cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+ u 0 1 /c −  0 1  (cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+=C˜ u
+c
+0.
+(cid:13) η(1/c)/η η /η (cid:13) (cid:13) 1 1 (cid:13)
+0 0 0
+Here C˜ is a constant depending on the Lipschitz constant of the RHS of the ODE
+system (4.33). Hence, in order for the solutions to be closer than any given ε > 0,
+c
+we choose u < cε /C˜ =: ε . Thus we further have 0 < u(1/c) < cε and 0 <
+0 c 0 c
+p −p(1/c)< p ε .
+0 0 c
+Fors>1/c,weget
+us−1 1−us 1
+= < .
+u−c2s c2s−u c
+Combiningthiswith(4.33) and(4.33) ,weobtainthatfors>1/c,
+1 2
+dp c2(e+p)(us−1) e+p
+= <c .
+du (c2−u2)(u−sc2) c2−u2
+Hencebyintegrationwehave
+(cid:90) p0(1−εc) 1 (cid:90) p(1/c) 1
+dp< dp
+c(e+p) c(e+p)
+p(s) p(s)
+(cid:90) u(1/c) 1 (cid:90) u(1/c) 1 (cid:90) cεc 1
+< du< du< du. (5.46)
+c2−u2 c2−u2 c2−u2
+u(s) 0 0
+Thusthereexistsaconstant p > 0suchthat0 < p < p(s) < p(1/c)forall s > 1/c.
+In fact, assume no lower bound would exist, then the integral on the left will have
+anexplicitlowerbound.Thiscontradictswiththesmallnessofε .Therefore,wecan
+c
+concludethatthereexistsans∗suchthat
+√
+φ (s∗)=
+c
+√
+e
+p
+−s∗c2
+=0 with s∗ =
+1(cid:113)
+e (p(s∗),η ).
+A c e s∗−1 c p 0
+p
+Since 0 < u(s) < φ (s) for s ∈ (1/c,s∗), we have u(s∗) = 0. Note that the ODE
+A
+becomesstationarythen.
+CaseIII: Solution for intermediate region. The result for Case I made a statement
+when the initial velocity is large enough, i.e. u > u¯. Whereas when the velocity
+0
+is close to zero we yield Case II. By continuity we can conclude that for an initial
+datum with u ≤ u, but large enough such that Case II is excluded, we obtain a
+0
+smoothsolutionwith
+(cid:32) (cid:33)
+1 1
+0<u(s)<φ (s)< and 0< p(s) for s∈ ,∞ .
+A s c
+DetailedargumentsaregivenintheAppendixC.
+
+[PAGE 18]
+18 T.Ruggeri,F.Thein,Q.Xiao
+5.5 Thecaseu ∈(−c,0).
+0
+The next lemma provides some information as g becomes zero and thus the solu-
+tion would blow-up. Therefore we investigate the function φ (s) in order to make
+A
+statementsaboutφ (sˆ)=0andφ (s¯)=u(s¯).
+A A
+Lemma5 Letu ∈(−c,0),andletu(s)bethesolutionof(4.33) .Then:
+0 1
+(i) Thereexistssˆ>1/csuchthat
+u(sˆ)<φ (sˆ)=0, u(s)<0<φ (s) foralls∈(0,sˆ).
+A A
+(ii) Thereexistss¯∈(sˆ,∞)suchthat
+u(s¯)=φ (s¯)<0, u <u(s)<φ (s) foralls∈(0,s¯).
+A 0 A
+Proof Fors∈(0,1/c],wehaveduetothepreviousresultsthat
+u <u(s)<0<φ (s).
+0 A
+Nowletusconsiderφ (s)givenby(5.37)fors>1/c.Itsfirstderivativeisgivenby
+A
+√
+dφ A = (d−1)c3(s2c2−1)u( √ us−1)e √ pp (e+p)+2c2g e p (1−e p ) .
+ds 2 e g(c e s−1)2
+p p
+Asφ >u,wehaveg>0.Duetoe <0,wefurthergetfors>1/candu<0
+A pp
+√
+dφ A = (d−1)c3(s2c2−1)u( √ us−1)e √ pp (e+p)+2c2g e p (1−e p )
+ds 2 e g(c e s−1)2
+p p
+√
+2c2g e (1−e )
+p p
+< √ √ <0.
+2 e g(c e s−1)2
+p p
+Thusφ ismonotonicallydecreasing.Nowassumethatthereisnosˆsuchthatφ (sˆ)=
+A √ A
+0,i.e.,φ (s)>0foralls>1/c.Wehave,aslongasc e −sc2 >0,
+A p
+√ √
+c e −sc2 c e −sc2
+φ (s)= √ p < √ p =:h(s).
+A c e p s−1 3−1
+Aswehaveu(s)<0<φ (s),weconcludethat p′(s)>0andhence
+A
+(cid:32) (cid:33)
+1 e c2
+h′(s)= √ c √ pp p′(s)−c2 <−√
+3−1 2 e p 3−1
+Thusthereexistsanpointsˆ>1/csuchthat
+0<φ (sˆ)<h(sˆ)=0
+A
+
+[PAGE 19]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 19
+whichcontradictstheassumption.Thusthereexistansˆ>1/csuchthatφ (sˆ)=0and
+A
+weneedtoshowthatu(sˆ) < 0.Toproofthis,wefollow[16]anduseacomparison
+principle.Considertheinitialvalueproblem
+
+ duˆ
+=
+(d−1)(uˆ−sc2)uˆ(c2−uˆ2)
+,
+uˆ
+ds
+=u
+c4
+.
+sˆ2(uˆs−1)2−(uˆ−sc2)2
+0
+Thisproblemadmitsasolutionfors∈[0,sˆ]andinparticularuˆ(sˆ)<0holds.Further
+wehavefor s < sˆthatu(s) < 0 < φ (s)andhence p′(s) > 0.Withe < 0itthus
+A pp
+follows
+e (p(sˆ),η )<e (p(s),η ), s< sˆ.
+p 0 p 0
+Togetherwithφ (sˆ)=0wethereforeyield
+A
+c2sˆ2 =e (p(sˆ),η )<e (p(s),η ), s< sˆ.
+p 0 p 0
+ThisgivesfortheRHSoftheODEs
+(d−1)u(c2−u2)(u−sc2) (d−1)u(c2−u2)(u−sc2)
+<
+c2e (us−1)2−(u−sc2)2 c4sˆ2(us−1)2−(u−sc2)2
+p
+andthereforeweconcludethatu(sˆ)<uˆ(sˆ)<0.Thefirststatementisproven.
+Aslongasu < φ < 0for s > sˆ,wehaveg > 0andthusu′(s) > 0.Nowassumeφ
+A A
+andudonotintersect,thentheremustexistavalueu <u¯ <0suchthat
+0
+limu(s)=u¯.
+s→∞
+Duetou′(s)>0, p′(s)>0ande <0,wehavefors>0
+pp
+du (d−1)u(c2−u2)(u−sc2) (d−1)su¯(c2−u2)
+= >− 0 .
+ds c2e (p,η )(us−1)2−(u−sc2)2 e (p ,η )(u s−1)2
+p 0 p 0 0 0
+Henceweobtain
+(cid:90) +∞ (d−1)u(c2−u2)(u−sc2)
+u¯−u = ds
+0 c2e (p,η )(us−1)2−(u−sc2)2
+0 p 0
+(cid:90) +∞ (d−1)su¯(c2−u2)
+>− 0 ds=+∞.
+e (p ,η )(u s−1)2
+0 p 0 0 0
+Thereforewehaveacontradictionandcanconcludethatthereexistsans¯withu(s¯)=
+φ (s¯)<0.
+A
+In view of the previous result, it is necessary to include the shock wave as part
+ofthesolutionfor s ∈ (1/c,s¯).Forresultsontheone-dimensionalrelativisticEuler
+equations,wereferto[6,34].
+Theeigenvaluesofsystem(4.32)are
+√ √
+c e u−c2 c e u+c2
+λ = √ p , λ =u, λ = √ p .
+1 c e −u 2 3 c e +u
+p p
+
+[PAGE 20]
+20 T.Ruggeri,F.Thein,Q.Xiao
+Notethat−λ (−u) = λ (u),andthereforeonly3-shocks(orforwardshocks)associ-
+1 3
+atedwithλ := λ willbestudied.Further,sincer/t = ξ = 1/s,theunperturbedstate
+3
+infrontof(i.e.,totherightof)theshockwaveisgivenbythesolution(u(s),p(s),η(s))
+of (4.33) with initial data (u ,p ,η ), where u ∈ (−c,0). This solution will be de-
+0 0 0 0
+noted by (u(s),p(s),η(s)). Typically, the unperturbed state (here on the right of the
+shock) is assumed to be given, and the Hugoniot curve is then obtained. The per-
+turbed (left) state can subsequently be determined by solving the jump conditions.
+Quantities corresponding to the perturbed state will be denoted with a subscript δ,
+i.e., (u (s),p (s),η (s)) and γ (s).1 Since the energy, and in particular e , are given
+δ δ δ δ p
+functionsofthestatevariables,theargumentswillbewrittenexplicitlytoemphasize
+whetheraperturbedorunperturbedstateisconsidered,e.g.,e (γ)versuse (γ ).
+p p δ
+Thejumpconditionsforsystem(4.32)aregivenby
+(cid:24) (cid:25) (cid:24) (cid:25)
+cρ cρu
+σ √ = √ ,
+c2−u2 c2−u2
+(cid:22) (cid:23) (cid:22) (cid:23)
+e+p e+p
+σ u = u2+p , (5.47)
+c2−u2 c2−u2
+(cid:24) (cid:25) (cid:24) (cid:25)
+u2 c2(e+p)u
+σ e+ (e+p) = ,
+c2−u2 c2−u2
+also compare the results in [35,34,16,6]. In order to keep the notation simple we
+useuinsidethejumpbracketsforthevelocityonbothsidesoftheshock.Oncewe
+are concerned with the detailed calculations later on, we will carefully distinguish
+betweentheperturbedandunperturbedstate.Forlateruseitisinparticularhelpful
+torewritethejumpconditionsintherestframewithrespecttotheshockasfollows.
+Intheshockrestframetheshockvelocityiszeroandthetransformedvelocityu˜(s)is
+givenby
+c2(u−σ) c2(us−1)
+u˜ =T−(u,s)= = ,
+σ c2−σu c2s−u
+(5.48)
+c2(u˜+σ) c2(u˜s+1)
+u=T+ (u˜,s)= = .
+σ c2+σu˜ c2s+u˜
+Weintroducethefollowingquantities,followingtheworkbySteinhardt[35],
+cu˜ c
+H =e+p, v= √ , and Γ˜ = √ . (5.49)
+c2−u˜2 c2−u˜2
+Weobtain
+(cid:24) (cid:25)
+(cid:18) (cid:19) 1 (cid:20) (cid:21)
+ρv =0, Hv2+p =0, Γ˜Hv =0. (5.50)
+c2
+Inthefollowingwevalidatethattheunperturbedstate,givenbythesolutionof(4.32),
+satisfiestheLaxconditionandthuswehavetheprerequisitestoapply[6,Prop.3&
+4].Thisimpliestheexistenceofauniqueperturbedstatesolvingthejumpconditions
+(5.47).
+1 FollowingLai[16],weomitthesubscript1fortheunperturbedstateandreplacethesubscript2with
+δfortheperturbedstate.
+
+[PAGE 21]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 21
+Lemma6 Let (u(s),p(s),η(s)) be a solution of (4.33) with u ∈ (−c,0) and s ∈
+0
+(1/c,s¯).Thenthereexistsauniqueshocksolution(u (s),p (s),η (s))to(5.47)with
+δ δ δ
+admissiblespeedσ=1/s.
+Proof DuetoLemma5,wehaveu(s)<φ (s)fors∈(1/c,s¯).With(5.38)and(5.36),
+A
+thisinparticulargivesA<0and0<g.FromA<0,weobtain
+(cid:113)
+0> A=c e (γ(s))(u(s)s−1)−(u(s)−sc2)
+p
+(cid:113) (cid:113)
+= s[c e (γ(s))u(s)+c2)−(c e (γ(s))+u(s)]
+p p
+(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+>0 >0
+(cid:112)
+⇔ λ= c (cid:112) e p (γ(s))u(s)+c2 < 1 =σ.
+c e (γ(s))+u(s) s
+p
+Thusbyapplying[6,Prop.3&4]wecanconcludethatthereexistsauniqueperturbed
+state(u (s),p (s),η (s))solving(5.47).
+δ δ δ
+Moreover, we can conclude from [6, Prop. 4], that the Lax – condition holds along
+theshockcurve,i.e.
+λ<σ<λ (5.51)
+δ
+for a shock wave with speed σ = 1/s. Further we have entropy-growth across the
+shockaccordingto[6,Cor.1],i.e.,
+η<η .
+δ
+Thefollowinglemmawillprovidemorepreciseinformationabouttheshocksolution.
+Lemma7 Let (u(s),p(s),η(s)) be the solution of (4.33) with u ∈ (−c,0). Further,
+0
+let(u (s),p (s),η (s))denotetheuniquelydefinedperturbedstatebehindtheshock,
+δ δ δ
+determined by (5.47) and (5.51) for σ = 1/s and s ∈ (1/c,s¯). Then there exists a
+uniques∗ ∈(1/c,s¯)suchthatu(s∗)=0.
+Proof Theproofproceedsasfollows:
+√
+Step1: Showthatu (s)>0forsomes∈(1/c, 3/c).
+δ
+Step2: Verifythatu (s) → u(s¯)as s → s¯,andhenceu (s¯) < 0.Consequently,there
+δ δ
+existss∗ ∈(1/c,s¯)suchthatu (s∗)=0.
+δ
+Step3: Theuniquenessof s∗ isestablishedbyshowingthatforany s∗ withu (s∗)=
+δ
+0,onehasu′(s∗)<0.
+δ
+
+[PAGE 22]
+22 T.Ruggeri,F.Thein,Q.Xiao
+Step1: Fortheperturbedstatebehindtheshock,theLaxcondition(5.51)implies
+that
+(cid:112)
+c e (γ (s))u (s)+c2
+σ<λ δ = (cid:113) p δ δ
+c e (γ (s))+u (s)
+p δ δ
+(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)
+(cid:124) (cid:123)(cid:122) (cid:125)
+>0
+(cid:113) (cid:113)
+⇔ σ(c e (γ (s))+u (s))<c e (γ (s))u (s)+c2
+p δ δ p δ δ
+(cid:113) (cid:113)
+⇔ σc e (γ (s))−c2 <u (s)(c e (γ (s))−σ)
+p δ δ p δ
+(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)
+(cid:124) (cid:123)(cid:122) (cid:125)
+>0
+(cid:112)
+σc e (γ (s))−c2
+p δ
+⇔ (cid:112) <u δ (s).
+c e (γ (s))−σ
+p δ
+√ √
+ThisinparticularimpliesA >0.Forσ>c/ 3 ⇔ s< 3/c,weobtain
+δ
+(cid:113) √
+σc e (γ (s))−c2 >σc 3−c2 >0
+p δ
+√
+andthusu (s)>0forsomes∈(1/c, 3/c).
+δ
+Step 2: For s¯, we have u(s¯) = φ (s¯) and by a simple manipulation this implies
+A
+σ¯ = λ(s¯). Due to the Lax condition we then have σ¯ = λ (s¯), since otherwise we
+δ
+wouldyield
+σ¯ <λ (s¯) ⇒ λ(s¯)<σ¯.
+δ
+Letusdefine
+limu (s)=u¯ .
+δ δ
+s→s¯
+Fromλ (s¯)=λ(s¯)wecompute
+δ
+(cid:112) (cid:112)
+c e (γ )u¯ +c2 c e (γ)u+c2
+p δ δ = p
+(cid:112) (cid:112)
+c e (γ )+u¯ c e (γ)+u
+p δ δ p
+(cid:18) (cid:113) (cid:19)(cid:18) (cid:113) (cid:19) (cid:18) (cid:113) (cid:19)(cid:18) (cid:113) (cid:19)
+⇔ c e (γ )u¯+c2 c e (γ)+u = c e (γ)u+c2 c e (γ )+u¯
+p δ p p p δ δ
+(cid:18)(cid:113) (cid:113) (cid:19)(cid:16) (cid:17) (cid:18)(cid:113) (cid:113) (cid:19)
+⇔ c e (γ)− e (γ ) c2−uu¯ =c2 e (γ) e (γ )(u−u¯ )−1 (u−u¯ )
+p p δ δ p p δ δ δ
+(cid:112) (cid:112)
+⇔ (cid:112)
+e
+p
+(γ)
+(cid:112)
+− e
+p
+(γ
+δ
+)
+=c
+u−u¯
+δ .
+e p (γ) e p (γ δ )−1 c2−uu¯ δ
+(cid:112) (cid:112)
+We clearly have c2 −uu¯ > 0 and e (γ) e (γ )−1 > 0. Now assume we have
+δ p p δ
+(cid:112) (cid:112)
+u¯ > u as it holds for shocks, see [6]. This implies e (γ)− e (γ ) < 0. With
+δ p p δ
+e <0anddp/dγ<0wehave
+pp
+d dp
+e (γ)=e (γ) >0.
+dγ p pp dγ
+
+[PAGE 23]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 23
+Thusweyieldtheimplication
+(cid:113) (cid:113)
+e (γ)− e (γ )<0 ⇒ γ<γ .
+p p δ δ
+Considering(5.50) togetherwithρ= pγ/c2weobtain
+1
+(cid:18) (cid:19) p γ v
+0= ρv ⇔ ρv=ρ v ⇔ = δ δ. (5.52)
+δ δ p γ v
+δ
+Since we have p > p > 0 and 0 > v > v we conclude γ > γ . Thus we have a
+δ δ δ
+contradictionandhenceitfollowsthat
+limu (s)=u¯ =u(s¯)
+δ δ
+s→s¯
+Sinceu (s¯) = u(s¯) < 0andduetotheresultofthefirststep,thereexistsan s∗ with
+δ
+s∗ ∈(1/c,s¯)suchthatu (s∗)=0.
+δ
+Step 3: In the remaining step of the proof we will show the uniqueness of such a
+point s∗ withu(s∗) = 0.Thereforewewillprovethatu′(s∗) < 0wheneveru(s∗) = 0.
+To this end it is beneficial to study the jump conditions in the rest frame with re-
+specttotheshockgivenby(5.50).Using(3.15)wehavetherelationsρ= pγ/c2 and
+e= pγΦ(γ).Thisgivesinparticular
+i
+H = pχ(γ) with χ(γ):=γΦ(γ)+1. (5.53)
+i i i
+Withthiswecanobtainanaloguesto(5.52)
+(cid:24) (cid:25)
+0= 1 Hv2+p ⇔ p = χ i (γ δ )v2 δ +c2 ,
+c2 p χ(γ)v2+c2
+δ i
+(cid:20) (cid:21) p χ(γ )Γ˜ v
+0= Γ˜Hv ⇔ = i δ δ δ.
+p δ χ i (γ)Γ˜v
+Fromtheserelationswecanobtainthefollowingnon-linearsystemfortheunknowns
+u˜ andγ ,i.e.
+δ δ
+χ(γ ) χ(γ)
+0= i δ Γ˜ − i Γ˜ =:G(1)(u˜,γ,u˜ ,γ ),
+γ δ γ δ δ
+δ
+1 1
+0= (χ(γ )v2+c2)− (χ(γ)v2+c2)=:G(2)(u˜,γ,u˜ ,γ ).
+γ v i δ δ γv i δ δ
+δ δ
+
+[PAGE 24]
+24 T.Ruggeri,F.Thein,Q.Xiao
+Wehavethefollowingderivatives
+∂ χ(γ)=Φ(γ)+γΦ′(γ)=h(γ)(γh(γ)+2(i+1))−γ=q(γ), (5.54)
+γ i i i i i i
+∂ v(u˜)=Γ˜(u˜)3, (5.55)
+u˜
+1
+∂ Γ˜(u˜)= v(u˜)Γ˜(u˜)2,
+u˜ c2
+1 χ(γ )
+∂ G(1)(u˜,γ,u˜ ,γ )= i δ v Γ˜2, (5.56)
+u˜δ δ δ c2 γ δ δ
+δ
+Γ˜3 (cid:16) (cid:17)
+∂ G(2)(u˜,γ,u˜ ,γ )= δ χ(γ )v2−c2 ,
+u˜δ δ δ γ v2 i δ δ
+δ δ
+γ q(γ )−χ(γ )
+∂ G(1)(u˜,γ,u˜ ,γ )= δ i δ i δ Γ˜ ,
+γδ δ δ γ2 δ
+δ
+γ q(γ )−χ(γ ) c2
+∂ G(2)(u˜,γ,u˜ ,γ )= δ i δ i δ v − . (5.57)
+γδ δ δ γ2 δ γ2v
+δ δ δ
+Notethatwehave
+u(s)<0 ⇒ u˜(s)<0 ⇒ v<0,
+u (s)<σ ⇒ u˜ (s)<0 ⇒ v <0
+δ δ δ
+and hence we conclude ∂ v(u˜) > 0,∂ Γ˜(u˜) < 0 for both unperturbed and perturbed
+u˜ u˜
+states, respectively. Additionally we directly have ∂ G(1)(u˜,γ,u˜ ,γ ) < 0 for σ =
+u˜δ δ δ
+1/s∗.
+Fori=0wehaveaccordingtotheresultsinB.2
+γq (γ)−χ (γ)=γh (γh +2)−γ2−γΦ −1
+0 0 0 0 0
+=γ2h2+γh −γ2−4 (B < .90) 0.
+0 0
+Wecandirectlyverifyfori=1that
+γq (γ)−χ (γ)=γh (γh +4)−γ2−γΦ −1
+1 1 1 1 1
+=γ2h2+3γh −γ2−4
+1 1
+[6,Prop.10,(21)]
+=γ2h2+3γh −γ2−3−1 < −1.
+1 1
+This leads to ∂ G(1)(u˜,γ,u˜ ,γ ) < 0 and ∂ G(2)(u˜,γ,u˜ ,γ ) > 0. We have for the
+γδ δ δ γδ δ δ
+Jacobian
+ 1 χ(γ ) γ q(γ )−χ(γ ) 
+D δ G =
+
+γ
+Γ˜
+v
+δ
+3
+c
+2
+2
+(cid:16)
+χ
+i
+i
+γ
+(γ
+δ
+δ
+δ
+)v
+v
+2
+δ
+δ
+Γ˜
+−
+δ
+2
+c2
+(cid:17) γ
+δ
+q
+i
+(
+δ
+γ
+δ
+i
+γ
+)
+2
+−
+δ
+χ
+γ
+δ
+i
+2
+(γ
+δ
+i
+)
+v
+δ
+δ
+−
+Γ˜
+γ
+δ
+c
+2
+2
+v
+
+.
+δ δ δ δ δ
+AcalculationgiveninAppendixDshowsthat
+det(D G)(u˜ ,γ )=∂ G(1)∂ G(2)−∂ G(1)∂ G(2) <0. (5.58)
+δ δ δ u˜δ γδ γδ u˜δ
+
+[PAGE 25]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 25
+Due to the symmetric structure of the jump conditions (5.50) we yield for the
+Jacobianwithrespecttotheunperturbedstate
+ 1 χ(γ) γq(γ)−χ(γ) 
+DG =−
+
+γ
+Γ˜
+v
+3
+2
+c
+(cid:16)
+2
+χ
+i
+(
+i
+γ
+γ)v
+v
+2
+Γ˜
+−
+2
+c2
+(cid:17) γq
+i
+(γ)
+i
+γ
+−
+2
+χ
+γ2
+i
+(γ)
+i
+v−
+Γ˜
+γ
+c
+2
+2
+v
+
+.
+Here we conclude analogous to the perturbed Jacobian that ∂ G(1)(u˜,γ,u˜ ,γ ) > 0,
+u˜ δ δ
+∂ G(1)(u˜,γ,u˜ ,γ )>0and∂ G(2)(u˜,γ,u˜ ,γ )<0.Dueto(D.102)wehave
+γ δ δ γ δ δ
+χ(γ)v2−c2 >0
+i
+andhence∂ G(2)(u˜,γ,u˜ ,γ ) < 0.Sincethejumpconditionshaveauniquesolution
+u˜ δ δ
+foragivenunperturbedstateandshockvelocity,wefindafunction f ≡(f(1), f(2))T :
+R2 →R2suchthat
+(cid:32) (cid:33)
+u˜ (cid:16) (cid:17)
+δ = f(u˜,γ) with G u˜,γ, f(1)(u˜,γ), f(2)(u˜,γ) =0.
+γ
+δ
+FortheJacobianof f wehave
+Df =−D G−1DG.
+δ
+Inordertoshowthedesiredresultu′(s∗)<0,wewanttoremarkthattheODE(4.33)
+δ 2
+forthepressurecanbereplacedwithanODEforγbytheaidof(3.19),i.e.,
+dγ dγdp (d−1)uc2(us−1)(e+p)
+= =γ
+ds dp ds p g
+γ (d−1)uc2(us−1)χ(γ)
+= i .
+γ2Φ′(γ)−1c2e (γ)(us−1)2−(u−sc2)2
+i p
+From[6,Prop.5]wehave
+du
+δ >0
+dp
+δ
+andhencethefollowingrelationholds
+du du dp dγ
+δ = δ δ δ.
+ds dp dγ ds
+δ δ
+(cid:124)(cid:123)(cid:122)(cid:125)(cid:124)(cid:123)(cid:122)(cid:125)
+>0 <0
+Thus,inordertohaveu′(s∗)<0,weneedtoshowthat
+δ
+dγ ∂f(2)du˜ ∂f(2)dγ
+δ = + >0 (5.59)
+ds ∂u˜ ds ∂γ ds
+forσ=1/s∗.Duetou(s)<0andg>0fors< s¯itisdirectlyverified,that p′(s)>0
+andthereforeγ′(s)<0.Theunperturbedvelocityuanditstransformu˜ arerelatedby
+theLorentztransformationwithrespecttotheshockrestframe,i.e.,
+du˜ dT−(u(s),s) ∂T−du ∂T−
+= σ = σ + σ. (5.60)
+ds ds ∂u ds ∂s
+
+[PAGE 26]
+26 T.Ruggeri,F.Thein,Q.Xiao
+Wehave
+∂T− c2(c2−σ2) ∂T− c2(c2−u2)
+σ = >0, σ = >0. (5.61)
+∂u (c2−uσ)2 ∂s (c2−uσ)2
+Thuswehaveduetou′(s)>0thatu˜′(s)>0.Forthepartialderivativesweget
+∂f(2) 1 (cid:104) (cid:105)
+=− ∂ G(1)∂ G(2)−∂ G(2)∂ G(1) >0,
+∂u˜ det(D G) u˜δ u˜ u˜δ u˜
+δ (5.62)
+∂f(2) 1 (cid:104) (cid:105)
+=− ∂ G(1)∂ G(2)−∂ G(2)∂ G(1) >0.
+∂γ det(D G) u˜δ γ u˜δ γ
+δ
+Sinceweneedtoshowthatγ′(s) > 0westartwith(5.59),insert(5.60)andthenuse
+δ
+(5.62)togetherwith(5.61)toobtain
+dγ ∂f(2)du˜ ∂f(2)dγ
+δ = +
+ds ∂u˜ ds ∂γ ds
+(cid:32) (cid:33)
+∂f(2) ∂T−du ∂T− ∂f(2)dγ
+= σ + σ +
+∂u˜ ∂u ds ∂s ∂γ ds
+∂f(2)∂T−du ∂f(2)dγ
+> σ +
+∂u˜ ∂u ds ∂γ ds
+(cid:40)
+c2 (d−1)u (cid:104) (cid:105)(c2s2−1)(cid:16) (cid:17)(cid:16) (cid:17)
+=− ∂ G(1)∂ G(2)−∂ G(2)∂ G(1) c2−u2 u−sc2
+det(D G) g u˜δ u˜ u˜δ u˜ (c2s−u)2
+δ
+(cid:41)
+(cid:104) (cid:105) γ
++ ∂ G(1)∂ G(2)−∂ G(2)∂ G(1) (us−1)χ(γ)
+u˜δ γ u˜δ γ γ2Φ′(γ)−1 i
+i
+ (cid:16) (cid:17)
+=−
+c2 (d−1)u − (cid:104)
+∂ G(1)∂ G(2)−∂ G(2)∂ G(1)
+(cid:105)(c2s2−1) c2−u2
+det(D
+δ
+G) g  u˜δ u˜ u˜δ u˜ c2s−u
+(cid:41)
+(cid:104) (cid:105) γ
++ ∂ G(1)∂ G(2)−∂ G(2)∂ G(1) (us−1)χ(γ) .
+u˜δ γ u˜δ γ γ2Φ′(γ)−1 i
+i
+Since the pre–factor is negative we will further show, that the expression inside the
+bracketsisalsonegative.Forthefollowingwewanttoremarkthefollowingobser-
+vation
+γ2Φ′(γ)−1=γq(γ)−χ(γ). (5.63)
+i i i
+
+[PAGE 27]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 27
+Forthetreatmentoftheaboveexpressionitisbeneficialtoset
+(cid:16) (cid:17)
+(cid:104)
+(cid:105)(c2s2−1) c2−u2
+Ψ :=− ∂ G(1)∂ G(2)−∂ G(2)∂ G(1)
+I u˜δ u˜ u˜δ u˜ c2s−u
+=ψ +ψ , (5.64)
+I,1 I,2
+(cid:16) (cid:17)
+(c2s2−1) c2−u2 1 χ(γ ) Γ˜3 (cid:16) (cid:17)
+ψ := i δ v Γ˜2 χ(γ)v2−c2 ,
+I,1 c2s−u c2 γ δ δγv2 i
+δ
+(cid:16) (cid:17)
+(c2s2−1) c2−u2 Γ˜3 (cid:16) (cid:17) 1 χ(γ)
+ψ :=− δ χ(γ )v2−c2 i vΓ˜2,
+I,2 c2s−u γ v2 i δ δ c2 γ
+δ δ
+(cid:104) (cid:105) γ
+Ψ := ∂ G(1)∂ G(2)−∂ G(2)∂ G(1) (us−1)χ(γ)
+II u˜δ γ u˜δ γ γ2Φ′(γ)−1 i
+i
+=ψ +ψ ,
+II,1 II,2
+(cid:32) (cid:33)
+γ(us−1)χ(γ) 1 χ(γ ) γq(γ)−χ(γ) c2
+ψ :=− i i δ v Γ˜2 i i v− ,
+II,1 γq(γ)−χ(γ) c2 γ δ δ γ2 γ2v
+i i δ
+(us−1)χ(γ)Γ˜ Γ˜3 (cid:16) (cid:17)
+ψ := i δ χ(γ )v2−c2 . (5.65)
+II,2 γ γ v2 i δ δ
+δ δ
+ThedetailedcalculationsinAppendixDgive(D.104),i.e.,
+Ψ +Ψ =ψ +ψ +ψ +ψ <0.
+I II (cid:32)I(cid:32)(cid:32),(cid:32)1(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)I(cid:32)(cid:32)I(cid:32),1 (cid:32)I(cid:32)(cid:32),(cid:32)2(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)I(cid:32)(cid:32)I(cid:32),2
+(cid:124) (cid:123)(cid:122) (cid:125) (cid:124) (cid:123)(cid:122) (cid:125)
+<0 =0
+Thuscollectingtheresultsfinallygives
+dγ c2 (d−1)u
+δ =− (Ψ +Ψ )>0.
+ds (cid:32)(cid:32) d (cid:32)(cid:32)(cid:32) e (cid:32)(cid:32)(cid:32) t (cid:32)(cid:32) ( (cid:32)(cid:32)(cid:32) D (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)δ(cid:32)(cid:32) G) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) g (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:124)
+(cid:32)(cid:32)(cid:32)(cid:32)I(cid:32)(cid:32)
+(cid:123)(cid:122)
+(cid:32)(cid:32)(cid:32)(cid:32)I(cid:32)(cid:32)I
+(cid:125)
+(cid:124) (cid:123)(cid:122) (cid:125) <0
+<0
+Thereforewehaveu′(s∗)<0foru (s∗)andbycontinuitytherootisunique.
+δ δ
+Withthepreviousresultonuniquenessforu ∈ (−c,0),theproofofTheorem5.1is
+0
+complete,followingthestructureoutlinedabove.Beforediscussingthepistonprob-
+lem,somefurtherremarksandresultsconcerningtheshocksolutionarepresented.
+Remark1 Thefollowingremarksaredue:
+(i) Allpreviousresultsimposenoparticularrestrictiononγ,andarethereforevalid
+forγ∈(0,∞).Consequently,thepresentresultsalsocoverthelimitingcasesof
+theultra-relativisticEulerequationsforγ → 0andtheclassicalpolytropicgas
+forγ→∞.
+(ii) Uniqueness of the shock solution has been established. In [16, Rem. 3.1], it
+is noted that this question remains open for the relativistic case. In view of
+thepreviousremark,uniquenessisthereforealsoestablishedforthepolytropic
+case.
+
+[PAGE 28]
+28 T.Ruggeri,F.Thein,Q.Xiao
+1
+0.75
+0.5
+0.25
+0
+0.25
+↓
+0.5
+↓
+0.75
+↓
+1
+↓ 0 1 →3 cˆs cs↑ c¯s
+cs
+seiticolevdelacs
+unperturbedu(s)/c
+ωA(s)/c
+perturbedu (s)/c
+ε
+Fig.1 VisualizationofthesituationdescribedinLem.5andLem.7.Foranimprovedpresentationwe
+presentthedimensionlessquantitieswhichareobtainedwithaproperscalingbythespeedoflightc.The
+bluecurverepresentsthesolutionu(s)/coftheODEsystemuptocs¯.Theredcurveshowsthefunction
+φA(s)/cdefinedin(5.37).Startingfromcsˆ,wecomputetheperturbedstatecorrespondingtoeachgiven
+unperturbedstatedefinedbytheODEsolutionatgivenvalueofcs.Thequantityuδ(s)/cisdepictedby
+theyellowcurve.Oneverifiesthatallcurvescoincideatcs¯andthatuδ(s)/cismonotonicallydecreasing
+withauniquezeroatcs∗wheretheshockoccurs.
+The previous results concerning initial data with negative velocity are illustrated in
+Fig.2andcanbesummarizedasfollows.Fornegativeinitialvelocity,theODEso-
+lution blows up at a point s¯, see Lem. 5. By Lem. 7, this point corresponds to a
+characteristicshock,w√hichisexcludedherebytheLaxcondition.Hence,theshock
+occursatsomes∗ ∈( 3/c,s¯).
+Furthermore,byLem.6and[6,Prop.4],thereexistsauniquestatethatsatisfies
+the jump conditions for a given σ and the corresponding solution of (4.33). Thus,
+for a given σ, there is a unique s∗, a unique unperturbed state from (4.33), and a
+corresponding unique perturbed state behind the shock. Finally, Lem. 7 guarantees
+1
+theexistenceofauniques∗suchthatthevelocityoftheperturbedstatevanishes,i.e.,
+u (s∗)=0.Consequently,foru ∈(−c,0),thesolutionfollowstheODEuptos∗and
+δ 0
+isthencontinuedbytheconstantstate(0,p (s∗),η (s∗))andγ (s∗).
+δ δ δ
+We further present numerical results for the velocity of monoatomic and di-
+atomic gases, as well as for different values of γ, prescribing an initial velocity
+
+[PAGE 29]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 29
+0.1
+0
+0.1
+−
+0.2
+−
+0.3
+−
+0.4
+−
+0.5
+−
+0.6
+−
+0.7
+−
+0.8
+− 0 0.5 1 1.5 2 2.5 3 3.5 4 4.5 5 5.5 6 6.5 7
+cs
+c/u
+monoatomic,γ0=3
+monoatomic,γ0=30
+diatomic,γ0=3
+diatomic,γ0=30
+√
+Fig.2 Shocksolutionsforthemonoatomic(blue)anddiatomic(red)gaseswithu0/c=−1/ 2,γ0 =3
+(solid)andγ0 =30(dashed).Inthefigure,thex–axisisexpressedintermsofthedimensionlessvariable
+cs.
+√
+u
+0
+/c = −1/ 2. T√he numerical solution is obtained as follows: First, the ODE is
+solveduptocs = 3,sincenoshockoccursbeforethispoint.Fromthere,theODE
+iscontinued,andforeverytriple(s,γ(s),u(s)),theperturbedstateiscomputedusing
+thejumpconditions.Thecorrectsolution(s∗,γ(s∗),u(s∗)),γ (s∗),withu (s∗) = 0,is
+δ δ
+identifiedwhentheperturbedvelocityvanishes.Bytheprecedingtheoreticalresults,
+s∗ is unique. Numerically, this is implemented using a bisection method, checking
+thattheabsolutevalueoftheperturbedvelocityisbelowaprescribedtolerance;here
+ε = 10−6.Once s∗ isfound,thesolutionbecomesstationaryduetothezerovelocity
+intheperturbedstate.
+6 Thesphericalpistonproblem
+Inthissectionweconsidertheclassicalsphericalpistonproblemfortherelativistic
+Eulersystem(4.32).Weprescribeauniformreststate
+(u,p,η)(0,r)=(0,p ,η ), p >0, η >0,
+0 0 0 0
+1
+
+[PAGE 30]
+30 T.Ruggeri,F.Thein,Q.Xiao
+and impose a boundary condition at a moving spherical surface of radius r = αt,
+whoseprescribedradialvelocityis
+u(t,αt)=α, α∈(0,c).
+Physically, this setup describes a rigid spherical piston expanding outward with
+constantspeedα,drivingacompressionwaveintothesurroundingrelativisticfluid.
+Theinducedflowisradiallysymmetricandmaydevelopshocksduetowavesteepen-
+ing,aphenomenonofparticularrelevanceinhigh-energyastrophysicalevents,such
+assupernovaexplosionsorrelativisticjets.Relativisticeffects,includingLorentzcon-
+tractionandthecouplingofenergyandmomentum,playacrucialroleinshapingthe
+dynamics,leadingtonon-linearbehaviorabsentinclassicalfluids.
+Becauseboththeinitialdataandthepistontrajectoryarescale-invariant,thein-
+ducedmotioncannotselectanycharacteristicspatialortemporalscale.Consequently,
+the flow organizes itself into a self-similar pattern depending only on the similarity
+variableξ =r/t.
+The main goal of this section is to establish existence and uniqueness of such a
+self-similarsolution,whichcapturestheentirepiston-drivencompressiondynamics
+in a single reduced system of ordinary differential equations. Self-similar solutions
+alsorevealuniversalfeaturesofrelativisticflows,independentofspecificinitialcon-
+ditions,makingthisproblemausefultestbedforboththeoreticalanalysisandnumer-
+icalsimulations.
+Theorem6.2 (Spherical Piston) For any given initial datum (u ,p ,η ) satisfying
+0 0 0
+p >0,η >0,and
+0 0
+(u,p,η)(0,r)=(0,p ,η ), u(t,αt)=α, α∈(0,c),
+0 0
+thesphericalpistonproblemforsystem(4.32)hasauniqueself-similarsolution.
+The proof of Theorem 6.2 is presented subsequently. Note that we have a slightly
+differentsituationhere.Duetotheinitialdatumu = 0,thesolutionuptotheshock
+0
+is constant. Then the state on the other side of the shock is governed by the jump
+conditionsandfromtherethesolutionevolvesaccordingto(4.33),withtheperturbed
+statebeingtheinitialdatum.Thuswehaveanunperturbedstateaheadoftheshock
+givenby(0,p ,η ).Sinceasingularityoccursin(4.33)whenφ (s)=0for
+0 0 A
+1(cid:113)
+s= e (p ,η ),
+c p 0 0
+ashockwavewillappearforsomes ∈(1/c,s)withthespeedσ =1/s .Therefore,
+P P P
+weneedtolookforashockwavesolutionoftheODEsystem(4.33),whichsatisfies
+(u,p,η)(s )=(u ,p ,η )(s ), u(1/α)=α
+P δ δ δ P
+forα∈(0,c).
+SinceweareconsideringaforwardLaxshock,wehave
+σ <λ and 0=u <u(s )=u <σ .
+P δ 0 P δ P
+
+[PAGE 31]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 31
+Adirectcalculationshows(omittingthearguments)
+(cid:112) (cid:112)
+0<σ P <λ δ = c c (cid:112) e e p (γ (γ δ )u ) δ + + u c2 σP⇔ =1/sP c cs e (cid:112) p ( e γ δ ( ) γ − ) s − P c 1 2 <u δ ⇒ A>0,
+p δ δ P p δ
+B= (cid:18) c (cid:113) e (γ )s +1 (cid:19) u − (cid:18) c (cid:113) e (γ )+s c2 (cid:19) uδ< < σP 1 (1−s2c2) 1/ < c<s 0
+p δ P δ p δ P s P
+P
+andthuswehave
+g= A·B=c2e (γ (s ))(u (s )s −1)2−
+(cid:16)
+u (s )−s c2
+(cid:17)2
+<0.
+p δ P δ P P δ P P
+Thereforethesolutionof(4.33)fortheconsidereddatum(u,p,η)(s )=(u ,p ,η )(s )
+P δ δ δ P
+islocallywell-defined.
+Wecandirectlyverifyforthesolutionofthe(4.33)behindtheshockthat
+
+u′(s)>0 and p′(s)
+ >0, us<1,
+
+<0, us>1.
+Collectingthepreviousresultswehaveφ (s) > 1/sfor s > 1/candφ (s) < u(s)as
+B A
+wellasφ′(s)<0andu′(s)>0fors≥ s >1/c.Thuswefindas˜(s )> s suchthat
+A P P P
+1
+u(s˜(s ))= .
+P s˜(s )
+P
+Note that s˜(s ) will play the role of 1/α. Since the solution of (4.33) is continuous
+P
+for s > s andthegivendatum, s˜isacontinuousfunctionof s .Duetou′(s) > 0in
+P P
+theinterval(s ,s˜(s )),wehave
+P P
+1
+=u(s˜(s ))>u(s )=u (s ).
+s˜(s ) P P δ P
+P
+Now,duetotheLaxcondition,wehave
+(cid:112)
+σ c e (γ )−c2
+u(s P )=u δ > P (cid:112) p δ .
+c e (γ )−σ
+p δ P
+Togetherwithe >3,wehenceconcludethatfors >1/c,
+p P
+1
+lim u(s )=c, lim s˜(s )= . (6.66)
+sP →1/c P sP →1/c P c
+Nowweclaimthat
+lim u(s )=0, sup s˜(s )=∞. (6.67)
+P P
+sP →s sP ∈(1/c,s)
+Supposetheclaimisfalse,thenthereexistsaconstantR >1/csuchthat
+0
+sup s˜(s )=R (6.68)
+P 0
+sP ∈(1/c,s)
+
+[PAGE 32]
+32 T.Ruggeri,F.Thein,Q.Xiao
+Then,forR=R +s,weconsiderthefollowingequation
+0
+dv (d−1)v(c2−v2)(v−sc2) 1
+= , < s<R (6.69)
+ds c4s2(vs−1)2− (cid:0) v−sc2 (cid:1)2 c
+with v(R) = 1/R. By similar proof as in [16, Lemma 2.6], we can obtain that the
+solutionto(6.69)satisfiesv(s)>0fors∈(1/c,R).Thisimpliesthesolutionu=v(s)
+of(6.69)shouldintersectthecurve
+c2(s−s) 1
+u= , s>
+1−c2ss c
+atsomepoint(sˆ,uˆ)withsˆ< sanduˆ >0.
+Dueto lim u (s ) = 0forthesolutionof (4.33),thereexistssome sˆ ,whichis
+δ P P
+sP →s
+sufficientlyclosetos,suchthat
+u (sˆ )<uˆ, sˆ< sˆ < s.
+δ P P
+Let((cid:101)u,(cid:101)p,(cid:101)η)(s)bethesolutionof(4.33)withtheinitialcondition
+(u,p,η)(sˆ )=(u ,p ,η )(sˆ ).
+P δ δ δ P
+Duetotheassumption(6.68),thereexistssomesˇ∈(sˆ ,R)suchthat
+P
+v(sˇ)= (cid:101)u(sˇ), v(s)>(cid:101)u(s), s∈(sˆ
+P
+,sˇ).
+Thenwehave
+v′(sˇ)−(cid:101)u′(sˇ)≤0. (6.70)
+Sincee <0ande <0from(3.25),wecanobtain
+pp pη
+s2
+0
+≡e
+p
+((cid:101)p(sˇ),η
+δ
+(sˆ
+P
+))<e
+p
+(p
+0
+,η
+δ
+(sˆ
+P
+))<e
+p
+(p
+0
+,η
+0
+)= s2
+1
+since(cid:101)p(sˇ)> p
+δ
+(sˆ
+P
+)> p
+0
+andη
+δ
+(sˆ
+P
+)>η
+0
+.Therefore,wefurtherget
+v′(sˇ)=
+c
+(d
+4s
+−
+2
+1
+(
+1
+v
+)
+sˇ
+v
+−
+(c
+1
+2
+)
+−
+2−
+v2
+(cid:0)
+)
+v
+(v
+−
+−
+sˇ
+s
+c
+ˇc
+2
+2
+(cid:1)2
+) >
+c
+(d
+4s
+−
+2
+0
+(
+1
+(cid:101)u
+)
+sˇ
+(cid:101)u
+−
+(c
+1
+2
+)
+−
+2
+(cid:101)
+−
+u2
+(cid:0)
+)
+(cid:101)u
+((cid:101)u
+−
+−
+sˇc
+sˇc
+2 (cid:1)
+2
+2
+) = (cid:101)u′(sˇ).
+Thiscontradictswith(6.70)andthustheclaim(6.67)isvalid.HenceThm.6.2fol-
+lowsfrom(6.66)and(6.67)andthuswecompletedtheproof.
+
+[PAGE 33]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 33
+7 Conclusion
+InthisworkwehavestudiedtherelativisticEulerequationsintwoandthreedimen-
+sionswiththephysicallyrealisticSyngeequationofstateformonoatomicgases,as
+wellasitsgeneralizedversionfordiatomicgases.Wehaveestablishedtheexistence
+anduniquenessofradiallysymmetricself-similarsolutionstothesesystems,includ-
+ingthesphericalpistonproblem.Aremarkableaspectofouranalysisisthat,thanks
+tothestructureoftheSyngeenergy,ourresultsremainvalidfortheentirerangeof
+therelativistictemperatureparameterγ(3.9):fromtheultra-relativisticregimewhere
+γ → 0,throughtherelativisticregimewhereγ ≪ 1,uptotheclassicallimitcorre-
+spondingtopolytropicgaseswhenγ→∞.Thisstandsinclearcontrastwithprevious
+studies in the literature, which typically require restrictive assumptions on the con-
+stitutive equations. In addition, we have rigorously proved the inequality e < 0
+pp
+for the Synge energy both for monatomic than diatomic gases. To the best of our
+knowledge,thisresultisnew.Itplaysacrucialroleintheproofofourtheoremsand,
+at the same time, provides a rigorous justification of the monotone decrease of the
+characteristic velocity with respect to γ. The results obtained here contribute to the
+theoreticalunderstandingofrelativisticgasesandmayserveasbenchmarksolutions
+forthevalidationofnumericalmethods.
+A ModifiedBesselfunctionsandusefulestimates
+Inthispart,werecallexpressionsandpropertiesofthemodifiedBesselfunctionsfrom[28,36,37]and
+someusefulestimatesfrom[6].
+Proposition1 [28,36,37]LetKj(γ)betheBesselfunctiondefinedby
+(2j)j! 1 (cid:90) λ=∞
+Kj(γ)=
+(2j)! γj λ=γ
+e−λ(λ2−γ2)j−1/2dλ, (j≥0). (A.71)
+Thenthefollowingidentitieshold:
+2j−1(j−1)! 1 (cid:90) λ=∞
+Kj(γ)=
+(2j−2)! γj λ=γ
+e−λλ(λ2−γ2)j−3/2dλ, (j>0),
+Kj+1(γ)=2j
+Kj
+γ
+(γ)
++Kj−1(γ), (j≥1), (A.72)
+Kj(γ)<Kj+1(γ), (j≥0),
+and
+(cid:18) (cid:19)
+d Kj(γ) =−Kj+1(γ) , (j≥0), (A.73)
+dγ γj γj
+(cid:114) π (cid:16) (cid:88)n−1 (cid:17)
+Kj(γ)=
+2γ
+e−γ γj,n(γ)γ−n+ Aj,mγ−m , (j≥0, n≥1), (A.74)
+m=0
+whereexpressionsofthecoefficientsin(A.74)are
+Aj,0 =1
+(4j2−1)(4j2−32)···(4j2−(2m−1)2)
+Aj,m =
+m!8m
+, (j≥0, m≥1),
+|γj,n(γ)|≤2e[j2−1/4]γ−1|Aj,n |, (j≥0, n≥1).
+
+[PAGE 34]
+34 T.Ruggeri,F.Thein,Q.Xiao
+Ontheotherhand,accordingto[37,Page80],theBesselfunctionsdefinedin(A.71)canalsobewritten
+inthefollowingform:
+(cid:88)∞ (1γ)2m(cid:104) (cid:16)γ(cid:17) (cid:105)
+K0(γ)=−
+m
+2
+!m!
+ln
+2
+−ψ(m+1), (A.75)
+m=0
+Kn(γ)=
+1
+2
+(cid:88)n−1
+(−1)m
+(n−m
+m!
+−1)!(cid:16)1
+2
+γ
+(cid:17)−n+2m
+m=0
++(−1)n+1 (cid:88)∞ (1 2 γ)n+2m (cid:104) ln (cid:16)γ(cid:17) − 1 ψ(n+m)− 1 ψ(n+m+1) (cid:105) ,
+m!(m+n)! 2 2 2
+m=0
+(cid:88)m 1
+ψ(1)=−CE, ψ(m+1)=−CE +
+k
+, m≥1,
+k=1
+1 (cid:88)∞ (1γ)2m+1 (cid:104) (cid:16)γ(cid:17) 1 1 (cid:105)
+K1(γ)=
+γ
++
+m!
+2
+(m+1)!
+ln
+2
+−
+2
+ψ(m+1)−
+2
+ψ(m+2), (A.76)
+m=0
+whereCE =0.5772157...istheEuler’sconstant.
+Forlateruse,wealsoneedtwodifferentestimates:
+Proposition2 [6]Letγ∈(0,∞). K0(γ) satisfies:
+forγ∈(0,γ0],
+K1(γ)
+(cid:112)
+γ2+
+γ
+1+1
+≤
+K
+K1
+0(
+(
+γ
+γ
+)
+)
+≤γ
+(cid:34) 1
+1
+1
+6
+−
+(cid:18)
+ln(
+γ
+2
+)+CE
+(cid:19)(cid:35)
+, (A.77)
+(cid:32)
+K0(γ)
+(cid:33)2
++
+2K0(γ)
+−1>0; (A.78)
+K1(γ) γK1(γ)
+√
+forγ∈(γ0, 2],
+K0(γ)
+≤1−
+γ0 −1
+; (A.79)
+K1(γ) γ
+√
+forγ∈( 2,∞),
+1−
+1
+≤
+K0(γ)
+≤1−
+1
++
+3
++
+3
+. (A.80)
+2γ K1(γ) 2γ 8γ2 16γ3
+Moreover,forγ∈(2,∞),itholdsthat
+K0(γ)
+≥1−
+1
++
+3
+−
+3
++
+63
+−
+31
+,
+K1(γ) 2γ 8γ2 8γ3 128γ4 20γ5
+(A.81)
+K0(γ)
+≤1−
+1
++
+3
+−
+3
++
+63
++
+7
+.
+K1(γ) 2γ 8γ2 8γ3 128γ4 8γ5
+Hereγ0 =1.1229189...isaconstantsatisfying
+ln
+(cid:16)γ
+2
+0
+(cid:17)
++CE =0.
+Proposition3 [6]Letγ∈(0,∞)andKj(γ)(j≥0)bethefunctionsdefinedinProposition1.Thenitholds
+that
+γ2
+(cid:32)
+K1(γ)
+(cid:33)2
++3γ
+K1(γ)
+−γ2−3<0, (A.82)
+K2(γ) K2(γ)
+γ
+(cid:32)
+K1(γ)
+(cid:33)3
++4
+(cid:32)
+K1(γ)
+(cid:33)2
+−γ
+K1(γ)
+−1<0.
+K2(γ) K2(γ) K2(γ)
+√
+Lowerboundof K
+K
+0
+1
+(
+(
+γ
+γ
+)
+)
+forγ∈(γ0, 2].Toproveepp<0
+√
+,besidesinequalityestimatesinProposition2,it
+isessentialtoobtainalowerboundof K
+K
+0
+1
+(
+(
+γ
+γ
+)
+)
+forγ∈(γ0, 2].
+
+[PAGE 35]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 35
+√
+Proposition4 Forγ∈(γ0, 2], K
+K
+0
+1
+(
+(
+γ
+γ
+)
+)
+satisfies
+K0(γ)
+≥
+γ
+. (A.83)
+K1(γ) 2
+√
+Proof Notethatfromthedefinitionofγ0,forγ∈(γ0, 2],
+1
+2
+−ln (cid:16)γ
+2
+(cid:17) −CE = 1
+2
++ln (cid:16)γ
+γ
+0 (cid:17) >0.
+√
+Thenforγ∈(γ0, 2],wegetfrom(A.75)and(A.76)that
+K0(γ) ≥ ln (cid:0)γ γ 0 (cid:1)+γ 4 2(cid:2) 1+ln (cid:0)γ γ 0 (cid:1)(cid:3)+γ 64 4(cid:2)3 2 +ln (cid:0)γ γ 0 (cid:1)(cid:3) .
+K1(γ) 1 −γ(cid:2)1+ln (cid:0)γ0 (cid:1)(cid:3) −γ3(cid:2)5+ln (cid:0)γ0 (cid:1)(cid:3) − γ5 (cid:2)5+ln (cid:0)γ0 (cid:1)(cid:3)
+γ 2 2 γ 16 4 γ 384 3 γ
+Viadirectcomputations,wecanobtainthattoprove(A.83),itsufficestoshow
+1 3 1 41
+f(γ):=− + γ2+ γ4+ γ6
+2 8 16 384×36
++
+(cid:104)
+1+
+1
+γ2+
+3
+γ4+
+19
+γ6
+(cid:105)
+ln
+(cid:16)γ0 (cid:17)
+≥0
+2 64 384×36 γ
+√
+forγ∈(γ0, 2].Wehave
+f′(γ)=−
+1
++
+γ
++
+13
+γ3+
+41
+γ5+
+(cid:104)
+γ+
+3
+γ3+
+19
+γ5
+(cid:105)
+ln
+(cid:16)γ0 (cid:17)
+.
+γ 4 64 2304 16 2304 γ
+√ √
+Itisstraightforwardtoverifythat f( 2)>0and f′(γ)<0forγ∈(γ0, 2].Then(A.83)holds.
+A.1 AsymptoticResults
+Wefurtherwanttoprovidedetailedcalculationsconcerningtheasymptoticbehaviorofexpressionsin-
+volvingtheBesselfunctions.In(5.40)weneedtodiscusstheexpression
+(e
+e
++
+p
+p)
+d
+dγ
+p =γ (cid:16) h2
+i
+−1 (cid:17) +(2i+1)hi −
+γ
+3 .
+Sincethesituationfor p = 0isstudiedatthispointintheproofofLem.1westudytheexpressionfor
+largeγweyieldthefollowingasymptoticbehaviorattheaidof(A.81)
+(cid:32) (cid:33) (cid:32) (cid:33)
+(cid:16) (cid:17) 3 1 1 1 3 5
+γ h2
+0
+−1 +h0 −
+γ
+=γ −
+γ
++
+γ2
++ 1−
+2γ
+−
+γ
++...=−
+2γ
++...,
+(cid:32) (cid:33) (cid:32) (cid:33) (A.84)
+(cid:16) (cid:17) 3 3 6 3 3 3
+γ h2
+1
+−1 +3h1 −
+γ
+=γ −
+γ
++
+γ2
++3 1−
+2γ
+−
+γ
++...=−
+2γ
++....
+IntheproofofthesubsequentLem.8westudy(C.94)
+(cid:16) (cid:17)
+1 dp= γ2 h2 i −1 +(2i+1)γhi −4 dγ.
+c2(e+p) c2γ(γhi +4)
+Forγ→∞wehaveagainusing(A.81)
+γ2 (cid:16) h2 0 γ − (γ 1 h (cid:17) 0 + + γ 4 h ) 0 −4 = γ2 (cid:18) − γ 1 γ + (cid:104) 4 γ 1 + 2 (cid:19) γ + (cid:16) 1 γ − (cid:16) 1 1 − + 2 1 γ . (cid:17) . − . (cid:17)(cid:105) 4+... = γ2 − + 2 7 7 + γ . + .. ... ,
+2γ 2
+γ2 (cid:16) h2 1 −1 (cid:17) +3γh1 −4 = γ2 (cid:18) − γ 3 + γ 6 2 (cid:19) +3γ (cid:16) 1− 2 3 γ (cid:17) −4+... = −5 2 +... (A.85)
+γ(γh1 +4) γ (cid:104) 4+γ (cid:16) 1− 3 +... (cid:17)(cid:105) γ2+5γ +...
+2γ 2
+
+[PAGE 36]
+36 T.Ruggeri,F.Thein,Q.Xiao
+FortheproofofLem.3weneedtostudytheexpression
+e
+√
++
+ep
+p
+=−γp
+  (γ2Φ
+γ
+′
+i
+Φ
+(γ
+i
+)
+(γ
+−
+)
+1
++
+)Φ
+1
+′
+i
+(γ)   1 2
+.
+Similartothepreviousestimationfor(C.94),whenγislarge,onehas
+(cid:104) (cid:16) (cid:17) (cid:105)(cid:104) (cid:16) (cid:17) (cid:105)
+(γ2Φ′
+i
+(γ)−1)Φ′
+i
+(γ)
+=
+γ2 h2
+i
+−1 +(2i+1)γhi −4 γ2 h2
+i
+−1 +(2i+1)γhi −3
+γΦi(γ)+1 γ3(γhi +4)
+(5−2i)(5−2i+2)+...
+= (cid:16) 4 (cid:17) . (A.86)
+γ3 7−2i+...
+2
+B Theproofofe < 0
+pp
+Inthissection,wewillprovethecrucialinequalityepp<0formonatomicgasescaseanddiatomicgases
+caseinasuccessiveway.
+B.1 Proofofe <0
+pp|mono
+Withthepreparationsabove,weareatpositionoftheproofofepp|mono<0.Notethat
+−γ2+γh1(γh1 +3)−4<0 (B.87)
+from(A.82).Fromtheproofof[6,Proposition5],weknowthat
+I1(γ)<0, I2(γ)>0. (B.88)
+Collecting(B.87)and(B.88)in(3.29),onecanconcludethatinordertoshowepp|mono <0,itsufficesto
+proveI3(γ)<0,whichcanbetransformedintothefollowinginequalityw.r.t.h0:
+(cid:32) (cid:33)
+4 4 4
+I(γ):=(γ+1)h2
+0
++
+γ
+h0 − γ+
+γ
+−
+γ2
+<0 (B.89)
+by(A.72).Nowweprove(B.89)inthefollowingfourcases:
+√ √
+γ∈(0,γ0]; γ∈(γ0, 2]; γ∈( 2,3); γ∈[3,∞).
+•Case1(γ∈(0,γ0]):From(A.78),wehave
+(cid:32) (cid:33) (cid:34) (cid:35)
+4 4 4
+I(γ)≥(γ+1)− γ+
+γ
+−
+γ2
++
+γ
+−(γ+1) h0
+4 4
+(cid:32)
+2
+(cid:33)2
+>1− + = 1− >0.
+γ γ2 γ
+√
+•Case2(γ∈(γ0, 2]):From(A.83),onehas
+γ2 (cid:32) 4 4 (cid:33)
+I(γ)≥(γ+1) +2− γ+ −
+4 γ γ2
+(cid:32) γ2 (cid:33) (cid:32) 4 4 (cid:33)
+> −γ+1 + 1− + >0.
+4 γ γ2
+
+[PAGE 37]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 37
+√
+•Case3(γ∈( 2,3)):From(A.80),wecanobtain
+(cid:32)
+1
+(cid:33)2
+4
+(cid:32)
+1
+(cid:33) (cid:32)
+4 4
+(cid:33)
+I(γ)≥(γ+1) 1− + 1− − γ+ −
+2γ γ 2γ γ γ2
+(cid:32) (cid:33)
+3 9 3 3
+=− + = −1 >0.
+4γ 4γ2 4γ γ
+•Case4(γ∈[3,∞)):From(A.81),wecanobtainthat
+1 3 1
+h0 ≥1−
+2γ
++
+8γ2
+−
+2γ3
+,
+and
+(cid:32)
+1 3 1
+(cid:33)2
+4
+(cid:32)
+1 3 1
+(cid:33) (cid:32)
+4 4
+(cid:33)
+I(γ)≥(γ+1) 1− + − + 1− + − − γ+ −
+2γ 8γ2 2γ3 γ 2γ 8γ2 2γ3 γ γ2
+(cid:32) (cid:33)
+1 1 11 41 3 1 2 3 2
+=(γ+1) 1− + − + − + −γ+ + −
+γ γ2 8γ3 64γ4 8γ5 4γ3 γ2 2γ3 γ4
+13 1 2
+> + − >0.
+8γ2 8γ3 γ4
+B.2 Proofofe <0
+pp|dia
+Nowwecometoproveepp|dia<0.Forthispurpose,Wefirstshowthat
+(cid:16) (cid:16) (cid:17) (cid:17)
+γ γ h2
+0
+−1 +h0 −4<0. (B.90)
+Notingthath0 < 1,itisstraightforwardtoverify(B.90)forγ ≤ 4.Whenγ > 4,from(A.81),wehave
+h0 ≤1−
+2
+1
+γ
++
+8γ
+3
+2
+.Thenwecanobtainthatforγ>4,
+(cid:16) (cid:16) (cid:17) (cid:17)
+(cid:32)
+1 3
+(cid:33)2 (cid:32)
+1 3
+(cid:33)
+γ γ h2
+0
+−1 +h0 −4≤γ2 1−
+2γ
++
+8γ2
+−γ2+γ 1−
+2γ
++
+8γ2
+−4
+3 9 9 3
+≤−γ+1− + −γ− + <−3.
+8γ 64γ2 2 8γ
+Therefore(B.90)holds.Combing(B.90)andtheexpressionofepp|dia in(3.30),weinferthattoshow
+epp|dia<0isequivalenttoshowthat
+fdia>0 or γfdia>0. (B.91)
+Nowweprove(B.91)inthefollowingfourcases:
+√ √
+γ∈(0,γ0]; γ∈(γ0, 2]; γ∈( 2,2); γ∈[2,∞).
+•Case1(γ∈(0,γ0]):Inthiscase,forconvenienceofourproof,wefurtherdivideitintothreesubcases:
+(cid:32) (cid:35) (cid:32) (cid:35) (cid:32) (cid:33)
+1 1 9 9
+γ∈ 0,
+2
+; γ∈
+2
+,
+10
+; γ∈
+10
+,γ0 .
+Notethat(A.78)holdsinthiscaseanditisvalidforanyγ>0.Nowweverify(B.91)fortheabovethree
+subcasesonebyone.
+(cid:16) (cid:105)
+Subcase1.1(γ∈ 0,
+2
+1 ):Nowwerewrite fdiaas
+(cid:32) (cid:33)
+2
+fdia =: h2
+0
++
+γ
+h0 −1 f1 +2γh0 +8, (B.92)
+
+[PAGE 38]
+38 T.Ruggeri,F.Thein,Q.Xiao
+where
+(cid:16) (cid:17) (cid:16) (cid:17)
+f1:=γ4h4
+0
++2γ3h3
+0
+− 2γ4+8γ2 h2
+0
+− 2γ3+16γ2 h0.
+Notingthat f1decreasew.r.t.h0,weusetheupperboundestimateofh0in(A.77)tohave
+(cid:32) 11 (cid:18)γ(cid:19) (cid:33)4 (cid:32) 11 γ (cid:33)3
+f1 ≥g1 =γ8
+16
+−ln
+2
+−CE +2γ6
+16
+−ln(
+2
+)−CE
+(cid:16) (cid:17) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)2 (cid:16) (cid:17) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)
+− 2γ6+8γ4
+16
+−ln
+2
+−CE − 2γ4+16γ2
+16
+−ln
+2
+−CE
++γ4+7γ2+8.
+(cid:16) (cid:17)
+Notethat 1
+1
+1
+6
+−ln γ
+2
+−CEdecreasew.r.t.γand
+(cid:32) (cid:33)
+11 1 3
+16
+−ln
+4
+−CE<
+2
+.
+Itisstraightforwardtoverifythat
+(cid:32) (cid:35)
+1
+f1 ≥g1(γ)>0, γ∈ 0,
+2
+.
+Thistogetherwith(B.92)implies(B.91).
+(cid:16) (cid:105)
+Subcase1.2(γ∈ 1, 9 ):Bydirectcomputation,wehave
+2 10
+(cid:32) 11 (cid:18)γ(cid:19) (cid:33)4 (cid:16) (cid:17) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)3
+g′
+1
+(γ)=8γ7
+16
+−ln
+2
+−CE + 12γ5−4γ7
+16
+−ln
+2
+−CE
+(cid:16) (cid:17) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)2
+− 18γ5+32γ3
+16
+−ln
+2
+−CE +6γ3+30γ
+(cid:16) (cid:17) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)
++ 4γ5+8γ3−32γ
+16
+−ln
+2
+−CE .
+(cid:16) (cid:105)
+Whenγ∈ 1,γ=0.821545... withγsatisfying
+2
+11 γ
+16
+−ln(
+2
+)−CE =1,
+(cid:16) (cid:105)
+itiseasytoseethatg′
+1
+(γ)<0.Whileforγ∈ γ,
+1
+9
+0
+and(cid:101)γ=0.908792...satisfying
+11 9
+16
+−ln(
+20
+)−CE = (cid:101)γ,
+itholdsthat
+(cid:104) (cid:16) (cid:17) (cid:105)
+g′
+1
+(γ)≤2γ −16γ2 (cid:101)γ4+ 2γ4+4γ2−16 (cid:101)γ+3γ2+15
+(cid:104) (cid:105)
+≤2γ −13.21γ2+1.8176γ4+3.6352γ2+3γ2−0.46 .
+(cid:16) (cid:105)
+Thenwecanconcludethatg′(γ)<0forγ∈ 1, 9 .Nowwecanfurtherobtain
+1 2 10
+(cid:16) (cid:17) (cid:16) (cid:17)
+f1 ≥g2 =γ8 (cid:101)γ4+2γ6 (cid:101)γ3− 2γ6+8γ4 (cid:101)γ2− 2γ4+16γ2 (cid:101)γ+γ4+7γ2+8
+(cid:16) (cid:17)
+≥(0.9)8 (cid:101)γ4+2×(0.9)6 (cid:101)γ3− 2×(0.9)6+8×(0.9)4 (cid:101)γ2
+(cid:16) (cid:17)
+− 2×(0.9)4+16×(0.9)2 (cid:101)γ+(0.9)4+7×(0.9)2+8
+≥−2.77
+
+[PAGE 39]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 39
+(cid:16) (cid:105)
+forγ∈ 1
+2
+,
+1
+9
+0
+,whereweusedg2(γ)<0inthesecondinequality.Insertingtheestimateof f1into(B.92),
+weusetheupperboundestimatein(A.77)tohave
+(cid:32) (cid:33)
+2
+fdia ≥−2.77 h2
+0
++
+γ
+h0 −1 +2γh0 +8
+(cid:32) 11 (cid:18)γ(cid:19) (cid:33)2 (cid:16) (cid:17) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)
+≥10.77−2.77γ2
+16
+−ln
+2
+−CE − 5.54−2γ2
+16
+−ln
+2
+−CE
+=:10.77−g3(γ)≥10.77−g3(0.5)
+2.77 9 3
+≥10.77− × −(5.54−0.5)× ≥1.65. (B.93)
+4 4 2
+(cid:16) (cid:105)
+Hereweusedthefactforγ∈ 1, 9 ,
+2 10
+(cid:32) 11 (cid:18)γ(cid:19) (cid:33)2 (cid:32) 11 (cid:18)γ(cid:19) (cid:33)
+g′
+3
+(γ)=−5.54γ
+16
+−ln
+2
+−CE +5.54γ
+16
+−ln
+2
+−CE
+(cid:32) 11 (cid:18)γ(cid:19) (cid:33) 5.54−2γ2
++4γ
+16
+−ln
+2
+−CE +
+γ
+>0.
+(cid:16) (cid:105) (cid:16) (cid:105)
+Subcase1.3(γ∈
+1
+9
+0
+,γ0 ):Notethatforγ∈
+1
+9
+0
+,γ0 ,
+(cid:34) (cid:32) 11 (cid:18)γ(cid:19) (cid:33)(cid:35) 11 (cid:18)γ(cid:19)
+γ
+16
+−ln
+2
+−CE =
+16
+−ln
+2
+−CE −1<0.
+γ
+(cid:16) (cid:105)
+Thistogetherwith(A.77)impliesthatforγ∈
+1
+9
+0
+,γ0 ,
+(cid:32) 11 (cid:18)γ(cid:19) (cid:33)
+h0 ≤γ
+16
+−ln
+2
+−CE ≤0.9(cid:101)γ.
+Since f1decreasew.r.t.h0,wecanobtain
+(cid:16) (cid:17)
+f1 ≥γ4(0.9)4 (cid:101)γ4+2γ3×(0.9)3 (cid:101)γ3− 2γ4+8γ2 ×0.81(cid:101)γ2
+(cid:16) (cid:17)
+− 2γ3+16γ ×0.9(cid:101)γ+γ4+7γ2+8
+(cid:16) (cid:17)
+≥γ
+0
+4(0.9)4 (cid:101)γ4+2γ
+0
+3×(0.9)3 (cid:101)γ3− 2γ
+0
+4+8γ
+0
+2 ×0.81(cid:101)γ2
+(cid:16) (cid:17)
+− 2γ
+0
+3+16γ0 ×0.9(cid:101)γ+γ
+0
+4+7γ
+0
+2+8
+≥−5.21
+(cid:16) (cid:105)
+Asthederivationof(B.93),wecanobtainthatforγ∈
+1
+9
+0
+,γ0 ,
+(cid:32) (cid:33)
+2
+fdia ≥−5.21 h2
+0
++
+γ
+h0 −1 +2γh0 +8
+≥13.21−5.21×0.81(cid:101)γ2−(10.42−1.62)(cid:101)γ≥1.72.
+√
+•Case2(γ∈(γ0, 2]):Weusethelowerboundestimate(A.83)tohave
+γ8 γ6 γ6+4γ4
+f1 ≥g4 =
+16
++
+4
+−
+2
+−γ4−8γ2+γ4+7γ2+8
+γ8 γ6 √
+=
+16
+−
+4
+−2γ4−γ2+8≥g4( 2)=−3,
+
+[PAGE 40]
+40 T.Ruggeri,F.Thein,Q.Xiao
+√
+whereweusedthemonotonicityofg4(γ)forγ∈(γ0, 2].Nowwecombinetheestimateoff1and(B.92),
+andfurtherusetheupperboundestimatein(A.79)tohave
+(cid:32) (cid:33)
+2
+fdia ≥−3 h2
+0
++
+γ
+h0 −1 +2γh0 +8
+≥11−3γ2
+(cid:32)
+1−
+γ0 −1
+(cid:33)2
+−
+(cid:32)
+6
+−2γ
+(cid:33)(cid:32)
+1−
+γ0 −1
+(cid:33)
+γ γ γ
+=2γ+10−2γ0 −
+6(2−
+γ
+γ0)
++
+(9−3γ0
+γ
+)
+2
+(γ0 −1)
+≥10−
+6(2−γ0)
++
+(9−3γ0)(γ0 −1)
+>0.
+γ0 γ
+0
+2
+√
+•Case3(γ∈( 2,2]):Nowwerewrite fdiaas
+fdia =−γ5
+(cid:16)
+1−h2
+0
+(cid:17)3+4γ4h0 (cid:16)
+h2
+0
+−1
+(cid:17)2+32γ2h0 (cid:16)
+1−h2
+0
+(cid:17)
+(cid:16) (cid:17)(cid:16) (cid:17) (cid:16) (cid:17)
++4γ3 1+h2
+0
+1−h2
+0
++ 11γ3−24γ h2
+0
++16h0 −11γ3.
+Notingthat fdiadecreasew.r.t.1−h2
+0
+,weusethelowerboundestimateofh0in(A.80)tohave
+(cid:32)
+1 1
+(cid:33)3 (cid:32)
+1 1
+(cid:33)2 (cid:32)
+1 1
+(cid:33)
+fdia ≥−γ5
+γ
+−
+4γ2
++4γ4h0
+γ
+−
+4γ2
++32γ2h0
+γ
+−
+4γ2
+(cid:32) (cid:33)
+(cid:16) (cid:17) 1 1 (cid:16) (cid:17)
++4γ3 1+h2
+0 γ
+−
+4γ2
++ 11γ3−24γ h2
+0
++16h0 −11γ3
+(cid:32) (cid:33)
+(cid:16) (cid:17) 33
+= 11γ3+4γ2−25γ h2
+0
++ 4γ2+30γ+
+4
+h0 −11γ3+3γ2
+γ 3 1
+−
+4
+−
+16
++
+64γ
+=:g5.
+Obviously,g5increasew.r.t.h0.Thenwefurtherusethelowerboundestimateofh0in(A.80)toobtain
+(cid:16) (cid:17)
+(cid:32)
+1
+(cid:33)2 (cid:32)
+33
+(cid:33)(cid:32)
+1
+(cid:33)
+fdia ≥ 11γ3+4γ2−25γ 1−
+2γ
++ 4γ2+30γ+
+4
+1−
+2γ
+γ 3 1 3γ 1 83
+−11γ3+3γ2− − + ≥ +19 − >0.
+4 16 64γ 2 16 8γ
+•Case4(γ∈(2,∞)):Since f1decreasew.r.t.h0,weusetheupperboundestimateofh0in(A.81)tohave
+(cid:32)
+1 1
+(cid:33)4 (cid:32)
+1 1
+(cid:33)3
+(cid:16) (cid:17)
+(cid:32)
+1 1
+(cid:33)2
+γf1 ≥γ5 1−
+2γ
++
+8γ2
++2γ4 1−
+2γ
++
+8γ2
+− 2γ5+8γ3 1−
+2γ
++
+8γ2
+(cid:32) (cid:33)
+(cid:16) (cid:17) 1 1
+− 2γ4+16γ2 1− + +γ4+7γ2+8
+2γ 8γ2
+23γ
+≥−2γ3−7γ2+ −1.
+2
+Withthisestimate,wecanboundγfdiaas
+(cid:32) (cid:33)(cid:32) (cid:33)
+23γ 2
+γfdia ≥ −2γ3−7γ2+
+2
+−1 h2
+0
++
+γ
+h0 −1 +2γ2h0 +8γ
+(cid:32) (cid:33) (cid:32) (cid:33)
+23γ 2 7γ
+= −2γ3−7γ2+
+2
+−1 h2
+0
++ −2γ2−14γ+23−
+γ
+h0 +2γ3−7γ2−
+2
++1.
+
+[PAGE 41]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 41
+Notingthatγfdiadecreasew.r.t.h0,wefurtherusetheupperboundofh0in(A.81)tobounditas
+(cid:32)
+23γ
+(cid:33)(cid:32)
+1 3 3 63 7
+(cid:33)2
+γfdia ≥ −2γ3−7γ2+
+2
+−1 1−
+2γ
++
+8γ2
+−
+8γ3
++
+128γ4
++
+8γ5
+(cid:32) (cid:33)(cid:32) (cid:33)
+2 1 3 3 63 7
++ −2γ2−14γ+23− 1− + − + +
+γ 2γ 8γ2 8γ3 128γ4 8γ5
+7γ 5
++2γ3−7γ2− +1=13− +...>0.
+2 8γ
+C Auxiliaryresultsforthecaseu > 0
+0
+The following lemme is important as it provides information about the term u−sc2 which is needed
+throughouttheotherproofsasitappearsinthenumeratorof(4.33) .
+1
+Lemma8 Letubeasolutiondefinedon(0,1/c]withinitialconditionu0 ∈ (0,c).Thenthereexistsa
+uniques∈(0,1/c)suchthat
+u(s)=sc2.
+Proof Sinces=0<u0 =u(0),wehaveforsuitablysmalls,
+du
+u(s)−sc2>0 ⇔ >0.
+ds
+Letw(s)=sc2andassumesuchapointsdoesnotexist.Clearlywehave0<w(s)<u(s)<candfurther
+knowthat
+lim u(s)= lim u(s)=c.
+w(s)→c s→1/c
+From(4.33) and(4.33) ,weget
+1 2
+1 dp (d−1)u 1 du
+= =
+c2(us−1)(e+p)ds g (c2−u2)(u−sc2)ds
+1 us−1
+⇔ dp= du.
+c2(e+p) (c2−u2)(u−sc2)
+Duetou/c<1,wehave
+u 1
+us−1<cs−1<cs− =− (u−sc2).
+c c
+Thisimpliesdp/ds<0andthuswecanfurtherobtain
+1 us−1 1
+dp= du<− du.
+c2(e+p) (c2−u2)(u−sc2) c(c2−u2)
+Similarto(5.40),itfollowsfrom(3.15),(3.19),and(3.26)that
+(cid:16) (cid:17)
+1 dp= γ2Φ′ i −1 dγ= γ2 h2 i −1 +(2i+1)γhi −4 dγ. (C.94)
+c2(e+p) c2γ(1+γΦi) c2γ(γhi +4)
+Thedetailedasymptoticexpansion(A.85)showsthatthisexpressionbecomesaboundedintegrandfor
+largeγ.Forasmallε>0,weintegratefromp0 =p(0)uptop¯=p(1/c−ε)anddenoteγ0 =γ(0).Using
+(C.94)gives
+(cid:16) (cid:17)
+(cid:90) p¯ 1 dp>− (cid:90) p0 1 dp= (cid:90) ∞ γ2 h2 i −1 +(2i+1)γhi −4 dγ
+p0
+c2(e+p)
+0
+c2(e+p)
+γ0
+c2γ(γhi +4)
+whichisafinitevalue.Furtherwehavewithu0 =u(0)andu¯=u(1/c−ε)
+(cid:90) u¯ us−1 (cid:90) u¯ 1 1 (cid:18)c+u(cid:19)(cid:12) (cid:12)u¯
+du<− du=− ln (cid:12) (cid:12) .
+u0 (c2−u2)(u−sc2) u0 c(c2−u2) 2c2 c−u (cid:12) u0
+
+[PAGE 42]
+42 T.Ruggeri,F.Thein,Q.Xiao
+Thisgivesintotalthefollowinginequality
+(cid:16) (cid:17)
+(cid:90) γ0 ∞ γ2 h2 i − c 1 2γ + (γ ( h 2 i i + + 4 1 ) )γhi −4 dγ<− 2 1 c2 ln (cid:18)c c + − u u (cid:19)(cid:12) (cid:12) (cid:12) (cid:12) (cid:12) u u ¯ 0 ,
+whichisviolatedasε → 0andthusu → csincethentheRHSgoestominusinfinityincontrasttothe
+boundedLHS.
+InthefollowingwewanttogivetheproofofLem.2
+Proof Sinceu(1/c)<φA(1/c)=c,weassumethatthereexistsans∗>1/csuchthat
+0<u(s)<φA(s), s∈(1/c,s∗), and u(s∗)=φA(s∗).
+Clearlythisimpliesg(s)>0fors∈(1/c,s∗)andg(s∗)=0.Hencewealsohave
+>0 (cid:122) (cid:32)(cid:32)(cid:32)(cid:32) (cid:125) > (cid:124) 0(cid:32)(cid:32)(cid:32)(cid:32) (cid:123)(cid:122) (cid:32)(cid:32)(cid:32)(cid:32) (cid:125) < (cid:124) 0(cid:32)(cid:32)(cid:32)(cid:32) (cid:123)
+du (d−1) (cid:122)(cid:125) u (cid:124)(cid:123) (c2−u2)(u−sc2)
+= <0.
+ds g
+(cid:124)(cid:123)(cid:122)(cid:125)
+>0
+Thuswemusthavefors∗
+du
+(s∗)−
+dφA(s∗)>0.
+ds ds
+FirstwedeterminethederivativeofφAwhichisgivenby
+(cid:32) (cid:33) (cid:32) (cid:33)
+dφA = 2
+c √ ep
+e
+p
+p
+p′(s)−c2 (c √ eps−1)
+√
+−(c √ ep −sc2)
+2
+c √ ep
+e
+p
+p
+p′(s)s+c √ ep
+ds (c eps−1)2
+√
+=
+(d−1)c3(s2c2−1)u(
+√
+us−1)e
+√
+pp(e+p)+2c2g ep(1−ep)
+.
+2 epg(c eps−1)2
+Adirectcalculationgives
+du
+−
+dφA
+=
+(d−1)u(c2−u2)(u−sc2)
+ds ds g
+√
+(d−1)c3(s2c2−1)u(us−1)epp(e+p)+2c2g ep(1−ep)
+− √ √
+2 epg(c eps−1)2
+=
+(cid:16)
+2
+√
+epg(c
+√
+eps−1)2
+(cid:17)−1(cid:104)
+2
+√
+ep(c
+√
+eps−1)2(d−1)u(c2−u2)(u−sc2)
+√ (cid:105)
+−(d−1)c3(s2c2−1)u(us−1)epp(e+p)+2c2g ep(1−ep)
+Clearlywehaveforthedenominator
+√ √ √ √
+2 epg(c eps−1)2>0 and
+s
+l
+→
+im
+s∗
+2 epg(c eps−1)2=0.
+Fors=s∗,weinparticularhavedueto(5.35)and(5.38)that
+√
+u(s∗)= c
+c
+√ e
+e
+p
+p
+−
+s∗
+s
+−
+∗c
+1
+2 and A=0 (5 ⇔ .35) u−sc2=c √ ep(us−1)<0.
+
+[PAGE 43]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 43
+Applyingtheserelationstothenominatorats=s∗gives
+(cid:104) √ √
+2 ep(c eps−1)2(d−1)u(c2−u2)(u−sc2)
+(cid:12)
+(cid:12)
+− (d−1)c3(s2c2−1)u(us−1)epp(e+p)+ (cid:124) 2c (cid:32)(cid:32)(cid:32) 2 (cid:32)(cid:32)(cid:32) g (cid:32)(cid:32)(cid:32)(cid:32)
+√
+(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) e (cid:123) p (cid:122) (1 (cid:32)(cid:32)(cid:32)(cid:32)(cid:32) − (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) e (cid:32)(cid:32)(cid:32)(cid:32)p (cid:125) )
+ (cid:12)
+(cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+=0 (cid:12) s=s∗
+=c(d−1)u(us−1)
+
+ 2ep(c √ eps−1)2
+
+ c2−
+
+ c c
+√
+√ e e p p − s− sc 1
+2
+
+2
+ −c2(s2c2−1)epp(e+p)
+
+
+(cid:12) (cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12) (cid:12) (cid:12) s=s∗
+=c(d−1)u(us−1)
+(cid:20)
+2c2ep(c
+√
+eps−1)2−2ep
+(cid:16)
+c
+√
+ep −sc2
+(cid:17)2
+−c2(s2c2−1)epp(e+p)
+(cid:21)(cid:12) (cid:12)
+(cid:12) (cid:12)
+(cid:12) s=s∗
+=c(d−1)u(us−1) (cid:104) 2c2ep(s2c2−1)(ep −1)−c2(s2c2−1)epp(e+p) (cid:105)(cid:12) (cid:12) (cid:12)
+(cid:12) s=s∗
+ (cid:12) (cid:12)
+=c3(d−1)(s2c2−1)u(us−1)
+
+2 (cid:124) e (cid:32)(cid:32)(cid:32)(cid:32)p(cid:32)(cid:32)(cid:32) ( (cid:32)(cid:32) e (cid:32)(cid:32)(cid:32)p(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) − (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) 1 (cid:32)(cid:32)(cid:32) ) (cid:123) − (cid:122) (cid:32)(cid:32) e (cid:32)(cid:32)(cid:32)(cid:32)p(cid:32)(cid:32)(cid:32)p(cid:32)(cid:32)(cid:32) ( (cid:32)(cid:32) e (cid:32)(cid:32)(cid:32)(cid:32) + (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) p (cid:32) (cid:125) )
+ (cid:12)
+(cid:12)
+(cid:12) (cid:12) (cid:12) (cid:12)
+>0 (cid:12) s=s∗
+<0.
+Insummary,wehenceyield
+0<
+du
+(s∗)−
+dφA(s∗)=
+lim
+du
+(s)−
+dφA(s)=−∞,
+ds ds s→s∗ ds ds
+whichisacontradictionandthuswehaveproventheclaimedstatement.
+InordertoobtainthestatmentforCaseIIIwearguedusingacontinuityargument.Thiswillbemade
+moreprecisewiththefollowingtolemmas.
+Lemma9 Letu0>u,andsupposethatfortheinitialdatum(u0,p0,η0),CaseIapplies.Thenthereexists
+ε>0suchthatCaseIalsoappliesforanyinitialdatum
+(u,p,η)(0)∈(u0 −ε,u0 +ε)×{p0 }×{η0 }.
+Proof Let(u˜,p˜,η˜)(s)denotesthesolutioncorrespondingtotheinitialdata(u0,p0,η0).ByLemma3,we
+havethatthereexistsans˜∗suchthat
+1
+u˜(s˜∗)=φA(s˜∗)=
+s˜∗
+and p˜(s˜∗)=0.
+Wedenotetheintegral
+(cid:90) 1/s˜∗
+1
+I:= du>0.
+0
+c2−u2
+Thereexistsasuitablysmallδ>0suchthat
+(cid:90) δ √ ep 1 3 (cid:90) 1/s˜∗−δ 1
+0< dp< I, and I< du.
+0
+c(e+p) 4 4
+0
+c2−u2
+Sincep˜(s)iscontinuouson[0,s˜∗],thereexistsasufficientlysmallµ>0suchthat
+δ
+p˜(s˜∗−µ)< .
+2
+Givenasufficientlysmallε>0,theuniquesolution(u,p,η)(s)forinitialdata
+(u,p,η)(0)∈(u0 −ε,u0 +ε)×{p0 }×{η0 }satisfies
+(cid:12) (cid:12) δ δ
+(cid:12) (cid:12)p(s˜∗−µ)−p˜(s˜∗−µ)(cid:12) (cid:12)< and |u(s˜∗−µ)−u˜(s˜∗−µ)|< . (C.95)
+4 4
+
+[PAGE 44]
+44 T.Ruggeri,F.Thein,Q.Xiao
+Forσ>s˜∗−µ,accordingto(5.43)andduetothemonotonicityofpandu,wehave
+(cid:90) p(s˜∗−µ) √ ep (cid:90) u(s˜∗−µ) 1
+dp> du. (C.96)
+p(σ)
+c(e+p)
+u(σ)
+c2−u2
+Now,dueto(C.95),wehave
+δ δ 1
+p(s˜∗−µ)<p˜(s˜∗−µ)+ <δ and u(s˜∗−µ)>u˜(s˜∗−µ)− > −δ.
+4 4 s˜∗
+Combiningtheserelationswithinequality(C.96)gives
+1 (cid:90) δ √ ep (cid:90) p(s˜∗−µ) √ ep (C.96) (cid:90) u(s˜∗−µ) 1
+I> dp> dp > du
+4
+p(σ)
+c(e+p)
+p(σ)
+c(e+p)
+u(σ)
+c2−u2
+(cid:90) s˜ 1 ∗−δ 1
+> du.
+u(σ)
+c2−u2
+Sinceσ>s˜∗−µandu(σ)decreasing,theremustexistsans∗>s˜∗−µsuchthat
+1 1
+1/s>φA(s)>u(s) for
+c
+<s<s∗ and u(s∗)=φA(s∗)=
+s∗
+>0.
+Otherwiseu(σ)woulddecreasefurtherdueto1/σ>φA(σ)>u(σ)andthentherewouldexistaσsuch
+that
+(cid:90) s˜ 1 ∗−δ 1 1
+du> I.
+u(σ)
+c2−u2 2
+Lemma10 Letu0besufficientlysmall,andsupposethatfortheinitialdatum(u0,p0,η0),CaseIIapplies.
+Thenthereexistsε>0suchthatCaseIIalsoappliesforanyinitialdatum
+(u,p,η)(0)∈(u0 −ε,u0 +ε)×{p0 }×{η0 }.
+Proof Let(u˜,p˜,η˜)(s)denotesthesolutioncorrespondingtotheinitialdatum(u0,p0,η0).ByLemma4,
+wehavethatthereexistsapoints˜∗with1/c<s˜∗suchthat
+u˜(s˜∗)=0 and p˜(s˜∗)=p∗>0.
+Wedenote
+(cid:90) p∗/2
+1
+I:= dp>0.
+c(e+p)
+0
+Thereexistsasuitablysmallδ>0suchthat
+(cid:90) δ 1
+0< du<I,
+0
+c2−u2
+andalsoasufficientlysmallµ>0,duetothecontinuityofu˜,suchthat
+δ
+u˜(s˜∗−µ)< . (C.97)
+4
+Givenasufficientlysmallε>0,theuniquesolution(u,p,η)(s)fortheinitialdatum(u,p,η)(0)∈(u0 −
+ε,u0 +ε)×{p0 }×{η0 }satisfies
+p∗ δ
+|p(s˜∗−µ)−p˜(s˜∗−µ)|< and |u(s˜∗−µ)−u˜(s˜∗−µ)|< . (C.98)
+4 4
+Asin(5.46),wehaveforσ>s˜∗−µ
+(cid:90) p(s˜∗−µ)
+1
+(cid:90) u(s˜∗−µ)
+1
+dp< du. (C.99)
+p(σ)
+c(e+p)
+u(σ)
+c2−u2
+
+[PAGE 45]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 45
+Now,dueto(C.98)wehave
+p∗ p∗ p∗
+p(s˜∗−µ)≥p˜(s˜∗−µ)− >p˜(s˜∗)− >
+4 4 2
+andadditionally,by(C.97),
+δ δ
+u(s˜∗−µ)<u˜(s˜∗−µ)+ < .
+4 2
+Combiningtheserelationswithinequality(C.99)gives
+(cid:90) p∗/2 1 (cid:90) p(s˜∗−µ) 1 (cid:90) u(s˜∗−µ) 1 (cid:90) δ/2 1
+dp< dp< du< du<I.
+p(σ)
+c(e+p)
+p(σ)
+c(e+p)
+u(σ)
+c2−u2
+0
+c2−u2
+Sincep(σ)decreases,thereexistsacostantpm>0suchthatp(σ)>pm>0asσ>s˜∗−µsinceotherwise
+thelefthandsideintegralwouldtendtoIcontradictingtheinequality.Thereforewecanconcludethat
+thereexistsans∗>s˜∗−µsuchthat
+√
+φA(s∗)= c
+c
+√ e
+e
+p
+p
+−
+s∗
+s
+−
+∗c
+1
+2 =0 with s∗= 1
+c
+(cid:113) ep(p(s∗),η0).
+Since0<u(s)<φA(s)fors∈(1/c,s∗),wehaveu(s∗)=0.
+D Auxiliaryestimatesfortheuniquenessoftheshocksolution
+InthefollowingwecollectsomeofthetechnicaldetailsoftheproofofLem.7.Firstwestudythefunction
+φA(s)>u(s)andwehave
+√
+φA(s)= c
+c
+√ e
+e
+p
+p
+−
+s−
+sc
+1
+2 ⇔ φ˜A(s)=T
+σ
+−(φA,s)=−√ c
+ep
+⇔ v(φ˜A(s))=−(cid:112)
+ep
+c
+−1
+.
+DuetoLem.5,(5.61)and(5.55)wehave
+φA(s)>u(s) ⇒ 0>φ˜A(s)>u˜(s) ⇒ 0>v(φ˜A(s))>v(u˜(s)).
+Furthermorewehencehave
+c2 c2
+φ˜A(s)2=
+ep
+<u˜(s)2 and v(φ˜A(s))2=
+ep −1
+<v(u˜(s))2. (D.100)
+From(3.20)weyield
+γ2Φ′(γ)
+ep =
+γ2Φ′(γ
+i
+)−1
+χi(γ)<χi(γ). (D.101)
+(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)i (cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)(cid:32)
+(cid:124) (cid:123)(cid:122) (cid:125)
+0<···<1
+Combiningtheseresultsweget
+χi(γ)v(u˜)2−c2(D. > 100) χi(γ)v(φ˜A)2−c2(D. > 101)
+e
+c
+p
+2
+−
+ep
+1
+−c2=
+ep
+c
+−
+2
+1
+>0. (D.102)
+Letusnowprovethat(5.58)holdswhens=s∗andhenceweexplicitlyworkwithuδ(s∗)=0whichgives
+1 1 c
+u˜δ(s∗)=T
+σ
+−(uδ(s∗),s∗)=−
+s∗
+and vδ:=v(u˜δ(s∗))=−
+s∗
+Γ˜ δ(u˜δ(s∗))=−(cid:112)
+c2(s∗)2−1
+.
+
+[PAGE 46]
+46 T.Ruggeri,F.Thein,Q.Xiao
+Using(5.56)-(5.57)thedeterminantisgivenby
+ 
+det(DδG)(u˜δ,γδ)=
+c
+1
+2
+χi
+γ
+(γ
+δ
+δ)
+vδΓ˜
+δ
+2
+ γδqi(γδ
+γ
+)
+δ 2
+−χi(γδ)
+vδ −
+γ
+c
+δ 2
+2
+vδ
+
+−
+γδqi(γδ
+γ
+)
+δ 2
+−χi(γδ)
+Γ˜ δ γ
+Γ
+δ
+˜
+v δ
+3
+2 δ
+(cid:16)
+χi(γδ)v2 δ −c2
+(cid:17)
+(D.103)
+= Γ γ ˜ 3 δ 2    (cid:2) γδqi(γδ)−χi(γδ) (cid:3)   χi(γ c2 δ)v2 δ − Γ v ˜ 2 δ 2 (cid:16) χi(γδ)v2 δ −c2 (cid:17)   −χi(γδ)    .
+δ δ
+Wefurtherhavefrom(3.20),(5.53),and(5.54)that
+γ2Φ′
+qi(γδ)=γδΦ′
+i
++Φi, χi(γδ)=γδΦi +1, ep(γδ)=
+γ2Φ
+δ
+′−
+i
+1
+χi(γδ).
+δ i
+Therefore,whens=s∗,wecanfurtherestimate(D.103)as
+det(DδG)(u˜δ,γδ)
+= Γ γ ˜
+δ
+3 δ 2    (cid:104) γδ (cid:16) γδΦ′ i +Φi (cid:17) −γδΦi −1 (cid:105)  (c χ s∗ i( ) γ 2 δ − ) 1 − (cs∗)2 (cid:16) χ ( i c (γ s δ ∗ ) )2 − − (c 1 s∗)2+1 (cid:17)  −χi(γδ)   
+Γ˜2 (cid:110)(cid:104) (cid:105)(cid:104) (cid:105) (cid:111)
+=
+γ3
+δ γ
+δ
+2Φ′
+i
+−1 −χi(γδ)+(cs∗)2 −χi(γδ) .
+δ
+Notethatforσ=1/s∗withuδ(s∗)=0(5.51)implies
+(s∗)2>
+ep
+c
+(
+2
+γδ)
+⇔ (cs∗)2>ep(γδ)=
+γ2
+γ
+Φ
+δ
+2
+′
+Φ
+−
+′
+i
+1
+χi(γδ).
+δ i
+Thuswecanfinallydeduce
+ 
+det(DδG)(u˜δ,γδ)<
+Γ
+γ
+˜
+3 δ
+2 
+
+(cid:104)
+γ δ 2Φ′ i −1
+(cid:105)
+γ2
+χ
+Φ
+i(
+′
+γ
+−
+δ)
+1 −χi(γδ)
+
+ =0
+δ δ i
+forσ=1/s∗.WenowwanttoproveΨI +ΨII <0andthereforewerecall(5.64)–(5.65)
+(cid:16) (cid:17)
+(cid:104)
+(cid:105)(c2s2−1) c2−u2
+ΨI :=− ∂u˜δ G(1)∂u˜G(2)−∂u˜δ G(2)∂u˜G(1)
+c2s−u
+=ψI,1 +ψI,2,
+(cid:16) (cid:17)
+ψI,1:=
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+c
+1
+2
+χi
+γ
+(γ
+δ
+δ)
+vδΓ˜
+δ
+2
+γ
+Γ˜
+v
+3
+2
+(cid:16)
+χi(γ)v2−c2
+(cid:17)
+,
+(cid:16) (cid:17)
+ψI,2:=−
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+γ
+Γ
+δ
+˜
+v
+δ
+3
+2 δ
+(cid:16)
+χi(γδ)v2
+δ
+−c2
+(cid:17)
+c
+1
+2
+χi
+γ
+(γ)
+vΓ˜2,
+(cid:104) (cid:105) γ
+ΨII := ∂u˜δ G(1)∂γG(2)−∂u˜δ G(2)∂γG(1)
+γ2Φ′(γ)−1
+(us−1)χi(γ)
+i
+=ψII,1 +ψII,2,
+ψII,1:=− γ
+γ
+(
+q
+u
+i(
+s
+γ
+−
+)−
+1)
+χ
+χ
+i
+i
+(
+(
+γ
+γ
+)
+)
+c
+1
+2
+χi
+γ
+(γ
+δ
+δ) vδΓ˜
+δ
+2 (cid:32) γqi(γ)
+γ
+−
+2
+χi(γ) v−
+γ
+c
+2
+2
+v
+(cid:33) ,
+ψII,2:=
+(us−1
+γ
+)χi(γ)Γ˜
+γ
+Γ
+δ
+˜
+v
+δ
+3
+2 δ
+(cid:16)
+χi(γδ)v2
+δ
+−c2
+(cid:17)
+.
+
+[PAGE 47]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 47
+Thusweget
+(cid:16) (cid:17)
+ψI,1 +ψII,1 =
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+c
+1
+2
+χi
+γ
+(γ
+δ
+δ)
+vδΓ˜
+δ
+2
+γ
+Γ˜
+v
+3
+2
+(cid:16)
+χi(γ)v2−c2
+(cid:17)
+− γ
+γ
+(
+q
+u
+i(
+s
+γ
+−
+)−
+1)
+χ
+χ
+i
+i
+(
+(
+γ
+γ
+)
+)
+c
+1
+2
+χi
+γ
+(γ
+δ
+δ) vδΓ˜
+δ
+2 (cid:32) γqi(γ)
+γ
+−
+2
+χi(γ) v−
+γ
+c
+2
+2
+v
+(cid:33)
+ (cid:16) (cid:17)
+=
+γqi(γ)
+1
+−χi(γ)
+χi(γ
+c
+δ
+2
+)
+γ
+v
+δ
+δΓ˜ δ 2  (c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+γ
+Γ˜
+v
+3
+2
+(cid:16) χi(γ)v2−c2 (cid:17) (γqi(γ)−χi(γ))
+−γ(us−1)χi(γ)
+(cid:32) γqi(γ)
+γ
+−
+2
+χi(γ)
+v−
+γ
+c
+2
+2
+v
+(cid:33)(cid:35)
+.
+
+[PAGE 48]
+48 T.Ruggeri,F.Thein,Q.Xiao
+Observethatthefollowingtermscanbesimplifiedbyalgebraicmanipulationsusing(5.48)and(5.49)
+(cid:16) (cid:17)
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+γ
+Γ˜
+v
+3
+2
+χi(γ)v2(γqi(γ)−χi(γ))−γ(us−1)χi(γ)
+γqi(γ)
+γ
+−
+2
+χi(γ)
+v
+ (cid:16) (cid:17) 
+=(γqi(γ)−χi(γ))Γ˜
+χi
+γ
+(γ) (c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+Γ˜2−(us−1)u˜
+
+ 
+=(γqi(γ)−χi(γ))Γ˜
+χi
+γ
+(γ)
+
+(c2s2−
+c2
+1
+s
+)
+−
+(cid:16)
+c
+u
+2−u2
+(cid:17)
+c2−c4
+c
+(u
+2
+s−1)2
+−(us−1)c2
+c
+u
+2
+s
+s
+−
+−
+1
+u
+
+(c2s−u)2
+=(γqi(γ)−χi(γ))Γ˜
+χi
+γ
+(γ)(c2−u
+c2
+2)
+s
+(
+−
+c2
+u
+s2−1)
+.
+Altogetherwehenceyield
+ψI,1 +ψII,1 =
+γqi(γ)
+1
+−χi(γ)
+χi(γ
+c
+δ
+2
+)
+γ
+v
+δ
+δΓ˜ δ 2 (cid:34) (γqi(γ)−χi(γ))Γ˜ χi
+γ
+(γ)(c2−u
+c2
+2)
+s
+(
+−
+c2
+u
+s2−1)
+(cid:16) (cid:17) 
+−
+c2(c2s2
+c
+−
+2s
+1
+−
+)
+u
+c2−u2
+γ
+Γ˜
+v
+3
+2
+(γqi(γ)−χi(γ))+(us−1)χi(γ)
+γ
+c2
+v
+
+(cid:34) (c2−u2)(c2s2−1)Γ˜ (cid:32) Γ˜2(cid:33)
+=
+c2s−u γ
+(γqi(γ)−χi(γ)) χi(γ)−c2
+v2
++(us−1)χi(γ)
+γ
+c2
+v
+(cid:35)
+γqi(γ)
+1
+−χi(γ)
+χi(γ
+c
+δ
+2
+)
+γ
+v
+δ
+δΓ˜ δ 2
+(cid:34) (c2−u2)(c2s2−1)Γ˜ (cid:32) (c2s−u)2 (cid:33)
+=
+c2s−u γ
+(γqi(γ)−χi(γ)) χi(γ)−c2
+c4(us−1)2
++(us−1)χi(γ)
+γ
+c
+Γ
+2
+˜ c2
+c
+(
+2
+u
+s
+s
+−
+−
+u
+1)
+(cid:35)
+γqi(γ)
+1
+−χi(γ)
+χi(γ
+c
+δ
+2
+)
+γ
+v
+δ
+δΓ˜ δ 2
+=
+1 χi(γδ)vδΓ˜
+δ
+2 1
+γqi(γ)−χi(γ) c2γδ c2γΓ˜(c2s2−1)(us−1)2
+(cid:104) (cid:16) (cid:17)
+(c2−u2)(c2s2−1)Γ˜2(γqi(γ)−χi(γ)) c2(us−1)2χi(γ)−(c2s−u)2
+(cid:105)
++c2(us−1)2(c2s−u)2χi(γ)
+Wecontinuetoreformulatetheexpressionwithinthebracketsandyield
+c4γγδΓ˜(c2s−1
+χ
+)(
+i(
+u
+γ
+s
+δ
+−
+)v
+1
+δΓ
+)
+˜
+2
+δ 2
+(γqi(γ)−χi(γ))
+(ψI,1 +ψII,1)
+(cid:16) (cid:17)
+=(c2−u2)(c2s2−1)Γ˜2(γqi(γ)−χi(γ)) c2(us−1)2χi(γ)−(c2s−u)2
++c2(us−1)2(c2s−u)2χi(γ)
+(cid:16) (cid:17)
+=(c2s−u)2(γqi(γ)−χi(γ)) c2(us−1)2χi(γ)−(c2s−u)2
++c2(us−1)2(c2s−u)2χi(γ)
+=c2(c2s−u)2(us−1)2χi(γ)[γqi(γ)−χi(γ)+1]−(c2s−u)4(γqi(γ)−χi(γ))
+=
+(cid:16)
+c2s−u
+(cid:17)4 (cid:34)(cid:32) u
+c
+˜
+2
+2
+χi(γ)−1
+(cid:33)
+(γqi(γ)−χi(γ))+
+u
+c
+˜
+2
+2
+χi(γ)
+(cid:35)
+.
+
+[PAGE 49]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 49
+Nowweapply(5.63)toget
+c2γΓ˜(c2s2−1)(us−1)2(ψI,1 +ψII,1)
+=
+(cid:16)
+c2s−u
+(cid:17)4 (cid:34)(cid:32) u
+c
+˜
+2
+2
+χi(γ)−1
+(cid:33)
+(γqi(γ)−χi(γ))+
+u
+c
+˜
+2
+2
+χi(γ)
+(cid:35)
+=
+(cid:16)
+c2s−u
+(cid:17)4 (cid:34)(cid:32) u
+c
+˜
+2
+2
+χi(γ)−1
+(cid:33) (cid:16)
+γ2Φ′
+i
+(γ)−1
+(cid:17)
++
+u
+c
+˜
+2
+2
+χi(γ)
+(cid:35)
+=
+(cid:16)
+c2s−u
+(cid:17)4 (cid:34)(cid:32) u
+c
+˜
+2
+2
+χi(γ)−1
+(cid:33)
+γ2Φ′
+i
+(γ)+1
+(cid:35)
+=
+(cid:16)
+c2s−u
+(cid:17)4   u
+c
+˜
+2
+2γ2
+γ
+Φ
+2
+′
+i
+Φ
+(γ
+′(
+)
+γ
+−
+)
+1
+ep(γ)γ2Φ′
+i
+(γ)−γ2Φ′
+i
+(γ)+1
+ 
+i
+(cid:34) (cid:35)
+=
+(cid:16)
+c2s−u
+(cid:17)4
+ep
+1
+(γ)
+(cid:16)
+γ2Φ′
+i
+(γ)−1
+(cid:17)
+ep(γ)−
+(cid:16)
+γ2Φ′
+i
+(γ)−1
+(cid:17)
+=0.
+Forthelastinequalitywehaveusedγ2Φ′
+i
+(γ)−1<0togetherwith(D.100).ForψI,2 +ψII,2,weuse(5.48)
+and(5.49)toobtain
+(cid:16) (cid:17)
+ψI,2 +ψII,2 =−
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2
+γ
+Γ
+δ
+˜
+v
+δ
+3
+2 δ
+(cid:16)
+χi(γδ)v2
+δ
+−c2
+(cid:17)
+c
+1
+2
+χi
+γ
+(γ)
+vΓ˜2
++
+(us−1
+γ
+)χi(γ)Γ˜
+γ
+Γ
+δ
+˜
+v
+δ
+3
+2 δ
+(cid:16)
+χi(γδ)v2
+δ
+−c2
+(cid:17)
+ (cid:16) (cid:17) 
+=
+(cid:16)
+χi(γδ)v2
+δ
+−c2
+(cid:17)
+γ
+Γ
+δ
+˜
+v
+δ
+3
+2 δ
+χi(
+γ
+γ)Γ˜ 
+us−1−
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2 v
+c
+Γ
+2
+˜
+ (cid:16) (cid:17) 
+=
+(cid:16)
+χi(γδ)v2 δ −c2
+(cid:17)
+γ
+Γ
+δ
+˜
+v δ
+3
+2 δ
+χi(
+γ
+γ)Γ˜ 
+us−1−
+(c2s2−
+c2
+1
+s
+)
+−
+c
+u
+2−u2 v
+c
+Γ
+2
+˜
+(c
+(
+2
+c
+s
+2
+2
+s
+−
+−
+1
+u
+)
+)(
+(cid:0)
+u
+c
+s
+2
+−
+−
+1
+u
+)
+2(cid:1)
+
+=c2(χi(γδ)v2
+δ
+−c2)
+(c2−u˜
+u
+2
+s
+)(
+−
+c2
+1
+s−u)2γ
+Γ
+δ
+˜
+v
+δ
+3
+2 δ
+χi(
+γ
+γ)Γ˜
+·...
+(cid:104) (cid:16) (cid:17)(cid:105)
+... (c2s−u)2−c2(us−1)2−(c2s2−1) c2−u2
+=0.
+Insummarywehencehave
+ψI,1 +ψII,1<0 and ψI,2 +ψII,2 =0. (D.104)
+Dataavailabilitystatement
+Datawillbemadeavailableonreasonablerequest.
+Acknowledgments
+TheworkofT.R.wascarriedoutintheframeworkoftheactivitiesoftheItalianNationalGroupfor
+MathematicalPhysics[GruppoNazionaleperlaFisicaMatematica(GNFM/INdAM)].
+F.T.gratefullyacknowledgestheDeutscheForschungsgemeinschaft(DFG,GermanResearchFoundation)
+forthefinancialsupportthrough525939417/SPP2410HyperbolicBalanceLawsinFluidMechanics:
+Complexity,Scales,Randomness(CoScaRa)andthanksM.Kunikforintroducinghimtotheinteresting
+topicofrelativisticEulerequationsandfruitfuldiscussions.
+TheresearchofQ.XiaowassupportedbytheNationalNaturalScienceFoundationofChina(Project
+No.12271506)andtheNationalKeyResearchandDevelopmentProgramofChina(ProjectNo.2020YFA0714200).
+
+[PAGE 50]
+50 T.Ruggeri,F.Thein,Q.Xiao
+References
+1. Taub,A.H.:Relativistichydrodynamics,relativitytheoryandastrophysics1.relativityandcosmology.
+In:Ehlers,J.(ed.),Amer.Math.Soc.,Providence,pp.170–193,1967.
+2. Dumbser,M.,Zanotti,O.,Gaburro,E.,Peshkov,I.:Awell-balanceddiscontinuousGalerkinmethod
+forthefirstorderformulationoftheEinstein–Eulersystem.J.Comput.Phys.504,112875(2024).
+3. Kunik,M.,Liu,H.,Warnecke,G.:Radiallysymmetricsolutionsoftheultra-relativisticEulerequa-
+tions.MethodsAppl.Anal.28,401–421(2021).
+4. Kunik,M.,Kolb,A.,Mu¨ller,S.,Thein,F.:Radiallysymmetricsolutionsoftheultra-relativisticEuler
+equationsinseveralspacedimensions.J.Comput.Phys.518,113330(2024).
+5. Ranocha, H., Thein, F.: Computing radially-symmetric solutions of the ultra-
+relativistic Euler equations with entropy-stable discontinuous Galerkin methods (2025),
+https://doi.org/10.48550/arXiv.2508.21427
+6. Ruggeri,T.,Xiao,Q.H.,Zhao,H.J.:Nonlinearhyperbolicwavesinrelativisticgasesofmassivepar-
+ticleswithSyngeenergy.Arch.RationalMech.Anal.239,1061–1109(2021).
+7. Synge,J.L.:TheRelativisticGas.North-Holland,Amsterdam,1957.
+8. Pennisi,S.,Ruggeri,T.:Relativisticextendedthermodynamicsofrarefiedpolyatomicgas.Ann.Phys.
+377,414–445(2017).
+9. Guderley, K.G.: Starke kugelige und zylindrische Verdichtungssto¨ße in der Na¨he des Kugelmit-
+telpunktesbzw.derZylinderachse.Luftfahrtforsch.19,302–312(1942).
+10. Taylor,G.:Theformationofablastwavebyaveryintenseexplosion.I.Theoreticaldiscussion.Proc.
+R.Soc.Lond.A201,159–174(1950).
+11. vonNeumann,J.:Collectedworks.Vol.II:Theoryofgames,astrophysics,hydrodynamicsandmete-
+orology.Ed.byTaub,A.H.,PergamonPress,NewYork,1963.
+12. Courant,R.,Friedrichs,K.O.:Supersonicflowandshockwaves,Vol.21.Springer,1999.
+13. Jenssen,H.K.:Onradiallysymmetricsolutionstoconservationlaws.Nonlinearconservationlaws
+andapplications.IMAVol.Math.Appl.153,331–351(2011).
+14. Blandford,R.D.,McKee,C.F.:Fluiddynamicsofrelativisticblastwaves.Phys.Fluids19,1130–1138
+(1976).
+15. Anile,A.M.:Relativisticfluidsandmagneto-fluids.CambridgeUniv.Press,Cambridge,1989.
+16. Lai, G.: Self-similar solutions of the radially symmetric relativistic Euler equations. Eur. J. Appl.
+Math.31,919–949(2020).
+17. Peng,C.C.,Lien,W.C.:Self-similarsolutionsoftheEulerequationswithsphericalsymmetry.Non-
+linearAnal.75,6370–6378(2012).
+18. Ding,M.,Li,Y.C.:Localexistenceandnon-relativisticlimitsofshocksolutionstoamultidimensional
+pistonproblemfortherelativisticEulerequations.Z.Angew.Math.Phys.64,101–121(2013).
+19. Ha,S.-Y.,Huang,H.C.,Lien,W.C.:Nonlinearstabilityofsphericalself-similarflowstothecom-
+pressibleEulerequations.Quart.Appl.Math.72,109–136(2014).
+20. Lai,G.:Sphericaldetonationwavesinrelativistichydrodynamics.PhysicaD443,133569(2023).
+21. Lu,B.Z.,Kao,C.,Lien,W.C.:Self-similarsolutionsoftherelativisticEulersystemwithspherical
+symmetry.Quart.Appl.Math.82,705–734(2024).
+22. Zhang,T.,Zheng,Y.X.:AxisymmetricsolutionsoftheEulerequationsforpolytropicgases.Arch.
+Ration.Mech.Anal.142,253-279,(1998).
+23. Hu,Y.Y.,Liu,J.J.:SphericallysymmetricsolutionsofthefullcompressibleEulerequationsinRN.
+Bull.Malays.Math.Sci.Soc.43:1373–1390(2020).
+24. Jenssen,H.K.,Tsikkou,C.:OnsimilarityflowsforthecompressibleEulersystem.J.Math.Phys.
+59(12),p.121507(2018).
+25. Jenssen,H.K.,Tsikkou,C.:Radiallysymmetricnon-isentropicEulerflows:Continuousblowupwith
+positivepressure.Phys.Fluids35(1),p.016117(2023).
+26. Merle,F.,Raphael,P.,Rodnianski,I.,Szeftel,J.:Onsmoothselfsimilarsolutionstothecompressible
+Eulerequations(2019),https://doi.org/10.48550/arXiv.1912.10998
+27. Cercignani, C., Kremer, G.M.: The Relativistic Boltzmann Equation: Theory and Applications.
+Birkha¨user,Basel-Boston,2002.
+28. deGroot,S.R.,vanLeeuwen,W.A.,vanWeert,Ch.G.:Relativistickinetictheory.North-Holland,
+Amsterdam,1980.
+29. Ruggeri, T., Sugiyama, M.: Classical and relativistic rational extended thermodynamics of gases.
+Springer,2021.
+30. Rezzolla,L.,Zanotti,O.:RelativisticHydrodynamics.OxfordUniv.Press,Oxford,2013.
+
+[PAGE 51]
+Self-SimilarRadiallySymmetricSolutionsoftheRelativisticEulerEquations 51
+31. Borgnakke,C.,Larsen,P.S.:J.Comput.Phys.18,405(1975).
+32. Arima,T.Ruggeri,T.:TheMaximumEntropyPrincipleinNonequilibriumThermodynamics:ABrief
+HistoryandtheContributionsofWolfgangDreyer.arXiv:2412.18340(toappearinAdvancesinCon-
+tinuumPhysics:InMemoriamofWolfgangDreyer,Springer,2025).
+33. Carrisi,M.C.,Pennisi,S.,Ruggeri,T.:Monatomiclimitofrelativisticextendedthermodynamicsof
+polyatomicgas.ContinuumMech.Thermodyn.31,401–412(2019).
+34. Chen,J.:Conservationlawsforrelativisticfluiddynamics.Arch.RationalMech.Anal.139,377–398
+(1997).
+35. Steinhardt,P.J.:Relativisticdetonationwavesandbubblegrowthinfalsevacuumdecay.Phys.Rev.D
+25,1982.
+36. Olver,F.W.J.:Asymptoticsandspecialfunctions.AKPClassics,AKPetersLtd.,Wellesley,1974.
+37. Watson,G.N.:ATreatiseontheTheoryofBesselFunctions.CambridgeUniv.Press,Cambridge,
+1922.

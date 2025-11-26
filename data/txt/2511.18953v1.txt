@@ -1,0 +1,1075 @@
+[PAGE 1]
+BOHR INEQUALITIES FOR HOLOMORPHIC MAPPINGS IN
+HIGHER-DIMENSIONAL COMPLEX BANACH SPACES
+VASUDEVARAO ALLU, RAJU BISWAS AND RAJIB MANDAL
+Abstract. In this paper, we investigates the Bohr phenomenon for holomorphic
+mappings F from the unit ball B of a complex Banach space X into the closure
+X
+of the unit polydisc Dm within the space Cm. First, we prove an improved Bohr
+inequality involving the squared norms of the mapping and its homogeneous expan-
+sions. Second,wederivearefinedBohrinequalitythatincorporatesacombinationof
+thecoefficientnormsandtheirsquares. Finally,weobtainarefinedBohrinequality
+for compositions F ◦ν, where ν is a Schwarz mapping with a zero of order k at the
+origin. For each result, we demonstrate that the derived Bohr radius is sharp.
+1. Introduction and preliminaries
+Let f(z) = (cid:80)∞ a zn be a holomorphic function in the unit disk D := {z ∈ C : |z| <
+n=0 n
+1}. The classical Bohr’s theorem states that if |f(z)| ≤ 1 in D, then
+∞
+(cid:88)
+|a |rn ≤ 1 for |z| = r ≤ 1/3. (1.1)
+n
+n=0
+In this context, the number 1/3 is known as the Bohr radius and cannot be further
+improved (see [7]). The inequality (1.1) is known as the classical Bohr inequality.
+Bohr’s [7] original proof of the inequality (1.1) was restricted to situations where r
+did not exceed 1/6. Later, Schur, Riesz and Wiener independently proved that the
+inequality (1.1) is valid for r ≤ 1/3 (see [7]).
+In addition to the Bohr radius, the Rogosinski radius is another significant concept
+(see [30]). Kayumov et al. [21] have defined the Bohr-Rogosinski radius as the greatest
+value r in (0,1) such that the inequality Rf (z) ≤ 1 is valid for all points within the
+0 M
+disk |z| ≤ r , where
+0
+∞
+Rf (z) := |f(z)|+ (cid:88) |a ||z|n, M ∈ N
+M n
+n=M
+for a holomorphic function f(z) = (cid:80)∞ a zn in D with |f(z)| ≤ 1 in D. Furthermore,
+n=0 n
+the authors [21] derived the following result concerning the Bohr-Rogosinski radius.
+Theorem A. [21, Theorems 1 and 2, p. 3] Let f(z) = (cid:80)∞ a zn be a holomorphic
+n=0 n
+mapping in D with |f(z)| ≤ 1 in D. For k,M ∈ N and p ∈ {1,2}, we have
+∞
+(cid:12) (cid:16) (cid:17)(cid:12)p (cid:88)
+(cid:12)f zk (cid:12) + |a ||z|n ≤ 1 for |z| ≤ r ,
+(cid:12) (cid:12) n k,p,M
+n=M
+2020 Mathematics Subject Classification: 32A05, 32A10, 32K05, 32M15.
+Keywordsandphrases: Bohrradius,Holomorphicmappings,Homogeneouspolynomialexpansion,
+Complex Banach space.
+1
+5202
+voN
+42
+]VC.htam[
+1v35981.1152:viXra
+
+[PAGE 2]
+2 V.ALLU,R.BISWASANDR.MANDAL
+wherer ∈ (0,1)istheuniquerootoftheequation(2/p)rM(1+rk)−(1−r)(1−rk) =
+k,p,M
+0. The number r cannot be improved.
+k,p,M
+Recently, there has been a notable increase in research focusing on Bohr inequalities
+in various abstract settings, such as ramification, refinement, and extension. For an
+in-depth study of the Bohr radius in one complex variable, we refer to [2–6,8,16–20,
+22,26,28,29] and the references therein.
+To organize and present our results coherently, it is necessary to introduce ba-
+sic notations at this preliminary stage. For z = (z ,z ,··· ,z ) ∈ Cn, let ∥z∥ =
+1 2 n ∞
+max |z | denote the maximum norm and let
+i=1,2,···,n i
+Dn = {z = (z ,z ,··· ,z ) ∈ Cn : ∥z∥ < 1}
+1 2 n ∞
+denote the unit polydisc in Cn. Let X and Y be two complex Banach spaces. A
+mapping P : X → Y is called a homogeneous polynomial of degree k ∈ N if there
+exists a k-linear mapping f : X ×X ×...×X → Y such that P(x) = f(x,x,...,x)
+(cid:124) (cid:123)(cid:122) (cid:125)
+k-times
+for every x ∈ X. Note that if P is a homogeneous polynomial of degree k, then
+P(µx) = µkP(x) for all x ∈ X and µ ∈ C. Note that if P is a k-homogeneous
+k
+polynomial from X into Y, there exists a unique symmetric k-linear mapping f such
+that P (x) = f(x,...,x) (see [27, Chapter 1 and 2]).
+k
+For a domain D ⊂ X, let F : D → Y be a holomorphic mapping and let DkF(x)
+denotethek-thFr´echetderivativeofF atx ∈ D,whichisaboundedsymmetrick-linear
+mapping from X ×X ×...×X to Y. If D contains the origin, then any holomorphic
+(cid:124) (cid:123)(cid:122) (cid:125)
+k-times
+mapping F : D → Y can be expanded into the following series:
+∞
+(cid:88) 1
+F(z) = DkF(0)(zk) (1.2)
+k!
+k=0
+for all z in some neighborhood of the origin (see [11, Chapter 6, p. 198]). Note that
+D0F(0)(z0) = F(0) and DkF(0)(zk) = DkF(0)(z,z,...,z), k ≥ 1.
+(cid:124) (cid:123)(cid:122) (cid:125)
+k-times
+As (1/k!)DkF(0)(zk) is a bounded symmetric k-linear mapping, we use the notation
+P (z) = (1/k!)DkF(0)(zk) throughout the paper. In the context of a balanced domain
+k
+D, the series (1.2) converges uniformly to f in some neighborhood of each compact
+subset contained in D. Furthermore, if the function f is bounded on the ball B(z,r) ⊆
+D, then uniform convergence is guaranteed on B(z,t) for any 0 < t < r (see [27,
+Theorems 7.11 and 7.13]).
+Let L(X,C) denote the space of all continuous linear functionals from X to C. For
+each x ∈ X \{0}, let
+T(x) = {l ∈ L(X,C) : l (x) = ∥x∥, ∥l ∥ = 1},
+x x x
+where ∥l ∥ = sup{|l (w)| : ∥w∥ = 1}. In view of the Hahn-Banach theorem, T(x) is
+x x
+nonempty (see [11, p. 202]).
+In 2018, Kayumov and Ponnusamy [19] obtained several Bohr inequalities for holo-
+morphic functions with lacunary series in the unit disc D. The study of Bohr’s phe-
+nomenon in the context of higher-dimensional complex Banach spaces represents a
+significant advancement in the field of complex analysis. In 2020, Liu and Liu [25]
+
+[PAGE 3]
+BOHR INEQUALITIES 3
+made significant contributions to the field by extending the results of Kayumov and
+Ponnusamy [19] to holomorphic mappings f with lacunary series from the unit poly-
+disc Dm into Dm and from the unit ball B of a complex Banach space X into B .
+X X
+Foranin-depthstudyofBohr’sphenomenonconcerningholomorphicorpluriharmonic
+mappings with values in higher-dimensional complex Banach spaces using the homo-
+geneous polynomial expansions, we refer to [1,12–15,23]. Lin et al. [24] have studied
+other types of Bohr’s inequality for holomorphic mappings f with lacunary series from
+the unit polydisc Dm into Dm.
+The aforementioned studies primarily explore mappings between domains of the
+same type, such as from a ball to another ball or from a polydisc to another polydisc,
+using their inherent symmetries. The case of mappings from a Banach space ball into
+a polydisc, i.e., F : B → Dm, presents a distinct challenge due to the structural
+X
+asymmetry between the domain and the codomain. This setting disrupts the stan-
+dard techniques and introduces a critical dependence on the geometry of the initial
+point F(0) = a. This paper addresses this gap by providing a comprehensive study of
+the Bohr phenomenon in this general and asymmetric setting. The following question
+naturally arises.
+Question 1.1. Let B be the unit ball of a complex Banach space X. To what extent
+X
+can the classical Bohr inequality be generalized to derive sharp versions for holomorphic
+mappings F : B → Dm, and how does the geometry of the initial point F(0) affect the
+X
+associated Bohr radius?
+The purpose of this paper is to provide an affirmative answer to Question 1.1.
+2. Key lemmas
+The following are key lemmas of this paper and will be used to prove the main results.
+Lemma 2.1. [10] Suppose f is analytic in D with |f(z)| ≤ 1 in D, then we have
+(cid:12) (cid:12)
+(cid:12)f(n)(z)(cid:12) 1−|f(z)|2
+≤ and |a | ≤ 1−|a |2 for n ≥ 1, |z| < 1.
+n! (1−|z|)n−1(1−|z|2) n 0
+Lemma 2.2. [17] If f(z) = (cid:80)∞ a zn is analytic in D such that |g(z)| ≤ 1 in D and
+n=0 n
+|a | < 1, then we have
+0
+(cid:88) ∞ |a |2rpn ≤ rp (1−|a 0 |2)2 , where p ∈ N and 0 < r ≤ 1.
+n 1−|a |2rp
+0
+n=1
+Lemma 2.3. [28] If f(z) = (cid:80)∞ a zn is analytic in D such that |g(z)| ≤ 1 in D and
+n=0 n
+|a | < 1, then we have
+0
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 r (cid:88) r
+|a |rn+ + |a |2r2n ≤ (1−|a |2) , where 0 ≤ r < 1.
+n n 0
+1+|a | 1−r 1−r
+0
+n=1 n=1
+Lemma 2.4. [9] Suppose that B and B are the unit balls of the complex Banach
+X Y
+spaces X and Y, respectively. Let f : B → B be a holomorphic mapping. Then,
+X Y
+∥f(0)∥ +∥z∥
+∥f(z)∥ ≤ Y X for z ∈ B .
+Y X
+1+∥f(0)∥ ∥z∥
+Y X
+This estimate is sharp with equality possible for each value of ∥f(0)∥ and for each
+Y
+z ∈ B .
+X
+
+[PAGE 4]
+4 V.ALLU,R.BISWASANDR.MANDAL
+Lemma 2.5. [11, Lemma 6.1.28, P. 200] Let X and Y be two complex Banach spaces.
+Let M > 0, B be the unit ball in the complex Banach space X and f : B → Y be
+X X
+a holomorphic mapping such that f(0) = Df(0) = ··· = Dk−1f(0) = 0, k ∈ N and
+∥f(z)∥ < M for z ∈ B . Then, ∥f(z)∥ ≤ M∥z∥k for z ∈ B .
+Y X Y X X
+3. Main results
+In the following result, we establish an improved version of Bohr inequality for holo-
+morphic mappings F : B → Dm, where B is the unit ball of a complex Banach space
+X X
+X.
+Theorem 3.1. Let a = (a ,a ,...,a ) ∈ Dm and let F : B → Dm be a holomorphic
+1 2 m X
+mapping with the following series expansion:
+∞
+(cid:88)
+F(z) = a+ P (z) for z ∈ B ,
+n X
+n=1
+where P (z) = (1/n!)DnF(0)(zn), n ≥ 1. Assume that |a | = ∥a∥ for 1 ≤ i ≤ m.
+n i ∞
+Then, we have
+∞
+(cid:88)
+∥F(z)∥2 + ∥P (z)∥2 ≤ 1 (3.1)
+∞ n ∞
+n=1
+(cid:112) (cid:112)
+for ∥z∥ = r ≤ 11/27. The number 11/27 cannot be improved.
+X
+Proof. Let z ∈ B \ {0} be fixed and denote z = z/∥z∥ . Then, z ∈ ∂B and
+X 0 X 0 X
+z = rz , where ∥z∥ = r. As F(z) = (F (z),F (z),...,F (z)), we consider the
+0 X 1 2 m
+function g : D → D defined by
+i
+∞
+(cid:88)
+g (t) := F (tz ) = a + (P ) (z )tn, t ∈ D and i ∈ {1,2,...,m}.
+i i 0 i n i 0
+n=1
+The condition ∥a∥ = |a | for each j ∈ {1,2,...,m} ensures that the maximum
+∞ j
+modulus of the initial value is attained in every component, which is essential for
+obtaining the uniform estimates by maximizing over the component index j. In view
+of Lemma 2.2, we have
+(cid:88) ∞ |(P ) (z )|2|t|2n ≤ |t|2 (cid:0) 1−|a i |2(cid:1)2 = |t|2 (cid:0) 1−∥a∥2 ∞ (cid:1)2 , |t| < 1 (3.2)
+n i 0 1−|a |2|t|2 1−∥a∥2 |t|2
+n=1 i ∞
+for each fixed i ∈ {1,2,...,m}. Let k ∈ {1,2,...,m} be such that |(P ) (z )| =
+n k 0
+∥P (z )∥ = max |(P ) (z )|. By setting |t| = r < 1 in (3.2), we have
+n 0 ∞ 1≤i≤m n i 0
+∞ ∞ (cid:18) (cid:19)2 ∞
+(cid:88) (cid:88) (cid:88)
+∥P (z )∥2 r2n = max {|(P ) (z )|} r2n = |(P ) (z )|2r2n
+n 0 ∞ n i 0 n k 0
+1≤i≤m
+n=1 n=1 n=1
+(cid:0) 1−∥a∥2 (cid:1)2
+≤ r2 ∞ . (3.3)
+1−∥a∥2 r2
+∞
+Let x = ∥a∥ ∈ [0,1]. Evidently, if x = 1, then we have P (z ) = 0 for n ≥ 1. Thus,
+∞ n 0
+the inequality (3.1) holds for z = rz and r ∈ [0,1). Let x ∈ [0,1). Using (3.3), for
+0
+
+[PAGE 5]
+BOHR INEQUALITIES 5
+r ∈ (0,1), we have
+(cid:88)
+∞ (cid:18)
+x+r
+(cid:19)2 (cid:0) 1−x2(cid:1)2
+∥F(rz )∥2 + ∥P (rz )∥2 ≤ +r2
+0 ∞ n 0 ∞ 1+xr 1−x2r2
+n=1
+= 1+G (x,r),
+1
+where
+(cid:18)
+x+r
+(cid:19)2 (cid:0) 1−x2(cid:1)2
+G (x,r) = +r2 −1, x ∈ [0,1) and r ∈ [0,1).
+1 1+xr 1−x2r2
+To establish our result, it suffices to demonstrate that G (x,r) ≤ 0. Differentiating
+1
+partially G (x,r) with respect to r, we obtain
+1
+(cid:18) (cid:19)(cid:18) (cid:19)
+∂ x+r (1+xr)−(x+r)x
+G (x,r) = 2
+∂r 1 1+xr (1+xr)2
+2r
+(cid:0) 1−x2(cid:1)2 2r3x2(cid:0) 1−x2(cid:1)2
++ +
+1−r2x2 (1−r2x2)2
+2
+(cid:0) 1−x2(cid:1)
+(x+r) 2r
+(cid:0) 1−x2(cid:1)2 2r3x2(cid:0) 1−x2(cid:1)2
+= + + ≥ 0,
+(1+xr)3 1−r2x2 (1−r2x2)2
+which shows that G (x,r) is a monotonically decreasing function of r ∈ [0,1) and it
+1
+(cid:112)
+follows that for r ≤ 11/27, we have
+(cid:16) (cid:112) (cid:17)
+G (x,r) ≤ G x, 11/27
+1 1
+√ √ √
+3 (cid:0) 121x6+66 33x5−121x4−132 33x3+135x2+66 33x−135 (cid:1)
+= √ .
+(cid:0) (cid:1)2
+33x+9 (27−11x2)
+√ √ √
+Let G (x) := 121x6+66 33x5−121x4−132 33x3+135x2+66 33x−135. Following
+2
+a basic computation, we obtain
+(cid:32) (cid:114) (cid:33)(cid:32) (cid:114) (cid:33)(cid:32) (cid:114) (cid:33)2
+3 3 3
+G (x) = 121(x2−1) x+5 x+3 x− ≤ 0, x ∈ [0,1)
+2
+11 11 11
+(cid:112) (cid:112)
+and G ( 3/11) = 0. Therefore, G (x,r) ≤ 0 for r ≤ 11/27.
+2 1
+To prove the sharpness of the constant (cid:112) 11/27, we consider the function F : B →
+1 X
+Dm defined by
+F (z) = g(l (z))u for z ∈ B ,
+1 z0 X
+where z ∈ ∂B , l ∈ T(z ), u = (u ,u ,...,u ) ∈ ∂Dm with |u | = |u | = ··· =
+0 X z0 0 1 2 m 1 2
+|u | = 1, and
+m
+λ+t (cid:112)
+g(t) = , t ∈ D and λ = 3/11.
+1+λt
+Therefore, for r ∈ (0,1), we have
+∞
+λ+r (cid:88)
+F (rz ) = g(l (rz ))u = g(r∥z ∥)u = u = a+ P (rz ),
+1 0 z0 0 0
+1+λr
+n 0
+n=1
+
+[PAGE 6]
+6 V.ALLU,R.BISWASANDR.MANDAL
+where a = λu and P (z ) = (−1)nλn−1(λ2−1)u for n ≥ 1. Thus, we have
+n 0
+(cid:88)
+∞ (cid:18)
+λ+r
+(cid:19)2
+(cid:88)
+∞
+∥F (rz )∥2 + ∥P (rz )∥2 = +(1−λ2)2 λ2(n−1)r2n
+1 0 ∞ n 0 ∞ 1+λr
+n=1 n=1
+(cid:18) λ+r (cid:19)2 r2
+= +(1−λ2)2
+1+λr 1−λ2r2
+√
+(cid:0) (cid:1)2 (cid:114)
+64r2 11r+ 33 11
+= + √ > 1 for r > ,
+121−33r2 (cid:0) (cid:1)2 27
+33r+11
+(cid:112)
+which shows that the constant 11/27 cannot be improved. This completes the proof.
+□
+Thecondition∥a∥ = |a |foreachj ∈ {1,2,...,m}isvitalinTheorem3.1andcannot
+∞ j
+be omitted. To illustrate the importance of this condition, we present the following
+example.
+Example 3.1. Consider the holomorphic mapping F : B → D2 with
+X
+(cid:18) (cid:19)
+a +l (z) a +l (z)
+F(z) = 1 z0 , 2 z0 , z ∈ B ,
+X
+1+a l (z) 1+a l (z)
+1 z0 2 z0
+where a ∈ (0,1), a ∈ (0,1), z ∈ ∂B and l ∈ T(z ). For r ∈ (0,1), we have
+1 2 0 X z0 0
+(cid:18) (cid:19) (cid:18) (cid:19) ∞
+F(rz ) =
+a 1 +l z0 (rz 0 )
+,
+a 2 +l z0 (rz 0 )
+=
+a 1 +r
+,
+a 2 +r
+= a+
+(cid:88)
+P (rz ),
+0 n 0
+1+a l (rz ) 1+a l (rz ) 1+a r 1+a r
+1 z0 0 2 z0 0 1 2
+n=1
+where a = (a ,a ) and P (rz ) =
+(cid:0) (−1)n(a2−1)an−1rn,(−1)n(a2−1)an−1rn(cid:1)
+for
+1 2 n 0 1 1 2 2
+n ≥ 1. Note that
+∥P n (rz 0 )∥ ∞ = max (cid:8)(cid:12) (cid:12)(−1)n(a2 1 −1)an 1 −1rn(cid:12) (cid:12), (cid:12) (cid:12)(−1)n(a2 2 −1)an 2 −1rn(cid:12) (cid:12) (cid:9) for n ≥ 1.
+Let H (t) := (1−t2)tk−1, where t ∈ (0,1) and k (≥ 1). Evidently,
+k
+(cid:18) (cid:19)
+k+1 k−1
+H′(t) = (k−1)tk−2−(k+1)tk = (k−1)tk−2 1− t2 ≤ 0 for t2 ≥ .
+k k−1 k+1
+(cid:112)
+Thus, H (t) is a monotonically decreasing function of t when t ≥ (k−1)/(k+1).
+k
+Suppose that (cid:112) 1/3 < a < a < 1. Hence, we have ∥P (rz )∥ = (1−a2)an−1rn for
+1 2 n 0 ∞ 1 1
+n = 1,2 and ∥P (rz )∥ ≥ (1−a2)an−1rn for n ≥ 3. Therefore, we have
+n 0 ∞ 2 2
+∞
+(cid:88)
+∥F(rz )∥2 + ∥P (rz )∥2
+0 ∞ n 0 ∞
+n=1
+=
+(cid:18)
+a 2 +r
+(cid:19)2
++(1−a2)2r2(1+a2r2)+ (cid:88)
+∞
+∥P (rz )∥2
+1+a r 1 1 n 0 ∞
+2
+n=3
+≥
+(cid:18)
+a 2 +r
+(cid:19)2
++(1−a2)2r2(1+a2r2)+(1−a2)2 (cid:88)
+∞
+a 2(n−1) r2n
+1+a r 1 1 2 2
+2
+n=3
+(cid:18) a +r (cid:19)2 a4r6
+= 2 +(1−a2)2r2(1+a2r2)+(1−a2)2 2
+1+a r 1 1 2 1−a2r2
+2 2
+
+[PAGE 7]
+BOHR INEQUALITIES 7
+Thus, for each r ∈ (0,1), we have
+∞
+(cid:88)
+∥F(rz )∥2 + ∥P (rz )∥2 ≥ 1+(1−a2)2r2(1+a2r2) > 1 as a → 1−.
+0 ∞ n 0 ∞ 1 1 2
+n=1
+In the following theorem, we establish a refined version of the Bohr inequality for
+holomorphic mapping F : B → Dm, where B is the unit ball of a complex Banach
+X X
+space X.
+Theorem 3.2. Let a = (a ,a ,...,a ) ∈ Dm, p ∈ {1,2} and let F : B → Dm be a
+1 2 m X
+holomorphic mapping with the following expansion:
+∞
+(cid:88)
+F(z) = a+ P (z), z ∈ B ,
+n X
+n=1
+where P (z) = (1/n!)DnF(0)(zn). Assume that |a | = ∥a∥ for all i ∈ {1,2,...,m}.
+n i ∞
+Then, we have
+∞ (cid:18) (cid:19) ∞
+∥F(z)−F(0)∥ +∥F(0)∥p + (cid:88) ∥P (z)∥ + 1 + ∥z∥ X (cid:88) ∥P (z)∥2 ≤ 1
+∞ ∞ n ∞ 1+∥a∥ 1−∥z∥ n ∞
+∞ X
+n=1 n=1
+(3.4)
+for∥z∥ = r ≤ r andthenumberr cannotbeimproved, wherer = 1/5andr = 1/3.
+X p p 1 2
+Proof. Let z ∈ ∂B be fixed. As F(z) = (F (z),F (z),...,F (z)), we consider the
+0 X 1 2 m
+function g : D → D defined by
+i
+∞
+(cid:88)
+g (t) := F (tz ) = a + (P ) (z )tn, t ∈ D and i ∈ {1,2,...,m}.
+i i 0 i n i 0
+n=1
+In view of Lemmas 2.1 and 2.3, for each fixed i ∈ {1,2,...,m}, we have
+|(P ) (z )| ≤ 1−|a |2 = 1−∥a∥2 for n ≥ 1 and (3.5)
+n i 0 i ∞
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 |t| (cid:88)
+|(P ) (z )||t|n+ + |(P ) (z )|2|t|2n
+n i 0 n i 0
+1+|a | 1−|t|
+i
+n=1 n=1
+|t| |t|
+≤ (1−|a |2) = (1−∥a∥2 ) . (3.6)
+i 1−|t| ∞ 1−|t|
+Thus, we have
+∥P (z )∥ = max |(P ) (z )| ≤ 1−∥a∥2 for n ≥ 1. (3.7)
+n 0 ∞ n i 0 ∞
+1≤i≤m
+Let k ∈ {1,2,...,m} be such that |(P ) (z )| = ∥P (z )∥ = max |(P ) (z )|.
+n k 0 n 0 ∞ 1≤i≤m n i 0
+By setting |t| = r < 1 in (3.6), we have
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 r (cid:88)
+∥(P )(z )∥ rn+ + ∥(P )(z )∥2 r2n
+n 0 ∞ 1+∥a∥ 1−r n 0 ∞
+∞
+n=1 n=1
+(cid:88)
+∞ (cid:18) (cid:19) (cid:18)
+1 r
+(cid:19)
+(cid:88)
+∞ (cid:18) (cid:19)2
+= max |(P ) (z )| rn+ + max |(P ) (z )| r2n
+n i 0 n i 0
+1≤i≤m 1+∥a∥ ∞ 1−r 1≤i≤m
+n=1 n=1
+
+[PAGE 8]
+8 V.ALLU,R.BISWASANDR.MANDAL
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 r (cid:88)
+= |(P ) (z )|rn+ + |(P ) (z )|2r2n
+n k 0 n k 0
+1+∥a∥ 1−r
+∞
+n=1 n=1
+r
+≤ (1−∥a∥2 ) . (3.8)
+∞ 1−r
+It is evident that
+(cid:13) (cid:13)
+(cid:13)(cid:88) ∞ (cid:13) (cid:88) ∞ (cid:88) ∞ (cid:18) (cid:19)
+∥F(z)−F(0)∥ = (cid:13) P (z)(cid:13) ≤ ∥P (z)∥ = max |(P ) (z)| . (3.9)
+∞ (cid:13) n (cid:13) n ∞ n i
+(cid:13) (cid:13) 1≤i≤m
+n=1 ∞ n=1 n=1
+In view of (3.5) and (3.9), for r ∈ [0,1), we have
+∞ (cid:18) (cid:19) ∞
+(cid:88) (cid:88)
+∥F(rz )−F(0)∥ ≤ max |(P ) (rz )| = |(P ) (z )|rn
+0 ∞ n i 0 n k 0
+1≤i≤m
+n=1 n=1
+∞
+≤ (cid:0) 1−∥a∥2 (cid:1)(cid:88) rn
+∞
+n=1
+r
+= (1−∥a∥2 ) . (3.10)
+∞ 1−r
+Let x = ∥a∥ ∈ [0,1]. If x = 1, then P (z ) = 0 for n ≥ 1. Therefore, the inequality
+∞ n 0
+(3.4) holds for z = rz , where r ∈ [0,1). Let x ∈ [0,1). Using (3.7), (3.8) and (3.10),
+0
+for r ∈ (0,1), we have
+∞ (cid:18) (cid:19) ∞
+∥F(0)∥p + (cid:88) ∥P (rz )∥ + 1 + ∥rz 0 ∥ X (cid:88) ∥P (rz )∥2
+∞ n 0 ∞ 1+∥a∥ 1−∥rz ∥ n 0 ∞
+∞ 0 X
+n=1 n=1
++∥F(rz )−F(0)∥
+0 ∞
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 r (cid:88)
+= xp+ ∥P (z )∥ rn+ + ∥P (z )∥2 r2n
+n 0 ∞ 1+x 1−r n 0 ∞
+n=1 n=1
++∥F(rz )−F(0)∥
+0 ∞
+(cid:40)
+r 1+(1−x)G 3 (x,r) for p = 1,
+≤ 1−(1−xp)+2(1−x2) =
+1−r 1+(1−x2)G (r) for p = 2,
+4
+where
+r 3r−1
+G (x,r) = 2(1+x) −1 and G (r) = , x ∈ [0,1) and r ∈ (0,1).
+3 4
+1−r 1−r
+ItisevidentthatG (x,r)isamonotonicallyincreasingfunctionofx ∈ [0,1)andhence,
+3
+we have
+4r 1
+G (x,r) ≤ lim G (x,r) = −1 ≤ 0 for r ≤ r = .
+3 3 1
+x→1− 1−r 5
+Furthermore, it is clear that G (r) ≤ 0 for r ≤ r = 1/3.
+4 2
+To prove the sharpness of the constant r for p ∈ {1,2}, we consider the function
+p
+F : B → Dm defined by
+2 X
+F (z) = g(l (z))u for z ∈ B ,
+2 z0 X
+
+[PAGE 9]
+BOHR INEQUALITIES 9
+where z ∈ ∂B , l ∈ T(z ), u = (u ,u ,...,u ) ∈ ∂Dm with |u | = |u | = ··· =
+0 X z0 0 1 2 m 1 2
+|u | = 1, and
+m
+λ−t
+g(t) = , t ∈ D and λ ∈ (0,1).
+1−λt
+Therefore, for r ∈ (0,1), we have
+∞
+λ−r (cid:88)
+F (rz ) = g(l (rz ))u = g(r∥z ∥ )u = u = a+ P (rz ),
+2 0 z0 0 0 X
+1−λr
+n 0
+n=1
+where a = λu and P (z ) = λn−1(λ2−1)u for n ≥ 1. Thus, we have
+n 0
+∞ (cid:18) (cid:19) ∞
+∥F (0)∥p + (cid:88) ∥P (rz )∥ + 1 + ∥rz 0 ∥ X (cid:88) ∥P (rz )∥2
+2 ∞ n 0 ∞ 1+∥a∥ 1−∥rz ∥ n 0 ∞
+∞ 0 X
+n=1 n=1
++∥F(rz )−F(0)∥
+0 ∞
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 r (cid:88)
+= ∥λu∥p +(1−λ2) λn−1rn+ + (1−λ2)2 λ2(n−1)r2n
+∞ 1+∥λu∥ 1−r
+∞
+n=1 n=1
+(cid:13)(cid:18) (cid:19) (cid:13)
+(cid:13) λ−r (cid:13)
++(cid:13) −λ u(cid:13)
+(cid:13) 1−λr (cid:13)
+∞
+(1−λ2)r r (cid:18) 1 r (cid:19) r2
+= +λp+(1−λ2) + + (1−λ2)2
+1−λr 1−λr 1+λ 1−r 1−λ2r2
+(1−λ2)r r 1+λr (1−λ2)2r2
+= +λp+(1−λ2) +
+1−λr 1−λr (1+λ)(1−r) 1−λ2r2
+(1−λ2)r r (cid:18) (1−λ)r (cid:19)
+= +λp+(1−λ2) 1+
+1−λr 1−λr 1−r
+(cid:40)
+(1−λ2)r r 1+(1−λ)G 5 (λ,r) for p = 1,
+= +λp+(1−λ2) =
+1−λr 1−r 1+(1−λ2)G (λ,r) for p = 2,
+6
+where
+(1+λ)r r r r
+G (λ,r) = +(1+λ) −1 and G (λ,r) = + −1.
+5 6
+1−λr 1−r 1−λr 1−r
+It is evident that
+5r−1 1
+lim G (λ,r) = > 0 for r > r =
+5 1
+λ→1− 1−r 5
+3r−1 1
+and lim G (λ,r) = > 0 for r > r = ,
+6 2
+λ→1− 1−r 3
+which shows that the constant r (p = 1,2) cannot be improved. This completes the
+p
+proof. □
+The condition ∥a∥ = |a | for each j ∈ {1,2,...,m} cannot be omitted from Theorem
+∞ j
+3.2. To illustrate the importance of this condition, we present the following example.
+
+[PAGE 10]
+10 V.ALLU,R.BISWASANDR.MANDAL
+Example 3.2. Consider the holomorphic mapping F : B → D2 with
+X
+(cid:18) (cid:19)
+a −l (z) a −l (z)
+F(z) = 1 z0 , 2 z0 , z ∈ B ,
+X
+1−a l (z) 1−a l (z)
+1 z0 2 z0
+√
+where 1/ 2 < a < a < 1, z ∈ ∂B and l ∈ T(z ). Using similar argument as in
+1 2 0 X z0 0
+Example 3.1, for r ∈ (0,1), we have
+∞
+(cid:88)
+F(rz ) = a+ P (rz ),
+0 n 0
+n=1
+where a = (a ,a ) and P (rz ) =
+(cid:0) (a2−1)an−1rn,(a2−1)an−1rn(cid:1)
+for n ≥ 1. Thus,
+1 2 n 0 1 1 2 2
+we have ∥P (rz )∥ = (1−a2)an−1rn for n = 1,2,3 and ∥P (rz )∥ ≥ (1−a2)an−1rn
+n 0 ∞ 1 1 n 0 ∞ 2 2
+for n ≥ 4. It is evident that
+(cid:18) a −r a −r (cid:19) (cid:18) (a2−1)r (a2−1)r (cid:19)
+F(rz )−F(0) = 1 −a , 2 −a = 1 , 2 ,
+0 1 2
+1−a r 1−a r 1−a r 1−a r
+1 2 1 2
+and hence, we have
+∥F(rz 0 )−F(0)∥ ∞ = max (cid:26)(cid:12) (cid:12) (cid:12) (a2 i −1)r (cid:12) (cid:12) (cid:12) (cid:27) ≥ 0 and ∥F(0)∥ ∞ = ∥a∥ ∞ = a 2 .
+1≤i≤2 (cid:12) 1−a i r (cid:12)
+Thus, we have
+∞
+(cid:88)
+S(rz ) := ∥F(rz )−F(0)∥ +∥F(0)∥p + ∥P (rz )∥
+0 0 ∞ ∞ n 0 ∞
+n=1
+(cid:18) (cid:19) ∞
++ 1 + ∥rz 0 ∥ X (cid:88) ∥P (rz )∥2
+1+∥a∥ 1−∥rz ∥ n 0 ∞
+∞ 0 X
+n=1
+= max (cid:26) (1−a2 i )r (cid:27) +ap+(1−a2)r(1+a r+a2r2)+ (cid:88) ∞ ∥P (rz )∥
+1≤i≤2 1−a i r 2 1 1 1 n 0 ∞
+n=4
+(cid:18) (cid:19) (cid:32) ∞ (cid:33)
+1 r (cid:88)
++ + (1−a2)2r2(1+a2r2+a4r4)+ ∥P (z )∥2 r2n
+1+a 1−r 1 1 1 n 0 ∞
+2
+n=4
+≥ max (cid:26) (1−a2 i )r (cid:27) +ap+(1−a2)r(1+a r+a2r2)+(1−a2) (cid:88) ∞ an−1rn
+1≤i≤2 1−a i r 2 1 1 1 2 2
+n=4
+(cid:32) ∞ (cid:33)
++ 1+a 2 r (1−a2)2r2(1+a2r2+a4r4)+(1−a2)2 (cid:88) a 2(n−1) r2n
+(1−r)(1+a ) 1 1 1 2 2
+2
+n=4
+a3r4
+≥ ap+(1−a2)r(1+a r+a2r2)+(1−a2) 2
+2 1 1 1 2 1−a r
+2
+1+a r (cid:18) a6r8 (cid:19)
++ 2 (1−a2)2r2(1+a2r2+a4r4)+(1−a2)2 2 .
+(1−r)(1+a ) 1 1 1 2 1−a2r2
+2
+Thus, for each r ∈ (0,1) and a → 1−, we have
+2
+(1+r)(1−a2)2r2(1+a2r2+a4r4)
+S(rz ) ≥ 1+(1−a2)r(1+a r+a2r2)+ 1 1 1 > 1.
+0 1 1 1 2(1−r)
+In the following result, we establish a refined version of the Bohr inequality for
+holomorphic mapping F : B → Dm, where B denote the unit ball of a complex
+X X
+Banach space X.
+
+[PAGE 11]
+BOHR INEQUALITIES 11
+Theorem 3.3. Let a = (a ,a ,...,a ) ∈ Dm and let F : B → Dm be a holomorphic
+1 2 m X
+mapping with the following expansion
+∞
+(cid:88)
+F(z) = a+ P (z), z ∈ B ,
+n X
+n=1
+where P (z) = (1/n!)DnF(0)(zn). Assume that |a | = ∥a∥ for all i ∈ {1,2,...,m}
+n i ∞
+and ν : B → B is a Schwarz mapping with ν(0) = Dν(0) = ··· = Dk−1ν(0) = 0,
+X X
+where k ∈ N. Then, we have
+∞ (cid:18) (cid:19) ∞
+∥F(ν(z))∥ + (cid:88) ∥P (z)∥ + 1 + ∥z∥ X (cid:88) ∥P (z)∥2 ≤ 1 (3.11)
+∞ n ∞ 1+∥a∥ 1−∥z∥ n ∞
+∞ X
+n=1 n=1
+for ∥z∥ = r ≤ r , where r ∈ (0,1) is the positive root of the equation
+X k k
+1−rk 2r
+− = 0.
+1+rk 1−r
+The number r cannot be improved.
+k
+Proof. Let z ∈ ∂B be fixed. As F(z) = (F (z),F (z),...,F (z)), we consider the
+0 X 1 2 m
+function g : D → D defined by
+i
+∞
+(cid:88)
+g (t) := F (tz ) = a + (P ) (z )tn, t ∈ D and i ∈ {1,2,...,m}.
+i i 0 i n i 0
+n=1
+In view of Lemmas 2.1 and 2.3, we have |(P ) (z )| ≤ 1−|a |2 = 1−∥a∥2 for n ≥ 1
+n i 0 i ∞
+and
+∞ (cid:18) (cid:19) ∞
+(cid:88) 1 |t| (cid:88) |t|
+|(P ) (z )||t|n+ + |(P ) (z )|2|t|2n ≤ (1−|a |2)
+n i 0 n i 0 i
+1+|a | 1−|t| 1−|t|
+i
+n=1 n=1
+|t|
+= (1−∥a∥2 )
+∞ 1−|t|
+for each fixed i ∈ {1,2,...,m}. Using the argument as in the proof of Theorem
+3.2, we obtain the inequalities (3.7) and (3.8). Let us consider the function G(r) =
+(b+r)/(1+br), where b ≥ 0 and 0 ≤ r ≤ r (≤ 1). Evidently, G(r) is a monotonically
+0
+increasing function of r and hence, we have G(r) ≤ G(r ). In view of Lemmas 2.4 and
+0
+2.5, we have
+∥F(0)∥ +∥ν(rz )∥ ∥a∥ +rk
+∞ 0 X ∞
+∥F(ν(rz ))∥ ≤ ≤ , r ∈ [0,1). (3.12)
+0 ∞ 1+∥F(0)∥ ∥ν(rz )∥ 1+∥a∥ rk
+∞ 0 X ∞
+Let x = ∥a∥ ∈ [0,1]. If x = 1, then P (z ) = 0 for all n ≥ 1 and hence, the inequality
+∞ n 0
+(3.11) holds for z = rz and r ∈ [0,1). Let x ∈ [0,1). Using (3.7), (3.8) and (3.12), for
+0
+r ∈ (0,1), we obtain
+∞ (cid:18) (cid:19) ∞
+∥F(ν(rz ))∥ + (cid:88) ∥P (rz )∥ + 1 + ∥rz 0 ∥ X (cid:88) ∥P (z)∥2
+0 ∞ n 0 ∞ 1+∥a∥ 1−∥rz ∥ n ∞
+∞ 0 X
+n=1 n=1
+x+rk r
+≤ +(1−x2) := G (x,r).
+1+xrk 1−r 7
+
+[PAGE 12]
+12 V.ALLU,R.BISWASANDR.MANDAL
+To establish our result, it suffices to demonstrate that G (x,r) ≤ 1. Differentiating
+7
+partially G (x,r) twice with respect to x, we obtain
+7
+∂ 1−r2k 2xr ∂2
+2rk(cid:0) 1−r2k(cid:1)
+2r
+G (x,r) = − and G (x,r) = − − ≤ 0.
+∂x 7 (1+xrk) 2 1−r ∂x2 7 (1+xrk) 3 1−r
+Thus, ∂ G (x,r)isamonotonicallydecreasingfunctionofx ∈ [0,1)anditfollowsthat
+∂x 7
+∂ ∂ 1−rk 2r
+G (x,r) ≥ lim G (x,r) = − ≥ 0,
+∂x 7 x→1− ∂x 2 1+rk 1−r
+for r ≤ r , where r ∈ (0,1) is the positive root of the equation
+k k
+1−rk 2r
+G (r) := − = 0.
+8 1+rk 1−r
+It is evident that G (0) = 1 and lim G (r) = −∞. Therefore, G (x,r) is a
+8 r→1− 8 7
+monotonically increasing function of x ∈ [0,1) for r ≤ r and it follows that
+k
+G (x,r) ≤ lim G (x,r) = 1 for r ≤ r .
+7 7 k
+x→1−
+To prove the sharpness of the constant r , we consider the function F : B → Dm
+k 3 X
+defined by
+F (z) = g(l (z))u for z ∈ B ,
+3 z0 X
+where z ∈ ∂B , l ∈ T(z ), u = (u ,u ,...,u ) ∈ ∂Dm with |u | = |u | = ··· =
+0 X z0 0 1 2 m 1 2
+|u | = 1, and
+m
+λ+t
+g(t) = , t ∈ D and λ ∈ (0,1).
+1+λt
+Let ν(z) = z(l (z))k−1. Thus, we have
+z0
+∞
+λ+r (cid:88)
+F (rz ) = g(l (rz ))u = g(r∥z ∥ )u = u = a+ P (rz ),
+3 0 z0 0 0 X
+1+λr
+n 0
+n=1
+where a = λu and P (z ) = (−1)nλn−1(λ2−1)u for n ≥ 1. Furthermore,
+n 0
+(cid:16) (cid:17) (cid:16) (cid:17) λ+rk
+F (ν(rz )) = F rz (l (rz ))k−1 = F rkz (∥z ∥ )k−1 = g(l (rkz ))u = u.
+3 0 3 0 z0 0 3 0 0 X z0 0 1+λrk
+Therefore, we have
+∞ (cid:18) (cid:19) ∞
+∥F(ν(rz ))∥ + (cid:88) ∥P (rz )∥ + 1 + ∥rz 0 ∥ X (cid:88) ∥P (rz )∥2
+0 ∞ n 0 ∞ 1+∥a∥ 1−∥rz ∥ n 0 ∞
+∞ 0 X
+n=1 n=1
+= (cid:13) (cid:13) (cid:13) λ+rk u (cid:13) (cid:13) (cid:13) +(1−λ2) (cid:88) ∞ λn−1rn+ (cid:18) 1 + r (cid:19) (1−λ2)2 (cid:88) ∞ λ2(n−1)r2n
+(cid:13)1+λrk (cid:13) 1+∥λu∥ 1−r
+∞ n=1 ∞ n=1
+λ+rk r (cid:18) 1 r (cid:19) r2
+= +(1−λ2) + + (1−λ2)2
+1+λrk 1−λr 1+λ 1−r 1−λ2r2
+
+[PAGE 13]
+BOHR INEQUALITIES 13
+λ+rk r 1+λr (1−λ2)2r2
+= +(1−λ2) +
+1+λrk 1−λr (1+λ)(1−r) 1−λ2r2
+(cid:18) λ+rk (cid:19) r (cid:18) (1−λ)r (cid:19)
+= 1+ −1 +(1−λ2) 1+
+1+λrk 1−λr 1−r
+(cid:18) λ+rk (cid:19) r
+= 1+ −1 +(1−λ2)
+1+λrk 1−r
+= 1+(1−λ)G (λ,r)
+9
+where
+1 (cid:18) λ+rk (cid:19) r
+G (λ,r) = −1 +(1+λ) .
+9 1−λ 1+λrk 1−r
+It is evident that
+1 (cid:18) λ+rk (cid:19) r
+lim G (λ,r) = lim −1 +2
+λ→1− 9 λ→1− 1−λ 1+λrk 1−r
+1−r2k 2r 1−rk 2r
+= − lim + = − + > 0 for r > r ,
+λ→1− (1+λrk) 2 1−r 1+rk 1−r k
+which shows that the constant r cannot be improved. This completes the proof. □
+k
+The condition ∥a∥ = |a | for each j ∈ {1,2,...,m} is crucial for Theorem 3.3 and
+∞ j
+cannot be omitted. To illustrate the importance of this condition, we present the
+following example.
+Example 3.3. Consider the holomorphic mapping F : B → D2 with
+X
+(cid:18) (cid:19)
+a +l (z) a +l (z)
+F(z) = 1 z0 , 2 z0 , z ∈ B ,
+X
+1+a l (z) 1+a l (z)
+1 z0 2 z0
+where 0 < a < a < 1, z ∈ ∂B and l ∈ T(z ). Let ν(z) = z(l (z))k−1. Using the
+1 2 0 X z0 0 z0
+argument as in Example 3.1, for r ∈ (0,1), we have
+∞
+(cid:88)
+F(rz ) = a+ P (rz ),
+0 n 0
+n=1
+where a = (a ,a ) and P (rz ) =
+(cid:0) (−1)n(a2−1)an−1rn,(−1)n(a2−1)an−1rn(cid:1)
+for
+1 2 n 0 1 1 2 2
+n ≥ 1. Thus, we have ∥P (rz )∥ = (1−a2)r and ∥P (rz )∥ ≥ (1−a2)an−1rn for
+1 0 ∞ 1 n 0 ∞ 2 2
+n ≥ 2. Therefore,
+∞ (cid:18) (cid:19) ∞
+∥F(ν(rz ))∥ + (cid:88) ∥P (rz )∥ + 1 + ∥rz 0 ∥ X (cid:88) ∥P (rz )∥2
+0 ∞ n 0 ∞ 1+∥a∥ 1−∥rz ∥ n 0 ∞
+∞ 0 X
+n=1 n=1
+= a 2 +rk +(1−a2)r+ (cid:88) ∞ ∥P (rz )∥ + (cid:18) 1 + r (cid:19) (1−a2)2r2
+1+a rk 1 n 0 ∞ 1+a 1−r 1
+2 2
+n=2
+(cid:18) (cid:19) ∞
+1 r (cid:88)
++ + ∥P (z )∥2 r2n
+1+a 1−r n 0 ∞
+2
+n=2
+
+[PAGE 14]
+14 V.ALLU,R.BISWASANDR.MANDAL
+≥
+(cid:18)
+a 2 +r
+(cid:19)2
++(1−a2)r+(1−a2) (cid:88)
+∞
+an−1rn+ 1+a 2 r (1−a2)2r2
+1+a r 1 2 2 (1−r)(1+a ) 1
+2 2
+n=2
+∞
++ 1+a 2 r (1−a2)2 (cid:88) a 2(n−1) r2n
+(1−r)(1+a ) 2 2
+2
+n=2
+(cid:18) a +r (cid:19)2 a r2 1+a r
+= 2 +(1−a2)r+(1−a2) 2 + 2 (1−a2)2r2
+1+a r 1 2 1−a r (1−r)(1+a ) 1
+2 2 2
+1+a r a2r4
++ 2 (1−a2)2 2 .
+(1−r)(1+a ) 2 1−a2r2
+2 2
+Thus, for each r ∈ (0,1) and a → 1−, we have
+2
+∞ (cid:18) (cid:19) ∞
+∥F(ν(rz ))∥ + (cid:88) ∥P (rz )∥ + 1 + ∥rz 0 ∥ X (cid:88) ∥P (rz )∥2
+0 ∞ n 0 ∞ 1+∥a∥ 1−∥rz ∥ n 0 ∞
+∞ 0 X
+n=1 n=1
+1+a r
+≥ 1+(1−a2)r+ 2 (1−a2)2r2 > 1.
+1 (1−r)(1+a ) 1
+2
+Declarations:
+Acknowledgment: First author is supported by the University Grants Commission
+(IN) fellowship (No. F. 44 - 1/2018 (SA - III)).
+Conflict of Interest: Authors declare that they have no conflict of interest.
+Availability of data and materials: Not applicable.
+References
+[1] L.Aizenberg,MultidimensionalanaloguesofBohr’stheoremonpowerseries,Proc.Amer.Math.
+Soc. 128(4) (2000), 1147–1155.
+[2] S. A. Alkhaleefah, I. R. Kayumov and S. Ponnusamy, On the Bohr inequality with a fixed
+zero coefficient, Proc. Am. Math. Soc. 147(12) (2019), 5263–5274.
+[3] V. Allu and V. Arora, Bohr-Rogosinski type inequalities for concave univalent functions, J.
+Math. Anal. Appl. 520 (2023), 126845.
+[4] V.Allu,R.BiswasandR.Mandal,TheBohr’sphenomenoninvolvingmultipleSchwarzfunctions,
+J. Math. Anal. Appl. 553(2) (2026), 129965.
+[5] V. Allu and H. Halder, Bohr inequality for certain harmonic mappings, Indag. Math. 33(3)
+(2022), 581-597.
+[6] R. BiswasandR. Mandal,TheBohr’sphenomenonfortheclassofK-quasiconformalharmonic
+mappings, Acta Math. Sci. Ser. B (2025), in press, https://doi.org/10.48550/arXiv.2411.03352.
+[7] H. Bohr, A theorem concerning power series, Proc. London Math. Soc. 13(2) (1914), 1–5.
+[8] E. Bombieri and J. Bourgain,AremarkonBohr’sinequality,Int. Math. Res. Not.80(2004),
+4307–4330.
+[9] S.L.Chen, H.Hamada, S.PonnusamyandR.Vijayakumar,Schwarztypelemmasandtheir
+applications in Banach spaces, J. Anal. Math. 152 (2024), 181–216.
+[10] S. Y. Dai and Y. F. Pan, Note on Schwarz-Pick estimates for bounded and positive real part
+analytic functions, Proc. Amer. Math. Soc. 136 (2008), 635–640.
+[11] I. GrahamandG. Kohr,Geometricfunctiontheoryinoneandhigherdimensions,Monographs
+andTextbooksinPureandAppliedMathematics,Vol.255,MarcelDekkerInc.,NewYork,2003.
+[12] H. Hamada, Bohr’sinequalityforholomorphicandpluriharmonicmappingswithvaluesincom-
+plex Hilbert spaces, Math. Nachr. 296 (2023), 2795–2808.
+[13] H. Hamada and T. Honda, Bohr phenomena for holomorphic mappings with values in several
+complex variables, Results Math. 79 (2024), 239.
+[14] H. Hamada, T. HondaandG. Kohr,Bohr’stheoremforholomorphicmappingswithvaluesin
+homogeneous balls, Israel J. Math. 173 (2009), 177–187.
+
+[PAGE 15]
+BOHR INEQUALITIES 15
+[15] H. Hamada, T. Honda and M. Kohr, Bohr-Rogosinski radius for holomorphic mappings with
+values in higher dimensional complex Banach spaces, Anal. Math. Phys. 15 (2025), 64.
+[16] A. Ismagilov, I. R. Kayumovand S. Ponnusamy, SharpBohr type inequality, J. Math. Anal.
+Appl. 489 (1)(2020), 124147.
+[17] I.R.KayumovandS.Ponnusamy,Bohrinequalityforoddanalyticfunctions,Comput.Methods
+Funct. Theory 17 (2017), 679–688.
+[18] I. R. Kayumov and S. Ponnusamy, Improved version of Bohr’s inequality, C. R. Math. Acad.
+Sci. Paris 356(3) (2018), 272–277.
+[19] I. R. KayumovandS. Ponnusamy, Bohr’sinequalities fortheanalyticfunctionswith lacunary
+series and harmonic functions, J. Math. Anal. Appl. 465 (2018), 857–871.
+[20] I.R.Kayumov,D.M.KhammatovaandS.Ponnusamy,OntheBohrinequalityfortheCesa´ro
+operator, C. R. Math. Acad. Sci. Paris 358(5) (2020), 615–620.
+[21] I. R. Kayumov, D. M. Khammatova and S. Ponnusamy, Bohr-Rogosinski phenomenon for
+analytic functions and Cesa´ro operators, J. Math. Anal. Appl. 496 (2021), 124824.
+[22] I. R. Kayumov, S. Ponnusamy and N. Shakirov, Bohr radius for locally univalent harmonic
+mappings, Math. Nachr. 291 (2018), 1757–1768.
+[23] S. Kumar, S. Ponnusamy and G. B. Williams, The Bohr-type inequalities for holomorphic
+functions with lacunary series in complex Banach space, New York J. Math. 31 (2025), 259–281.
+[24] R. Lin, M. Liu and S. Ponnusamy, The Bohr-type inequalities for holomorphic mappings with
+a lacunary series in several complex variables, Acta Math. Sci. Ser. B 43(1) (2023), 63–79.
+[25] X. -S. Liu and T. -S. Liu, The Bohr inequality for holomorphic mappings with lacunary series
+in several complex variables, J. Math. Anal. Appl. 485 (2020), 123844.
+[26] G.LiuandS.Ponnusamy,ImprovedBohrinequalityforharmonicmappings,Math.Nachr.296
+(2023), 716–731.
+[27] J. Mujica, Complex analysis in Banach spaces: Holomorphic functions and domains of holo-
+morphy in finite and infinite dimensions, North-Holland Mathematics Studies, 120, Notas de
+Matema´tica, 107, North-Holland Publishing Co., Amsterdam, 1986.
+[28] S. Ponnusamy, R. Vijayakumar and K. -J. Wirths, New inequalities for the coefficients of
+unimodular bounded functions, Results Math. 75 (2020), 107.
+[29] S. Ponnusamy and K. -J. Wirths, Bohr type inequalities for functions with a multiple zero at
+the origin, Comput. Methods Funct. Theory 20 (2020), 559–570.
+[30] W.Rogosinski,U¨berBildschrankenbeiPotenzreihenundihrenAbschnitten,Math.Z.17(1923),
+260–276.
+Vasudevarao Allu, Department of Mathematics, School of Basic Science, Indian Insti
+tute of Technology Bhubaneswar, Bhubaneswar-752050, Odisha, India.
+Email address: avrao@iitbbs.ac.in
+Raju Biswas, Department of Mathematics, Raiganj University, Raiganj, West Bengal-
+733134, India.
+Email address: rajubiswasjanu02@gmail.com
+RajibMandal,DepartmentofMathematics,RaiganjUniversity,Raiganj,WestBengal-
+733134, India.
+Email address: rajibmathresearch@gmail.com

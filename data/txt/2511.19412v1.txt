@@ -1,0 +1,4232 @@
+[PAGE 1]
+DEFORMATION TO THE NORMAL BUNDLE AND
+BLOW-UPS VIA DERIVED WEIL RESTRICTIONS
+JEROEN HEKKING, ADEEL A. KHAN, AND DAVID RYDH
+Abstract. We develop an analogue of the deformation to the normal
+cone in the context of derived algebraic geometry. This provides any
+givenmorphismofderivedstackswithadegenerationtothezerosection
+of its normal bundle (i.e., its 1-shifted relative tangent bundle). The
+construction is realized via the derived Weil restriction along the zero
+section of the affine line. We prove a general algebraicity theorem for
+derivedWeilrestrictionsalongfinitebutpossiblynon-flatmorphisms. As
+an application of the theory, we study derived blow-ups along arbitrary
+closed centres, generalizing previous works of the authors in the quasi-
+smooth case.
+Introduction........................................................ 2
+1. Conventions and notation....................................... 13
+2. Weil restrictions................................................ 18
+2.1. Definitions............................................. 18
+2.2. Mapping stacks........................................ 18
+2.3. Base change........................................... 19
+2.4. Morphisms of finite presentation....................... 20
+2.5. Morphisms of finite Tor-amplitude..................... 21
+2.6. Representable étale morphisms ........................ 22
+2.7. Effective epimorphisms................................ 24
+2.8. Cotangent complexes; étale and smooth morphisms.... 25
+2.9. Derived vector bundles and zero loci................... 27
+3. Normal deformations............................................ 28
+3.1. Virtual Cartier divisors................................ 28
+3.2. Normal deformations.................................. 30
+3.3. Description via Weil restrictions ....................... 31
+3.4. Description via ring stacks............................. 31
+3.5. Description as a right adjoint.......................... 33
+3.6. Base change properties ................................ 33
+3.7. The normal bundle and the conormal complex......... 34
+3.8. The deformation diagram.............................. 36
+3.9. Cotangent complex.................................... 37
+3.10. Closed immersions.................................... 38
+3.11. Algebraicity.......................................... 40
+3.12. Functoriality: finite presentation, smoothness and
+surjectivity................................... 40
+Date: 2025-11-24.
+2020 Mathematics Subject Classification. Primary 14A30; Secondary 14A20, 14D23,
+14N35.
+Key words and phrases. Weil restriction, derived blow-up, deformation to the normal
+cone, intrinsic normal cone, normal bundle, mapping stacks.
+1
+5202
+voN
+42
+]GA.htam[
+1v21491.1152:viXra
+
+[PAGE 2]
+3.13. Functoriality: properness and excessive squares....... 43
+3.14. Deformation to the (intrinsic) normal cone............ 46
+3.15. Infinitesimal neighbourhoods......................... 48
+4. Blow-ups ....................................................... 50
+4.1. Excessive virtual Cartier divisors ...................... 50
+4.2. The excessive locus.................................... 51
+4.3. Blow-ups.............................................. 52
+4.4. Blow-ups as projective cones........................... 53
+4.5. Functoriality .......................................... 55
+4.6. Cotangent complex.................................... 56
+4.7. From blow-ups to normal deformations ................ 56
+4.8. Classical blow-ups..................................... 58
+5. Algebraicity I................................................... 58
+5.1. Statement............................................. 58
+5.2. Proof for closed immersions............................ 59
+5.3. Proof for smooth separated representable morphisms... 60
+5.4. Proof for hfp morphisms............................... 61
+6. Algebraicity II.................................................. 62
+6.1. Statement............................................. 62
+6.2. Proof of Theorem 3.23................................. 62
+6.3. Proof for closed immersions............................ 63
+6.4. Proof in general....................................... 63
+Appendix A. Sharp morphisms.................................... 64
+Appendix B. Derived vector bundles............................... 68
+References.......................................................... 70
+Introduction
+A central motivation for derived algebraic geometry arises from the study
+of singular moduli spaces and stacks appearing in modern enumerative
+geometry, geometric representation theory, and arithmetic geometry. The
+hidden smoothness principle expressed by M. Kontsevich in [Kon] predicted
+that such moduli problems should carry natural derived enhancements that
+are smooth in some derived sense. With the subsequent development of
+derived algebraic geometry [CK1, TV, DAG], this principle was promoted
+to rigorous theorems: see for instance [CK1], [CK2], [STV, §2], and [Kha6,
+Thm. 0.0.12].
+This work is guided by the idea that hidden smoothness should moreover
+provide a conceptual explanation for the various virtual structures that are
+ubiquitous in modern geometry. These include the virtual fundamental
+classes [BF, LT] underlying Gromov–Witten theory, the Behrend function in
+Donaldson–Thomas theory and its motivic and cohomological refinements
+[Beh, KSo, BBBJ, BBDJS], the analogues of virtual classes underlying the
+Donaldson–ThomastheoryofCalabi–Yaufourfolds[BJ],andthevirtualcycles
+underlying invariants of gauged linear sigma models [FK, PV]. Although
+
+[PAGE 3]
+DERIVED WEIL RESTRICTIONS 3
+these constructions originate from seemingly disparate considerations, the
+second-named author has proposed that they are all manifestations of a single
+geometric mechanism: a derived analogue of deformation to the normal cone.
+This paper provides the foundations for this program by developing the
+techniqueofdeformationtothenormalconeinthecontextofderivedalgebraic
+geometry. Applications to the above-mentioned virtual structures will be
+surveyed in Subsect. 0.4 below.
+0.1. Deformationstothenormalcone. Foraclosedimmersionofschemes
+f ∶X ↪Y,thedeformationtothenormalcone isafamilyofclosedimmersions
+degenerating f to the zero section of its normal cone. In this paper we
+introduce the following derived version:
+Theorem A. Let f ∶X →Y be a morphism of derived stacks. Then we have:
+(i) There exists a canonical diagram of derived stacks
+X 0 X ×A1 X ×G
+m
+0 Df f×id
+N
+X/Y
+D
+X/Y
+Y ×G
+m
+Y 0 Y ×A1 Y ×G
+m
+where each square is cartesian. The morphism 0∶X →N
+X/Y
+is the zero
+section of the derived normal bundle, and N
+X/Y
+→Y factors through
+the projection N
+X/Y
+→X.
+(ii) There is a canonical G -action on D . Every morphism in the
+m X/Y
+diagram is G
+m
+-equivariant, with respect to the scaling by weight −1
+actions on A1 and G , the scaling by weight 1 action on N , and
+m X/Y
+the trivial actions on X and Y.
+(iii) LetN
+X/Y
+∶=[N
+X/Y
+/G m]andD
+X/Y
+∶=[D
+X/Y
+/G m]denotethequotient
+stacks. The commutative square
+N D
+X/Y X/Y
+f
+X Y
+is the universal virtual Cartier divisor over f ∶X →Y.
+(iv) If X and Y are Artin and f is locally of finite type, then D is Artin.
+X/Y
+We call D the deformation to the (derived) normal bundle, or simply
+X/Y
+the normal deformation for short. We will see that D is nothing but the
+X/Y
+derived Weil restriction of the morphism X →Y along 0∶Y →Y ×A1. By
+definition, the functor of derived Weil restriction
+0
+∗
+∶dStk
+/Y
+→dStk
+/Y×A1
+
+[PAGE 4]
+4 J.HEKKING,A.A.KHAN,ANDD.RYDH
+is right adjoint to the functor
+0∗ ∶dStk
+/Y×A1
+→dStk
+/Y
+, (S →A1 )↦S ×{0}.
+A1
+In order to be able to use this construction in practice, one needs the
+algebraicity asserted in Theorem A(iv). The proof of algebraicity constitutes
+the technical heart of this paper; see Theorem 3.23.1 Let us also note that in
+formal derived algebraic geometry over characteristic zero, a variant of the
+normal deformation was constructed by Gaitsgory and Rozenblyum. While
+their construction is comparatively rather involved, one can show that it is
+just the formal neighbourhood of Df ∶X ×A1 →D
+X/Y
+(0.5.2); in particular,
+by Theorem A(iv) it is a formal Artin stack (i.e., an ind-Artin stack).
+When f ∶ X ↪ Y is a closed immersion, the deformation D X/Y can
+alternatively be described using the derived blow-ups of [KR, Hek]: we have
+D
+X/Y
+=Bl X×{0}/Y×A1∖Bl
+X×{0}/Y×{0}
+in that case (see [KR, Thm. 4.1.13], [Hek, §7.6]). It follows that for a
+regular closed immersion of classical schemes, D is the deformation to
+X/Y
+the normal cone of Verdier [Ver, §2]. So, seen through the lens of derived
+algebraicgeometry, Verdier’sconstructionisjustarightadjointtothederived
+zero-fibre functor.
+For a non-regular closed immersion X ↪Y, the classical deformation to
+the normal cone can be recovered from (the classical truncation of) D as
+X/Y
+follows: it is the schematic closure of the open subscheme Y ×G
+m
+. In fact,
+for any morphism of Artin stacks X → Y, locally of finite type, the same
+construction gives a degeneration to the (relative) intrinsic normal cone of
+Behrend–Fantechi [BF]; see Subsect. 3.14.
+0.2. Blow-ups. Let X ↪ Y be a closed immersion. While the normal
+deformation D in that case can be described using derived blow-ups,
+X/Y
+we will see conversely that the derived blow-up Bl X/Y sits inside D X/Y =
+[D X/Y /G m] as an open substack. This leads to the following functor-of-
+points description of Bl , generalizing [KR, §4.1] to the non-quasi-smooth
+X/Y
+case:
+Corollary B. Let i∶X ↪Y be a closed immersion of derived stacks. Then
+the commutative square
+P X(N X/Y) Bl X/Y
+i
+X Y,
+where P X(N X/Y) is the projectivized derived normal bundle, is the universal
+excessive virtual Cartier divisor over i (Subsect. 4.3).
+1We will see more precisely that if X and Y are n-Artin, then the normal deformation
+D is (n+1)-Artin. For example, even if X and Y are schemes, D is typically a
+X/Y X/Y
+1-Artin stack (unless f ∶X→Y is a closed immersion).
+
+[PAGE 5]
+DERIVED WEIL RESTRICTIONS 5
+That is, for every derived scheme S over Y, the ∞-groupoid of morphisms
+S →Bl
+X/Y
+overY isequivalenttothe∞-groupoidofexcessive virtualCartier
+divisors over i, i.e., commutative squares
+D S
+i
+X Y
+where
+(a) D→S is a virtual Cartier divisor.
+(b) The square is cartesian on classical truncations.
+(c) The induced morphism of normal bundles N D/S ↪ N X/Y ×X D is a
+closed immersion.
+0.3. Algebraicity of Weil restrictions. The most nontrivial part of Theo-
+remAisthealgebraicityresultforD
+X/Y
+, i.e., thatitisArtinwhenf ∶X →Y
+is locally of finite type. We deduce this from the following general algebraicity
+result for derived Weil restrictions:
+Theorem C. Suppose given a diagram
+X
+h
+S T
+of derived Artin stacks. Then the derived Weil restriction h ∗(X →S) is Artin
+in either of the following cases:
+(i) The morphism h is finite, of finite Tor-amplitude, and almost of finite
+presentation2 and X is locally homotopically of finite presentation over
+S (Theorem 5.1).
+(ii) The morphism h is a virtual Cartier divisor, and X is locally of finite
+type over S (Theorem 6.1).
+Recall that the classical Weil restriction along a morphism of schemes
+h∶S →T preserves algebraicity when h is finite and flat. In that case, the
+flatness implies that the classical Weil restriction agrees with the derived
+version. Theorem C shows that the derived Weil restriction is still algebraic
+when we relax the flatness assumption. In fact, we will show that if h
+is of Tor-amplitude ⩽ d and X is n-representable over S, then h ∗(X) is
+(n+d)-representable over T.
+2Under the assumption that h is finite, it is almost of finite presentation if and only if
+h O isapseudo-coherentcomplex(see[SAG,Cor.5.2.2.2]). Thisconditionissuperfluous
+∗ S
+when S and T are locally noetherian (see e.g. [SAG, Rem. 4.2.0.4]).
+
+[PAGE 6]
+6 J.HEKKING,A.A.KHAN,ANDD.RYDH
+As in classical algebraic geometry, there is a close relationship between
+Weil restrictions and mapping stacks (Subsect. 2.2). Theorem C implies (and
+is equivalent to) the following algebraicity result for derived mapping stacks:
+Corollary D. Let X → S and Y → S be morphisms of derived Artin
+stacks. Then the derived mapping stack Maps S(X,Y) is Artin in either of
+the following cases:
+(i) ThemorphismX →S isalmostoffinitepresentation,finite,andoffinite
+Tor-amplitude, andY →S islocallyhomotopicallyoffinitepresentation.
+(ii) The morphism X →S is a virtual Cartier divisor, and Y →S is locally
+of finite type.
+See Corollaries 5.2 and 6.3. It would be interesting to relax the condition
+that X →S is finite. We expect that properness, or even formal properness in
+the sense of Halpern-Leistner–Preygel, is sufficient; see Conjecture E below.
+0.4. Applications. We now return to our motivating discussion on virtual
+structures of derived stacks. As we will see, a general approach to extracting
+virtual structures is by considering incarnations of the normal deformation
+in the form of specialization maps in various contexts. We will also see some
+applications of derived blow-ups.
+0.4.1. Virtual fundamental classes and virtual pull-backs. In [Kha2], the nor-
+mal deformation is used to give a conceptual construction of the virtual
+fundamental class of Kontsevich [Kon, BF, LT]. Unlike the classical ap-
+proaches, this construction is robust enough to apply in a variety of contexts,
+yielding Gromov–Witten-type invariants e.g. in complex analytic geometry
+[Pard1], non-archimedean analytic geometry [PY] and symplectic geometry
+[Pard2, Ste].
+Let f ∶ X → Y be a morphism between derived Artin stacks, locally of
+finite type over some base. The morphism Df ∶ X ×A1 → D X/Y , which
+degenerates f to the zero section 0 ∶ X → N X/Y , manifests at the level of
+Borel–Moore homology3 as a specialization map
+sp
+X/Y
+∶HB
+∗
+M (Y;Q)→HB
+∗
+M (N
+X/Y
+;Q). (0.1)
+See [Kha2, Constr. 3.1] and [AKLPR, §2.1]. When f is quasi-smooth, i.e.,
+the relative cotangent complex L X/Y is perfect of Tor-amplitude ⩽ 14, the
+3For simplicity, assume X and Y are locally of finite type over C and work in singular
+Borel–Moore homology with rational coefficients. If X and Y are locally of finite type
+over a field k of characteristic coprime to ℓ, we may alternatively work in ℓ-adic étale
+cohomology. If X and Y are locally of finite type over an arbitrary field k, we may also
+work with motivic Borel–Moore homology (≈ higher Chow groups).
+4If X and Y are Deligne–Mumford, or more generally f is representable by DM stacks,
+then L is necessarily connective and quasi-smoothness is equivalent to L being of
+X/Y X/Y
+Tor-amplitude [0,1]. We refer to [KR, §2] for some background on quasi-smoothness.
+
+[PAGE 7]
+DERIVED WEIL RESTRICTIONS 7
+normal bundle π ∶N
+X/Y
+→X is a vector bundle stack and we have the Thom
+isomorphism
+π! ∶HB
+∗
+M (X;Q)→HB
+∗−
+M 2vd(N
+X/Y
+;Q(−vd)), (0.2)
+where vd = rk( L X/Y) is the relative virtual dimension of f. The virtual
+pull-back along f is the canonical map
+sp
+f v ! ir ∶HB ∗ M (Y;Q)—— X — /Y →HB ∗ M (N X/Y ;Q)≃HB ∗+ M 2vd(X;Q(vd)), (0.3)
+see [Kha2, Constr. 3.3]. If X is a quasi-smooth derived Artin stack over
+Y =pt, the virtual fundamental class of X is the class5
+[X] vir ∶=f
+v
+! ir(1)∈HB
+2v
+M d(X;Q(−vd)). (0.4)
+Our algebraicity result for the normal deformation is required here, since
+it is only for Artin stacks that one has the full six operations formalism. In
+particular, this work fills in a gap in [Kha2], where only a sketch of the proof
+of algebraicity (in the quasi-smooth case) was given.
+0.4.2. Virtual localization formula. The normal deformation also allows a
+conceptual proof (and generalization) of the virtual localization formula of
+[GP], explained in [AKLPR]. Let X be a quasi-smooth derived Deligne–
+Mumford stack with an action of a split torus T. The fixed locus XT is
+then also quasi-smooth, but the inclusion i ∶ XT ↪ X is typically not; in
+particular, there is no virtual pull-back i! . Nevertheless, one can still use
+vir
+the derived specialization map sp (0.1) to construct a virtual pull-back
+XT/X
+i! in localized T-equivariant cohomology. This turns out to be inverse to
+vir
+the push-forward i up to multiplication by the Euler class of the normal
+∗
+bundle, and this immediately gives rise to the virtual localization formula
+computing integrals on X in terms of integrals on XT (when X is proper).
+0.4.3. Coherent duality. Let f ∶ X → Y be a quasi-smooth morphism of
+derived Artin stacks. In [JK] the normal deformation is used to construct a
+canonical isomorphism of quasi-coherent complexes
+f! ( O Y)≃det( L X/Y)[vd] (0.5)
+between the coherent dualizing complex of f and the graded determinant of
+the relative cotangent complex. This is a well-known folklore conjecture. In
+the case where f is a quasi-smooth closed immersion or a smooth separated
+representable morphism, it can be proven using the formal counterpart to the
+normal deformation constructed by Gaitsgory and Rozenblyum (see [GR2,
+Chap. 9, 7.3.2], [Hal, App. B]).
+Our construction is essentially a coherent analogue of (0.4.1). We use the
+G m -equivariance of the degeneration Df ∶ X ×A1 → D X/Y , which yields
+a G m -equivariant invertible sheaf (Df) ! ( O D ) on X ×A1 degenerating
+X/Y
+f! ( O Y) to 0! ( O N
+X/Y
+), and we then compute 0! ( O N
+X/Y
+)≃det( L X/Y)[vd].
+5Since Borel–Moore homology is insensitive to derived structures, this may be regarded
+as a class on the classical truncation X .
+cl
+
+[PAGE 8]
+8 J.HEKKING,A.A.KHAN,ANDD.RYDH
+0.4.4. Derived microlocalization. Let f ∶ X → Y be a morphism of locally
+of finite type derived Artin stacks over C. On ∞-categories of sheaves of
+Q-vector spaces, the normal deformation manifests as a specialization functor
+sp
+X/Y
+∶Shv(Y)→ShvGm(N X/Y), (0.6)
+categorifying(0.1). ThisisdefinedbynearbycyclesalongtheG -equivariant
+m
+morphism t ∶ D X/Y → A1 (see [KK, Sche]) and lands in G m -equivariant
+sheaves on the normal bundle. Applying a derived Fourier–Sato transform
+yields the microlocalization functor of [KK],
+µ
+X/Y
+∶Shv(Y)→ShvGm(N∗ X/Y), (0.7)
+landing in G -equivariant sheaves on the conormal bundle N∗ . In the case
+m X/Y
+of closed immersions of smooth schemes, these constructions were developed
+by Kashiwara–Schapira in [KS].
+Microlocalizationisshownin[KK]torecoverthecohomologicalDonaldson–
+Thomas theory of local surfaces (discussed in (0.4.5) below), and moreover to
+upgrade 2d cohomological Hall algebras of surfaces [KV] to 3d cohomological
+Hall algebras of local surfaces.
+0.4.5. (−1)–shifted microlocal sheaf theory. Let X be a derived Artin stack
+locally of finite type over C. Suppose that X admits a (−1)-shifted symplectic
+structure in the sense of [PTVV], inducing in particular an isomorphism
+T X ≃ T∗ X[−1] of derived vector bundles over X. One introduces in this
+situation the perverse sheaf of vanishing cycles ϕ on X, assuming the
+X
+existence of certain orientation data for X: by the (−1)-shifted Darboux
+theorem, X admits a local presentation as the derived critical locus of a
+regularfunctionf onsomeambientsmoothstack, andlocallyϕ isdefinedas
+X
+(atwistof)thevanishingcyclessheafϕ (see[Beh,KSo,BBBJ,BBDJS,KL]).
+f
+Forexample,ifX isthederivedmodulistackofcompactlysupportedcoherent
+sheaves on a Calabi–Yau threefold Y, then ϕ is a categorification of the
+X
+Donaldson–Thomas invariants of Y. We refer to [Kin] for an introduction to
+some aspects of this subject.
+A fundamental example is the (−1)-shifted cotangent bundle X =T∗ M[−1]
+for a locally hfp derived Artin stack M, equipped with its canonical (−1)-
+shiftedsymplecticstructureandorientation. In[KKPS2],normaldeformation
+is used to construct a dimensional reduction isomorphism
+π !(ϕ
+T∗
+[−1])≃Q M[vd(M)], (0.8)
+M
+through which ϕ
+M
+may be regarded as a (−1)-shifted microlocalization of
+the constant sheaf Q .
+M
+In forthcoming work of the second-named author with T. Kinjo, H. Park,
+and P. Safronov, the normal deformation is also used to construct Lagrangian
+virtual classes in cohomological DT theory, conjectured by D. Joyce. Let
+i∶L→X be a (−1)-shifted Lagrangian in the sense of [PTVV], inducing in
+particular an isomorphism N
+L/X
+≃T∗ L[−1] of derived vector bundles over L.
+
+[PAGE 9]
+DERIVED WEIL RESTRICTIONS 9
+When i is appropriately oriented, there exists a canonical morphism of the
+form
+i !(Q L[vd(L)])→ϕ
+X
+(0.9)
+in Shv(X). This construction generalizes Konstevich’s virtual classes (0.4.1),
+the virtual classes of [BJ], the virtual cycles underlying invariants of gauged
+linear sigma models as in [FK, PV], and the virtual pull-backs used in the
+construction of 3d cohomological Hall algebras in [KK, KPS]. Conceptually,
+one may regard (0.9) as a (−1)-shifted microlocalization of the virtual pull-
+back for quasi-smooth morphisms (0.4.1); the latter can be regarded as a
+morphism f !(Q X[2vd(X/Y)])→Q
+Y
+in Shv(Y) for f ∶X →Y quasi-smooth.
+Theconstructionof(0.9)isformallyanalogoustothatof(0.4.1). According
+to [CS], the normal deformation D
+L/X
+→A1 inherits a relative exact (−1)-
+shifted symplectic structure, and Di∶L×A1 →D
+L/X
+is a relative Lagrangian
+which is a degeneration of the Lagrangian i ∶ L → X to the Lagrangian
+0∶L→N
+L/X
+≃T∗ L[−1]. With some work, building on [KKPS1, KKPS2], one
+extracts from this geometry a cospecialization morphism ϕ
+X
+→i
+!
+π !(ϕ T∗[−1]),
+L
+where the target is identified with Q L[vd(L)] by dimensional reduction (0.8).
+The second-named author plans to give a more conceptual description of
+the vanishing cycles sheaf ϕ by using the normal deformation to define an
+X
+analogue of specialization (0.1), (0.6) at the level of perverse microsheaves
+on 0-shifted symplectic stacks (see [KKPS1, Conj. B]).
+0.4.6. Reduction of stabilizers for derived Artin stacks. Given an Artin stack
+X satisfying mild technical hypotheses, there are two natural approaches to
+constructing a canonical stabilizer reduction for X, i.e., a birational morphism
+X̃→X such that the maximal stabilizer dimension of the points of X̃ is strictly
+less than those of X.
+(a) The construction of [ER] proceeds by blowing up along the locus of
+points of maximal stabilizer dimension, discarding the unstable locus,
+and iterating repeatedly.
+(b) Theconstructionof[KLS,Sav]proceedsbytakingaso-calledintrinsic
+blow-up along the locus of points of maximal stabilizer dimension,
+discarding the unstable locus, and iterating repeatedly.
+The constructions agree when X is smooth. In general, it is shown in
+[HRS] that the discrepancy can be understood as follows. If X is a derived
+Artin stack, one may imitate construction (a) using derived blow-ups. This
+yields a derived stack X̃ whose classical truncation X̃ is identified with
+cl
+construction (b). The relation between (a) and (b) is then entirely explained
+by Proposition 4.13, which explicitly identifies the classical blow-up as a
+closed substack of the derived one.
+0.4.7. Further applications of derived blow-ups. In the quasi-smooth case,
+derived blow-ups have been applied to great effect in the context of algebraic
+K-theory [KST, Kha3, BKRS] and algebraic bordism theory [Ann1, Ann2],
+
+[PAGE 10]
+10 J.HEKKING,A.A.KHAN,ANDD.RYDH
+for example. The non-quasi-smooth case we consider here has already seen
+surprising applications in recent work of Yu Zhao [Zha1, Zha2].
+0.5. Related works.
+0.5.1. Algebraicity results of Halpern-Leistner–Preygel. Our algebraicity re-
+sults Theorem C and Corollary D have some overlap with work of D. Halpern-
+Leistner and A. Preygel [HP]. Namely, they prove in [HP, Thm. 5.1.1] a
+result similar to Corollary D but under different assumptions. Instead of
+imposing finiteness on X → S, they impose the much more general notion
+of formal properness (which includes non-representable morphisms such as
+BG m,S → S). However, in exchange, their proof only applies to 1-Artin
+stacks (whereas ours works for higher Artin stacks). They also need to
+impose certain technical hypotheses: Y has affine diagonal, and S is locally
+noetherian with a smooth cover by an affine Spec(R) where π 0(R) is a G-ring
+admitting a dualizing complex (see [SP, Tags 07GH, 0A7A]).
+The proofs are also quite different. Halpern-Leistner and Preygel appeal
+to the Artin–Lurie representability criteria, while our argument is much more
+low-tech, using local structural results to construct explicit atlases.
+Weexpectthefollowingstatement,generalizingCorollaryDinonedirection
+and [HP, Thm. 5.1.1] in another:
+Conjecture E. Let S be as above and let X and Y be derived Artin stacks
+over S. If X →S is formally proper and of finite Tor-amplitude, and Y →S
+is locally homotopically of finite presentation, then Maps S(X,Y) is derived
+Artin.
+0.5.2. Normal deformations. The first incarnation of deformation to the
+normal cone in derived algebraic geometry was in work of Ciocan-Fontantine–
+Kapranov (see [CK3, §1]), in the more restrictive context of dg-schemes6.
+They applied their deformation to the normal cone in the quasi-smooth case
+to construct virtual fundamental classes and prove virtual Grothendieck–
+Riemann–Roch theorems, in particular comparing the virtual cycles of [Kon]
+and [BF].
+For quasi-smooth closed immersions of derived stacks, the second- and
+third-named authors defined normal deformations using derived blow-ups
+(see [KR, Thm. 4.1.13]). An extension to the case of general quasi-smooth
+morphisms was sketched in [Kha2, §1.4], using derived Weil restrictions, and
+applied to develop a theory of virtual fundamental classes for derived Artin
+stacks and extend the Kontsevich formula to that generality (see [Kha2,
+(0.4)]). Our work here in particular provides the necessary details on normal
+deformations and their algebraicity.
+6Thenotionofdg-schemeisdefinedoverafieldk ofcharacteristiczero. Anydg-scheme
+over k gives rise to a derived k-scheme equipped with a closed embedding into an ambient
+smoothk-scheme. Morphismsbetweendg-schemesaremorerigidthanmorphismsbetween
+their associated derived schemes. In other words, there is a functor from dg-schemes over
+k to derived k-schemes, which is neither essentially surjective nor fully faithful.
+
+[PAGE 11]
+DERIVED WEIL RESTRICTIONS 11
+In the first-named author’s thesis [Hek], he extended derived blow-ups to
+the non-quasi-smooth case and used this to define normal deformations for
+arbitrary closed immersions, also using derived Weil restrictions. We will
+generalize this here to the case of arbitrary morphisms of derived stacks. We
+will also see that, even though concepts like ideals and adic filtrations are
+a priori subtle in derived algebraic geometry, one can now reverse the logic
+and define adic filtrations and infinitesimal neighbourhoods using the normal
+deformation (see Subsect. 3.15). In forthcoming work of the first-named
+author with Z. Gardner, this approach will be linked back to the theory of
+Smith ideals. It will be shown that all known approaches to adic filtrations
+in derived geometry agree, and likewise for all known notions of completeness
+under suitable finiteness assumptions.
+Another type of deformation to the normal cone in derived algebraic
+geometry was constructed previously by D. Gaitsgory and N. Rozenblyum
+in [GR2]. We adopt the terminology of op. cit. and in particular work in
+characteristic zero.7 Given a nil-isomorphism f∶X→Y of derived prestacks
+which are laft and admit deformation theories, they construct in [GR2,
+Chap. 9, §2] a derived stack Y . This may be regarded as a formal
+scaled
+analogue of our normal deformation, in the following sense: when X=X is
+a derived Artin stack and f∶X→Y is the formal completion X →Y
+X
+∧ of a
+derived Artin stack Y along a morphism f ∶X →Y, then Y
+scaled
+is the formal
+completion of D X/Y along the canonical morphism Df ∶ X ×A1 → D X/Y .
+ThisisproveninforthcomingworkofChristopherBravandNickRozenblyum,
+who also give an alternative construction of Y via Weil restriction. See
+scaled
+also [CS, Rem. 5.9] for the relationship between our construction and the
+groupoid used to define Y
+scaled
+in [GR2, Chap. 9, Eq. (2.2)]. For Y =pt it
+is well-known that the latter agrees with Simpson’s construction X (see
+Hod
+[Sim, §§4–5], [Bha2, §2.3]). See also Remark 3.9 for some discussion of the
+ring stack
+GdR,+
+of [Bha2, Constr. 2.3.4]. We also note that our construction
+a
+of infinitesimal neighbourhoods using normal deformations in Subsect. 3.15 is
+similar to the construction by Gaitsgory and Rozenblyum in [GR2, Chap. 9,
+Sec. 5]).
+Recently, H.ParkandCalaque–Safronovhavestudiednormaldeformations
+in the context of shifted symplectic geometry [PTVV]:
+(a) If π ∶ M → B is an n-shifted symplectic fibration equipped with a
+locked structure, then the morphism Dπ ∶M ×A1 →D
+M/B
+is again a
+locked n-shifted symplectic fibration. See [Park, Cor. 5.1.2].
+(b) If M is an n-shifted symplectic derived stack and i ∶ L → M is a
+morphism, then the morphism D
+L/M
+→A1 is an n-shifted symplectic
+fibration. If i is furthermore Lagrangian, then also the morphism
+Di∶L×A1 →D
+L/M
+is Lagrangian relative to A1. See [CS, Cor. 5.13].
+7Inthecaseofschemes,T.MoulinoshasextendedtheGaitsgory–Rozenblyumconstruc-
+tion to general base fields in [Mou, §5] (cf. (0.5.4)).
+
+[PAGE 12]
+12 J.HEKKING,A.A.KHAN,ANDD.RYDH
+The notion of locked form, defined by Park using regular functions on the
+normal deformation, is a stronger version of the notion of closed form intro-
+duced in [PTVV] which is required in the formulation of the relative shifted
+Darboux theorem (see [Park, Thm. B]).
+0.5.3. The HKR filtration. Let A be an animated commutative ring and B
+an animated A-algebra. Write S =Spec(A), X =Spec(B), and denote by
+L S(X)∶=Maps S(S1,X)≃X × X
+X× SX
+the relative derived loop space. The normal deformation along the “constant
+loops” map X → L S(X) is a derived stack D ∶= D X/LS (X) over [A1 /G m]
+which degenerates L S(X) to the (−1)-shifted tangent bundle T X/S[−1].
+Pushing forward the structure sheaf O D along v ∶ D →S×[A1 /G m] yields a
+filteredquasi-coherentcomplexonS,i.e.,afilteredanimatedA-algebra,whose
+underlying animated A-algebra is the Hochschild homology HH(B/A) (=
+global sections of L S(X)) and whose associated graded is Sym∗ B( L B/A[1])≃
+⊕n⩾0
+Λn
+B
+L B/A[n] (= global sections of T X/S[−1]). In particular, the normal
+deformation D may be regarded as a geometric incarnation of the HKR
+filtration on Hochschild homology, which makes sense even for an arbitrary
+morphism X →S of derived schemes or Artin stacks. The precise relationship
+with the HKR filtration will be investigated in forthcoming work of the
+first-named author. See also [Mou].
+0.5.4. Generalizations. The fact that the normal deformation can be realized
+via Weil restriction along the zero section in A1 implies that it makes sense in
+anyreasonablegeometry. Followingthisobservation,Porta–YuandP.Steffens
+have studied analogues of the normal deformation in the context of derived
+k-analytic geometry (where k is the field of complex numbers or a non-
+archimedean field) and derived C∞-geometry (see [PY, Thm. 4.3] and [Ste,
+Ex. 4.2.4.3]). P. Scholze has also studied this construction in the context
+of liquid mathematics (with an intended application to virtual fundamental
+classesofmodulispacesofpseudo-holomorphiccurvesinsymplecticgeometry),
+see [Scho]. As another example, let us note that the normal deformation also
+makes sense in the context of spectral algebraic geometry, which is built out
+of connective E -ring spectra rather than animated commutative rings (see
+∞
+[SAG]),8Thefirst-namedauthorhasstudiednormaldeformationsandderived
+blow-ups for stacks internal to arbitrary derived algebraic contexts, in joint
+work with O. Ben-Bassat (see [BH]). He intends to pursue a generalization
+of the construction of virtual fundamental classes described in (0.4.1) to the
+abstract setup; this requires an algebraicity result for the normal deformation
+8In the context of spectral algebraic geometry, there are two versions of A1 (and G ):
+m
+the intrinsic or “smooth” affine line and the “flat” affine line, respectively (see e.g. [Kha1,
+§1.1]). The normal deformation formed using the smooth version defines a degeneration
+whose special fibre is the 1-shifted relative tangent bundle, while it is the flat version
+for which quasi-coherent sheaves on A1/G can be interpreted in terms of filtrations
+m
+(see [Mou, Thm. 4.8]). The normal deformation is thus most powerful in the setting of
+derived algebraic geometry, where the smooth affine line has been collapsed into the flat
+(= classical) one.
+
+[PAGE 13]
+DERIVED WEIL RESTRICTIONS 13
+as in Theorem 3.23. In forthcoming joint work with O. Ben-Bassat and
+J.Kelly, theideasdiscussedin(0.5.3)willbeusedtogiveauniformtreatment
+of HKR results in generalized geometries.
+0.6. Acknowledgments. AAK would like to thank Tasuki Kinjo, Hyeonjun
+Park, and Pavel Safronov for comments, questions, and suggestions related to
+this paper. He also thanks Bhargav Bhatt for suggesting the description via
+ring stacks in Subsect. 3.4, Chris Brav and Nick Rozenblyum for discussions
+about their forthcoming work mentioned in (0.5.2), and Tasos Moulinos for a
+discussion about his related work on formal deformation to the normal cone
+and the HKR filtration.
+AAK acknowledges support from the grants AS-CDA-112-M01 (Academia
+Sinica),NSTC110-2115-M-001-016-MY3,andNSTC112-2628-M-001-0062030.
+JH acknowledges support from the grant 2021.0287 (Knut and Alice Wal-
+lenberg Foundation) and the SFB 1085: Higher Invariants (project number
+224262486). JH and DR acknowledge support from the Göran Gustafsson
+Foundation (KTH/UU) and the Göran Gustafsson Foundation for Research
+in Natural Sciences and Medicine.
+1. Conventions and notation
+1.1. Derived stacks. We refer to [DAG, §5.1], [Toë, §5], [GR1, Chap. 2], or
+[Kha6, §8] for background on derived algebraic geometry.
+A derived stack is an étale sheaf of ∞-groupoids on the ∞-category of
+derived schemes. Any derived stack X is determined by its restriction to
+affines, i.e., by the functor R↦X(R)∶=X(Spec(R)) on animated commuta-
+tive rings. Unless otherwise specified, colimits and limits (in particular fibred
+products) will always be taken in the ∞-category dStk of derived stacks.
+We write pt ∶= Spec(Z) for the terminal object. We write dStk /X for the
+∞-category of derived stacks over a fixed derived stack X.
+Our specific conventions on algebraicity follow [Kha6, §8]. We give a brief
+summary for the reader’s convenience:
+AderivedstackX is0-Artin,oraderived algebraic space,ifithasschematic
+(−1)-truncated diagonal and there exists a derived scheme U and a morphism
+U ↠X which is étale and surjective (i.e., for any derived scheme V over X,
+the fibre U×X V ↠V is étale and surjective).
+For n > 0, a morphism f ∶ X → Y is (n−1)-representable if for every
+derived scheme V and every morphism V →Y, the fibred product X×Y V is
+(n−1)-Artin. An (n−1)-representable morphism f ∶ X → Y is smooth or
+smooth surjective, if for every derived scheme V and morphism V →Y, and
+every derived scheme U and smooth surjection U →X×Y V, the composite
+U →X×Y V →V has the respective property.9
+9For n>1 this works because U →X× V is automatically (n−2)-representable. For
+Y
+n=1 one defines the notion separately in the expected way.
+
+[PAGE 14]
+14 J.HEKKING,A.A.KHAN,ANDD.RYDH
+A derived stack X is n-Artin if it has (n−1)-representable diagonal and
+there exists a derived scheme U and a smooth surjective (automatically
+(n−1)-representable) morphism U ↠ X. A derived stack is Artin if it
+is n-Artin for some n, and a morphism is eventually representable if it is
+n-representable for some n.
+1.2. Quasi-coherentcomplexes. Forbackgroundonquasi-coherent,pseudo-
+coherent, and perfect complexes on derived stacks, see [DAG, §5.2], [GR1,
+Chap. 3], [Kha6, §8], or [Kha5, §1].
+We recall that for X = Spec(R) affine, QCoh(X) is equivalent to the
+derived ∞-category of R-modules. An R-module M is perfect if it can be
+built out of R under finite co/limits and direct summands. It is n-pseudo-
+coherent if there exists a perfect R-module M′ and a morphism M′ → M
+with n-connective fibre; moreover, M′ can be taken to be of Tor-amplitude
+⩽ n (see [SAG, Cor. 2.7.2.2]). We say that M is pseudo-coherent if it is
+n-pseudo-coherent for every integer n.10 A pseudo-coherent R-module is
+perfect if and only if it is of finite Tor-amplitude (see [HA, Prop. 7.2.4.23]).
+For a derived stack X, the stable ∞-category QCoh(X) of quasi-coherent
+complexes on X is the limit
+QCoh(X)≃ lim D(Γ(T,O T))
+←—
+(T,t)
+overpairs(T,t∶T →X)whereT isanaffinederivedschemeandD(Γ(T,O T))
+istheunboundedderived∞-categoryoftheanimatedringΓ(T,O T). Aquasi-
+coherent complex F on X is perfect, resp. pseudo-coherent, if each restriction
+F ∣T =t∗ ( F ) corresponds to a perfect, resp. pseudo-coherent O T -module. We
+write Perf(X)⊆QCoh(X) for the full subcategory of perfect complexes.
+We say F ∈QCoh(X) is n-connective, resp. locally eventually connective if
+each F ∣T is n-connective (resp. eventually connective) as an O T -module for
+every (T,t) as above. We say it is eventually connective if it is n-connective
+forsomeintegern. WewriteQCoh(X)⩾0 ⊆QCoh(X)forthefullsubcategory
+of connective (= 0-connective) quasi-coherent complexes.
+The rank of a perfect complex is its Euler characteristic. An invertible
+sheaf on X is a locally free sheaf of rank one, i.e., a perfect complex of
+Tor-amplitude [0,0] and of rank one. These are the ⊗-invertible objects of
+QCoh(X)⩾0 as in [SAG, Prop. 2.9.4.2]. (Contrast with [SAG, Def. 2.9.5.1].)
+1.3. Finiteness conditions. We say that a morphism of derived stacks
+f ∶ X → Y is locally of finite type if the induced morphism on classical
+truncations f
+cl
+∶X
+cl
+→Y
+cl
+is locally of finite type. It is locally homotopically
+of finite presentation if for any cofiltered system of affines {T α} over Y with
+limit T, the canonical map
+limMaps Y(T
+α
+,X)→Maps Y(T,X) (1.1)
+—→
+α
+10In[HA],pseudo-coherentiscalledalmostperfect. See[SAG,Rem.2.7.0.2,Cor.2.7.2.2]
+for the comparison.
+
+[PAGE 15]
+DERIVED WEIL RESTRICTIONS 15
+is invertible.11 Equivalently, for every affine V over Y, the base change
+X×Y V preserves filtered colimits when regarded as a functor from animated
+commutative O
+V
+-algebras to ∞-groupoids. For m⩾0, it is locally of finite
+presentation to order m if (1.1) is invertible for every cofiltered system
+of affines {T α} over Y where each O Tα is m-truncated and the transition
+maps induce monomorphisms on π . In particular, locally of finite type is
+m
+equivalent to locally of finite presentation to order 0. It is locally almost
+of finite presentation if it is locally of finite presentation to order m for
+all m ⩾ 0, or equivalently when every base change X×Y V to an affine V
+preserves filtered colimits when regarded as a functor from m-truncated
+animated commutative rings for every m [SAG, §17.4.1]. We will usually use
+the abbreviations locally hfp, locally fp to order m, and locally afp for the last
+three conditions, respectively.
+1.4. Coconnectiveandalmosttruncatedstacks. Following[GR1,Chap.2,
+§1.3], we define coconnectivity for derived stacks as follows. An affine derived
+scheme X = Spec(R) is k-coconnective if the animated commutative ring
+R is k-truncated. A derived stack X is k-coconnective if it belongs to the
+full subcategory generated under colimits by k-coconnective affines. It is
+eventually coconnective if it is k-coconnective for some k ⩾0.
+WesaythataderivedstackX isalmostn-truncated12ifitsendsk-truncated
+animated rings R to (n+k)-truncated ∞-groupoids X(R).13 We say that
+a morphism f ∶X →Y is almost n-truncated if for every derived scheme V
+over Y, the fibre X×Y V is almost n-truncated.
+Any n-representable morphism is almost n-truncated; in particular, any
+n-Artin X is almost n-truncated (see [GR1, Cor. 4.3.4]). Conversely, if X
+is m-Artin for some m ⩾ n, then it is n-Artin if and only if it is almost
+n-truncated.14
+1.5. Cotangentcomplexes. Acotangentcomplex foramorphismf ∶X →Y
+of derived stacks is a locally eventually connective quasi-coherent complex
+L
+X/Y
+∈QCoh(X), determined uniquely by the following universal property.
+For any morphism u ∶ U → X and connective quasi-coherent complex
+F ∈QCoh(U)⩾0 , let Der U(X/Y;F ) denote the ∞-groupoid of derivations of
+11In [SAG], the term locally of finite presentation is used instead. We prefer not to use
+this terminology because, when restricted to classical schemes or stacks, this condition
+is much stronger than the classical notion of finite presentation. See [Kha6, Rem. 8.7.5,
+Thm. 8.7.6].
+12We warn the reader that derived stacks are rarely n-truncated as objects of the
+∞-category dStk (in the sense of [HTT, §5.5.6]), even when they are almost n-truncated.
+13Thisimpliesmoregenerallythatthe∞-groupoidMaps(Y,X)is(n+k)-truncatedfor
+any k-coconnective derived stack Y. Indeed, write Y as a colimit of k-coconnective affines
+and observe that (n+k)-truncatedness of ∞-groupoids is stable under limits.
+14One reduces inductively to the fact that a derived 1-Artin stack is 0-Artin (a derived
+algebraic space) if and only if its classical truncation is, hence if and only if it is almost
+0-truncated (see e.g. [SP, Tag 04SZ]).
+
+[PAGE 16]
+16 J.HEKKING,A.A.KHAN,ANDD.RYDH
+f at U with values in F, i.e., dashed arrows making the solid arrow diagram
+commute:
+u
+U X
+f
+U[ F ] Y
+where U ↪U[ F ]∶=Spec U( O U ⊕ F ) denotes the trivial square-zero extension.
+Then there are isomorphisms
+Maps QCoh(U)(u∗L
+X/Y
+,F )≃Der U(X/Y;F ), (1.2)
+functorial in u∶U →X and F ∈QCoh(U)⩾0 .
+Equivalently, consider the cartesian fibration
+QCoh
+/Y
+→dStk
+/Y
+correspondingtothepresheafQCoh(−)∶dStko
+/Y
+p →Cat
+∞
+. ObjectsofQCoh
+/Y
+are pairs (U,F ) where U ∈ dStk /Y and F ∈ QCoh(U), and morphisms
+(U′,F′ )→(U,F ) are pairs
+(u∶U′ →U in dStk, ϕ∶u∗F → F′ in QCoh(U′ )).
+Then we have isomorphisms
+Maps
+QCoh
+((U,F ),(X,L X/Y))≃Maps Y(U[ F ],X), (1.3)
+/Y
+functorial in pairs (U,F ) with F connective.
+An n-representable morphism of derived stacks admits a (−n)-connective
+and (−1)-pseudo-coherent cotangent complex. A morphism of derived Artin
+stacks f ∶ X → Y is locally hfp if and only if (a) the induced morphism
+on classical truncations f cl ∶ X cl → Y cl is locally of finite presentation, and
+(b) L is perfect.
+X/Y
+1.6. Properties of morphisms. A morphism of derived stacks f ∶X →Y
+is étale, smooth, or quasi-smooth if it is locally hfp and admits a relative
+cotangent complex L
+X/Y
+which vanishes, is perfect of Tor-amplitude ⩽0, or
+perfect of Tor-amplitude ⩽1, respectively. This notion of smoothness agrees
+with the one for eventually representable morphisms used in Subsect. 1.1.
+An eventually representable morphism f ∶X →Y is of Tor-amplitude ⩽n
+if for every derived scheme V over Y and every derived scheme U and smooth
+morphism U → X×Y V, the composite f 0 ∶ U → V is of Tor-amplitude ⩽ n
+as a morphism of derived schemes; that is, f
+0
+∗ ∶QCoh(V)→QCoh(U) sends
+k-coconnective complexes to (k+n)-coconnective complexes. We say that f
+is of finite Tor-amplitude if it is of Tor-amplitude ⩽n for some n, and flat if
+it is of Tor-amplitude ⩽0.
+A 1-representable morphism is proper if the induced morphism on classical
+truncations is proper. Similarly, a representable morphism is finite or a closed
+immersion if it is so on classical truncations.
+
+[PAGE 17]
+DERIVED WEIL RESTRICTIONS 17
+1.7. G -actions. We explain our conventions for G -actions on A1 and
+m m
+derived vector bundles.
+Consider the derived stack classifying invertible sheaves
+( L ∈Pic),
+i.e., the functor sending a derived scheme S to the ∞-groupoid Pic(S) of
+invertible sheaves on S. This is the classifying stack BG m =[pt/G m] of the
+multiplicative group G m . We write O (1)∈QCoh(BG m) for the tautological
+(universal) invertible sheaf. Under the equivalence between quasi-coherent
+complexes on BG and Z-graded quasi-coherent complexes on pt, this
+m
+corresponds (by convention) to O ∈QCoh(pt) in degree −1. See e.g. [Bha2,
+2.2.1].
+Next consider the derived stack classifying pairs
+( L ∈Pic, σ ∶ L → O )
+where L is an invertible sheaf and σ ∶ L → O is an O-linear homomorphism.
+We denote it by Θ; it can be thought of as the total space of the tautological
+line bundle on BG , i.e.,
+m
+Θ≃V BGm ( O (1))≃Spec BGm (Sym∗ O
+BGm
+( O (1))). (1.4)
+We often write [0] ∶ BG m ↪ Θ for the zero section, which is the universal
+virtual Cartier divisor (see Subsect. 3.1). It is identified with the zero locus
+of the tautological cosection
+σ ∶ O Θ(1)→ O Θ (1.5)
+on Θ, which is the universal cosection classified by the identity on Θ. Equiv-
+alently, Θ is the stack quotient of A1 by the action of G by scaling with
+m
+weight −1. We always write t−1 for the coordinate of A1 = Spec(Z[t−1 ]),
+which is in homogeneous degree −1. Under the equivalence between quasi-
+coherent complexes on Θ and filtered quasi-coherent complexes on pt, σ
+corresponds to the inclusion (t−1 )Z[t−1 ]⊆Z[t−1 ]. See e.g. [Bha2, 2.2.5].
+Note that there is a canonical isomorphism of cotangent complexes
+L
+Θ
+≃[0]∗( L
+BGm
+), (1.6)
+where [0]∶BG
+m
+→Θ is the zero section. Indeed, under the standard formula
+for the cotangent complex of a quotient stack (see e.g. [Kha6, Ex. 8.6.5]),
+(1.6) becomes the isomorphism
+Fib( O Θ(1)—→ σ O Θ)≃[0]∗ O
+BGm
+[−1]
+coming from the exact triangle O Θ(1)→ O
+Θ
+→[0]∗( O
+BGm
+).
+Finally, given a quasi-coherent complex E ∈QCoh(X) on a derived stack
+X, consider the derived stack over X classifying pairs
+( L ∈Pic, ϕ∶ E → L )
+where L is an invertible sheaf and ϕ∶ E → L is an O-linear homomorphism. In
+terms of the derived vector bundle E ∶=V X( E ) classifying cosections E → O
+
+[PAGE 18]
+18 J.HEKKING,A.A.KHAN,ANDD.RYDH
+(see App. B), this is the quotient stack
+[E/G m]=[V X( E )/G m]≃V X×BGm ( E (−1)). (1.7)
+where G m acts by scaling with weight 1. Here we have written E (n) ∶=
+E ⊠ O (n) ∈ QCoh(X × BG m) for n ∈ Z; under the equivalence between
+QCoh(X ×BG m) and Z-graded objects of QCoh(X), this corresponds to
+viewing E in homogeneous degree −n. Unless otherwise specified, any derived
+vector bundle E over a derived stack X is regarded with the weight 1 scaling
+action.15
+2. Weil restrictions
+In this section, we introduce the functor of (derived) Weil restriction along
+a morphism of derived stacks h∶S →T.
+2.1. Definitions. The base change functor
+h∗ ∶dStk
+/T
+→dStk
+/S
+, (Y →T)↦(Y ×S →S) (2.1)
+T
+admits both left and right adjoints. The left adjoint h is given by
+♯
+h
+h ♯(X →S)=(X →S —→T). (2.2)
+The right adjoint h , called Weil restriction, sends a derived stack X over S
+∗
+to the derived stack h ∗(X →S) over T given by the functor of points
+h ∗(X →S)∶(U →T)↦X(U×S →S). (2.3)
+T
+We will usually write h ∗(X)∶=h ∗(X →S) when there is no risk of confusion.
+Note that h ∗(S)≃T and that, more generally, h
+∗
+preserves limits by virtue
+of being a right adjoint.
+The counit of the adjunction is a canonical S-morphism
+ε∶h ∗(X)×S →X. (2.4)
+T
+When h∶S →T is a flat morphism of classical stacks, and X is a classical
+stack over S, h ∗(X) is the classical Weil restriction. Otherwise, h ∗(X) will
+typically not be classical, nor will its classical truncation be the classical Weil
+restriction. This is because, in general, U ×T S ≠U × c T lS even if U is classical.
+2.2. Mapping stacks. Given derived stacks X and Y over a derived stack
+S, the derived mapping stack Maps S(X,Y) over S is determined by the
+isomorphisms
+Maps S(U,Maps S(X,Y))≃Maps S(U×X,Y), (2.5)
+S
+functorial in U ∈dStk
+/S
+. We have the following tautological description of
+the Weil restriction:
+15The exception is the vector bundle A1 over pt discussed above, which we always
+regard with weight −1 scaling action. We always write the quotient stack as Θ (following
+Halpern–Leistner) rather than [A1/G ] though, to avoid confusion.
+m
+
+[PAGE 19]
+DERIVED WEIL RESTRICTIONS 19
+Proposition 2.1. Let h∶S →T be a morphism of derived stacks. Then for
+every X ∈dStk
+/S
+, there is a canonical cartesian square
+h ∗(X) Maps T(S,X)
+h ∗(S)≃T
+idS
+Maps T(S,S),
+where the lower and upper horizontal arrows correspond under (2.5) to the
+identity id
+S
+∶S →S and the counit ε∶h ∗(X)×T S →X, respectively.
+Conversely, mapping stacks can also be described as Weil restrictions:
+Proposition 2.2. Let X and Y be derived stacks over a derived stack S.
+Then there is a canonical isomorphism
+Maps S(X,Y)≃h ∗(X×Y →X)
+S
+of derived stacks over S, where h∶X →S is the structural morphism.
+Proof. Consider the commutative diagram
+h ∗(X×S Y) Maps S(X,X×S Y) Maps S(X,Y)
+h
+S Maps S(X,X) Maps S(X,S),
+where the left-hand square is as in Proposition 2.1 and the right-hand square
+is cartesian because Maps S(X,−) preserves limits. Since the lower horizontal
+composite is an isomorphism, it follows that the upper horizontal composite
+is also an isomorphism. □
+2.3. Base change. We record some base change properties of the Weil
+restriction along h∶S →T. The first is immediate from the definition:
+Lemma 2.3. Denote by h′ ∶S′ →T′ the base change of h along a morphism
+T′ →T. For every derived stack X over S, there is a canonical isomorphism
+h ∗(X)×T′ ≃h′ ∗(X×S′ )
+T S
+of derived stacks over T′.
+From this we deduce:
+Corollary 2.4. Denotebyh′ ∶S′ →T′ thebasechangeofhalongamorphism
+T′ →T. Given a morphism X 1 →X 2 over S and a morphism f ∶T′ →h ∗(X 2)
+over T, corresponding to a morphism f♭ ∶S′ →X
+2
+over S, the square
+h′ ∗(X 1×X2,f♭ S′ ) h′ ∗(S′ )≃T′
+f
+h ∗(X 1) h ∗(X 2)
+is cartesian.
+
+[PAGE 20]
+20 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Proof. Since h′ preserves limits, it preserves fibre products:
+∗
+h′ ∗(X 1×X2 S′ )≃h′ ∗(X 1×S S′ )
+h′
+∗
+(X
+×
+2
+× SS′)
+h′ ∗(S′ )
+which by Lemma 2.3 equals:
+h ∗(X 1)×T T′ × T′ ≃h ∗(X 1) × T′. □
+h∗(X2 )× TT′ h∗(X2 )
+2.4. Morphisms of finite presentation.
+Proposition 2.5. Let h ∶ S → T be a morphism of derived stacks and
+f ∶X
+1
+→X
+2
+a morphism over S. Then we have:
+(i) If h is quasi-compact quasi-separated and representable and f is locally
+hfp, then h ∗(f)∶h ∗(X 1)→h ∗(X 2) is locally hfp.
+(ii) If h is quasi-compact quasi-separated, representable, and of finite Tor-
+amplitude, andf islocallyafp, thenh ∗(f)∶h ∗(X 1)→h ∗(X 2)islocally
+afp.
+Proof. ItwillsufficetoshowthatforeveryaffineT′ andeverymorphismT′ →
+h ∗(X 2), the base change h ∗(X 1)×h∗(X2 ) T′ → T′ has the claimed property.
+By Corollary 2.4 we may replace T by T′, h by h′ ∶S′ ∶=S×T T′ →T′, and f
+by f′ ∶X 1×X2 S′ →S′, and thereby assume that T is affine and X 2 =S.
+Let {Y α}α be a cofiltered system of affines over h ∗(S) ≃ T with limit Y.
+Assume either that (a) X is locally hfp over S, or (b) X is locally afp over
+S, h∶S →T is of Tor-amplitude ⩽d, and there exists an integer n such that
+each O is n-truncated. The map
+Yα
+limMaps T(Y
+α
+,h ∗(X))→Maps T(Y,h ∗(X))
+—→
+α
+is identified by adjunction with the map
+limMaps S(Y α×S,X)→Maps S(Y ×S,X). (2.6)
+—→ T T
+α
+We will say that S is good (for {Y α}α ) if (2.6) is invertible. More generally,
+S′ over S is good if
+limMaps S(Y α×S′,X)→Maps S(Y ×S′,X) (2.7)
+—→ T T
+α
+is invertible. The claim will follow if we show that S is good.
+The proof is a standard Mayer–Vietoris argument using the following
+observation:
+(∗) Suppose given an étale morphism V → S which is an isomorphism
+away from an open U ⊆S. If U, V, and U×S V are good, then so is
+S.
+
+[PAGE 21]
+DERIVED WEIL RESTRICTIONS 21
+By Nisnevich descent16 for the assignment S ↦dStk
+/S
+, we have
+Maps S(Y ×S,X)≃Maps S(Y ×U,X) × Maps S(Y ×V,X)
+T T Maps
+S
+(Y × TU× SV,X) T
+and similarly for each Y in place of Y. Since filtered colimits commute with
+α
+finite limits, (∗) follows.
+We begin with the affine case. If S is affine, {Y α×T S}α is a cofiltered
+system of affines over S with limit Y ×T S. Thus if X is locally hfp over S,
+then (2.6) is invertible so S is good. In the locally afp case, the assumptions
+imply that each Y α×T S has (n+d)-truncated structure sheaf. Thus the
+assumption that X is locally afp over S implies that (2.6) is invertible, hence
+S is good.
+Next suppose that S is a quasi-compact and separated algebraic space. By
+[SAG, Thm. 3.2.3.1] there exists a filtration by opens ∅=U 0 ⊆U 1 ⊆⋯⊆U n =
+S, together with affine schemes V
+i
+and étale morphisms v
+i
+∶V
+i
+→U
+i
+invertible
+away from U i−1 (for 1 ⩽ i ⩽ n). We refer to the data (U i ,V i ,v i)0⩽i⩽n as a
+scallop decomposition by affines, and argue by induction on the length n.
+For n⩽1 this is the affine case proven above. Assume n>1 and that any S
+admitting a length n−1 scallop decomposition by affines is good. The scallop
+decomposition (U i ,V i ,v i)0⩽i⩽n−1 for U n−1 base changes along V n →U n =S to
+a scallop decomposition
+(U i×V n ,V i×V n ,v i×V n)0⩽i⩽n−1
+S S S
+for U n−1×S V n ≃U n−1×Un V n . Since S is separated, the canonical morphism
+V i×S V n ↪ V i×V n is a closed immersion, hence V i×S V n is affine. Thus by
+the induction hypothesis, V n , U n−1 , and U n−1×Un V n are each good, so by
+claim (∗) we conclude that U
+n
+=S is good.
+Finally, consider the case of a general qcqs derived algebraic space S. We
+argue by induction as in the separated case, replacing the role of affines by
+separated schemes. We thus consider scallop decompositions by separated
+schemes, i.e., (U i ,V i ,v i)0⩽i⩽n where V i are only assumed to be separated
+schemes. Such exist by [SAG, Thm. 3.4.2.1], and we choose one.17 Now V
+n
+is separated, U
+n−1
+admits a length n−1 scallop decomposition by separated
+schemes, and(arguingasabove)U n−1×Un V n alsoadmitsalengthn−1scallop
+decomposition by separated schemes. Indeed, since S has separated diagonal,
+V i×S V n is a separated scheme. We thus conclude by claim (∗) again. □
+2.5. Morphisms of finite Tor-amplitude.
+Proposition 2.6. Let h∶S →T be an eventually representable morphism of
+derived stacks and f ∶X
+1
+→X
+2
+an almost n-truncated18 morphism over S. If
+h is of Tor-amplitude ⩽d, then h ∗(X 1)→h ∗(X 2) is almost (n+d)-truncated.
+16To be precise, we are appealing to Nisnevich excision in the sense of [Kha1, 2.2.5]; by
+[Kha1, Thm. 2.2.6], Nisnevich excision is equivalent to Nisnevich descent, and S↦dStk
+/S
+satisfies even fpqc descent.
+17In fact, V can still be taken affine, but we need to allow scallop decompositions with
+i
+V separated in the induction step.
+i
+18See Subsect. 1.4; for example, any n-representable morphism is almost n-truncated.
+
+[PAGE 22]
+22 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Note that Proposition 2.6 is obvious when h is affine. For the general case
+we will use the following lemma.
+Lemma 2.7. Let h ∶ S → T be an eventually representable morphism of
+derived stacks. If h is of Tor-amplitude ⩽ d, then for any k-coconnective
+derived stack V over T, the fibre V ×T S is (k+d)-coconnective.
+Proof. Since pulling back along h preserves colimits, we may assume that
+V = SpecR where R is k-truncated. By replacing h with the base change
+along V →T, we may also assume that V =T is affine so that S is m-Artin.
+Let S 0 ↠ S be a smooth surjection where S 0 is a disjoint union of
+affine schemes. Then S 0 is (k +d)-coconnective by definition. Let S n ∶=
+S 0×S S 0×S⋯×S S 0 . If all the S n , for n⩾0, are (k+d)-coconnective, then so
+is their colimit S.
+If S is 1-Artin with affine diagonal, then each S will be a disjoint union of
+n
+affine schemes and hence (k+d)-coconnective, so the argument above shows
+that S is (k+d)-coconnective. If S is 1-Artin with separated diagonal, then
+each S will have affine diagonal (since separated algebraic spaces have affine
+n
+diagonal) and hence be (k+d)-coconnective by the previous case. If S is 1-
+Artinwitharbitrarydiagonal,theneachS willhaveseparateddiagonal(since
+n
+algebraic spaces have separated diagonal) and hence be (k+d)-coconnective
+by the previous case.
+We now argue by induction for the case of m-Artin S. Since S has
+(m−1)-representable diagonal, each S
+n
+will be (m−1)-Artin and hence
+(k+d)-connective by the inductive hypothesis. We conclude that S is (k+d)-
+connective. □
+Proof of Proposition 2.6. By base change it is enough to show that if T is
+affine, S is a derived Artin stack over T such that h ∶ S → T is of Tor-
+amplitude ⩽d, and X is an almost n-truncated derived stack over S, then
+h ∗(X) is almost (n+d)-truncated. Note that h ∗(X) is given by the functor
+of points
+V ↦Maps T(V,h ∗(X))≃Maps S(V ×S,X). (2.8)
+T
+If V is k-coconnective, then V ×T S is (k+d)-coconnective by Lemma 2.7.
+Hence the assumption that X is almost n-truncated yields that (2.8) is
+(k+d+n)-truncated. As V varies among k-coconnectives, this shows that
+h ∗(X) is almost (n+d)-truncated. □
+2.6. Representable étale morphisms. In this paragraph we will study
+Weil restrictions in the special case of representable étale morphisms.
+Theorem 2.8. Let h∶S →T be a proper representable morphism of derived
+stacks. Foranyrepresentableétalemorphismf ∶X
+1
+→X
+2
+overS,theinduced
+morphism h ∗(f)∶h ∗(X 1)→h ∗(X 2) is representable and étale. Moreover, if
+f is an open immersion, then h ∗(f) is an open immersion.
+
+[PAGE 23]
+DERIVED WEIL RESTRICTIONS 23
+The proof of Theorem 2.8 will involve a brief detour on the theory of
+nonabelianétalesheavesonderivedalgebraicspaces. Givenaderivedalgebraic
+space S, let dSpc
+/S
+denote the ∞-category of derived algebraic spaces over S
+and S
+´et
+the full subcategory spanned by U ∈dSpc
+/S
+with U →S étale. The
+inclusion u ∶ S ´et ↪ dSpc /S is continuous with respect to the étale topology
+and, under the identification Shv(dSpc /S) ≃ dStk /S , gives rise to a pair of
+adjoint functors
+u∗ ∶Shv(S ´et)→dStk /S , u ∗ ∶dStk /S →Shv(S ´et)
+where u is restriction along u and u∗ is the unique colimit-preserving functor
+∗
+sending the sheaf h S(U) represented by U ∈ S ´et to the sheaf on dSpc /S
+represented by U. Moreover, u∗ is fully faithful, so in particular
+Γ(U,u∗F )≃Maps(u∗h S(U),u∗F )≃Γ(U,F ) (2.9)
+for every F ∈Shv(S ´et) and U ∈S ´et .
+Theorem 2.9. Let S be a derived algebraic space. Then a sheaf on S is
+´et
+representable if and only if it is discrete (i.e., takes values in sets).
+Proof. By derived invariance of the étale site, we may assume that S is
+classical. In this case, S is the classical étale site (consisting of underived
+´et
+algebraic spaces étale over S), and the claim is proven in [Art, Ch. VII,
+§1]19. □
+Definition 2.10. Given a sheaf of sets F ∈Shv(S ´et), it follows from Theo-
+rem2.9thatthereexistsauniquederivedalgebraicspaceX ∈S
+´et
+representing
+F on S ´et . By (2.9), the derived stack u∗ ( F )∈dStk /S is then also represented
+by X. We call X the espace étalé of F (compare [Art, Ch. VII, Def. (1.3)]).
+Construction 2.11. Givenamorphismofderivedalgebraicspacesh∶S →T,
+there is an adjoint pair of functors
+h
+´e
+∗
+t
+∶Shv(T ´et)→Shv(S ´et), h
+´et,∗
+∶Shv(S ´et)→Shv(T ´et).
+The right adjoint h ´et,∗ is restriction along h−1 ∶ T ´et → S ´et and the left
+adjoint h
+´e
+∗
+t
+is the unique colimit-preserving functor sending the sheaf h T(V)
+represented by V ∈ T ´et to the sheaf represented by V ×T S ∈ S ´et . There is
+a canonical isomorphism h∗u∗ ≃ u∗h ´e ∗ t , since both are the unique colimit-
+preserving functor Shv(T ´et) → dStk /S sending h T(V) to the derived stack
+V ×T S. By adjunction, we also have u ∗ h ∗ ≃h ´et,∗ u ∗ .
+Theorem 2.12 (Proper base change). Let h∶S →T be a proper morphism
+of derived algebraic spaces. Then the canonical natural transformation
+u∗h ´et,∗ — u — ni → t h ∗ h∗u∗h ´et,∗ ≃h ∗ u∗h ´e ∗ t h ´et,∗ — co — u — ni → t h ∗ u∗
+is invertible on discrete sheaves.
+19Under a noetherian assumption which only is used to ensure that the sheaf is repre-
+sented by a quasi-separated algebraic space. Our algebraic spaces are not required to be
+quasi-separated.
+
+[PAGE 24]
+24 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Proof. It will suffice to show that for every discrete F ∈Shv(S ´et) and every
+a∶T′ →T ∈dSpc
+/T
+the induced map
+Γ(T′,u∗h
+´et,∗(
+F ))→Γ(T′,h
+∗
+u∗
+(
+F
+))
+is invertible. Let b∶S′ →S and h′ ∶S′ →T′ denote the base changes of a and
+h. Using (2.9), the left hand side is identified with
+Γ(T′,a∗u∗h ´et,∗( F ))≃Γ(T′,a ´e ∗ t h ´et,∗( F ))
+and the right hand side with
+Γ(S′,b∗u∗ ( F ))≃Γ(S′,b ´e ∗ t( F ))=Γ(T′,h ´e ′ t,∗ b ´e ∗ t( F )).
+It is thus enough to prove that the canonical map a ´e ∗ t h ´et,∗( F )→h ´e ′ t,∗ b ´e ∗ t( F ) is
+invertible. By derived invariance of the étale site, we may replace all derived
+algebraic spaces in sight by their classical truncations. Now the statement
+follows from the classical nonabelian proper base change theorem of [SGA4,
+Exp. XII, Thm. 5.1(i)] (which generalizes to algebraic spaces by Chow’s
+lemma for algebraic spaces, see [SP, Tag 0DG0]). □
+Proof of Theorem 2.8. Let f ∶ X 1 → X 2 be a representable étale morphism
+overS. ItwillsufficetoshowthatforeveryaffineT′ andeverymorphismT′ →
+h ∗(X 2), the base change h ∗(X 1)×h∗(X2 ) T′ → T′ has the claimed property.
+By Corollary 2.4 we may replace T by T′, h by h′ ∶S′ ∶=S×T T′ →T′, and
+f by f′ ∶ X 1×X2 S′ → S′, and thereby assume that T is affine and X 2 = S.
+Then S is a derived algebraic space and X ∶=X
+1
+is a derived algebraic space,
+étale over S, so by Theorem 2.12 we have
+h ∗(X)≃h ∗(u∗h S(X))≃u∗h ´et,∗(h S(X)).
+It follows from Theorem 2.9 that h ∗(X) is represented by the espace étalé of
+h ´et,∗(h S(X))∈Shv(T ´et).
+Since h preserves monomorphisms (as it preserves fibred products), the
+∗
+case of open immersions follows from that of representable étale morphisms.
+□
+2.7. Effective epimorphisms. Thefollowingresultsaretheonlyingredients
+in the proof of Theorem C which require the assumption that h is finite
+and not just sharp (see App. A). We recall that finite morphisms are proper
+representable by assumption.
+Proposition 2.13. Let h∶S →T be a finite morphism. Let p∶U →X be a
+locallyhfpmorphismofderivedstacksoverS. Ifpisaneffectiveepimorphism
+intheétaletopology,thensoistheinducedmorphismh ∗(p)∶h ∗(U)→h ∗(X).
+In particular, it implies that h ∗(p) is surjective.
+Proof. Since p is locally hfp, so is h ∗(p)∶h ∗(U)→h ∗(X) by Proposition 2.5.
+To show that h ∗(p) is an effective epimorphism, it will thus suffice to show
+that for every local ring R which is strictly henselian and every morphism
+a∶Spec(R)→h ∗(X), the base change
+h ∗(U) × Spec(R)→Spec(R)
+h∗(X)
+
+[PAGE 25]
+DERIVED WEIL RESTRICTIONS 25
+admits a section. By Corollary 2.4, this is identified with the morphism
+h′ ∗(U ×S′ )→h′ ∗(S′ )≃Spec(R)
+X
+where S′ ∶= S×T Spec(R), h′ ∶ S′ → Spec(R) denotes the base change of h,
+and a♭ ∶S′ →X is the S-morphism corresponding to a.
+Since h′ is finite, each connected component S′ of S′ is strictly henselian.
+i
+Since p is an effective epimorphism, each U×X S i ′ → S i ′ admits a section.
+These give rise to a section of U×X S′ →S′, whence by functoriality a section
+of h′ ∗(U×X S′ )→h′ ∗(S′ ) as required. □
+Lemma 2.14. Let h∶S →T be a finite morphism. Let (U α)α∈I be a small
+collection of derived stacks over S. Let U J =∐α∈J U α for every J ⊆I. Then
+{h ∗(U J)→h ∗(U I)}J⊆I,Jfinite
+is a Zariski covering family.
+Proof. For every J the morphism h ∗(U J) → h ∗(U I) is an open immersion
+(Theorem 2.8), so it remains to show that
+∐ h ∗(U J)→h ∗(U I)
+J
+is surjective. It will suffice to show that for every field κ and morphism
+a∶T′ =Spec(κ)→h ∗(U I), the base change (Corollary 2.4)
+∐ h′ ∗(U J × S′ )→h′ ∗(S′ )≃Spec(κ)
+J
+UI
+admits a section, where h′ ∶ S′ → T′ denotes the base change of h. Since
+S′ is finite over T′ = Spec(κ), the set ∣S′ ∣ is finite. Thus a♭ (∣S′ ∣) ⊆ ∣U I∣
+lies in ∣U J∣ for some finite subset J, i.e., U J×UI S′ ≃ S′ and in particular
+h′ ∗(U J×UI S′ )≃h′ ∗(S′ ). □
+Corollary 2.15. Let h ∶ S → T be a finite morphism. Let X be a derived
+stack over S and {U α → X}α∈I a collection of locally hfp morphisms such
+that
+∐α∈I
+U
+α
+→X is an effective epimorphism in the étale topology. Then
+the locally hfp morphism
+p∶
+∐
+h ∗(U J)→h ∗(X)
+Jfinite
+is an effective epimorphism in the étale topology, where U J ∶=∐α∈J U J .
+Proof. Combine Proposition 2.13 and Lemma 2.14. □
+2.8. Cotangent complexes; étale and smooth morphisms. In this
+paragraph we discuss cotangent complexes of derived Weil restrictions. In
+the context of spectral algebraic geometry, a special case of this computation
+is obtained using a slightly different argument in [SAG, §19.1.3].20
+20This is not exactly true (except in characteristic zero), since loc. cit. works with the
+“topological” cotangent complex rather than the “algebraic” one; see [SAG, §25.3.5] for a
+discussion of the difference. Thus Proposition 2.16 combined with Example A.7 yields an
+analogue of [SAG, Prop. 19.1.4.3] for the algebraic cotangent complex.
+
+[PAGE 26]
+26 J.HEKKING,A.A.KHAN,ANDD.RYDH
+The computation of the cotangent complex of a Weil restriction will make
+use of the notion of sharpness introduced in Appendix A. We recall in
+particular that for a sharp morphism f, the pull-back of quasi-coherent
+sheaves f∗ admits a left adjoint f satisfying base change (Remark A.3).
+♯
+Proposition 2.16. Let h∶S →T be a sharp morphism of derived stacks and
+f ∶ X 1 → X 2 a morphism of derived stacks over S. Consider the following
+commutative diagram:
+h′
+h ∗(X 1)×T S h ∗(X 1)
+ε p (2.10)
+h
+X S T,
+1
+where ε is the counit of the adjunction. If f admits a cotangent complex
+L X1 /X2 , and h′ ♯ ε∗ ( L X1 /X2 ) is locally eventually connective, then
+L
+h∗(X1 )/h∗(X2 )
+=h′
+♯
+ε∗
+(
+L
+X1 /X2 )
+is a cotangent complex for h ∗(f)∶h ∗(X 1)→h ∗(X 2).
+Proof. For every morphism V → h ∗(X 1) with V affine and every F ∈
+QCoh(V)⩾0 , consider the commutative diagram
+U
+hV
+V
+v
+u
+h′
+h ∗(X 1)×T S h ∗(X 1)
+ε
+h
+X S T
+1
+where both squares are cartesian. It will suffice to demonstrate functorial
+isomorphisms
+Maps QCoh(V)(v∗h′
+♯
+ε∗L
+X1 /X2
+,F )≃Der V(h ∗(X 1)/h ∗(X 2);F ).
+By adjunction, the right-hand side is identified with
+Der U(X 1/X 2 ;h∗ V( F )).
+Similarly, the left-hand side is identified with
+Maps QCoh(V)(h V,♯ u∗L X1 /X2 ,F )≃Maps QCoh(U)(u∗L X1 /X2 ,h∗ V F )
+by the base change formula (A.2) and adjunction. Now the claim follows by
+the universal property of L . □
+X1 /X2
+Corollary 2.17. Let h ∶ S → T be an afp proper representable morphism
+which is of Tor-amplitude ⩽d and universally of cohomological dimension ⩽e.
+If f ∶ X 1 → X 2 is a morphism of derived stacks over S admitting a perfect
+cotangent complex of Tor-amplitude [a,b], then h ∗(X 1) → h ∗(X 2) admits
+the cotangent complex
+L h∗(X1 )/h∗(X2 ) ≃h′ ∗(ε∗ ( L X1 /X2 )⊗p∗ω S/T),
+
+[PAGE 27]
+DERIVED WEIL RESTRICTIONS 27
+where the notation is as in (2.10) and ω S/T =h! ( O T) is the dualizing complex.
+Moreover,L
+h∗(X1 )/h∗(X2 )
+isperfectofTor-amplitude[a−d,b+e]. Inparticular,
+if f is étale, then so is h ∗(f)∶h ∗(X 1)→h ∗(X 2). Similarly, if e=0 and f is
+smooth, resp. quasi-smooth, then so is h ∗(f).
+Proof. ByExampleA.7, themorphismhissharpandh′ ♯(−)≃h′ ∗(−⊗p∗ω S/T).
+By Lemma A.5, the complex h′ ♯(ε∗ ( L X1 /X2 )) is perfect of Tor-amplitude
+[a−d,b+e] and by Proposition 2.16 this is a cotangent complex for h ∗(X 1)→
+h ∗(X 2). For the last claims it suffices to note that h
+∗
+preserves locally hfp
+morphisms by Proposition 2.5. □
+Corollary 2.18. Let h∶S →T be a finite morphism of finite Tor-amplitude.
+For any étale morphism X
+1
+→X
+2
+over S which is representable by n-Deligne–
+Mumford stacks, the induced morphism h ∗(X 1)→h ∗(X 2) is representable
+by n-Deligne–Mumford stacks.
+Proof. By Corollary 2.4 we may assume that T is affine and X
+2
+=S. If n=0,
+thenX ∶=X
+1
+isanétalealgebraicspaceoverS andh ∗(X)isanétalealgebraic
+space over T by Theorem 2.8. Take n>0 and assume the statement known
+for n−1. Given an n-Deligne–Mumford stack X étale over S, choose an étale
+surjection p∶U ↠X where U is an algebraic space. By the n=0 case, h ∗(U)
+isanalgebraicspace. ByCorollary2.17andProposition2.13,h ∗(U)→h ∗(X)
+is an étale surjection. Since X has (n−1)-representable étale diagonal, the
+diagonal h ∗(X)→h ∗(X×S X)≃h ∗(X)×T h ∗(X) is (n−1)-representable by
+the induction hypothesis. Thus h ∗(X) is n-Deligne–Mumford. □
+2.9. Derived vector bundles and zero loci. Let E ∈QCoh(S) be a quasi-
+coherent complex on a derived stack S. We denote by V S( E )→S the derived
+stack of cosections E → O, see Appendix B. See Appendix A for the notion of
+sharp morphisms and the notation h .
+♯
+Proposition 2.19. Let h ∶ S → T be a sharp morphism. Then for every
+quasi-coherent complex E ∈ QCoh(S), there is a canonical isomorphism
+h ∗(V S( E ))≃V T(h ♯( E )) over T.
+Proof. For every T′ ∈dStk
+/T
+we have a canonical isomorphism
+Maps T(T′,V T(h ♯( E )))≃Maps QCoh(T′)(h ♯( E )∣T′ ,O T′)
+≃Maps QCoh(T′)(h′ ♯( E ∣S′),O T′) (by (A.2))
+≃Maps QCoh(S′)( E ∣S′ ,O S′)
+≃Maps S(S′,V S( E ))≃Maps T(T′,h ∗(V S( E )))
+functorial in T′ where h′ ∶S′ →T′ is the base change of h. □
+Corollary 2.20. Let h∶S →T be a qcqs 1-representable morphism which
+is universally of finite cohomological dimension, and sharp of Tor-amplitude
+⩽d. Let X be a derived stack over S and E ∈Perf(X) a perfect complex of
+Tor-amplitude [a,b]. Then the morphism h ∗(V X( E ))→h ∗(X) is:
+
+[PAGE 28]
+28 J.HEKKING,A.A.KHAN,ANDD.RYDH
+(i) affine if a⩾d.
+(ii) (d−a)-representable if a<d.
+Proof. It will suffice to show that for every affine T′ and every morphism
+T′ → h ∗(X), the base change h ∗(V X( E ))×h∗(X) T′ → T′ has the claimed
+property. By Corollary 2.4 we may thus assume that X =S. By Lemma A.5,
+the complex h ♯( E ) is perfect and (a−d)-connective. The result follows by
+Proposition 2.19 and Theorem B.4. □
+Corollary 2.21. Let h∶S →T be an afp proper representable morphism of
+finite Tor-amplitude. Then for every perfect complex E ∈Perf(S), there is a
+canonical isomorphism h ∗(V S( E ))≃V T(h ∗( E∨ ) ∨ ) over T.
+Proof. Combine Proposition 2.19 with Example A.7. □
+LetE ∈QCoh(X)beaquasi-coherentcomplexonaderivedstackX. Given
+a cosection of E, i.e., a morphism s∶ E → O X in QCoh(X), the (derived) zero
+locus of s is defined by the cartesian square
+Z X
+s
+X 0 V X( E ),
+where s is the section of V X( E )→X corresponding to the cosection under
+(B.1).
+Proposition 2.22. Let h∶S →T be a sharp morphism of Tor-amplitude ⩽d
+whichisqcqsandrepresentable. LetX beaderivedstackoverS,E ∈Perf(X)
+a perfect complex of Tor-amplitude [a,b], and s∶ E → O X a cosection with
+zero locus Z → X. If a ⩾ d (resp. a < d), then h ∗(Z) → h ∗(X) is a closed
+immersion (resp. (d−a−1)-representable).
+Proof. Since h preserves limits, we have a cartesian square
+∗
+h ∗(Z) h ∗(X)
+h∗(s)
+h ∗(X)
+h∗(0)
+h ∗(V X( E )).
+By functoriality, the lower horizontal arrow is a section of the morphism
+h ∗(V X( E )) → h ∗(X). By Corollary 2.20, the latter is affine when a ⩾ d
+and (d−a)-representable otherwise; any section of it is therefore a closed
+immersion,resp.(d−a−1)-representable. Bybasechange,theupperhorizontal
+arrow has the same property. □
+3. Normal deformations
+3.1. Virtual Cartier divisors. Recall the following definition from [KR]:
+
+[PAGE 29]
+DERIVED WEIL RESTRICTIONS 29
+Definition 3.1. Let S be a derived stack. A virtual Cartier divisor on S is a
+closed immersion D ↪S which is quasi-smooth of relative virtual dimension
+−1. That is, it is hfp with conormal complex L D/S[−1]∈QCoh(D) perfect
+of Tor-amplitude [0,0] and of rank 1.
+For any virtual Cartier divisor i∶D↪S, there is a canonical exact triangle
+O S(−D)→ O S →i ∗( O D)
+in QCoh(S), where O S(−D) is locally free of rank one. Let O D(−D) ∶=
+i∗ ( O S(−D)) denote the restriction and O D(D) ∶= O D(−D) ⊗−1 the inverse.
+The conormal complex of D ↪S is given by
+L D/S[−1]≃ O D(−D)
+and its relative dualizing complex is
+ω D/S ∶=i! ( O S)≃ O D(D)[−1].
+See [Kha3, §§4.1–4.2].
+When S is a derived scheme, a closed immersion D ↪S is a virtual Cartier
+divisor if and only if there exists, Zariski-locally on S, a cartesian square
+D S
+f
+pt 0 A1.
+In other words, it is locally of the form
+Spec(A//f)↪Spec(A)
+forsomeanimatedringAandsomef ∈A, whereA//f isthe“derivedquotient”
+as in [KR, 2.3.1]. For a general S, a closed immersion D ↪ S is a virtual
+Cartier divisor if and only if for every (affine) derived scheme S and every
+morphism T → S, the base change D×S T ↪ T is a virtual Cartier divisor.
+See [KR, Prop. 2.3.8].
+For any virtual Cartier divisor D ↪S, there exists (globally) a cartesian
+square
+D S
+f
+[0]
+BG Θ,
+m
+where Θ is as in (1.4), [0] denotes the zero section, and D →BG
+m
+classifies
+the invertible sheaf O D(−D).
+More precisely, write VCart(S) for the ∞-groupoid of virtual Cartier
+divisors on S; as S varies, this defines a derived stack VCart. The morphism
+Θ→VCart,
+classifying the virtual Cartier divisor [0]∶BG
+m
+→Θ, is invertible (see [KR,
+Prop. 3.2.6]).
+
+[PAGE 30]
+30 J.HEKKING,A.A.KHAN,ANDD.RYDH
+3.2. Normal deformations.
+Definition 3.2. Let f ∶ X → Y be a morphism of derived stacks. Given a
+derived stack S over Y, a virtual Cartier divisor on S over f is the data of a
+virtual Cartier divisor D on S together with a commutative square
+D
+iD
+S
+(3.1)
+f
+X Y.
+We write D X/Y(S →Y) for the ∞-groupoid of virtual Cartier divisors on S
+over f. As S varies among derived schemes over Y, this defines a derived
+stack D over Y.
+X/Y
+Example 3.3. When f is the identity of X, we have D
+X/X
+≃X ×Θ.
+By construction, D is equipped with a universal virtual Cartier divisor
+X/Y
+N over f:
+X/Y
+N iN D
+X/Y X/Y
+(3.2)
+f
+X Y.
+This is classified by a morphism D
+X/Y
+→Θ together with a cartesian square
+N iN D
+X/Y X/Y
+(3.3)
+[0]
+BG Θ,
+m
+or equivalently
+N iN D
+X/Y X/Y
+(3.4)
+[0]
+Y ×BG
+m
+Y ×Θ.
+Note that over Y ×Θ, the functor of points of D X/Y is as follows: for S ∈
+dStk Y×Θ , classifying a virtual Cartier divisor D ↪S, a morphism S → D X/Y
+over Y ×Θ is given by a morphism D→X over Y together with the datum
+of a commutative square of the form (3.1).
+The datum of the cartesian square (3.4) is equivalently that of a cartesian
+square
+N
+iN
+D
+X/Y X/Y
+(3.5)
+Y 0 Y ×A1
+of derived stacks with G -actions, where G acts trivially on Y and by
+m m
+scaling with weight −1 on A1. Here N X/Y = N X/Y ×BGm {0} by definition,
+so that N X/Y ≃[N X/Y /G m]. Likewise for D X/Y = D X/Y ×BGm {0}.
+
+[PAGE 31]
+DERIVED WEIL RESTRICTIONS 31
+Definition 3.4. The normal deformation of a morphism of derived stacks
+f ∶X →Y is the derived stack D
+X/Y
+over Y ×A1 together with its canonical
+G -action.
+m
+3.3. Description via Weil restrictions.
+Proposition 3.5. Let f ∶X →Y be a morphism of derived stacks. There is
+a canonical G -equivariant21 isomorphism
+m
+f
+D
+X/Y
+≃0 ∗(X —→Y)
+of derived stacks over Y ×A1, where 0∶Y →Y ×A1 is the zero section. In
+particular, there is a canonical isomorphism
+D X/Y ≃[0]∗(X ×BG m — f — ×i → d Y ×BG m)
+of derived stacks over Y ×Θ, where [0]∶Y ×BG
+m
+→Y ×Θ.
+Proof. It will suffice to show the second statement. The functor of points
+of the right-hand side is given as follows: given S ∈dStk
+Y×Θ
+, classified by a
+virtual Cartier divisor D ↪S, we have
+Maps Y×Θ(S,[0]∗(X ×BG m →Y ×BG m))≃Maps Y×BGm (D,X ×BG m)
+≃Maps Y(D,X)
+where D is regarded over Y via the composite D ↪S →Y. But this is also
+the functor of points of D
+X/Y
+over Y ×Θ. □
+From Proposition 2.2 we deduce:
+Corollary 3.6. Let f ∶X →Y be a morphism of derived stacks. There is a
+canonical G -equivariant isomorphism
+m
+D X/Y ≃Maps Y×A1(Y,X ×A1 )
+over Y ×A1, or equivalently
+D
+X/Y
+≃Maps Y×Θ(Y ×BG
+m
+,X ×Θ)
+over Y ×Θ.
+3.4. Description via ring stacks. Onecandescribethenormaldeformation
+D through an intermediate ring stack.
+X/Y
+Construction 3.7. Let R →Θ denote the vector bundle stack
+R ∶=V Θ( R ), where R =Fib( O Θ — σ → ∨ O Θ(−1))
+and σ∨ is the dual of the tautological cosection (1.5) on Θ. In other words,
+R is the quotient of the linear morphism V Θ( O (−1))→V Θ( O ) induced by
+σ∨. For a derived stack Y, we also set R Y ∶=Y × R.
+21Note that by functoriality of Weil restrictions, 0 (X → Y) inherits a canonical
+∗
+G -action such that the projection to Y ×A1 is G -equivariant.
+m m
+
+[PAGE 32]
+32 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Unravelling definitions, we find that as a functor (Aff /Y×Θ) op →Grpd ∞ ,
+R is given by the assignment
+Y
+(Spec(A)—→ a Y ×Θ)↦B○
+where Spec(B)↪Spec(A) is the virtual Cartier divisor classified by a, and
+B○ denotes the underlying ∞-groupoid of B.22 In particular we may regard
+R as a functor valued in animated rings, i.e., a “derived ring stack”, via
+Y
+[KR, Lem. 3.2.8].
+Proposition 3.8. For every morphism of derived stacks f ∶X →Y, there is
+a canonical isomorphism of derived stacks
+D X/Y(−)≃X( R Y(−)).
+Proof. Given Spec(A)→Y ×Θ, recall that the corresponding virtual Cartier
+divisor is defined by
+∗
+Spec(B)∶=Spec(A) × Y ×BG m ≃[0] (Spec(A)),
+Y×Θ
+where [0]∶Y ×BG
+m
+→Y ×Θ is the zero section. Thus we have canonical
+functorial isomorphisms
+Maps Y×Θ(Spec(A),[0]∗(X ×BG m))
+≃Maps
+Y×BGm
+(0∗Spec(A),X ×BG m)≃X(B)
+and the claim follows. □
+Remark 3.9. Consider the variant of R where V( O (−1)) is replaced by its
+formal completion V( O (−1)) ∧ along the zero section, i.e., the quotient stack
+of the linear morphism
+V Θ( O (−1)) ∧ →V Θ( O ).
+This recovers the ring stack
+GdR,+
+which controls Hodge-filtered algebraic
+a
+de Rham cohomology in characteristic zero. In particular, taking Y =pt for
+simplicity, the formal completion of the normal deformation
+( D X/pt) ∧ X×Θ ,
+along Df ∶X ×Θ→ D
+X/pt
+recovers the filtered de Rham stack of Simpson,
+which degenerates the de Rham stack XdR to the Hodge stack XHodge =
+[BT X/G m] ∧; see the discussion in (0.5.2).23 We refer to [Bha2, §2.3] for
+an introduction to this circle of ideas, which go back to Simpson [Sim, §5].
+See also Drinfeld [Dri], Bhatt–Lurie [BL], and [Bha2, §5.3] for an analogous
+construction in prismatic cohomology, called the Cartier–Witt stack.
+22Note that V (O(−1))(SpecA)=O (1), and B is the cofibre of the map O (1)→A
+Θ A A
+classifying a.
+23We are following the notation and terminology of [Bha2]. In Simpson’s paper [Sim],
+the stacks XdR,+ and XHodge were denoted X and X , respectively.
+Hod Dol
+
+[PAGE 33]
+DERIVED WEIL RESTRICTIONS 33
+3.5. Description as a right adjoint. The constructions D and D
+X/Y X/Y
+areclearlyfunctorialinmorphismsX →Y. Inparticular,givenacommutative
+diagram
+X′
+f′
+Y′
+p q (3.6)
+f
+X Y,
+there is a canonical G -equivariant morphism
+m
+Dq ∶D
+X′/Y′
+→D
+X/Y
+over Y. It factors as the composite
+Dq ∶D X′/Y′ — d → q D X/Y ×Y′ — qD →D X/Y (3.7)
+Y
+where q
+D
+is the base change of q ∶Y′ →Y, and the morphism
+dq ∶D
+X′/Y′
+→D
+X×
+Y
+Y′/Y′
+≃D
+X/Y
+Y
+×Y′
+over Y′ is induced by functoriality.
+Proposition 3.5 admits the following reformulation, where Arr( C ) denotes
+the ∞-category of morphisms in an ∞-category C.
+Corollary 3.10.
+(i) The assignment (X → Y) ↦ D X/Y determines a right adjoint to the
+functor
+dStk
+/Θ
+→Arr(dStk)
+that sends a derived stack S over Θ to the induced morphism D ∶=
+S×Θ BG
+m
+→S.
+(ii) The assignment (X → Y) ↦ D X/Y determines a right adjoint to the
+functor
+dStk
+/A1
+→Arr(dStk)
+that sends a derived stack S over A1 to the induced morphism D ∶=
+S×A1{0}→S.
+(iii) The assignment (X → Y) ↦ (D X/Y → Y ×A1 ) determines a right
+adjoint to the derived zero-fibre functor
+0∗ ∶Arr(dStk /A1)→Arr(dStk),
+that sends a morphism X → Y over A1 to the induced morphism
+X×A1{0}→Y ×A1{0}.
+Corollary 3.11. The functor (X →Y)↦D
+X/Y
+preserves limits.
+3.6. Base change properties. We record the basic properties of the normal
+deformation.
+Proposition 3.12. For every cartesian square (3.6), the G -equivariant
+m
+morphism over Y ×A1
+dq ∶D
+X′/Y′
+→D
+X/Y
+×Y′
+Y
+
+[PAGE 34]
+34 J.HEKKING,A.A.KHAN,ANDD.RYDH
+is invertible.
+Corollary 3.13. Given morphisms f ∶ X → Y and g ∶ Y → Z, there is a
+canonical G -equivariant isomorphism
+m
+D X/Y ≃D X/Z × Y ×A1
+D
+Y/Z
+over A1.
+Proof. The square
+f g○f
+(X —→Y) (X ——→Z)
+id g
+(Y —→Y) (Y —→Z)
+is cartesian in Arr(dStk). □
+Corollary 3.14. For any commutative square (3.6), there is a canonical
+G -equivariant cartesian square
+m
+D D
+X′/X×
+Y
+Y′ X′/Y′
+dq
+X×Y Y′ ×A1 D X/Y ×Y Y′
+over Y′ ×A1.
+Proof. The bottom arrow is equivalent to D
+X× YY′/X× YY′
+→D
+X× YY′/Y′
+. □
+3.7. The normal bundle and the conormal complex. Let f ∶X →Y be
+a morphism of derived stacks. We revisit the universal virtual Cartier divisor
+over f (3.2). The normal bundle of f is the derived stack
+N X/Y ∶=D X/Y ×{0}≃0∗0 ∗(X —→ f Y) (3.8)
+A1
+with its canonical G
+m
+-action, where 0∶Y →Y ×A1 is the zero section and
+the isomorphism is Proposition 3.5.
+We denote the quotient stack by N
+X/Y
+∶=[N
+X/Y
+/G m], so that
+N X/Y ≃ D X/Y ×BG m ≃[0] ∗ [0]∗(X ×BG m — f — ×i → d Y ×BG m), (3.9)
+Θ
+where [0]∶Y ×BG
+m
+→Y ×Θ is the zero section.
+By construction, the normal bundle is equipped with canonical morphisms
+v ∶N
+X/Y
+→Y, [v]∶ N
+X/Y
+→Y ×BG
+m
+. (3.10)
+Via the adjunction counit 0∗0
+∗
+→id, these in fact lift to canonical morphisms
+π ∶N
+X/Y
+→X, [π]∶ N
+X/Y
+→X ×BG
+m
+. (3.11)
+We also have the inclusions
+i N ∶N X/Y ↪D X/Y , iN ∶ N X/Y ↪ D X/Y (3.12)
+
+[PAGE 35]
+DERIVED WEIL RESTRICTIONS 35
+exhibiting N as the tautological virtual Cartier divisor on D , i.e., the
+X/Y X/Y
+universal one over f.
+Definition3.15. Iff admitsacotangentcomplex,thentheconormalcomplex
+of f is the shifted cotangent complex N X/Y ∶= L X/Y[−1].
+When f admits a cotangent complex, the normal bundle can be described
+in terms of the conormal complex. We recall the notation V X(−) from
+Appendix B.
+Proposition 3.16. If f ∶ X → Y admits a cotangent complex L X/Y , then
+there is a canonical G -equivariant isomorphism
+m
+N X/Y ≃V X( N X/Y)
+of derived stacks over X. In particular, there is a canonical isomorphism
+N X/Y ≃[V X( N X/Y)/G m]≃V X×BGm ( N X/Y(−1))
+over X ×BG
+m
+.
+Proof. Denote by 0 the left adjoint to 0∗ (2.2). The adjunction formula for
+♯
+the pair (0∗0 ♯ ,0∗0 ∗) reads, for every derived scheme S and morphism S →Y,
+Maps Y(S,N X/Y)≃Maps Y(S[ O S[1]],X), (3.13)
+up to identifying N X/Y with 0∗0 ∗(X → Y), and the trivial square zero-
+extension S[ O S[1]] (see Subsect. 1.5) with
+0∗0 ♯(S →Y)≃S×(0 × 0).
+A1
+Moreover, the isomorphism (3.13) commutes with the respective forgetful
+maps to Maps(S,X), where on the left-hand side we post-compose with the
+counit 0∗0
+∗
+→id and on the right-hand side we pre-compose with the unit
+id→0∗0
+♯
+.
+Now given a derived scheme S with a morphism s∶S →X, we compute:
+Maps X(S,V X( N X/Y))≃Maps QCoh(S)(s∗L X/Y ,O S[1])
+≃Fib(Maps Y(S[ O S[1]],X)→Maps(S,X))
+≃Fib(Maps Y(S,N X/Y)→Maps(S,X)),
+≃Maps X(S,N X/Y).
+where both fibres are taken at the point determined by s∶S →X. The first
+isomorphism is the universal property of V X(−) (see App. B), the second
+is the universal property of L (1.2), the third is (3.13), and the last is
+X/Y
+tautological. These are functorial as (S,s) varies and we obtain the canonical
+isomorphism N X/Y ≃V X( N X/Y).
+We can take G -equivariance into account as follows. The G -equivariant
+m m
+refinement of (3.13) reads
+Maps
+Y×BGm
+(S,N X/Y)≃Maps
+Y×BGm
+(S[ O S(1)[1]],X ×BG m).
+
+[PAGE 36]
+36 J.HEKKING,A.A.KHAN,ANDD.RYDH
+This implies as above that for every derived scheme S with a morphism
+S →X ×BG
+m
+, we have
+Maps X×BGm (S,V X×BGm ( L X/Y ⊠ O (−1)[−1]))≃Maps X×BGm (S,N X/Y),
+whence the claim. □
+Recall the functoriality of the normal deformation from Subsect. 3.5. This
+gives rise to the following functoriality for the normal bundle. Given a
+commutative diagram
+X′
+f′
+Y′
+p q
+f
+X Y,
+there is an induced morphism
+Nq ∶N X′/Y′ — d → q N X/Y ×Y′ — qN →N X/Y (3.14)
+Y
+where q
+N
+is the base change of q ∶Y′ →Y and the morphism
+dq ∶N
+X′/Y′
+→N
+X×
+Y
+Y′/Y′
+≃N
+X/Y
+Y
+×Y′
+over Y′ is induced by functoriality. There is by construction a cartesian
+square
+N D
+X′/Y′ X′/Y′
+Nq Dq
+N D .
+X/Y X/Y
+Example 3.17. Given morphisms X →Y →Z, Corollary 3.13 yields
+N X/Y ≃N X/Z × Y ≃N X/Z × X.
+N Y/Z N Y/Z × Y X
+When X → Y and Y → Z admit cotangent complexes, this recovers the
+transitivity triangle for cotangent complexes via Proposition 3.16.
+3.8. The deformation diagram. For any morphism f ∶X →Y, the mor-
+phisms
+id f id
+(X —→X)→(X —→Y)→(Y —→Y)
+induce by functoriality, under the G m -equivariant isomorphisms D X/X ≃
+X ×A1, D
+Y/Y
+≃Y ×A1, canonical G
+m
+-equivariant morphisms
+X ×A1 — D —→ f D X/Y →Y ×A1 (3.15)
+over A1.
+
+[PAGE 37]
+DERIVED WEIL RESTRICTIONS 37
+Taking fibres over 0 and G , respectively, we get a commutative diagram
+m
+of cartesian squares of derived stacks with G -action
+m
+X 0 X ×A1 X ×G
+m
+0 Df f×id
+N
+X/Y
+iN D
+X/Y
+Y ×G
+m
+(3.16)
+v u
+Y 0 Y ×A1 Y ×G
+m
+.
+In the left-hand column we have used the canonical isomorphisms N
+X/X
+≃X
+andN
+Y/Y
+≃Y; recall alsothatv factorsthroughtheprojectionπ ∶N
+X/Y
+→X
+(3.11). In the right-hand column we use Proposition 3.5 and base change for
+the Weil restriction (Lemma 2.3).
+Taking quotient stacks, we get the commutative diagram of cartesian
+squares
+[0]
+X ×BG
+m
+X ×Θ X
+[0] Df f
+N iN D Y (3.17)
+X/Y X/Y
+[v] [u]
+[0]
+Y ×BG
+m
+Y ×Θ Y,
+where we have used the decoration [] to indicate the induced morphism on
+G
+m
+-quotients, and Df ∶=[Df].
+3.9. Cotangent complex. Let f ∶X →Y be a morphism of derived stacks.
+Specializing Corollary 2.17, we obtain the following description of the cotan-
+gent complex of the normal deformation:
+Proposition 3.18. If f admits a perfect cotangent complex L , then the
+X/Y
+canonical morphisms
+L
+D
+X/Y
+/Y×Θ
+→iN,∗( L
+N
+X/Y
+/X×BGm
+), (3.18)
+L
+D /Y
+→iN,∗( L
+N
+/X). (3.19)
+X/Y X/Y
+are invertible.
+Proof. The projection [π] ∶ N X/Y → X ×BG m (3.11) is the derived vec-
+tor bundle associated with the perfect complex L
+X×BGm /Y×BGm
+(−1)[−1]
+(Proposition 3.16), so we have
+L
+N
+X/Y
+/X×BGm
+≃[π] ∗L
+X×BGm /Y×BGm
+(−1)[−1].
+Under this identification, (3.18) is the isomorphism
+L
+D
+X/Y
+/Y×Θ
+≃iN,∗([π] ∗L
+X×BGm /Y×BGm
+(−1)[−1]),
+
+[PAGE 38]
+38 J.HEKKING,A.A.KHAN,ANDD.RYDH
+obtained by applying Corollary 2.17 for the Weil restriction of [f] ∶ X ×
+BG m → Y × BG m along the inclusion [0] ∶ Y × BG m ↪ Y × Θ. Note
+that [0]♯(−) ≃ [0]∗(−⊗ O (−1)[−1]) by Example A.8, since the dualizing
+complex ω
+BGm /Θ
+is given by O (−1)[−1] since we regard Θ as the dual of the
+tautological line bundle over BG .
+m
+For the second isomorphism (3.19), consider the commutative diagram
+N iN D
+X/Y X/Y
+[π]
+[v] [u]
+[f] [0]
+X ×BG
+m
+Y ×BG
+m
+Y ×Θ
+q
+p
+f
+X Y
+where the notation is as in (3.17), with p and q the projections, and both
+squares are cartesian. We have a morphism of exact triangles
+[u] ∗L
+Y×Θ/Y
+L
+D /Y
+L
+D /Y×Θ
+X/Y X/Y
+(3.19) (3.18)
+iN,∗[π] ∗ ( L X×BGm /X) iN,∗( L N
+X/Y
+/X) iN,∗( L N
+X/Y
+/X×BGm ).
+The left-hand vertical arrow is the isomorphism
+iN,∗[π] ∗ ( L X×BGm /X)≃iN,∗[π] ∗ [f] ∗ ( L Y×BGm /Y)
+≃[u] ∗ [0]∗( L Y×BGm /Y)
+≃[u]
+∗L
+Y×Θ/Y
+,
+where the last identification follows from (1.6). It follows that (3.19) is also
+invertible, as claimed. □
+3.10. Closed immersions. Recall that for a closed immersion of classical
+algebraic stacks i∶X →Y with ideal sheaf I, the classical Rees algebra and
+its extended version are the N-graded and Z-graded O -algebras
+Y
+♡R X/Y ∶= ⊕ In ⋅tn, ♡Re X x / t Y ∶= ⊕ In ⋅tn, (3.20)
+n⩾0 n∈Z
+respectively, where In ∶= O Y for n ⩽ 0. The relative spectrum of ♡Re X x / t Y
+defines the classical deformation to the normal cone.
+For a closed immersion of derived stacks f ∶ X → Y, we use the normal
+deformation to define analogues of (3.20). We begin with the following
+affineness result:24
+Theorem 3.19 (Hekking). For any closed immersion of derived stacks f ∶
+X ↪ Y, the morphism u ∶ D X/Y → Y ×A1 is affine. In particular, the
+24If f ∶X→Y is just an affine morphism, one can show that u∶D →Y ×A1 is still
+X/Y
+affine in the sense of nonconnective derived algebraic geometry; see [BH, Thm. 4.6].
+
+[PAGE 39]
+DERIVED WEIL RESTRICTIONS 39
+canonical G -equivariant morphism
+m
+D X/Y →Spec Y×A1(u ∗ O D X/Y )
+is invertible.
+Proof. Since D is stable under base change in Y, we may reduce to the
+X/Y
+case where Y is a derived scheme, treated in [Hek, Thm. 6.3.3]. □
+Inthenotationof(3.16),thestructuresheafofD determinesacanonical
+X/Y
+G m -equivariant quasi-coherent O Y×A1 -algebra25 u ∗( O D
+X/Y
+) by push-forward
+along u∶D
+X/Y
+→Y ×A1. This may be regarded equivalently as a Z-graded
+quasi-coherent O Y[t−1 ]-algebra, where t−1 denotes the coordinate of A1.26
+Definition 3.20. The extended Rees algebra Rext is the Z-graded quasi-
+X/Y
+coherent O Y[t−1 ]-algebra determined by the G
+m
+-equivariant quasi-coherent
+O Y×A1 -algebra u ∗( O D
+X/Y
+).
+We denote by R X/Y ∶=( Re X x / t Y )⩾0 the N-graded algebra consisting of only
+thecomponentsofnonnegativedegrees. WhenX =Spec(B)andY =Spec(A)
+are affine, we also write Rext and R .
+B/A B/A
+Proposition 3.21. Let f ∶X ↪Y be a closed immersion of derived stacks.
+Then we have:
+(i) The canonical homomorphism O Y[t−1 ] → Re X x / t Y is an isomorphism in
+degrees ⩽0.
+(ii) The N-graded quasi-coherent π 0( O Y)-algebra π 0( R X/Y) is generated
+in degree 1.
+(iii) Let I ∈ QCoh(Y) denote the fibre of O Y → f ∗( O X). Then the canon-
+ical morphism ( R X/Y)1 ≃ ( Re X x / t Y )1 → O Y induces an isomorphism
+(
+R
+X/Y)1 ≃
+I.
+Proof. When Y (and hence X) is a derived scheme, these properties were
+proven in [Hek, §6]. Since the claims are local on Y, the general case
+follows. □
+25A quasi-coherent O -algebra, where S=Spec(R) is affine, is an animated R-algebra.
+S
+One extends the notion to derived stacks by limits, as in Subsect. 1.2. The assignment
+sendingarelativelyaffine(f ∶X→S)tothequasi-coherentO -algebraf (O )determines
+S ∗ X
+an equivalence of ∞-categories, inverse to the relative spectrum functor A↦Spec (A).
+S
+There exists a nonconnective version of this notion (see [Rak, §4]), but we will not use it
+here.
+26See [Hek, §3] or [BH, Prop. 3.39] for the equivalence in the derived setting between
+Z-graded quasi-coherent algebras and G -equivariant quasi-coherent algebras.
+m
+
+[PAGE 40]
+40 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Corollary 3.22. For any closed immersion of derived stacks f ∶ X ↪ Y,
+there are canonical isomorphisms
+Re X x / t Y ⊗O Y [t−1] O Y[t,t−1 ]≃ O Y[t,t−1 ], (3.21)
+Re X x / t Y ⊗O Y [t−1] O Y[t−1 ]/(t−1 )≃f ∗ Sym∗ O X ( N X/Y). (3.22)
+of Z-graded algebras over O Y[t,t−1 ] and O Y[t−1 ]/(t−1 )≃ O Y , respectively.
+Proof. Since u is affine (Theorem 3.19), u in particular satisfies the base
+∗
+change formula (see [SAG, Cor. 3.4.2.2]). The claimed isomorphisms are the
+base change isomorphisms for the cartesian squares in Subsect. 3.8. □
+3.11. Algebraicity. Our main result about the normal deformation reads
+as follows:
+Theorem 3.23. Let f ∶X →Y be a morphism, locally of finite type, between
+derived stacks. If f is n-representable, then the normal deformation D is
+X/Y
+(n+1)-representable over Y. In particular, if X and Y are Artin, then so is
+D .
+X/Y
+We will prove Theorem 3.23 in Subsect. 6.2 as an application of Theo-
+rem 6.1.
+3.12. Functoriality: finite presentation, smoothness and surjectivity.
+Given a commutative diagram
+X′
+f′
+Y′
+p q (3.23)
+f
+X Y,
+the deformation diagram (3.16) for f′ factors through a G -equivariant
+m
+cartesian diagram
+i′ j′
+N
+X′/Y′
+D D
+X′/Y′
+D Y′ ×G
+m
+(3.24)
+Nq Dq q×id
+N
+X/Y
+iD
+D
+X/Y
+jD
+Y ×G
+m
+.
+In this subsection we will study some properties of the morphism D X′/Y′ →
+D that are inherited from those of p, q and/or Nq. We recall the
+X/Y
+factorization
+Dq ∶D X′/Y′ — d → q D X/Y ×Y′ — qD →D X/Y
+Y
+from (3.7).
+Proposition 3.24 (Finite presentation). If p∶X′ →X and q ∶Y′ →Y are
+locally afp (resp. locally hfp), then so is Dq ∶D
+X′/Y′
+→D
+X/Y
+.
+
+[PAGE 41]
+DERIVED WEIL RESTRICTIONS 41
+Proof. If q is locally afp (resp. hfp), then so is its base change q . Hence
+D
+it is enough to consider dq ∶D X′/Y′ →D X/Y ×Y Y′ ≃D X×
+Y
+Y′/Y′ . Replacing
+(3.23) by the square
+X′
+f′
+Y′
+(p,f′)
+X×Y Y′ f× Y Y′ Y′,
+where the left-hand vertical arrow is locally afp (resp. hfp) because X′ and
+X×Y Y′ are both locally afp (resp. hfp) over X, we may assume that Y′ =Y
+and show that D
+X′/Y
+→D
+X/Y
+is locally afp (resp. hfp). By definition, this is
+the morphism of Weil restrictions 0 ∗(p)∶0 ∗(X′ →Y)→0 ∗(X →Y), where
+0∶Y →Y ×A1. Since p∶X′ →X is locally afp (resp. hfp), the claim follows
+from Proposition 2.5. □
+Proposition 3.25. Suppose p ∶ X′ → X is locally hfp and q ∶ Y′ → Y is
+invertible. If p is an effective epimorphism in the étale topology, then so is
+Dq ∶D
+X′/Y′
+→D
+X/Y
+. In particular, it is surjective.
+Proof. Without loss of generality we may assume q =id
+Y
+. By definition, Dq
+is the morphism of Weil restrictions 0 ∗(p)∶0 ∗(X′ →Y)→0 ∗(X →Y), where
+0∶Y →Y ×A1. Hence it is an effective epimorphism by Proposition 2.13. □
+Proposition 3.26. If p ∶ X′ → X and q ∶ Y′ → Y are locally afp, and q
+and Nq ∶N
+X′/Y′
+→N
+X/Y
+have relative cotangent complexes perfect of Tor-
+amplitude [a,b], then Dq ∶ D X′/Y′ → D X/Y is locally afp and has relative
+cotangent complex perfect of Tor-amplitude [a,b]. In particular, if q and Nq
+are smooth (resp. quasi-smooth), then so is Dq.
+Proof. By Proposition 3.24, Dq is locally afp. In particular, its relative cotan-
+gentcomplexL ispseudo-coherent(see[SAG, Cor.17.4.2.2]). Wemaythus
+Dq
+apply [SAG, Cor. 6.1.4.7] to conclude that L
+Dq
+is of Tor-amplitude ⩽b, since
+it is fibrewise so by (3.24) and the assumptions. By [HA, Prop. 7.2.4.23(4)]
+we conclude that L is perfect. Applying [SAG, Cor. 6.1.4.7] again, we
+Dq
+similarly conclude that the dual of L
+Dq
+is of Tor-amplitude ⩽−a since it is
+fibrewise so. Thus, L
+Dq
+is of Tor-amplitude [a,b]. □
+Remark 3.27 (Smoothness). If p and q are both smooth, then so is Nq ∶
+N X′/Y′ → N X/Y . In particular, Proposition 3.26 implies that Dq is also
+smooth in this case. To see this, recall that Nq is the composite
+N
+X′/Y′
+→N
+X/Y
+×X′ →N
+X/Y
+.
+X
+As a base change of p, the second arrow is smooth. The first arrow is a
+morphism of derived vector bundles over X′ with fibre N ; since
+X′/X×
+Y
+Y′
+X′ →X×Y Y′ is quasi-smooth (as source and target are both smooth over
+X), the latter is a vector bundle stack, hence smooth over X′.
+Proposition 3.28 (Surjectivity). Suppose that f and f′ are locally of finite
+type and eventually representable. If p and q are smooth, surjective, and
+eventually representable, then so is Dq ∶D
+X′/Y′
+→D
+X/Y
+.
+
+[PAGE 42]
+42 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Proof. Since Dq is smooth by Remark 3.27 and eventually representable by
+Theorem 3.23, it will suffice to show that it is surjective, or equivalently,
+that Dq is surjective on κ-valued points where κ is separably closed. Let
+S =Spec(κ) be the spectrum of a separably closed field and let y ∶S →D
+X/Y
+be a morphism. This corresponds to a virtual Cartier divisor
+D
+iD
+S
+x y
+f
+X Y
+over f ∶X →Y. It suffices to show that there exists:
+(a) a morphism x′ ∶D →X′ lifting x,
+(b) a morphism y′ ∶S →Y′ lifting y,
+(c) a virtual Cartier divisor over f′ ∶X′ →Y′ lifting i
+D
+∶D ↪S.
+NotethatDiseitheremptyorthetrivialsquare-zeroextensionSpec(κ⊕κ[1]),
+depending on whether it is cut out by a unit or 0∈ O
+S
+. In the former case,
+the claim follows from the surjectivity of q ∶ Y′ ↠ Y on κ-valued points.
+Otherwise, we argue as follows. The point x ∈ X(κ⊕κ[1]) restricts to a
+κ-valued point x 0 ∈ X(κ), which by surjectivity of p ∶ X′ (κ) → X(κ) lifts
+to x′ 0 ∈ X′ (κ). Put y′ ∶= f′ ○x′ 0 ∈ Y′ (κ). Write z ∶ S → D for the canonical
+section of i . Since p is smooth and eventually representable we may then
+D
+find a unique diagonal lift as in the following diagram:
+x′
+S =Spec(κ) 0 X′
+x′
+z p
+x
+D =Spec(κ⊕κ[1]) X
+by the universal property of the cotangent complex of p. Now in the diagram
+S =Spec(κ)
+y′
+Y′
+δ
+z q
+f○x
+D =Spec(κ⊕κ[1]) Y,
+bothδ =y′ ○i
+D
+andδ =f′ ○x′ arepossiblediagonallifts. Byuniquenessofsuch
+lifts, there exists a homotopy y′ ○i
+D
+≃f′ ○x′. We thus have a commutative
+square
+D
+iD
+S
+x′ y′
+X′
+f′
+Y′
+which defines the desired virtual Cartier divisor over f′. □
+Remark 3.29. Proposition 3.28 gives a useful description of the normal de-
+formation. Namely, with notation as in the statement, D is the geometric
+X/Y
+
+[PAGE 43]
+DERIVED WEIL RESTRICTIONS 43
+realization of the simplicial diagram
+⋯ → → → D X′× XX′/Y′× Y Y′ ⇉D X′/Y′ .
+Indeed, we have D X′× XX′/Y′×
+Y
+Y′ ≃D X′/Y′×D
+X/Y
+D X′/Y′ (and similarly for n-
+foldfibredproducts)andDq ∶D
+X′/Y′
+→D
+X/Y
+issmoothandsurjective, hence
+an effective epimorphism. Moreover, if X and Y are derived n-Artin stacks,
+we may choose X′ → Y′ to be a closed immersion of schemes (Lemma 5.8
+below),inwhichcaseD canbedescribedasinSubsect.3.10andtheother
+X′/Y′
+terms in the simplicial presentation are normal deformations of (n−1)-Artin
+stacks.
+3.13. Functoriality: properness and excessive squares. We again sup-
+pose given a commutative square
+X′
+f′
+Y′
+p q (3.25)
+f
+X Y,
+and preserve the notation of Subsect. 3.12.
+To study the functoriality of D under proper morphisms, we introduce
+X/Y
+the notion of excessive squares:
+Definition 3.30. A commutative square (3.25) is excessive if the following
+conditions hold:
+(i) The square is cartesian on classical truncations; that is, the morphism
+X →X×Y Y′ induces an isomorphism on classical truncations.
+(ii) The morphism of normal bundles dq ∶N X′/Y′ →N X/Y ×X X′ is a closed
+immersion.27
+The terminology is inspired by intersection theory: these conditions are
+precisely those appearing in the virtual excess intersection formula of [Kha4].
+This notion will make another appearance in Sect. 4 below.
+The condition that (3.25) is excessive may be reformulated in terms of
+the induced morphism e ∶ X′ → X ×Y Y′. Note that when e is a closed
+immersion (as is necessarily the case when (3.25) is excessive), the fibre I
+e
+of e♯ ∶ O X× YY′ → e ∗( O X′) is connective (as it is surjective on π 0 ), as is the
+conormal complex N e = L e[−1].
+Lemma 3.31 ([KR, Rmk. 4.1.3]). Suppose given a square (3.25) where f
+and f′ admit cotangent complexes. The following conditions are equivalent:
+(i) The square (3.25) is excessive;
+27When f and f′ admit cotangent complexes, this is equivalent to requiring that the
+morphism of conormal complexes p∗N X/Y ↠N X′/Y′ has connective fibre. When f and f′
+areformallyunramifiedinthesensethatL f andL f′ are1-connective(e.g.,whenf andf′
+are closed immersions), then this is equivalent to surjectivity of p∗N X/Y ↠N X′/Y′ on π 0 .
+
+[PAGE 44]
+44 J.HEKKING,A.A.KHAN,ANDD.RYDH
+(ii) e is a closed immersion, e♯ is bijective on π , and N is 1-connective;
+0 e
+(iii) e is a closed immersion and I is 1-connective; equivalently, e is a closed
+e
+immersion, and e♯ is bijective on π and surjective on π .
+0 1
+Proof. Note first that part (i) of Definition 3.30 is equivalent to the condi-
+tion that e is a closed immersion with e♯ bijective on π . By Footnote 27
+0
+and the exact triangle e∗N X× YY′/Y′ ≃ p∗N X/Y → N X′/Y′ → N e , part (ii) of
+Definition 3.30 is equivalent to the condition that N is 1-connective. This
+e
+shows (i) ⇔ (ii).
+Wheneisaclosedimmersion, wehavetheHurewiczisomorphismπ 0( N e)≃
+π 1( L e) ≃ π 0(e∗I e) (see [SAG, Prop. 25.3.6.1]). When e♯ is bijective on π 0 ,
+the last term is further isomorphic to π 0( I e). This shows (ii) ⇔ (iii). □
+Example 3.32. If (3.25) is cartesian, then it is excessive (as in that case dq
+is invertible).
+Example 3.33. If (3.25) is a commutative square of classical Artin stacks,
+then it is excessive if and only if it is cartesian in the ordinary sense. Indeed,
+in this case e ∗( O X′) is discrete and condition (iii) of Lemma 3.31 collapses
+to the requirement that e♯ is bijective on π .
+0
+Example 3.34. When every morphism in (3.25) admits a cotangent complex,
+Lemma 3.31 shows that the condition of excessivity is invariant under the
+reflection swapping f with q and f′ with p.
+Example 3.35. For closed immersions Z ↪X ↪Y, the square
+Z X
+Z Y
+is excessive. In particular, for any closed immersion Z ↪X, the square
+Z Z
+Z X
+is excessive.
+Remark 3.36. Suppose given a commutative diagram
+X′′ Y′′
+p′ q′
+X′ Y′
+p q
+X Y
+where the bottom square is excessive. Then the outer square is excessive if
+and only if the top square is excessive. Indeed, the analogous statement for
+
+[PAGE 45]
+DERIVED WEIL RESTRICTIONS 45
+condition (i) of Definition 3.30 is clear, and for condition (ii) it follows from
+the factorization
+d(q○q′ )∶N X′′/Y′′ — dq → ′ N X′/Y′ × X′′ — d → q N X/Y ×X′ × X′′ ≃N X/Y ×X′′.
+X′ X X′ X
+Proposition 3.37. If f ∶X →Y and f′ ∶X′ →Y′ are locally of finite type
+and eventually representable, q ∶Y′ →Y is proper (resp. finite, resp. a closed
+immersion) and the square (3.25) is excessive, then Dq ∶D
+X′/Y′
+→D
+X/Y
+is
+proper (resp. finite, resp. a closed immersion).
+Proof. Since q is proper (resp. finite, resp. a closed immersion), it will suffice
+using the factorization (3.7) to show that dq ∶ D X′/Y′ → D X/Y ×Y Y′ ≃
+D is a closed immersion. The square (3.25) factors through
+X×
+Y
+Y′/Y′
+X′
+f′
+Y′
+(p,f′) (3.26)
+X×Y Y′ f× Y Y′ Y′
+and the base change square, so (3.25) is excessive if and only if (3.26) is.
+Thus we may replace (3.25) by (3.26) and thereby assume that Y′ =Y and
+q =id
+Y
+.
+The question is local on Y, so we may assume that Y is affine and X
+is n-Artin. The question is also local on X; let u ∶ U ↠ X be a smooth
+surjection from a scheme U, and write u′ ∶U′ ↠X′ for its base change along
+p∶X′ →X. Consider the induced commutative square
+D D
+U′/Y X′/Y
+D D .
+U/Y X/Y
+This square is cartesian by Corollary 3.11 and the horizontal arrows are
+smooth and surjective by Proposition 3.28. It is thus enough to prove that
+D
+U′/Y
+→D
+U/Y
+is a closed immersion. We may therefore work smooth-locally
+on X.
+In particular, we may assume that f ∶ X → Y factors through a closed
+immersion i ∶ X ↪ M and a smooth surjective morphism g ∶ M → Y. The
+square (3.25) then factors as
+X′ ip M g Y
+p
+i g
+X M Y.
+
+[PAGE 46]
+46 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Note that the left-hand square is excessive by Remark 3.36. As before, the
+commutative square
+D D
+X′/M X′/Y
+D D
+X/M X/Y
+is cartesian by Corollary 3.11, and the horizontal arrows are smooth and
+surjective by Proposition 3.28, so we may assume that f ∶X →Y is a closed
+immersion.
+Since (3.25) is cartesian on classical truncations, it follows that f′ ∶X′ →Y
+also is a closed immersion. Write A ↠ B and A ↠ B′ for the surjections
+of animated rings corresponding to f and f′, respectively. We have D X/Y =
+Spec( Re
+B
+x
+/
+t
+A
+), where Re
+B
+x
+/
+t
+A
+is the extended Rees algebra (Subsect. 3.10), and
+similarly for D X′/Y , so the claim is that Re B x / t A → Re B x ′ t /A is surjective on π 0 .
+Let t−1 denote the coordinate of A1. We recall from [Hek, §6.10] that Rext
+B/A
+is a Z-graded A[t−1 ]-algebra with
+( Re B x / t A)⩽0 ≃A[t−1 ],
+( Re B x / t A)⩾0 ≃ R B/A ,
+where R is the “unextended” Rees algebra, whose degree 1 homogeneous
+B/A
+component ( R B/A)1 = I B/A is the fibre of A → B. Since π 0( R B′/A) is
+generatedindegree1, itsufficestoshowthattheA-modulemapI B/A → I B′/A
+is surjective on π 0 . But Fib( I B/A → I B′/A) = Fib(B → B′ )[−1] which is 0-
+connective by Lemma 3.31(iii). The result follows. □
+3.14. Deformation to the (intrinsic) normal cone. Let i ∶ X ↪ Y
+be a closed immersion of derived schemes, inducing the closed immersion
+i cl ∶ X cl ↪ Y cl on classical truncations. In this paragraph we compare
+the classical truncation of the normal deformation D with the classical
+X/Y
+deformation to the normal cone of i . Recall from [Ful, §5.1] that the latter
+cl
+is a family
+X cl×A1 →D
+X /Y
+→A1
+cl cl
+degenerating i
+cl
+∶X
+cl
+↪Y
+cl
+to the zero section 0∶X
+cl
+→C
+X /Y
+of the normal
+cl cl
+cone. Note that it need not agree with the classical truncation of D even
+X/Y
+when X =X
+cl
+and Y =Y
+cl
+are classical28.
+More generally, for any morphism of classical (higher) Artin stacks f ∶
+X →Y that is locally of finite type, we may consider the deformation to the
+intrinsic normal cone defined in [AP]. This is a family
+X ×A1 →D
+X/Y
+→A1
+degenerating f to the zero section 0∶X →C
+X/Y
+to the (relative) intrinsic
+normal cone. In the case of Deligne–Mumford-type morphisms of 1-Artin
+28Unless i ∶X →Y is quasi-smooth—which, since X and Y are classical, means
+cl cl cl cl cl
+preciselythati isalocalcompleteintersectionmorphisminthesenseof[SGA6,Exp.VIII,
+cl
+§1, Déf. 1.1].
+
+[PAGE 47]
+DERIVED WEIL RESTRICTIONS 47
+stacks, this recovers a construction of Kresch (see [Man, Thm. 2.31] or the
+proof of [KKP, Prop. 1]). In that case, C is the relative intrinsic normal
+X/Y
+cone of Behrend–Fantechi (see [BF, §7]).
+We proceed to the comparison. Let f ∶X →Y be a locally of finite type
+morphism of derived Artin stacks. We consider two different degenerations of
+the induced morphism f
+cl
+∶X
+cl
+→Y
+cl
+on classical truncations. On one hand
+we have (D X/Y)cl , the classical truncation of the normal deformation of f,
+degenerating to the “virtual” normal bundle (N X/Y)cl . On the other hand we
+may consider the deformation D to the intrinsic normal cone C
+X /Y X /Y
+cl cl cl cl
+for f
+cl
+∶X
+cl
+→Y
+cl
+. The square
+C D
+X /Y X /Y
+cl cl cl cl
+f
+X cl Y
+cl cl
+defines a virtual Cartier divisor over f , and hence over f. This is classified
+cl
+byacanonicalmorphismD
+X /Y
+→D
+X/Y
+, whichfactorsthroughtheclassical
+cl cl
+truncation (D X/Y)cl and fits into the diagram of cartesian squares
+C
+X /Y
+D
+X /Y
+Y cl×G
+m
+cl cl cl cl
+(N X/Y)cl (D X/Y)cl Y cl×G m (3.27)
+v u
+0 0 A1 G .
+m
+Proposition 3.38. Let f ∶ X → Y be a morphism, locally of finite type,
+between derived Artin stacks. The morphisms D X /Y → (D X/Y)cl and
+cl cl
+C X /Y →(N X/Y)cl are closed immersions. Moreover, the inclusions
+cl cl
+Y cl×G m ↪D X /Y ↪(D X/Y)cl
+cl cl
+exhibit D X /Y as the schematic closure of Y cl×G m in (D X/Y)cl .
+cl cl
+Proof. In view of Proposition 3.28 and the analogous descent statement
+for D in [AP], we may work smooth-locally on X and Y. We can
+X /Y
+cl cl
+thus assume that X → Y is a closed immersion (cf. Lemma 5.8). Using
+Theorem 3.19 we may then translate the claim to the following statement
+about the extended Rees algebra Rext and its classical version Rext 29:
+X/Y X /Y
+cl cl
+the homomorphism
+π
+0
+Re
+X
+x
+/
+t
+Y
+→Re
+X
+xt
+/Y
+cl cl
+is surjective, and moreover exhibits its target as the image of the local-
+ization homomorphism π 0 Re X x / t Y →(π 0 Re X x / t Y )t−1 ≃(π 0 Re X x / t Y )⊗Z[t−1] Z[t,t−1 ],
+where t−1 denotes the coordinate of A1. This statement is proven in [Hek,
+Prop. 6.12.1]. □
+29See the recollection in Subsect. 3.10.
+
+[PAGE 48]
+48 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Remark 3.39. Proposition3.38admitsthefollowinggeometricinterpretation
+when X and Y are defined over a base field: informally speaking, the classical
+deformation D
+X /Y
+→A1 may be regarded as the “flattening” of the classical
+cl cl
+truncation of its derived version (D X /Y )cl →A1 (cf. [Har, III, Prop. 9.8]).
+cl cl
+Remark 3.40. There is a canonical G -action on D which makes the
+m X /Y
+cl cl
+projection to A1 equivariant (with respect to scaling by weight −1 action
+on A1) and which restricts to the canonical action on the cone stack C
+X/Y
+(see [AP, Rem. 6.5]). By construction, the morphism D X /Y →(D X/Y)cl is
+cl cl
+G -equivariant. In fact, the entire diagram (3.27) is G -equivariant, and
+m m
+the statement of Proposition 3.38 passes to the quotient stacks.
+3.15. Infinitesimal neighbourhoods. Recall that if X ↪ Y is a closed
+immersion of classical schemes defined by an ideal sheaf I ⊆ O Y , the nth
+infinitesimal neighbourhood is the thickening defined by the ideal sheaf In.
+In this paragraph we explain how to define an analogue of this construction
+in derived algebraic geometry, by reinterpreting the extended Rees algebra
+(Subsect. 3.10) as a derived analogue of the adic filtration.
+Let f ∶ X ↪ Y be a closed immersion of derived stacks. Recall that
+there is a canonical equivalence between quasi-coherent complexes on Y ×Θ
+and filtered quasi-coherent complexes on Y (see e.g. [GR2, Chap. 9, §1.3]
+or [BL, §2.2]), as well as a compatible equivalence between quasi-coherent
+O -algebras and filtered quasi-coherent O -algebras30 (see [Hek, §3] or
+Y×Θ Y
+[BH, Prop. 3.39]). Under this equivalence, the extended Rees algebra Rext
+X/Y
+(Definition 3.20) corresponds to a canonical multiplicative filtration
+⋯→Fil n( O Y)→⋯→Fil 1( O Y)→Fil 0( O Y)≃ O Y (3.28)
+where Fil n( O Y) ∶= ( Re X x / t Y )n . The formulas (3.21) and (3.22) say that the
+underlying object of this filtration is O , and the associated graded object is
+Y
+f ∗ Sym∗ O ( N X/Y), i.e., there are exact triangles
+X
+Fil n+1( O Y)→Fil n( O Y)→f ∗ Symn O ( N X/Y). (3.29)
+X
+We refer to (3.28) as the adic filtration on O determined by the closed
+Y
+immersionf ∶X ↪Y. Note that the same filtrationhasalsobeen constructed
+by Bhatt, by animating the classical adic filtration (see the proof of [Bha1,
+Cor. 4.14], or [Mao, §3.4]). The comparison between these constructions will
+appear in forthcoming work of the first-named author.
+Theorem 3.41. Let f ∶ X ↪ Y be a closed immersion of derived stacks.
+Then there exists a canonical tower of nilpotent closed immersions
+X =X(0) ↪X(1) ↪X(2) ↪⋯ (3.30)
+between closed immersions f
+n
+∶X(n) ↪Y, such that for every n>0:
+30I.e., quasi-coherent O -algebras equipped with a multiplicative filtration. See Foot-
+Y
+note 25 for what we mean by “quasi-coherent O -algebra”.
+Y
+
+[PAGE 49]
+DERIVED WEIL RESTRICTIONS 49
+(i) There is a canonical exact triangle
+f ∗ Symn O
+X
+( N X/Y)→f n,∗ O X(n) →f n−1,∗ O X(n−1)
+in QCoh(Y).
+(ii) There is a canonical exact triangle
+( R X/Y)n+1 ≃( Re X x / t Y)n+1 → O Y →f n,∗ O X(n)
+in QCoh(Y).
+(iii) There is a short exact sequence
+0→ ♡In ↪π
+0
+O
+Y
+↠π
+0
+f
+n,∗
+O
+X(n)
+→0,
+of (discrete) quasi-coherent sheaves on Y, where ♡I is the ideal of
+definition of f
+cl
+∶X
+cl
+↪Y
+cl
+.
+Definition 3.42. Wecallf
+n
+∶X(n) ↪Y inTheorem3.41thenthinfinitesimal
+neighbourhood of f ∶X ↪Y.
+Proof of Theorem 3.41. For each n⩾0, consider the Z-graded quasi-coherent
+O -algebra
+Y
+R {n}∶= Re X x / t Y ⊗O Y [t−1] O Y[t−1 ]/(t−n−1 ).
+We define R(n) ∶=( R {n})0 as the degree zero component of R {n} and X(n)
+as the relative spectrum,
+f n ∶X(n) ∶=Spec Y( R(n) )→Y.
+Tensoring up from (t−n−1 ) ↪ O Y[t−1 ] ↠ O Y[t−1 ]/(t−n−1 ), we obtain the
+canonical exact triangle of underlying Z-graded quasi-coherent sheaves on
+Y ×A1
+Re X x / t Y(n+1)→ Re X x / t Y → R {n}, (3.31)
+where Re X x / t Y (n + 1) denotes the grading shift such that Re X x / t Y (n + 1)i ≃
+( Re X x / t Y )n+1+i . Taking degree zero components of (3.31), we obtain the exact
+triangle of (ii). Taking π and using the discussion in [Hek, §6.12] (or the
+0
+proof of Proposition 3.38), this immediately yields (iii). For the remaining
+point (i), we use the exact triangle
+Fib( O Y →f n,∗ O X(n))→Fib( O Y →f n−1,∗ O X(n−1))
+→Fib(f n,∗ O X(n) →f n−1,∗ O X(n−1))
+to compute the last term as the cofibre of ( Re X x / t Y )n+1 → ( Re X x / t Y )n , i.e.,
+the nth associated graded of the filtration determined by Rext , which is
+X/Y
+Symn O ( N X/Y) by (3.22). □
+X
+Corollary 3.43. Let f ∶ X ↪ Y be a closed immersion of derived stacks.
+Then for every F ∈QCoh(Y), there exists a canonical tower of quasi-coherent
+complexes on Y
+⋯→ F n →⋯→ F 1 → F 0 =f ∗ f∗ ( F ), (3.32)
+and for each n>0 a canonical exact triangle
+f ∗ Symn O ( N X/Y)⊗ F → F n → F n−1 (3.33)
+X
+
+[PAGE 50]
+50 J.HEKKING,A.A.KHAN,ANDD.RYDH
+in QCoh(Y).
+Proof. Under the equivalence between relatively affine derived stacks over Y
+and quasi-coherent O -algebras, the tower of Theorem 3.41 corresponds to a
+Y
+tower
+⋯→ R(n) →⋯→ R(1) → R(0) ≃f ∗( O X) (3.34)
+of quasi-coherent complexes on Y, with exact triangles
+f ∗ Symn O ( N X/Y)→ R(n) → R(n−1) (3.35)
+X
+for each n ⩾ 0. This is the desired filtration for F = O Y . The filtration
+for a general F ∈ QCoh(Y) is (3.34) ⊗ F, up to the projection formula
+f ∗( O X)⊗ F ≃f ∗ f∗ ( F ). □
+Incharacteristiczero,asimilarconstructionofinfinitesimalneighbourhoods
+was given by Gaitsgory and Rozenblyum, using their formal version of the
+normal deformation; see [GR2, Chap. 9, Sec. 5] and the discussion in (0.5.2).
+For almost finitely presented closed immersions between qcqs derived Artin
+stacks, another construction of infinitesimal neighbourhoods was given in
+[Hal, Thm. A.0.1]. The construction there involves globalizing from the affine
+case, where the tower (3.30) is constructed by animation (compare e.g. [Mao,
+Thm. 3.23]). However, as pointed out to us by Lucas Mann, the proof of
+assertions (2)–(4) in the affine case contains an error.31
+4. Blow-ups
+4.1. Excessive virtual Cartier divisors. Let i ∶ X ↪ Y be a closed
+immersion of derived stacks. We say that a virtual Cartier divisor D on S
+over i is excessive if the associated commutative square
+D
+iD
+S
+(4.1)
+g f
+i
+X Y
+is excessive in the sense of Definition 3.30. That is:
+(i) It is cartesian on classical truncations.
+(ii) Themorphismofnormalbundlesdf ∶N D/S →N X/Y ×X D isaclosedim-
+mersion. Equivalently, the morphism of conormal complexes g∗N X/Y →
+N is surjective on π .
+D/S 0
+Recall here that the conormal complex of i ∶ X ↪ Y is defined as N X/Y ∶=
+L X/Y[−1], and that Lemma 3.31 gives a reformulation of the excessiveness
+condition in terms of the induced closed immersion e∶D→X S ∶=X ×Y S.
+31The proof of [Hal, Thm. A.0.1(2)–(4)] is done by checking that Construction A.0.6
+satisfies the conditions of Lemma A.0.2, i.e., that for any d⩾0 the morphism π (A/I)→
+0
+τ ((A/In)⊗Lπ (A/I)) is a weak equivalence for all n≫0. But this typically fails for
+⩽d A 0
+d>0, take e.g. A=Z[x], I=(x).
+
+[PAGE 51]
+DERIVED WEIL RESTRICTIONS 51
+Remark 4.1. Note that π 0( N e) is of finite type, regardless of whether (4.1)
+is excessive. Indeed, in the exact triangle g∗N X/Y → N D/S → N e , the fibre
+of the first map is connective so the second map is surjective on π . Since
+0
+N is locally free, the claim follows.
+D/S
+4.2. The excessive locus. Recall from Subsect. 3.2 that the normal de-
+formation D is the derived stack classifying virtual Cartier divisors over
+X/Y
+i∶X ↪Y. We identify the locus of excessive virtual Cartier divisors as the
+open complement of the canonical morphism
+Di∶X ×Θ≃ D X/X → D X/Y , (4.2)
+which is a closed immersion by Proposition 3.37 and Example 3.35.
+Lemma 4.2. Let i∶X ↪Y be a closed immersion. Denote by U ⊆ D X/Y the
+substack consisting of points classifying virtual Cartier divisors over i which
+are excessive. Then the inclusion U ↪ D X/Y is the complement of the closed
+immersion (4.2); in particular, it is an open immersion.
+Proof. Consider the universal virtual Cartier divisor
+D
+iD
+S
+i
+X Y
+where D ∶= N X/Y and S ∶= D X/Y , and let e ∶ D ↪ X S = X×Y S denote
+the induced morphism with corresponding map e♯ ∶ O XS → e ∗( O D). By
+Lemma 3.31, U is the locus of points in D X/Y where (a) i D,∗( N e)∈QCoh(S)
+has vanishing π 0 , and (b) i′ ∗(e♯ ) is bijective on π 0 , where i′ ∶X S ↪S is the
+projection. Since π 0(i D,∗( N e)) is of finite type (Remark 4.1), its support is
+closed in S cl ⊆ S (see [EGA, Chap. 0 I , 5.2.2]), hence its vanishing locus is
+open. Similarly, consider the surjection of (discrete) quasi-coherent sheaves
+π 0(i′
+∗
+e♯ )∶π 0(i′
+∗
+O
+XS
+)→π 0(i
+D,∗
+O D).
+The target is of finite presentation (since i
+D
+∶D ↪S is quasi-smooth) and
+the source is of finite type, so the kernel is of finite type, hence also has
+open vanishing locus. This shows that the inclusion U ↪ D X/Y is an open
+immersion.
+We next show that it is complementary to the closed immersion (4.2). Let
+S =Spec(κ)→ D
+X/Y
+be a morphism where κ is a field, classifying a virtual
+Cartier divisor D ↪ S over i ∶ X → Y. Unravelling definitions, S → D X/Y
+lifts along Di ∶ X ×Θ → D X/Y if and only if in the solid arrow diagram
+below, there exists a dashed arrow together with homotopies witnessing the
+commutativity of the two triangles:
+D
+iD
+S
+h (4.3)
+g s
+i
+X Y.
+
+[PAGE 52]
+52 J.HEKKING,A.A.KHAN,ANDD.RYDH
+The claim is that such a lift exists if and only if D ↪S is not excessive over i.
+Supposethatsuchaliftexistsandassumeforthesakeofcontradictionthat
+D ↪ S is excessive. We find that N X/Y∣D → N X/X∣D → N D/S is surjective
+on π . Since the middle term vanishes, the rank one free sheaf N on D
+0 D/S
+also vanishes, hence D must be empty. But then the classical cartesianness
+condition implies that S is also empty, whence the contradiction.
+Conversely, suppose D ↪S is not excessive. As a virtual Cartier divisor
+in S = Spec(κ), D is either empty or the trivial square zero extension
+Spec(κ⊕κ[1]). Let us construct a lift in both cases.
+If D is empty, then it is excessive if and only if D ≃ X×Y S on classical
+truncations (as the surjectivity condition is vacuous), hence if and only if
+s ∶ S → Y does not lie in the image of i ∶ X ↪ Y. Since we assumed it is
+not excessive, we conclude s ∶ S → Y does factor through i ∶ X ↪ Y. This
+provides the lift h in this case.
+If D = Spec(κ⊕κ[1]), we want to construct a lift h in the following
+diagram:
+Spec(κ⊕κ[1])
+iD
+Spec(κ)
+(4.4)
+g h s
+i
+X Y.
+Note that commutativity of the solid arrow square implies at the level of
+classical truncations that s lies in X and hence in X; we let h denote the
+cl
+lift thus obtained. It remains to show commutativity of the upper triangle.
+Adopting the notation of Subsect. 1.5, the following commutative diagram
+exhibits g as a derivation of i∶X ↪Y at s with values in O [1]:
+Spec(κ)
+h
+z
+Spec(κ)[ O [1]] g X
+i
+Y,
+where z is the canonical section. The assumption that D ↪S is not excessive
+implies that the canonical map g∗N X/Y → O D is zero on π 0 , and hence
+that h∗N X/Y → O S is null-homotopic. This translates to the fact that the
+derivation g above is homotopic to the trivial derivation
+Spec(κ⊕κ[1])—
+iD
+→Spec(κ)—→
+h
+X.
+In particular, this yields a homotopy making the upper triangle in (4.4)
+commute. □
+4.3. Blow-ups. Let i∶X ↪Y be a closed immersion of derived stacks.
+Definition 4.3. The blow-up Bl is the derived stack classifying excessive
+X/Y
+virtual Cartier divisors over i. That is, it is the derived stack over Y whose
+
+[PAGE 53]
+DERIVED WEIL RESTRICTIONS 53
+S-points, for a derived scheme S over Y, are excessive virtual Cartier divisors
+on S over i.
+Note that Bl Y/Y ≃∅ and Bl ∅/Y ≃Y, while if i is a virtual Cartier divisor
+thentheprojectionBl
+X/Y
+→Y isinvertible. Itisalsoclearthattheformation
+of Bl is stable under arbitrary base change in Y.
+X/Y
+Proposition 4.4. For any morphism Y′ →Y, there is a canonical isomor-
+phism Bl X/Y ×Y Y′ ≃Bl X×
+Y
+Y′/Y′ over Y′.
+We have the universal excessive Cartier divisor
+E
+iE
+Bl
+X/Y X/Y
+(4.5)
+i
+X Y
+over i. Away from X, the projection Bl
+X/Y
+→Y is invertible, since
+Bl
+X/Y
+×(Y ∖X)≃Bl
+∅/Y∖X
+≃Y ∖X.
+Y
+We claim that the projection E
+X/Y
+→X exhibits the exceptional divisor as
+the projectivized normal bundle. Consider the diagram of cartesian squares
+over X,
+E
+X/Y
+iE
+Bl
+X/Y
+Y ∖X
+N iD D jD Y (4.6)
+X/Y X/Y
+0 Di i
+X ×BG
+m
+X ×Θ X
+which is built as follows. We begin with the middle row, where iD and jD are
+the inclusions of the fibres over and away from 0∶BG
+m
+↪Θ, respectively.
+The lower row is the same for id∶X →X in place of i∶X ↪Y. Finally, the
+upper row is obtained by taking open complements in the vertical direction,
+using Lemma 4.2 to compute the central term. We conclude in particular
+that the exceptional divisor E can be described as
+X/Y
+E X/Y ≃P X(N X/Y)∶=[(N X/Y ∖X)/G m]≃ N X/Y ∖(X ×BG m) (4.7)
+over X.
+4.4. Blow-ups as projective cones. Let Y be a derived stack. An affine
+cone C over Y is the affine spectrum Spec Y( A ) of an N-graded connective
+quasi-coherent O Y -algebra A, such that the canonical homomorphism O Y →
+A is invertible and A is generated in degree 1. We identify Y with the vertex
+0
+of the cone via the closed immersion Y ↪C, determined by the projection
+A ↠ A 0 ≃ O Y . The scaling action of G m on C, determined by the grading on
+
+[PAGE 54]
+54 J.HEKKING,A.A.KHAN,ANDD.RYDH
+A, fixes the vertex and thus restricts to an action on the complement. The
+projective cone P Y(C)=Proj Y( A ) is the quotient stack
+P Y(C)∶=[C∖Y/G m]
+which is schematic over Y (see e.g. [Hek, §5]).
+If A is Z-graded, we write A for the N-graded algebra formed by the
+⩾0
+components of nonnegative degrees. We assume that A satisfies the condi-
+⩾0
+tions above, and write C for the corresponding affine cone. In terms of A,
+the projective cone P Y(C) can also be realized by
+P Y(C)=[(Spec Y( A )∖Spec Y( A ⊗A
+⩾0
+A 0))/G m]. (4.8)
+Indeed, we have:
+Lemma 4.5. The G m -equivariant morphism Spec Y( A )→Spec Y( A ⩾0)=C
+induces an isomorphism
+Spec Y( A )∖Spec Y( A ⊗A
+⩾0
+A 0)≃C∖Y
+away from the vertex.
+Proof. Since the claim is stable under base change in Y, we may assume that
+Y is affine. It will suffice to show that, for an animated commutative ring R
+and a Z-graded R-algebra A, the canonical morphism Spec(A)→Spec(A ⩾0)
+induces an isomorphism over every principal open D(f)⊆Spec(A ⩾0) where
+f ∈A is homogeneous of degree 1; in other words, that the homomorphism
+(A ⩾0)[f−1 ] → A[f−1 ] is invertible for every f ∈ A 1 . Since formation of
+homotopy groups commutes with localization, it will suffice to note that
+the π 0(A)⩾0[f−1 ] ≃ π 0(A ⩾0)[f−1 ]-module homomorphism π n(A)⩾0[f−1 ] ≃
+π n(A ⩾0)[f−1 ]→π n(A)[f−1 ] is invertible for every f ∈A 1 and n⩾0 (see e.g.
+[EGA, II, (8.2.1.5)]). □
+Let i∶X ↪Y be a closed immersion of derived stacks. By Theorem 3.19,
+D is the affine spectrum over Y of the extended Rees algebra Rext . Let
+X/Y X/Y
+C be the affine cone Spec Y( R X/Y). In this case, the left-hand side of (4.8)
+is the projective cone P Y(C) = Proj Y( R X/Y). The right-hand side is the
+G -scaling quotient of
+m
+Spec Y( Re X x / t Y)∖Spec Y( Re X x / t Y ⊗R X/Y O Y). (4.9)
+The following lemma will show that (4.9) is identified with
+Spec Y( Re X x / t Y)∖X ×A1 =D X/Y ∖X ×A1, (4.10)
+whose G -scaling quotient is nothing else than the derived blow-up Bl
+m X/Y
+(Lemma 4.2).
+Lemma 4.6. Let A → B be a homomorphism of animated commutative
+rings which is surjective on π . Then the canonical Z-graded A-algebra
+0
+homomorphism Re B x / t A ⊗R B/A A→B[t−1 ] is bijective on π 0 .32
+32In fact, one can show that it is invertible; see the proof of [BH, Lem. 4.28].
+
+[PAGE 55]
+DERIVED WEIL RESTRICTIONS 55
+Proof. For simplicity we set R∶= R B/A and R+ ∶= Re B x / t A . We first note that
+π 0(R+ ⊗R A) ≃ π 0(R+ )⊗π0 (R) π 0(A) vanishes in degrees d > 0. Indeed, its
+homogeneous component of degree d is a quotient of
+π 0(R d + )⊗π0 (R0 ) π 0(A)≃π 0(R d)⊗π0 (A) π 0(A)
+by relations including
+x⋅y⊗a=y⊗x⋅a
+for x∈π 0(R 1), y ∈π 0(R d−1), a∈π 0(A). But we have x⋅a=0 since the action
+of R on R
+0
+=A is via the projection sending all positive degree components
+to zero. Since π 0(R) is generated in degree 1, this implies that z⊗a=0 for
+all z ∈π 0(R d).
+In degree −d (for any d⩾0), π 0(R+ ⊗R A) is a quotient of
+π 0(R − + d)⊗π0 (R0 ) π 0(A)≃π 0(A)⋅t−d ⊗π0 (A) π 0(A)
+by relations including
+x⋅y⊗a=y⊗x⋅a
+for x∈π 0(R 1)≃π 0(I)⋅t, y ∈π 0(R
+−
++ d−1)≃π 0(A)⋅t−d−1, a∈π 0(A). Again, we
+have x⋅a=0 as above, hence in particular we have the relation
+f ⋅t−d ⊗a=(f ⋅t)⋅(t−d−1 )⊗a=0
+for all f ∈π 0(I) and a∈π 0(A). The other relations, coming from x∈π 0(R j),
+y ∈ π 0(R k + ), a ∈ π 0(A), with j+k = −d and j > 1, are redundant. Thus the
+map induced by π 0(R+ ⊗R A)→π 0(B)[t−1 ] in degree −d is identified with
+the isomorphism π 0(A)⋅t−d /π 0(I)⋅t−d →π 0(B)⋅t−d. □
+In view of (4.10), Lemma 4.5 yields in this situation:
+Theorem 4.7. For any closed immersion of derived stacks i∶X ↪Y, there
+is a canonical isomorphism
+Bl X/Y ≃Proj Y( R X/Y)
+over Y.
+Corollary 4.8. For any closed immersion of derived stacks i∶X ↪Y, the
+structural morphism π ∶ Bl X/Y → Y is schematic. Moreover, if the fibre I
+of i♯ ∶ O Y ↠ i ∗( O X) has π 0( I ) is of finite type (e.g. if i is almost of finite
+presentation), then π is projective (a fortiori proper).
+4.5. Functoriality. Suppose given a commutative square
+X′ i′ Y′
+p q (4.11)
+i
+X Y,
+where i and i′ are closed immersions. If the square is excessive in the sense
+of Definition 3.30, then this gives rise to a canonical morphism
+Bq ∶Bl
+X′/Y′
+→Bl
+X/Y
+
+[PAGE 56]
+56 J.HEKKING,A.A.KHAN,ANDD.RYDH
+which factors as
+Bl X′/Y′ — d → q Bl X×
+Y
+Y′/Y′ ≃Bl X/Y
+Y
+×Y′ — qB →Bl X/Y .
+In particular, for any sequence of closed immersions X′ →Y′ →Y we obtain
+a canonical map Bl
+X′/Y′
+→Bl
+X′/Y
+via Example 3.35.
+Proposition 4.9. If q ∶Y′ →Y is proper (resp. finite, a closed immersion),
+then the morphism Bq ∶ Bl X′/Y′ → Bl X/Y is proper (resp. finite, a closed
+immersion).
+Proof. If q is proper (resp. finite, a closed immersion), then so is q . Hence
+B
+it suffices to show that dq ∶Bl
+X′/Y′
+→Bl
+X×
+Y
+Y′/Y′
+is a closed immersion. We
+may assume that Y′ is affine. By Theorem 4.7 it will then suffice to show
+that the induced homomorphism of Rees algebras is surjective on π , which
+0
+was already demonstrated in the proof of Proposition 3.37. □
+4.6. Cotangent complex. Let i∶X ↪Y be a closed immersion of derived
+stacks. Recall the blow-up square (4.5):
+E
+iE
+Bl
+X/Y X/Y
+q p
+i
+X Y.
+Proposition 4.10. The canonical morphism
+L Bl /Y →i E,∗( L E /X)
+X/Y X/Y
+is invertible.
+Proof. SinceE X/Y ≃ N X/Y ×D
+X/Y
+Bl X/Y (see(4.6)),themorphisminquestion
+is the restriction of the isomorphism
+L D /Y →iN,∗( L N /X)
+X/Y X/Y
+of Proposition 3.18. □
+4.7. From blow-ups to normal deformations. In the case of closed
+immersions, the normal deformation may be realized in terms of blow-ups,
+just as in classical algebraic geometry.
+Proposition 4.11. Let i∶X ↪Y be a closed immersion of derived stacks.
+Then there is a canonical G -equivariant isomorphism
+m
+D
+X/Y
+≃Bl X×{0}/Y×A1∖Bl
+X×{0}/Y×{0}
+over Y ×A1.
+In particular, we see that the normal deformation D recovers the
+X/Y
+construction of [KR] in the quasi-smooth case.
+Slightly more generally, we have:
+
+[PAGE 57]
+DERIVED WEIL RESTRICTIONS 57
+Proposition 4.12. Let i ∶ Z ↪ S be a closed immersion and h ∶ S ↪ T a
+virtual Cartier divisor. Then the morphism Bh∶Bl
+Z/S
+→Bl
+Z/T
+is a closed
+immersion, and its open complement is the Weil restriction h ∗(Z).
+Proof. The first statement follows from Proposition 4.9.
+Let D ↪h ∗(Z) be the virtual Cartier divisor defined by the base change
+of h∶S ↪T along h ∗(Z)→T. We have a counit morphism D →Z over S
+which fits in a commutative square
+D h ∗(Z)
+h○i
+Z T
+which one verifies is excessive. Regarded as an excessive virtual Cartier
+divisor over h○i, this gives rise to a canonical morphism h ∗(Z)→Bl
+Z/T
+. For
+any u∶U →T, the functor
+u u
+h ∗(Z)(U —→T)→Bl Z/T(U —→T)
+sendsamorphismϕ∶U
+S
+∶=U×T S →Z overS totheexcessivevirtualCartier
+divisor
+U U
+S
+ϕ
+uS
+u
+i h
+Z S T.
+This functor is clearly fully faithful, and an excessive virtual Cartier divisor
+D ↪U overh○iliesintheessentialimageifandonlyiftheinducedmorphism
+D →U
+S
+is invertible:
+∼
+D U U
+S
+u
+i h
+Z S T.
+This is an open condition (e.g. it is equivalent to the condition that the fibre
+of the induced map on structure sheaves vanishes, which is open by [SAG,
+Lem. 2.9.3.3]). This shows that h ∗(Z)→Bl
+Z/T
+is an open immersion.
+It remains to show that when U = Spec(κ) for a field κ, a morphism
+u∶U →Bl
+Z/T
+factors through Bl
+Z/S
+if and only if D →U
+S
+is not invertible.
+The former condition is equivalent to the existence of a lift in the following
+diagram:
+D U U
+S
+u
+i h
+Z S T,
+or equivalently that of a section of U
+S
+→U compatible with the morphisms
+D ↪ U and D ↪ U S . Since U = Spec(κ), the virtual Cartier divisors
+D ↪ U and U S ↪ U are either empty or of the form Spec(κ⊕κ[1]). The
+only nontrivial case is where neither is empty. In that case, a morphism
+
+[PAGE 58]
+58 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Spec(κ⊕κ[1])→Spec(κ⊕κ[1]) over Spec(κ) is either invertible or factors
+through Spec(κ)=U. □
+Proof of Proposition 4.11. Apply Proposition 4.12 with h the virtual Cartier
+divisor 0∶Y ↪Y ×A1 and i the closed immersion i∶X ↪Y. □
+4.8. Classical blow-ups. Let i∶X ↪Y be a closed immersion of derived
+Artin stacks, and denote by i
+cl
+∶X
+cl
+↪Y
+cl
+the closed immersion on classical
+truncations. In this paragraph we compare the classical blow-up of Y along
+X with the classical truncation of the derived blow-up Bl .
+X/Y
+Denote by Bl X /Y the classical blow-up of i cl ∶ X cl ↪ Y cl . We have the
+cl cl
+blow-up squares
+(E X/Y)cl (Bl X/Y)cl E X
+cl
+/Y
+cl
+Bl X
+cl
+/Y
+cl
+X i cl Y , X i cl Y .
+cl cl cl cl
+where (E X/Y)cl ≃ P X
+cl
+(( N X/Y)cl) is the “virtual” exceptional divisor (i.e.,
+the projectivization of the classical truncation of the normal bundle of i) and
+E X cl /Y cl ∶= P X cl (C X cl /Y cl ) is the classical one (i.e., the projectivized normal
+cone of i ).
+cl
+Since the right-hand square defines an excessive virtual Cartier divisor over
+i cl (and hence i), it determines a canonical morphism Bl X /Y →(Bl X/Y)cl
+cl cl
+which fits in the diagram of cartesian squares
+E
+X /Y
+Bl
+X /Y
+Bl
+X /Y
+∖E
+X /Y
+cl cl cl cl cl cl cl cl
+(E X/Y)cl (Bl X/Y)cl (Bl X/Y)cl∖(E X/Y)cl
+i
+X
+cl
+cl Y
+cl
+Y cl∖X
+cl
+.
+Proposition 4.13. The morphisms Bl X /Y → (Bl X/Y)cl and E X /Y →
+cl cl cl cl
+(E X/Y)cl are closed immersions. Moreover, the inclusions
+(Bl X/Y)cl∖(E X/Y)cl ≃Bl X /Y ∖E X /Y ↪Bl X /Y ↪(Bl X/Y)cl
+cl cl cl cl cl cl
+exhibit the classical blow-up Bl X /Y as the schematic closure of (Bl X/Y)cl∖
+cl cl
+(E X/Y)cl in (Bl X/Y)cl .
+Proof. This follows from Proposition 3.38 (and Remark 3.40) by base change
+along the open immersion (Bl X/Y)cl ↪( D X/Y)cl (Lemma 4.2). □
+5. Algebraicity I
+5.1. Statement. Ourgoalinthissectionistoprovethefollowingalgebraicity
+statement, which in particular implies Theorem C(i):
+
+[PAGE 59]
+DERIVED WEIL RESTRICTIONS 59
+Theorem 5.1. Let h ∶ S → T be an afp finite morphism of Tor-amplitude
+⩽d. Let f ∶X
+1
+→X
+2
+be an n-representable locally hfp morphism of derived
+stacks over S. Then h ∗(f)∶h ∗(X 1)→h ∗(X 2) is (n+d)-representable.
+Ifd=0(i.e.,hisfiniteflat),thenh ∗(f)ismoreoverseparatedrepresentable
+iff isseparatedrepresentable, andn-representablewithseparated(n+1)-fold
+diagonal if f is n-representable.
+Using Proposition 2.2 we also obtain the following reformulation in terms
+of mapping stacks, in particular proving Corollary D(i):
+Corollary 5.2. LetX →S andY →S beeventuallyrepresentablemorphisms
+of derived stacks. If X → S is afp, finite, and of Tor-amplitude ⩽ d, and
+Y →S is locally hfp and n-representable, then Maps S(X,Y)→S is (n+d)-
+representable.
+5.2. Proof for closed immersions. We begin by proving the following
+version of Theorem 5.1 in the case of closed immersions:
+Theorem 5.3. Let h ∶ S → T be an afp finite morphism of Tor-amplitude
+⩽ d. Let f ∶ X 1 → X 2 be an hfp closed immersion of derived stacks over S.
+Then the induced morphism h ∗(f)∶h ∗(X 1)→h ∗(X 2) is:
+(i) (d−1)-representable, if d⩾1;
+(ii) a closed immersion, if d=0 (i.e., h is finite flat);
+(iii) affine, if f is an isomorphism on classical truncations and d=1.
+We will need the following local structural result for hfp closed immersions,
+due to J. Lurie.
+Theorem 5.4 (Lurie). Let f ∶X →Y be a closed immersion between derived
+schemes. Then f is hfp if and only if Zariski-locally on Y, there exists a
+factorization
+f ∶X ∶=X(n) — f → n X(n−1) — fn — − → 1 ⋯— f → 2 X(1) — f → 1 X(0) =Y
+where n is an integer for which L X/Y is of Tor-amplitude ⩽ n, and the
+morphism f i+1 exhibits X(i+1) as the zero locus of a cosection σ i ∶ E i → O X(i)
+of a perfect complex E i ∈QCoh(X(i) ) of Tor-amplitude [i,i] for each i⩾0.
+Proof. The condition is clearly sufficient. For the other direction, let f be
+an hfp morphism and assume without loss of generality that Y is affine. It
+follows from the definitions that the induced morphism f
+cl
+∶X
+cl
+→Y
+cl
+is of
+finite presentation, and the forward direction of [DAG, Prop. 3.2.18] shows
+that the relative cotangent complex L is perfect. Now, a tower of the
+X/Y
+desired form is constructed in the proof of the reverse implication of [DAG,
+Prop. 3.2.18]. □
+
+[PAGE 60]
+60 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Remark 5.5. If Y is affine, then the factorization of Theorem 5.4 exists
+globally on Y. Moreover, one may take E i ≃ O⊕ri[i] where r i ⩾ 0, so that
+each X(i+1) is the zero locus of some i-shifted functions on X(i).
+Lemma 5.6. Let h ∶ S → T be an afp proper representable morphism of
+Tor-amplitude ⩽d. Let f ∶X
+1
+→X
+2
+be a closed immersion of derived stacks
+over S with a factorization
+X 1 =X(m) — fm →⋯— f → 2 X(1) — f → 1 X(0) =X 2
+where for each 0⩽k <m the morphism f
+k+1
+exhibits X(k+1) as the zero locus
+of a cosection of a perfect complex on X(k) of Tor-amplitude [k,k]. Then
+the induced morphism h ∗(f)∶h ∗(X 1)→h ∗(X 2) is:
+(i) (d−1)-representable, if d>0;
+(ii) a closed immersion, if d=0;
+(iii) affine, if d=1 and f is an isomorphism on classical truncations.
+Proof. Applying Example A.7 and Proposition 2.22, we see:
+● The morphism h ∗(f 1)∶h ∗(X(1) )→h ∗(X(0) ) is a closed immersion
+if d=0 and (d−1)-representable if d>0.
+● For 0 < k < m, the morphism h ∗(X(k+1) ) → h ∗(X(k) ) is a closed
+immersion if k ⩾d and (d−k−1)-representable otherwise.
+Now suppose f is an isomorphism on classical truncations. Since f is
+k
+always an isomorphism on classical truncations for k >1, this implies that
+the same holds for f 1 ∶ X(1) → X(0). In particular, the cosection defining
+X(1) is null-homotopic, and we may identify f with a projection of the
+1
+form V X(0)( E 0) → X(0) where E 0 is perfect of Tor-amplitude [1,1]. By
+Corollary 2.20 we see that h ∗(f 1)∶h ∗(X(1) )→h ∗(X(0) ) is affine if d⩽1 and
+(d−1)-representable otherwise. □
+Proof of Theorem 5.3. It will suffice to show that for every affine T′ and
+every morphism T′ →h ∗(X 2), the base change h ∗(X 1)×h∗(X2 ) T′ →T′ has
+the claimed property. By Corollary 2.4 we may replace T by T′, h by
+h′ ∶ S′ ∶= S×T T′ → T′, and f by f′ ∶ X 1×X2 S′ → S′, and thereby assume
+that T is affine and X 2 = S. Since S is then also affine, there exists (see
+Remark 5.5) a factorization
+f ∶Z =Z(mα ) →⋯→Z(1) →Z(0) =S
+as in Theorem 5.4. Now the claim follows from Lemma 5.6. □
+5.3. Proof for smooth separated representable morphisms. The other
+special case we consider as preparation for Theorem 5.1 is as follows:
+Lemma 5.7. Let h ∶ S → T be an afp finite morphism of Tor-amplitude
+⩽ d. Let f ∶ X 1 → X 2 be a morphism of derived stacks over S. If f is
+
+[PAGE 61]
+DERIVED WEIL RESTRICTIONS 61
+smooth, separated and representable, then h ∗(f) ∶ h ∗(X 1) → h ∗(X 2) is d-
+representable. Moreover, if d=0 (i.e., h is finite flat), then h ∗(f) is separated.
+Proof. By Corollary 2.4 (as in the proof of Theorem 5.3) we may assume
+that T is affine and X
+2
+=S. It will suffice to show that if X is a separated
+algebraic space which is smooth over S, then h ∗(X) is d-Artin.
+We may choose a scheme U and an étale surjection U ↠ X such that
+the composite U ↠ X → S factors via an étale (necessarily representable)
+morphism to a vector bundle over S (see, e.g., [SP, Tag 039P]). Then h ∗(U)
+is d-Artin (Theorem 2.8 and Corollary 2.20) and h ∗(U)→h ∗(X) is an étale
+surjection (Corollary 2.17 and Proposition 2.13). In particular, h ∗(X) admits
+an étale surjection from a derived scheme.
+Since X is separated and locally hfp, its diagonal is an hfp closed immer-
+sion. Thus Theorem 5.3 implies that the diagonal h ∗(X) → h ∗(X×S X) ≃
+h ∗(X)×T h ∗(X) is (d−1)-representable if d ⩾ 1 and a closed immersion if
+d=0. It follows that h ∗(X) is d-Artin, and moreover separated if d=0. □
+5.4. Proof for hfp morphisms. We need the following standard lemma.
+Lemma 5.8. Let f ∶X →Y be a locally of finite type morphism of derived
+Artin stacks. Then there exists a commutative square
+U
+f0
+V
+u v
+f
+X Y
+with u and v smooth surjections and f a closed immersion of separated
+0
+derived schemes.
+Proof. See [KK, Lemma 3.18]. □
+Proof of Theorem 5.1. By Corollary 2.4 (as in the proof of Theorem 5.3) we
+may assume that T is affine and X
+2
+=S. Let X ∶=X
+1
+be an n-Artin stack
+which is locally hfp over S. Choose a commutative square
+U
+f0
+V
+u v
+f
+X S
+as in Lemma 5.8. Since V is a separated scheme, v is separated representable,
+hence h ∗(V) is d-Artin by Lemma 5.7. Since the closed immersion f
+0
+is
+hfp (as U and V are both locally hfp over X ), Theorem 5.3 implies that
+2
+h ∗(U)→h ∗(V)is(d−1)-representableifd⩾1andaclosedimmersionifd=0.
+In particular, h ∗(U) is also d-Artin. By Corollary 2.17 and Proposition 2.13,
+h ∗(U) ↠ h ∗(X) is a smooth surjection. In particular, h ∗(X) admits a
+smooth surjection from a derived scheme. To show it is (n+d)-Artin, it
+remains to show that it has (n+d−1)-representable diagonal.
+
+[PAGE 62]
+62 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Now suppose X is a separated algebraic space (so n = 0). The diagonal
+X →X×S X is then an hfp closed immersion, so by Theorem 5.3 the diagonal
+h ∗(X) → h ∗(X×S X) ≃ h ∗(X)×T h ∗(X) is (d−1)-representable if d ⩾ 1
+and a closed immersion if d = 0. We conclude that h ∗(X) is d-Artin, and
+separated if d=0. More generally, we have shown at this point that h
+∗
+sends
+separated representable locally hfp morphisms to d-representable morphisms
+(which are moreover separated if d=0).
+If X is an arbitrary algebraic space, its diagonal is separated and repre-
+sentable. Hence h ∗(X) has d-representable diagonal by the previous case
+(which is moreover separated if d=0), so that h ∗(X) is (d+1)-Artin. Since
+it is almost d-truncated by Proposition 2.6, it is moreover d-Artin. More
+generally, we have shown that h sends representable locally hfp morphisms
+∗
+to d-representable morphisms (with separated diagonal if d=0).
+Finally consider the case n > 0. By induction we may assume that h ∗
+sends (n−1)-representable locally hfp morphisms to (n+d−1)-representable
+morphisms (with separated n-fold diagonal if d=0). If X is n-Artin then its
+diagonal is (n−1)-representable, hence h ∗(X) has (n+d−1)-representable
+diagonal (with separated n-fold diagonal if d=0). We conclude that h ∗(X)
+is (n+d)-Artin (with separated (n+1)-fold diagonal if d=0), as desired. □
+6. Algebraicity II
+6.1. Statement. Ourgoalinthissectionistoprovethefollowingalgebraicity
+statement, which in particular implies Theorem C(ii):
+Theorem 6.1. Let h∶S →T be a virtual Cartier divisor. Let f ∶X
+1
+→X
+2
+be a locally of finite type morphism of derived stacks over S. If f is n-
+representable, then h ∗(f)∶h ∗(X 1)→h ∗(X 2) is (n+1)-representable.
+Remark 6.2. The proof will show moreover that the (n+2)-fold diagonal of
+h ∗(f) is affine.
+Using Proposition 2.2 we also obtain the following reformulation in terms
+of mapping stacks, in particular proving Corollary D(ii):
+Corollary 6.3. LetX →S andY →S beeventuallyrepresentablemorphisms
+of derived stacks. If X → S is a virtual Cartier divisor, and Y → S is
+locally of finite type and n-representable, then Maps S(X,Y)→S is (n+1)-
+representable.
+6.2. Proof of Theorem 3.23. Before giving the proof of Theorem 6.1, let
+us note that it implies algebraicity of the normal deformation.
+Let f ∶ X → Y be a morphism of derived stacks. By definition, the
+morphism D X/Y → Y ×A1 is induced by Weil restricting f ∶ X → Y along
+the virtual Cartier divisor 0 ∶ Y → Y ×A1. Thus if f is locally of finite
+type and n-representable, then Theorem 6.1 asserts that D
+X/Y
+→Y ×A1 is
+(n+1)-representable. In particular, D
+X/Y
+→Y is (n+1)-representable.
+
+[PAGE 63]
+DERIVED WEIL RESTRICTIONS 63
+6.3. Proof for closed immersions. For closed immersions, we have the
+following refinement of Theorem 6.1:
+Theorem 6.4. Let h ∶ S → T be a virtual Cartier divisor. For any closed
+immersion f ∶X 1 →X 2 of derived stacks over S, h ∗(f)∶h ∗(X 1)→h ∗(X 2) is
+affine.
+Proof. By Corollary 2.4 (as in the proof of Theorem 5.3) we may assume
+that T is affine and X
+2
+=S. Let Z ∶=X
+1
+be a closed derived subscheme of S.
+Affineness of the morphism h ∗(Z)→T may be checked Zariski-locally on T,
+so by Lemma 2.3 we may further assume that the virtual Cartier divisor is
+cut out globally by a section s∶T →A1
+T
+. Consider the commutative diagram
+where all squares are cartesian:
+g h
+Z Z×T S S×T S S T
+s
+Z f S h T 0 A1
+T
+andgisthegraphofZ ↪S. Sincegisanisomorphismonclassicaltruncations,
+h ∗(g)∶h ∗(Z)→h ∗(Z×T S) is affine by Theorem 5.3. It will suffice to show
+that h ∗(Z×T S)→h ∗(S)≃T is also affine. By base change (Lemma 2.3) it
+is enough to see that the normal deformation D
+Z/T
+≃0 ∗(Z)→0 ∗(T)≃A1
+T
+is
+affine (see Proposition 3.5). This is Theorem 3.19. □
+6.4. Proof in general. The proof is similar to that of Theorem 5.1. By
+Corollary 2.4 we may assume that T is affine and X
+2
+=S. Let X ∶=X
+1
+be an
+n-Artin stack which is locally of finite type over S. Choose a commutative
+square
+U
+f0
+V
+u v
+f
+X S
+as in Lemma 5.8. Since V is a separated scheme, v is separated representable,
+hence h ∗(V) is 1-Artin by Lemma 5.7. By Theorem 6.4, h ∗(U) is affine
+over h ∗(V), hence also 1-Artin. By Corollary 2.17 and Proposition 2.13,
+h ∗(U) ↠ h ∗(X) is a smooth surjection. In particular, h ∗(X) admits a
+smooth surjection from a derived scheme.
+Now suppose X is a separated algebraic space. The diagonal X →X×S X
+is then a closed immersion, so by Theorem 6.4 the diagonal h ∗(X) →
+h ∗(X×S X) ≃ h ∗(X)×T h ∗(X) is affine. We conclude that h ∗(X) is 1-
+Artin with affine diagonal. More generally, we have shown at this point
+that h sends separated representable locally of finite type morphisms to
+∗
+1-representable morphisms with affine diagonal.
+If X is an arbitrary algebraic space, its diagonal is separated and repre-
+sentable. Hence the diagonal of h ∗(X) is 1-representable with affine diagonal
+by the previous case, so that h ∗(X) is 2-Artin with affine second diagonal.
+
+[PAGE 64]
+64 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Since h is of Tor-amplitude ⩽ 1, h ∗(X) is almost 1-truncated by Proposi-
+tion 2.6. Thus h ∗(X) is moreover 1-Artin. More generally, we have shown
+thath sendsrepresentablelocallyoffinitetypemorphismsto1-representable
+∗
+morphisms with affine second diagonal.
+Finally consider the case n > 0. By induction we assume that h ∗ sends
+(n−1)-representable locally of finite type morphisms to n-representable
+morphisms with affine (n+1)-fold diagonal. If X is n-Artin then its diagonal
+is (n−1)-representable, hence h ∗(X) has n-representable diagonal and affine
+(n+2)-fold diagonal. We conclude that h ∗(X) is (n+1)-Artin with affine
+(n+2)-fold diagonal, as desired.
+Appendix A. Sharp morphisms
+Definition A.1. Let h ∶ S → T be a morphism of derived stacks. We say
+that h is sharp if for every diagram of cartesian squares
+S′′ h′′ T′′
+p′ q′
+S′ h′ T′
+p q
+h
+S T,
+where T′ and T′′ are affine, the functors h′∗ and h′′∗ admit left adjoints
+h′ ♯ ∶QCoh(S′ )→QCoh(T′ ), h′ ♯ ′ ∶QCoh(S′′ )→QCoh(T′′ )
+respectively, and the base change transformation
+h′∗q ∗ ′ — u — ni → t p′ ∗ p′∗h′∗q ∗ ′ ≃p′ ∗ h′′∗q′∗q ∗ ′ — co — u — ni → t p′ ∗ h′′∗. (A.1)
+is invertible.
+Remark A.2. Given cartesian squares as in Definition A.1, suppose that
+the left adjoints h′ and h′′ exist. Then the condition that (A.1) is invertible
+♯ ♯
+can be reformulated in terms of the left adjoints: it is equivalent to the
+invertibility of the natural transformation
+h′ ♯ ′p′∗ — u — ni → t h′ ♯ ′p′∗h′∗h′ ♯ ≃h′ ♯ ′h′′∗q′∗h′ ♯ — co — u — ni → t q′∗h′ ♯ . (A.2)
+Remark A.3. Ifhissharp, thenh∗ itselfadmitsaleftadjointh . Indeed, for
+♯
+every affine scheme T′ and every morphism q ∶T′ →T, we have the functor
+h′ ♯ ∶QCoh(S×T T′ )→QCoh(T′ ) left adjoint to h′∗, where h′ ∶S×T T′ →T′
+is the base change. These are compatible as (T′,q) varies, since they satisfy
+base change by assumption. Hence, passing to the limit over (T′,q), they
+give rise to a functor
+h
+♯
+∶QCoh(S)≃limQCoh(S×T′ )→limQCoh(T′ )≃QCoh(T).
+←— T ←—
+One immediately verifies that h is left adjoint to h∗. Moreover, the base
+♯
+change transformation
+h′
+♯
+p∗ →q∗h
+♯
+
+[PAGE 65]
+DERIVED WEIL RESTRICTIONS 65
+is invertible by construction, where h′ ∶S×T T′ →T′ is the base change of h
+along any morphism q ∶T′ →T with T′ affine. In particular, passing to right
+adjoints, we also have the base change isomorphism h∗q
+∗
+→p
+∗
+h′∗.
+Remark A.4. Let h ∶ S → T be a morphism of derived stacks. If h ∗ ∶
+QCoh(S)→QCoh(T) preserves perfect complexes, then it is easy to check
+that the assignment F ↦h ∗( F∨ ) ∨ determines a left adjoint to h∗ ∶Perf(T)→
+Perf(S).
+Conversely, suppose that h exists and preserves perfect complexes. It is
+♯
+then clear that on perfect complexes, the assignment F ↦h ♯( F∨ ) ∨ determines
+a right adjoint to h∗ ∶Perf(T)→Perf(S). Moreover, the following conditions
+are equivalent:
+(i) The functor h
+∗
+∶QCoh(S)→QCoh(T) preserves perfect complexes.
+(ii) For every F ∈Perf(S), the canonical morphism
+h ♯( F∨ ) ∨ →h ∗( F ) (A.3)
+is invertible, where (A.3) is defined by transposition from the morphism
+h∗ (h ♯( F∨ ) ∨ )≃h∗ (h ♯( F∨ )) ∨ → F,
+dual to the unit F∨ →h∗h ♯( F∨ ).
+Notealsothatifh
+∗
+satisfiesbasechangewithrespectto∗-inverseimagealong
+any morphism q ∶ T′ → T with T′ affine, then the second condition holds.
+Indeed, the invertibility of (A.3) then reduces to the affine case. When T is
+affine, QCoh(T) is generated under colimits by O
+T
+; thus, (A.3) is invertible
+if and only if the induced map
+Maps QCoh(T)( G,h ♯( F∨ ) ∨ )→Maps QCoh(T)( G,h ∗( F ))
+is invertible for the perfect complex G = O T . Using the fact that h∗ is left
+adjoint to h ∗(−) on QCoh, resp. to h ♯( F∨ ) ∨ on Perf, this map is identified
+with the identity map on Maps QCoh(S)(h∗ ( G ),F ).
+Lemma A.5. Let h ∶ S → T be a qcqs 1-representable morphism which is
+universally of cohomological dimension ⩽e33. If h is sharp, then we have:
+(i) The functor h preserves perfect complexes.
+♯
+(ii) IfmoreoverhisofTor-amplitude⩽d, thenh
+♯
+sendsperfectcomplexesof
+Tor-amplitude [a,b] to perfect complexes of Tor-amplitude [a−d,b+e].
+Proof. By the base change formula (A.2) we may assume that T is affine
+and S is a qcqs 1-Artin stack of cohomological dimension ⩽e. In particular,
+the perfect complexes on T are precisely the compact objects of QCoh(T),
+and every perfect complex F ∈ Perf(S) is compact (see [Kha5, Rem. 1.21,
+33seee.g. [Kha5,§1.5]or[HP,A.1.4];forexample,qcqsrepresentablemorphismsbelong
+to this class.
+
+[PAGE 66]
+66 J.HEKKING,A.A.KHAN,ANDD.RYDH
+Lem. 1.43]). To see that h ♯( F ) is perfect, it thus suffices to observe that the
+functor
+Maps QCoh(T)(h ♯( F ),−)≃Maps QCoh(S)( F,h∗ (−))
+preserves filtered colimits since F is compact.
+For the second assertion, the condition that h is of Tor-amplitude ⩽ d
+meansthath∗ sends(a−d−1)-coconnectivecomplexesto(a−1)-coconnective
+complexes. By adjunction, it follows that h sends a-connective complexes
+♯
+to (a−d)-connective complexes. It remains to show that h
+♯
+sends perfect
+complexes of Tor-amplitude ⩽b to perfect complexes of Tor-amplitude ⩽b+e.
+By Remark A.4 and since h is stable under arbitrary base change by [HP,
+∗
+Prop. A.1.5], assertion (i) implies that h preserves perfect complexes and
+∗
+that h ♯( F )≃h ∗( F∨ ) ∨ for F ∈Perf(S). If F ∈Perf(S) is of Tor-amplitude ⩽b,
+so that F∨ is (−b)-connective, then h ∗( F∨ ) is (−b−e)-connective and hence
+h ♯( F ) is of Tor-amplitude ⩽b+e. □
+We give a sufficient criterion for sharpness. Following [Kha5, Def. 1.38],
+we say that a derived stack X is called perfect if QCoh(X) is compactly
+generated and the compact objects are the perfect complexes.
+Lemma A.6. Let h ∶ S → T be a morphism of derived stacks which is
+eventually representable. Suppose that for every affine scheme T′ and every
+morphism q ∶T′ →T, we have:
+(i) The derived stack S′ ∶=S×T T′ is perfect.
+(ii) The functor h′ ∗ preserves perfect complexes, where h′ ∶ S′ → T′ is the
+base change of h.
+(iii) Given a cartesian square
+S′′ h′′ T′′
+p′ q′ (A.4)
+S′ h′ T′
+with T′′ affine, the base change transformation
+q′∗h′ ∗ — u — ni → t q′∗h′ ∗ p′ ∗ p′∗ ≃q′∗q ∗ ′h′ ∗ ′p′∗ — co — u — ni → t h′ ∗ ′p′∗ (A.5)
+restricted to Perf(S′ ) is invertible.
+Then h is sharp.
+Proof. If h′ preserves perfect complexes, then the formula
+∗
+h′ ♯( F )≃h′ ∗( F∨ ) ∨ (A.6)
+determines a left adjoint h′ ♯ ∶ Perf(S′ ) → Perf(T′ ) to h′∗ ∶ Perf(T′ ) →
+Perf(S′ ) (Remark A.4). Note that
+Ind(Perf(T′ ))≃QCoh(T′ ), Ind(Perf(S′ ))≃QCoh(S′ )
+
+[PAGE 67]
+DERIVED WEIL RESTRICTIONS 67
+since T′ and S′ are perfect by assumption. Thus there is a unique colimit-
+preserving extension
+h′
+♯
+∶QCoh(S′ )→QCoh(T′
+)
+which is still left adjoint to h′∗ on QCoh.
+To conclude that h is sharp, it remains to verify the base change formula
+h′ ♯ ′p′∗ ( F ) → q′∗h′ ♯( F ) (A.2) for every cartesian square (A.4) and every F ∈
+QCoh(S′ ). Since each functor commutes with colimits, we may assume that
+F is a perfect complex. Then, using the formula (A.6) and the fact that
+p′∗ and q′∗ commute with duals (since they are symmetric monoidal), the
+morphism in question is dual to the base change transformation
+q′∗h′
+∗(
+F∨ )→h′
+∗
+′p′∗
+(
+F∨
+)
+which is invertible by assumption. □
+Example A.7. If h ∶ S → T is afp proper representable and of finite Tor-
+amplitude,thenitissharp.34 Indeed,letusverifytheconditionsofLemmaA.6
+for the base change h′ ∶ S′ → T′ of h to an affine scheme T′. Perfectness
+of S′ holds by [Kha5, Ex. 1.41], h′ preserves perfect complexes by [SAG,
+∗
+Thm. 6.1.3.2], and the base change formula q′∗h′ ∗ ≃ h′ ∗ ′p′∗ holds by [SAG,
+Cor. 3.4.2.2]. Moreover, in this case h ♯ ∶ QCoh(S) → QCoh(T) is given by
+the formula
+h ♯(−)≃h ∗(−⊗ω S/T), (A.7)
+where ω S/T ∶= h! ( O T) ∈ QCoh(S) is the dualizing complex (see [SAG,
+Prop. 6.4.5.3]).
+Example A.8. If h∶D↪T is a virtual Cartier divisor, then it is sharp with
+h ♯(−)≃h ∗(−⊗ O D(D)[−1]). (A.8)
+This follows from Example A.7, since the relative dualizing complex is given
+by ω D/T ≃ O D(D)[−1] (see [Kha3, Prop. 4.2]).
+Example A.9. Let S and T be locally noetherian derived Artin stacks such
+that T locally admits a dualizing complex. Let h ∶ S → T be a morphism
+which is qcqs, locally afp, of finite Tor-amplitude, and satisfies the coherent
+push-forward property in the sense of [HP, Def. 2.4.1]. Then h behaves like a
+sharp morphism when tested on noetherian T′:
+(i) For any morphism T′ →T, where T′ is a noetherian affine scheme, con-
+sider the base change h′ ∶S′ →T′. Then h′∗ admits a left adjoint h′
+♯
+by
+[HP, Prop. 5.1.6]. (Note that, by definition, the coherent push-forward
+property is stable under noetherian base change, so the assumptions on
+h persist to h′.)
+(ii) For any morphism of noetherian affine schemes q′ ∶ T′′ → T′, h′ ♯ com-
+mutes with q′∗ (i.e., the natural transformation (A.2) is invertible) by
+[HP, Lem. 5.1.8]. (Note that any morphism of affine schemes is qcqs,
+representable and universally of cohomological dimension 0.)
+34See also [SAG, § 6.4.5] for related discussion in the context of Deligne–Mumford
+stacks.
+
+[PAGE 68]
+68 J.HEKKING,A.A.KHAN,ANDD.RYDH
+We recall that the coherent push-forward property is satisfied by formally
+proper morphisms in the sense of [HP, Def. 1.1.3] (see [HP, Thm. 2.4.3]).
+Appendix B. Derived vector bundles
+Let E ∈QCoh(S) be a quasi-coherent complex on a derived stack S. The
+derived stack V S( E ) over S is defined such that there are isomorphisms
+Maps S(T,V S( E ))≃Maps QCoh(T)(t∗E,O T), (B.1)
+functorial in (t∶ T →S)∈dStk
+/S
+. By definition, sections of the projection
+π ∶V S( E )→S are cosections E → O S . When E is perfect, we refer to V S( E )
+as the derived vector bundle associated with E; its sheaf of sections is the
+dual E∨.
+If E is connective, then V S( E ) is identified with the relative spectrum
+V S( E )≃Spec S(Sym∗ O
+S
+( E )), (B.2)
+where Sym∗ O ( E ) denotes the derived symmetric algebra of E.
+S
+Proposition B.1. If E is perfect, then the projection π ∶ V S( E ) → S is
+locally hfp. If E is m-pseudo-coherent for some m∈Z, then π is locally fp to
+order m−1. If E is pseudo-coherent, then π is locally afp.
+Proof. We may assume S =Spec(R) is affine and consider the construction
+Maps Spec(R)(Spec(A),V S( E ))≃Maps D(R)(M,A),
+where M =Γ(S,E ), as a functor in R-algebras A. If E (hence M) is perfect,
+this commutes with filtered colimits in A. If E is m-pseudo-coherent, then it
+commutes with filtered colimits in A when restricted to (m−1)-truncated
+R-algebras (see [SAG, Rem. 2.7.0.5]). This shows the first two statements,
+and the third follows from the second by definition. □
+Proposition B.2. If E ∈ QCoh(S) is locally eventually connective, then
+the projection π ∶ V S( E ) → S has relative cotangent complex π∗ ( E ). In
+particular, if E is perfect of amplitude ⩽0 (resp. ⩽1), then π is smooth (resp.
+quasi-smooth).
+Proof. It is clear that π∗ ( E ) satisfies the universal property of L VS (E)/S
+(1.2). Since π is locally hfp when E is perfect (Proposition B.1), the second
+statement follows by definition. □
+Remark B.3. Note that the construction E ↦ V S( E ) sends colimits in
+QCoh(S) to limits in dStk /S . In particular, if E → F → G is an exact triangle
+in QCoh(S), then there is a cartesian square
+V S( G ) V S( F )
+S 0 V S( E ),
+
+[PAGE 69]
+DERIVED WEIL RESTRICTIONS 69
+where the zero section 0 ∶ S → V S( E ) corresponds to the zero morphism
+0∶ E → O S under (B.1).
+It is well-known that V S( E ) is n-Artin if E is a (−n)-connective perfect
+complex. We show that perfectness can be relaxed to pseudo-coherence, or
+even 0-pseudo-coherence.
+Theorem B.4. Let E ∈QCoh(S) be a quasi-coherent complex on a derived
+stack S.
+(i) If E is connective, then the projection V S( E )→S is affine.
+(ii) If E is 0-pseudo-coherent and (−n)-connective for some n>0, then the
+projection V S( E )→S is n-representable.
+Proof. The first claim is immediate from (B.2). For the second, we may
+assume that S is affine and show that V S( E ) is n-Artin. Since E is 0-pseudo-
+coherent,thereexistsaperfectcomplexE′ ∈Perf(S)ofTor-amplitude⩽0and
+a morphism E′ → E with 0-connective fibre F. Since E is (−n)-connective and
+π −i( E′ )≃π −i( E ) for i>0, E′ is also (−n)-connective. Since F is connective,
+V S( F ) is affine by the first claim. Thus the cartesian square
+V S( E ) V S( E′ )
+S 0 V S( F )
+shows that if V S( E′ ) is n-Artin, then so is V S( E ).
+We replace E by E′ and thereby assume E is (−n)-connective and perfect
+of Tor-amplitude ⩽ 0. By induction on n, we assume the claim is proven
+for (−n+1)-connective perfect complexes of Tor-amplitude ⩽ 0. Since S
+is affine and π −n( E ) is of finite presentation as a π 0( O S)-module (see [HA,
+Cor. 7.2.4.5]), we may choose a morphism E −n[−n] → E where E −n is of
+amplitude [0,0] and whose fibre G is (−n)-connective and of Tor-amplitude
+⩽−1. We have a cartesian square
+V S( E ) V S( E −n[−n])
+S 0 V S( G ).
+It will suffice to show that V S( E −n[−n]) and V S( G ) are n-Artin. Replac-
+ing E by G or E −n[−n], we may thus assume that E is (−n)-connective
+where n > 0, and of Tor-amplitude ⩽ −1. In this case, every S-morphism
+T → V S( E ) factors up to homotopy through the zero section. In par-
+ticular, T ×VS (E) T′ ≃ V T× ST′( E [1]∣T× ST′) for any two morphisms T →
+V S( E ) and T′ → V S( E ) with T,T′ affine. By the induction hypothe-
+sis, V T× ST′( E [1]∣T× ST′) ≃ V T( E [1]∣T)×S T′ is (n − 1)-Artin. It follows
+that V S( E ) has (n−1)-representable diagonal. Moreover, the zero section
+
+[PAGE 70]
+70 J.HEKKING,A.A.KHAN,ANDD.RYDH
+0∶S →V S( E ) is smooth in this case by Proposition B.2. Putting everything
+together, we have proven that:
+(a) V S( E ) has (n−1)-representable diagonal.
+(b) The zero section 0 ∶ S → V S( E ) is a smooth morphism whose base
+change along any morphism T →V S( E ) admits a section over T. A
+fortiori, 0∶S →V S( E ) admits étale-local sections.
+It follows that V S( E ) is n-Artin. □
+References
+[AKLPR] D. Aranha, A.A. Khan, A. Latyntsev, H. Park, C. Ravi, Virtual localization
+revisited. Adv. Math. 479 (2025), article no. 110434, 53 p.
+[Ann1] T.Annala,Chernclassesinprecobordismtheories.J.Eur.Math.Soc.(JEMS)25
+(2023), no. 4, 1379–1422.
+[Ann2] T.Annala,AlgebraicSpivak’stheoremandapplications.Geom.Topol.27(2023),
+no. 1, 351–396.
+[AP] D. Aranha, P. Pstrągowski, The Intrinsic Normal Cone For Artin Stacks. Ann.
+Inst. Fourier 74 (2024), no. 1, 71–120.
+[Art] M.Artin,Théoremesdereprésentabilitepourlesespacesalgébriques,encollabora-
+tionavecAlexandruLascuetJean-FrancoisBoutot.SeminairedeMathematiques
+Superieures, été 1970 44 (1973).
+[BBBJ] O. Ben-Bassat, C. Brav, V. Bussi, D. Joyce, A Darboux theorem for shifted
+symplecticstructuresonderivedArtinstacks,withapplications.Geom.Topol.19
+(2015), no. 3, 1287–1359.
+[BBDJS] C. Brav, V. Bussi, D. Dupont, D. Joyce, B. Szendrői, Symmetries and stabiliza-
+tion for sheaves of vanishing cycles. J. Singul. 11 (2015), 85–151.
+[Beh] K. Behrend, Donaldson–Thomas type invariants via microlocal geometry. Ann.
+Math. 170 (2009), no. 3, 1307–1338.
+[BF] K. Behrend, B. Fantechi, The intrinsic normal cone, Invent. Math. 128 (1997),
+no. 1, 45–88.
+[BH] O. Ben-Bassat, J. Hekking, Blow-ups and normal bundles in connective and
+nonconnective derived geometries.AdvancesinMathematics480(2025),110530.
+[Bha1] B.Bhatt,CompletionsandderiveddeRhamcohomology.arXiv:1207.6193(2012).
+[Bha2] B. Bhatt, Prismatic F-gauges. https://www.math.ias.edu/~bhatt/teaching/
+mat549f22/lectures.pdf (2022).
+[BJ] D. Borisov, D. Joyce, Virtual fundamental classes for moduli spaces of sheaves
+on Calabi-Yau four-folds. Geom. Topol. 21 (2017), no. 6, 3231–3311.
+[BKRS] T. Bachmann, A.A. Khan, C. Ravi, V. Sosnilo, Categorical Milnor squares and
+K-theory of algebraic stacks. Sel. Math 28 (2022), no. 5, paper no. 85, 72 p.
+[BL] B. Bhatt, J. Lurie, Absolute prismatic cohomology. arXiv:2201.06120 (2022).
+[CK1] I.Ciocan-Fontanine,M.Kapranov,DerivedQuotschemes,Ann.Sci.ÉcoleNorm.
+Sup. 34 (2001), 403–440.
+[CK2] I. Ciocan-Fontanine, M. Kapranov, Derived Hilbert schemes, J. Amer. Math.
+Soc. 15 (2002), 787–815.
+[CK3] I.Ciocan-Fontanine,M.Kapranov,Virtualfundamentalclassesviadg-manifolds,
+Geom. Topol 13 (2009), 1779–1804.
+[CS] D. Calaque, P. Safronov, Shifted cotangent bundles, symplectic groupoids and
+deformation to the normal cone. arXiv:2407.08622 (2024).
+[DAG] J. Lurie, Derived algebraic geometry, Ph.D. thesis, Massachusetts Institute of
+Technology (2004).
+[Dri] V. Drinfeld, Prismatization. arXiv:2005.04746 (2020).
+[EGA] A. Grothendieck and J. Dieudonné, Éléments de géométrie algébrique, Publ.
+Math. IHÉS 4 (Chapter 0, 1–7, and I, 1–10), 8 (II, 1–8), 11 (Chapter 0, 8–13,
+
+[PAGE 71]
+DERIVED WEIL RESTRICTIONS 71
+and III, 1–5), 17 (III, 6–7), 20 (Chapter 0, 14–23, and IV, 1), 24 (IV, 2–7), 28
+(IV, 8–15), and 32 (IV, 16–21), 1960–1967.
+[ER] D.Edidin,D.Rydh,CanonicalreductionofstabilizersforArtinstackswithgood
+moduli spaces. Duke Math. J. 170 (2021), no. 5, 827-–880.
+[FK] D. Favero, B. Kim, General GLSM Invariants and Their Cohomological Field
+Theories. arXiv:2006.12182 (2020).
+[Ful] W. Fulton, Intersection theory. Springer (1998).
+[GP] T. Graber, R. Pandharipande, Localization of virtual classes. Invent. Math. 135
+(1999), no. 2, 487–518.
+[GR1] D. Gaitsgory, N. Rozenblyum, A study in derived algebraic geometry. Vol. I.
+Correspondences and duality. Math. Surv. Mono. 221 (2017).
+[GR2] D. Gaitsgory, N. Rozenblyum, A study in derived algebraic geometry. Vol. II.
+Deformations, Lie theory and formal geometry. Math. Surv. Mono. 221 (2017).
+[HA] J. Lurie, Higher algebra, version of 2017-09-18. https://www.math.ias.edu/
+~lurie/papers/HA.pdf.
+[Hal] D. Halpern-Leistner, Derived Θ-stratifications and the D-equivalence conjecture.
+arXiv:2010.01127 (2020).
+[Har] R. Hartshorne, Algebraic geometry. Grad. Texts Math. 52 (1977).
+[Hek] J.Hekking,Graded algebras, projective spectra and blow-ups in derived algebraic
+geometry. arXiv:2106.01270 (2021).
+[HP] D. Halpern-Leistner, A. Preygel, Mapping stacks and categorical notions of
+properness. arXiv:1402.3204 (2019).
+[HRS] J. Hekking, D. Rydh, M. Savvas, Stabilizer Reduction for Derived Stacks and
+Applications to Sheaf-Theoretic Invariants. arXiv:2209.15039 (2023).
+[HTT] J. Lurie, Higher topos theory, Ann. Math. Stud. 170 (2009).
+[JK] A.Jiang,A.A.Khan,Coherentdualizingcomplexesinderivedalgebraicgeometry,
+in preparation.
+[Kha1] A.A. Khan, The Morel–Voevodsky localization theorem in spectral algebraic
+geometry, Geom. Topol. 23 (2019), no. 7, 3647–3685.
+[Kha2] A.A. Khan, Virtual fundamental classes for derived stacks I. arXiv:1909.01332
+(2019).
+[Kha3] A.A. Khan, Algebraic K-theory of quasi-smooth blow-ups and cdh descent. Ann.
+H. Lebesgue 3 (2020), 1091–1116.
+[Kha4] A.A. Khan, Virtual excess intersection theory. Ann. K-Th. 6 (2021), no. 3,
+559–570.
+[Kha5] A.A.Khan,K-theory and G-theory of derived algebraic stacks.Jpn.J.Math.17
+(2022), 1–61.
+[Kha6] A.A. Khan, Lectures on algebraic stacks. arXiv:2310.12456 (2023).
+[Kin] T.Kinjo,An introduction to cohomological Donaldson–Thomas theory.Available
+at: https://sites.google.com/view/tasuki-kinjo/notes?authuser=0.
+[KK] A.A.Khan,T.Kinjo,3dcohomologicalHallalgebrasforlocalsurfaces.Available
+at: https://www.preschema.com/papers/dimredcoha.pdf (2023).
+[KKP] B. Kim, A. Kresch, T. Pantev, Functoriality in intersection theory and a con-
+jecture of Cox, Katz, and Lee. J. Pure Appl. Algebra 179 (2003), no. 1-2,
+127–136.
+[KKPS1] A.A.Khan,T.Kinjo,H.Park,P.Safronov,Perversepullbacks.arXiv:2504.03370
+(2025).
+[KKPS2] A.A.Khan,T.Kinjo,H.Park,P.Safronov,Periodsheavesviaperversepullbacks.
+arXiv:2510.18610 (2025).
+[KL] Y. Kiem, J. Li, Categorification of Donaldson–Thomas invariants via perverse
+sheaves. arXiv:1212.6444 (2012).
+[KLS] Y.Kiem,J.Li,M.Savvas,GeneralizedDonaldson–ThomasinvariantsviaKirwan
+blowups. J. Diff. Geom. 127 (2024) 3, 1149-1205.
+[Kon] M.Kontsevich,Enumerationofrationalcurvesviatorusactions,in: Themoduli
+space of curves (Texel Island, 1994), Progr. Math. 129 (1995), 335–368.
+[KPS] T. Kinjo, H. Park, P. Safronov, Cohomological Hall algebras for 3-Calabi-Yau
+categories. arXiv:2406.12838 (2024).
+
+[PAGE 72]
+72 J.HEKKING,A.A.KHAN,ANDD.RYDH
+[KR] A.A. Khan, D. Rydh, Virtual Cartier divisors and blow-ups. Sel. Math. 31
+(2025), article no. 67, 28 p.
+[KS] M.Kashiwara,P.Schapira,Sheavesonmanifolds.GrundlehrenMath.Wiss.292,
+Springer-Verlag (1990).
+[KSo] M. Kontsevich, Y. Soibelman, Cohomological Hall algebra, exponential Hodge
+structuresandmotivicDonaldson-Thomasinvariants.Commun.NumberTheory
+Phys. 5 (2011), no. 2, 231–352.
+[KST] M. Kerz, F. Strunk, G. Tamme, Algebraic K-theory and descent for blow-ups.
+Invent. Math. 211 (2018), no. 2, 523–577.
+[KV] M. Kapranov, E. Vasserot, The cohomological Hall algebra of a surface and
+factorization cohomology. arXiv:1901.07641 (2019), to appear in J. Eur. Math.
+Soc.
+[LT] J.Li, G.Tian, Virtual moduli cycles and Gromov-Witten invariants of algebraic
+varieties. J. Am. Math. Soc. 11 (1998), no. 1, 119–174.
+[Man] C. Manolache, Virtual pull-backs. J. Algebraic Geom. 21 (2012), no. 2, 201–245.
+[Mao] Z. Mao, Revisiting derived crystalline cohomology. arXiv:2107.02921 (2021).
+[Mou] T. Moulinos, Filtered formal groups, Cartier duality, and derived algebraic
+geometry. Épijournal de Géom. Algébr., EPIGA 8 (2024), paper no. 2, 41 p.
+[Pard1] J. Pardon, Universally counting curves in Calabi–Yau threefolds.
+arXiv:2308.02948 (2023).
+[Pard2] J. Pardon, Representability in non-linear elliptic Fredholm analysis.
+arXiv:2401.00184 (2024).
+[Park] H. Park, Shifted symplectic pushforwards. arXiv:2406.19192 (2024).
+[PTVV] T. Pantev, B. Toën, M. Vaquié, G. Vezzosi, Shifted symplectic structures. Publ.
+Math., Inst. Hautes Étud. Sci. 117 (2013), 271–328.
+[PV] A.Polishchuk,A.Vaintrob,Matrixfactorizationsandcohomologicalfieldtheories.
+J. Reine Angew. Math. 714 (2016), 1–122.
+[PY] M. Porta, T.Y. Yu, Non-archimedean Gromov–Witten invariants.
+arXiv:2209.13176 (2022).
+[Rak] A. Raksit, Hochschild homology and the derived de Rham complex revisited.
+arXiv:2007.02576 (2020).
+[SAG] J. Lurie, Spectral algebraic geometry, version of 2018-02-03. Available at: https:
+//www.math.ias.edu/~lurie/papers/SAG-rootfile.pdf.
+[SGA4] M.Artin,A.Grothendieck,J.L.Verdier(eds.),Théoriedestoposetcohomologie
+étale des schemas (SGA 4). Séminaire de Géometrie Algébrique du Bois-Marie
+1963–1964. Lecture Notes in Mathematics 269, 270, 305, Springer (1972).
+[SGA6] P.Berthelot,A.Grothendieck,L.Illusie,Théorie des intersections and théorème
+de Riemann–Roch.SéminairedeGéometrieAlgébriqueduBois-Marie1966–1967
+(SGA 6). Lecture Notes in Mathematics 225, Springer (1971).
+[SP] The Stacks Project. https://stacks.math.columbia.edu.
+[Sav] M. Savvas, Generalized Donaldson–Thomas invariants of derived objects via
+Kirwan blowups. arXiv:2005.13768 (2020).
+[Sche] K. Schefers, An equivalence between vanishing cycles and microlocalization.
+arXiv:2205.12436 (2022).
+[Scho] P. Scholze, Analytic Stacks. Lecture 24: Outlook. Video available at: https:
+//youtu.be/YKw1XaueLJY.
+[Sim] C. Simpson, The Hodge filtration on nonabelian cohomology. math.AG/9604005
+(1996).
+[Ste] P. Steffens, Derived Differential Geometry. Ph.D. thesis (2022), Univer-
+sité de Montpellier, available at: https://imag.umontpellier.fr/~calaque/
+students-Pelle_Steffens_PhD_Thesis.pdf.
+[STV] T. Schürg, B. Toën, G. Vezzosi, Derived algebraic geometry, determinants
+of perfect complexes, and applications to obstruction theories for maps and
+complexes. J. Reine Angew. Math. 702 (2015), 1–40.
+[Toë] B. Toën, Simplicial presheaves and derived algebraic geometry, in: Simplicial
+methodsforoperadsandalgebraicgeometry,119–186,Adv.CoursesMath.CRM
+Barcelona (2010).
+
+[PAGE 73]
+DERIVED WEIL RESTRICTIONS 73
+[TV] B. Toën, G. Vezzosi, Homotopical algebraic geometry. II: Geometric stacks and
+applications. Mem. Am. Math. Soc. 902 (2008).
+[Ver] J.-L.Verdier,Le théorème de Riemann-Roch pour les intersections complètes,in:
+Séminaire de géométrie analytique, Paris, France, 1974–75. Astérisque 36-37
+(1976), 189–228.
+[Zha1] Y. Zhao, Derived blow-ups and birational geometry of nested quiver varieties.
+arXiv:2303.01063 (2023).
+[Zha2] Y. Zhao, A generalized vanishing theorem for blow-ups of quasi-smooth stacks.
+arXiv:2306.09672 (2023).
+Fakultät für Mathematik, Universität Regensburg, 93051 Regensburg, Ger-
+many
+Email address: jeroen.hekking@ur.de
+Institute of Mathematics, Academia Sinica, 10617 Taipei, Taiwan
+National Center for Theoretical Sciences, National Taiwan University, 106
+Taipei, Taiwan
+Email address: adeelkhan@as.edu.tw
+KTH Royal Institute of Technology, Department of Mathematics, SE-100 44
+Stockholm, Sweden
+Email address: dary@math.kth.se

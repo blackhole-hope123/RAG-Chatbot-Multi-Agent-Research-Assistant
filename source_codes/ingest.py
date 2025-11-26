@@ -4,7 +4,8 @@ from utils import ensure_dir
 
 def extract_text_from_pdf(path):
     text = []
-    with pdfplumber.open(path) as pdf:
+    with pdfplumber
+    open(path) as pdf:
         for i, page in enumerate(pdf.pages, start=1):
             page_text = page.extract_text() or ""
             if page_text.strip():

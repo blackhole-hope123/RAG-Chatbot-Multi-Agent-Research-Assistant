@@ -1,0 +1,1268 @@
+[PAGE 1]
+POWERS OF THE ARCSINE AND INFINITE CLASSES OF
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS
+KARLDILCHERANDCHRISTOPHEVIGNAT
+Abstract. Ageneralintegralexpressiontotransformpowerseriesisapplied
+toarcsinxanditspositiveintegerpowers. Weconcentrateonthefirsttothe
+fourthpowersandobtaininfiniteclassesofnewpowerseriesinvolvingcentral
+binomial coefficients. Specializing the variable to appropriate simple values
+leads to different classes of series expansions for π and some of its positive
+integerpowers. Wealsodiscussseverallimitexpressionsandconnectionswith
+hypergeometricseries.
+1. Introduction
+The well-known power series for arcsinx and (arcsinx)2,
+(cid:88) ∞ (cid:0)2k(cid:1) x2k+1 1(cid:88) ∞ (2x)2k
+(1.1) arcsinx= k , (arcsinx)2 = ,
+4k 2k+1 2 (cid:0)2k(cid:1) k2
+k=0 k=1 k
+have long been used as a source for series representations for π and π2 involv-
+ing central binomial coefficients. This is achieved by setting, for instance, x =
+√ √
+1,1 2,1 3, 1, or other related algebraic numbers. These and numerous further
+2 2 2
+results can be found, for instance, in the much-cited and interesting paper [7] by
+D. H. Lehmer. Other relevant publications include [2], [4], [5], [6], and [12].
+It is the purpose of the present paper to use evaluations of certain integrals
+(actuallymoments)ofarcsinxand(arcsinx)2toobtaininfiniteclassesofextensions
+of the series in (1.1). This can also be done for higher powers of arcsinx, and we
+willcarrythisoutforthethirdandfourthpowers. Asatypicalexampleweobtain,
+for instance, the series
+2n+2 (cid:88) ∞ 4k (cid:88) n/2 4j
+(1.2) =π2+2 ,
+(cid:0) n (cid:1) (cid:0)2k(cid:1) k(2k+n) (cid:0)2j(cid:1) j2
+n/2 k=0 k j=1 j
+valid for all even n≥0; see Corollary 5.3. When n=0, this reduces to the second
+identity in (1.1) for x=1. We will also obtain various limit expressions, such as
+2n+1 (cid:88) ∞ 4k
+(1.3) →π2 as n→∞,
+(cid:0) n (cid:1) (cid:0)2k(cid:1) k(2k+n)
+n/2 k=0 k
+where (cid:0) n (cid:1) is considered a generalized binomial coefficient when n is odd. This
+n/2
+follows from (1.2); see Corollary 8.1.
+2010 Mathematics Subject Classification. Primary: 33E20;Secondary: 05A10,33B10.
+Key words and phrases. Series,integral,arcsine,centralbinomialcoefficient.
+The first author was supported in part by the Natural Sciences and Engineering Research
+CouncilofCanada.
+1
+5202
+voN
+22
+]AC.htam[
+1v23081.1152:viXra
+
+[PAGE 2]
+2 KARLDILCHERANDCHRISTOPHEVIGNAT
+In the short Section 2 we state and prove a general result which is the basis for
+most of what follows. Sections 3–7 then deal with results based on the first to the
+fourth powers, respectively, of the arcsinx. Section 8 contains some limit results,
+and we conclude this paper with some results involving hypergeometric functions
+in Section 9.
+2. A general result
+The main results in Sections 3–7 will all be based on the following integral
+representation. We do not claim this to be original, but we were unable to find it
+in the literature.
+Theorem 2.1. Suppose that f(x) has the power series expansion
+(cid:88) ∞ xk
+(2.1) f(x)= a · (|x|<R),
+k k
+k=1
+where R is the radius of convergence. Then, for any integer n≥0 and real x with
+|x|<R, we have
+(cid:88) ∞ xk+n (cid:90) x
+(2.2) a · =f(x)xn−n tn−1f(t)dt.
+k k+n
+k=1 0
+Proof. For n = 0, the theorem is trivially true. For integers n ≥ 1 and k ≥ 1, we
+use integration by parts to get
+(cid:90) x(cid:18) d (cid:19) tk (cid:20) tn+k(cid:21)x (cid:90) x
+tn dt= − tn+k−1dt,
+dt k k
+0 0 0
+which evaluates as
+(cid:90) x tk tk tn+k
+(2.3) n tn−1 dt= xn− .
+k k n+k
+0
+Multiplyingbothsidesof (2.3)bya andsummingoverallk ≥1,thenusing (2.1),
+k
+we get (2.2), as desired. Since we are dealing with power series, the interchange of
+summation and integration is justified within the radius of convergence. □
+ThefactthatTheorem2.1requiresf(0)=0isnolossofgeneralitysincewecan
+deal with f(x)−f(0) instead, if necessary. Since most of the functions of interest
+tousareeitherevenorodd, itisconvenienttoreformulateTheorem2.1asfollows.
+Corollary 2.2. Suppose that f(x) is either an even or an odd function, analytic
+in a neighbourhood of 0, with power series expansion
+(cid:88) ∞ x2k+δ
+(2.4) f(x)= c · (|x|<R),
+k 2k+δ
+k=1−δ
+where δ is either 0 or 1, and R is the radius of convergence. Then, for any integer
+n≥1 and real x with |x|<R, we have
+(cid:88) ∞ x2k+δ+n (cid:90) x
+(2.5) c · =f(x)xn−n tn−1f(t)dt.
+k 2k+δ+n
+k=1−δ 0
+Proof. When f is even, then a =0 for all k ≥0, and we set c =a for k ≥1
+2k+1 k 2k
+and c =0. This is the case δ =0. When f is odd, then a =0 for all k ≥0, and
+0 2k
+we set c =a , which is the case δ =1. □
+k 2k+1
+
+[PAGE 3]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 3
+Atthispoint,animportantremarkontheconvergenceofseriesisinorder. Using
+the well-known asymptotic relation
+(cid:18) 2k (cid:19) 4k
+∼ √ as k →∞
+k πk
+(see also (8.10) below), we see that the radius of convergence of both series in (1.1)
+is R = 1, while the series still converge at x = 1. By Abel’s limit theorem it is
+therefore legitimate to simply substitute x = 1 in the various series we deal with,
+to get identities that usually involve π. This will be done throughout this paper,
+without further comments.
+Binomial expressions are also often used in this paper, and the identities
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+n n+1 n+1 2n−2 n 2n
+(2.6) = , =
+k k+1 k+1 n−1 2(2n−1) n
+are particularly useful in the following sections.
+3. The case f(x)=arcsinx
+In order to apply Corollary 2.2, we need to evaluate
+(cid:90) x
+(3.1) I(1)(x):= tνarcsintdt.
+ν
+0
+This evaluation is done in the following lemma and its proof.
+Lemma 3.1. For integers ν ≥0 we have
+1 (cid:16) (cid:112) (cid:17)
+(3.2) I(1)(x)= f(1)(x)arcsinx+g(1)(x) 1−x2+h(1) ,
+ν ν+1 ν ν ν
+where for integers ℓ≥0,
+(cid:18) (cid:19)
+1 2ℓ+2
+(3.3) f(1)(x)=x2ℓ+1, f(1) (x)=x2ℓ+2− ,
+2ℓ 2ℓ+1 4ℓ+1 ℓ+1
+(3.4) g(1)(x)= 4ℓ (cid:88) ℓ (cid:18) 2j (cid:19)(cid:16)x(cid:17)2j ,
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) j 2
+ℓ j=0
+(3.5) g(1) (x)= 1 (cid:18) 2ℓ+2 (cid:19) (cid:88) ℓ (2x)2j+1 ,
+2ℓ+1 2·4ℓ+1 ℓ+1 (2j+1) (cid:0)2j(cid:1)
+j=0 j
+and h(1) =−g(1)(0); in particular,
+ν ν
+4ℓ
+(3.6) h(1) =− , h(1) =0.
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) 2ℓ+1
+ℓ
+Proof. Theintegralin(3.1)canbefoundasindefiniteintegralsin[9],separatelyfor
+evenandforoddν. Infact,ifweseta=1intheidentities1.7.3.2and1.7.3.3in[9],
+thenwealmostimmediatelyget(3.2)–(3.5). Sincethetwoidentitiesinquestionare
+indefinite integrals, we need to take care of a constant of integration, say c, which
+is then determined by the fact that I(1)(0) = 0. This means that g(1)(0)+c = 0,
+ν ν
+which in turn gives (3.6). □
+With Lemma 3.1 we now obtain the main result of this section.
+
+[PAGE 4]
+4 KARLDILCHERANDCHRISTOPHEVIGNAT
+Theorem 3.2. For all even n≥0 we have
+(3.7)
+(cid:88) ∞
+2k+
+(cid:0)2 k
+n
+k(cid:1)
++1
+(cid:0)x
+2
+(cid:1)2k =
+(2
+(cid:0)
+x
+n n
+)
+/
+n
+2
++
+(cid:1)
+1
+ 2arcsinx− (cid:112) 1−x2· (cid:88) n− 2 2
+(2
+(
+j
+2
++
+x)
+1
+2j
+)
++
+(cid:0)2
+1
+j(cid:1)
+ ,
+k=0 j=0 j
+and for all odd n≥1,
+(3.8) (cid:88) ∞
+2k+
+(cid:0)2 k
+n
+k(cid:1)
++1
+(cid:0)x
+2
+(cid:1)2k =
+(n
+(cid:0)
++
+x 2
+1
+(cid:1)
+)
+n
+(cid:0)
++
+n
+1
++1(cid:1)
+ 1− (cid:112) 1−x2· (cid:88) n− 2 1 (cid:18) 2
+j
+j (cid:19) (cid:0)x
+2
+(cid:1)2j  .
+k=0 n+1 j=0
+2
+Proof. We use Corollary 2.2 with f(x) = arcsinx. Then by (1.1) we have δ = 1
+and c = (cid:0)2k(cid:1) 4−k. When n=0, then (3.7) is just the first identity in (1.1). When
+k k
+n ≥ 2 is even, we set n = 2ℓ+2, so that ν = 2ℓ+1. Then (2.5) combined with
+Lemma 3.1 almost immediately gives (3.7), where only (2.6) also needs to be used.
+Similarly, when n ≥ 1 is odd, we set n = 2ℓ+1, so that we take ν = 2ℓ in
+Lemma 3.1. Again, upon using (2.6), the identity (3.8) follows immediately from
+(2.5), which completes the proof. □
+Corollary 3.3. For all integers n≥0 we have
+(3.9) (cid:88) ∞ (cid:0)2 k k(cid:1) =   (cid:0) n n /2 (cid:1) 2n π +1 if n is even,
+4k(2k+n+1) 2n−1 if n is odd.
+k=0 n( (n n − − 1) 1 /2 )
+More concisely, for all n≥0 we have
+(cid:88)
+∞ (cid:0)2k(cid:1) (cid:18)
+n
+(cid:19)
+π
+(3.10) k = ,
+4k(2k+n+1) n/2 2n+1
+k=0
+where (cid:0) n (cid:1) is considered a generalized binomial coefficient in the case of odd n.
+n/2
+Proof of Corollary 3.3. (3.9)followsimmediatelyfromTheorem3.2withx=1and
+the fact that arcsin(1)=π/2. It remains to prove (3.10) for odd n=2ℓ+1. To do
+so, we write the relevant binomial coefficients in terms of the gamma function:
+(cid:18) (cid:19) (cid:18) (cid:19)
+n Γ(2ℓ+2) n−1 Γ(2ℓ+1)
+(3.11) = , = .
+n/2 Γ(ℓ+ 3)2 n−1 Γ(ℓ+1)2
+2 2
+We now use Legendre’s duplication formula twice (see, e.g., [8, eq. 5.5.5]):
+√
+Γ(2ℓ+1) π =22ℓΓ(ℓ+ 1)Γ(ℓ+1),
+2
+√
+Γ(2ℓ+2) π =22ℓ+1Γ(ℓ+1)Γ(ℓ+ 3).
+2
+Takingtheproductofthesetwoidentitiesandusingthefactthat(ℓ+1)Γ(ℓ+1)=
+2 2
+Γ(ℓ+ 3), we get
+2
+24ℓ+2
+Γ(2ℓ+1)Γ(2ℓ+2)π = Γ(ℓ+1)2Γ(ℓ+ 3)2.
+2ℓ+1 2
+Combining this last identity with both identities in (3.11), we see that the second
+part of (3.9) agrees with (3.10) for odd n, which completes the proof. □
+The next obvious special case of Theorem 3.2, after x = 1, would be x = 1/2
+with arcsinx=π/6. Rather than stating an analogue of Corollary 3.3, we give the
+first few explicit cases of (3.7) for even n=0,2,...,10.
+
+[PAGE 5]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 5
+Corollary 3.4. The following identities hold:
+(cid:88) ∞ (cid:0)2k(cid:1) π (cid:88) ∞ (cid:0)2k(cid:1) 20π √
+k = , k = −12 3,
+16k(2k+1) 3 16k(2k+7) 3
+k=0 k=0 √
+(cid:88) ∞ (cid:0)2k(cid:1) 2π √ (cid:88) ∞ (cid:0)2k(cid:1) 70π 169 3
+k = − 3, k = − ,
+16k(2k+3) 3 16k(2k+9) 3 4
+k=0 √ k=0 √
+(cid:88)
+∞ (cid:0)2k(cid:1)
+7 3 (cid:88)
+∞ (cid:0)2k(cid:1)
+1523 3
+k =2π− , k =84π− .
+16k(2k+5) 2 16k(2k+11) 10
+k=0 k=0
+The first one of these identities, at least, is well known and can be found, for
+instance, in [7, p. 451].
+Another consequence of Theorem 3.2 is a pair of identities connecting different
+power series.
+Corollary 3.5. For all x∈R with |x|<1 and integers n≥0 we have
+√
+(cid:88) ∞ (cid:0)2k(cid:1) x2k+2n+1 (cid:0)2n(cid:1) 1−x2 (cid:88) ∞ (2x)2j+1
+(3.12) k = n · ,
+4k(2k+2n+1) 22n+1 (cid:0)2j(cid:1) (2j+1)
+k=0 j=n j
+and for n≥1,
+(3.13) 2n
+(cid:18)
+2n
+(cid:19)
+(cid:88)
+∞ (cid:0)2
+k
+k(cid:1)
+(cid:0)x(cid:1)2k+2n+1
+=
+(cid:88)
+∞ (cid:18)
+2j
+(cid:19)
+(cid:0)x(cid:1)2j
+.
+n 2k+2n+1 2 j 2
+k=0 j=n
+Proof. With the aim of dealing with the right-most sum in (3.7), we differentiate
+the second identity in (1.1), obtaining
+arcsinx (cid:88) ∞ (2x)2k−1
+(3.14) √ = .
+1−x2
+(cid:0)2k(cid:1)
+k
+k=1 k
+This identity is also mentioned in [7], along with a new proof. Using the second
+identity in (2.6) and setting k =j+1 in (3.14), we get
+2arcsinx (cid:88) ∞ (2x)2j+1
+(3.15) √ = .
+1−x2
+(cid:0)2j(cid:1)
+(2j+1)
+j=0 j
+With this identity, the expression in large parentheses in (3.7) becomes
+ 
+(cid:112) 2arcsinx (cid:88) ∞ (2x)2j+1
+2arcsinx− 1−x2 √
+1−x2
+− (cid:0)2j(cid:1)
+(2j+1)
+
+j=n/2 j
+(cid:112) (cid:88) ∞ (2x)2j+1
+= 1−x2 .
+(cid:0)2j(cid:1)
+(2j+1)
+j=n/2 j
+Substituting this into (3.7), multiplying both sides by xn+1, and finally replacing
+the (even) n by 2n, we get (3.12).
+To prove (3.13), we differentiate the left identity in (1.1), obtaining
+∞ (cid:18) (cid:19)
+1 (cid:88) 2j (cid:0)x(cid:1)2j
+(3.16) √ = .
+1−x2 j 2
+j=0
+
+[PAGE 6]
+6 KARLDILCHERANDCHRISTOPHEVIGNAT
+This is also a well-known identity which was used by Lehmer [7]. With (3.16), the
+expression in large parentheses in (3.8) becomes
+ 
+∞ (cid:18) (cid:19) ∞ (cid:18) (cid:19)
+(cid:112) 1 (cid:88) 2j (cid:0)x(cid:1)2j (cid:88) 2j (cid:0)x(cid:1)2j
+1− 1−x2√ − = .
+1−x2 j 2 j 2
+j=n+1 j=n+1
+2 2
+Substituting this into (3.8) and replacing the (odd) n by 2n−1 for n ≥ 1, we
+immediately get (3.13). □
+4. A differential operator
+Beforecontinuingwithhigherpowersofarcsinx,wederivesomeresultsconcern-
+ing a differential operator, which will be useful in the following sections. To see
+how this enters, we differentiate the right-hand sides of (3.1) and (3.2), obtaining
+f (x)
+(4.1) (ν+1)xνarcsinx=f′(x)arcsinx+ √ν
+ν 1−x2
++g′(x) (cid:112) 1−x2− √ xg ν (x) ,
+ν 1−x2
+whereforgreatereaseofnotationwedeletedthesuperscripts. For(4.1)toholdfor
+all x, we require both
+(4.2) f′(x)=(ν+1)xν
+ν
+and
+(4.3) xg (x)+(x2−1)g′(x)=f (x).
+ν ν ν
+This last identity gives rise to the following definition: For a function F(x), differ-
+entiable in a neighbourhood of 0, we define the operator D by
+(4.4) (cid:0) DF (cid:1) (x):=xF(x)+(x2−1) d F(x).
+dx
+The following properties, with c an arbitrary constant, are easy to verify:
+(cid:0) (cid:1)
+(4.5) Dc (x)=cx,
+(cid:0) c (cid:1)
+(4.6) D√ (x)=0,
+x2−1
+√
+(cid:0) log(x+ x2−1)(cid:1)
+(4.7) D √ (x)=1.
+x2−1
+SinceDisalineardifferentialoperatoroforder1,theidentity(4.6)guaranteesthat
+(cid:0) (cid:1)
+solutionsto DF (x)=f(x),foranappropriategivenfunctionf (herewewillonly
+√
+beinterestedinpolynomials)areuniqueuptoaddingc/ x2−1. Wecantherefore
+consider the inverse operator D−1. It satisfies the following property, which will be
+useful in later sections.
+√
+Lemma 4.1. For all integers ℓ ≥ 1 we have, up to addition by c/ x2−1 on the
+right,
+(4.8) (cid:0) D−1x2ℓ+1(cid:1) (x)=g(1)(x),
+2ℓ
+(cid:18) (cid:19)
+(4.9) (cid:0) D−1x2ℓ+2(cid:1) (x)=g(1) (x)+ 1 2ℓ+2 (cid:0) D−11 (cid:1) (x),
+2ℓ+1 4ℓ+1 ℓ+1
+
+[PAGE 7]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 7
+where g(1)(x) and g(1) (x) are as given in (3.4) and (3.5).
+2ℓ 2ℓ+1
+Proof. This follows immediately from (4.3) and (3.3), along with the linearity of
+the inverse operator D−1. □
+5. The case f(x)=(arcsinx)2
+In analogy to Section 3, we need to evaluate
+(cid:90) x
+(5.1) I(2)(x):= tν(arcsint)2dt.
+ν
+0
+This is done as follows.
+Lemma 5.1. For integers ν ≥0 we have
+1 (cid:16) (cid:112) (cid:17)
+(5.2) I(2)(x)= f(2)(x)(arcsinx)2+g(2)(x) 1−x2arcsinx+h(2)(x) ,
+ν ν+1 ν ν ν
+where
+(5.3) f(2)(x)=f(1)(x), g(2)(x)=2g(1)(x),
+ν ν ν ν
+and for integers ℓ≥0,
+(5.4) h(2)(x)=− 4ℓ+1 (cid:88) ℓ (cid:18) 2j (cid:19)(cid:0)x 2 (cid:1)2j+1 ,
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) j 2j+1
+ℓ j=0
+(5.5) h(2) (x)=− 1 (cid:18) 2ℓ+2 (cid:19) (cid:88) ℓ+1 (2x)2j .
+2ℓ+1 2·4ℓ+1 ℓ+1 (cid:0)2j(cid:1) j2
+j=1 j
+Proof. Computations led us to conjecture that I(2)(x) is of the form (5.2), where
+ν
+f(2)(x), g(2)(x), and h(2)(x) are polynomials with rational coefficients. We first
+ν ν ν
+considerthesepolynomialsasunknowns, anddifferentiating (5.1)and(5.2), weget
+d arcsinx
+(5.6) (ν+1)xν(arcsinx)2 = f(2)(x)(arcsinx)2+2f(2)(x)√
+dx ν ν 1−x2
+(cid:18) (cid:19)
+arcsinx d arcsinx d
++g(2)(x) 1−x√ + g(2)(x)(1−x2)√ + h(2)(x).
+ν 1−x2 dx ν 1−x2 dx ν
+Wenowequatecoefficients ofthetranscendentalfunctionsarcsinxand(arcsinx)2,
+as well as the remaining terms, and we obtain
+d
+(5.7) 2f(2)(x)−xg(2)(x)+(1−x2) g(2)(x)=0,
+ν ν dx ν
+as well as
+d d
+(5.8) f(2)(x)=(ν+1)xν and h(2)(x)=−g(2)(x).
+dx ν dx ν ν
+From the first identity in (5.8), we have
+(5.9) f(2)(x)=xν+1+c ,
+ν ν
+where c are constants. Now by (5.7), (5.9) and Lemma 4.1, we have
+ν
+1
+(5.10) ·g(2)(x)=D−1(xν+1+c )=g(1)(x),
+2 ν ν ν
+and in addition, by (4.7) we get c = 0 and c = − (cid:0)2ℓ+2(cid:1) 4−ℓ−1. This is the
+2ℓ 2ℓ+1 ℓ+1
+first part of (5.3), while (5.10) gives the second part of (5.3).
+
+[PAGE 8]
+8 KARLDILCHERANDCHRISTOPHEVIGNAT
+Finally,thesecondhalfof (5.8)immediatelyleadsto(5.4)and(5.5). Inallcases
+the constants of integration are 0, which can be seen by equating (5.1) and (5.2)
+and setting x=0. This completes the proof. □
+We now combine Lemma 5.1 with Corollary 2.2, to obtain the following result.
+Theorem 5.2. For all even n≥0 we have
+(5.11) (cid:88) ∞ (2x)2k = (cid:0) n n /2 (cid:1) (cid:18) arcsin2x
+(cid:0)2k(cid:1) k(2k+n) (2x)n
+k=1 k
+(cid:112) (cid:88) n− 2 2 (2x)2j+1 1(cid:88) n 2 (2x)2j(cid:19)
+− 1−x2·arcsinx + ,
+(cid:0)2j(cid:1) (2j+1) 2 (cid:0)2j(cid:1) j2
+j=0 j j=1 j
+and for all odd n≥1,
+(5.12) (cid:88) ∞
+(cid:0)2k(cid:1)
+(
+k
+2
+(
+x
+2
+)
+k
+2k
++n)
+=
+n
+(cid:0)
+(cid:0)
+x 2
+n−
+(cid:1)n
+1(cid:1)
+ 2 (cid:88) n− 2 1
+2j
+(cid:0)2 j
++
+j(cid:1)
+1
+(cid:0)x
+2
+(cid:1)2j+1
+k=1 k n−1 j=0
+2
+n−1 
+(cid:112) (cid:88)2 (cid:18) 2j (cid:19) (cid:0)x(cid:1)2j
+− 1−x2·arcsinx .
+j 2
+j=0
+Proof. In analogy to Theorem 3.2 we use Corollary 2.2 with f(x) = (arcsinx)2.
+Then by (1.1) we have δ =0 and c =4k/ (cid:0)2k(cid:1) k. The case n=0 of the theorem is
+k k
+justthesecondidentityin(1.1). Wethendistinguishagainbetweenevenn=2ℓ+2
+andoddn=2ℓ+1,anduse(5.2)withtheappropriatecasesamong(5.3)–(5.5). □
+Setting x=1 in Theorem 5.2, we immediately get the following.
+Corollary 5.3. For all even n≥0 we have
+(5.13) (cid:88) ∞
+(cid:0)2k(cid:1) k(
+4
+2
+k
+k+n)
+= (cid:0)
+2
+n
+n
+n /
++
+2
+2
+(cid:1) π2+2 (cid:88) n/2
+(cid:0)2
+4
+j(cid:1)
+j
+j2
+ ,
+k=1 k j=1 j
+and for all odd n≥1,
+(5.14) (cid:88) ∞ 4k = 2n (cid:88) n− 2 1 (cid:0)2 j j(cid:1) .
+(cid:0)2k(cid:1) k(2k+n) (cid:0)n−1(cid:1) n (2j+1)4j
+k=1 k n−1 j=0
+2
+AsaconsequenceofCorollary5.3weobtainthefollowingpairofseriesidentities.
+Corollary 5.4. For all integers n≥0 we have
+4n (cid:88) ∞ 4k (cid:88) ∞ 4j
+(5.15) =π2+ ,
+(cid:0)2n(cid:1) (cid:0)2k(cid:1)
+k(k+n)
+(cid:0)2j(cid:1)
+j2
+n k=1 k j=n+1 j
+(5.16) (2n+1) (cid:0)2 n n(cid:1) (cid:88) ∞ 4k =π−2 (cid:88) ∞ (cid:0)2 j j(cid:1) .
+4n (cid:0)2k(cid:1) k(2k+2n+1) (2j+1)4j
+k=1 k j=n+1
+Proof. These identities follow immediately from (5.13) and (5.14), respectively, if
+we use both identities in (1.1) with x = 1. In order to avoid fractions, we replace
+n by 2n, resp. 2n+1, in the two cases. □
+
+[PAGE 9]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 9
+Similarly to what we did in Section 3, we now state the first few special cases of
+Theorem 5.2 for even n=0,2,4,6 and x=1/2.
+Corollary 5.5. The following identities hold:
+(cid:88) ∞ 1 π2 (cid:88) ∞ 1 π2 7π√ 13
+= , = − 3+ ,
+(cid:0)2k(cid:1) k(2k+0) 36 (cid:0)2k(cid:1) k(2k+4) 6 12 8
+k=1 k k=1 k
+(cid:88) ∞ 1 π2 π√ 1 (cid:88) ∞ 1 5π2 √ 197
+= − 3+ , = −2π 3+ .
+(cid:0)2k(cid:1) k(2k+2) 18 6 2 (cid:0)2k(cid:1) k(2k+6) 9 36
+k=1 k k=1 k
+The first of the series in Corollary 5.5 is well-known; see, e.g., [7, eq. (14)].
+Next, in analogy to Corollary 3.5, we obtain the following identities from Theo-
+rem 5.2.
+Corollary 5.6. For all x∈R with |x|<1 and integers n≥0, we have
+(cid:88) ∞ (2x)2k+2n (cid:112) (cid:18) 2n (cid:19) (cid:88) ∞ (2x)2j+1
+(5.17) = 1−x2·arcsinx ,
+(cid:0)2k(cid:1) k(2k+2n) n (cid:0)2j(cid:1) (2j+1)
+k=1 k j=n j
+2n+1 (cid:18) 2n (cid:19) (cid:88) ∞ 4k x2k+2n+1
+(5.18) ·
+22n+1 n (cid:0)2j(cid:1) 2k+2n+1
+k=1 j
+∞ (cid:18) (cid:19) ∞ (cid:0)2j(cid:1)
+= (cid:112) 1−x2·arcsinx (cid:88) 2j (cid:0)x(cid:1)2j −2 (cid:88) j (cid:0)x(cid:1)2j+1 .
+j 2 2j+1 2
+j=n+1 j=n+1
+Proof. We set n=0 in (3.12), obtaining
+√
+(cid:88) ∞ (cid:0)2k(cid:1) x2k+1 1−x2 (cid:88) ∞ (2x)2j+1
+(5.19) k · = · .
+4k 2k+1 2 (cid:0)2j(cid:1) (2j+1)
+k=0 j=0 j
+By (1.1), the left-hand side of (5.19) is arcsinx, and with this we substitute (5.19)
+along with the right-hand side of (1.1) into (6.11). Replacing n be 2n, we obtain
+(5.17) after some easy manipulations.
+Next, we substitute the first identity in (1.1) and (3.16) into (6.12). Replacing
+n by 2n+1, we obtain (5.18), again after some straightforward manipulations. □
+6. The case f(x)=(arcsinx)3
+In addition to the identities in (1.1), there are known power series expansions
+for arbitrary positive integer powers of arcsinx. Such expressions can be found in
+the book by Schwatt [11, p. 124] or in the more recent paper [1]. In general, these
+identities involve multiple nested series, but in the case of powers 3 and 4, they
+canbewrittenintermsoffairlysimple (generalized)harmonicnumbers. Webegin
+with the third power, using a variant of the notation from [1]:
+(cid:88) ∞ (cid:0)2k(cid:1) G(k) k (cid:88) −1 1
+(6.1) (arcsinx)3 =6 k x2k+1, G(k):= .
+4k(2k+1) (2j+1)2
+k=0 j=0
+Following the outlines of the previous two sections, we now set
+(cid:90) x
+(6.2) I(3)(x):= tν(arcsint)3dt.
+ν
+0
+We then have
+
+[PAGE 10]
+10 KARLDILCHERANDCHRISTOPHEVIGNAT
+Lemma 6.1. For integers ν ≥0 we have
+(cid:18)
+1 (cid:112)
+(6.3) I(3)(x)= f(3)(x)(arcsinx)3+g(3)(x) 1−x2(arcsinx)2
+ν ν+1 ν ν
+(cid:19)
+(cid:112)
++h(3)(x)arcsinx+u(3)(x) 1−x2+w(3) ,
+ν ν ν
+where
+(6.4) f(3)(x)=f(1)(x), g(3)(x)=3g(1)(x),
+ν ν ν ν
+and for integers ℓ≥0,
+(6.5) h(3)(x)=3h(2)(x), h(3) (x)=3h(2) (x)+ 3 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ+1 1 ,
+2ℓ 2ℓ 2ℓ+1 2ℓ+1 2·4ℓ+1 j2
+j=1
+(6.6) u(3)(x)= −6·4ℓ (cid:88) ℓ (cid:18) (cid:88) ℓ 1 (cid:19)(cid:18) 2r (cid:19) (cid:0)x(cid:1)2r ,
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) (2j+1)2 r 2
+ℓ r=0 j=r
+(6.7) u(3) (x)= −3 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ (cid:18) (cid:88) ℓ+1 1 (cid:19) (2x)2r+1 ,
+2ℓ+1 4ℓ+2 j2 (2r+1) (cid:0)2r(cid:1)
+r=0 j=r+1 r
+(6.8) w(3) = 6·4ℓ (cid:88) ℓ 1 , w(3) =0.
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) (2j+1)2 2ℓ+1
+ℓ j=0
+Proof. In analogy to Lemma 5.1, we differentiate (6.2) and (6.3), and after some
+easy manipulations we get
+(cid:18)
+d d
+(ν+1)xν(arcsinx)3 = f(3)(x)(arcsinx)3+ 3f(3)(x)+(1−x2) g(3)(x)
+dx ν ν dx ν
+(cid:19) (cid:18) (cid:19)
+(cid:112) d
+−xg(3)(x) 1−x2(arcsinx)2+ 2g(3)(x)+ h(3)(x) arcsinx
+ν ν dx ν
+(cid:18) (cid:19)
+d (cid:112)
++ h(3)(x)+(1−x2) u(3)(x)−xu(3)(x) 1−x2.
+ν dx ν ν
+This gives
+d
+(6.9) 3f(3)(x)−xg(3)(x)+(1−x2) g(3)(x)=0,
+ν ν dx ν
+d d
+(6.10) f(3)(x)=(ν+1)xν and h(3)(x)=−2g(3)(x),
+dx ν dx ν ν
+d
+(6.11) h(3)(x)−xu(3)(x)+(1−x2) u(3)(x)=0.
+ν ν dx ν
+Now (6.9) and the first part of (6.10) give the two identities in (6.4), exactly as in
+the proof of Lemma 5.1.
+Next, by the second identities in (6.10), (6.4), (5.3) and (5.8), we have
+d d
+h(3)(x)=−2g(3)(x)=−6g(1)(x)=−3g(2)(x)=3 h(2)(x),
+dx ν ν ν ν dx ν
+so that, for each ν ≥0,
+(6.12) h(3)(x)=3h(2)(x)+c ,
+ν ν ν
+
+[PAGE 11]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 11
+where c is a constant for each ν.
+ν
+By(6.11)wehaveu(3)(x)=D−1(cid:0) h(3)(cid:1)
+(x). Wedealwiththisaccordingtoparity
+ν ν
+of ν. When ν is even, ν =2ℓ, then by (6.12) and (5.4) we have
+(6.13) u(3)(x)= −3·4ℓ+1 (cid:88) ℓ (cid:0)2 j j(cid:1) D−1(x2j+1) +D−1(c )(x).
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) (2j+1)22j+1 2ℓ
+ℓ j=0
+With (4.8), we see that the summation in (6.13) is a polynomial, and since by
+assumption u(3)(x) is also a polynomial, by (4.7) we have c =0. This is the first
+2ℓ 2ℓ
+part of (6.5). Using (4.8) again, along with (6.13) and (3.4), we get after some
+cancellations,
+(6.14) u(3)(x)= −3·4ℓ+1 (cid:88) ℓ 1 (cid:88) j (cid:18) 2r (cid:19) (cid:0)x(cid:1)2r .
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) (2j+1)2 r 2
+ℓ j=0 r=0
+Upon changing the order of summation, we see that (6.14) becomes (6.6).
+When ν is odd, ν =2ℓ+1, then by (6.12) and (5.5) we have
+(6.15) u(3) (x)= −3 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ 4j+1D−1(x2j+2) +D−1(c )(x).
+2ℓ+1 2·4ℓ+1 (cid:0)2j+2(cid:1) (j+1)2 2ℓ+1
+j=0 j+1
+Thistime,(4.9)applies,andwefirstdealwithalltermsin(6.15)thatarecoefficients
+of D−1(1)(x). They are, after some cancellations,
+−3 (cid:0)2ℓ+2(cid:1) (cid:88) ℓ 1
+ℓ+1 +c .
+2·4ℓ+1 (j+1)2 2ℓ+1
+j=0
+This,with(6.12),givesthesecondpartof (6.5). Italsomeansthatwith(6.15)and
+(4.9) we have
+u(3) (x)= −3 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ 4j+1g 2 (1 j ) +1 (x) .
+2ℓ+1 2·4ℓ+1 (cid:0)2j+2(cid:1) (j+1)2
+j=0 j+1
+This identity, together with (3.5), gives after some cancellations,
+u(3) (x)= −3 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ 1 (cid:88) j (2x)2r+1 .
+2ℓ+1 4ℓ+2 (j+1)2 (2r+1) (cid:0)2r(cid:1)
+j=0 r=0 r
+Changing the order of summation, we then get (6.7).
+Finally, by equating (6.2) and (6.3) and setting x = 0, we get w(3) = −u(3)(0).
+ν ν
+This, together with (6.6) and (6.7), immediately gives (6.8), which completes the
+proof of the lemma. □
+In analogy to Theorems 3.2 and 5.2, we obtain the following result.
+
+[PAGE 12]
+12 KARLDILCHERANDCHRISTOPHEVIGNAT
+Theorem 6.2. For all even n≥0 we have
+(6.16) (cid:88)
+∞ (cid:0)2
+k
+k(cid:1) G(k)x2k+1
+=
+(cid:0)
+n
+n
+/2
+(cid:1)
+4k(2k+1+n) 4(2x)n
+k=0
+n−2
+(cid:18) 2 (cid:112) (cid:88)2 (2x)2j+1
+× arcsin3x− 1−x2·arcsin2x·
+3 (cid:0)2j(cid:1) (2j+1)
+j=0 j
+(cid:88) n 2 (cid:18) (2x)2j (cid:19) 1 √ 1−x2 (cid:88) n− 2 2 (cid:18) (cid:88) n/2 1 (cid:19) (2x)2r+1 (cid:19)
++arcsinx −1 + ,
+(cid:0)2j(cid:1) j2 2 j2 (cid:0)2r(cid:1) (2r+1)
+j=1 j r=0 j=r+1 r
+and for all odd n≥1,
+(cid:88)
+∞ (cid:0)2k(cid:1) G(k)x2k+1 (cid:0)2(cid:1)n
+(6.17) k = x
+4k(2k+1+n) 2n (cid:0)n−1(cid:1)
+k=0 n−1
+2
+× (cid:18) − √ 1−x2·arcsin2x (cid:88) n− 2 1 (cid:18) 2j (cid:19) (cid:0)x(cid:1)2j +2arcsinx (cid:88) n− 2 1 (cid:0)2 j j(cid:1) (cid:0)x(cid:1)2j+1
+2 j 2 2j+1 2
+j=0 j=0
+n−1 n−1 n−1
+(cid:112) (cid:88)2 (cid:18) (cid:88)2 1 (cid:19)(cid:18) 2r (cid:19) (cid:0)x(cid:1)2r (cid:88)2 1 (cid:19)
++ 1−x2 − .
+(2j+1)2 r 2 (2j+1)2
+r=0 j=r j=0
+Proof. With the goal of applying Corollary 2.2 to the series (6.1), we take f(x) =
+(arcsinx)3, δ = 1, and c = 6 (cid:0)2k(cid:1) G(k)/4k(2k+1). Then with (2.5) and (6.2) we
+k k
+get
+6 (cid:88)
+∞ (cid:0)2
+k
+k(cid:1) G(k)x2k+1
+=(arcsinx)3−x−nnI(3) (x).
+4k(2k+1+n) n−1
+k=0
+Now we use Lemma 6.1, separately for even n = ν +1 = 2ℓ+2 and odd n =
+ν +1 = 2ℓ+1. Some straightforward manipulations then give (6.16) and (6.17),
+respectively. □
+In the special case x = 1 we have arcsin(1) = π/2, and since several terms
+disappear in (6.16) and (6.17), we get the following rather simple expressions.
+Corollary 6.3. For all even n≥0 we have
+(6.18) (cid:88) ∞ 4k( (cid:0) 2 2 k k k(cid:1) + G 1 (k + ) n) = (cid:0) 2 n n n / + 2 3 (cid:1)  π 6 3 +π (cid:88) n 2 (cid:18) (cid:0) 4 2j j (cid:1) −1 (cid:19) j 1 2  ,
+k=0 j=1 j
+and for all odd n≥1,
+(6.19) (cid:88) ∞ 4k( (cid:0) 2 2 k k k(cid:1) + G 1 (k + ) n) = n 2 (cid:0) n n − − 1 1(cid:1)   π 2 (cid:88) n− 2 1 (2j (cid:0) + 2 j j(cid:1) 1)4j − (cid:88) n− 2 1 (2j+ 1 1)2  .
+k=0 n−1 j=0 j=0
+2
+
+[PAGE 13]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 13
+7. The case f(x)=(arcsinx)4
+Wenowcontinuewiththefourthpowerofarcsinx,usingavariantofthenotation
+from [1]:
+(cid:88) ∞ 4kH(k) k (cid:88) −1 1
+(7.1) (arcsinx)4 =6 x2k, H(k):= .
+(cid:0)2k(cid:1) k2 (2j)2
+k=1 k j=1
+Following again the outlines of the previous two sections, we now set
+(cid:90) x
+(7.2) I(4)(x):= tν(arcsint)4dt.
+ν
+0
+We then have
+Lemma 7.1. For integers ν ≥0 we have
+(cid:18)
+1 (cid:112)
+(7.3) I(4)(x)= f(4)(x)(arcsinx)4+g(4)(x) 1−x2(arcsinx)3
+ν ν+1 ν ν
+(cid:19)
+(cid:112)
++h(4)(x)(arcsinx)2+u(4)(x) 1−x2arcsinx+w(4)(x) ,
+ν ν ν
+where
+(7.4) f(4)(x)=f(1)(x), g(4)(x)=4g(1)(x),
+ν ν ν ν
+(7.5) h(4)(x)=2h(3)(x), u(4)(x)=4u(3)(x),
+ν ν ν ν
+and for integers ℓ≥0,
+(7.6) w(4)(x)= 3·4ℓ+2 (cid:88) ℓ (cid:18) (cid:88) ℓ 1 (cid:19)(cid:0)2 r r(cid:1)(cid:0)x 2 (cid:1)2r+1 ,
+2ℓ (2ℓ+1) (cid:0)2ℓ(cid:1) (2j+1)2 2r+1
+ℓ r=0 j=r
+(7.7) w(4) (x)= 6 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ+1(cid:18) (cid:88) ℓ+1 1 (cid:19) (2x)2r .
+2ℓ+1 4ℓ+2 j2 (cid:0)2r(cid:1) r2
+r=1 j=r r
+Proof. WefollowtheoutlinesoftheproofsofLemmas5.1and6.1anddifferentiate
+(7.2) and (7.3). Collecting the coefficients of (arcsinx)j, 0≤j ≤4, we then get
+d d
+(7.8) f(4)(x)=(ν+1)xν and h(4)(x)=−3g(4)(x),
+dx ν dx ν ν
+(7.9) 4f(4)(x)= (cid:0) Dg(4)(cid:1) (x) and 2h(4)(x)= (cid:0) Du(4)(cid:1) (x),
+ν ν ν ν
+d
+(7.10) w(4)(x)=−u(4)(x),
+dx ν ν
+where D is the differential operator defined in Section 4. Now, in exactly the same
+way as in the proof of Lemma 6.1, the identities in (7.8) and (7.9) lead to those in
+(7.4) and (7.5). Finally, we integrate (6.6) and (6.7), and with (7.10) and (7.5) we
+get (7.6) and (7.7).
+Only (7.7) requires some further explanation. The integration mentioned gives
+w(4) (x)= 6 (cid:0)2 ℓ ℓ + + 1 2(cid:1) (cid:88) ℓ (cid:18) (cid:88) ℓ+1 1 (cid:19) (2x)2r+2 .
+2ℓ+1 4ℓ+2 j2 (2r+1)(2r+2) (cid:0)2r(cid:1)
+r=0 j=r+1 r
+
+[PAGE 14]
+14 KARLDILCHERANDCHRISTOPHEVIGNAT
+It is easy to verify that
+(cid:18) (cid:19) (cid:18) (cid:19)
+2r 2r+2
+(2r+1)(2r+2) = (r+1)2.
+r r+1
+Withthis,andbyshiftingthesummation,i.e.,replacingr+1byr,weobtain(7.7).
+In both (7.6) and (7.7) the constants of integration are 0, which can be seen, as
+before, by equation (7.2) and (7.3) and setting x=0. □
+Once again as before, we combine Lemma 7.1 with Corollary 2.2.
+Theorem 7.2. For all even n≥0 we have
+(7.11)
+(cid:88) ∞ 4kH(k)x2k = (cid:0) n n /2 (cid:1) (cid:18) arcsin4x − √ 1−x2 arcsin3x· (cid:88) n− 2 2 (2x)2j+1
+(cid:0)2k(cid:1) k(2k+n) (2x)n 6 3 (cid:0)2j(cid:1) (2j+1)
+k=1 k j=0 j
+arcsin2x(cid:88) n 2 (cid:18) (2x)2j (cid:19) 1 √ 1−x2 (cid:88) n− 2 2 (cid:18) (cid:88) n/2 1 (cid:19) (2x)2r+1
++ −1 + arcsinx·
+2 (cid:0)2j(cid:1) j2 2 j2 (cid:0)2r(cid:1) (2r+1)
+j=1 j r=0 j=r+1 r
+1(cid:88)
+n/2(cid:18)
+(cid:88)
+n/2
+1
+(cid:19) (2x)2r(cid:19)
+− ,
+4 j2 (cid:0)2r(cid:1) r2
+r=1 j=r r
+and for all odd n≥1,
+(7.12)
+(cid:88) ∞ 4kH(k)x2k
+=
+(cid:0)
+x
+2(cid:1)n (cid:18)
+−
+√ 1−x2
+arcsin3x
+(cid:88) n− 2 1 (cid:18) 2j (cid:19) (cid:0)x(cid:1)2j
+(cid:0)2k(cid:1) k(2k+n) n (cid:0)n−1(cid:1) 6 j 2
+k=1 k n−1 j=0
+2
++arcsin2x (cid:88) n− 2 1 (cid:0)2 j j(cid:1)(cid:0)x 2 (cid:1)2j+1 + (cid:112) 1−x2arcsinx (cid:88) n− 2 1 (cid:18) (cid:88) n− 2 1 1 (cid:19)(cid:18) 2r (cid:19) (cid:0)x(cid:1)2r
+2j+1 (2j+1)2 r 2
+j=0 r=0 j=r
+(cid:88) n− 2 1 (cid:18) (cid:88) n− 2 1 1 (cid:19)(cid:0)2r(cid:1)(cid:0)x(cid:1)2r+1(cid:19)
+−2 r 2 .
+(2j+1)2 2r+1
+r=0 j=r
+Proof. Considering (7.1), we apply Corollary 2.2 with f(x) = (arcsinx)4, δ = 0,
+and c =12·4kH(k)/ (cid:0)2k(cid:1) k. Then with (2.5) and (7.2) we get
+k k
+12 (cid:88) ∞ 4kH(k)x2k =(arcsinx)4−x−nnI(4) (x).
+(cid:0)2k(cid:1)
+k(2k+n)
+n−1
+k=1 k
+As before, we use Lemma 7.1, separately for even n = ν+1 = 2ℓ+2 and for odd
+n=ν+1=2ℓ+1, thus obtaining (7.11) and (7.12), respectively. □
+Next, we consider again the principal special case x = 1. Then with (7.11) and
+(7.12) we immediately get the following identities.
+
+[PAGE 15]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 15
+Corollary 7.3. For all even n≥0 we have
+(7.13) (cid:88) ∞ (cid:0)2k(cid:1) 4 k k ( H 2k (k + ) n) = (cid:0) 2 n n n / + 2 3 (cid:1)  π 12 4 +π2 (cid:88) n 2 (cid:18) (cid:0) 4 2j j (cid:1) −1 (cid:19) j 1 2
+k=1 k j=1 j
+
+(cid:88) n/2(cid:18) (cid:88) n/2 1 (cid:19) 4r
+−2
+j2 (cid:0)2r(cid:1) r2
+,
+r=1 j=r r
+and for all odd n≥1,
+(cid:88) ∞ 4kH(k) 2n (cid:88) n− 2 1 (cid:18) π2 (cid:88) n− 2 1 1 (cid:19) (cid:0)2r(cid:1)
+(7.14) = − r .
+(cid:0)2k(cid:1) k(2k+n) n (cid:0)n−1(cid:1) 8 (2j+1)2 (2r+1)4r
+k=1 k n−1 r=0 j=r
+2
+8. Some limit expressions
+SomeoftheresultsinSections3and5–7giverisetovariouslimitexpressions. We
+collect these results in the current section, beginning with limits involving powers
+of π.
+Corollary 8.1. We have the following limits as n→∞:
+2n+1 (cid:88) ∞ (cid:0)2k(cid:1)
+(8.1) k →π,
+(cid:0) n (cid:1) 4k(2k+n+1)
+n/2 k=0
+2n+1 (cid:88) ∞ 4k
+(8.2) →π2,
+(cid:0) n (cid:1) (cid:0)2k(cid:1) k(2k+n)
+n/2 k=1 k
+2n+3 (cid:88) ∞ (cid:0)2k(cid:1) G(k)
+(8.3) 2· k →π3,
+(cid:0) n (cid:1) 4k(2k+n+1)
+n/2 k=0
+2n+3 (cid:88) ∞ 4kH(k)
+(8.4) 6· →π4,
+(cid:0) n (cid:1) (cid:0)2k(cid:1) k(2k+n)
+n/2 k=1 k
+where the binomial coefficient (cid:0) n (cid:1) is as in (3.9) when n is odd, and G(k), H(k)
+n/2
+are as defined in (6.1) and (7.1), respectively.
+Proof. The limit (8.1) follows immediately from (3.10). To prove (8.2), we first
+consider (5.13) and use the fact that by the second identity in (1.1) with x = 1,
+the sum on the right approaches π2/2. This leads to the limit (8.2) as n→∞ for
+even n.
+For odd n, we consider (5.14) and use the fact that by the first identity in (1.1)
+withx=1, thesumontherightapproachesπ/2. ButintheproofofCorollary3.3
+we showed that for odd n,
+2n (cid:18) n (cid:19) π
+(8.5) = .
+n (cid:0) n−1 (cid:1) n/2 2n
+(n−1)/2
+This shows that the limit (8.2) also holds for odd n→∞.
+To prove (8.3), we begin with (6.18) and multiply both sides by 2n+3/ (cid:0) n (cid:1) . If
+n/2
+we take the limit as n→∞ over even n, the terms in the large parentheses on the
+
+[PAGE 16]
+16 KARLDILCHERANDCHRISTOPHEVIGNAT
+right become
+π3 (cid:88) ∞ 4j (cid:88) ∞ 1 π3 π2 π2
+(8.6) +π −π = +π·2arcsin2(1)−π· = ,
+6 (cid:0)2j(cid:1) j2 j2 6 6 2
+j=1 j j=1
+where we have used the second identity in (1.1) with x = 1, as well as Euler’s
+evaluation for ζ(2). This gives (6.10) for even n.
+When n is odd, we multiply both sides of (6.19) by n (cid:0) n−1 (cid:1) 21−n and take
+(n−1)/2
+the limit as n → ∞ over odd n. The first series on the right then evaluates as
+arcsin(1) = π/2 by the first identity in (1.1), and the second series on the right of
+(6.19) is a well-known variant of ζ(2) and evaluates as π2/8. Using (8.5), we see
+that again we get the limit (8.3), this time for odd n.
+To prove (8.4), we begin with (7.13) and multiply both sides by 2n+3/ (cid:0) n (cid:1) . If
+n/2
+we take the limit as n→∞ over even n, the terms in the large parentheses on the
+right become
+π4 (cid:88) ∞ (cid:18) 4j (cid:19) 1 (cid:88) ∞ (cid:18) π2 (cid:88) r 1 (cid:19) 4r
+(8.7) A:= +π2 −1 −2 − ,
+12 (cid:0)2j(cid:1) j2 6 j2 (cid:0)2r(cid:1) r2
+j=1 j r=1 j=1 r
+wherewehaveusedthewell-knownevaluationforζ(2)inthesumontheright. Now,
+the first sum in (8.7) has already been evaluated in (8.6) as π2/2−π2/6 = π2/3.
+Furthermore,theinnersumontherightof (8.7)is4H(3)bythedefinitionin(7.1).
+Hence we have
+π4 π3 π3 (cid:88) ∞ 4r (cid:88) ∞ H(r)4r
+A= +π2· − +8
+12 3 3
+(cid:0)2r(cid:1)
+r2
+(cid:0)2r(cid:1)
+r2
+r=1 r r=1 r
+π4 π4 π2 (cid:0)π(cid:1)2 1 (cid:0)π(cid:1)4 π4
+= + − ·2· +8· · = .
+12 3 3 2 6 2 3
+This, with (7.13), gives the limit in (8.4) for even n.
+Next, the sum on the right of (7.14) is easily seen to have the limit
+(cid:88) ∞ (cid:18) (cid:88) r−1 1 (cid:19) (cid:0)2
+r
+r(cid:1)
+=
+(cid:88) ∞ G(r) (cid:0)2
+r
+r(cid:1)
+=
+1(cid:0)π(cid:1)3
+,
+(2j+1)2 (2r+1)4r (2r+1)4r 6 2
+r=0 j=0 r=0
+where we have used (6.1). Finally, if we use (8.2), we see that (7.14) leads to the
+same limit (8.4), now for odd n. This completes the proof. □
+We saw that the limits in Corollary 8.1 all come from the special case x = 1 in
+relevant earlier results. The following limit expressions are of a different kind and
+are only valid for |x|<1.
+Corollary 8.2. We have the following limits as n→∞:
+(8.8) (2n+1)
+(cid:88)
+∞ (cid:0)2
+k
+k(cid:1)
+(cid:0)x(cid:1)2k
+→ √
+1
+,
+2k+2n+1 2 1−x2
+k=0
+(cid:88) ∞ (2x)2k−1 arcsinx
+(8.9) (2n+1) → √ ,
+(cid:0)2k(cid:1)
+k(2k+2n) 1−x2
+k=1 k
+uniformly on compact subsets of the interval (−1,1).
+
+[PAGE 17]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 17
+Proof. While originally these two limits were obtained from (3.12) and (5.17), re-
+spectively, we present the following simpler proofs. We rewrite the series in (8.8)
+as
+(cid:88)
+∞ (cid:0)2
+k
+k(cid:1)
+(cid:0)x(cid:1)2k
+=
+(cid:88)
+∞
+a (x).
+2k +1 2 k
+k=0 2n+1 k=0
+The well-known asymptotics for the central binomial coefficients imply, for k ≥1,
+4k 7 4k (cid:0) 1 (cid:1) (cid:18) 2k (cid:19) 4k
+(8.10) √ · ≤ √ 1− < < √ ,
+πk 8 πk 8k k πk
+and with the right-most inequality we get
+(cid:18) 2k (cid:19)(cid:12)x(cid:12)2k |x|2k
+|a (x)|≤ (cid:12) (cid:12) < √ =:M .
+k k (cid:12)2(cid:12) πk k
+(cid:80)
+Since M converges for all |x|< 1, we can use Tannery’s theorem for the inter-
+k
+change of limit and infinite series; see, e.g., [3, p. 136]. Hence we get
+(cid:18) ∞ (cid:19) ∞ ∞ (cid:18) (cid:19)
+(cid:88) (cid:88)(cid:0) (cid:1) (cid:88) 2k (cid:0)x(cid:1)2k 1
+lim a (x) = lim a (x) = = √ ,
+n→∞ k n→∞ k k 2 1−x2
+k=0 k=0 k=0
+where we have used (3.16) for the final equality.
+Similarly, we rewrite the series in (8.9) as
+(cid:88) ∞ (2x)2k−1 (cid:88) ∞
+= b (x).
+(cid:0)2k(cid:1)
+k
+(cid:0)2k−1
++1
+(cid:1) k
+k=1 k 2n+1 k=1
+With the left inequalities of (8.10) we have
+√
+8 πk 22k−1 4 (cid:114) π
+|b (x)|≤ · |x|2k−1 = ·|x|2k−1 =:N (x),
+k 7·4k k 7 k k
+(cid:80)
+and since N (x) converges for |x|<1, we can use Tannery’s theorem again. We
+k
+then get
+(cid:18) (cid:88) ∞ (cid:19) (cid:88) ∞ (2x)2k−1 arcsinx
+lim b (x) = = √ ,
+n→∞
+k (cid:0)2k(cid:1)
+k 1−x2
+k=0 k=1 k
+where we have used (3.14). Since in both cases we are dealing with power series,
+convergence is uniform on compact subsets of the interval (−1,1). □
+9. Connections with hypergeometric functions
+Inthissectionwementionsomeconnectionswithhypergeometricseries(orfunc-
+tions), which are among the most important objects in the theory of special func-
+tions and their applications. We recall that generalized hypergeometric functions
+are defined by power series of the form
+(9.1) F (a ,...,a ;b ,...,b ;z)= (cid:88) ∞ (a 1 ) k ···(a p ) k · zk ,
+p q 1 p 1 q (b ) ···(b ) k!
+1 k q k
+k=0
+with the Pochhammer symbol (or rising factorial) defined by (a) =1 and
+0
+(a) =a(a+1)···(a+k−1), k ≥1.
+k
+The most important special case is F (a ,a ;b ;z), the Gaussian hypergeometric
+2 1 1 2 1
+function. Numerouspropertiescanbefound,e.g.,inChapters15and16of[8]. We
+are now ready to state and prove the following.
+
+[PAGE 18]
+18 KARLDILCHERANDCHRISTOPHEVIGNAT
+Corollary 9.1. For any integer n≥0, the identity (3.7) is equivalent to
+(cid:112)
+(9.2) F (1,n+ 1;n+ 3;x2)= 1−x2· F (1,n+1;n+ 3;x2).
+2 1 2 2 2 2 1 2
+Proof. We replace n by 2n in (3.7) and note that Mathematica evaluates the left-
+hand sum as
+(9.3)
+(cid:88)
+∞ (cid:0)2
+k
+k(cid:1)
+(cid:0)x(cid:1)2k
+=
+1
+F (1,n+ 1;n+ 3;x2).
+2k+2n+1 2 2n+12 1 2 2 2
+k=0
+For the sum on the right of (3.7), Mathematica gives
+n (cid:88) −1 (2x)2j+1 arcsinx (2x)2n+1
+(9.4) =2· √ − F (1,n+1;n+ 3;x2),
+(2j+1) (cid:0)2j(cid:1) 1−x2 (2n+1) (cid:0)2n(cid:1)2 1 2
+j=0 j n
+where, by (3.15), the sum on the left is a partial sum of the whole series which
+√
+has 2arcsinx/ 1−x2 as its generating function. Combining (9.3) and (9.4) with
+(3.7), we get (9.2) after some simplification. □
+We remark that the identity (9.2) can also be obtained from the existing litera-
+ture. Indeed, from [10, eq. 7.3.1.32] we have
+1 (cid:112)
+F (1,n+1;n+ 3;x2)= √ F (1,2n+1;n+ 3;1(1− 1−x2),
+2 1 2 1−x2 2 1 2 2
+and from [10, eq. 7.3.1.37],
+(cid:112)
+F (1,n+ 1;n+ 3;x2)= F (1,2n+1;n+ 3;1(1− 1−x2),
+2 1 2 2 2 2 1 2 2
+which combined immediately give (9.2). This approach can therefore be seen as an
+alternative proof of the identity (3.7).
+We now apply a similar approach to the identity (5.11) in Theorem 5.2.
+Corollary 9.2. For any integer n≥1, the identity (5.11) is equivalent to
+(9.5) (2n−1) F (1,1,n;3,n+1;x)+ F (1,n,n;n+ 1,n+1;x)
+3 2 2 3 2 2
+=2n F (1,1;3; x ) F (1,n;n+ 1;x).
+2 1 2 2 x−1 2 1 2
+Proof. We replace n by 2n in (5.11). Then Mathematica identifies the left-hand
+series as
+(cid:88) ∞ (2x)2k x2
+(9.6) = F (1,1,n+1;3,n+2;x2),
+(cid:0)2k(cid:1) k(2k+2n) n+13 2 2
+k=1 k
+and the right-most sum as
+(9.7)
+1(cid:88) n (2x)2j (2x)2n+2
+=arcsin2x− F (1,n+1,n+1;n+ 3,n+2;x2).
+2 (cid:0)2j(cid:1) j2 2(n+1)2 (cid:0)2n+2(cid:1)3 2 2
+j=1 j n+1
+Substituting (9.6), (9.7), and (9.4) into the modified identity (5.11), we get after
+some simplification,
+1
+(9.8) F (1,1,n+1;3,n+2;x2)+ F (1,n+1,n+1;n+ 3,n+2;x2)
+3 2 2 2n+13 2 2
+2n+2
+= F (1,1;3;x2) F (1,n+1;n+ 3;x2),
+2n+12 1 2 2 2 2 1 2
+
+[PAGE 19]
+SERIES INVOLVING CENTRAL BINOMIAL COEFFICIENTS 19
+where we have used the well-known identity
+arcsinx=x F (1,1;3;x2).
+2 1 2 2 2
+We now use another well-known identity, namely (see, e.g., [8, eq. 15.8.1])
+1
+F (1,1;3;x2)= √ F (1,1;3; x2 ),
+2 1 2 2 2 1−x2 2 1 2 2 x2−1
+and finally multiply both sides of (9.8) by 2n+1 and then replace x2 by x and
+n+1 by n. This immediately gives (9.5). □
+We were unable to find (9.5) in the literature. It is a somewhat unusual identity
+inthatitexpressestheproductoftwo F functionsasalinearcombinationoftwo
+2 1
+F functions.
+3 2
+References
+[1] J.M.BorweinandM.Chamberland,Integerpowersofarcsin,Int.J.Math.Math.Sci.2007,
+Art.ID19381,10pp.
+[2] J. M. Borwein and R. Girgensohn, Evaluations of binomial series, Aequationes Math. 70
+(2005),no.1–2,25–36.
+[3] T. J. I’A. Bromwich, An introduction to the theory of infinite series, 2nd Ed., Macmillan,
+London,1926.
+[4] F. J. Dyson, N. E. Frankel, and M. L. Glasser, Lehmer’s interesting series, Amer. Math.
+Monthly 120(2013),no.2,116–130.
+[5] M. L. Glasser, A generalized Ap´ery series, J. Integer Seq. 15 (2012), no. 4, Article 12.4.3,
+7pp.
+[6] M.Kobayashi,FromBaselproblemtomultiplezetavalues,J.Anal.32(2024),no.3,1237–
+1254.
+[7] D. H. Lehmer, Interesting series involving the central binomial coefficient, Amer. Math.
+Monthly92(1985),no.7,449–457.
+[8] F. W. J. Olver et al. (eds.), NIST Handbook of Mathematical Functions, Cambridge Univ.
+Press,NewYork,2010.Onlinecompanion: http://dlmf.nist.gov/.
+[9] A.P.Prudnikov,Yu.A.Brychkov,andO.I.Marichev,Integralsandseries.Vol.1.Elemen-
+tary functions.TranslatedfromtheRussianandwithaprefacebyN.M.Queen.Gordon&
+BreachSciencePublishers,NewYork,1986.
+[10] A. P. Prudnikov, Yu. A. Brychkov, and O. I. Marichev, Integrals and series. Vol. 3. More
+special functions. Translated from the Russian by G. G. Gould. Gordon & Breach Science
+Publishers,NewYork,1990.
+[11] I.J.Schwatt,An Introduction to the Operations With Series.Secondedition.ChelseaPub-
+lishingCo.,NewYork,1962.
+[12] C.XuandJ.Zhao,Ap´ery-typeseriesandcoloredmultiplezetavalues,Adv. in Appl. Math.
+153(2024),PaperNo.102610,46pp.
+DepartmentofMathematicsandStatistics,DalhousieUniversity,Halifax,NovaSco-
+tia, B3H 4R2, Canada
+Email address: dilcher@mathstat.dal.ca
+Laboratoire des Signaux et Syste`mes, CentraleSupe´lec, Universite´ Paris-Saclay,
+Gif-sur-Yvette, France and Department of Mathematics, Tulane University, New Or-
+leans, LA 70118, USA
+Email address: cvignat@tulane.edu

@@ -1,0 +1,1204 @@
+[PAGE 1]
+DENSITOMETRIA I. DISCRETE GROUPS
+SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+Abstract. An upper mean here is a subadditive functional M defined on bounded
+functions on a commutative group which has, beside some natural requirements, the
+property we call restricted additivity: if g(x)=f(x)+f(x+t), then M(g)=2M(f).
+This tries to grasp that it should not depend on local properties. This naturally
+induces a lower mean, and when they coincide it is the mean. Restriction to 0–1
+valued functions (sets) is a density.
+We answer the following questions:
+Given a functional defined on a subset of all functions, when is it a mean?
+Given a functional, which is a mean, how do we find the upper mean it came from?
+Is it unique?
+Given a function f, what are the possible values of M(f), for upper means M?
+In particular, we find the extremal means and give several expressions for it. We
+propose the names “lowest and uppermost mean” for them to replace the not really
+justified names “lower and upper Banach mean and density”.
+We also consider analogous questions for densities, with partial answers only.
+1. Introduction
+There are many concepts of density in use. For sets of integers we have the asymptotic
+upper density, defined as
+|A∩[1,n]|
+d(A) = limsup ,
+n
+its symmetric variant, where the interval [−n,n] is used, the logarithmic density and
+others; each has the corresponding lower density, and when they coincide, they are
+called the density. There is one, generally called the Banach density defined as
+max|A∩[t+1,t+n]|
+d∗(A) = lim .
+n→∞ n
+We shall propose the alternative name “uppermost density”, since we not find any con-
+nection with Banach. The first similarly defined concept we could locate is from P´olya
+[10] (he says it “deserves less attention”, see page 561), and the first real application by
+Kahane [7], see also [8], page 54.
+In the 60s the notion resurfaced in several works. Landau [9] referred to lectures of
+Beurling – related studies of Beurling himself was published only later in his collected
+works, see [2] and [3]. The notion was introduced in relation to packing in geometry by
+Groemer [6]. The name “Banach density” originated most probably from Fu¨rstenberg
+2020 Mathematics Subject Classification. Primary 22B05; Secondary 22B99, 05B10.
+Keywordsandphrases. Discretecommutativegroups,density,upperandlowerdensity,meanvalue,
+commarginality.
+Supported by NKFIH projects No. K-146387, K-147153 and E-151341.
+Supported by NKFIH projects No. K-146387 and K-133819.
+1
+5202
+voN
+22
+]AC.htam[
+1v46081.1152:viXra
+
+[PAGE 2]
+2 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+[4]. The extension of the density to groups – in particular when the group is non-
+metrisable – required new constructions. This has been done in [5] and also in [11]. The
+extended notion has been successfully applied to questions of interpolation [5], densities
+of packing [12], [1], and syndetic sets [13].
+Since there is no natural analog of the intervals in other groups, or there are several
+possible candidates (balls, cubes etc.), the extension of this concept may proceed in
+several ways. They happen to be equivalent, and equivalence is proved on an ad hoc
+basis. Our aim is to develop a theory of densities in groups, and point out the special
+position of the generalized Banach density among them.
+A set can be identified with a 0-1 valued function. We found it preferable to treat
+general bounded functions instead, then specialize to sets. So first we consider the
+concept of a mean.
+In this first part we restrict ourselves to commutative discrete groups. The starting
+point was sets of positive integers, which is only a semigroup; we plan to return to this
+and to the more general situation where the structure is a locally compact commutative
+group.
+2. Upper and lower means
+Let G be an infinite commutative (discrete) group.
+Definition 2.1. A functional M, which assigns a real number to every bounded real
+function defined on G, is an upper mean, if the following hold:
+(a) Norming: if f is a constant function, f ≡ c, then M(f) = c.
+(b) Monotonicity: if f ≤ g, then M(f) ≤ M(g).
+(c) Homogeneity: if f = cg with a constant c ≥ 0, then M(f) = cM(g)
+(d) Restricted additivity: if g(x) = f(x)+f(x+t), then M(g) = 2M(f).
+(e) Subadditivity: M(f +g) ≤ M(f)+M(g).
+Translation invariance will follow from these assumptions. Property (d) is a way to
+express that the men does not depend on local properties, like x being odd or even.
+On the other hand, invariance under automorphisms of G (e.g. x (cid:44)→ −x in Z) is not
+assumed. Upper asymptotic mean on N, that is
+n
+1 (cid:88)
+limsup f(j)
+n
+j=1
+is an admissible upper mean in our sense.
+Convention. In the sequel we shall write simply “function” to mean bounded real
+function defined on G.
+Statement 2.2. Instead of assumption (b) above, the following special case suffices:
+(b’) Negativity: if f ≤ 0, then M(f) ≤ 0.
+Proof. Indeed, if f ≤ g, by subaditivity we get
+M(f) ≤ M(g)+M(f −g) ≤ M(g).
+□
+Remark 2.3. Instead of (b) it is not sufficient to assume
+(b”) Positivity: if f ≥ 0, then M(f) ≥ 0.
+
+[PAGE 3]
+DENSITOMETRIA I. DISCRETE GROUPS 3
+Example 2.4. On the set of integers define
+(cid:32) (cid:33)
+2n n
+1 (cid:88) (cid:88)
+M(f) = limsup 2 f(i)−3 f(i) .
+n
+i=1 i=1
+Properties (a), (c), (e) are obvious. Property (d) is easy and we suppress the simple
+proof. For a nonnegative f let
+n
+1 (cid:88)
+α = limsup f(i),
+n
+i=1
+the usual asymptotic upper mean. For all large n we have
+n
+1 (cid:88)
+f(i) < α+ε,
+n
+i=1
+and for infinitely many values
+2n
+1 (cid:88)
+f(i) > 2α−ε,
+n
+i=1
+hence
+M(f) > 2(2α−ε)−3(α+ε) = α−5ε,
+which shows the positivity of M(f).
+To see a negative function with a positive M let
+(cid:40)
+−1 if 22i−1 < n ≤ 22i,
+f(n) =
+0 otherwise.
+For n = 22i the sum in (n+1,2n] vanishes, hence we have
+(cid:32) (cid:33)
+2n n n
+1 (cid:88) (cid:88) 1 (cid:88)
+2 f(i)−3 f(i) = − f(i) > n/2,
+n n
+i=1 i=1 i=1
+so M(f) ≥ 1/2.
+Statement 2.5. Instead of (d) we can assume
+(d’) restricted substractivity: if h(x) = f(x)−f(x+t), then M(h) = 0.
+Proof. Restricted substractivity implies resricted additivity as follows. If g(x) = f(x)+
+f(x+t), then g +h = 2f, so
+2M(f) = M(2f) ≤ M(g)+M(h) = M(g),
+and
+M(g) ≤ M(2f)+M(−h) = M(2f);
+we used that −h(x) = f′(x)−f′(x−t) with f′(x) = f(x+t).
+The converse implication is a particular case of the following theorem. □
+Theorem 2.6 (General restricted additivity). Let M be an upper mean, f a function,
+(cid:80) (cid:80)
+c a sequence of real numbers such that |c | < ∞ and c ≥ 0, t ∈ G. For
+i i i i
+(cid:80) (cid:80)
+g(x) = c f(x+t ) we have M(g) = c M(f).
+i i i
+
+[PAGE 4]
+4 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+Proof. We will now and then use the following easy consequence of the assumptions:
+|M(f)−M(g)| ≤ sup|f(x)−g(x)|.
+(cid:80)
+Consider first the case when the sequence is finite, of length k, and c = 1.
+i
+We can write restricted additivity in the form
+(cid:18) (cid:19)
+f(x)+f(x+t)
+M(f) = M
+2
+(we use x as a dummy variable). Applying this equation to the right hand side with
+2t,4t,...,2n−1t in the place of t we obtain
+(cid:32) 2n−1 (cid:33)
+(cid:88)
+M(f) = M 2−n f(x+jt) .
+j=0
+By applying this successively for t = t ,...,t we get
+1 k
+(cid:32) 2n−1 2n−1 (cid:33)
+(cid:88) (cid:88)
+M(f) = M 2−kn ... f(x+j t +...+j t ) = M(f′).
+1 1 k k
+j1=0 j
+k
+=0
+The same transformation applied to the function g yields
+(cid:32) 2n−1 2n−1 (cid:33)
+(cid:88) (cid:88)
+M(g) = M 2−kn ... g(x+j t +...+j t ) =
+1 1 k k
+j1=0 j
+k
+=0
+(cid:32) k 2n−1 2n−1 (cid:33)
+(cid:88) (cid:88) (cid:88)
+= M 2−kn c ... f(x+j t +...+j t +t ) = M(g′).
+i 1 1 k k i
+i=1 j1=0 j
+k
+=0
+The sums defining f′ and g′ are almost identical: both contain summands of the form
+f(x+j t +...+j t ) with 0 ≤ j ≤ 2n, and of total weight 1 if all j satisfy 0 < j < 2n.
+1 1 k k i i i
+If some j is 0 or 2n, then their weights may differ, the difference being at most (cid:80) |c |.
+i i
+The number of such k-tuples is ≤ (2n +1)k −(2n −1)k. Consequently
+|M(f)−M(g)| = |M(f′)−M(g′)| ≤ sup|f′ −g′|
+(cid:0) (cid:1)(cid:88)
+≤ 2−kn (2n +1)k −(2n −1)k |c |sup|f(x)|.
+i
+This bound tends to 0 as n → ∞ which concludes the proof of this subcase.
+(cid:80)
+Homogenity yields the case of finitely many terms with c > 0.
+i
+To show the general case take an ε > 0, and choose k so that
+(cid:88)
+|c | < ε.
+i
+i>k
+Consider
+k
+(cid:88)
+g′(x) = 2εf(x)+ c f(x+t ).
+i i
+i=1
+This is covered by the previous case, so we have
+(cid:32) (cid:33)
+k
+(cid:88)
+M(g′) = 2ε+ c M(f),
+i
+i=1
+and also
+|M(g′)−M(g)| ≤ sup|g′(x)−g(x)| ≤ 3εsup|f(x)|.
+
+[PAGE 5]
+DENSITOMETRIA I. DISCRETE GROUPS 5
+These equations together imply the claim. □
+To show that a given functional is an upper mean we shall check criteria (a), (b’),
+(c), (d’), (e).
+Definition 2.7. A functional M, which assigns a real number to every function defined
+on G, is a lower mean, if it satisfies requirements (a)-(d) above, and instead of (e) it
+has the opposite property:
+(e’) Superadditivity: M(f +g) ≥ M(f)+M(g).
+There is a natural correspondence between upper and lower means: M is a lower
+mean if and only if M(f) = −M(−f) is an upper mean. We shall call such a pair of an
+upper and a lower mean conjugates. (Exercise: show that M(f) ≤ M(f).)
+3. The mean when it exists
+If M(f) = M(f), we call their common value M(f) the mean, and the function
+medial.
+In the sequel we try to aswer the following questions
+Given a functional defined on a subset of all functions, when is it a mean?
+Given a functional, which is a mean, how do we find the upper mean it came from?
+Is it unique?
+Given a function f, what are the possible values of M(f), for upper means M?
+Theorem 3.1. Medial functions form a linear subspace L, and the mean is a linear
+functional on L. It has the following further properties:
+(a) Norming: constants belong to L, and if f is a constant function, f ≡ c, then
+M(f) = c.
+(b) Monotonicity: if f ≤ g, f.g ∈ L, then M(f) ≤ M(g).
+(c) Closedness: if a function f has the property that for every ε > 0 there are functions
+g,g ∈ L such that g ≤ f ≤ g and M(g)−M(g) < ε, then f is also medial.
+(d) For every function f, the functions f(x+t)−f(x) are medial and their mean is
+0.
+Proof. If f is medial, then M(f) = M(f) = −M(−f), hence homogeneity extends to
+negative numbers: M(cf) = cM(f) for all real c.
+If f,g are medial, then
+M(f +g) ≤ M(f)+M(g) = M(f)+M(g) ≤ M(f +g),
+hence mediality of the sum and additivity of the mean follow.
+Properties (a)-(d) immediately follow from the definition. □
+L is typically a small subspace (later we shall describe the smallest), but it can be
+the whole space.
+Definition 3.2. We say that a functional M, defined on a subspace L of bounded
+functions is a mean, if there is an upper mean M with conjucate lower mean M such
+that M(f) = M(f) holds exactly for f ∈ L and then this value is M(f).
+Definition 3.3. We call a mean full, if every bounded function is medial.
+Theorem 3.4. Given an upper mean M with conjugate lower mean M, there is a full
+mean M satisfying M(f) ≤ M (f) ≤ M(f) for all f. (Consequently M is an extension
+1 1 1
+of M).
+
+[PAGE 6]
+6 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+Proof. As M ≤ M and M is subadditive, the Hahn-Banach theorem yields the existence
+of a linear extension M of M satisfying M ≤ M. To see that it is a mean, that is,
+1 1
+both and upper and lower mean, note that homogeneity, sub- and superadditivity are
+included in linearity. Norming and restricted substractivity are consequences of being
+an extension of M; for the latter note that all difference functions f(x)−f(x+t) are
+medial with mean 0. To show monotonicity, observe that if f ≤ g, then
+M (f)−M (g) = M (f −g) ≤ M(f −g) ≤ 0.
+1 1 1
+□
+Theorem 3.5. Let M be a linear functional, defined on a linear subspace L of bounded
+functions. M is a mean if and only if it satisfies (a)-(d) of Theorem 3.1.
+This will be proved together with the next theorem.
+Given a mean, the upper mean it came from is not unique, but we can find the largest
+upper mean and the smallest lower mean among the possible choices.
+Definition 3.6. Given a mean M on a subspace L of medial functions,, its upper and
+lower envelope are
+Me(f) = inf M(g), M (f) = sup M(g),
+e
+g∈L,g≥f g∈Lg≤f
+over medial g.
+Theorem 3.7. The upper and lower envelope of a mean M are upper and lower means,
+resp., which induce the mean M.
+Proof. We show that for any functional M satisfying conditions (a)-(d) of Theorem 3.5
+the functional Me defined above is an upper mean. The only nontrivial property is
+restricted additivity. Let g(x) = f(x)+f(x+t), and take a medial h such that g ≤ h,
+M(h) < Me(g)+ε. Then
+(cid:0) (cid:1)
+2f(x) ≤ h(x)+ f(x)−f(x−t) ,
+hence 2Me(f) ≤ M(h) < Me(g)+ε. As we can do this for every positive ε, we conclude
+Me(g) ≥ 2Me(f). The converse inequality is obvious.
+Clearly Me and M both extend M. Conversely, if Me(f) = M (f), then f is medial
+e e
+by property (c). □
+On the other hand, there is no smallest upper and largest lower mean for a given
+mean M. Indeed, if M is a full extension of M, then for any c ∈ (0,1) the upper mean
+1
+M (f) = cM(f)+(1−c)M (f) is smaller than M.
+2 1
+Remark 3.8. The upper envelope of the asymptotic mean is not the asymptotic upper
+mean but
+1 (cid:88)
+Mef(f) = limlimsup f(n).
+ε→0 x→∞ εx
+x<n<(1+ε)x
+This was also observed by Po´lya[10].
+
+[PAGE 7]
+DENSITOMETRIA I. DISCRETE GROUPS 7
+4. Commarginality
+We try to describe those classes of functions on which all means coincide. To this
+end we introduce the concept of commarginality.
+Definition 4.1. Let f,f′ be bounded functions on G. We say that they are com-
+marginal, and write f ∼ f′, if there exists a bounded function F on G2 and a finite set
+B ⊂ G such that F(x,y) ̸= 0 implies x−y ∈ B, and we have always
+(cid:88) (cid:88)
+F(x,y) = f(x), F(x,y) = f′(y).
+y x
+(Note that the previous condition implies that the sums are finite. Intuitive meaning:
+cut each f(x) into finitely many parts, move them by bounded distances and reassemble
+to get f′.)
+Theorem 4.2. Commarginality is an equivalence relation, and it is compatible with
+linear operations; that is,
+(a) f ∼ f,
+(b) if f ∼ f′, then f′ ∼ f;
+(c) if f ∼ f′ and f′ ∼ f′′, then f ∼ f′′;
+(d) if f ∼ f′, then cf ∼ cf′ for every constant c;
+(e) if f ∼ f′ and g ∼ g′, then f +g ∼ f′ +g′.
+Proof. All save transitivity (c) immediately follow from the definition. To prove transi-
+tivity assume first that f′ is bounded away from 0, say |f′(x)| > c > 0 . The functions
+f,f′ are marginals of some F restricted by a finite set B; f′,f′′ of F′, B′. Now define
+(cid:88) F(x,y)F′(y,z)
+F”(x,z) = .
+f′(y)
+y
+This is a finite sum, it is bounded by our assumptions, and if the sum is nonempty,
+then we have x−y ∈ B and y −z ∈ B′ for some y, whence x−z ∈ B′′ = B +B′. By
+summing first over z we see that one marginal of F” is indeed f, and by summing over
+x we see that the other one is f”.
+To get rid of the assuption choose a number c > sup|f′|, apply the previous case for
+the functions f +c,f′ +c,f”+c and use linearity. □
+Theorem 4.3. Commarginality is compatible with any upper or lower mean; that is, if
+f,f′ are commarginal functions and M is any upper mean, then M(f) = M(f′).
+Lemma 4.4. For every finite B ⊂ G and ε > 0 there is a finite C ⊂ G such that
+|B +C|/|C| < 1+ε.
+Easy and well-known. We shall show a stronger result as Lemma 10.4.
+Proof of Theorem 4.3. Let F and B be the function and the finite set inducing com-
+marginality of f and f′. Assume first that F > 0. Take an ε > 0 and a finite C ⊂ G
+such that |B +C|/|C| < 1+ε. Put
+(cid:88)
+g(x) = f(x−t),
+t∈C
+(cid:88)
+g′(x) = f′(x−t).
+t∈B+C
+
+[PAGE 8]
+8 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+We have
+(cid:88)(cid:88)
+g(x) = F(x−t,y).
+t∈C y
+All nonzero terms of this sum satisfy x−t−y ∈ B, hence y ∈ x−t−B ⊂ x−C −B,
+so
+(cid:88) (cid:88)
+g(x) ≤ F(z,y) = g′(x).
+y∈x−C−B z
+Consequently
+M(g) = |C|M(f) ≤ M(g′) = |B +C|M(f′),
+that is,
+|B +C|
+M(f) ≤ M(f′) < (1+ε)M(f′).
+|C|
+Similarly we deduce M(f′) < (1 + ε)M(f), and as this holds for every positive ε, we
+infer M(f′) = M(f).
+To get rid of the positivity assumption, we apply the positive case for the functions
+(cid:40)
+F(x,y)+c if x−y ∈ B,
+F (x) =
+1
+0 otherwise,
+with some c > −infF, f (x) = f(x)+c|B|, g (x) = g(x)+c|B|. □
+1 1
+Some weaker relations still imply coincidence of means.
+Definition 4.5. Let f,f′ be bounded functions on G. We say that they are l1-
+commarginal, and write f ∼ 1 f′, if there exists a bounded function F on G2 and a
+function h ∈ l1(G) such that |F(x,y)| < h(x−y) for all x,y ∈ G and
+(cid:88) (cid:88)
+F(x,y) = f(x), F(x,y) = f′(y).
+y x
+Definition 4.6. Let f,f′ be bounded functions on G. We say that they are limit-
+commarginal, and write f l ∼ im f′, if there exist two sequences g ,g′ of bounded functions
+n n
+such that g ∼ g′, g → f and g′ → f′ uniformly.
+n n n n
+Statement 4.7. f ∼ f′ → f ∼ 1 f′ → f l ∼ im f′ .
+Proof. The first implication is obvious. For the second, given the functions F and h,
+take finite sets B such that
+n
+(cid:88)
+h(x) < 1/n.
+x∈/Bn
+Put
+(cid:40)
+F(x,y) if x−y ∈ B ,
+n
+F (x) =
+n
+0 otherwise,
+(cid:88) (cid:88)
+F (x,y) = g (x), F (x,y) = g′(y).
+n n n n
+y x
+Clearly g ∼ g′ and
+n n
+|f(x)−g (x)| < 1/n, |f′(x)−g′(x)| < 1/n.
+n n
+□
+
+[PAGE 9]
+DENSITOMETRIA I. DISCRETE GROUPS 9
+Statement 4.8 (Asymmetric form of limit-commarginality.). If f l ∼ im f′, there are
+functions f such that f ∼ f, f → f′ uniformly.
+n n n
+Proof. If g ∼ g′, g → f and g′ → f′, we can put f = g′ −g +f. □
+n n n n n n n
+Theorem 4.9. Both l1-commarginality and limit-commarginality are equivalence rela-
+tions, compatible with linear operations and any upper or lower mean.
+Proof. Transitivity of l1-commarginality can be proved like that of commarginality
+above. Transitivity of limit-commarginality is shown as follows. Assume f l ∼ im f′ l ∼ im f”.
+By Statement 4.8 there are sequences of functions f → f, f ∼ f′ and f ” → f”,
+n n n
+f ” ∼ f′; hence f ∼ f ” and these sequences are sufficient using the original defini-
+n n n
+tion. Reflexivity symmetry and compatibility of linear opertions of both relations are
+obvious.
+Toshowcompatibilityoflimit-commarginalitywithuppermeanstakesequencesg ,g′
+n n
+of bounded functions such that g ∼ g′, g → f and g′ → f′ uniformly. We have
+n n n n
+M(g ) = M(g′),
+n n
+|M(g )−M(f)| ≤ sup|g −f| → 0, |M(g′)−M(f′)| ≤ sup|g′ −f′| → 0
+n n n n
+and these relations together yield the conclusion.
+The claim for l1-compatibility follows as it is a stronger assumption. □
+Theorem 4.10. The equality M(f) = M(g) holds for all upper means if and only if
+lim
+f ∼ g.
+This will be proved in Section 8 as a part of Theorem 8.5.
+5. Uppermost and lowest means
+For a given function f consider all convex combinations of translates, that is, all
+functions of the form
+n
+(cid:88) (cid:88)
+g(x) = c f(x+t ), c ≥ 0, c = 1.
+i i i i
+i=1
+Put
+M∗(f) = infsupg(x),
+g x
+M (f) = supinfg(x).
+∗
+g x
+Theorem 5.1. M∗ is an upper mean, and M is the conjugate lower mean. From among
+∗
+all possible upper means M∗ is maximal, and from among all possible lower means M
+∗
+is minimal.
+Proof. Norming, homogeneity and subadditivity of M∗ is clear. For restricted additivity
+(cid:0) (cid:1)
+take f′(x) = f(x)+f(x+t) /2. As the collection of convex combinations of translates
+of f′ is a subset of those of f, we immediately see that M∗(f′) ≥ M∗(f), while the
+converse inequality follows from subadditivity.
+From Theorem 2.6 we get that M(f) = M(g) ≤ supg and hence M(f) ≤ M∗(f) for
+any upper mean.
+The claims for lower means follow by obvious calculations. □
+This motivates the following name.
+
+[PAGE 10]
+10 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+Definition 5.2. We call M∗ the uppermost mean, and M the lowest mean.
+∗
+If the uppermost and lowest means coincide (a rare thing, a sort of quasi-periodicity),
+their value is the absolute mean, denoted by M∗(f). Such functions have the same mean
+∗
+under all circumstances; we call them absolutely medial. Functions commarginal to a
+constant have this property.
+Theorem 5.3. A function is absolutely medial if and only if it is limit-commarginal to
+a constant.
+Proof. Sufficiency follows from Theorem 4.9. To show necessity take a function with
+M∗(f) = α and a positive integer k. By definition we find nonnegative constants c ,c′
+∗ i i
+and t ,t′ ∈ G such that (cid:80) c = (cid:80) c′ = 1 and
+i i i i
+n n′
+(cid:88) (cid:88)
+g(x) = c f(x+t ) < α+1/k, g′(x) = c′f(x+t′) > α−1/k
+i i i i
+i=1 i=1
+for all x. Put
+n n′ n n′
+(cid:88)(cid:88) (cid:88) (cid:88)
+h (x) = c c′f(x+t +t′) = c g′(x+t ) = c′g(x+t′).
+k j i j i i i i i
+j=1 i=1 i=1 i=1
+The first expression shows that h ∼ f, the second that h (x) > α−1/k and the third
+k k
+that h (x) < α+1/k; hence h → α uniformly and f l ∼ im α. □
+k k
+6. Uppermost mean as average
+Convention. Typically a “set” is a finite nonempty subset of G; we shall write
+B ⋐ A to mean B ⊂ A, B ̸= ∅, |B| < ∞.
+Definition 6.1. Given a set B ⋐ G, the B-average (conditional expectation) of a
+function is
+1 (cid:88)
+(f|B)(t) = f(b+t).
+|B|
+b∈B
+Definition 6.2. The expansion pseudomean of a function f is
+1 (cid:88)
+E(f) = inf sup f(b).
+T⋐GB⋐G |B +T|
+b∈B
+In the next section we will see why it is not really a mean.
+Theorem 6.3. If f ≥ 0, then
+M∗(f) = E(f) = inf sup(f|B).
+B⋐G
+Proof. Since f|B is a particular case of the linear combinations used in the definition
+of M∗, we immediately see that M∗(f) ≤ inf sup(f|B).
+B⋐G
+Next we show that
+M := inf sup(f|B) ≤ E(f).
+1
+B⋐G
+To see this, given any T ⋐ G and ε > 0, we need to find a B ⋐ G such that
+(cid:88)
+f(b) > (M −ε)|B +T|.
+1
+b∈B
+
+[PAGE 11]
+DENSITOMETRIA I. DISCRETE GROUPS 11
+Take δ such that M /(1+δ)2 > M −ε, then a set C such that |C +T| < (1+δ)|C|
+1 1
+(Lemma 4.4). By definition, for some t we haveg
+(f|C)(t) ≥ M /(1+δ),
+1
+hence with B = C +t we have
+(cid:88)
+f(b) = |B|(f|C)(t) ≥ M |B|/(1+δ) ≥ M |C +T|/(1+δ)2 ≥ (M −ε)|B +T|.
+1 1 1
+b∈B
+Finally we show that E(f) ≤ M∗(f).
+(cid:80)
+Take t ∈ G and constants c ≥ 0, c = 1 such that
+i i i
+n
+(cid:88)
+g(x) = c f(x+t ) ≤ M∗(f)+ε.
+i i
+i=1
+Write {t } = T. Take any set B ⋐ G. Write A = B −T. We have
+i
+n n
+(cid:88) (cid:88)(cid:88) (cid:88) (cid:88) (cid:0) (cid:1)
+f(b) = c f(b−t +t ) = c f (b−t )+t
+i i i i i i
+b∈B b∈B i=1 i=1 b∈B
+n
+(cid:88) (cid:88) (cid:88) (cid:0) (cid:1)
+≤ c f(a+t ) = g(a) ≤ |A| M∗(f)+ε ,
+i i
+i=1 a∈A a∈A
+consequently
+1 (cid:88) (cid:0) (cid:1)
+E(f) ≤ sup f(b) ≤ M∗(f)+ε .
+|B −T|
+B⋐G
+b∈B
+Nonnegativity was only used in this step, and in the next section we show that this
+inequality fails for general functions. □
+Theorem 6.4. For evey f we have
+M∗(f) = inf sup(f|B)),
+B⋐G
+M (f) = supinf(f|B).
+∗
+B⋐G
+Proof. The case of nonnegative functions is included in the previous theorem. For the
+generalcaseobservethatforconstantswehaveM∗(f+c) = M∗(f)+cand(f+c|B)(t) =
+(f|B)(t)+c, so with suitable c it reduces to the nonnegative case. □
+We do not need all finite sets for the above equalities.
+Definition 6.5. We call a collection B of nonempty subsets of the group G a witness,
+if for every function f we have
+M∗(f) = inf sup(f|B).
+B∈B
+Theorem 6.6. A collection B of nonempty subsets of the group G is a witness if and
+only if for every finite set T ⋐ G we have
+|B +T|
+(6.1) inf = 1.
+B∈B |B|
+
+[PAGE 12]
+12 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+Proof. Sufficiency is shown like in the previous proof, where the only fact we used was
+that the set of all subsets satisifies (6.1).
+To show necessity, assume that B fails to satisfy (6.1). This means that there is a
+finite set T ⋐ G such that |B +T|/|B| > c > 1 for all B ∈ B. We may suppose 0 ∈ T,
+since this property is translation invariant.
+For each B ∈ B take an element t(B) ∈ G such that all sets B + T + t(B) are
+disjoint. The existence of such t(B) is easily shown by a transfinite induction, since the
+cardinality of the collection of finite subsets of G is the same as that of G.
+For every x ∈ G select a z(x) ∈ x−T so that z(x) ∈ B +t(B) if
+(B +t(B))∩(x−T) ̸= ∅,
+in other words, if x ∈ B + t(B) + T for some B ∈ B. By the disjointness assumption
+there can be at most one such B. If there is no such B, let z(x) ∈ x−T arbitrary.
+Put
+(cid:88)
+f = 1 .
+z(x)
+x∈G
+This function is commarginal to the identically 1 function, hence M∗(f) = 1. On the
+other hand
+(cid:88)
+f(x) = |B +T|,
+x∈B+t(B)
+consequently sup(f|B) > c > 1 for all B ∈ B. □
+Sometimes we can replace infimum by a limit.
+Theorem 6.7. Let B be a sequence of finite subsets of G such that for every t ∈ G we
+i
+have
+|(B +t)\B |
+i i
+(6.2) → 0.
+|B |
+i
+Then
+(6.3) M∗(f) = lim sup(f|B ).
+i
+i→∞
+Condition (6.2) is also necessary.
+Such a sequence exists if and only if G is countable.
+Proof. As for every finite T ⋐ G we have
+(cid:88)
+|B +T| ≤ |B |+ |(B +t)\B |,
+i i i i
+t∈T
+from condition (6.2) we infer that |B +T|/|B | → 1, hence every infinite collection of
+i i
+the sets B is a witness. Hence
+i
+M∗(f) = infsup(f|B )
+i
+i∈I
+for every infinite set I of integers, which is clearly equivalent to (6.3).
+Conversely, if (6.2) fails for some t, then (6.1) fails for T = {0,t} and the collection
+{B } is not a witness.
+i
+If G is countable, list the elements of G as
+G = {0,g ,g ,...}.
+1 2
+
+[PAGE 13]
+DENSITOMETRIA I. DISCRETE GROUPS 13
+Take a set B such that
+k
+|B +{0,g ,...,g }| < (1+1/k)|B |.
+k 1 k k
+(cid:83)
+On the other hand, if G is uncountable, let H be the subgroup generated by B .
+i
+This is a countable subgroup. Take any t ∈ G\H. The sets B and B +t are disjoint,
+i i
+so property (6.2) cannot hold. □
+7. The expansion mean for general functions
+Given a function f we put
+f+(x) = max{f(x),0},
+the positive part of f.
+Theorem 7.1. For every function we have
+E(f) = min{supf,M∗(f+)}.
+Proof. Clearly E(f) ≤ supf, and E(f) ≤ E(f+) = M∗(f+) by Theorem 6.3. To prove
+equality we will find for every ε > 0 and finite T ⋐ G a set B ⋐ G such that
+1 (cid:88)
+f(b) > min{supf,M∗(f+)}−ε.
+|B +T|
+b∈B
+Case 1. M∗(f+) > 0.
+As E(f+) = M∗(f+), there is a set B′ such that
+1 (cid:88)
+f(b) > M∗(f+)−ε.
+|B′ +T|
+b∈B′
+If ε < M∗(f+), the sum must be positive, so the set
+B = {b ∈ B′ : f(b) > 0}
+is not empty. Clearly |B +T| ≤ |B′ +T| and
+(cid:88) (cid:88)
+f(b) ≥ f(b),
+b∈B b∈B′
+so this B suffices.
+Case 2. M∗(f+) = 0
+Take a b ∈ G such that f(b) > supf −ε. Put B = {b}. Then
+1 (cid:88) f(b)
+f(b) = ≥ min{f(b),0}.
+|B +T| |T|
+b∈B
+Observe the dichotomy: if f(b) < 0, the minimum is attained for |T| = 1, and if
+f(b) > 0, we get the infimum for |T| → ∞. This explains the strange behavior of E(f).
+□
+
+[PAGE 14]
+14 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+8. Means with prescribed values
+Theorem 8.1. Let µ be a functional, defined on a subset Λ of bounded functions.
+Assume that constants belong to Λ, and if f is a constant function, f ≡ c, then µ(f) = c.
+Suppose that
+(*) for every f ,...,f ∈ Λ, t ,..,t ∈ G and c ,...,c ∈ R such that
+1 k 1 k 1 k
+c f (x+t )+...+c f (x+t ) ≥ 0
+1 1 1 k k k
+(cid:80)
+we have c µ(f ) ≥ 0.
+i i
+Then µ can be extended to a full mean.
+Remark 8.2. Condition (*) is clearly necessary for the existence of such an extension.
+Λ need not be a subspace. We do not need to assume that µ is bounded and linear,
+this will follow from condition (*).
+Proof. Consider all extensions of µ that satisfy (*). By Zorn’s lemma there is a maximal
+among them. Let M be such a maximal one, defined on a set L ⊃ Λ. We show that M
+and L satisfy the conditions of Theorem 3.5.
+Observe first that L is translation invariant. Indeed, if (*) holds for a collection of
+tunctions, it automaticallyy holds for the collection of translations of these functions.
+Let L′ be the subspace generated by L. Any g ∈ L′ is of the form
+g = c f +...+c f , f ∈ L.
+1 1 k k i
+(cid:80)
+This representation is typically not unique, but the value of c M(f ) is independent
+i i
+of the representation. Indeed, if (cid:80) c f = (cid:80) c′f′, then (cid:80) c f − (cid:80) c′f′ and (cid:80) c′f′ −
+i i i i i i i i i i
+(cid:80) c f are both nonnegatve, whence (cid:80) c M(f ) − (cid:80) c′M(f′) is both nonegative and
+i i i i i i
+nonpositive. This argument shows that M′(g) = (cid:80) c M(f ) is a well-defined linear
+i i
+extension of M to L′; by the maximality assumption M′ = M, L′ = L.
+From the conditions of Theorem 3.5, (a), norming, is among our assumptions. (b’),
+negaivity, is the case k = 1 of (*).
+(c) Closedness means that if a function f has the property that for every ε > 0 there
+are functions g,g ∈ L such that g ≤ f ≤ g and M(g)−M(g) < ε, then f ∈ L. If this
+were not the case, we could extend M to L∪{f} by putting
+M′(f) = supM(g) = inf M(g).
+g≤f g≥f
+We need to check that (*) holds for this extension, that is, if
+(8.1) c f(x+t )+...+c f(x+t )+h(x) ≥ 0
+1 1 k k
+with h ∈ L, then we have ( (cid:80) c )M′(f)+M(h) ≥ 0. Now (8.1) implies that
+i
+(cid:88)
+c g (x+t )+h(x) ≥ 0,
+i i i
+where g = g if c ≥ 0 and g = g if c < 0. Applying (*) to this equation we obtain
+i i i i
+(cid:88) (cid:88)
+( c )M′(f)+M(h) ≥ −ε |c |,
+i i
+and we are done.
+Finally we show (d), that is, for every function g, the function f(x) = g(x+t)−g(x)
+is in L and M(f) = 0. If this is not the case, we extend M to L ∪ {f} by putting
+M′(f) = 0. We need to check that (*) holds for this extension, that is, if
+(8.2) c f(x+t )+...+c f(x+t )+h(x) ≥ 0
+1 1 k k
+
+[PAGE 15]
+DENSITOMETRIA I. DISCRETE GROUPS 15
+with h ∈ L, then we have M(h) ≥ 0. (In (*) we can have many wighted translations of
+functionsfromL,butwecancombinethemintoasingleonebythepreviousarguments.)
+(cid:80)
+We know that f is absolutely medial with mean 0, hence so is F(x) = c f(x+t ).In
+i i
+particular, M∗(F) = 0, which means that there are constants a ,...,a ≥ 0 and
+1 m
+(cid:80) (cid:80)
+u ,...,u ∈ G such that a = 1 and a F(x+u ) < ε.
+1 m i i i
+Summing the assumption F +h ≥ 0 with these weights and translations we obtain
+(cid:88)
+a h(x+u ) ≥ −ε,
+i i
+(cid:80)
+that is, a (h(x+u )+ε) ≥ 0. By (*) this implies M(h) ≥ −ε. As we have this for
+i i
+all positive ε, we conclude M(h) ≥ 0.
+So by Theorem 3.5 M is a mean, which by Theorem 3.4 can be extended to a full
+mean. □
+Problem 8.3. Letµbeafunctional, definedonasubsetΛofboundedfunctions. When
+can µ be extended to an upper mean?
+Om view of Theorem 2.6 the following condition is necessary. If f ,...,f ,g ∈ Λ,
+1 k
+t ,..,t ,u ,...,u ∈ G, c ,...,c ,d ,...,d > 0 and
+1 k 1 m 1 k 1 m
+c f (x+t )+...+c f (x+t ) ≥ d g(x+u )+...+d g(x+u ),
+1 1 1 k k k 1 1 m m
+(cid:80) (cid:80)
+then c µ(f ) ≥ d µ(g). We cannot decide whether it is sufficient.
+i i j
+Theorem 8.4. Let f be a bounded function, and α ∈ [M (f),M∗(f)] any number.
+∗
+There is a full mean M such that M(f) = α.
+Proof. We apply the previous theorem for Λ = {f,constants}. We have to check condi-
+tion (*), that is, if
+(8.3) c f(x+t )+...+c f(x+t )+c ≥ 0,
+1 1 k k
+(cid:80)
+then α c +c ≥ 0. To this end separate the positive and negative coefficients. Say,
+i
+assume that c ,...c ≥ 0 and c ,...,c < 0. Write (8.3) as
+1 m m+1 k
+(8.4) c f(x+t )+...+c f(x+t )+c ≥ (−c )f(x+t )+...+(−c )f(x+t ).
+1 1 m m m+1 m+1 k k
+By comparing the uppermost means of the sides of (8.4) we obtain M∗(f) (cid:80) c +c ≥ 0.
+i
+(cid:80)
+By comparing the lowest means we obtain M (f) c + c ≥ 0. A suitable convex
+∗ i
+combination yields the desired conclusion α (cid:80) c +c ≥ 0. □
+i
+Finally we prove Theorem 4.10 in a slightly expanded form.
+Theorem 8.5. For a pair f,g of functions the following are equivalent.
+(a) The equality M(f) = M(g) holds for all upper means.
+(b) The equality M(f) = M(g) holds for every full mean.
+(c) f −g is absolutely medial and M∗(f −g) = 0.
+∗
+lim
+(d) f ∼ g.
+Proof. The equivalence of (c) and (d) is contained in Theorem 5.3.
+The implication (a)→(b) is obvious.
+(c)→(a) is immediate as
+M(f) ≤ M(g)+M(f −g) ≤ M(g)+M∗(f −g) = M(g)
+and similarly we get M(g) ≤ M(f).
+
+[PAGE 16]
+16 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+To show (b)→(c), assume that (c) fails. Then we can find an
+α ∈ [M (f −g),M∗(f −g)], α ̸= 0.
+∗
+By Theorem 8.4 there is a full mean M such that M(f −g) = α ̸= 0, that is, M(f) ̸=
+M(g). □
+9. Upper and lower densities
+Definition 9.1. We call a function d (or d), assigning a real number to every subset
+of G an upper density (lower density), if there exists an upper mean M (a lower mean
+M) such that
+d(A) = M(1 ), d(A) = M(1 )
+A A
+for all A ⊂ G.
+A conjugate pair of an upper and a lower mean induces a conjugate pair of an upper
+and a lower density. These are connected by d(A) = 1−d(G\A). If d(A) = d(A), it is
+the density d(A).
+We consider the following questions.
+When is a function, defined on subsets of G, an upper density?
+Does an upper density uniquely determine the upper mean used in the definition?
+When is a function, defined on a family of subsets of G, a density?
+Given a density, how do we find the upper density it came from? Is it unique?
+Given a subset of G, what are the possible values of its (upper/lower) densities?
+Definition 9.2. We say that two sets A,A′ are perturbations of each other and write
+A ≃ A′, ifthereisafinitesetB anda1-to-1mappingφ : A → A′ suchthatφ(x)−x ∈ B
+for all a ∈ A.
+Statement 9.3. Any upper density d (with conjugate lower density d) has the following
+properties:
+(a) Norming: d(∅) = 0, d(G) = 1.
+(b) Monotonicity: if A ⊂ B, then d(A) ≤ d(B).
+(c) Restricted additivities: if the sets A+t are disjoint, then d(
+(cid:83)n
+A+t ) = nd(A),
+i i=1 i
+d(
+(cid:83)n
+A+t ) = nd(A).
+i=1 i
+(d) Sub- and superadditivity: d(A ∪B) ≤ d(A) +d(B), d(A ∪B) ≥ d(A) +d(B) if
+A∩B = ∅.
+(e) Perturbation: if A′ is a perturbation of A, then d(A) = d(A′).
+Remark 9.4. In (c) and (d) above, the requirements for upper and lower densities are
+not equivalent (at least not obviously). Those with lower density could be reformulated
+using the upper one, which would seem less natural.
+Proof. Properties (a)-(d) are obvious. For (e) observe that A ≃ A′ implies 1 ∼ 1′ ; we
+A A
+need just to define F(x,y) = 1 if x = φ(y), 0 otherwise. □
+Problem 9.5. If 1 ∼ 1 , is A′ “almost” a perturbation of A?
+A A′
+Let G = Z, and consider
+(cid:40)
+1 if x = y ≥ 0,
+F(x,y) =
+−1 if x = y +1 ≥ 1.
+
+[PAGE 17]
+DENSITOMETRIA I. DISCRETE GROUPS 17
+This shows that the sets {0} and ∅ are commarginal (and hence so are every pair of
+finite sets), while clearly not paerturbations of each other. On the other hand, it is easy
+to see that for infinite A,A′ ⊂ Z the following are equivalent: A ≃ A′; 1 ∼ 1′ ;
+A A
+|A′ ∩[−n,n]| = |A∩[−n,n]|+O(1).
+We dot not have a general exact expression for the “almost” above.
+Problem 9.6. Are the above properties sufficient for a function to be an upper density?
+Theorem 9.7. Let M be an upper mean and d the corresponding upper density.
+(a) For every bounded function f we have
+(cid:0) (cid:1)
+M(f) = inf α+βd(A)
+over real numbers α,β, β > 0 and sets A such that there is a function g ≥ f, g ∼
+α+β1 .
+A
+(b) If f ≥ 0, we also have
+(cid:0) (cid:1)
+M(f) = inf βd(A)
+over nonnegative numbers β and sets A such that there is a function g ≥ f, g ∼ β1 .
+A
+(c) If 0 ≤ f ≤ 1, then
+M(f) = infd(A)
+over sets A such that there is a function g ≥ f, g ∼ 1 .
+A
+Definition 9.8. A finite set Y ⋐ G is a tile, if there is a Z ⊂ G such that Y +Z = G
+and the sets Y +z, z ∈ Z are disjoint.
+Lemma 9.9. There are arbitrarily large finite tiles.
+A stronger result will be shown as Lemma 10.4.
+Proof of Theorem 9.7. Westartwith(c). Givenafunctionf andanε > 0, weconstruct
+a function g and a set A such that g ≥ f, g ∼ 1 and d(A) < M(f)+ε.
+A
+Take a tile Y, |Y| > 1/ε with set of translations Z. For each z ∈ Z take a set
+A ⋐ Y +z with cardinality
+z
+(cid:38) (cid:39)
+(cid:88)
+h(z) = f(x)
+x∈Y+z
+(cid:83)
+and let A = A . For x ∈ Y +z let
+z∈Z z
+(cid:32)(cid:38) (cid:39) (cid:33) (cid:44)
+(cid:88) (cid:88)
+g(x) = f(x)+ f(y) − f(y) |Y|.
+y∈Y+z y∈Y+z
+Clearly f(x) ≤ g(x) < f(x)+1/|Y| < f(x)+ε, so M(g) < M(f)+ε. Also g ∼ 1 (to
+A
+see this, note that both are commarginal to the function assuming h(z) for z ∈ Z and
+0 otherwise). This shows M(f) ≤ infd(A), while M(f) ≥ infd(A) is obvious.
+(b) is obtained by applying (c) for a function f/β with any β > supf.
+(a) is obtained by applying (b) for a function f − α with α chosen to make this
+positive. □
+Corollary 9.10. An upper density uniquely determines the corresponding upper mean.
+Given a density, we try to find a corresponding upper density.
+
+[PAGE 18]
+18 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+Definition 9.11. Given a density d, its upper and lower envelope are the upper/lower
+densities
+de(A) = Me(1 ), d (A) = M (1 ),
+A e e A
+where M is the mean inducing d.
+These are the extremal ones among possible choices of the suitable upper/lower den-
+sities. The above definition is not really satisfactory, as it does not given an expression
+in terms of values of d.
+Problem 9.12 (Most annoying problem). For which densities is it true that
+de(A) = inf d(B), d (A) = sup d(B),
+e
+B⊃A B⊂A
+where B runs over sets having a density?
+True for asymptotic and uppermost density in Z; probably not true always.
+Let M be an upper mean, M, d, d the induced mean, upper density, density.
+Definition 9.13. If M = Me (equivalently, d = de), we call the upper mean/density
+regular.
+Example 9.14. Asymptotic upper density is not regular, the uppermost density is
+regular.
+Regularity (almost) means that for every set A and ε > 0 we can find another set
+B ⊃ A with a density such that d(B) < d(A)+ε.
+Definition 9.15. An upper density is strongly regular, if for every set A we can find
+another set B ⊃ A with a density such that d(B) = d(A).
+Example 9.16. The uppermost density is not strongly regular, the upper envelope of
+asymptotic density is strongly regular.
+10. Uppermost and lowest densities
+Definition 10.1. We call the upper density induced by the uppermost mean the upper-
+most density, the lower density induced by the lowest mean the lowest density, denoted
+by d∗, and d , resp.
+∗
+Theorem 10.2.
+|A∩(B +t)| |A∩B|
+d∗(A) = infmax = infsup ,
+B t |B| X B |B +X|
+infimum, supremum are over finite nonempty B,X ⋐ G.
+This is a special case of Theorem 6.3.
+For this equality we do not need all finite sets. Recall from Section 4 that we called
+a collection B of nonempty subsets of the group G a witness, if for every function f we
+have
+M∗(f) = inf sup(f|B).
+B∈B
+Theorem 6.6 tells that a collection B of nonempty subsets of the group G is a witness
+if and only if for every finite set T ⋐ G we have
+|B +T|
+(10.1) inf = 1.
+B∈B |B|
+
+[PAGE 19]
+DENSITOMETRIA I. DISCRETE GROUPS 19
+Theorem 10.3. Let B be a family of finite sets. If B is a witness, then
+|A∩(B +t)|
+d∗(A) = inf max .
+B∈B t |B|
+The above condition is necessary (witnesses for sets and functions are the same).
+Lemma 10.4. For every finite B ⋐ G and ε > 0 there is a tile Y such that
+|B +Y|/|Y| < 1+ε.
+Proof. Let H be the subgroup generated by B. As a finitely generated commutative
+group, H is isomorphic to H′ = Zd ×F with some finite group F. Let φ : H → H′ be
+the isomorphism. First we tile H′. If d = 0, put Y′ = H′, Z′ = {0}. In this case
+|φ(B)+Y′|
+= 1.
+|Y′|
+If d ≥ 1, put Y′ = {1,2,...,n}d × F, Z′ = (nZ)d × {0} with some n. If m is the
+maximum of the absolute value of coordinates of φ(B), then
+|φ(B)+Y′| (cid:18) n+2m (cid:19)d
+≤ < 1+ε
+|Y′| n
+if n is large enough.
+Y = φ−1(Y′) satisfies |B +Y|/|Y| < 1+ε and tiles H with Z∗ = φ−1(Z′).
+Finally take a set R which contains exactly one elment from each coset H +t of H
+and put Z = Z∗ +R to see that Y also tiles G. □
+Proof of Theorem 10.3. The “if” part of Theorem 10.3 is a special case of Theorem 6.6.
+To prove necessity we shall construct, given a collection B that fails to satisfy (10.1),
+a set A such that
+|A∩(B +t)|
+d∗(A) < inf max .
+B∈B t |B|
+The fact that B fails to satisfy (10.1) means that there is a finite set T ⋐ G such that
+|B + T|/|B| > c > 1 for all B ∈ B. We may suppose 0 ∈ T, since this property is
+translation invariant.
+Take a tile Y, tiling G with some set Z, such that
+|T +Y|
+= c′ < c.
+|Y|
+For each B ∈ B take an element t(B) ∈ G such that all sets B + T + t(B) are
+disjoint. The existence of such t(B) is easily shown by a transfinite induction, since the
+cardinality of the collection of finite subsets of G is the same as that of G.
+For every z ∈ Z select an a(z) ∈ (Y +z)∩(B +t(B)) if there is such a B ∈ B. By
+the disjointness assumption there can be at most one such B. If there is no such B, let
+a(z) ∈ Y +z arbitrary. Put
+A = {a(z) : z ∈ Z.}
+Clearly d∗(A) = 1/|Y|.
+Now we estimate n = |A∩(B+t(B)|. The set B+t(B) is covered by n translations
+of Y, hence (B+t(B))+T is covered by n translations of Y +T. Comparing the sizes
+of these sets we obtain
+c|B| < |B +T| ≤ n|Y +T| = c′n|Y|,
+
+[PAGE 20]
+20 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+that is,
+|A∩(B +t(B)| n c 1 c
+= > = d∗(A).
+|B| |B| c′|Y| c′
+□
+Sometimes we can replace the infimum by a limit.
+Theorem 10.5. Assume that G is countable, and let B be a sequence of finite subsets
+i
+of G with the property that for every x ∈ G we have
+|(B +x)\B |
+i i
+→ 0.
+|B |
+i
+Then
+|A∩(B +t)|
+d∗(A) = lim max i .
+i→∞ t |B i |
+This is a special case of Theorem 6.7.
+Remark 10.6. This is the way upper Banach density is usually defined in Z (with
+intervals) or in Zk (with cubes or balls).
+11. Density, packing and covering
+Definition 11.1. Let A ⊂ G. For a positive integer k let p(k) (packing) denote the
+largest integer with the property that there exist t ,...,t ∈ G, such that every element
+1 k
+of G is contained in at most in p(k) of the sets A+t .
+i
+Theorem 11.2. We have
+limp(k)/k = d∗(A).
+Proof. Observe first that p is subadditive, hence the limit exists.
+(cid:80)
+Write f = 1 and g(x) = f(x−t ). We have g(x) ≤ p(k) and
+A j
+kd∗(A) = kM∗(f) = M∗(g) ≤ p(k),
+hence d∗(A) ≤ p(k)/k for all k.
+On the other hand, by Theorem 10.2 for every ε > 0 we find a finite set B such that
+|A∩(B +t)| ≤ |B|(d∗(A)+ε)
+for all t. With k = |B| and −B = {t ,...,t } this shows p(k) ≤ k(d∗(A)+ε), that is,
+1 k
+limsupp(k)/k ≤ d∗(A).
+□
+Definition 11.3. Let A ⊂ G. For a positive integer k let lc(k) (covering) denote the
+largest integer with the property that there exist t ,...,t ∈ G, such that every element
+1 k
+of G is contained in at least in c(k) of the sets A+t .
+i
+Theorem 11.4. We have
+limc(k)/k = d (A).
+∗
+Proof. Apply the previous theorem for the complement of A. □
+The following result was obsrved in several situations.
+
+[PAGE 21]
+DENSITOMETRIA I. DISCRETE GROUPS 21
+Theorem 11.5. Let A be a set of positive uppermost density. We have
+(cid:24) (cid:25) (cid:22) (cid:23)
+1 1
+≤ ,
+d (A−A) d∗(A)
+∗
+consequently
+d (A−A) ≥ d∗(A).
+∗
+Proof. Let k be the largest integer with the property that there exist t ,...,t ∈ G,
+1 k
+such that the sets A+t are disjoint. In the notation of Theorem 11.2 this means that
+i
+p(k) = 1 and hence k ≤ 1/d∗(A). For every x ∈ G the set A+x must intersect some
+A+t , that is, x+a = t +a′ with a,a′ ∈ A which means x ∈ t +(A−A). This shows
+i i i
+d (A−A) ≥ 1/k □
+∗
+12. Density and measure
+Some densities, like the asymptotic and logarithmic ones, are defined as a limit of
+measures. It would be interesting to explore the extent of this possibility.
+Definition 12.1. An upper density d is mensural, if there is a sequence µ of measures
+j
+on G such that for all sets we have
+d(A) = limsupµ (A).
+j
+Problem 12.2. Which sequences of measures define a density in our sense?
+Conjecture 12.3. Those which satisfy
+(cid:88)
+lim |µ (x)−µ (x+t)| = 0
+n n
+n→∞
+x∈G
+for all t ∈ G.
+This condition is easily seen to be sufficient.
+Problem 12.4. Find an inner characterization of mensural densities.
+No conjecture. We can show that the uppermost density is not mensural.
+References
+[1] E. Berdysheva, Sz. Gy. R´ev´esz, Delsarte’s Extremal Problem and Packing on Locally Compact
+AbelianGroups,Annali della Scuola Normale di Pisa – Classe di Scienze (5) XXIV (2023),1007–
+1052.
+[2] A. Beurling, Interpolation for an interval in R, in: The Collected Works of Arne Beurling, in:
+Harmonic Analysis, vol. 2, Birkhauser Boston, Boston, MA, 1989.
+[3] A. Beurling, BalayageofFourier-Stieltjestransforms, in: The Collected Works of Arne Beurling,
+in: Harmonic Analysis, vol. 2, Birkhauser Boston, Boston, MA, 1989.
+[4] H. Fu¨rstenberg, Recurrence in Ergodic Theory and Combinatorial Number Theory, Princeton
+University Press, Princeton, 1981.
+[5] K. Gro¨chenig, G. Kutyniok, K. Seip, Landau’s necessary density conditions for LCA groups,
+J. Funct. Anal. 255 (2008) 1831–1850.
+[6] Groemer, Helmut; Existenzs¨atzefu¨rLagerungenimEuklidischenRaum.(German)Math. Z.81
+(1963) 260–278.
+[7] Kahane, J.-P., Sur quelques problm`es d’unicit´e et de prolongement, relatifs aux fonctions ap-
+prochables par des sommes d’exponentielles. Th´ese de doctorat, Universit´e de Paris, S´erie A, no.
+2633, 1954, 102 pages.
+
+[PAGE 22]
+22 SZILA´RD GY. RE´VE´SZ AND IMRE Z. RUZSA
+[8] Kahane, J.-P., Sur quelques problm`es d’unicit´e et de prolongement, relatifs aux fonctions ap-
+prochables par des sommes d’exponentielles. Ann. Inst. Fourier 5 (1954), 39–130.
+[9] H. J. Landau, Necessary density conditions for sampling and interpolation of certain entire func-
+tions, Acta Math. 117 (1967) 37–52.
+[10] G.Po´lya,Untersuchungenu¨berLu¨ckenundSingularit¨atenvonPotenzreihen,Math.Z.29(1929),
+549–640.
+[11] Sz. Gy. Re´ve´sz, Extremal problems for positive definite functions and polynomials, Thesis for
+the ”Doctor of the Academy” degree, April 2009, see at https://real-d.mtak.hu/176/4/Revesz
+Szilard 5 Mu.pdf.
+[12] Sz. Gy. Re´ve´sz, Tur´an’s extremal problem on locally compact Abelian groups, Anal. Math. 37
+(2011), 15–50.
+[13] Sz. Gy. Re´ve´sz, Kahane’s upper density and syndetic sets in LCA groups. Math. Pannon. (N.
+S.) 29 (2023), no. 2, 268–281.
+HUN-REN Alfre´d Re´nyi Institute of Mathematics, Budapest, Pf. 127, H-1364 Hun-
+gary
+Email address: revesz.szilard@renyi.hu
+HUN-REN Alfre´d Re´nyi Institute of Mathematics, Budapest, Pf. 127, H-1364 Hun-
+gary
+Email address: ruzsa@renyi.hu

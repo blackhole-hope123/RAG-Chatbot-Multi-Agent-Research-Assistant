@@ -1,0 +1,579 @@
+[PAGE 1]
+INFINITELY MANY TANGENT FUNCTORS ON DIFFEOLOGICAL SPACES
+MASAKITAHO
+Abstract. We study tangent spaces in the setting of diffeological spaces. Several distinct
+tangent functors have been introduced, each of which extends the classical tangent functor
+from smooth manifolds. In this paper, we construct infinitely many non-isomorphic tangent
+functors on diffeological spaces. We compare our constructions with existing models, including
+theinternalandexternaltangentspaces. Ourresultsshowthatthechoiceoftangentfunctoris
+farfromuniqueoutsidesmoothmanifolds.
+1. Introduction
+The tangent functor is a fundamental construction in differential geometry, providing the foun-
+dation for vector fields, flows, and differential forms.
+In the broader setting of diffeological spaces introduced by Souriau [4], it is natural to define a
+tangentfunctorthatextendstheclassicaltangentfunctor. Inthispaper,atangentfunctor meansa
+functorT: Dflgloc !Vectthatagreeswiththeclassicaltangentfunctoronsmoothmanifolds. Here
+∗
+Dflgloc is the category of based diffeological spaces with morphisms given by germs of basepoint-
+∗
+preserving smooth maps, and Vect is the category of real vector spaces and linear maps. See
+Section 3 for the precise axioms. Even with this setup, such extensions are far from unique,
+and several non-isomorphic constructions have already been proposed. An early construction,
+due to Iglesias-Zemmour [2], is based on differential 1-forms. Vincent [6] later proposed another
+construction, which is closely related to the internal and external tangent spaces introduced by
+Christensen-Wu[1]andcanbeseenasanintermediateconstructionbetweenthem. Furthervariants
+of the external construction were given in [5].
+Whilepreviousworkhasproducedonlyfinitelymanynon-isomorphictangentfunctors,weshow
+thatthevarietyoftangentfunctorsisfarricherthanpreviouslyknown. Specifically,foreachbased
+diffeological space (Y,y) with a nontrivial tangent vector at y, we construct two tangent functors,
+both of which agree with the classical tangent functor on smooth manifolds:
+T(Y,y), Tˆ(Y,y): Dflgloc −!Vect.
+∗
+To illustrate the diversity of such functors, we take different test spaces (Y,y) for the two
+constructions. For the first construction, we take Y to be the irrational torus
+T =R/(Z+αZ), where α∈R\Q.
+α
+Thischoiceyieldsuncountablymanypairwisenon-isomorphictangentfunctors. Forthesecondcon-
+struction, setting (Y,y) = (H ,0) with H = Rn/O(n) also gives infinitely many non-isomorphic
+n n
+tangent functors.
+Theorem 3.6. Let α,β ∈R\Q. Then for any x∈T and y ∈T , we have
+α β
+
+T (Tβ,y) (T )∼ =  R, if there exists a nonconstant smooth map T α !T β ,
+x α
+0, otherwise.
+Equivalently, by Example 2.6, we have
+
+a+bβ
+ R, if α= for some a,b,c,d∈Z,
+T (Tβ,y) (T ) ∼ = c+dβ
+x α
+0,
+otherwise.
+2020 Mathematics Subject Classification. Primary57P05;Secondary58A05.
+Key words and phrases. diffeology,tangentspace.
+1
+5202
+voN
+22
+]TA.htam[
+1v17871.1152:viXra
+
+[PAGE 2]
+2
+Theorem 3.7. Let n,m∈Z . Then we have
+≥1
+
+ R, if m≤n,
+Tˆ(Hm,0)(H )∼
+=
+0 n
+0, if m>n.
+These results show that, unlike in the manifold case where the tangent functor is essentially
+unique, the notion of a tangent functor on diffeological spaces requires more careful treatment.
+2. Diffeological spaces and tangent spaces
+We briefly recall the notions of diffeological spaces and tangent spaces on diffeological spaces.
+For a detailed exposition, see [2], [1], [6], [5].
+2.1. Diffeological spaces.
+Definition 2.1 ([2], 1.5). Let X be a set. A parametrization of X is a map U ! X where U is
+an open set of Rn for some n ∈ Z . A diffeology on X is a set of parametrizations D (we call
+≥0 X
+an element of D a plot) such that the following three axioms are satisfied:
+X
+Covering: Every constant parametrization U !X is a plot.
+Locality: Let p: U !X be a parametrization. If there is an open covering {U } of U such
+α
+that p| ∈D for all α, then p itself is a plot.
+Smooth U c α ompa X tibility: For every plot p: U !X, every open set V in Rm and f: V !U
+that is smooth as a map between Euclidean spaces, p◦f: V !X is also a plot.
+A diffeological space is a set equipped with a diffeology. We usually write X for the diffeological
+space (X,D ).
+X
+Definition 2.2 ([2], 1.14). A map f: X ! Y between diffeological spaces is smooth if for every
+plot p: U !X, the composition f ◦p is a plot of Y.
+Diffeological spaces and smooth maps form a category Dflg that contains smooth manifolds as
+a full subcategory.
+Example 2.3. If M is a smooth manifold, the set of all smooth maps U ! M from Euclidean
+open sets U forms a diffeology, called the standard diffeology on M.
+Definition 2.4 ([2], 2.8). Let X be a diffeological space. The D-topology on X is the finest
+topology that makes all plots p: U !X continuous.
+Definition 2.5 ([2], 1.50). Let X be a diffeological space and ∼ an equivalence relation on X.
+The quotient diffeology on Y =X/∼ is the smallest diffeology (with respect to inclusion of plots)
+for which the quotient map π: X ! Y is smooth. Equivalently, a parametrization p: U ! Y is
+a plot if and only if each point of U has a neighborhood U′ such that p| = π◦q for some plot
+U′
+q: U′ !X.
+Example 2.6 (Irrational tori, [2, Exercise 4]). Let α ∈ R\Q. The irrational torus of slope α is
+the quotient diffeological space
+T =R/(Z+αZ)
+α
+equipped with the quotient diffeology induced from R. The following facts are established in [2,
+Exercise 4]:
+• Every smooth map f: T ! R is constant, i.e., C∞(T ,R) ∼ = R. Indeed, for the quotient
+α α
+projection π : R!T , the composition g =f◦π satisfies g(t+1)=g(t) and g(t+α)=
+α α α
+g(t), which forces g to be constant since Z+αZ is dense in R.
+• Forα,β ∈R\Q,everysmoothmapf: T !T arisesfromanaffinemapF :R!Rsuch
+α β
+that π ◦F =f ◦π . Moreover, f is constant if and only if F is constant. There exists a
+β α
+nonconstant smooth map T !T if and only if
+α β
+a+bβ
+α=
+c+dβ
+for some a,b,c,d∈Z.
+
+[PAGE 3]
+3
+• Two irrational tori T and T are diffeomorphic if and only if there exist a,b,c,d∈Z with
+α β
+a+bβ
+α= , and ad−bc=±1.
+c+dβ
+2.2. The internal tangent spaces. We now recall the internal tangent spaces introduced by
+Christensen-Wu [1]. Let Dflgloc denote the category whose objects are based diffeological spaces
+∗
+(X,x) and whose morphisms are germs (with respect to the D-topology) of basepoint-preserving
+smoothmaps. LetEuclloc bethefullsubcategoryofDflgloc whoseobjectsarepairs(U,0),whereU
+0 ∗
+isanopensubsetofsomeRn. NotethatEuclloccanequivalentlyberegardedasthefullsubcategory
+0
+of Dflgloc consisting of based smooth manifolds. For a based diffeological space (X,x), we define
+∗
+the category Plots(X,x) by
+Plots(X,x)=Euclloc#(X,x),
+0
+whose objects are germs of plots p: (U p ,0) ! (X,x) centered at x. Let TEucll 0 oc: Eucll 0 oc ! Vect
+denote the classical tangent functor at the origin. See [5, 3.1] for detailed definitions of these
+categories and functors; for categorical background, see also Mac Lane [3].
+Definition 2.7 (Internal tangent space, [1, Def. 3.1]). The internal tangent functor T: Dflgloc !
+∗
+VectistheleftKanextensionofTEucll
+0
+oc: Eucll
+0
+oc !Vectalongtheinclusionfunctoril
+0
+oc: Eucll
+0
+oc !
+Dflgloc, that is,
+∗
+T(X,x)=Lan iloc
+TEucll
+0
+oc
+(X,x).
+0
+Concretely, the pointwise formula of the left Kan extension yields
+(cid:77) (cid:46)
+T(X,x)= T (U ) R,
+0 p
+p∈Plots(X,x)
+where
+R=⟨v−w |v ∈T (U ), w ∈T (U ), T(f)v =w, with p=q◦f.⟩ .
+0 p 0 q vect
+Here⟨·⟩ denotesthevectorsubspacegeneratedbytheindicatedelements. Wedenotethevector
+vect
+space T(X,x) by T (X) and call it the internal tangent space of X at x.
+x
+For a plot p: U ! X centered at x and a vector v ∈ T (U ), we write [p,v] ∈ T (X) for the
+p 0 p x
+(cid:76)
+class of v ∈ T (U ) in the above quotient.
+p∈Plots(X,x) 0 p
+Proposition 2.8 ([1, Prop. 3.3]). The internal tangent space T (X) is generated by elements of
+x
+the form [c, ∂ ], where c: (R,0) ! (X,x) is a smooth curve with c(0) = x and ∂ ∈ T (R) is the
+∂t ∂t 0
+unit tangent vector at 0.
+2.3. The right tangent spaces. We next introduce the right tangent space, a dual construction
+to the internal one in Definition 2.7. This space can be described as the value of the right Kan
+extension of the classical tangent functor TEucll 0 oc: Eucll 0 oc !Vect.
+Definition 2.9 (Right tangent space, [5, Def. 4.2]). Let (X,x) be a based diffeological space. Let
+G(X,x)denotetheR-algebraofgermsofsmoothfunctionsatx. AmapD: G(X,x)!Riscalled
+a right tangent vector at x if it satisfies the following conditions:
+Linearity: D is R-linear.
+Leibniz rule: For all g,h∈G(X,x), we have D(gh)=g(x)D(h)+h(x)D(g).
+The set of all right tangent vectors forms a vector space, denoted by TˆR(X) and called the right
+x
+tangent space of X at x.
+Remark 2.10. The right tangent space is an analog of the external tangent space [1], though its
+definition differs slightly. For a detailed comparison, we refer the reader to [5].
+The above definition coincides with the right Kan extension of the classical tangent functor:
+Proposition 2.11 ([5, Prop. 4.15]). For any based diffeological space (X,x), there is a natural
+isomorphism of vector spaces
+Ran iloc TEucll 0 oc (X,x)∼ =Tˆ x R(X).
+0
+
+[PAGE 4]
+4
+2.4. Vincent-typetangentspaces. BytheuniversalityoftheKanextension,thereisacanonical
+natural transformation between functors from Dflgloc to Vect:
+∗
+ηR ={ηR }: T =⇒TˆR, ηR ([p,v])(f)=d(f˜◦p) (v),
+(X,x) (X,x) 0
+where ηR ([p,v]) acts on each germ f ∈ G(X,x) through any representative f˜of f near x. We
+(X,x)
+define another tangent functor as the coimage of this natural transformation.
+Definition2.12(Vincent-typetangentspace). Forabaseddiffeologicalspace(X,x),theVincent-
+type tangent space is defined by
+TˆVin(X)=Coim (cid:0) ηR (cid:1) = (cid:77) T (U ) (cid:46) R
+x (X,x) 0 p Vin
+p∈Plots(X,x)
+∼ =Im (cid:0) ηR
+(X,x)
+(cid:1) = (cid:10) D
+p
+(cid:12) (cid:12)p: (R,0)!(X,x) smooth (cid:11)
+vect
+⊂Tˆ
+x
+R(X).
+Here the relation R is given by
+Vin
+R =⟨v−w |v ∈T (U ), w ∈T (U ), d(f ◦p)(v)=d(f ◦q)(w) for all f ∈G(X,x)⟩ ,
+Vin 0 p 0 q vect
+and each D ∈TˆR(X) is the derivation defined by
+p x
+d(f ◦p)
+D (f)= (0) for f ∈G(X,x).
+p dt
+Remark 2.13 (Relation to Vincent’s definition). If G(X,x) in the definition of R is replaced
+Vin
+by C∞(X,R), the resulting quotient coincides with Vincent’s tangent space [6, Def. 3.3.1].
+Remark 2.14 (Separation by germs). Fix f ∈G(X,x) and define a linear functional
+(cid:77)
+L : T (U )−!R, L | (v)=d(f ◦p)(v).
+f 0 p f T0(Up)
+p∈Plots(X,x)
+By the definition of R , every generator v−w of R satisfies d(f ◦p)(v)=d(f ◦q)(w) for this
+Vin Vin
+fixed f, hence L (v−w)=0. Thus L descends to a well-defined linear map
+f f
+L : TˆVin(X)=
+(cid:16)(cid:77)
+T (U )
+(cid:17)(cid:46)
+R −!R, L ([p,v])=d(f ◦p)(v).
+f x 0 p Vin f
+p
+Consequently, if there exists f ∈ G(X,x) such that d(f ◦ p)(v) ̸= d(f ◦ q)(w), then we have
+L ([p,v])̸=L ([q,w]), and hence we obtain [p,v]̸=[q,w] in TˆVin(X). Equivalently, [p,v]=[q,w]
+f f x
+implies d(f ◦p)(v)=d(f ◦q)(w) for all f ∈G(X,x).
+2.5. Examples. Before introducing our new construction, we recall how these tangent spaces
+behave on some basic diffeological spaces.
+Example 2.15 (Manifolds,[1,Example3.16],[6,Example26]). LetM beasmoothmanifoldand
+x∈M with the standard diffeology. Then we have
+T (M)∼ =TˆVin(M)∼ =TˆR(M).
+x x x
+This follows from the fact that the inclusion functor i=iloc: Euclloc (cid:44)!Dflgloc is fully faithful.
+0 0 ∗
+Example 2.16 (Irrational torus, [1, Example 3.23]). Let T be the irrational torus of slope α, as
+α
+defined in Example 2.6, and let x∈T . Then we have
+α
+T (T )∼ =R, TˆVin(T )=0, TˆR(T )=0.
+x α x α x α
+Proof. For the internal tangent space, [1, Example 3.23] proves the isomorphism and shows that
+the class [π ,∂/∂t] serves as a generator, where π : R!T is the quotient map.
+α α α
+Fortherighttangentspace,itisalsoshownin[1,Example3.23]thatitvanishes. SinceTˆVin(T )
+x α
+is a subspace of TˆR(T ), it follows immediately that TˆVin(T )=0. □
+x α x α
+Example 2.17 (Orbit space of the orthogonal group, [1, Example 3.24]). Let H =Rn/O(n) be
+n
+the orbit space equipped with the quotient diffeology, and let 0 ∈ H be the image of the origin.
+n
+Then we have
+T (H )=0, TˆVin(H )=0, TˆR(H )∼ =R.
+0 n 0 n 0 n
+
+[PAGE 5]
+5
+Proof. It is shown in [1, Example 3.24] that the internal tangent space of H vanishes at 0,
+n
+while the external tangent space (which coincides with the right tangent space in this case) is
+one-dimensional. Moreover, [1, Example 3.24] identifies a generator D of TˆR(H ) by
+n 0 n
+1 ∂2f˜
+D (f) = (0),
+n 2 ∂x2
+1
+where f˜: Rn ! R is any O(n)-invariant smooth function satisfying f([x]) = f˜(x). In particular,
+for q : H !R;[x]7!∥x∥2, we have D (q )=1. Since the Vincent-type tangent space is defined
+n n n n
+as the image of the natural transformation T ⇒TˆR, it follows that TˆVin(H )=0. □
+0 n
+3. Infinitely many variations of tangent functors
+In Section 2, we reviewed three distinct constructions of tangent spaces on diffeological spaces.
+All of these constructions extend the classical tangent functor on smooth manifolds, and thus fit
+into the following general notion.
+Definition 3.1 (Tangent functor). A tangent functor is a functor
+T: Dflgloc −!Vect
+∗
+whose restriction to the full subcategory Euclloc ⊂ Dflgloc is naturally isomorphic to the classical
+0 ∗
+tangent functor TEucll 0 oc: Eucll 0 oc !Vect.
+By Example 2.15, all three functors in Section 2 are tangent functors. Our goal in this section
+is to construct infinitely many tangent functors satisfying Definition 3.1.
+3.1. Tangent functors defined by test spaces. In the Vincent-type construction, the real line
+R serves as the basic test space. Replacing it by an arbitrary based diffeological space (Y,y), we
+obtain new families of tangent functors.
+Definition 3.2 ((Y,y)-internal tangent functor). Let (X,x) and (Y,y) be based diffeological
+spaces. The (Y,y)-internal tangent space of (X,x) is the vector space
+(cid:77) (cid:46)
+T(Y,y)(X)= T (U ) R ,
+x 0 p (Y,y)
+p∈Plots(X,x)
+where
+(cid:42) (cid:12) (cid:43)
+(cid:12)v ∈T
+0
+(U
+p
+), w ∈T
+0
+(U
+q
+),
+R = v−w (cid:12) .
+(Y,y) (cid:12)T(f)[p,v]=T(f)[q,w] for all f ∈Hom ((X,x),(Y,y))
+(cid:12) Dflgloc
+∗ vect
+Here [p,v]∈T (X) denotes the class represented by the plot p:(U ,0)!(X,x) and the tangent
+x p
+vector v ∈T (U ). The map T(f): T (X)!T (Y) is the one induced on internal tangent spaces.
+0 p x y
+We denote by [p,v] ∈T(Y,y)(X) the image of v ∈T (U ).
+(Y,y) x 0 p
+For a germ g: (X,x)!(X′,x′) in Dflgloc, define
+∗
+T(Y,y)(g): T(Y,y)(X)−!T(Y,y)(X′); [p,v] 7![g◦p,v] .
+x x′ (Y,y) (Y,y)
+Thisiswell-definedbecauseif[p,v]and[q,w]areidentifiedbyR , thenforeveryh: (X′,x′)!
+(Y,y)
+(Y,y) we have
+T(h)[g◦p,v]=T(h◦g)[p,v]=T(h◦g)[q,w]=T(h)[g◦q,w],
+so [g◦p,v] and [g◦q,w] are again identified by R . Identities and composition are preserved
+(Y,y)
+by construction. Therefore T(Y,y): Dflgloc !Vect is a functor.
+∗
+Definition 3.3 ((Y,y)-right tangent functor). Let (X,x) and (Y,y) be based diffeological spaces.
+The (Y,y)-right tangent space of (X,x) is defined as the linear subspace of TˆR(X)
+x
+(cid:68) (cid:12) (cid:69)
+Tˆ(Y,y)(X)= TˆR(f)D(cid:12)f ∈Hom ((Y,y),(X,x)), D ∈TˆR(Y) ⊂TˆR(X).
+x (cid:12) Dflgloc y x
+∗ vect
+Here the map TˆR(f): TˆR(Y)!TˆR(X) is the one induced on right tangent spaces.
+y x
+For g: (X,x)!(X′,x′) in Dflgloc, set
+∗
+Tˆ(Y,y)(g)=TˆR(g) (cid:12) (cid:12) Tˆ
+x
+(Y,y)(X) : Tˆ x (Y,y)(X) −! Tˆ x (Y ′ ,y)(X′).
+
+[PAGE 6]
+6
+This is well-defined because for each generator TˆR(f)D, we have TˆR(g) (cid:0) TˆR(f)D (cid:1) =TˆR(g◦f)D,
+which again lies in the span defining Tˆ(Y,y)(X′). Since TˆR preserves identities and composition,
+x′
+the restriction inherits these properties. Therefore Tˆ(Y,y): Dflgloc !Vect is a functor.
+∗
+Remark 3.4. When (Y,y) = (R,0), both constructions recover the Vincent-type tangent space
+(see Definition 2.12).
+When (Y,y) has a nontrivial tangent vector, each of the above constructions coincides with the
+classical tangent functor on smooth manifolds.
+Proposition 3.5. Let (Y,y) be a based diffeological space.
+(i) If dimT (Y)≥1, then T(Y,y): Dflgloc !Vect is a tangent functor (Def. 3.1).
+y ∗
+(ii) If dimTˆR(Y)≥1, then Tˆ(Y,y): Dflgloc !Vect is a tangent functor (Def. 3.1).
+y ∗
+Proof. (i) Let (M,x) be a smooth manifold and suppose that [p,v]∈T (M) is nonzero. Since the
+x
+internaltangentspaceT (M)isisomorphictothestandardtangentspace,thereexistsf ∈G(M,x)
+x
+with f(x) = 0 and d(f ◦p) (v) = df (cid:0) [p,v] (cid:1) ̸= 0. Take a smooth curve c: (R,0) ! (Y,y) with
+0 x
+T(c)(∂/∂t)̸=0 (which exists since dimT (Y)≥1), and set F =c◦f. Then we have
+y
+(cid:0) (cid:1) (cid:0) (cid:1)
+T(F)[p,v]=T(c)T(f)[p,v] =T(c)d(f ◦p) (v) ̸=0,
+0
+and therefore [p,v] ̸= 0 in T(Y,y)(M). Hence the natural surjection T (M) ! T(Y,y)(M) is also
+x x x
+injective, and thus T(Y,y) is a tangent functor.
+(ii) Fix a smooth manifold (M,x) and note that TˆR(M) ∼ = T M. By definition we have
+x x
+Tˆ(Y,y)(M)⊂TˆR(M), so it suffices to prove the reverse inclusion. Pick 0̸=D ∈TˆR(Y) and choose
+x x y
+s∈G(Y,y) with s(y)=0 and D(s)=1 (rescaling if necessary). For any w ∈T M, take a smooth
+x
+curve γ : (R,0) ! (M,x) with γ′(0) = w and set f = γ◦s ∈ Hom ((Y,y),(M,x)). Then for
+Dflgloc
+∗
+every g ∈G(M,x), we have
+(TˆR(f)D)(g)=D (cid:0) (g◦γ)◦s (cid:1) .
+SinceDisaderivationonG(Y,y),thecompositionD(−◦s)isaderivationonG(R,0),henceisequal
+toc d(cid:12) (cid:12) withc=D(−◦s)(idR)=D(s). Thusforanyh∈G(R,0)wehaveD(h◦s)=h′(0)D(s).
+dt t=0
+Applying this to h=g◦γ and using D(s)=1, we obtain
+(TˆR(f)D)(g)=(g◦γ)′(0)=dg (w).
+x
+HenceTˆR(f)D isthederivationcorrespondingtow,provingTˆR(M)⊂Tˆ(Y,y)(M),andthusTˆ(Y,y)
+x x
+is a tangent functor. □
+Different choices of the test space (Y,y) in Definition 3.2 and Definition 3.3 can lead to distinct
+tangent functors. In particular, irrational tori already yield uncountably many pairwise non-
+isomorphic (Y,y)-internal tangent functors.
+Theorem 3.6. Let α,β ∈R\Q. Then for any x∈T and y ∈T , we have
+α β
+
+T (Tβ,y) (T )∼ =  R, if there exists a nonconstant smooth map T α !T β ,
+x α
+0, otherwise.
+Equivalently, by Example 2.6, we have
+
+a+bβ
+ R, if α= for some a,b,c,d∈Z,
+T (Tβ,y) (T ) ∼ = c+dβ
+x α
+0,
+otherwise.
+Proof. Fix α,β ∈R\Q and x∈T . Consider the canonical surjection
+α
+ρ: T (T )−!T (Tβ,y) (T ), [p,v]7−![p,v] .
+x α x α Tβ
+By Example 2.16, the space T (T )∼ =R is one-dimensional and generated by the class [π ,∂/∂t].
+x α α
+Hence T (Tβ,y) (T ) is either 0 or R, depending on whether ρ([π ,∂/∂t]) vanishes.
+x α α
+
+[PAGE 7]
+7
+If there exists a nonconstant smooth map f: T !T , then by composing with a translation of
+α β
+T we may assume f(x) = y. Then f admits an affine lift F(t) = at+b with a,b ∈ R and a ̸= 0.
+β
+In this situation we obtain
+(cid:0) (cid:1)
+T(f) [π ,∂/∂t] =[π ◦F,∂/∂t]=a[π ,∂/∂t] ̸= 0.
+α β β
+Conversely,supposeeverysmoothf: T !T isconstant. SincetheD-topologyonT isindiscrete
+α β α
+([2,Exercise55]),anysmoothgerm(T ,x)!(T ,y)isrepresentedbyaglobalsmoothmap,andso
+α β
+T(f)=0 for all germs f. Therefore we have ρ([π ,∂/∂t])=0, which implies T (Tβ,y) (T )=0. □
+α x α
+Combining the above theorem with the elementary observation that the equivalence relation
+generated by
+a+bβ
+α∼β ⇐⇒ α= for some a,b,c,d∈Z
+c+dβ
+has uncountably many classes on R\Q, we conclude that there exist uncountably many tangent
+functors on diffeological spaces, pairwise not naturally isomorphic.
+Similarly, ananalogousphenomenonoccursforthe(Y,y)-righttangentfunctor, wheretheorbit
+spaces Rn/O(n) provide distinct examples.
+Theorem 3.7. Let n,m∈Z . Then we have
+≥1
+
+ R, if m≤n,
+Tˆ(Hm,0)(H )∼
+=
+0 n
+0, if m>n.
+Proof. For each k ≥1, define
+q : H −!R;[x]7!∥x∥2.
+k k
+By Example 2.17, we have TˆR(H )∼ =R, and a generator D satisfies D (q )̸=0.
+0 k k k k
+Fix m≤n. Let ι:Rm (cid:44)!Rn be the isometric embedding ι(x)=(x,0) and let ¯ι:H !H be
+m n
+the induced smooth map of orbit spaces with ¯ι(0)=0. Since q ◦¯ι=q , we have
+n m
+(TˆR(¯ι)D )(q )=D (q ◦¯ι)=D (q )̸=0,
+m n m n m m
+so TˆR(¯ι)D ̸=0 in TˆR(H ). Therefore, we obtain the chain of inclusions
+m 0 n
+R∼ =⟨TˆR(¯ι)D ⟩⊂Tˆ(Hm,0)(H )⊂TˆR(H )∼ =R.
+m 0 n 0 n
+Now suppose m > n. Let π : Rk ! H = Rk/O(k) denote the quotient map for each k. Let
+k k
+f: (H ,0)!(H ,0)beanysmoothgerm. Bythedefinitionofthequotientdiffeology,thereexists
+m n
+an open neighborhood U ⊂π−1(dom(f)) of 0 and a smooth lift
+m
+F: U !Rn with π ◦F =f ◦π on U.
+n m
+Then(q ◦f)◦π (x)=∥F(x)∥2onU. Thefunctionr 7!∥F(r,0,...,0)∥2on{r ∈R|(r,0,...,0)∈
+n m
+U} is smooth and even, so there exists a smooth Ψ: R ! R such that ∥F(r,0,...,0)∥2 = Ψ(r2).
+Since ∥F(x)∥2 is O(m)-invariant, we have
+∥F(x)∥2 =∥F(∥x∥,0,...,0)∥2 =Ψ(∥x∥2) (x∈U).
+We write the Taylor expansions at 0 as
+F(x)=Ax+o(∥x∥) (x!0), Ψ(t)=at+o(t) (t!0).
+Comparing quadratic terms gives, for all x∈Rm,
+tx(tAA)x=a∥x∥2, i.e. tAA=aI .
+m
+Since rank(tAA) ≤ rank(A) ≤ n < m, the matrix tAA cannot be a nonzero scalar multiple of I .
+m
+Hence a=0 and A=0. Therefore we have
+∂2
+∥F(x)∥2
+(cid:12)
+(cid:12) =
+∂2
+(cid:0) a∥x∥2+o(∥x∥2) (cid:1)
+(cid:12)
+(cid:12) =2a=0,
+∂x2
+1
+(cid:12)
+x=0
+∂x2
+1
+(cid:12)
+x=0
+so we obtain
+(TˆR(f)D )(q )=D (q ◦f)= 1 ∂2 (cid:0) (q ◦f)◦π (cid:1) (0)=0.
+m n m n 2 ∂x2 n m
+1
+Since f is arbitrary, Tˆ(Hm,0)(H )=0 for m>n. □
+0 n
+
+[PAGE 8]
+8
+Henceevenwithintheright-typeconstruction,infinitelymanydistincttangentfunctorsappear.
+Informally, Tˆ(Hm,0) measures the “sharpness” of singularities: it becomes trivial when the source
+space is sharper than the target.
+Acknowledgments
+I would like to express my sincere gratitude to my supervisor, Takuya Sakasai, for his valu-
+able guidance and continuous support throughout this research. I am also grateful to Katsuhiko
+Kuribayashi for many insightful discussions and helpful advice. I thank Toshiyuki Kobayashi for
+his generous support and encouragement as my supporting supervisor in the WINGS-FMSP pro-
+gram. ThisworkwassupportedbyJSPSResearchFellowshipsforYoungScientistsandKAKENHI
+Grant Number JP24KJ0881. Lastly, I would like to acknowledge the WINGS-FMSP program for
+its financial support.
+References
+[1] J.DanielChristensenandEnxinWu.Tangentspacesandtangentbundlesfordiffeologicalspaces.Cah. Topol.
+G´eom. Diff´er. Cat´eg.,57(1):3–50,2016.1,2,2.2,2.7,2.8,2.10,2.15,2.16,2.5,2.17,2.5
+[2] PatrickIglesias-Zemmour.Diffeology,volume185ofMathematical Surveys and Monographs.AmericanMathe-
+maticalSociety,Providence,RI,2013.1,2,2.1,2.2,2.4,2.5,2.6,3.1
+[3] Saunders Mac Lane. Categories for the working mathematician, volume 5 of Graduate Texts in Mathematics.
+Springer-Verlag,NewYork,secondedition,1998.2.2
+[4] J.-M.Souriau.Groupesdiff´erentiels.InDifferential geometrical methods in mathematical physics (Proc. Conf.,
+Aix-en-Provence/Salamanca,1979),volume836ofLectureNotesinMath.,pages91–128.Springer,Berlin,1980.
+1
+[5] Masaki Taho. Tangent spaces of diffeological spaces and their variants, 2024. arXiv:2406.04703. 1, 2, 2.2, 2.9,
+2.10,2.11
+[6] Martin Vincent. Diffeological differential geometry. Master thesis, University of Copenhagen, 2008. 1, 2, 2.13,
+2.15
+GRADUATE SCHOOL OF MATHEMATICAL SCIENCES, THE UNIVERSITY OF TOKYO, 3-8-1
+KOMABA, MEGURO-KU, TOKYO, 153-8914, JAPAN
+Email address: taho@ms.u-tokyo.ac.jp

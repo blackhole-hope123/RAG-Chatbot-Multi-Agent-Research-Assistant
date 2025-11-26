@@ -1,0 +1,2177 @@
+[PAGE 1]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES:
+MULTIPLICATIVE SEQUENCES, POLYNOMIALS,
+DIRICHLET-TYPE SPACES AND ALGEBRAS
+NIKOLAINIKOLSKI
+To the memory of Mohamed Zarrabi, an unforgettable colleague and remarkable man
+Abstract. Theaimofthesenotesistodiscussthecompletenessofthedilated
+systemsinamostgeneralframeworkofanarbitrarysequencelatticeX,includ-
+ing weighted ℓp spaces. In particular, general multiplicative and completely
+multiplicative sequences are treated. After the Fourier–Bohr transformation,
+wedealwiththecyclicitypropertyinfunctionspacesonthecorrespondinginfi-
+nitedimensionalReinhardtdomainD∞. Functionswith(weakly)dominating
+X′
+freetermand(inparticular)linearlyfactorablefunctionsareconsidered. The
+mostattentionispaidtothecasesofthepolydiscsD∞|CN =DN andtheℓp-
+X′
+unitballsD∞|CN =BN,inparticulartoDirichlet-typeandDirichlet–Drury–
+X′ p
+Arveson-type spaces and algebras, as X =ℓp(ZN
++
+,(1+α)s), s=(s1,s2,...)
+andX=ℓp(ZN,( α! )t(1+|α|)s),s,t≥0,aswellastotheirinfinitevariables
++ |α|!
+analogues. We privileged the largest possible scale of spaces and the most
+elementaryinstrumentsused.
+Contents
+1. Introduction. 10th proof of a Haar Lemma 1
+2. Invariant sequence lattices (ISL) 3
+3. Totally multiplicative sequences are always cyclic 4
+4. The Fourier–Bohr transform in complex domain 5
+5. Cyclicity of (relatively) multiplicative sequences 9
+6. Beurling’s necessary condition, and a few cases where it is sufficient 11
+7. Factorable functions in Dirichlet-type spaces and algebras in polydiscs 16
+8. Factorable functions in Dirichlet–Drury–Arveson spaces and algebras in
+ℓp-unit ball 21
+9. Brief notes on the history of the periodic Dilation Completeness
+Problem (DCP). 25
+References 25
+1. Introduction. 10th proof of a Haar Lemma
+GivenaBanachspaceofcomplexsequencesX,thedilationcompletenessproblem
+(DCP)consistsinadescriptionofcyclic elements x=(x ) ∈X for the dilation
+k k≥1
+semigroup (D ) , i.e. x∈X such that E =X where
+n n≥1 x
+(cid:0) (cid:1)
+E =:span D x:n=1,2,3,... .
+x σ n
+Below, we often suppose that the space X is an “ISL” — (Dilation) Invariant
+Sequence Lattice, i.e. a Banach space of complex sequences such that:
+(i) with every x ∈ X it contains all sequences y = (y ) having |y | ≤ |x |,
+n n≥1 n n
+∀n∈N and ∥y∥ ≤∥x∥ ,
+X X
+1
+5202
+voN
+22
+]AF.htam[
+1v88181.1152:viXra
+
+[PAGE 2]
+2 NIKOLAINIKOLSKI
+(ii) the dilations D
+n
+(cid:32) (cid:33)
+(cid:88) (cid:88)
+D x δ := x δ
+n k k k nk
+k k
+are well defined on X, x∈X ⇒D x∈X,∀n≥1, and
+n
+(iii) δ :=(1,0,0,...)∈X and so all standard unit vectors δ (and their linear
+1 k
+hull X ),
+00
+δ =(δ ) (δ being the Kronecker delta),
+k k,j j≥1 k,j
+are contained in X.
+We distinguish “normalized” ISL (or N-ISL) by the property ∥δ ∥ = 1, ∀k.
+k X
+In this case,
+ℓ1(N)⊂X ⊂ℓ∞(N),
+with the corresponding inequalities for the norms.
+The notation span (...) means the closed linear span of a set of vectors (...)
+σ
+in X, closed for the weak topology σ(X,X′) induced by the dual lattice X′ with
+respect to the standard duality
+(cid:88)
+⟨x,y⟩= x y ,
+n n
+n≥1
+where X′ stands for
+ 
+ (cid:88) 
+X′ := y =(y ): |x y |<∞,∀x∈X .
+n n n
+ 
+n≥1
+Notice that always X′ ⊂ X∗ (the Banach dual space), and if the set X of all
+00
+finitelysupportedsequences(thelinearspanofδ ,k =1,2,...)isdenseinX,then
+k
+X′ =X∗. Clearly, if X′ =X∗ then span =span , the norm closed linear hull in
+σ X
+X. Inanycase,thedualnormonX′isdefinedby∥y∥ =sup{|⟨x,y⟩|:∥x∥ ≤1}.
+X∗ X
+As examples of N-ISL, we can mention the rearrangement invariant sequence
+spaces,RIS(seedetailsbelow,aswellas[LiT1979]),andinparticular,ℓp(N)spaces
+(1 ≤ p ≤ ∞), Orlicz, Lorentz, Marcinkiewicz sequence spaces X. As ISL’s, one
+can consider some weighted lattices X (x ∈ X iff (x w ) ∈ X), see below.
+w w n n
+Quite recently, there were discovered many interesting facts on the DCP related
+to Dirichlet series and the analytic number theory, mostly on the Hilbert space
+X = ℓ2(N), see for example [HLS1997, Que2015, Nik2012, Nik2019, DGu2020], as
+well as the references in Sections 4.4, 5.4, 6.8, 6.10 and 9 below.
+Acknowledgements. The author is mostly grateful to several colleagues who
+kindly regarded preliminary versions of the manuscript and made very valuable re-
+marks: EvguenyAbakumov(Marne-la-Vall´ee),AlexanderBorichev(Aix-Marseille),
+Herv´eQueff´elec(Lille),andRachidZarouf(Aix-Marseille). Inparticular,A.Borichev
+suggested a “generalized Vandermond’s identity” for the proof of Lemma 8.2, and
+H. Queff´elec helped with an attribution of A. Haar’s Lemma.
+***
+Lateron,wereturntothegeneralsettingdescribedabove,butjustnow,consider
+theDCPinthespaceX =ℓ∞(N)ofallboundedcomplexsequences,withtheusual
+sup norm. The following statement is our departure point for this paper.
+1.1. Haar’s Lemma. If a ∈C, (cid:80) |a |<∞ and (cid:80) a =0 (∀n≥1),
+k k≥1 k k≥1 nk
+then a =0, ∀j ≥1.
+j
+It seems that the lemma first appeared in G. Polya and G. Szeg˝o problem book
+[PSz1925], Part I, N◦129 with a (rather involved) proof attributed to Alfred Haar
+(without detailed references). Much later, in [Que2015], p. 294, the proposition
+is referred to as just “a simple classical lemma” and is proved making use some
+specific procedures (related to the sieve of Eratosthenes and the classical M¨obius
+
+[PAGE 3]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 3
+inversionformula—seebelow). In[Que2015],thelemmaisthenusedfortheproof
+of a A. Wintner result quoted in Remark 3.2 below.
+Clearly, by the duality, Lemma 1.1 means that the constant sequence
+1=(1,1,...)
+is a (D )-cyclic vector in ℓ∞(N) for the weak-* topology σ(ℓ∞,ℓ1)=σ(ℓ∞,(ℓ∞)′).
+n
+In fact, historically, similar cyclicity properties in the space ℓ2 for more general
+totally (or, completely) multiplicative sequences x,
+x =x x (∀n,k ∈N)
+nk n k
+were (re)discovered many times, under various hypotheses and forms, and usually
+with different proofs. I found 9 such proofs in the literature, starting from the ini-
+tial Haar’s lemma, and then in A. Wintner [Win1944], N. P. Romanov [Rom1946],
+N. I. Ahiezer [Ahi1947], P. Hartman [Har1947] (the most complete treatment),
+V.Ya.Kozlov[Koz1948b],H.Hedenmalm–P.Lindquist–K.Seip[HLS1997],N.Nikol-
+ski[Nik2012](with[Nik2018]),H.Queff´elec[Que2015]. Below,atenthproofofthat
+fact is given in much more general framework, surely the shortest one and com-
+pletely elementary. In subsequent sections, we similarly prove some more general
+statements.
+NotethatalatticeX alwayscontainsthesetX offinitelysupportedsequences
+00
+(cid:80)
+x = x δ , i.e. finite linear combinations of the standard unit vectors δ . The
+k k k k
+set X is dense in X for σ(X,X′) topology.
+00
+1.2. Extended Haar’s Lemma. Let x = (x ) , x = 1, be a bounded
+k k≥1 1
+(cid:80)
+(complex) totally multiplicative sequence. If |a |<∞ and
+k≥1 k
+(cid:88)
+x a =0 (∀n≥1), then a =0, ∀j ≥1.
+k nk j
+k≥1
+Proof. Let p = 2, p = 3, ..., p , ... be all integer primes. Setting x(0) = x,
+1 2 s
+define x(s), s=1,2,..., recurrently as
+x(s)=(id−x D )x(s−1), s=1,...
+ps ps
+Obviously, x(s) ∈ E for every s = 0,1,... By multiplicativity, all coordinates of
+x
+x(1) with indices in 2N are zero, whereas all others are the same as for x(0), and
+next, all coordinates of x(2) with indices in 3N are zero, whereas all others are the
+same as for x(1), etc.
+Since (clearly) ∥x(s)∥ ≤ ∥x(s−1)∥ and all coordinates of x(s) with indices
+∞ ∞
+between2andp arezero,weobtain(σ∗)lim x(s)=δ ,whereδ =(1,0,0,...)
+s s→∞ 1 1
+and σ∗ =σ(ℓ∞,ℓ1) stands for the ∗-weak topology.
+It follows that δ ∈ E , and then δ = D(n)δ ∈ E , ∀n. Since E ⊥ a (in the
+1 x n 1 x x
+sense of the introduced duality), a=0. □
+Below, we extend Lemma 1.2 to general ISLs and to (partially) multiplicative
+sequences,andlistsomemoreobservationsontheDCPintheD -invariantlattices
+n
+(ISL).
+2. Invariant sequence lattices (ISL)
+Asitwasmentioned,inthispaper,thespaces wherethesemigroup(D
+n
+) n∈Nacts,
+are the D -invariant sequence lattices (ISL) defined in points (i)–(iii) of Section 1
+n
+above. If in addition, the norm in X is permutation invariant,
+∥(x )∥=∥(x )∥ (for every bijection σ :N→N),
+n σ(n)
+we speak on a rearrangement invariant space X (RIS). The classical examples of
+RIS are X =ℓp =ℓp(N), as well as the Orlicz and Lorentz sequence spaces X (see
+[LiT1979]).
+
+[PAGE 4]
+4 NIKOLAINIKOLSKI
+Clearly, a RIS is a N-ISL, a normalized ISL as it is defined in Section 1. As
+furtherexamplesofISL,onecanconsiderthecorrespondingweightedspaces: given
+a N-ISL X, let
+X ={(x ):(x w )∈X},
+w n n n
+where (w ) is a positive weight satisfying
+n
+w
+sup nk <∞, ∀n∈N.
+w
+k≥1 k
+Besidesitsownnormtopology,weconsideronX a“weakenedtopology”σ(X,X′);
+it can be different from the standard weak topology σ(X,X∗), especially in the
+case where X′ is rather a predual space than the dual one X∗ (as for X =ℓ∞(N)).
+Notice that the subspace X is always σ(X,X′) dense in X (indeed, if y ∈X′ and
+00
+⟨δ ,y⟩=0, ∀n then y =0).
+n
+We are using the following obvious coordinate-wise meaning of the X′-weak
+convergence.
+2.1. Lemma. Let X be an ISL, and σ =σ(X,X′).
+(1) (Coordinate dominated convergence) If x,x(n) ∈X and if |x(n)|≤|x |, ∀n,j
+j j
+and lim x(n) =0, ∀j, then (σ)lim x(n) =0.
+n j n
+(2) Assume that the finitely supported sequences X′ are norm dense in X′ (for
+00
+example, X is dense in X and X is reflexive), and let (x(n)) be a sequence in
+00 n≥1
+X. Then, (σ)lim x(n) = x if and only if sup ∥x(n)∥ < ∞ and lim x(n) = x ,
+n n X n j j
+∀j ≥1.
+Proof. In fact, the proofs of the both claims are classical exercises, the first one
+with a use of the Lebesgue dominated convergence: lim (cid:80) x(n)y = (cid:80) x y . □
+n j j j j j j
+Notice that without any hypothesis, the coordinatewise convergence and norm
+boundedness are not sufficient for the weak σ(X,X′) convergence (for instance, for
+X =ℓ1).
+3. Totally multiplicative sequences are always cyclic
+A sequence of complex numbers x = (x k ) k∈N is totally multiplicative if x nk =
+x x for all n,k ∈N (so, x =1, if x̸=0); x is called also a semicharacter of N.
+n k 1
+3.1. Proposition. Any nonzero semicharacter x, x ̸= 0, lying in an ISL X,
+is σ(X,X′)-cyclic for the dilation semigroup (D ), i.e. E =X, where
+n x
+E =span (D x:n∈N).
+x σ n
+(So, in the case when X′ =X∗, it is norm cyclic).
+In particular (an extended form of the above Haar’s Lemma), if such a sequence
+x is in an ISL X and a∈X′, and
+(cid:88)
+a x =0 (∀n≥1), then a =0, ∀j ≥1.
+nk k j
+k≥1
+Proof. Weusethesequencesx(s)∈E consideredintheproofof“ExtendedHaar’s
+x
+Lemma” (1.2 of Section 1),
+x(s)=:(id−x D )x(s−1), s=1,...,x(0)=x.
+ps ps
+Then, |x(s) |≤|x | for every s and j, so that — by Lemma 2.1 — (σ)lim x(s)=
+j j s
+δ ∈E , and hence δ ∈E (∀n≥1). But as it was mentioned, Lin(δ :n≥1) is
+1 x n x n
+σ(X,X′)-dense in X. □
+
+[PAGE 5]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 5
+3.2. Remark. Notice, that for X = ℓp, 1 ≤ p < ∞ and for every reflexive
+ISL,Proposition3.1givesD -cyclicityalsoforthenormconvergence. Moreover,if
+n
+x∈X isσ(X,X′)-cyclicinaISL X,itisσ(Y,Y′)-cyclicinanylargerISLY ⊃X.
+Asanexampleto3.1,asequence(k−γ) isdilation-cyclicinanyISL X where
+k≥1
+it is contained. In particular, forestalling a short discussion in Section 9 below,
+it follows that a function sequence φ(nx), n = 1,2,... is complete in L2(0,1) if
+φ= (cid:80) sin(kπx),γ >1/2(A.Wintner[Win1944];lateron,thisfactwasrepeated
+k≥1 kγ
+in many other sources).
+Now, we extend our language introducing the standard additive writing for the
+semigroup N, and recalling the Fourier–Bohr transform.
+4. The Fourier–Bohr transform in complex domain
+First, we recall the language of the dilation semigroup. Consider the set of
+positiveintegersNasasubsemigroupofa(multiplicative)groupofpositiverationals
+Q endowedwiththediscretetopology. Thelatteriscanonicallyisomorphictothe
++
+(additively written) group Z(∞) — a subgroup of Z∞ =Z×Z×... consisting of
+finitely supported sequences: α ∈ Z(∞) if and only if α = (α ) , α ∈ Z and
+j j≥1 j
+supp(α)={j ∈N:α ̸=0}isfinite. TheisomorphismisgivenbytheEuclidprime
+j
+decompositions:
+r (cid:55)−→α(r) (r ∈Q ), where r =pα(r) := (cid:89) pαj,
++ j
+p=(p ,p ,...) stands for the sequence of the consecutive primes (p =2, p =3,
+1 2 1 2
+etc.) and α(r) = (α ,α ,...), α ∈ Z. The α-range of the subsemigroup N ⊂ Q
+1 2 j +
+is α(N)=Z (∞)=:Z(∞)∩Z∞.
++ +
+The (compact) dual group of Z(∞) (and so of Q ) is T∞ = T×T×... (with
++
+the infinite product topology), where the duality is written in a natural way:
+{α,ζ}=ζα := (cid:89) ζαj, α=(α )∈Z(∞) and ζ =(ζ ) ∈T∞,
+j j j j≥1
+and respectively,
+{r,ζ}=ζα(r) := (cid:89) ζαj,α(r)=(α )∈Z(∞),r =pα(r) and ζ ∈T∞.
+j j
+The corresponding Fourier (Laplace) transformation is called the Bohr transform
+(orthe Bohr lift,[Boh1913]). ForafinitelysupportedfunctionhonQ (or,respec-
++
+tively, h on Z(∞)), it is defined as
+(cid:88) (cid:88)
+Bh(ζ)= h(r)ζα(r); resp., Bh(ζ)= h(α)ζα, ζ ∈T∞.
+r∈Q
++
+α∈Z(∞)
+The shift operations for functions on Q and Z(∞) are defined, respectively, as
++
+D h(r)=h(rs−1) (r,s∈Q ); S h(α)=h(α−β) (α,β ∈Z(∞)).
+s + β
+TheBohrtransformationtransformsbothshiftsintothemultiplicationM bythe
+ζα
+corresponding character, M f =ζαf(ζ), so that the following lemma holds.
+ζα
+4.1. Lemma.
+BD =M B (α=α(s)) and BS =M B.□
+s ζα β ζβ
+4.2. Domain where the Bohr transform exists. For functions having
+support in N ⊂ Q , the Bohr transform of x ∈ X(N) is naturally defined on the
++
+corresponding X′-circular domain D∞,
+X′
+D∞ = (cid:8) λ=(λ ) :(λα(n)) ∈X(N)′(cid:9) ,
+X′ s s≥1 n≥1
+or, in an additive writing, for x∈X(Z (∞)),
++
+D∞ X′ = (cid:8) λ=(λ s ) s≥1 :(λα) α∈Z +(∞) ∈X(Z + (∞))′(cid:9) .
+
+[PAGE 6]
+6 NIKOLAINIKOLSKI
+Precisely,
+(cid:88)
+Bx(λ)= x λα, λ∈D∞, ∀x∈X(Z (∞)).
+α X′ +
+α∈Z +(∞)
+Sincetheaboveseriesareabsolutelyconvergent, theyrepresentfunctionsholomor-
+phic on the interior part of the corresponding domain. In fact, since X and X′ are
+lattices, λ=(λ ) ∈D∞ and |µ |≤|λ | (∀s≥1) entail µ∈D∞, so that — fol-
+s s≥1 X′ s s X′
+lowing the standard complex analysis terminology — D∞ is a complete Reinhardt
+X′
+domain in C∞.
+WeoftenidentifyalatticeX =X(N)onNwithitstransplantationtoZ (∞)=
++
+α(N),alwayswiththehelpoftheabovedefinedmapn(cid:55)→α(n)=(α ,...α ,0,...).
+1 s
+So,givenasequencespaceX,weformallyshouldwriteX◦α−1 foritstransplanted
+image on Z (∞),
++
+X◦α−1 ={(x ):x =x , if α=α(n) and (x )∈X}.
+α α n n
+For short, omitting α−1, we hope that the writings like X(Z (∞)) = X(N) (for-
++
+mally, =X(N)◦α) would not lead to confusions.
+For a power series realization, we speak on
+X , the space of power series f = (cid:88) fˆ(n)zn,
+A
+n≥1
+with (fˆ(n)) ∈X =X(N), (A stands for ’analytic’). Respectively,
+n≥1
+X (D∞) denotes the space of power series f = (cid:88) fˆ(α)λα,
+A X′
+α∈Z +(∞)
+defined (with the absolute convergence) for λ ∈ D∞ and (fˆ(α)) ∈ X(Z (∞)) =
+X′ +
+X ◦α−1. In fact, the latter one is the Bohr transform of the former, X (D∞) =
+A X′
+BX(Z (∞)) = BX(N). The spaces X (D∞) are equipped with the standard
++ A X′
+X-norm.
+Example. ForX =ℓp,1≤p≤∞,itiseasytoseethatthecorrespondingdomains
+are multidiscs:
+D∞ = (cid:8) λ=(λ ) :|λ |<1;λ∈ℓp′(cid:9) for 1<p≤∞,
+X′ s s≥1 s
+(since, by the Euler product/summation formula, λ ∈ ℓp′(N) ⇔ (λα) α∈Z +(∞) ∈
+ℓp′(Z (∞))), where 1 + 1 =1, and for X =ℓ1
++ p′ p
+D∞ =D∞ =: (cid:8) λ=(λ ) :|λ |≤1 (cid:9) .
+X′ s s≥1 s
+For short,
+D∞ =D∞.
+(ℓp)′ p′
+(For p = 2, D∞ is the Hilbert multidisc considered already in 1909 in [Hil1909]).
+2
+Bohr transforms of X =ℓp are power series with ℓp coefficients
+ 
+ (cid:88) 
+Bℓp =ℓp(D∞)= f :f(λ)= a λα :a∈ℓp(Z (∞));λ∈D∞ .
+A p′ α + p′
+ α∈Z +(∞) 
+Clearly, D∞ =D∞∩ℓp′(N) and D∞ =D∞ .
+p′ ∞
+More general, for an N-ISL X the following inclusions hold
+D∞ ⊂D∞ ⊂D∞ ,
+1 X′ ∞
+so that D∞ is in between of two above multidiscs.
+X′
+The following is an immediate consequence of Lemma 4.1.
+
+[PAGE 7]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 7
+4.3. Lemma. Let X be an ISL. A subspace E ⊂ X is (D n ) n∈N invariant if
+and only if its Bohr image BE is M =:{M :α∈Z(∞)}-invariant.
+ζ ζα
+Inparticular,x∈X is(D
+n
+) n∈N-cyclicifandonlyifBxisM
+ζ
+-cyclicinBX(D∞
+X′
+),
+i.e.
+BX(D∞)=clos (cid:0) pBx:p runs over all polynomials (cid:1)
+X′
+(clos with respect to the corresponding topology).
+4.4. Comments. (1) M -cyclic functions are also called weakly invertible.
+ζ
+(2) In the above notation, a semicharacter (totally multiplicative sequence) x=
+(x ) , x =ωα(n), lyinginℓ2(N), hasasitsBohrtransformareproducing kernel
+n n≥1 n
+k = Bx of the Hardy space ℓ2(D∞) = H2(D∞) at the point ω = (ω ) ∈ D∞
+ω A 2 2 j j≥1 2
+of the Hilbert multidisc D∞,
+2
+(cid:88) (cid:89) 1
+k (ζ)= ωαζα = , ζ ∈D∞.
+ω 1−ζ ω 2
+α∈Z +(∞) j∈N j j
+In this case, Proposition 3.1 is classical, and at least 7 independent proofs are
+known, asinthefirst7referencesquotedinSection1. Infact, thematterisonthe
+cyclicity of some (various from paper to paper) totally multiplicative sequences in
+the space ℓ2; paper [Que2015] deals with the space ℓ∞. All these proofs, excepting
+[Nik2012], essentially use certain number theoretic identities and inequalities, in
+particular the following M¨obius inversion formula which holds for every complex
+sequences a=(a ) and b=(b ) :
+j j≥1 j j≥1
+(cid:88) (cid:88) (cid:16)n(cid:17)
+a = b (n=1,2,...)⇔b = µ a (n=1,2,...),
+n d n d d
+d|n d|n
+where µ stands for the M¨obius function: µ(p)=−1, µ(pk)=0 for k ≥2 and every
+prime p, and µ(pα1...pαs) = µ(pα1)...µ(pαs) for any integer n = pα1...pαs. In
+1 s 1 s 1 s
+fact, the mentioned M¨obius inversion formula has a very simple form in terms of
+the Bohr transforms:
+1
+Ba=B1·Bb⇔Bb= ·Ba,
+B1
+where 1=(1,1,...), B1(ζ)= (cid:81) 1 for (cid:80) |ζ |<∞, |ζ |<1 (k ≥1).
+k≥1 1−ζk k k k
+ThetenthproofofthecyclicitygiveninSections1and3isthesimplestone—it
+uses nothing special but the definition of the cyclicity itself and the basic remarks
+on the duality.
+(3) In the Hilbert space case of ℓ2(N), the Parseval theorem says that
+(cid:90)
+∥x∥2 = |Bx(ζ)|2dm (ζ), ∀x∈ℓ2(N).
+ℓ2(N) ∞
+T∞
+Moreover, at least for functions f continuous on T∞ (for instance, for f = Bx,
+x∈ℓ1(N)), the following Bohr’s formula holds
+(cid:90) 1 (cid:90) T
+f(ζ)dm (ζ)= lim f(Kt)dt,
+T∞
+∞ T→∞2T
+−T
+where t(cid:55)→Kt :=(K−it,K−it,...)∈T∞, t∈R, stands for an arbitrary Kronecker
+1 2
+solenoid on T∞; the latter means the following property: the numbers logK ,
+j
+j = 1,2,... are rationally independent (K are real and positive). In particular,
+j
+for K =p (consecutive primes) and for x∈ℓ2(N), we deal with Dirichlet series
+j j
+Bx(Kt)= (cid:88) x n; t∈R.
+nit
+n∈N
+Multiplication in BX(D∞) (in particular, multiplication of Dirichlet series) corre-
+X′
+spondstothesocalled“Dirichletconvolution”inX(N). Thechoicex =n−γ,γ >
+n
+
+[PAGE 8]
+8 NIKOLAINIKOLSKI
+1/2(acompletelymultiplicativesequence!),givesthe Euler-Riemann ζ-function on
+a vertical line, Bx(Kt)= (cid:80) 1 , t∈R.
+n∈N nγ+it
+(4) Finite dimensional sections DJ = D∞ ∩ CJ (J is a set of indices).
+X′ X′
+Given a (finite) set of indices J ⊂ N, let CJ = {ζ ∈ C∞ : ζ = (ζ ),supp(ζ) ⊂ J}.
+j
+Obviously,
+ℓ1 (Z (∞))⊂X ⊂ℓ∞ (Z (∞)),
+∥δα∥ + ∥δα∥ +
+and hence
+ 
+ (cid:88) |λα|  (cid:26) |λα| (cid:27)
+λ=(λ ): <∞ ⊂D∞ ⊂ λ=(λ ):sup <∞ .
+j ∥δ ∥ X′ j ∥δ ∥
+ α∈Z +(∞) α X  α α X
+In particular, if X is an N-ISL (as any ℓp space), we simply have
+{λ∈ℓ1 :|λ |<1}⊂D∞ ⊂{λ:|λ |≤1},
+j X′ j
+and so
+DJ ⊂DJ ⊂DJ for every finite set J ⊂N.
+X′
+In general, we can only claim λ ∈ D∞ ⇒ sup |λk|/∥δ ∥ < ∞, where e =
+X′ k∈N j kej X j
+(δ ) ∈Z (∞), so that
+j,k k≥1 +
+|λ |≤lim∥δ ∥1/k =:R <∞ (∀j).
+j kej X j
+k
+Sometimes, the latter necessary condition for λ ∈ D∞ is not far from being
+X′
+sufficient, as for example for X = ℓp (N) with a totally multiplicative weight
+w = nγ, n ≥ 1 (in this case, R = pγ w , n p being the j-th consecutive prime). For
+n j j j
+some other examples this is not the case. For example, for an important space
+X =ℓ2 (Z (∞)) with
+wα +
+α! α !α !...α !
+w2 = = 1 2 s , α∈Z (∞),
+α |α|! (α +α +...α )! +
+1 2 s
+R = 1 for every j, but DJ are rather far from the polydiscs DJ; in fact, DJ
+j X′ X′
+are the open unit balls BJ = {λ = (λ ) : (cid:80) |λ |2 < 1} (see Lemma 8.1). The
+j j∈J j j
+Bohr transform of X is known as the Drury–Arveson space, important for several
+variables interpolation theory and several operators theory (the row contractions),
+see for example [ARS2010, RiS2012], and references therein. We return to this
+space in Sections 6 and 8.
+4.5. Multipliers. Given an ISL X = X(N), a (formal) power series F =
+(cid:80) Fˆ(α)ζα in D∞ is called multiplier (or X-multiplier) if
+α∈Z +(∞) X′
+f ∈X (D∞)⇒Ff ∈X (D∞),
+A X′ A X′
+whereX (D∞)=BX(D∞). Thesetofmultipliers,denotedMult(X )=Mult(X (D∞))
+A X′ X′ A A X′
+and endowed with the multiplier norm and pointwise multiplication, is a Ba-
+nach algebra containing polynomials and such that Mult(X (D∞)) ⊂ X (D∞)∩
+A X′ A X′
+H∞(D∞). It is clear that
+X′
+(cid:88) |Fˆ(α)|·∥ζα∥ <∞⇒F ∈Mult(X ),
+Mult A
+α∈Z +(∞)
+and F ∈ Mult(X ) ⇒ sup |Fˆ(α)|·∥ζα∥ < ∞. Indeed, the latter property
+A α Mult
+follows from the rotation invariance of Mult(X ): if F (ζ) = F(tζ), where tζ =
+A t
+(t ζ ) , t ∈T, then F f =(Ff ) and hence ∥F ∥ =∥F∥ ,
+i i i≥1 i t t t t Mult Mult
+(cid:13)(cid:90) (cid:13)
+∥Fˆ(α)ζα∥ Mult = (cid:13) (cid:13) t α F t dm ∞ (t) (cid:13) (cid:13) ≤∥F∥ Mult .
+(cid:13) T∞ (cid:13) Mult
+
+[PAGE 9]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 9
+It follows, in particular, that
+ℓ1(D∞)⊂Mult(X (D∞))⇔sup∥ζα∥ =sup∥D ∥ <∞.
+A X′ A X′ Mult n X→X
+α n≥1
+The following lemma is obvious.
+4.6. Lemma. Let X be an ISL, and suppose f,g ∈X are cyclic and at least
+A
+one of them is in Mult(X ). Then F =fg is cyclic.
+A
+Proof. Suppose g ∈Mult(X ), and let (p ) be polynomials such that lim ∥p f −
+A n n n
+1∥ =0. Then lim p F =g ∈E , and since g is cyclic, E =X . □
+X n n F F A
+5. Cyclicity of (relatively) multiplicative sequences
+Asequencex=(x k ) k∈N (ofcomplexnumbers)iscalled(relatively)multiplicative
+if x = x x for coprime n and k: GCD(n,k) = 1. For example, the M¨obius
+nk n k
+functionµismultiplicative(butnottotallymultiplicative). Alonglistofarithmetic
+multiplicative functions can be found in [MF-Wiki].
+5.1. Lemma. (1) A sequence x = (x k ) k∈N is multiplicative if and only if, for
+every N ∈N, its Bohr transform Bx is of the form
+Bx(ζ)=f (ζ )...f (ζ )F (ζ), ζ =(ζ ,...),
+1 1 N N N 1
+where f are functions (formal power series) in one variable and F depends on
+j N
+ζ ,ζ ,... only. The representation is unique.
+N+1 N+2
+(2) A sequence x = (x k ) k∈N with finite support is multiplicative if and only if,
+for a certain N and some polynomials f ,
+j
+Bx(ζ)=f (ζ )...f (ζ ),ζ =(ζ ,...).
+1 1 N N 1
+Any function of this Lemma, say f, satisfies fˆ(0)=1, 0=(0,0,...).
+Proof. (1) If x is multiplicative and n = pα
+1
+1...pα
+s
+s, then x
+n
+= a
+1
+(α
+1
+)...a
+s
+(α
+s
+)
+where a =(a (j)) , a (j)=x . Making the Euler partial summation
+s s j≥1 s pj
+s
+Bx(ζ)= (cid:88) a (α )ζα1 (cid:88) a (α )ζα2··· (cid:88) a (α )ζαN+1...,
+1 1 1 2 2 2 N+1 N+1 N+1
+α1≥0 α2≥0 αN+1
+we obtain the claimed expression. The converse is also obvious.
+(2) This is an automatic consequence of (1) since Bx depends on a finite family
+of variables only. □
+Below, we make use the following restriction operation (and the corresponding
+notation): given a set of indices σ ⊂N, an ISL X, and x∈X, define R x by
+σ
+B(R x)= (cid:88) Bˆx(α)ζα,
+σ
+α,supp(α)⊂σ
+or equivalently, (R x) = x if supp(α(n)) ⊂ σ, and (R x) = 0 for any other
+σ n n σ n
+n∈N. We also are using the notation
+R F =B(R x) for F =Bx.
+σ σ
+Clearly, R σ x ∈ X and ∥R σ x∥ ≤ ∥x∥. If a sequence ζ = (ζ j ) j∈N is considered as a
+function on N and χ stands for the indicator (characteristic) function of σ, then
+σ
+R F(ζ)=F(χ ζ) where F =Bx.
+σ σ
+The norm ∥·∥ is called (relatively) multiplicative norm if ∥fg∥ =∥f∥ ∥g∥
+X X X X
+for f ∈ R X, g ∈ R X with σ ∩σ′ = ∅ (for sequences, the product means a
+σ σ′
+convolution on Z (∞)). One can easily check the following lemma.
++
+
+[PAGE 10]
+10 NIKOLAINIKOLSKI
+5.2. Lemma. Let X be an ISL. (1) If x ∈ X is a multiplicative sequence,
+then the functions f (j ∈N) and F from Lemma 5.1 satisfy f =B(R x) and
+j N j {j}
+F =B(R x), where σ ={N +1,N +2,...}.
+N σ
+(2) For X = ℓp, 1 ≤ p ≤ ∞, the norm ∥ · ∥ is multiplicative; the same
+X
+property holds for the weighted space X = ℓp where w = (w ) is a (relatively)
+w n n≥1
+multiplicative weight.
+The following Proposition partially reduces the cyclicity of a multiplicative se-
+quence to the cyclicity of its one-variable factors f (in the sense of Lemma 5.1).
+j
+5.3. Proposition. Let X be an ISL. (1) If x ∈ X is D -cyclic then R x is
+n σ
+D -cyctic in R X for every σ ⊂N, σ ̸=∅.
+n σ
+In particular, if x is cyclic and multiplicative, the functions f of Lemma 5.1 are
+j
+z-cyclic in
+ 
+ (cid:88) 
+X (D)=:BR X = f = a zk :a =y ,y ∈X ,
+j {j} k k pk
+ j 
+k≥0
+X is equipped with the norm induced from X.
+j
+(2) Assume the norm ∥·∥ is multiplicative. Then the converse to (1) holds:
+X
+if x ∈ X is multiplicative and every f of Lemma 5.1 is z-cyclic in X then x is
+j j
+D -cyclic in X.
+n
+(3) If x ∈ X is multiplicative and all f and F of Lemma 5.1 are in Mult(X)
+j N
+(see 4.5 above), then the converse to (1) holds: z-cyclicity of f in X implies the
+j j
+D -cyclicity of x in X.
+n
+Proof. (1) The restriction map R is multiplicative, R (FQ)=R (F)R (Q), and
+σ σ σ σ
+if Q is a polynomial in ζ, R Q is a polynomial in ζ , j ∈σ. If polynomials Q are
+σ j n
+such that lim ∥FQ −1∥ = 0, F = Bx, then lim ∥R (F)R (Q )−1∥ = 0,
+n n X n σ σ n X
+and the principal claim follows.
+Since f =R F, F =Bx, the stated cyclicity of f is also proved.
+j {j} j
+(2) In the notation of Lemma 5.1, F(ζ) = f (ζ )...f (ζ )F (ζ), F = Bx, let
+1 1 N N N
+(p ) be a sequence of polynomials in ζ satisfying lim ∥p f −1∥ =0. Then
+1,n 1 n 1,n 1 X
+(cid:13) (cid:13) (cid:32) (cid:89) N (cid:33) (cid:13) (cid:13) (cid:13) (cid:13) (cid:32) (cid:89) N (cid:33) (cid:13) (cid:13)
+lim(cid:13)p F − f F (cid:13) =lim∥p f −1∥ (cid:13) f F (cid:13) =0,
+(cid:13) 1,n j N(cid:13) 1,n 1 X(cid:13) j N(cid:13)
+n (cid:13) (cid:13) n (cid:13) (cid:13)
+2 X 2 X
+andso(
+(cid:81)Nf
+)F ∈BE . Repeatingwithothervariables,weobtain(
+(cid:81)Nf
+)F ∈
+2 j N x m j N
+BE for all m≤N, and hence F ∈BE for all N.
+x N x
+Moreover, since F = BR x, σ = {N +1,N +2,...} and X is a lattice, we
+N σ
+have ∥F∥ ≥ ∥F ∥ . But all Fourier–Taylor coefficients Fˆ (α) of F , except-
+X N X N N
+ing Fˆ (0) = 1, become zero starting from a certain N, so, by Lemma 2.1(1),
+N
+(σ)lim F =1∈BE . This implies the cyclicity of x: BE =BX.
+N N x x
+(3) The same reasoning as in (2), but with a use of the multiplier norm, gives
+(cid:13) (cid:13) (cid:32) (cid:89) N (cid:33) (cid:13) (cid:13) (cid:13) (cid:13) (cid:32) (cid:89) N (cid:33) (cid:13) (cid:13)
+lim(cid:13)p F − f F (cid:13) ≤lim∥p f −1∥ (cid:13) f F (cid:13) =0.
+(cid:13) 1,n j N(cid:13) 1,n 1 X(cid:13) j N(cid:13)
+n (cid:13) (cid:13) n (cid:13) (cid:13)
+2 X 2 Mult(X)
+ThisimpliesF ∈E . Theweakconvergence(σ)lim F =1followsbythesame
+N F N N
+reason as in (2) above. □
+5.4. Comments. (1) Historically, the case X = ℓ2 was considered earlier at
+least twice. In this case X (D) = H2(D) (the standard Hardy space in the disc
+j
+D) for every j, the norm of X is multiplicative in the sense of above definition,
+and Mult(ℓ2)=H∞(D) (the algebra of bounded holomorphic functions in D). The
+main result of [Har1947] shows the equivalence of D -cyclicity of multiplicative
+n
+sequences to the cyclicity of functions f in H2(D), but in a slightly weaker form
+j
+
+[PAGE 11]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 11
+than in points (2)–(3) above, assuming additionally the Wiener algebra condition
+f ,F ∈ℓ1. OurproofofProposition5.3ismuchlessinvolvedthantheHartman’s
+j N A
+one. Paper[Koz1948b]claimsthediscussedequivalenceforX =ℓ2infullgenerality
+(as it follows from 5.3(2)), but the paper contains no proofs (and since then, they
+never appeared elsewhere; the paper also contains a number of misprints).
+(2)Proposition5.3givesyetanotherproofto3.1,theeleventhone...(butunder
+thehypothesesof5.3(2)onthespaceX,orthehypothesesof5.3(3)onthesequence
+x): indeed, for completely multiplicative x ∈ X, the functions f are just rational
+j
+fractions f (z)= 1 whose cyclicity in any ISL is immediate: (1−λz)f =1.
+j 1−λz j
+(3)On the cyclicity property of functions of one variable in D,suchasfunctions
+f above. In general, the property is still not yet well studied for many lattices X.
+j
+The classical lattice cases are the following:
+— the Hardy space X =H2 (f is cyclic if and only if it is (Beurling) outer);
+—the Wiener algebra X =ℓ1(D)(wheref iscyclicifandonlyifitisinvertible,
+A
+i.e. f(z)̸=0,∀z ∈D). Ofcourse,thelatterdescriptionisstilltrueforanyfunction
+Banach algebra for which D is the space of its maximal ideals.
+In principle, it is not known whether there exists a lattice (or just a Banach
+space) X of holomorphic functions such that
+i) f ∈X ⇒ zf ∈X,
+ii) the disc D is its natural definition domain, i.e.,
+D={λ∈C:f (cid:55)→f(λ) is bounded on X},
+and
+iii) a function f ∈X is z-cyclic in X if and only if f(z)̸=0 (∀z ∈D).
+The problem was discussed, for example, already in [Nik1978].
+ForsomeparticularlatticesX (D),thereexistsquiteextensiveliteratureonthe
+A
+cyclicity problem. Without any attempt to give an account on the known facts, let
+us mention a line of research started from A. Beurling paper [Beu1964]. Namely,
+following Beurling’s ideas, the following problem is considered in [Nik1974]: given
+a class of holomorphic functions in D, to find a “minimal” Banach space X (D)
+A
+where they are cyclic (weakly invertible). It is shown that given two “regular”
+(log-convex, and more) weights 0 < w ≤ W , n ≥ 0, a necessary and sufficient
+n n
+condition for the cyclicity in ℓp(w ) of every f ∈ ℓp(W ), f(z) ̸= 0 (∀z ∈ D) is
+A n A n
+(cid:80) n−3/2logWn =∞. For more recent results see [BEH2014].
+n≥1 wn
+Many deep bi-cyclicity results for “Bergman-type” and “Dirichlet-type” spaces
+ℓp(Z,w )withpower-likeweightsareclassical(A.Beurling, L.Carleson, R.Salem,
+n
+D. Newman, L. Brown, A. Shields,...), many others are obtained quite recently.
+Theydealwiththesizeoftheboundaryzerosetsoffunctionsmeasuredwithcapac-
+ities, Hausdorff dimensions and h-Hausdorff measures. Just for giving some sam-
+ple examples and sources for further references, we mention [BHV2004, EKR2006,
+BEH2014, LeM2019, LeM2018] (the latter text contains also a comprehensive de-
+scription of a large part of previous results).
+Some additional information on (simple) cyclicity of polynomials (and not only)
+and a general approach to the question can be found in Subsection 6.10(2) below.
+6. Beurling’s necessary condition, and a few cases where it is
+sufficient
+Let X be an ISL. Following the definition of D∞, the functional x (cid:55)→ Bx(λ)
+X′
+is linear and continuous on X for every λ ∈ D∞, so that the following lemma
+X′
+is obvious. For the case X = ℓ2, the lemma is usually called ’Beurling’s lemma’,
+[Beu1945];infact,itwasknowninthe1940sindependentlytomany: toA.Wintner,
+A. Beurling, Ph. Hartman, D. Bourgin, V. Ya. Kozlov...
+
+[PAGE 12]
+12 NIKOLAINIKOLSKI
+6.1. Lemma. If x ∈ X is a D -cyclic element, then Bx(λ) ̸= 0 for every
+n
+λ∈D∞.
+X′
+Even if the converse to the property of Lemma 6.1 is probably never true in the
+Banach space setting (see a remark in 5.4(3)), for some special elements x∈X, it
+however can be valid. Below, we show a few examples of such x’s in case of some
+ISLs X of interest.
+6.2. D -cyclicity in ℓ1(N) = ℓ1(Z (∞)). It is well-known and easy to check
+n +
+that ℓ1(D∞ ) = Bℓ1(N) is a Banach algebra (with the usual pointwise multiplica-
+A
+tion, which corresponds to the convolution of sequences on the additive semigroup
+Z (∞)). Its maximal ideals are defined by the point evaluation functionals on the
++
+closed infinite dimensional polydisc: f (cid:55)→f(λ), λ∈D∞ =D∞ . This implies the
+(ℓ1)′
+following fact.
+6.3. Lemma. An element x ∈ ℓ1(N) is D -cyclic if and only if Bx(λ) ̸= 0,
+n
+∀λ∈D∞
+.
+Proof. The necessity is already menioned above. For the sufficiency, assume f :=
+Bx(λ)̸=0,∀λ∈D∞
+. Then1/f
+∈ℓ1(D∞
+),andso1/f
+isthenormlimitinℓ1(D∞
+)
+A A
+ofasequenceofpolynomials(p ). Sincep f ∈E ,wehave1=lim (p f)∈E ,
+n n Bx n n Bx
+and so E =ℓ1(D∞ ). □
+Bx A
+6.4. Free term dominating functions are cyclic. Lemma 6.3 implies that
+a function f ∈ ℓ1(D∞ ) having |fˆ(0)| > (cid:80) |fˆ(α)| is cyclic in ℓ1(D∞ ),
+A α∈Z +(∞),α̸=0 A
+and so in any ISL containing this algebra. Considering cyclicity for the weakened
+topologyσ(ℓ1,c ),wherec =c (Z (∞))standsforthepredualspaceofsequences
+0 0 0 +
+tendingtozeroatinfinity,(c )∗ =ℓ1,orthecyclicityinlargerISLX ⊃ℓ1satisfying
+0
+theconditionsofLemma2.1(2),wecanincludetheequalitycaseinthedomination
+condition.
+6.5. Proposition. The following “free term domination condition”
+|fˆ(0)|≥ (cid:88) |fˆ(α)|, f ̸=0,
+α∈Z +(∞),α̸=0
+implies the D -σ(X,X′)-cyclicity of f ̸= 0 in any ISL X from Lemma 2.1(2)
+n
+containing ℓ1(Z (∞)) (and the D -σ(ℓ1,c )-cyclicity in ℓ1 itself).
++ n 0
+In particular, the conclusion holds for any polynomial f with a dominating free
+term.
+Proof. Multiplyingbyaconstant,wecanalwaysthinkthatfˆ(0)=1. Let0<r <1
+and f =1+r(f −1), 0<r <1. Then 1/f
+∈ℓ1((D∞
+), and
+r r A
+f f −f
+=1+ r.
+f f
+r r
+Moreover, ∥f −f ∥ =(1−r) (cid:80) |fˆ(α)|≤1−r, and
+r 1 α∈Z +(∞),α̸=0
+f =1+r(f −1), where ∥r(f −1)∥ ≤r <1.
+r 1
+Hence,
+(cid:13) (cid:13) (cid:13) (cid:13)
+1 (cid:13)f (cid:13) (cid:13) 1 (cid:13)
+∥1/f r ∥ 1 ≤ 1−r , and (cid:13) (cid:13)f (cid:13) (cid:13) ≤1+(cid:13) (cid:13) (f −f r ) f (cid:13) (cid:13) ≤2 (0<r <1).
+r 1 r 1
+Moreover, f/f ∈Eℓ1 ⊂EX, and by Lemma 2.1 1=(σ)lim f ∈EX (and the
+r f f r→1 fr f
+sameforσ(ℓ1,c )convergenceinℓ1),andsoEX =X,andf isσ(X,X′)-cyclic. □
+0 f
+6.6. Comments. (1) As we will see, for a special class of polynomials in CN
+(factorable polynomials of theorem 6.9 below), the cyclicity holds under the only
+conditionf(ζ)̸=0, ζ ∈DN inanyISL X containingℓ1 andsatisfyingconditions
+A A
+
+[PAGE 13]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 13
+of Lemma 2.1(2). Since every polynomial in one variable is linearly factorable, we
+keep that claim for z-cyclicity of any polynomial in this kind ISL’s in D.
+Astogenericpolynomials in several variables, thesituationismoreinvolved; we
+discuss it briefly in Comments 6.10 below.
+(2) Proposition 6.5 is applied to ℓp, 1 < p < ∞, and to any reflexive ISL
+A
+X ⊃ ℓ1 where X is dense. For p = ∞ and p = 1, it concerns the cyclicity for
+A A 00
+weak∗ topologies σ(ℓ∞,ℓ1), resp. σ(ℓ1,c ) (but not σ(ℓ1,ℓ∞); look on f =1−z).
+0
+6.7. Linearly factorable polynomials are cyclic if DN =DN. Whatever
+X′
+is an ISL X, it contains the linear subset X consisting of all finitely supported
+00
+sequences, anditsBohrtransformBX isthesetofallpolynomialsinC∞. Every
+00
+polynomial p = Bx, x ∈ X , p(ζ) = p(ζ ,ζ ,...) = (cid:80)N x ζα(n), depends on a
+00 1 2 n=1 n
+finitenumberofvariablesζ ,andonecanconsidertheminimalsetofsuchessential
+j
+variables
+(cid:91)
+J(x)= supp(α(n)).
+n,xn̸=0
+Given a subset of indices J ⊂ N, consider the restriction BXJ of the ISL BX to
+the variables ζ , j ∈J, namely,
+j
+ 
+BXJ =  f ∈BX :f = (cid:88) fˆ(α)ζα,supp(fˆ(α))⊂(α∈Z (∞):supp(α)⊂J)  .
++
+ α∈Z +(∞) 
+It was observed in [Nik2012], that for X = ℓ2, a polynomial Bx is cyclic in Bℓ2
+(which is the Hardy space on D∞) if and only if it is (already) cyclic in (Bℓ2)J,
+2
+where J is any (finite) subset of N, J(x) ⊂ J; if J = [1,N], (Bℓ2)J = H2(DN).
+The same reasoning as in [Nik2012] shows the following lemma.
+6.8. Lemma. ApolynomialBxisM cyclicinBX ifandonlyifitis(already)
+ζ
+cyclic in (BX)J, where J is any (finite) subset of N, J(x)⊂J.
+Applying Lemma 6.8 with Lemma 6.1, we see that if a polynomial p = Bx is
+cyclic in (BX)J, then p(ζ)̸=0 for ζ ∈DJ , where
+X′
+DJ :=D∞ ∩CJ.
+X′ X′
+If X is an N-ISL, for every finite set J, DJ ⊂DJ ⊂DJ (but for a weighted X
+X′ wn
+these finite dimensional sections can be different from the polydiscs).
+A“polynomialconverse”toaboveBeurling’snecessarycondition6.1claimsthat,
+givenapolynomialp=Bx,(Bx(λ)̸=0,∀λ∈DJ )⇒(xisD -cyclic). Historically,
+X′ n
+this property was first claimed for the Hilbert space X =ℓ2(N) (for which D[1,N] =
+X′
+DN) by V. Ya. Kozlov in [Koz1948a]; however, the first published proof appeared
+only20yearslater,in[NGN1970]ofJ.Neuwirth,J.Ginsberg,andD.Newman. For
+asimplifiedproofandgeneralizations,see[Nik2012],[Nik2019](also,[Nik2018b]for
+details of Kozlov’s personal story).
+It follows (of course) that the condition p(λ)̸=0, ∀λ∈DJ is still necessary and
+sufficient for cyclicity in every larger ISL X ⊃ℓ2.
+A A
+In the next Proposition, we consider ISL’s X containing ℓ1, so that
+D[1,N] ⊂DN , ∀N ≥1,
+X′
+and will restrict ourselves to ISL’s X = X(ZN) on ZN. The Bohr transforms Bx
++ +
+offinitelysupportedsequencesx∈X (i.e.,polynomials),inprinciple,aredefined
+00
+on the whole CN; as above we use the notation
+X (DN):=BX(ZN).
+A +
+
+[PAGE 14]
+14 NIKOLAINIKOLSKI
+A polynomial f in CN is said linearly factorable if
+n
+(cid:89)
+f = f ,
+j
+j=1
+wheref areaffinelinearfunctions, f (ζ)=f (ζ ,...,ζ ):=a+
+(cid:80)N
+a ζ (a,a ∈
+j j j 1 N i=1 i i i
+C). If f is linearly factorable then the zero set of f in CN is a finite union of
+(complex) hyperplanes. For N =1, every polynomial is linearly factorable, but for
+N ≥2 this is already not the case (for example, f(ζ)=h(ζ ,...ζ )+λζ is not
+1 N−1 N
+factorable, if λ̸=0, h a polynomial of degree ≥2).
+6.9. Proposition. Let X(ZN) be an ISL containing ℓ1(ZN), and f a linearly
++ +
+factorable polynomial in CN, such that f(ζ) ̸= 0 for ζ ∈ DN. Then f is cyclic in
+X (DN) (for weak σ(X,X′) topology).
+A
+In particular, for N =1, every polynomial with f(ζ)̸=0, ζ ∈D is cyclic in any
+ISLoftheabovetype(forexample,itisnormcyclicinanyℓp(D),1<p<∞,and,
+A
+generally, in any reflexive ISL containing ℓ1 (think on X =ℓp(ℓq) type spaces)).
+Proof. Let f = (cid:81)n f , where f are affine linear in CN. With Lemma 4.6, it
+j=1 j j
+sufficestoshowthateveryf iscyclicinX . Sincef isanaffinelinearpolynomial,
+j A j
+f (ζ) = a+ (cid:80)N a ζ , and f (ζ) ̸= 0 for ζ ∈ DN, it follows |a| ≥ (cid:80)N |a |. So f
+j i=1 i i j i=1 i j
+is (σ)-cyclic in X by Proposition 6.5. □
+Remark. We return later on (Section 8) to the cyclicity of factorable polynomials
+in some ISL’s X(ZN) with DN =BN (the unit ball in CN).
++ X′
+6.10. Comments. (1) By the same reason as in the last lines, one can see
+that a sequence x=(x )∈X supported by the set of prime integers and such that
+k
+Bx(ζ)̸=0forζ ∈DN, ∀N ≥1satisfies|x |≥ (cid:80) |x |, andhencexisD -cyclic
+1 k≥2 k n
+in X, an ISL from Proposition 6.5.
+(2) Cyclicity of polynomials in a single variable. This elementary case plays a
+specialroleduetoProposition5.3. Here,some(folklore)detailsarepresentedsince
+it appears impossible to find written references.
+Let X be a shift invariant sequence Banach space,
+ 
+X =  f = (cid:88) fˆ(n)zn,(fˆ(n)) ∈X  ,
+A n≥0
+ 
+n≥0
+where the set of all polynomials is contained and dense in X . Keeping the above
+A
+notation, denote
+D ={λ∈C:φ : f (cid:55)→f(λ) is bounded on polynomials in X }
+X′ λ A
+the domain of definition of X .
+A
+Claim. Under the above hypothesis, a polynomial f is z-cyclic in X if and
+A
+only if f(λ)̸=0, λ∈D .
+X′
+Indeed, if f(λ) = 0 for some λ ∈ D , f is clearly non cyclic. Conversely, if
+X′
+f(z) ̸= 0, z ∈ D , f is a finite product f = c (cid:81) (z −λ), c ̸= 0 of factors z −λ,
+X′
+λ ∈ C\D (or f = const = c ̸= 0). Since φ , λ ∈ C\D is unbounded on
+X′ λ X′
+polynomials, the kernel Ker(φ ) = {p : p is a polynomial,p(λ) = 0} is dense in
+λ
+X . The z-cyclicity of z−λ follows. Since f =(z−λ)q(z) and the polynomial q is
+A
+(obviously) a multiplier of X , q ∈ E (see Lemma 4.6). Repeating the reasoning
+A f
+with the resting zeroes of f, we get c∈E and so E =X . This means that f is
+f f A
+cyclic. □
+Example. Let X be a shift invariant sequence lattice on Z . Then there exists
++
+R, 0 ≤ R ≤ ∞, such that D = {λ ∈ C : (λn) ∈ X′} is either D = {λ ∈
+X′ n≥0 R
+
+[PAGE 15]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 15
+C : |λ| < R} or D = {λ ∈ C : |λ| ≤ R}. If R = ∞, the only cyclic polynomial is
+R
+f =const̸=0. If R=0, every polynomial f with f(0)̸=0 is cyclic.
+If X = ℓp(Z ,w ), w > 0, we have R = lim (w1/n) (and D = D ⇔
++ n n n n X′ R
+(Rn/w ) ∈ ℓp′, 1/p+1/p′ = 1). In particular, for Dirichlet-type weights w =
+n n
+(1 + n)γ, D = D for γ ≤ 1/p′, and D = D for γ > 1/p′. By the way, in
+X′ X′
+the latter case, X is a Banach algebra having D as the space of maximal ideals
+A
+(see [ENZ1999]), and so the cyclicity criterion is f(λ) ̸= 0, λ ∈ D for any function
+f ∈X, not only for polynomials.
+(3) z-cyclicity problem for generic functions in one variable. It is far from to
+be trivial and still mostly not solved, even for the Dirichlet-type lattices X =
+ℓp(Z ,w ), w =(1+n)γ, despite many known deep results. For these spaces, the
++ n n
+questionisinthesizeoftheboundaryzerosetZ(f)={λ∈T:f(λ)=0}measured
+with the corresponding capacity (as it is the case for bi-cyclic sequences on Z), see
+Comments 5.4(3). The use of the potential theory forces to work mostly with the
+Hilbertspacecasesℓ2(Z ,w ). Seeforexample,arecentpaper[KLeMZ2020]where
++ n
+many other researches are quoted. Notice that usually the z-cyclicity questions in
+theframeworkofholomorphicspacesX aremoreinvolvedthanthe“real-analysis”
+A
+problems for bi-cyclicity on Z, but not always — for example, a deep construction
+ofN.Lev–A.Olevskii(2011)oftwoℓ1(Z)-functionsf andg withthesamezerosets
+onT,Z(f)=Z(g),oneofwhichisℓp(Z)-bicyclic(1<p<2),andthesecondisnot,
+contrasts with a rather obvious such example for analytic z-cyclicity: f =(1−z)N
+is z-cyclic in all ℓp(Z ) (1 < p ≤ ∞), and g = (1−z)Nexpz+1 is not in any
++ A z−1
+ℓp(Z ) (1 < p ≤ ∞) (known already from an “abstract Keldysh approach” of
++ A
+[Nik1974]), but Z(f)=Z(g)={1}.
+(4) Polynomials in several variables. The matter is about the ζα-cyclicity in
+spacesX(ZN) inDN whereX isalattice. Usually, X isa“Dirichlet-type”space
++ A X′
+X = ℓp (ZN). The “Beurling necessary condition” for ζα-cyclicity (if F is cyclic
+wα +
+then F(ζ) ̸= 0 for ζ ∈ DN ) is still the departure point. For the moment, all
+X′
+known results are either for the case DN =DN or DN =BN, the unit ball of CN:
+X′ X′
+BN ={ζ ∈CN : (cid:80)N|ζ |2 <1}.
+1 j
+The case when DN = DN. As is mentioned above, for the Hardy space X =
+X′ A
+ℓ2(ZN) inthepolydiscDN,thesufficiencyofBeurling’sconditionforpolynomials
++ A
+(F does not vanish in DN ⇒F is cyclic) was claimed by V. Ya. Kozlov [Koz1948a]
+and proved in [NGN1970] (then independently, in [HLS1997] and [Nik2012], where
+two proofs are given, including the one based on a Lojasiewicz inequality).
+A power-like weighted Dirichlet-type space X =ℓp (ZN),
+wα +
+w =αs =:(1+α )s1...(1+α )sN, α∈ZN,
+α 1 N +
+is a Banach algebra with
+DN
+as the maximal ideal space if and (for p > 1) only if
+s > 1/p′ for every j, 1 ≤ j ≤ N (for p = 1, it is an algebra for s ≥ 0), see 7.1
+j j
+below. Therefore, in this case, the cyclicity criterion for F ∈X , X =ℓp (ZN) is
+A wα +
+F(ζ)̸=0, ζ
+∈DN
+(not only for polynomials).
+For Dirichlet-type spaces which are not algebras, the question is practically set-
+tledforthecaseofbidiscD2 (N =2)andalwaysforp=2byG.Knese,L.Kosinski,
+T. Ransford, A. Sola, see [KKRS2019] and references therein. The answer depends
+onthesetofboundaryzeroesZ(F)
+(cid:84)T2
+andsays,roughlyspeaking,thefollowing:
+a polynomial F, F(ζ)̸=0 (∀ζ ∈DN) is cyclic if Z(F)∩T2 is finite , and non cyclic
+if it is infinite (with some restrictions on the exponents s ). For the case of tridisc
+j
+D3 (N = 3), for the moment, the answers are already partial and depend on the
+dimension of Z(F)∩T3 and its “orientation”, see [Ber2018] where some observa-
+tions on the general case of DN, N > 2 are also given (see also 7.2, 7.3 below).
+
+[PAGE 16]
+16 NIKOLAINIKOLSKI
+In particular, some results (with rather technical statements) depend on geomet-
+ric characteristics as non-vanishing Gaussian curvature of certain submanifolds of
+Z(F)∩TN.
+The case when DN =BN. Here, a series of weighted Hilbert spaces X =D =
+X′ s
+ℓ2 (Z (∞)), s∈R is considered, all around the famous Drury-Arveson space,
+wα(s) +
+(cid:18)
+α!
+(cid:19)1/2
+D s ={x=(x α ) α∈Z +(∞) :(x α w α )∈ℓ2}, w α = |α|! ·(|α|+1)s,
+where α! = α !α !..., |α| = α +α +... (α ∈ Z (∞)), s ∈ R. The Drury–
+1 2 1 2 +
+Arveson space X = D is the subject of numerous deep studies due to its role in
+0
+multidimensional Nevanlinna–Pick theory, the multi-operator theory (the so called
+row contractions), and more; it is recognized as the most genuine multivariable
+analogue of the Hardy space of the disc. See [RiS2012, Sha2014, Fan2019] for
+outlines of the theory. The reproducing kernel formula for Bohr transforms F ∈
+BD ,
+0
+1
+F(ζ)=(F,k ) where k (w)= ,
+ζ D0 ζ 1−(w,ζ)
+CN
+shows that DN = BN for every N ∈ N, and these equalities still hold for all D .
+X′ s
+It is known [RiS2012] that in two and three variables (N = 2,3), the Beurling
+condition Z(F)∩BN =∅ is sufficient for a polynomial F to be cyclic in BD , but
+0
+for N ≥ 4 this is already not the case. In particular, F(ζ) = 1−NN/2ζ ζ ...ζ ,
+1 2 N
+N ≥4 are not cyclic in BD .
+0
+On the other hand, it is shown, [RiSu2016], that F ∈ BD and 1/F ∈ BD
+0 0
+imply the cyclicity of F in BD (in contrast to the Bergman-type spaces BD ,
+0 s
+s=−1). This result contains, for example, that if F ∈Mult(BD ) and F depends
+0
+on a finitely many variables (in particular, if F is a polynomial) and is separated
+from zero |F(ζ)| ≥ c > 0 for ζ ∈ BN, then F is cyclic in BD (proved early in
+0
+2011byS.Cortea,E.Sawyer,B.Wick). Below,weshow(Section8)that,forevery
+N ≥1, factorable polynomials non-vanishing on BN are cyclic in D for s≤1/2),
+s
+and for s > 1/2 the cyclicity criterion for every function F is F(ζ) ̸= 0 for all
+ζ
+∈BN
+.
+In[KoV2022],thecaseofpolynomialsintwovariablesinBD (B2)isconsidered.
+s
+It is shown that for s ≤ 1/4, a polynomial F is cyclic if and only if F(ζ) ̸= 0 for
+ζ ∈ B2, and for 1/4 < s ≤ 1/2 — if and only if Z(F)∩∂B2 is finite. For s > 1/2,
+the cyclicity criterion is F(ζ)̸=0 for all ζ
+∈B2
+.
+7. Factorable functions in Dirichlet-type spaces and algebras in
+polydiscs
+A kind of power-like weighted ℓ2 spaces are known as “Dirichlet-type spaces”,
+referring to the classical Dirichlet space ℓ2(Z ) , w = (1 + n)1/2. Here and
+w + A n
+in the next Section, we give an elementary treatment to the problem of cyclicity,
+first, for factorable polynomials, and then to more general factorable functions in
+the framework of the Dirichlet-type spaces ℓp(Z (∞)) . It is already treated,
+w + A
+in particular, in [Ber2018, KKRS2019], even for any polynomials but only for the
+Hilbertspacecasep=2andtheDirichlet-typeweights(asitisthecase,ingeneral,
+forthemostpartoftheexistingDCPliterature). Speakingonpolynomials,wecan
+restrict ourselves on the sequence spaces over a finite dimensional subsemigroup
+ZN. A special situation occurs when the space ℓp(Z (∞)) is an algebra with
++ w + A
+the point-wise multiplication and a well identified space of maximal ideals. In this
+Section we consider the weights w factored by variables (and so, oriented to the
+α
+
+[PAGE 17]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 17
+polydisc case DN), and in Section 8 — the ball oriented weights of Drury–Arveson
+type.
+Let s∈RN, and let w(s) be a power-like weight function on ZN defined by
++
+w (s)=(1+α )s1...(1+α )sN, α∈ZN.
+α 1 N +
+For short, the notation αs :=w (s) is used as well. Consider a lattice
+α
+XN =ℓp(ZN,αs):={x=(x ):(x w )∈ℓp(ZN)}, 1≤p≤∞,
+w + α α α +
+and its Bohr transform BXN = ℓp(ZN,αs) defined on the domain DN . It is
+w + A (XN)′
+w
+easy to show that for X =ℓp(ZN,αs),
++
+1 p−1
+DN =DN if 1<p≤∞,s ≤ = (∀j); or p=1 and s <0 (∀j),
+X′ j p′ p j
+and
+DN =DN if 1<p≤∞,s > 1 = p−1 (∀j); or p=1 and s ≥0 (∀j);
+X′ j p′ p j
+mixed products of D’s and D’s are also can be easily identified (but we will not
+enter in these details). In the generic infinite variable case
+X =ℓp(Z (∞),αs):={x=(x ):(x w )∈ℓp(Z (∞))}, 1≤p≤∞,
+w + α α α +
+one can similarly show that, for p>1,
+ 
+D∞ =  λ=(λα): (cid:88) f (|λ |p′ )<∞  , where f (x)= (cid:88) xn .
+X w ′  j j  j (n+1)p′sj
+j≥1 n≥1
+In particular, (1) always, D∞ ⊂D∞ ; (2) if s ≤ 1 (∀j) then D∞ =D∞ (i.e., λ∈
+X
+w
+′ j p′ X
+w
+′ p′
+D∞ ⇔|λ |<1(∀j)andλ∈ℓp′(N));(3)forthecasewhere1<c≤p′s ≤C <∞
+X′ j j
+w
+(∀j), one has λ∈D∞ ⇔ |λ |≤1 (∀j) and λ∈ℓp′(N)); and finally, (4) in order to
+X′ j
+have simply D∞ =D
+w∞
+, it is sufficient that p′s ≥clog(j+1), c>1/log2.
+X′ j
+For p=1, we w always have D∞ =D∞ .
+X′
+w
+The Hilbert space case p = 2 in the bidisc D2 (N = 2) of theorem 7.2 below is
+contained in [KKRS2019], and already for arbitrary polynomials (not only for the
+factorable ones) but with more involved proofs. See also comments in 7.3.
+We start with the following known (at least for sequences on the additive semi-
+groupZ relatedtoholomorphicspacesinD)generallemmaonweightedℓp spaces
++
+which are convolution algebras. In fact, the question has quite a long history: it
+started with J. Wermer’s result [Wer1954] for the continuous case of convolution
+algebras Lp(R,w). It could be a sample theorem for repeating everywhere, but
+wasoverlookedandrediscoveredindependently, andinadifferentlanguage, forthe
+sequence spaces ℓp(Z ,w ) much later in [Nik1968, Nik1970, KL1973, Shi1974]. It
++ n
+is also known that the sufficient condition of Lemma 7.1 for a weighted ℓp space to
+beaconvolutionalgebraisalsonecessaryundersomenaturalregularityconditions
+on the weight (a kind of log concavity, but not in the full generality [KL1973]; see
+for example, comments in [ENZ1999]). It is clear that a similar to 7.1 claim can be
+shownforweightedLp normsonanylocallycompactabeliangroup(orsemigroup).
+For completeness, we give a short proof to Lemma 7.1.
+7.1. Lemma. Let X =ℓp(Z (∞),w ). If
++ α
+ 1/p′
+C γ =: sup W γ <∞, where W γ = (cid:88)
+(cid:18)
+w w w γ
+(cid:19)p′
+ ,
+γ∈Z +(∞)
+α+β=γ
+α β
+
+[PAGE 18]
+18 NIKOLAINIKOLSKI
+1 + 1 = 1, then X is an algebra with pointwise multiplication, and the complex
+p p′ A
+homomorphisms of X are of the form φ :F (cid:55)→F(λ), F ∈X where λ∈D∞ (in
+A λ A X′
+thiscase,thedomainD∞iscompactwithrespecttoanormboundedcoordinate-wise
+X′
+convergence in X′ =ℓp′(Z (∞),1/w )).
++ α
+Proof. Let 1 < p < ∞ (modifications for p = 1 or p = ∞ will be obvious)
+and γ ∈ Z (∞). It suffices to have an estimate ∥FG∥ ≤ C∥F∥ · ∥G∥ for the
++
+product of two polynomials F,G ∈ X . For d = deg(FG)), H = FG and
+A
+Hˆ(γ)= (cid:80) Fˆ(α)Gˆ(β), one has
+α+β=γ
+(cid:12) (cid:12)p
+(cid:12) (cid:12)
+|Hˆ(γ)|pw γ p = (cid:12) (cid:12) (cid:12) (cid:88) Fˆ(α)w α Gˆ(β)w β · w 1 w (cid:12) (cid:12) (cid:12) w γ p ≤
+(cid:12)α+β=γ α β(cid:12)
+  p/p′
+≤ (cid:88) |Fˆ(α)w α |p|Gˆ(β)w β |p  (cid:88)
+(cid:18)
+w w w γ
+(cid:19)p′
+ .
+α β
+α+β=γ α+β=γ
+Hence,
+ 
+∥H∥p = (cid:88) |Hˆ(γ)|pw γ p ≤C γ p (cid:88)  (cid:88) |Fˆ(α)w α |p|Gˆ(β)w β |p =
+γ∈ZN γ∈ZN α+β=γ
++ +
+  
+=C γ p  (cid:88) |Fˆ(α)w α |p  (cid:88) |Gˆ(β)w β |p =C γ p∥F∥p∥G∥p,
+α∈ZN β∈ZN
++ +
+with a constant C < ∞ independent of F,G. It follows that X is a Banach
+A
+algebra (with an equivalent norm). If φ:X →C is a homomorphism of X , and
+A A
+λ =φ(F ), where F (ζ)=ζ (∀ζ ∈D ), then φ(ζα)=λα for every α ∈Z (∞),
+j j j j X′ +
+where λ = λ =: (λ ,λ ,...), and so φ(F) = φ (F) for every polynomial F.
+φ 1 2 λ
+Since φ is bounded, λ∈D∞ and vice-versa, every such λ defines a homomorphism
+X′
+φ . Clearly, φ (cid:55)→ λ is continuous for σ(X′,X) topology, and since the space {φ}
+λ j
+is compact, D∞ is homeomorphic to the space of all {φ} (the Gelfand space of
+X′
+X ). □
+A
+7.2. Proposition. Let X =ℓp(ZN,αs).
++
+(1) If s > 1/p′ (∀j), then X is an algebra with pointwise multiplication, and
+j A
+the cyclicity criterion for any function F ∈X is F(ζ)̸=0, ∀ζ
+∈DN
+.
+A
+(2) If |s|= (cid:80)N s ≤1/p′, and f is a linearly factorable polynomial, then f is
+j=1 j
+σ(X,X′)-cyclic in X if and only if f(ζ)̸=0 for ζ ∈DN.
+A
+Proof. (1) It suffices to check the condition of Lemma 7.1. Let 1<p<∞ (modi-
+fications for p=1 or p=∞ are obvious) and γ ∈ZN. Then (with d=|γ|),
++
+(cid:88) (cid:18) w γ (cid:19)p′ = (cid:88) (1+γ 1 )s1p′...(1+γ N )sNp′ ≤
+w
+α
+w
+β
+(1+α
+1
+)s1p′(1+β
+1
+)s1p′...
+α+β=γ α+β=γ
+(summation on 1≤α ≤d−1)
+j
+(cid:32) (cid:33) (cid:32) (cid:33)
+(cid:88)
+ds1p′
+(cid:88)
+dsNp′
+≤ B ... B ≤
+α1
+α
+1
+s1p′(d−α
+1
+)s1p′
+αN
+α
+N
+sN1p′(d−α
+N
+)sNp′
+≤
+(cid:32)
+B
+(cid:88) d−1 dm (cid:33)N ≤Cp′
+,
+km(d−k)m
+k=1
+
+[PAGE 19]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 19
+where m=min (s p′)>1 and B =B(s)<∞ is a constant, and
+j j
+(cid:32) (cid:88) d−1 dm (cid:33)N  (cid:88) d/2 dm N
+≤2  ≤
+km(d−k)m km(d−k)m
+k=1 k=1
+ d/2 N (cid:32) ∞ (cid:33)N
+≤B
+(cid:88) 1
+ ≤ B
+(cid:88) 1 =:Cp′
+.
+km km
+k=1 k=1
+It follows that X is a Banach algebra (with an equivalent norm), and its maximal
+A
+ideal space is
+DN
+(Lemma 7.1). The cyclicity claim also follows.
+(2) Let f = (cid:81)n f , where f are affine linear in CN. As in Proposition 6.9, it
+j=1 j j
+suffices to show that every f is cyclic in X . For that, we repeat the reasoning
+j A
+of 6.5, with a different estimate. Since f is an affine linear polynomial, f (ζ) =
+j j
+a− (cid:80)N a ζ =:a−l(ζ), and f (ζ)̸=0 for ζ ∈DN, it follows |a|≥ (cid:80)N |a |.
+i=1 i i j i=1 i
+Simplifying the notation, let a = 1, f(ζ) = 1 − l(ζ), l(ζ) =
+(cid:80)N
+a ζ , 1 ≥
+i=1 i i
+(cid:80)N
+|a | and
+i=1 i
+f =1−rl(ζ).
+r
+Then (pointwise in DN),
+1 (cid:88) (cid:88) (cid:88) |α|!
+= rkl(ζ)k = rk aαζα ,
+f α!
+r
+k≥0 k≥0 |α|=k
+where a=(a ,...,a ), α∈ZN, α!=α !...α !, and hence
+1 N + 1 N
+(cid:13) (cid:13)p
+(cid:13) (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:13) p = (cid:88) rkp (cid:13) (cid:13) (cid:13) (cid:88) aαζα |α|! (cid:13) (cid:13) (cid:13) ,
+(cid:13)f (cid:13) (cid:13) α! (cid:13)
+r k≥0 (cid:13)|α|=k (cid:13)
+where
+(cid:13) (cid:13)p
+(cid:13)
+(cid:13) (cid:13) (cid:88) aαζα |α|!
+(cid:13)
+(cid:13) (cid:13) = (cid:88) |aα|p
+(cid:18)
+|α|!
+(cid:19)p
+wp.
+(cid:13) α! (cid:13) α! α
+(cid:13)|α|=k (cid:13) |α|=k
+Since M
+k
+=: max
+α
+w
+α
+p = max
+α
+(cid:0)(cid:81)N
+j=1
+(1 + α
+j
+)sjp(cid:1) over all 1 + α
+j
+≥ 0 having
+(cid:80)N
+(1+α )=N +k is
+j=1 j
+M = (cid:89)
+N (cid:18)
+(k+N) s j
+(cid:19)sjp
+=O(k|s|p) as k →∞,
+k |s|
+j=1
+and
+(cid:32) N (cid:33)k
+(cid:88) |α|! (cid:88)
+|aα| = |a | ≤1,
+α! i
+|α|=k i=1
+we get
+(cid:13) (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:13) p ≤C (cid:88) rkpk|s|p, 0<r <1.
+(cid:13)f (cid:13)
+r
+k≥0
+Hence
+(cid:13) (cid:13) 1 (cid:13) (cid:13) p (cid:18) 1 (cid:19) (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:18) 1 (cid:19)
+(cid:13) (cid:13) =O , (cid:13) (cid:13)=O (as r →1),
+(cid:13)f (cid:13) (1−rp)1+|sp (cid:13)f (cid:13) (1−r)1/p+|s|
+r r
+and so ∥1/f ∥ = O (cid:0) 1 (cid:1) . Getting f/f ∈ E and ∥f/f ∥ = O(1) (as r → 1), we
+r 1−r r f r
+finish the proof with the same argument as in 6.5 above. □
+
+[PAGE 20]
+20 NIKOLAINIKOLSKI
+7.3. Comments. If a weighted ISL X =ℓp(ZN,w ) satisfies
++ α
+max{w :|α|=k}=O(kS), S ≥0 (as k →∞)
+α
+and S ≤ 1/p′, the same reasoning as in 7.2(2) shows that a factorable polynomial
+f is cyclic in X if f(ζ)̸=0, ζ ∈DN.
+A
+It is also of interests to compare Proposition 7.2 with some results in [Ber2018],
+where it is shown (Theorem 1 of that paper) that if p = 2 and the zero set Z(f)
+of a polynomial f is contained in the union of coordinate hyperplanes ζ =c , then
+j j
+the cyclicity holds under the weaker condition 0 < s ≤ 1/2 (∀j). However, for a
+j
+similar assumptions but with non-coordinate hyperplanes, this is already not the
+case, and the cyclicity is guaranteed only for the tridisc case D3, N =3 and under
+condition |s|≤1/2 (coinciding with condition 7.2(2) for this case), see Theorem 5
+of the paper cited.
+Infact,undercertainconvergenceassumptions,part7.2(2)oftheaboveProposi-
+tion can be done in the infinite variables setting of X =ℓp(Z (∞),w ), as follows.
++ α
+7.4. Proposition. Let X =ℓp(Z (∞),w (s)), s=(s ,...)∈R∞, and
++ α 1 +
+∞
+(cid:89)
+w (s)= (1+α )sj,α∈Z (∞).
+α j +
+j=1
+Then,
+(1) X = ℓp(Z (∞),w (s)) is an ISL, and an elementary dilation D , e =
++ α ej j
+(δ
+j,k
+)
+k≥1
+has the norm ∥D
+ej
+∥≤2sj. The finite dimensional sections of the domain
+D∞ are the polydiscs (DN are either DN or DN , see the beginning of Section 7).
+X′ X′
+(2) If a linear affine function
+(cid:88)
+f(ζ)=a+ a ζ
+k k
+k≥1
+is nonvanishing on every DN , N =1,2,..., then |a|≥ (cid:80) |a |.
+X′ k≥1 k
+(3) Assume |s| := (cid:80) s < ∞ and f ∈ X ∩ℓ1(Z (∞)) be a factorable
+j≥1 j A + A
+(cid:81)
+function in the sense that f = f , f being linear affine functions, and
+j≥1 j j
+(cid:89)
+0< ∥f ∥ <∞.
+j ℓ1
+j≥1
+If |s|≤1/p′ = p−1 and f(ζ)̸=0 for all ζ ∈D , then f is σ(X,X′)-cyclic in X
+p X′ A
+(σ(ℓ1,c )-cyclic, if p=1).
+0
+Proof. Let 1<p<∞ (modifications for p=1 or p=∞ are standard).
+(1) Since ∥D ∥=sup{wα+β :β ∈Z (∞)}, we have for α=e :
+α wβ + j
+(cid:26)w (cid:27)
+∥D ∥=∥M ∥=sup ej+β :β ∈Z (∞)
+ej ζj w +
+β
+=sup
+(cid:26) (1+β
+j
++1)sj
+:β ∈Z (∞)
+(cid:27)
+≤2sj.
+(1+β
+j
+)sj +
+The claim on the domain DN is also easy.
+X′
+(2) It is clear (and is already noticed).
+(cid:81)
+(3)Withoutlossofgenerality,f (0)=1foreveryj ≥1(indeed,0< |f (0)|<
+j j≥1 j
+(cid:80)
+∞). Observe first, that f =: a ζ ∈Mult(X ) for every j:
+j k≥0 j,k k A
+(cid:13) (cid:13)
+(cid:13) (cid:13)
+∥f j ∥ Mult = (cid:13) (cid:13)
+(cid:13)
+1+ (cid:88) a j,k ζ k (cid:13) (cid:13)
+(cid:13)
+≤1+ (cid:88) |a j,k |·∥M ζk ∥≤1+2s∥f j −1∥ ℓ1 ,
+(cid:13) k≥1 (cid:13) k≥1
+Mult
+
+[PAGE 21]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 21
+(cid:81)
+where s=max (s ). Since (1+∥f −1∥ )<∞, it follows that the product
+k≥1 k j j ℓ1
+(cid:81)
+f, as well as all products f , are also multipliers. Hence, for the cyclicity of
+j≥n j
+f, it suffices to prove that every f is cyclic.
+j
+Simplifying the notation, let f =F(ζ)=1−l(ζ) and F =1−rl(ζ), 0<r <1.
+j r
+AsinProposition7.2(2),weshowthat∥1/F ∥ =O (cid:0) 1 (cid:1) forr →1,whichimplies
+r X 1−r
+the result. Indeed, we have pointwise 1/F = (cid:80) rkl(ζ)k and
+r k≥0
+1 (cid:88) (cid:88) (cid:88) |α|!
+= rkl(ζ)k = rk aαζα ,
+F α!
+r
+k≥0 k≥0 |α|=k
+(cid:13) (cid:13)p
+(cid:13) (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:13) p = (cid:88) rkp (cid:13) (cid:13) (cid:13) (cid:88) aαζα |α|! (cid:13) (cid:13) (cid:13) = (cid:88) rkp (cid:88) |aα|p (cid:18) |α|! (cid:19)p wp.
+(cid:13)F (cid:13) (cid:13) α! (cid:13) α! α
+r k≥0 (cid:13)|α|=k (cid:13) k≥0 |α|=k
+Maximizinglog(w (s))overallα∈Z (∞)withagiven(finite)supportσ ⊂Nand
+α +
+(cid:80)
+α = k, we can restrict ourselves to the case #σ ≤ k, and then as in the proof
+j
+of 7.2(2), see that max(w (s)) over all such α is
+α
+(cid:110) (cid:88) (cid:111) (cid:89)
+(cid:32)
+#σ+k
+(cid:33)sj
+max w (s):supp(α)⊂σ, α =k = s
+α j j(cid:80) s
+j∈σ j∈σ j
+(cid:32) (cid:33)sj
+≤(2k) (cid:80) j sj (cid:89) (cid:80) s j ≤(2k) (cid:80) j sj ≤(2k)|s|.
+s
+j∈σ j∈σ j
+Using (cid:80) |aα| (cid:0)|α|!(cid:1) ≤1, we obtain ∥1/F ∥p ≤C (cid:80) rkpk|s|p, and so
+|α|=k α! r k≥0
+(cid:18) (cid:19)
+1
+∥1/F ∥p =O ,
+r X (1−r)1+|s|p
+where 1/p+|s|≤1. This proves the claim. □
+8. Factorable functions in Dirichlet–Drury–Arveson spaces and
+algebras in ℓp-unit ball
+Here we briefly consider an ℓp version of weighted Drury-Arveson space D =
+0
+ℓ2 (ZN) (see 6.10(4) above) and its infinite variables versions, in the form Dp =
+ℓ w pα ( + Z (∞)), s∈R , s
+wα(s) + +
+(cid:18)
+α!
+(cid:19)1/p′
+Dp s ={x=(x α ) α∈Z +(∞) :(x α w α )∈ℓp},w α = |α|! (|α|+1)s,
+where, as above, α!=α !α !..., |α|=α +α +... (α∈Z (∞)), 1/p+1/p′ =1.
+1 2 1 2 +
+The Drury–Arveson spaces are the Bohr transforms BD2 (defined in the unit balls
+0
+BN, see 8.1 below). Since the answers to the cyclicity question are different for
+the algebra- and non-algebra-cases of Dp, we state preliminary results separately
+s
+(Lemmas 8.1 and 8.2). The following lemma identifies the domain of the definition
+for the holomorphic space BDp =(Dp) .
+s s A
+8.1. Lemma. Let X = Dp as defined above. Then, X = Dp is an ISL, and
+s s
+an elementary dilation D , e =(δ ) has the norm ∥D ∥≤2s.
+ej j j,k k≥1 ej
+For sp′ ≤1, the domain D∞ is the open unit “ℓp′-ball” B∞,
+X′ p′
+ 
+D∞ =B∞ =:  λ=(λ ) ∈C∞ : (cid:88) |λ |p′ <1  ,
+X′ p′ j j≥1 j
+ 
+j≥1
+
+[PAGE 22]
+22 NIKOLAINIKOLSKI
+and for sp′ >1 it is the closed “ℓp′-ball”
+ 
+D∞ =B∞ =:  λ=(λ ) ∈C∞ : (cid:88) |λ |p′ ≤1 
+X′ p′ j j≥1 j
+ 
+j≥1
+(for p′ = ∞ and s = 0, X = D1 = ℓ1(Z (∞)) and D∞ = D∞ =: {λ = (λ ) ∈
+0 + X′ ∞ j j≥1
+C∞ : |λ | ≤ 1}). The finite dimensional sections of D∞ are the ℓp′-balls BN =
+j X′ p′
+D∞ ∩CN (open or closed).
+X′
+Proof. Let 1 < p < ∞ (modifications for p = 1 or p = ∞ are standard). Since
+∥D ∥=sup (cid:8)wα+β :β ∈Z (∞) (cid:9) , we have for α=e :
+α wβ + j
+(cid:26)w (cid:27)
+∥D ∥=∥M ∥=sup ej+β :β ∈Z (∞) =
+ej ζj w +
+β
+(cid:40)(cid:18)
+(β+e )!|β|!
+(cid:19)1/p′(cid:18)
+|β|+2
+(cid:19)s (cid:41)
+=sup j :β ∈Z (∞) ≤
+(|β|+1)!|β|! |β|+1 +
+(cid:26)(cid:18)
+|β|+2
+(cid:19)s (cid:27)
+≤sup :β ∈Z (∞) =2s.
+|β|+1 +
+The domain DN consists of all λ = (λ ) such that (λα) ∈ ℓp′ (Z (∞)).
+X′ j j≥1 α 1/wα(s) +
+Summing up,
+(cid:88) |λα|p′ |α|! (|α|+1)−sp′
+=
+(cid:88) (n+1)−sp′ (cid:88) |λα|p′ |α|!
+=
+α! α!
+α n≥0 |α|=n
+ n
+=
+(cid:88) (n+1)−sp′
+
+(cid:88)
+|λ j
+|p′
+ ,
+n≥0 j≥1
+which is finite if and only if either (cid:80) |λ |p′ < 1 or (cid:80) |λ |p′ ≤ 1 and sp′ >
+j≥1 j j≥1 j
+1. □
+InthenextLemma,weconsideraslightlylargerscaleofspacesDp =ℓp (Z (∞))
+s,t wα(s) +
+introducing one more parameter as follows
+(cid:18)
+α!
+(cid:19)t
+w =w (s,t):= (|α|+1)s, t,s∈R .
+α α |α|! +
+Previously introduced weights are w =w (s,1/p′).
+α α
+ThekeypointforcheckingtheconditionofLemma7.1fortheDp spacesisthe
+s,t
+use of a binomial coefficient identity, namely a “generalised Vandermond identity”
+for binomial coefficients (coming from the famous “Pascal’s triangle/simplex”).
+This point was suggested to me by A. Borichev (Aix-Marseille University) after
+reading a preliminary version of that paper. See also comments 8.3 below.
+8.2. Lemma. Dp is a convolution algebra (a Banach algebra after an equiv-
+s,t
+alent renorming) for
+s>1/p′, t≥1/p′ (for p>1; and s≥0, t≥0 for p=1).
+Proof. It suffices to verify the sufficient condition of Lemma 7.1. Let p>1 (modi-
+fications for p=1 will be obvious), γ ∈Z (∞), and
++
+Wp′ = (cid:88)
+(cid:18)
+w γ
+(cid:19)p′
+,
+γ w w
+α β
+α+β=γ
+
+[PAGE 23]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 23
+where w = w (s,t). We employ the following identity for binomial (or multino-
+α α
+mial) coefficients, sometimes called “generalised Vandermond identity” (see com-
+ments, references and a proof below): for 0≤k ≤|γ|,
+(cid:18) (cid:19)
+(cid:88) γ! |γ|
+= ,
+α!β! k
+α+β=γ,|α|=k
+where
+(cid:0)l(cid:1)
+stands for the binomial coefficients. Using this we obtain
+k
+Wp′
+=
+(cid:88)
+|γ|
+(cid:88)
+(cid:18)
+γ!
+(cid:19)tp′
+c(k),
+γ α!β!
+k=0α+β=γ,|α|=k
+where
+(cid:18)
+k!(|γ|−k)!
+(cid:19)tp′(cid:18)
+|γ|+1
+(cid:19)sp′
+c(k)= ,
+|γ|! (k+1)(|γ|−k+1)
+and hence
+Wp′
+≤
+(cid:88)
+|γ| (cid:18)
+|γ|
+(cid:19)tp′
+c(k)=
+(cid:88)
+|γ| (cid:18)
+|γ|+1
+(cid:19)sp′
+≤
+γ k (k+1)(|γ|−k+1)
+k=0 k=0
+|
+(cid:88)
+γ|/2(cid:18)
+|γ|+1
+(cid:19)sp′ |
+(cid:88)
+γ|/2(cid:18)
+2
+(cid:19)sp′
+≤2 ≤2 <
+(k+1)(|γ|−k+1) k+1
+k=0 k=0
+<Cp′
+=:2
+(cid:88)
+∞ (cid:18)
+2
+(cid:19)sp′
+<∞.
+k+1
+k=0
+So, sup W <∞, and by Lemma 7.1, Dp is an algebra. □
+γ γ s,t
+8.3. Comments. The algebra property for the Hilbert space D2 (BN) in
+s,t
+finite number of variables is proved for t = 1/p′ = 1/2 and s > 1/2 in [OrF2006],
+Theorem 4.1, and then — with a very short proof — in [AHMcCR2022], Lemma
+14.2(inbothcases,usingthereproducingkerneltechniquesandcertainintegration
+expressions for the norm coming from the Hilbert space structure).
+A binomial identity used in the proof of 8.2 (“generalised Vandermond’s iden-
+tity”) rose from the classical “Pascal/Tartaglia’s triangle/simplex”, and so goes
+back as early as to X-XIII centuries, see for this history, for example, [Mer2003] or
+[Pas-Wiki, Van-Wiki]. For completeness, we give a short proof.
+Proof. Let n ∈Z , m= (cid:80)N n . Using the Newton binomial,
+i + i=1 i
+(cid:88)
+m (cid:18)
+m
+(cid:19)
+xk =(1+x)m = (cid:89)
+N
+(1+x)ni = (cid:89)
+N (cid:32)
+(cid:88)
+ni (cid:18)
+n i
+(cid:19)
+xki
+(cid:33)
+=
+k k
+i
+k=0 i=0 i=0 ki=0
+m (cid:18) (cid:19)
+= (cid:88) xk (cid:88) (cid:89) n i .
+k
+i
+k=0 k1+···+kN=k,ki≤ni
+Comparing the coefficients, we see that
+(cid:18) (cid:19) (cid:18) (cid:19)
+m = (cid:88) (cid:89) n i . □
+k k
+i
+k1+···+kN=k,ki≤ni
+Below,inProposition8.5(anℓp′-unitballanalogueofProposition7.4),anextra
+property f ∈ℓ1 of a function from X =Dp is required. The following lemma, in a
+A s
+sense, justifies this requirement.
+
+[PAGE 24]
+24 NIKOLAINIKOLSKI
+8.4. Lemma. If a linear affine function f,
+(cid:88)
+f(ζ)=a+ a ζ
+k k
+k≥1
+is nonvanishing on every BN, N =1,2,..., then |a|≥ (cid:0)(cid:80) |a |p(cid:1)1/p .
+p′ k≥1 k
+Proof. It is clear that the upper bound of the linear form
+(cid:88)
+l(ζ)= a ζ
+k k
+k≥1
+over the ball BN =:{ζ =(ζ ) ∈CN : (cid:80) |ζ |p′ <1} is R=: (cid:0)(cid:80)N |a |p(cid:1)1/p ,
+p′ j j≥1 j≥1 j k=1 k
+and the range l(BN) is the disc {z ∈ C : |z| < R}. Since |f(ζ)| = |a+l(ζ)| >
+p′
+0 on BN, we have |a| ≥ (cid:0)(cid:80)N |a |p(cid:1)1/p for any N ≥ 1, and so the claimed
+p′ k=1 k
+inequality. □
+8.5. Proposition. (1) Let X =Dp be as above, and let f ∈X ∩ℓ1(Z (∞))
+s A + A
+(cid:81)
+be a factorable function in the sense that f = f , f being linear affine func-
+j≥1 j j
+tions, and
+(cid:89)
+0< ∥f ∥ <∞.
+j ℓ1
+j≥1
+Then if s≤1/p′ and f(ζ)̸=0 for all ζ ∈B∞, then f is σ(X,X′)-cyclic in X .
+p′ A
+(2) Let X =Dp be as above, and either p>1 and s>1/p′, t≥1/p′, or p=1
+s,t
+and s ≥ 0, t ≥ 0. Then, X = BDp is a function algebra on its maximal ideal
+A s,t
+space D∞ (for t = 1/p′, D∞ = B∞ ), and so a function f ∈ X is cyclic if and
+X′ X′ p′ A
+only if f(ζ)̸=0, ∀ζ ∈D∞(for t=1/p′, ∀ζ ∈B∞ ).
+X′ p′
+Proof. (1) Let 1 < p < ∞ (modifications for p = 1 or p = ∞ are standard).
+Here, the computations similar to these of 7.2, 7.4 are applied. Without loss of
+generality, f (0) = 1 for every j ≥ 1. Also, all f and f are multipliers of X :
+j j A
+∥f ∥ ≤1+∥l ∥ ≤1+ (cid:80) |a |·∥D ∥≤2s∥f ∥ (see Lemma 8.1). So, to
+j Mult j Mult j≥1 j ej j 1
+prove point (1) it suffices to show that every f is cyclic.
+j
+Simplifying the notation, let f =F(ζ)=1−l(ζ) and F =1−rl(ζ), 0<r <1.
+j r
+AsinProposition7.4(3),weshowthat∥1/F ∥ =O (cid:0) 1 (cid:1) forr →1,whichimplies
+r X 1−r
+the result. Indeed, we have pointwise 1/F = (cid:80) rkl(ζ)k and
+r k≥0
+1 (cid:88) (cid:88) (cid:88) |α|!
+= rkl(ζ)k = rk aαζα ,
+F α!
+r
+k≥0 k≥0 |α|=k
+(cid:13) (cid:13)p
+(cid:13) (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:13) p = (cid:88) rkp (cid:13) (cid:13) (cid:13) (cid:88) aαζα |α|! (cid:13) (cid:13) (cid:13) = (cid:88) rkp (cid:88) |aα|p (cid:18) |α|! (cid:19)p wp.
+(cid:13)F (cid:13) (cid:13) α! (cid:13) α! α
+r k≥0 (cid:13)|α|=k (cid:13) k≥0 |α|=k
+Since wp = (cid:0) α! (cid:1)p/p′ (|α|+1)sp, we have
+α |α|!
+(cid:13) (cid:13) (cid:13) 1 (cid:13) (cid:13) (cid:13) p = (cid:88) rkpksp (cid:88) |aα|p |α|! =
+(cid:13)F (cid:13) α!
+r
+k≥0 |α|=k
+ k
+(cid:18) (cid:19)
+(cid:88) (cid:88) (cid:88) 1
+= rkpksp  |a k |p  ≤ rkpksp =O (1−r)1+sp ,
+k≥0 k≥1 k≥0
+and so ∥1/F ∥ =O (cid:0) 1 (cid:1) as r →1. This proves the claim.
+r X (1−r)s+1/p
+(2) It is immediate from Lemmas 8.1 and 8.2. □
+
+[PAGE 25]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 25
+Remark. One can show that B ⊂D∞ ⊂B for any t≥1/p′.
+1/t X′ p′
+9. Brief notes on the history of the periodic Dilation Completeness
+Problem (DCP).
+Initially, the Dilation Completeness Problem consists in a search of functions
+f ∈Lp [0,∞) such that
+loc
+E
+f
+=:span
+Lp(0,1)
+(cid:0) f(nx) (cid:12) (cid:12)(0,1):n=1,2,3,... (cid:1) =Lp(0,1).
+The famous Riemann Hypothesis (RH) on zeros of the ζ-function is closely related
+to the DCP for p = 2 and f(x) = 1 − (cid:2)1(cid:3) , x > 0: (RH) is equivalent to the
+x x
+inclusion 1∈E , and/or to the equality span (f(sx)|(0,1):s≥1)=L2(0,1)
+f L2(0,1)
+(see [Nym1950, Bae2003], or Chapter 6 of [Nik2019]).
+According to A. Wintner [Win1944] and A. Beurling [Beu1945], the following
+partial case of the DCP (2-periodic DCP for p=2) is also related to some number
+theoreticquestions(inDiophantineanalysis): todetermineodd2-periodicfunctions
+f ∈ L2 odd (−1,1) on R such that E f = L2(0,1). Since the functions e k = sin √ (π 2 kx),
+k =1,2,... formanorthonormalbasisinL2 (−1,1)andthedilationsf (cid:55)→f(nx)
+odd
+act as e (cid:55)→ e (n,k = 1,2,...), one can unitarily change the basis (e ) for (zk)
+k nk k
+(k =1,2,...) on the Hardy space H2(D) on the unit disc D={z ∈C:|z|<1},
+0
+ 
+H2(D)=  f = (cid:88) fˆ(k)zk :∥f∥2 =: (cid:88) |fˆ(k)|2 <∞  ,
+0
+ 
+k≥1 k≥1
+and get the following equivalent form of the periodic DCP: to describe f ∈ H2(D)
+0
+such that the dilations T f
+n
+T f =f(zn)
+n
+generate the whole space,
+E =:span (T f :n=1,2,...)=H2;
+f H2 n 0
+0
+such a function f is called “dilation cyclic”. As we saw above, the problems
+of cyclic (polynomially cyclic, or weakly invertible) functions in one or several
+complex variables are often partial cases of the DCP in sequence spaces on N.
+These partial cases are treated in a lot of papers and books; quoting just a few,
+[Rud1969,Rud1980,Nik1986,Zhu2005,EKMR2014]Ch.9. Themostfactsandref-
+erences known on the periodic DCP are gathered in [HLS1997, HLS1999, Mit2017,
+Nik2012, Nik2018, Nik2018b, Nik2019, DGu2020, DGu2021] (and other Dan–Guo
+arXivpapers),[DGN2021],aswellasinreferencesofSection6.10above. B.Mitya-
+gin pointed out (see for example [Mit2017]) to an applied interest of the dilation
+cyclicity of binomials f = z(λ−z)N (λ ∈ C, N = 1,2,...) related to the Cohn–
+Lehmer–Schur algorithm (localization of zeros of polynomials). This special choice
+of f was already partially treated in [Nik2019] and [Nik2017].
+References
+[Ahi1947] N. I. Ahiezer, Lectures on the theory of approximation, OGIZ, Moscow-
+Leningrad,1947(Russian),323pp(MR0025598).
+[AHMcCR2022] A. Aleman, M. Hartz, J. McCarthy, and S. Richter, Free outer functions in
+complete Pick spaces,arXiv:2203.08179v1,15Mar2022.
+[ARS2010] N.Arcozzi,R.Rochberg,E.Sawyer,TwovariationsontheDrury-Arvesonspace,
+in “Hilbert spaces of analytic functions” CRM Proc. Lecture Notes, 51, 41–58
+(AMS,ProvidenceRI),2010.
+[Bae2003] L. Ba´ez-Duarte, A strengthening of the Nyman–Beurling criterion for the Rie-
+mann hypothesis,AttiAcad.Naz.Lincei14(2003),5–11.
+[Ber2018] L. Bergqvist, A note on cyclic polynomials in polydiscs, Anal. Math. Phys.
+(2018),8: 197–211.
+
+[PAGE 26]
+26 NIKOLAINIKOLSKI
+[Beu1945] A. Beurling, On the completeness of {ψ(nt)} on L2(0,1), a seminar talk 1945,
+The collected Works of Arne Beurling, Vol. 2: Harmonic Analysis, Contemp.
+Mathematicians,Birkh¨auser,Boston,1989,378–380.
+[Beu1964] A.Beurling,Acriticaltopologyinharmonicanalysisonsemigroups,ActaMath.
+112(1964),215–228.
+[Boh1913] H.Bohr,U¨berdieBedeutungderPotenzreihenunendlichvielerVariabelninder
+Theorie der Dirichletschen Reien (cid:80)an, Nachr. Ges. Wiss. G¨ottingen. Math.-
+ns
+Phys.Kl.,1913,A9,441–488.
+[BEH2014] A.Borichev,O.El-Fallah,A.Hanine,CyclicityinweightedBergmantypespaces,
+J.Math.PuresAppl.,(9)102:6(2014),1041–1061.
+[BHV2004] A. Borichev, H. Hedenmalm, A. Volberg, Large Bergman spaces: invertibility,
+cyclicity,andsubspacesofarbitraryindex,J.Funct.Anal.207:1(2004),111–160.
+[DGu2020] H.DanandK.Guo,The periodic dilation completeness problem: cyclic vectors
+intheHardyspaceovertheinfinite-dimensionalpolydisc,J.LondonMath.Soc.,
+(2)00(2020),1–34.
+[DGu2021] H. Dan, K. Guo, The Beurling–Wintner problem for step functions,
+arXiv:205.09779v3,2021,53pp.
+[DGN2021] H. Dan, K. Guo, J. Ni, Invariant subspaces of the Bergman spaces in infinitely
+many variables,arXiv:2103.04145v2,2021.
+[EKMR2014] O.El-Fallah,K.Kellay,J.Mashreghi,Th.Ransford,A primer on the Dirichlet
+spaces,CambridgeUniv.Press,Cambridge,2014.
+[EKR2006] O. El-Fallah, K. Kellay, Th. Ransford, Cyclicity in the Dirichlet spaces, Ark.
+Mat.44:1,2006,61–86.
+[ENZ1999] O. El-Fallah, N. Nikolski, and M. Zarrabi, Resolvent estimates in Beurling–
+Sobolev algebras, Algebra i Analiz, 6 (1998), 1–80 (Russian); English transl.:
+St.PetersburgMath.J.,6(1999),1–69.
+[Fan2019] Q. Fang, Multipliers of Drury–Arveson space: a survey, pp. 99-116 in: Oper.
+TheoryAdv.Appl.,vol.272,Birkh¨auser,2019.
+[Har1947] Ph. Hartman, Multiplicative sequences and T¨oplerian (L2)-bases, Duke Math.
+J.,14(1947),755–767.
+[HLS1997] H. Hedenmalm, P. Lindquist, and K. Seip, A Hilbert space of Dirichlet series
+and sytems of dilated functions in L2(0,1),DukeMath.J.,86(1997),1–37.
+[HLS1999] H. Hedenmalm, P. Lindquist, and K. Seip, Addendum to “A Hilbert space of
+Dirichlet series and sytems of dilated functions in L2(0,1)”,DukeMath.J.,99
+(1999),175–178.
+[Hil1909] D. Hilbert, Wesen und Ziele einer Analysis der unendlich vielen unabha¨ngigen
+Variablen,Rend.Cir.Mat.Palermo27(1909).
+[KLeMZ2020] K.Kellay,F.LeManach,M.Zarrabi,CyclicityinDirichlettypespaces,Contemp.
+Math.,v.743,181–193,Amer.Math.Soc.,Providence,RI,2020.
+[KL1973] E.Kerlin,A.Lambert,Strictly cyclic shifts on ℓp,ActaSci.Math.(Szeged),35
+(1973),87–94.
+[KKRS2019] G. Knese, L. Kosinski, T. Ransford, A. Sola, Cyclic polynomials in anisotropic
+Dirichlet spaces,J.Anal.Math.,138:1(2019),23–47.
+[KoV2022] L.Kosinski,D.Vavitsas,Cyclic polynomials in Dirichlet-type spaces in the unit
+ball of C2,arXiv:2212.12013v1,19pp,2022.
+[Koz1948a] V.Ya.Kozlov,Onthecompletenessofsystemsoffunctions{φ(nx)}inthespace
+L2(0,2π)(Russian),DokladyAkad.NaukSSSR,61(1948),977–980.
+[Koz1948b] V. Ya. Kozlov, On the completeness of the system of functions {φ(nx)} in the
+space of odd functions from L2(0,2π)(Russian), DokladyAkad.NaukSSSR,62
+(1948),13–16.
+[Koz1950] V.Ya.Kozlov,Onthecompletenessofasystemoffunctionsoftype{φ(nx)}in
+the space L2(Russian),DokladyAkad.NaukSSSR,73(1950),441–444.
+[LeM2018] F.LeManach, Sur l’approximation et la compl´etude des translat´es dans les es-
+paces de fonctions, Th`ese de Doctorat, 108 pp. Univ. Bordeaux, 2018 (HAL
+https://Imf.alea.ovh/Recherche/These/memoire.pdf).
+[LeM2019] F. Le Manach, Cyclicity in weighted ℓp spaces, Preprint, https://HAL.
+archives-ouvertes.fr/hal-01483933v1.
+[LiT1979] J.LindenstraussandL.Tzafriri,Classical Banach spaces,vol.I&II,Springer-
+Verlag,Berlinetc.,1979.
+[Mer2003] R.Merris,Combinatorics,J.Wiley,2003.
+[Mit2017] B.Mityagin,Systems of dilated functions: completeness, minimality, basisness,
+Funct. Anal. Appl., 51:3 (2017), 236–239; see also arXiv:1612.06791v (20 Dec
+2016).
+
+[PAGE 27]
+ON THE CYCLICITY OF DILATED SYSTEMS IN LATTICES 27
+[MF-Wiki] Multiplicative function, https://en.wikipedia.org/wiki/Multiplicative_
+function.
+[NGN1970] J. Neuwirth, J. Ginsberg, and D. Newman, Approxiamtion by f(kx), J. Funct.
+Anal.,5(1970),194–203.
+[Nik1968] N.Nikolski,Basicityandunicellularityofweightedshiftoperators,IzvestiaAkad.
+Nauk SSSR, Ser. Mat. 32 (1968), 1123–1137 (Russian); Engl. transl.: MatH.
+URSSIzv.2(1968),1077–1090.
+[Nik1970] N. Nikolski, Spectral synthesis for a shift operator and zeroes in certain classes
+of analytic functions smooth up to the boundary, Dokl. Akad. Nauk SSSR, 190
+(1970),780–783(Russian);Engl.transl.: SovietMath.Dokl.11(1970),206–209.
+[Nik1974] N. Nikolski, Selected problems of weighted approximation and spectral analysis,
+Trudy Math. Inst. Steklova, vol. 120, Moscow (Russian); English transl.: Proc.
+SteklovMath.Inst.,No120(1974),AMS,Providence,1976.
+[Nik1978] N.Nikolski,Twoproblemsonthespectralsynthesis,ZapiskiNauchn.Seminarov
+LOMI,81,139–141;reprintedin: J.SovietMath.26(1984),2185–2186;reprinted
+inLect.NotesMath.,Springer-Verlag,vol.1043(1984),378–381.
+[Nik1986] N .Nikolski, Treatise on the shift operator, Springer-Verlag, Berlin etc., 1986
+(Russianoriginal: Lekzii ob operatore sdviga,“Nauka”,Moskva,1980)
+[Nik2012] N.Nikolski,InashadowoftheRH:CyclicvectorsofHardyspacesontheHilbert
+multidisc,Ann.Inst.Fourier,62:5(2012),1601–1626.
+[Nik2017] N. Nikolski, Binomials whose dilations generate H2(D), Algebra and Analysis
+(St.Petersburg),29:6(2017),159–177.
+[Nik2018] N.Nikolski,Addendum and Corrigendum to the paper “In a shadow of the RH:
+cyclicvectorsofHardyspacesontheHilbertmultidisc,Ann.Inst.Fourier,62:5
+(2012),1601–1626”,Ann.Inst.Fourier(Grenoble),68:2(2018),563–567.
+[Nik2018b] N.Nikolski,Thecurrentstateofthedilationcompletenessproblem,APPTtalk
+in the MSU analysis seminar 2018, and in the KCL (London) analysis seminar
+2017.
+[Nik2019] N.Nikolski,Hardy Spaces,CambridgeUniv.Press,2019.
+[Nym1950] B.Nyman,Ontheone-dimensionaltranslationgroupandsemi-groupincertain
+function spaces, Thesis,UppsalaUniv.,1950.
+[OrF2006] J.Ortega,J.Fabrega,MultipliersinHardy–Sobolevspaces,IntegralEq.Operator
+Theory,55(4)(2006),535–560.
+[Pas-Wiki] https://en.wikipedia.org/wiki/Pascal%27s_triangle
+[PSz1925] G.PolyaandG.Szeg˝o,ProblemsandtheoremsinAnalysis,Vol.I&II,Springer,
+1976 (for 3rd English edition); for original German edition “Aufgaben und
+Lehrsa¨tze aus der Analysis”,BandI&II,Springer,Berlin,1925).
+[Que2015] H.Queff´elec, Espaces de s´eries de Dirichlet et leurs op´erateurs de composition,
+Annalesmath.BlaisePascal,22N◦S2(2015),267–314.
+[RiS2012] S.Richter,C.Sundberg,Cyclic vectors in the Drury-Arveson space,ESIWork-
+shopon“Operatorrelatedfunctiontheory”,2012(web.math.utk.edu/~richter/
+talk/).
+[RiSu2016] S. Richter, J. Sunkes, Hankel operators, invariant subspaces, and cyclic vectors
+in the Drury-Arveson space,Proc.Amer.Math.Soc.,114:6(2016),2575–2586.
+[Rom1946] N. P. Romanov, Hilbert space and the theory of numbers, Izvestia Acad. Nauk
+SSSR,10(1946),3–34(Russian);MR0016390.
+[Rud1969] W.Rudin,Functiontheoryinpolydiscs,W.A.Benjamin,Inc,N.Y.-Amsterdam,
+1969.
+[Rud1980] W.Rudin,Function theory in the unit ball of Cn, Springer-Verlag,Berlin-N.Y.,
+1980.
+[Sha2014] O. Shalit, Operator theory and function theory in Drury-Arveson space and
+its quotients, in “Operator Theory, Adv. and Appl.” (ed.: D.Alpay), pp. 1–50,
+Springer,Basel,2014.
+[Shi1974] A.Shields,Weightedshiftoperatorsandanalyticfunctiontheory,pp.49–128in:
+Topics in operator theory, ed. C. Pearcy, Math. Surveys No 13, Amer. Math.
+Soc.,1974,Providence.
+[Van-Wiki] https://en.wikipedia.org/wiki/Vandermonde%27s_identity
+[Wer1954] J.Wermer,On a class of normed rings,Ark.Mat.2:6(1954),537–551.
+[Win1944] A.Wintner,DiophantineapproximationandHilbert’sspace,Amer.J.Math.,66
+(1944),564–578.
+[Zhu2005] K.Zhu,Spaces of holomorphic functions in the unit ball,Springer,N.Y.,2005.
+
+[PAGE 28]
+28 NIKOLAINIKOLSKI
+Universite´ de Bordeaux, Institut de Mathe´matiques
+Email address: nikolski@math.u-bordeaux.fr

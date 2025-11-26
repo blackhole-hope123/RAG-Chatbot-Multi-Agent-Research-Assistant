@@ -1,0 +1,1493 @@
+[PAGE 1]
+On the problem of stability of viscous shocks
+S. Bolotin and D. Treschev
+Steklov Mathematical Institute of Russian Academy of Sciences
+Dedicated to the memory of Alexey Borisov
+Abstract
+We consider the problem of spectral stability of traveling wave solutions u=γ(x Wt)
+2 −
+for a system of viscous conservation laws ∂tu+∂xF(u) = ∂ x u. Such solutions correspond
+to heteroclinic trajectories γ of a system of ODE. In general conditions of stability can be
+obtained only numerically. We propose a model class of piece-wise linear (discontinuous)
+vector fields F for which the stability problem is reduced to a linear algebra problem. We
+show that the stability problem makes sense in such low regularity and construct several
+examplesofstabilityloss. Everysuchexamplecanbesmoothedtoprovideasmoothexample
+of the same phenomenon.
+1 Introduction
+Consider the following system of nonlinear parabolic PDEs
+∂ u+∂ F(u) = ν∂2u, t,x R, u = u(x,t) Rn, ν > 0, (1.1)
+t x x ∈ ∈
+where F : Rn Rn is a smooth vector field. System (1.1) is called a system of viscous
+→
+conservation laws. It is a viscous regularization of the system
+∂ u+∂ F(u) = 0. (1.2)
+t x
+This system is said to be strictly hyperbolic if for all u the Jacobi matrix of F has n real
+distinct eigenvalues. Solutions of system (1.2) develop singularities, usually called shocks. For
+small viscosity ν, solutions of system (1.1) are expected to represent the structure of the shock
+in a narrow band around the singularity which tends to zero as ν 0. However, scaling the
+→
+variables, one can make ν = 1. We will assume this from now on.
+A solution of (1.1) of the form
+u(x,t) = γ(ξ), ξ = x Wt, γ( )= lim γ(ξ) = u±, (1.3)
+− ±∞ ξ→±∞
+is called a traveling wave solution (TWS), or also a viscous shock. Then there exists a constant
+D Rn such that γ :R Rn is a heteroclinic solution of the ODE system
+∈ →
+u′ = f(u), f(u)= F(u) Wu+D, u′ = du/dξ, (1.4)
+−
+which goes from u− to u+. Hence, u± are equilibrium (critical) points of (1.4): f(u±)= 0.
+Let u = γ(ξ) be such a heteroclinic. We are interested in the problem of stability of the
+corresponding TWS of system (1.1) (stability means orbital stability: modulo the phase shift
+1
+5202
+voN
+42
+]PA.htam[
+1v76191.1152:viXra
+
+[PAGE 2]
+ξ ξ+c). If we make a change of variables x ξ = x Wt (pass to a moving frame), system
+7→ 7→ −
+(1.1) becomes
+∂ u= (u), (u) = ∂ f(u)+∂2u, (1.5)
+t F F − ξ ξ
+and u= γ(ξ) is an equilibrium (stationary) solution: (γ) = 0.
+F
+In this paper we deal only with stability for the linearized system which is also called the
+spectral stability. Substituting
+u= γ(ξ)+v(ξ,t)
+into (1.5) (v is assumed to be small), in the first approximation in v we obtain the linearized
+system
+∂ v = v,
+t
+L
+where is the linear operator (linearization of ):
+L F
+v = v′ ∂f(γ(ξ))v ′ = ∂ ∂ v ∂f(γ(ξ))v . (1.6)
+ξ ξ
+L − −
+(cid:0) (cid:1) (cid:0) (cid:1)
+Spectral stability of the TWS (1.3) means that there is no spectrum of in the right half-
+L
+plane: Spec λ C : Reλ 0 .
+L ⊂ { ∈ ≤ }
+Remark 1.1. Usually is regarded as an operator on L2. In general it has essential spectrum.
+L
+However, under mild assumptions, there is no essential spectrum in the right half plane. More-
+over, sometimes it is possible to prove that there is a gap between the essential spectrum and the
+imaginary axis, see [6]. Hence for stability problems only eigenvalues of matter.
+L
+Remark 1.2. v = γ′ is a solution of the variational equation v′ = ∂f(γ)v. Hence λ = 0 is
+always an eigenvalue, and the corresponding eigenfunction is v = γ′.
+It is convenient to rewrite the eigenvalue problem v = λv as a first order spectral problem
+L
+v′ = ∂f(γ)v+z, z′ = λv. (1.7)
+We shortly write this system as
+L(λ)v = v′ A(ξ,λ)v = 0, v( ) = 0, (1.8)
+− ±∞
+where
+v ∂f(γ(ξ)) I
+v = and A(ξ,λ) = .
+z λI 0
+(cid:18) (cid:19) (cid:18) (cid:19)
+Let
+E±(λ) = v(0) :L(λ)v = 0, v( ) = 0 .
+{ ±∞ }
+Then λ, Reλ 0, is an eigenvalue of the spectral problem (1.8) iff
+≥
+E+(λ) E−(λ) = 0 . (1.9)
+∩ 6 { }
+For n= 1 the problem of stability of TWS’s is well studied. The first results were based on
+themaximumprinciple[9]. Theydealwithgeneralizations oftheBurgersequation andestablish
+nonlinear stability. Other methods were used in [13, 14].
+For n 2 the main tool to study spectral stability is the Evans function [5]. The Evans
+≥
+function is an analog of the characteristic polynomial for infinitedimensions: eigenvalues of in
+L
+the right half plane Reλ 0 are zeros of the Evans function. In many papers, spectral stability
+≥
+was established numerically with the help of a combination of the Evans function method and
+2
+
+[PAGE 3]
+Figure 1: Overcompressive shock
+the argument principle, see e.g. [3, 4]. Spectral instability was rigorously established in several
+papers, see e.g. [2, 6], but only for very special vector fields. General results on passage from
+linear (spectral) to nonlinear stability were obtained in e.g. [7, 11, 12, 10, 8, 15], see also a
+comprehensive survey in [16]. Under mild natural assumptions it was proved that spectral
+stability of a shock (no roots of the Evans function in the right half plane Reλ 0 except
+≥
+zero eigenvalue with minimal order – the dimension of the family of shocks) implies nonlinear
+stability – convergence of perturbed solutions to a viscous shock in the same family. Spectral
+instability (roots of the Evans function with Reλ > 0) implies nonlinear instability, exactly as
+in the classical Lyapunov theorem.
+Most rigorous instability results for concrete systems were obtained for n = 2 and quadratic
+vector fields, see e.g. [6, 2] and the survey [16]. Then there are simplifications: for example hete-
+roclinics connectingsaddles (they correspondtoundercompressiveshocks)arestraight segments
+[1].
+However, it seems that mechanisms of spectral instability for TWS’s still remain unclear. In
+this paper we propose a model class of vector fields (piece-wise linear fields) for which explicit
+stability results may be obtained via elementary linear algebra. We hope that understanding
+the phenomena of stability loss for this model class will give us more insight in what happens
+in general.
+We start with the situation when the vector field f is linear on two half-spaces separated
+by a hyperplane Σ Rn. Then f is discontinuous on Σ. We reduce the problem of stability of
+⊂
+viscous shocks, corresponding to heteroclinic solutions of (1.4), to a linear algebra problem. For
+n = 2 we present simple sufficient conditions for spectral stability and instability.
+Then we give an example of stability loss for overcompressive shocks corresponding to a
+heteroclinic connecting an unstable node u− with a stable node u+. In this case there is a
+one-parameter family of heteroclinics γ joining u− and u+, see Figure 1. We give examples
+s
+where:
+• TWSs corresponding to all heteroclinics γ are spectrally stable;
+s
+3
+
+[PAGE 4]
+Figure 2: Splitting of a saddle connection
+• TWS corresponding to all heteroclinics γ are spectrally unstable;
+s
+• There is stability loss inside this family: a pair of complex conjugate eigenvalues of the
+spectral problem crosses the imaginary axis. More precisely, there exist s < s < s such
+0 1 2
+that for s < s < s the TWS corresponding to γ is spectrally stable, and for s = s two
+0 1 s 1
+conjugate eigenvalues λ(s) = λ¯(s)cross theimaginary axis: Reλ(s) < 0fors δ < s < s
+1 1
+6 −
+and Reλ(s ) = 0, Imλ(s ) = 0. Thus the TWS looses spectral stability at s = s through
+1 1 1
+6
+an Andronov-Hopf type bifurcation. For large s > s a real positive eigenvalue λ s−1
+2
+∼
+exists.
+The most technical example we consider is when instability of a Lax shock is associated with
+the bifurcation of a passage through a saddle connection. Such a bifurcation appears in many
+models. One of the simplest examples may be found in [2].
+Suppose that the vector field f depends on the parameter ε:
+f = fε, ε < ε < ε .
+0 0
+−
+We assume that for ε = 0 system (1.4) has 3 equilibrium points u−, u×, u+ such that
+• u− and u× are saddles while u+ is a stable node,
+• there are heteroclinics γ− from u− to u× and γ+ from u× to u+, see Figure 2 left.
+Thenforsmall ε thevectorfieldfεhasequilibriumpointsu−ε,u×ε,u+εsmoothlydepending
+| |
+on ε. The saddle connection γ− generically breaks and a heteroclinic solution γε from u−ε to
+u+ε may appear for ε > 0 or ε < 0, see Figure 2 right. This is determined by an appropriate
+Melnikov function. We will show that the following situation may occur:
+• for ε= 0 TWS’s corresponding to γ± are linearly stable;
+• for any small ε > 0 the eigenvalue problem associated with the TWS γε has an eigenvalue
+λ = cε+o(ε), where c > 0 is a constant. Hence the TWS γε is linearly unstable.
+4
+
+[PAGE 5]
+For n = 2 a heteroclinic from a saddle to a stable node corresponds to a Lax shock for
+the hyperbolic system (1.2), while a heteroclinic from a saddle to a saddle corresponds to an
+undercompressive shock. So, physically speaking we have a bifurcation of a stable Lax shock to
+an unstable one through merging with a stable undercompressive shock.
+We work in the class of piece-wise linear vector fields, having breaks along singularity lines.
+So our first goal will be to show that the spectral stability problem makes sense in such low reg-
+ularity. Once we establish spectral instability of TWS’s for this class of vector fields, smoothing
+will provide smooth examples of the same phenomena.
+In Section 2 we discuss regularization of piece-wise continuous vector fields and, as a conse-
+quence,derivethespectralproblemforheteroclinicsofsuchvectorfields. Theproofispostponed
+to Section 6. In Section 3 we give precise description of the examples presented above and for-
+mulate three main theorems. In Section 4 we discuss general properties of the spectral problem
+for heteroclinics of piece-wise linear vector fields with a single discontinuity and then prove
+Theorems 1 and 2. Theorem 3 is proved in Section 5.
+2 Regularization of discontinuities
+We need to make sense of the operator (1.6) and the corresponding spectral problem (1.7)
+for discontinuous vector fields f : Rn Rn. Suppose the vector field f has a break on the
+→
+hyperplane1 Σ Rn dividing Rn in two open regions U− and U+. More precisely, suppose
+⊂
+f+(u), u U+,
+f(u) = ∈
+f−(u), u U−,
+(cid:26) ∈
+where f± are smooth in U± = U± Σ. Let n be the unit normal to Σ in the direction from U−
+∪
+to U+. For trajectories of u′ = f(u) crossing Σ from U− to U+ at a point w Σ, we have
+∈
+f±(w),n > 0. (2.1)
+h i
+Inequality (2.1) implies the existence and uniqueness of solutions: they cross Σ transversely.
+Let γ : [ T,T] Rn be a trajectory crossing Σ at a point γ(0) = w. We need to make
+− →
+sense of the eigenvalue equation (1.6), or the spectral system (1.7), when f(γ(ξ)) has a break
+at ξ = 0. A natural way is to change f in a narrow layer near the singularity replacing it by a
+smooth vector field fµ, and then pass to the limit µ 0.
+→
+We may assume that Σ passes through 0:
+Σ = u : n,u = 0 , U± = u : n,u > 0 .
+{ h i } { ±h i }
+Let φ C∞(R) be a function such that
+∈
+1, y 1
+φ(y) = ≥ , φ′(y)> 0, 0 < y < 1.
+0, y 0
+(cid:26) ≤
+Take small µ > 0 and define the vector field fµ by
+fµ(u) = φ( n,u /µ)f+(u)+(1 φ( n,u /µ))f−(u). (2.2)
+h i − h i
+Then fµ is smooth and fµ = f except in the layer U = u : 0 < n,u < µ . As µ 0,
+µ
+{ h i } →
+fµ(u) f(u) and ∂fµ(u) ∂f(u) pointwise for u / Σ.
+→ → ∈
+1Theresults hold with almost no differencewhen Σ is asmooth hypersurface. However,we will not need this
+generalization.
+5
+
+[PAGE 6]
+Let γµ : [ T,T] Rn be a solution of the regularized ODE
+− →
+γµ′ = fµ(γµ), γµ(0) = w.
+By the transversality assumption (2.1), as µ 0, γµ(ξ) converges pointwise on [ T,T] to the
+→ −
+piece-wise smooth solution γ(ξ) of u′ = f(u) with γ(0) = w.
+We regularize the eigenvalue problem (1.7) for the trajectory γ, replacing ∂f(γ(ξ)) by
+∂fµ(γµ(ξ)):
+v′ = ∂fµ(γµ(ξ))v+z, z′ = λv. (2.3)
+Denote
+fˆ± = f±(w), ∆f = fˆ+ fˆ−.
+−
+Let vµ(ξ), zµ(ξ) be a solution of (2.3) with the initial condition vµ(0) = v−, zµ(0) = z0. The
+next proposition is proved in Section 6.2.
+Proposition 2.1. As µ 0, zµ(ξ) converges uniformly on [ T,T] to z(ξ), while vµ(ξ) is
+→ −
+uniformly bounded and converges pointwise on [ T,T] 0 to v(ξ). The functions z(ξ),v(ξ)
+− \{ }
+are smooth on [ T,0] and [0,T] and are solutions of the initial value problems
+−
+v′ = ∂f−(γ(ξ))v +z, z′ = λv, T ξ 0, v( 0) = v−, z( 0) = z0,
+− ≤ ≤ − −
+v′ = ∂f+(γ(ξ))v +z, z′ = λv, 0 ξ T, v(+0) = v+, z(+0) = z0,
+≤ ≤
+where
+v−,n
+v+ = Sv− := v− +∆fh i. (2.4)
+fˆ−,n
+h i
+Remark 2.1. The correspondence between v− and v+ is symmetric:
+v+,n
+v− = v+ ∆fh i.
+− fˆ+,n
+h i
+The limit function v(ξ) is a smooth solution of ±v = (v′ ∂f±(γ(ξ))v)′ = λv on [0,T] and
+L −
+[ T,0] respectively. It is discontinuous at ξ = 0:
+−
+v− = lim lim vµ(ξ) = v+ = lim lim vµ(ξ),
+ξր0 µց0 ξց0 µց0
+6
+v−′ = lim lim vµ′(ξ) = v+′ = lim lim vµ′(ξ).
+ξր0 µց0 ξց0 µց0
+6
+We will need the formula for the operator S in (2.4) for n = 2 and Σ R2 a line.
+⊂
+Corollary 2.1. If Σ = u =0 and n = (0,1), then
+2
+{ }
+1 (fˆ+ fˆ−)/fˆ−
+S = 1 − 1 2 . (2.5)
+0 fˆ+/fˆ−
+(cid:18) 2 2 (cid:19)
+If Σ = u = 0 and n = ( 1,0), then
+1
+{ } −
+fˆ+/fˆ− 0
+S = 1 1 . (2.6)
+(fˆ+ fˆ−)/fˆ− 1
+(cid:18) 2 − 2 1 (cid:19)
+6
+
+[PAGE 7]
+Suppose now that γ : R Rn is a heteroclinic joining u± U± and intersecting the break
+→ ∈
+surfaceΣ once at ξ = 0. We obtain thatthe correct way to definethespectral system L(λ)v = 0
+in (1.7) for a piece-wise continuous vector field f is
+z′ = λv, v′ = ∂f−(γ(ξ))v +z, ξ < 0, v( ) = z( ) = 0,
+±∞ ±∞ (2.7)
+z′ = λv, v′ = ∂f+(γ(ξ))v +z, ξ > 0, v(+0) = Sv( 0), z(+0) =z( 0).
+(cid:26) − −
+Let L±(λ) be the operators (1.8) defined by the vector fields f±. Set
+E±(λ) = v(0) :L±(λ)v = 0, ξ > 0, v( ) = 0 . (2.8)
+{ ± ±∞ }
+Then λ is an eigenvalue of the spectral problem associated to γ iff
+S 0
+E+(λ) SE−(λ) = 0 , S = . (2.9)
+∩ 6 { } 0 I
+(cid:18) (cid:19)
+If there is no break of f, then S = I and we obtain (1.9).
+Suppose the equilibria u± of the systems u′ = f±(u) are hyperbolic. Let Ws,u(u±) U± be
+the(local)stableandunstablemanifoldsandW s,u (u±)the(local)stableandunstablem ⊂ anifolds
+µ
+for the smoothed system u′ = fµ(u). Then we have:
+Proposition 2.2.
+T Wu(u−) = T Wu(u−), lim T Ws(u+)= S−1T Ws(u+), w = γ(0) Σ.
+w µ w µ→0 w µ w ∈
+The first formula is evident: fµ = f− in U− Σ. To prove the second formula, notice that
+∪
+for λ = 0 the eigenvalue problem (2.3) degenerates into the variational equation v′ = ∂fµ(γ)v.
+Hence the proof of Proposition 2.1 in Section 6 works.
+Corollary 2.2. If the transversality condition holds:
+ST Wu(u−)+T Ws(u+) = Rn, (2.10)
+w w
+then for small µ > 0 there exists a smooth family γµ of heteroclinics of u′ = fµ(u) connecting
+u− and u+ such that γµ γ pointwise as µ 0.
+→ →
+Indeed, transverse intersections survive small perturbations of the manifolds.
+If moreover γ corresponds to a Lax shock, i.e. the compressivity index
+d= dimWu(u−)+dimWs(u+) n = 1,
+−
+then
+ST Wu(u−) T Ws(u+)= Rfˆ+,
+w w
+∩
+and there is a unique (modulo the shift ξ ξ+c) one-parameter family γµ of heteroclinics. For
+7→
+overcompressive shocks with d > 1, there are many such families.
+If γ corresponds to an undercompressive shock, i.e. d 0, then (2.10) never holds. Then
+≤
+in general such a family does not exist: this nongeneric case is not stable under perturbations.
+However, undercompressive shocks usually appear when the vector field f has some symmetry,
+for example invariant underareflection, and γ ispreserved by thereflection. Then,if smoothing
+of f respects the symmetry, the vector field fµ still possesses a heteroclinic.
+Assuming that the family γµ of heteroclinics exists, let Lµ(λ) = 0 be the corresponding
+eigenvalue problem (1.8).
+7
+
+[PAGE 8]
+Proposition 2.3. Let λ, Reλ > 0, be a simple eigenvalue of the eigenvalue problem L(λ)v = 0
+defined by γ. For small µ > 0 the eigenvalue problem Lµ(λ)v = 0 has a simple eigenvalue
+λµ = λ+O(µ).
+Indeed, λ is a simple eigenvalue if the spaces SE−(λ) and E+(λ) have one-dimensional
+intersection and the determinant ∆(λ) of the corresponding system of 2n linear equations has a
+simple zero. But under conditions above, the perturbed spaces E±(λ) satisfy
+µ
+E−(λ) = E−(λ), lim E+(λ) = S−1E+(λ).
+µ µ
+µ→0
+Hence for small µ > 0, the corresponding determinant ∆ (λ) = ∆(λ)+O(µ) has a simple zero
+µ
+λ = λ+O(µ).
+µ
+3 Examples
+All examples we give are for piece-wise linear discontinuous vector fields f : R2 R2. As
+→
+explained in theprevioussection, every such fieldcan besmoothed toprovideasmooth example
+of the same phenomenon.
+First consider simplest possible shocks. Let
+u− u+
+u− = 1 , u+ = 1 , u± > 0. (3.1)
+u− u+ ± 2
+(cid:18) 2(cid:19) (cid:18) 2(cid:19)
+Set Σ = u = 0 and
+2
+{ }
+Q−(u u−) if u < 0,
+f(u) = − 2 (3.2)
+Q+(u u+) if u > 0.
+2
+(cid:26) −
+Thematrices Q± = diag(h±,h±)arediagonal:, whereat least oneof thenumbersh− is positive
+1 2 1,2
+and at least one of the numbers h+ is negative.
+1,2
+We assume that the system u′ = f(u) has a heteroclinic trajectory γ crossing Σ at w =
+γ(0) Σ. Then
+∈
+u−+eξQ− (w u−), ξ 0,
+γ(ξ) = − ≤ (3.3)
+(u++eξQ+ (w u+), ξ 0.
+− ≥
+Theorem 1. The TWS corresponding to γ is spectrally stable:
+Spec λ C :Reλ < 0 0 .
+L ⊂ { ∈ }∪{ }
+Theorem 1 holds for all types of shocks. Next we give an example of stability loss for
+overcompressive shocks: u− is a source and u+ a sink. Let Σ= u = 0 and u± be as in (3.1).
+2
+{ }
+Suppose the matrices Q± have different eigendirections:
+Q− = diag(h−,h−), h± > 0, (3.4)
+1 2 j
+a c h+ 0 cosθ sinθ
+Q+ = + + = T−1 1 T, T = − , (3.5)
+c b 0 h+ sinθ cosθ
+(cid:18) + + (cid:19) (cid:18) 2 (cid:19) (cid:18) (cid:19)
+where 0 > h+ > h+ and 0 < θ < π/2. Then
+2 1
+a = h+cos2θ+h+sin2θ < 0, b = h+cos2θ+h+sin2θ < 0, c = (h+ h+)sinθcosθ > 0.
++ 1 2 + 2 1 + 2 − 1
+8
+
+[PAGE 9]
+The phase portrait of the system u′ = f(u) is presented on Figure 1. A heteroclinic γ = γ
+s
+joining u− and u+ and crossing Σ at w = (s,0) exists for
+b u+
+s > s = u+ + + 2 . (3.6)
+0 1 c
++
+As always for overcompressive shocks, 0 is a double eigenvalue of the spectral problem
+associated with γ .
+s
+If all parameters are fixed except θ, and θ > 0 is small enough, then γ is spectrally stable
+s
+by Theorem 1. Next we fix the matrices Q± and consider the loss of stability when u± and s
+are changed.
+Theorem 2. There exists a constant χ such that:
+• For u+ u− > χ, all TWSs γs, s > s , are spectrally unstable: there exists an eigenvalue
+1 − 1 0
+λ > 0.
+• Let u+ u− < χ. Then there exists s > s > s such that:
+1 − 1 2 1 0
+– for s <s < s the spectral problem corresponding to γ has no real eigenvaluesλ > 0;
+0 1 s
+– for s = s two eigenvalues λ(s), λ¯(s) cross the imaginary axis: Reλ(s) < 0 for
+1
+s δ < s < s and Reλ(s )= 0, Imλ(s ) > 0;
+1 1 1 1
+−
+– for s > s there exists a real positive eigenvalue λ = cs−1+O(s−2), c >0.
+2
+Finally we give an example where instability appears as a result of a bifurcation. Let
+0 ε 2
+u− = , u×ε = , u+ = − ,
+2 ε χ
+(cid:18)− (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+and
+Q−(u u−) if u > 1 and u < 1,
+1 2
+− − −
+fε = Q×(u u×ε) if u > 1 and u > 1,
+1 2
+ − − −
+Q+(u u+) if u < 1 ,
+ 1
+− −
+where
+
+Q− = diag(ν−,κ−), Q× = diag(κ×,ν×), Q+ = diag(κ+,ν+),
+ν− < 0< κ−, ν× < 0 < κ×, ν+ < κ+ < 0.
+The phase portraits of system (1.4) for ε = 0 and for small ε > 0 are presented on Figure 2.
+The vector field fε is discontinuous on the lines
+Σ− = u = 1 and Σ+ = u = 1 .
+1 2
+{ − } { − }
+The definition of solutions for system (1.4) does not meet any problem since trajectories cross
+the discontinuity lines transversely. For ε = 0 we define γ− as a heteroclinic from u− to u×0
+and γ+ as a heteroclinic from u×0 to u+. For small ε > 0 there exists a heteroclinic γε from u−
+to u+. For ε 0 it converges pointwise to the concatenation of γ− and γ+. As in the previous
+→
+section, we use smoothing to define the spectral problem associated to γε.
+Theorem 3. • For ε = 0 the spectra of the eigenvalue problems associated with the TWS’s
+γ± lie in λ C :Reλ < 0 0 .
+{ ∈ }∪{ }
+9
+
+[PAGE 10]
+• For any small ε > 0 the eigenvalue problem associated with γε has an eigenvalue
+ν−κ×2(2ν× +χ)
+λ = cε+o(ε), c = .
+4ν×(κ× ν−)
+−
+The first statement is a particular case of Theorem 1.
+Corollary 3.1. If χ > 2ν×, then c > 0. This implies instability of γε for small ε> 0.
+−
+Theorems 1 and 2 are proved in Section 4, and Theorem 3 in Section 5.
+4 Shocks with a single discontinuity
+In this section we consider stability of shocks generated by a heteroclinic γ which crosses the
+singular hyperplane Σ just once. Let U± Rn be domains separated by Σ, and
+⊂
+f± = f U± = Q±(u u±), u± U±.
+| − ∈
+We assume that the matrices Q± are symmetric.
+A heteroclinic trajectory (3.3) joining u− with u+ is determined by a crossing point w =
+γ(0) Σ. Let
+∈ fˆ± = f±(w) = Q±(w u±)
+−
+and let n be the unit normal to Σ from U− to U+. Then γ will cross Σ transversely provided
+fˆ±,n > 0.
+h i
+The eigenvalue system (2.7) has the form
+v′ = Q±v+z, z′ = λv, ξ > 0. (4.1)
+±
+For λ = 0 we obtain z z0, where z0 = 0 because we need z( ) = 0. Then
+≡ ±∞
+v(ξ) = eξQ± v±, ξ > 0.
+±
+We have v( ) = 0 if
+±∞
+v+ = v(+0) Es(Q+), v− = v( 0) Eu(Q−),
+∈ − ∈
+where Es,u(Q±) Rn denotes the stable and unstable subspaces of a matrix: Es is spanned by
+⊂
+eigenvectors associated to negative eigenvalues, and Eu – to positive.
+By Proposition 2.1, v± satisfy (2.4). Hence λ = 0 is an eigenvalue with multiplicity
+dimEs(Q+) SEu(Q−) 1.
+∩ ≥
+Remark 4.1. If all eigenvalues of Q− are positive, and all eigenvalues of Q− are negative
+(fully overcompressive shock), then for any nonzero v− Rn, setting v+ = Sv− we get an
+∈
+eigenfunction. Thus λ = 0 is an eigenvalue of multiplicity n, as it should be.
+From now on we consider nonzero eigenvalues with Reλ 0.
+≥
+Lemma 4.1. Let Reλ 0. Then there exist unique matrices P±(λ), analytically depending on
+≥
+λ, such that Reσ > 0 for all σ SpecP± and
+∓ ∈
+(P±)2 P±Q± λI = 0. (4.2)
+− −
+10
+
+[PAGE 11]
+Proof. Since Q± are symmetric, there exist matrices T SO(n) such that
+±
+∈
+Q± = T−1diag(h±,...,h±)T , h± = 0.
+± 1 n ± j 6
+Then P± = T−1diag(σ±,...,σ±)T , where
+± 1 n ±
+σ2 h±σ λ = 0. (4.3)
+− j −
+AsprovedinSection6.1,ifReλ 0,theseequationshaveuniquesolutionsσ± with Reσ± > 0,
+≥ j ∓ j
+and they analytically depend on λ in the right half plane:
+1
+σ± = h± (h±)2+4λ . (4.4)
+j 2 j ∓ j
+(cid:16) q (cid:17)
+The value of the root must be taken with Re√ > 0.
+·
+For large λ , the matrices P± are given by
+| |
+1
+P±(λ) = √λI + Q±+O(λ −1/2), (4.5)
+∓ 2 | |
+where √λ is the branch of root with Re√λ 0 for Reλ 0.
+≥ ≥
+If the shock is fully overcompressive, i.e. h± > 0, then for small λ,
+∓ j
+P±(λ) = Q±+λ(Q±)−1+O(λ 2). (4.6)
+| |
+Lemma 4.2. For Reλ 0, λ = 0, solutions of the eigenvalue problem (4.1) have the form
+≥ 6
+v(ξ) =eξP− v−, z(ξ) = eξP− z0, ξ < 0,
+v(ξ) = eξP+ v+, z(ξ) = eξP+ z0, ξ > 0,
+where
+P±z0 = λv±, v+ = Sv−. (4.7)
+Proof. As in the proof of Lemma 4.1, we may assume that the matrices Q± are diagonal. Then
+for the components of v(ξ) we obtain the equations
+v′′ h±v′ λv = 0, ξ > 0.
+j − j j − j ∓
+Since we need a solution with v±( ) = 0, we must take the root σ = σ± of equation (4.3)
+±∞ j
+with Reσ > 0. Then
+∓
+±
+v j (ξ) = eξσ j ± v j ±, z j (ξ)= λeξ σ σ ± j v j ± , ∓ ξ > 0.
+j
+Thus v± = λ−1σ±z0.
+j j j
+By (4.7), the spaces (2.8) are given by
+E±(λ) = v =
+v±
+:z0 = λP±−1 v± .
+z0
+(cid:18) (cid:19)
+n o
+If λ = 0, Reλ 0, is an eigenvalue of the spectral problem, then by (4.7) the corresponding
+6 ≥
+z0 = 0 must satisfy the equation
+6
+P+z0 = SP−z0.
+We obtain
+11
+
+[PAGE 12]
+Proposition 4.1. λ = 0, Reλ 0, is an eigenvalue iff
+6 ≥
+D(λ) = det(P+(λ) SP−(λ)) = 0. (4.8)
+−
+Remark4.2. D(λ)isananalog of theEvansfunction (λ)[5]forpiece-wiselinearvectorfields.
+D
+However, they are slightly different: (λ) has a zero at λ = 0, while in D(λ) this degeneracy is
+D
+removed.
+Remark 4.3. For given Q± and S equations (4.2) and (4.8) can be rewritten as a system of
+polynomial equations in 2n+1 variables σ±, λ. The number of complex solutions is given by
+j
+Bezout’s theorem. However conditions Reσ± > 0, Reλ 0, decrease the number of possible
+∓ j ≥
+solutions.
+Equation (4.5) implies
+Lemma 4.3. As λ + , Reλ 0, we have
+| | → ∞ ≥
+D(λ) = ( √λ)n c+O(λ −1/2) , c = det(I +S)> 0.
+− | |
+(cid:0) (cid:1)
+4.1 Proof of Theorem 1
+From now on we assume u R2, then Σ is a line. Rotating the coordinate system, we may
+∈
+assume Σ = u =0 and n = (0,1). Then the matrix S in (2.4) is given by
+2
+{ }
+1 α
+fˆ+ fˆ− fˆ+
+S = , α = 1 − 1 , β = 2 . (4.9)
+0 β fˆ− fˆ−
+(cid:18) (cid:19) 2 2
+Consider the simple case when n is an eigenvector for both Q±, then
+Q± = diag(h±,h±), P± = diag(σ±,σ±), Reσ±(λ) > 0. (4.10)
+1 2 1 2 ∓ j
+For overcompressive shocks we have h− > 0 and h+ < 0, while for Lax shocks h−h− < 0 and
+j j 1 2
+h+ < 0. Overcompressive shocks appear in families, see Figure 1, while for Lax shocks there is
+j
+a unique heteroclinic.
+The next proposition implies Theorem 1.
+Proposition 4.2. If n is an eigenvector for both Q±, then for all heteroclinics joining u− and
+u+, there are no eigenvalues of the spectral problem with Reλ 0 except λ = 0. The shock is
+≥
+spectrally stable.
+Proof. By (4.8),
+σ+ σ− ασ−
+D(λ) = 1 − 1 − 2 = (σ+ σ−)(σ+ βσ−). (4.11)
+0 σ+ βσ− 1 − 1 2 − 2
+(cid:12) 2 − 2 (cid:12)
+(cid:12) (cid:12)
+(cid:12) (cid:12)
+Since β > 0, we have
+(cid:12) (cid:12)
+Re(σ+ σ−)< 0, Re(σ+ βσ−)< 0.
+1 − 1 2 − 2
+Hence D(λ) = 0. For Lax or undercompressive shocks λ = 0 is a simple eigenvalue, and for
+6
+overcompressive shocks a double one.
+12
+
+[PAGE 13]
+4.2 Overcompressive shocks
+In this section we consider overcompressive shocks. Then
+a c
+Q± = ± ± ,
+c b
+± ±
+(cid:18) (cid:19)
+where
+a > 0, b > 0, detQ± = a b c2 > 0.
+∓ ± ∓ ± ± ± − ±
+Heteroclinics γ = γ appear in families determined by the break point γ (0) = w = (s,0) Σ.
+s s
+∈
+Then
+fˆ± = Q±w Q±u±
+−
+has components
+fˆ± = (s u±)c b u±, fˆ± = (s u±)a c u±.
+2 − 1 ± − ± 2 1 − 1 ± − ± 2
+Admissible values of s are such that fˆ± > 0. Then
+2
+fˆ−β = sc b u+ c u+, (4.12)
+2 + − + 2 − + 1
+fˆ−α = s(a a )+a u− a u++c u− c u+. (4.13)
+2 + − − − 1 − + 1 − 2 − + 2
+Lemma 4.4.
+fˆ−D(0) = Λ(u−,u+) := A (u+ u−)+A (u+ u−), (4.14)
+2 1 1 − 1 2 2 − 2
+where
+A = c detQ+ c detQ−, A = b detQ+ b detQ−. (4.15)
+1 − + 2 − +
+− −
+Thus A > 0, while A may have any sign.
+2 1
+The proof is a direct computation:
+a a αc c c αb
+D(0) = det(Q+ SQ−)= + − − − − + − − − −
+− c + βc − b + βb −
+(cid:12) − − (cid:12)
+(cid:12) (cid:12)
+= α(c
++
+b
+−
+c
+−
+b
++
+)+β(cid:12) c
+−
+(c
++
+c
+−
+) b
+−
+(a
++
+a
+−
+) +(a(cid:12)+ a
+−
+)b
++
+(c
++
+c
+−
+)c
++
+.
+− (cid:12) − − − (cid:12) − − −
+Substituting α and β from (4.12) (cid:0) –(4.13), we see that the ter (cid:1) ms in fˆ−D(0) with s cancel, and
+2
+we obtain (4.14).
+Note that fˆ−D(0) has the same value for all heteroclinics joining u− and u+. We obtain
+2
+fˆ−D(λ)= sF(λ)+G(λ), F(0) = 0, G(0) = Λ(u−,u+). (4.16)
+2
+Corollary 4.1. If Λ(u−,u+) < 0, then for every heteroclinic γ joining u− and u+, the corre-
+s
+sponding spectral problem has an eigenvalue λ > 0, and hence the shock is spectrally unstable.
+Indeed, then D(0) < 0 and D(+ )= + by (4.5).
+∞ ∞
+Corollary 4.2. If Λ(u−,u+)> 0,2 loss of spectral stability with real λ crossing 0 is impossible.
+Asschanges, lossofstabilityofγ mayhappen onlywhenapairofcomplex conjugateeigenvalues
+s
+crosses the imaginary axis.
+2This holds, for example, if u+ =u−.
+1 1
+13
+
+[PAGE 14]
+4.3 Proof of Theorem 2
+Consider the simplest nontrivial case: n is an eigenvector for Q− but not for Q+. Let Q± be as
+in (3.4)–(3.5). Then we have fˆ− = h−u− > 0 and
+2 − 2 2
+fˆ+ = (s u+)c b u+, c > 0,
+2 − 1 + − + 2 +
+is positive for s as in (3.6). Only for such values of s there exists a heteroclinic γ passing
+s
+through w = (s,0), see Figure 1.
+In (4.15) we have
+A = c h−h− < 0, A = h−h+h+ b h−h− > 0.
+1 − + 1 2 2 2 1 2 − + 1 2
+Hence for
+h−h+h+ b h−h−
+u+ u− > χ = 2 1 2 − + 1 2 ,
+1 − 1 c h−h−
++ 1 2
+we have Λ(u−,u+)< 0, and then by Corollary 4.1 all heteroclinics γ are unstable shocks. This
+s
+proves the first statement of Theorem 2. For u+ u− < χ, we have Λ(u−,u+) < 0.
+1 − 1
+Let σ± be as in (4.4). Then
+j
+σ− 0 A C
+P− = 1 , P+ = + + ,
+0 σ− C B
+(cid:18) 2 (cid:19) (cid:18) + + (cid:19)
+where
+A = σ+cos2θ+σ+sin2θ, B = σ+cos2θ+σ+sin2θ, C = (σ+ σ+)sinθcosθ.
++ 1 2 + 2 1 + 2 − 1
+We obtain
+A σ− C ασ−
+D(λ) = det(P+ SP−)= + − 1 + − 2
+− (cid:12) C + B + − βσ 2 − (cid:12)
+= αC + σ 2 − − βσ 2 −(A + (cid:12) (cid:12) (cid:12)− σ 1 −)+(A + − σ 1 −)B + − (cid:12) (cid:12) (cid:12) C + 2.
+By (4.12)–(4.13), the function F in (4.16) is given by
+F = (a h−)C σ− c (A σ−)σ−
++ − 1 + 2 − + + − 1 2
+= σ−sinθcosθ (h+cos2θ+h+sin2θ h−)(σ+ σ+)
+2 1 2 − 1 2 − 1
+(cid:16)
+(h+ h+)(σ+cos2θ+σ+sin2θ σ−) . (4.17)
+− 2 − 1 1 2 − 1
+(cid:17)
+For small λ we have
+σ± = h±+λ/h± +O(λ 2).
+j j j | |
+Substituting in (4.17) and performing simplifications, we obtain
+(h+ h+)(h− h+)(h− h+)sinθcosθ
+F′(0) = 2 − 1 1 − 2 1 − 1 < 0. (4.18)
+h+h−
+1 1
+Let 0 < ε = s−1 1. Then the equation
+≪
+sF(λ)+G(λ) = 0 F(λ)+εG(λ) = 0
+⇐⇒
+has a solution
+G(0)
+λ = ε +O(ε2) > 0.
+− F′(0)
+We obtain
+14
+
+[PAGE 15]
+Proposition 4.3. If u+ u− < χ, then for sufficiently large s > s the shock is spectrally
+1 − 1 0
+unstable: there exists a real eigenvalue λ =cs−1+O(s−2), c> 0.
+Corollary 4.3. Suppose h± and u± are fixed while θ > 0 is small enough. Then there exist
+j
+s < s < s such that for s < s < s the shock is stable. For s = s a pair of complex
+0 1 2 0 1 1
+eigenvalues λ = µ(s) iω(s) crosses the imaginary axis: µ(s) < 0 for s δ < s < s , and
+± 1 1
+± −
+µ(s )= 0, ω(s ) > 0. For s> s there exists a real eigenvalue λ = cs−1+O(s−2), c > 0.
+1 1 2
+Now Theorem 2 is proved.
+5 Proof of Theorem 3
+5.1 The curves γ± and γε
+Equations (1.4) can be solved explicitly. In particular, we obtain:
+0
+eκ×ξ
+2+eκ−ξ if ξ < 0, −
+0
+if ξ < 0,
+γ−(ξ) =  (cid:18)−
+0
+(cid:19) γ+(ξ) = 
+
+(cid:18)
+2+eκ+
+(cid:19)
+ξ
+ 
+  eν×ξ if ξ > 0,   −
+χ
+χeν+ξ if ξ > 0.
+(cid:18)− (cid:19) (cid:18) − (cid:19)
+ 
+To present expli  cit expressions for γε, we introduce som  e notation. We define ε× and two
+
+constants ξ− < ξ+ (in fact, we fix only the difference ξ+ ξ−) such that
+−
+ε× = ε (1+ε) ε −ν×/κ× , eκ×(ξ+−ξ−) = 1+ε (5.1)
+− 1+ε ε
+(cid:16) (cid:17)
+Then by a direct computation we obtain:
+0
+2+eκ−(ξ−ξ−) if ξ
+≤
+ξ−,
+
+
+(cid:18)−
+ε
+εeκ×(ξ−ξ−)
+(cid:19)
+γε(ξ) =   
+ ε (
+− 1+ε)eν×(ξ−ξ−) if ξ−
+≤
+ξ
+≤
+ξ+,
+
+  (cid:18) − 2+eκ+(ξ−ξ+) (cid:19)
+− if ξ+ ξ.
+ χ (χ
+ε×)eν+(ξ−ξ+)
+≤
+
+  (cid:18) − − (cid:19)
+
+The curve γε is piece-wi   se smooth: γε′(ξ) is discontinuous at ξ = ξ±.
+5.2 Operator L
+v(ξ)
+We put v = . Then the spectral problem (1.7) takes the form Lv = 0, where for ξ = ξ±,
+z(ξ) 6
+(cid:18) (cid:19)
+Q∗ I
+L = ∂ Q∗, Q∗ = ,
+ξ − λ λ λI 0
+(cid:18) (cid:19)
+where equals , , or +. The passage through ξ± is performed with the help of Proposition
+∗ − ×
+2.1:
+∂ Q− if ξ < ξ− 0,
+ξ − λ −
+v(ξ− +0) = S−v(ξ− 0),
+
+−
+L =  ∂ Q× if ξ−+0< ξ <ξ+ 0,
+   ξ − λ −
+  S+v(ξ+ +0) = v(ξ+ 0),
+−
+∂ Q+ if ξ++0 < ξ,
+   ξ − λ
+
+
+
+
+15
+
+[PAGE 16]
+where
+S± 0 1 εκ×/κ− (1+ε)κ×/κ+ 0
+S± = , S− = − , S+ = − .
+0 I 0 (1+ε)ν×/κ− (χν++ε♭ν×)/κ+ 1
+(cid:18) (cid:19) (cid:18) − (cid:19) (cid:18) (cid:19)
+The number ε♭ is defined by
+ε♭ν× = ε×ν++(ε× ε)ν×.
+− −
+The 2 2 matrices S± should be computed with the help of (2.5)–(2.6). It is important to
+×
+note that the operator S+ maps v(ξ+ +0) to v(ξ+ 0), not vise versa. Because of this S+ is
+−
+the inverse of the matrix determined by (2.6).
+First, we compute S−. Then Σ = u = 1 and n = (0,1). Then
+2
+{ − }
+0 0
+fˆ− = Q− u− = ,
+1 − κ−
+(cid:18)(cid:18)− (cid:19) (cid:19) (cid:18) (cid:19)
+0 0 εκ×
+∆f = Q× u×ε Q− u− = .
+1 − − 1 − − (1+ε)ν× κ−
+(cid:18)(cid:18)− (cid:19) (cid:19) (cid:18)(cid:18)− (cid:19) (cid:19) (cid:18) − (cid:19)
+By using (2.5) we obtain S−.
+To compute S+, we take n = ( 1,0). Then
+−
+1 (1+ε)κ×
+fˆ− = Q× − u×ε = − ,
+ε× − (ε× ε)ν×
+(cid:18)(cid:18) (cid:19) (cid:19) (cid:18) − (cid:19)
+1 κ++(1+ε)κ×
+∆f = Q+ − u+ fˆ− = .
+ε× − − (ε× χ)ν+ (ε× ε)ν×
+(cid:18)(cid:18) (cid:19) (cid:19) (cid:18) − − − (cid:19)
+We have: S+ = S−1, where S satisfies (2.6):
+κ+/((1+ε)κ×) 0 −1 (1+ε)κ×/κ+ 0
+S+ = − = − .
+(χν++ε♭ν×)/((1+ε)κ×) 1 (χν++ε♭ν×)/κ+ 1
+(cid:18) (cid:19) (cid:18) (cid:19)
+5.3 Eigenfunction of L
+v(ξ)
+Let v = be an eigenfunction of L with eigenvalue λ, Reλ > 0. We assume that λ is
+z(ξ) | |
+(cid:18) (cid:19)
+small.
+5.3.1 The function v for ξ < ξ− and ξ > ξ+
+The ODE system ∂ v Q−v = 0 splits into two linear systems with constant coefficients:
+ξ − λ
+v′ = ν−v +z , z′ = λv , v′ = κ−v +z , z′ = λv .
+1 1 1 1 1 2 2 2 2 2
+The corresponding characteristic equations are
+σ2 ν−σ λ = 0, σ2 κ−σ λ = 0. (5.2)
+1 − 1 − 2 − 2 −
+The condition v( ) = 0 imposes the restrictions Reσ > 0 and Reσ > 0. We have the
+1 2
+±∞
+following obvious lemma (see also Section 6.1)
+Lemma 5.1. If Reλ > 0 and λ is small then any equation (5.2) has a unique solution with
+| |
+positive real part:
+σ− = λ/ν−+O(λ2), σ− = κ−+λ/κ− +O(λ2). (5.3)
+1 − 2
+16
+
+[PAGE 17]
+Therefore for ξ < ξ−,
+v(ξ) = (cid:18) a a 1 2 e e σ σ 1 2 − − ( ( ξ ξ − − ξ ξ − − ) ) (cid:19) , z(ξ) = (cid:18) a a 2 1 ( ( σ σ 2 1 − − − − κ ν − −) ) e e σ σ 1 2 − − ( ( ξ ξ − − ξ ξ − − ) ) (cid:19) ,
+where a and a are arbitrary constants.
+1 2
+Analogously the system ∂ v Q+v = 0 splits into two linear systems
+ξ − λ
+v′ = κ+v +z , z′ = λv , v′ = ν+v +z , z′ = λv .
+1 1 1 1 1 2 2 2 2 2
+The corresponding characteristic equations are
+σ2 κ+σ λ = 0, σ2 ν+σ λ = 0. (5.4)
+1 − 1 − 2 − 2 −
+The condition v( ) = 0 implies Reσ < 0 and Reσ < 0.
+1 2
+±∞
+Lemma 5.2. If Reλ > 0 and λ is small, then any equation (5.4) has a unique solution with
+| |
+negative real part:
+σ+ = κ+ +λ/κ+ +O(λ2), σ+ = ν++λ/ν+ +O(λ2). (5.5)
+1 2
+Therefore for ξ > ξ+,
+v(ξ) = b 1 eσ 1 +(ξ−ξ+) , z(ξ) = b 1 (σ 1 + − κ+)eσ 1 +(ξ−ξ+) ,
+b 2 eσ 2 +(ξ−ξ+) ! b 2 (σ 2 + − ν+)eσ 2 +(ξ−ξ+) !
+where b and b are arbitrary constants.
+1 2
+Corollary 5.1.
+v(ξ− 0) = a, z(ξ− 0) = (P− Q−)a, v(ξ+ +0) = b, z(ξ+ +0) = (P+ Q+)b,
+− − − −
+a b σ± 0
+a = 1 , b = 1 , P± = 1 .
+a b 0 σ±
+(cid:18) 2 (cid:19) (cid:18) 2 (cid:19) (cid:18) 2 (cid:19)
+5.3.2 The function v for ξ = ξ−+0 and ξ = ξ+ 0
+−
+We put A= v(ξ− +0), B = v(ξ+ 0). Then
+−
+a S− b S+
+A= S− = a, B = S+ = b.
+(σ− Q−)a P− Q− (P+ Q+)b P+ Q+
+(cid:18) − (cid:19) (cid:18) − (cid:19) (cid:18) − (cid:19) (cid:18) − (cid:19)
+5.3.3 The function v for ξ− < ξ < ξ+
+In the interval (ξ−,ξ+) the function v satisfies the equation ∂ v Q×v = 0. This equation
+ξ − λ
+splits into two systems
+v′ = κ×v +z , z′ = λv , v′ = ν×v +z , z′ = λv .
+1 1 1 1 1 2 2 2 2 2
+Characteristic polynomials are
+σ×2 κ×σ× λ = 0, σ×2 ν×σ× λ = 0.
+1 − 1 − 2 − 2 −
+17
+
+[PAGE 18]
+For small λ the roots are
+| |
+λ λ
+σ× = +O(λ2), σ× = κ× +O(λ), σ× = +O(λ2), σ× = ν×+O(λ). (5.6)
+11 −κ× 12 21 −ν× 22
+Consider the linear transformation T which diagonalizes Q×:
+λ
+σ× 0 1 0
+11
+0 σ× 0 1
+TQ× λ T−1 = D λ := diag(σ 1 × 1 ,σ 2 × 1 ,σ 1 × 2 ,σ 2 × 2 ), T =  σ× 0 21 1 0 .
+12
+ 0 σ× 0 1 
+ 22 
+ 
+The equation Lv = 0 is equivalent to B =
+e(ξ+−ξ−)Q×
+λA. In more detail,
+S+
+b =
+e(ξ+−ξ−)Q×
+λ
+S−
+a.
+P+ Q+ P− Q−
+(cid:18) − (cid:19) (cid:18) − (cid:19)
+a
+This equation can be written as Θ = 0, where the 4 4 matrix Θ has the form
+0 b × 0
+(cid:16) (cid:17)
+e(ξ+−ξ−)Q×
+λ
+S−
+,
+S+
+.
+P− Q− − P+ Q+
+(cid:18) (cid:18) − (cid:19) (cid:18) − (cid:19)(cid:19)
+a
+The equation Q× = T−1 T implies Θ = 0, where
+λ D λ b
+(cid:18) (cid:19)
+Θ = TΘ =
+e(ξ+−ξ−)DλT
+S−
+, T
+S+
+.
+0 P− Q− − P+ Q+
+(cid:18) (cid:18) − (cid:19) (cid:18) − (cid:19)(cid:19)
+5.3.4 Computation of Θ
+We put
+E
+=e(ξ+−ξ−)Dλ
+= diag(E ,E ,E ,E ).
+11 21 12 22
+Then by (5.1) and (5.6)
+E 11 = e(ξ+−ξ−)σ 1 × 1 = eO(λ|logε|),
+E 21 = e(ξ+−ξ−)σ 2 × 1 = eO(λ|logε|),
+E 12 =
+e(ξ+−ξ−)σ
+1
+×
+2 =
+1+ε
+1+O(λ logε) ,
+ε | |
+E 22 =
+e(ξ+−ξ−)σ
+2
+×
+2 =
+1+(cid:0)ε ν×/κ×
+1+O(
+(cid:1)
+λ logε) =
+ε
+−
+ε×
+1+O(λ logε) .
+ε | | 1+ε | |
+(cid:16) (cid:17)
+(cid:0) (cid:1) (cid:0) (cid:1)
+Hence E and E are close to 1, E is approximately 1/ε, and E is small.
+11 21 12 22
+We have
+σ× 0 1 0 1 εκ×/κ−
+11 −
+S− 0 σ× 0 1 0 (1+ε)ν×/κ−
+T =  21  − 
+P− Q− σ× 0 1 0 σ− ν− 0
+(cid:18) − (cid:19) 12 1 −
+ 0 σ× 0 1 0 σ− κ− 
+ 22  2 − 
+ σ× +σ− ν− εσ×κ×/κ− 
+11 1 − − 11
+0 (1+ε)σ×ν×/κ− +σ− κ−
+=  − 21 2 − .
+σ× +σ− ν− εσ×κ×/κ−
+12 1 − − 12
+ 0 (1+ε)σ×ν×/κ− +σ− κ−
+ − 22 2 − 
+ 
+18
+
+[PAGE 19]
+and
+σ× 0 1 0 (1+ε)κ×/κ+ 0
+11 −
+S+ 0 σ× 0 1 (χν+ +ε♭ν×)/κ+ 1
+T =  21  
+P+ Q+ σ× 0 1 0 σ+ κ+ 0
+(cid:18) − (cid:19) 12 1 −
+ 0 σ× 0 1 0 σ+ ν+
+ 22  2 − 
+ (1+ε)σ×κ×/  κ+ +σ+ κ+ 0 
+− 11 1 −
+σ×(χν+ +ε♭ν×)/κ+ σ× +σ+ ν+
+=  21 21 2 − .
+(1+ε)σ×κ×/κ+ +σ+ κ+ 0
+− 12 1 −
+ σ×(χν+ +ε♭ν×)/κ+ σ× +σ+ ν+
+ 22 22 2 − 
+ 
+a 0 κ+
+Proposition 5.1. The vector , a = , b = lies in the kernel of Θ .
+b κ− (ε× χ)ν+ | λ=0
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) − (cid:19)
+This can be checked by a direct computation. However this is a general fact, see Remark
+1.2.
+5.3.5 Completion of the proof of Theorem 3
+By (5.3), (5.5), and (5.6) we obtain Θ = Θ +Θ , where
+1 2
+ν− ελ 2+ελ 0
+− κ− − κ+
+ 0 (2+ε)λ χν++ε♭ν× λ 1 1 λ
+Θ = κ− ν×κ+ ν× − ν+ ,
+1   1+ ε ε(κ× − ν−) − κ×2 κ ( − 1+ε) (1+ κ ε) + κ×2 (cid:0) 0 (cid:1)  
+
+ 0
+ν×2(ε−ε×)
++ λ
+(χν++ε♭ν×)
+ν× ν×
+
+
+ − κ− κ− − κ+ − 
+ O(λ logε) O(ελ2 logε) O(λ2) 0 
+| | | |
+0 O(λ2 logε) O(λ2) O(λ2)
+Θ 2 =  O(λε−1 logε) O(λ | logε) | O(λ) 0 .
+| |
+ 0 (ε ε×)O(λ logε)+O(λ2) O(λ) O(λ)
+ − | | 
+ 
+Proposition 5.2. Suppose 2ν×+χ < 0. Then forsufficiently small ε> 0 the equation detΘ = 0
+has a positive solution
+ν−κ×2 (2ν× +χ)
+λ(ε) = ε+o(ε). (5.7)
+4ν×(κ× ν−)
+−
+Proof. Let
+κ+κ−
+d(ε,λ) = detΘ.
+(1+ε)ν×λ
+Then d = d +d , where
+1 2
+κ× ν−
+d = ν−+O(λ logε) det(Φ +Ψ ), d = − +O(λε−1 logε) det(Φ +Ψ ).
+1 1 1 2 2 2
+− | | ε | |
+(cid:16) (cid:17) (cid:16) (cid:17)
+19
+
+[PAGE 20]
+The matrices Φ ,Φ ,Ψ ,Ψ are as follows:
+1 2 1 2
+2+ε
+χν++ε♭ν×
+1 1
+ν× ν×
+−
+ν+
+Φ 1 =  κ×2 κ×2 0  ,
+−
+ν×(ε ε×)+ λ (χν++ε♭ν×) 1
+− −
+ν×
+− − 
+ 
+O(λ logε) O(λ) O(λ)
+| |
+Ψ = O(λlogε) O(λ) 0 ,
+1
+ 
+(ε ε×)O(λ logε)+O(λ2) O(λ) O(λ)
+− | |
+ 
+ελ (2+ε)λ 0
+−
+Φ 2 =  2+ε χν+ ν + × ε♭ν× ν 1 × − ν 1 + ,
+ν×(ε ε×)+ λ (χν++ε♭ν×) 1
+− −
+ν×
+− − 
+ O(ελ2 logε) O(λ2) 0 
+| |
+Ψ = O(λ logε) O(λ) O(λ) .
+2
+ | | 
+(ε ε×)O(λ logε)+O(λ2) O(λ) O(λ)
+− | |
+ 
+We obtain by a direct computation:
+χ κ× ν−
+d = ν−κ×2 2+ + , d = 4λ − (1+ ), = O(ε+ε× +ε♭)+O(λ logε).
+1 ν× O 2 − ε O O | |
+(cid:16) (cid:17)
+Therefore by the implicit function theorem the equation d = 0 has a solution of the form
+(5.7).
+Now Theorem 3 is proved.
+6 Appendix
+6.1 Quadratic inequalities
+For any real h = 0 we define
+6
+− = λ C :h2Reλ < (Imλ)2 , + = λ C :h2Reλ > (Imλ)2 . (6.1)
+Ph { ∈ − } Ph { ∈ − }
+Lemma 6.1. (1). Suppose h< 0. Then the polynomial p (σ) = σ2 hσ λ has
+h
+− −
+• no roots with Reσ > 0 for λ −,
+∈ Ph
+• one root with Reσ > 0 for λ +.
+∈ Ph
+(2). Suppose h >0. Then the polynomial p (σ) = σ2 hσ λ has
+h
+− −
+• one root with Reσ > 0 for λ +,
+∈ Ph
+• two roots with Reσ > 0 for λ −.
+∈ Ph
+Proof. (1). Sum of the roots equals h < 0. Therefore at most one root has positive real part.
+Suppose such a root σ = α+iβ exists. Then
+λ = (α+iβ)2 h(α+iβ) = (α+iβ h/2)2 h2/4.
+− − −
+The domain λ C :λ = (α+iβ h/2)2 h2/4, α> 0, β R coincides with +.
+{ ∈ − − ∈ } Ph
+20
+
+[PAGE 21]
+(2). Sum of the roots equals h > 0. Therefore at least one root has positive real part.
+Suppose there are two such roots. This happens if both of them have the form σ = α+ iβ,
+0 < α < h. Then λ belongs to the domain
+λ C :λ = (α+iβ h/2)2 h2/4, 0 < α< h, β R .
+{ ∈ − − ∈ }
+This domain coincides with −.
+Ph
+Lemma 6.2. (1). Suppose h< 0. Then the polynomial p (σ) = σ2 hσ λ has
+h
+− −
+• one root with Reσ < 0 for λ +,
+∈ Ph
+• two roots with Reσ < 0 for λ −.
+∈ Ph
+(2). Suppose h >0. Then the polynomial p (σ) = σ2 hσ λ has
+h
+− −
+• no roots with Reσ < 0 for λ −,
+∈ Ph
+• one root with Reσ > 0 for λ +.
+∈ Ph
+Proof. If σ ,σ are roots of p then p has the roots σ , σ . This reduces Lemma 6.2 to
+1 2 h −h 1 2
+− −
+Lemma 6.1.
+6.2 Proof of Proposition 2.1
+Forsimplicitywewriteavectoru Rn asu = (u ,u ),u Rn−1,u R,andletΣ = u = 0 .
+1 2 1 2 2
+∈ ∈ ∈ { }
+Then U = 0 < u < µ and equation (2.2) becomes
+µ 2
+{ }
+fµ(u) = φ(u /µ)f−(u)+(1 φ(u /µ))f+(u).
+2 2
+−
+First consider the trajectory γµ(ξ) of γ′ =fµ(γ) crossing Σ at γµ(0) = w = (w ,0).
+1
+Lemma 6.3. γµ(ξ) crosses the layer U for 0 <ξ < µa, where
+µ
+1 dy
+a(µ) = +O(µ), fˆ± = f(w ,0).
+Z0
+φ(y)fˆ
+2
+++(1
+−
+φ(y))fˆ
+2
+− 1
+For 0 < ξ < µa, we have
+y dx
+γµ(ξ) = (w0+O(µ),µΦ−1(µξ)+O(µ2)), Φ(y)=
+1 Z0 φ(x)fˆ 2 + +(1 − φ(x))fˆ 2 −
+Proof. After the change of variables
+u = µy, 0 < y < 1, ξ = µs,
+2
+in U , the system u′ = fµ(u) becomes
+µ
+du
+1 = µφ(y)f+(u ,µy)+µ(1 φ(y))f−(u ,µy)= O(µ),
+ds 1 1 − 1 1
+dy
+= φ(y)f+(u ,µy)+(1 φ(y))f−(u ,µy) = φ(y)f+(u ,0)+(1 φ(y))f−(u ,0)+O(µ).
+ds 2 1 − 2 1 2 1 − 2 1
+Hence on a finite s-interval, u = w +O(µ) and
+1 1
+dy
+= φ(y)fˆ++(1 φ(y))fˆ−+O(µ), fˆ± = f±(w ,0), y(0) = 0.
+ds 2 − 2 i i 1
+21
+
+[PAGE 22]
+It remains to separate the variables.
+Proof of Proposition 2.1. Consider the smoothed spectral problem (2.3). We have ∂fµ =
+(∂ fµ,∂ fµ), where
+1 2
+∂ fµ = φ(y)∂ f+(u ,µy)+(1 φ(y))∂ f−(u ,µy),
+1 1 1 1 1
+−
+∂ fµ = φ(y)∂ f+(u ,µy)+(1 φ(y))∂ f−(u ,µy)+µ−1φ′(y)(f+(u ,µy) f−(u ,µy))
+2 2 1 2 1 1 1
+− −
+Let v = (v ,v ). System (2.3) takes the form
+1 2
+dz
+= µλv, 0 s a,
+ds ≤ ≤
+dv
+= µz+µ φ(y)∂ f+(u ,µy)+(1 φ(y))∂ f−(u ,µy) v
+1 1 1 1 1
+ds −
++µ(cid:0) φ(y)∂ f+(u ,µy)+(1 φ(y))∂ f−(u ,µy(cid:1)) v
+2 1 2 1 2
+−
++φ′(y)(f+(u ,µy) f−(u ,µy))v
+(cid:0) 1 1 2 (cid:1)
+−
+= φ′(y)(fˆ+ fˆ−)v +O(µ).
+2
+−
+Hence for 0 s a,
+≤ ≤
+dv
+z(s) = z(0)+O(µ), = φ′(y)∆fv +O(µ).
+2
+ds
+We use y as an independent variable:
+dv φ′(y)∆fv
+2
+= +O(µ), 0 y 1,
+dy φ(y)fˆ+ +(1 φ(y))fˆ− ≤ ≤
+2 − 2
+Then pass to the independent variable φ:
+dv ∆fv
+2
+= +O(µ), 0 φ 1.
+dφ φfˆ++(1 φ)fˆ− ≤ ≤
+2 − 2
+In the first approximation
+dv ∆f v dv ∆f v
+1 1 2 2 2 2
+= , = . (6.2)
+dφ φfˆ++(1 φ)fˆ− dφ φfˆ++(1 φ)fˆ−
+2 − 2 2 − 2
+First solve the second equation:
+φfˆ++(1 φ)fˆ−
+lnv lnv (0) = ln(φfˆ++(1 φ)fˆ−) lnf−, v = 2 − 2 v (0).
+2 − 2 2 − 2 − 2 2 fˆ− 2
+2
+From the first equation (6.2),
+∆f
+1
+v v (0) = φ v (0), 0 φ 1.
+1 − 1 fˆ− 2 ≤ ≤
+2
+Let v− = v(0), v+ = v , then
+φ=1
+|
+fˆ+ ∆f ∆f
+v+ = 2 v−, v+ = v− + 1 v−, v+ = v−+ v−.
+2 fˆ− 2 1 1 fˆ− 2 fˆ− 2
+2 2 2
+Proposition 2.1 is proved.
+22
+
+[PAGE 23]
+Acknowledges
+The work of S. Bolotin work was performed at the Steklov International Mathematical Center
+and supported by the Ministry of Science and Higher Education of the Russian Federation
+(agreement no. 075-15-2025-303). The work of D. Treschev was supported by the Russian
+Science Foundation under grant no. 25-11-00114. S. Bolotin worked on Sections 2, 4, 6, and
+D. Treschev on Sections 1, 3, 5.
+References
+[1] C. Chicone, Quadratic gradients on the plane are generically Morse-Smale. J. Differ. Eq.
+33 (1979), 159–166.
+[2] A. Chugainova and D. Treschev, Waves, structures, and the Riemann problem for a hyper-
+bolic system of conservation laws. arXive http://arxiv.org/abs/2510.02070.
+[3] A.P. Chugainova and R.R. Polekhina, Admissibility of discontinuities in the solutions of a
+hyperbolic2 2systemofconservationlaws,InternationalJournalofNon-LinearMechanics,
+×
+178 (2025), 105174.
+[4] V.I. Erofeev and A.T. Il’ichev, Instability of supersonic solitary waves in a generalized
+elastic electrically conductive medium, Contin. Mech. Thermodin., 35 (2023), 2313–2323.
+[5] J.W.Evans,Nerveaxonequations: I.Linearapproximations.Ind.Univ.Math.J.21(1972),
+877–885.
+[6] R. A. Gardner and K. Zumbrun, The gap lemma and geometric criteria for instability of
+viscous shock profiles, Comm. Pure Appl. Math., 51 (1998), 797–855.
+[7] J. Goodman, Nonlinear asymptotic stability of viscous shock profiles for conservation laws,
+Arch. Ration. Mech. Anal., 95 (1986), 325–344.
+[8] P. Howard and K. Zumbrun, Stability of undercompressive shock profiles, J. Differential
+Equations 225 (2006), 308–360.
+[9] A.M. Il’in and O.A. Oleinik, Asymptotic behavior of solutions of the Cauchy problem for
+some quasi-linear equations for large values of the time. Mat. Sb. (N.S.) 51(93) (1960),
+191–216.
+[10] T.-P. Liu, Pointwise convergence to shock waves forviscous conservation laws. Comm.Pure
+Appl. Math. 50 (1997), 1113–1182.
+[11] T.-P. Liu and K. Zumbrun, Nonlinear stability of an undercompressive shock for complex
+Burgers equation. Comm. Math. Phys., 168 (1995), 163–186.
+[12] T.-P. Liu and K. Zumbrun, On nonlinear stability of general undercompressive viscous
+shock waves. Comm. Math. Phys., 174 (1995), 319–345.
+[13] A. Matsumura and K. Nishihara, On the stability of travelling wave solutions of a one-
+dimensional model system for compressible viscous gas. Japan J. Appl. Math., 2 (1985),
+17–25.
+23
+
+[PAGE 24]
+[14] D.H. Sattinger, On the stability of waves of nonlinear parabolic systems. Adv. Math., 22
+(1976), 312–355.
+[15] K. Zumbrun and P. Howard, Pointwise semigroup methods and stability of viscous shock
+waves, Indiana Univ. Math. J., 47 (1998), 741–871.
+[16] K. Zumbrun, Stability and dynamics of viscous shock waves. In: Bressan, A., Chen, GQ.,
+Lewicka, M., Wang, D. (eds) Nonlinear Conservation Laws and Applications. The IMA
+Volumes in Mathematics and its Applications, vol 153. Springer, Boston, MA. (2011)
+24

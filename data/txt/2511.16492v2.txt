@@ -1,0 +1,2926 @@
+[PAGE 1]
+DEBORDERING CLOSURE RESULTS IN DETERMINANTAL AND PFAFFIAN IDEALS
+ANAKINDEYANDZEYUGUO
+Abstract. Oneimportantquestioninalgebraiccomplexityisunderstandingthecomplexityofpolyno-
+mialideals(Grochow,BulletinofEATCS131,2020). AndrewsandForbes(STOC2022)studiedthe
+determinantalidealsIdet generatedbyther×r minorsofn×mmatrices.Overfieldsofcharacteristic
+n,m,r
+zeroorofsufficientlylargecharacteristic,theyshowedthatforanynonzero f ∈ Idet ,thedetermi-
+n,m,r
+nantofa t×t matrixofvariableswith t =Θ(r1/3)isapproximatelycomputedbyaconstant-depth,
+polynomial-size f-oraclealgebraiccircuit,inthesensethatthedeterminantliesintheborderofsuch
+circuits.AnanalogousresultwasalsoobtainedforPfaffiansinthesamepaper.
+Inthiswork,wedebordertheresultofAndrewsandForbesbyshowingthatwhen f haspolynomial
+degree, the determinant is in fact exactly computed by a constant-depth, polynomial-size f-oracle
+algebraiccircuit.WefurtherestablishananalogousresultforPfaffianideals.
+Ourresultsareestablishedusingtheisolationlemma,combinedwithacarefulanalysisofstraightening-
+lawexpansionsofpolynomialsindeterminantalandPfaffianideals.
+1 Introduction
+Polynomial ideals naturally arise in many parts of algebraic complexity theory. Understanding
+their complexity is an important theme, with connections to polynomial identity testing, algebraic
+natural proofs, and proof complexity; see [Gro20] for a survey that explains such connections.
+Roughly speaking, the complexity of an ideal I under a given algebraic model (such as algebraic
+circuits or algebraic branching programs) is defined as the minimum complexity, in that model, of
+any nonzero polynomial f ∈I [Gro20]. Proving lower bounds for ideals is harder than for individual
+polynomials, since one must establish a bound for every nonzero f ∈ I rather than just a single
+polynomial. This motivates the search for a property of the following form: if an arbitrary nonzero
+f ∈ I is efficiently computable in a given model, then some polynomial from a distinguished set
+S={g ,...,g } (often a natural generating set of I or some related set with desirable properties) is
+1 k
+alsoefficientlycomputableinthegivenmodel. Inthisway,provinglowerboundsforarbitrarynonzero
+f ∈ I reduces to proving them for g ,...,g . We call such a property a closure result, by analogy
+1 k
+with closure under factorization in the principal ideal case. In short, closure results reduce the task
+AnakinDey,DepartmentofMathematics,TheOhioStateUniversity,dey.92@osu.edu
+ZeyuGuo,DepartmentofComputerScienceandEngineering,TheOhioStateUniversity,zguotcs@gmail.com.
+SupportedbyNSFCAREERawardCCF-2440926.
+5202
+voN
+12
+]CC.sc[
+2v29461.1152:viXra
+
+[PAGE 2]
+2 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+of showing hardness for all polynomials in I to proving hardness for a small set of distinguished
+polynomials.
+Connection with hitting set generators. Closure results for ideals are useful for constructing
+hitting set generators (HSGs), which are the algebraic-complexity analogs of pseudorandom genera-
+tors and can be used to derandomize polynomial identity testing (PIT). The idea is as follows: for
+s<n,weseekaHSG G:(cid:70)s →(cid:70)n againstafamilyC of n-variatepolynomials,meaningthat G hasthe
+property that for any nonzero polynomial f ∈C, we have f ◦G̸=0. Here, one should think of C as
+a family of “low-complexity” polynomials. Let I be the ideal of polynomials f satisfying f ◦G=0,
+also known as the vanishing ideal of G [HvMM24]. To show that G has the desired HSG property,
+it suffices to show that every nonzero f ∈ I has sufficiently high complexity so that no such f can
+belongtoC. Withaclosureresultfor I,thisreducestoprovinglowerboundsforthedistinguishedset
+of polynomials {g ,...,g }. This can be viewed as a particular way of implementing the “hardness
+1 k
+vs. randomness” paradigm of [NW94] in the setting of algebraic complexity.
+Principal ideals. The simplest polynomial ideals are the principal ideals, i.e., the ideals generated
+byasinglepolynomial g. Forsuchanideal I,anynonzero f ∈I isamultipleof g andquestionsmay
+be rephrased in the context of factorization. Thus, choosing S={g}, the closure result described
+above follows from the classical closure result under factorization, which states that if f is efficiently
+computable in a given model, then so are its factors. For the class VP, this property follows from
+Kaltofen’s work on polynomial factorization, which in particular showed that if f ∈(cid:70)[x ,...,x ] is a
+1 n
+polynomial of degree poly(n) computed by an algebraic circuit of size poly(n), then its factors also
+admit poly(n)-size algebraic circuits [Kal86; Kal87; Kal89]. Closure under factorization has also
+been studied, and in some cases established (or partially established), in more restricted models;
+see [Oli16; CKS19; BSV20; ST21; DSS22; Bha+25].
+Before moving to non-principal ideals, we recall some technical aspects of closure under factor-
+ization. Kaltofen’s result [Kal86; Kal87; Kal89] more generally states that if f ∈ (cid:70)[x ,...,x ] is
+1 n
+computed by an algebraic circuit of size s, then each factor g of f can be computed by an algebraic
+circuit of size poly(n,s,deg(f)). This polynomial dependence on deg(f) is not an obstacle when f
+has degree poly(n). However, if deg(f) is much larger than deg(g), then the bound poly(n,s,deg(f))
+maybetrivialand preventonefrom deducingmeaningfullowerboundsonthecomplexityof f from
+those of g.
+On the other hand, Bürgisser’s Factor Conjecture [Bür00, Conjecture 8.3] states that over a field
+of characteristic zero, if f is computed by an algebraic circuit of size s, then any factor g of f can
+be computed by an algebraic circuit of size poly(n,s,deg(g)) (rather than deg(f)). Although the
+conjecture remains open, partial results are known [Kal86; Bür00; Bür04; DSS22]. In particular,
+Bürgisser [Bür04] proved that the Factor Conjecture holds when standard circuit complexity is
+
+[PAGE 3]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 3
+replaced by border complexity (also known as approximative complexity). Specifically, Bürgisser
+showed that if f is computed by an algebraic circuit of size s, then any factor g of f is approximately
+computed by an algebraic circuit of size polynomial in n, s, and deg(g) over the function field (cid:70)(ϵ).
+The notion of approximate computation is defined as follows:
+Definition 1.1: We say that g ∈(cid:70)[x ,...,x ] is approximately computed by a circuit C over (cid:70)(ϵ)
+1 n
+if C computes some polynomial h∈(cid:70)(ϵ)[x ,...,x ], and h−g ∈ϵ·(cid:70)[[ϵ]][x ,...,x ], where (cid:70)[[ϵ]]
+1 n 1 n
+denotes the ring of formal power series in ϵ.
+In the settings where (cid:70)[ϵ][x ,...,x ] can be equipped with the Euclidean topology in a natural
+1 n
+way, such as (cid:70)=(cid:67) or (cid:82), this would imply that h→ g as ϵ(cid:55)→0. However, this does not mean that we
+couldjustsubstituteϵ byzeroin C andobtainacircuitexactlycomputing g,since C mayusescalars
+in (cid:70)(ϵ), such as 1/ϵ, that are not well-defined at ϵ=0.
+Non-principal ideals. Closure results for non-principal ideals were not directly studied until
+recently. In [Gro20], Grochow conjectured such a result for determinantal ideals. Specifically, he
+conjectured that for any nonzero f in the determinantal ideal I generated by the n × n minors of
+2 2
+an n×n symbolic matrix X =(x i,j ) 1≤i,j≤n , the computation of determinants (minors) reduces to the
+computationof f,althoughthedeterminantsizemaybepolynomiallysmallerthan n× n. Formally:
+2 2
+Conjecture 1.2 ([Gro20, Conjecture 6.3]): Let X be an n×n matrix of indeterminates and let I
+n
+be the ideal generated by the n × n minors of X. Then for every nonzero polynomial f ∈ I , there
+2 2 n
+is a constant-depth∗ algebraic circuit of size poly(n) with f-oracle gates that computes the m×m
+determinant for some m=n Θ(1).
+Remark: We note that Conjecture 1.2 asserts that the computation of m×m determinants reduces
+to that of f. The existence of such a reduction is formally stronger than a closure result, and we
+therefore refer to it as a reducibility result. In this paper we do not carefully distinguish between the
+two notions, since the main results we prove are also of the stronger reducibility type.
+Analogous to Bürgisser’s theorem [Bür04] that the Factor Conjecture holds with respect to border
+complexity, Andrews and Forbes [AF22] proved that Grochow’s conjecture holds with respect to
+border complexity. Formally, they proved the following theorem:
+Theorem 1.3 ([AF22, Theorem 1.1]): Let (cid:70) be a field of characteristic zero. Let X =(x i,j ) 1≤i≤n
+1≤j≤m
+be an n×m matrix of variables over (cid:70) and let Idet ⊆(cid:70)[X]=(cid:70)[x ] be the ideal generated by the
+n,m,r i,j
+r×r minorsof X. Let f ∈Idet beanonzeropolynomial. Thenthereisadepth-three f-oraclecircuit
+n,m,r
+of size O (cid:0) n2m2(cid:1) that approximately computes the t×t determinant for t =Θ(cid:0) r1/3(cid:1).
+∗Theoriginalstatementoftheconjecturedoesnotspecifyconstant-depthalgebraiccircuits.However,itisalreadyknown
+thatthem×mdeterminantcanbecomputedbyalgebraiccircuitsofsizepoly(m).
+
+[PAGE 4]
+4 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+In the same paper, Andrews and Forbes also gave an analogous result for the Pfaffian of a 2n×2n
+skew-symmetric matrix and the ideal generated by Pfaffians of 2r×2r principal submatrices, and
+showed that these results continue to hold over fields of sufficiently large characteristic.
+As mentioned above, closure results are useful for constructing HSGs and derandomizing PIT by
+reducingthesetaskstoprovinglowerboundsfordistinguishedpolynomials. Inparticular,bycombin-
+ing Theorem 1.3 with the celebrated superpolynomial lower bounds for constant-depth algebraic
+circuits due to Limaye, Srinivasan, and Tavenas [LST25] (which also hold in the border complexity
+setting, as observed in [AF22]), Andrews and Forbes [AF22] obtained a simple construction of HSGs
+for constant-depth circuits. By further composing this construction with scaled copies of itself, they
+gaveafinalHSGconstructionthatachievesanear-optimaltrade-offbetweenseedlengthanddegree
+with subpolynomial seed length, improving upon the earlier construction of [CKS19] and yielding
+improved subexponential-time deterministic PIT algorithms for constant-depth algebraic circuits.
+Backtoexactcomputation. NotethatTheorem1.3provesGrochow’sconjecture(Conjecture1.2),
+butonlywithrespecttobordercomplexity. Thisleavesopenthenaturalquestion: Doestheconjecture
+also hold in the standard (exact) setting?
+We begin with a technical issue. In Grochow’s formulation of the conjecture, the algebraic circuit
+computing the determinant is required to have size poly(n), independent of deg(f), even though
+deg(f) may be much larger than n. This degree-independent condition is the central technical
+challenge in proving the conjecture, because existing approaches naturally introduce a dependence
+onthedegree. ThesituationisanalogoustothedifficultyencounteredinBürgisser’sFactorConjecture,
+althoughneitherconjectureimpliestheother,andtheycouldwellhavedifferentresolutionsorrequire
+unrelated methods.
+On the other hand, most applications in algebraic complexity involve only polynomials of polyno-
+mially bounded degree. For example, Kaltofen’s result showing that VP is closed under factorization
+suffices for many purposes, even though the full Factor Conjecture remains open. Motivated by this,
+we restrict our attention to polynomials f of degree poly(n) and ask whether Grochow’s conjecture
+holds in this regime. More generally, we may allow circuit size to depend polynomially on both n
+and deg(f). This leads to the following question:
+Question 1.4: Is Conjecture 1.2 true when deg(f)=poly(n)? More generally, under the notation
+of Conjecture 1.2, is it true that there is a constant-depth algebraic circuit of size poly(n,deg(f))
+(rather than poly(n) as in Conjecture 1.2) with f-oracle gates that computes the t×t determinant
+for some t =n Θ(1)?
+1.1 Main Results In this paper, we answer Question 1.4 affirmatively by establishing the follow-
+ing theorem:
+
+[PAGE 5]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 5
+Theorem 1.5 (Informal version of Theorem 3.18 and Corollary 3.19): Let X =(x i,j ) 1≤i≤n be
+1≤j≤m
+an n×m matrix of variables over a field (cid:70). Let Idet ⊆(cid:70)[X]=(cid:70)[x |1≤i ≤n, 1≤ j ≤m] be the
+n,m,r i,j
+ideal generated by the r×r minors of X. Let f ∈ Idet be a nonzero polynomial. Assume that the
+n,m,r
+characteristic of (cid:70) is either zero or greater than deg(f). Also assume that the size of (cid:70) is sufficiently
+large.† Then there exists a depth-three f-oracle circuit of size poly(n,m,deg(f)) that computes the
+t×t determinant for t =Θ(cid:0) r1/3(cid:1).
+Theorem 1.6 (Informal version of Theorem 4.10 and Corollary 4.11): Let X =(x i,j ) 1≤i<j≤2n
+be a 2n×2n skew-symmetric matrix of variables over a field (cid:70) so that x =−x for 1≤ j <i ≤n
+j,i i,j
+and x =0 for 1≤i ≤2n. Let I pfaff ⊆(cid:70)[X]=(cid:70)[x |1≤i < j ≤2n] be the ideal generated by the
+i,i 2n,2r i,j
+2r×2r principal minors of X. Let f ∈I pfaff be a nonzero polynomial. Assume that the characteristic
+2n,2r
+of (cid:70) is either zero or greater than deg(f). Also assume that the size of (cid:70) is sufficiently large. Then
+thereexistsadepth-three f-oraclecircuitofsizepoly(n,deg(f))thatcomputesthe t×t Pfaffianofa
+skew-symmetric matrix for t =Θ(cid:0) r1/3(cid:1).
+ItisworthnotingthatdeterminantalandPfaffianidealscanbestudiedwithinunifiedframeworks,
+notably Hodge algebras [dCEP82] and Standard Monomial Theory [LR08; Ses16]. In this paper,
+however,wedonotadopttheseapproachesastheyaremoreabstractthannecessaryforourpurposes.
+While Theorem 1.5 does not by itself yield new PIT algorithms, because Theorem 1.3 already
+suffices given that the lower bounds of [LST25] hold in the border complexity setting, it resolves a
+natural theoretical question that was previously open.
+Theorem 1.5 may also be viewed as a “debordering” result: showing that a statement known to
+holdwithrespecttobordercomplexitycontinuestoholdintheexactsetting,possiblywithsomewhat
+larger complexity bounds. In general, such results are highly nontrivial: naively converting a circuit
+thatapproximatelycomputesapolynomialintoonethatcomputesitexactlycancauseanexponential
+blow-up, due to the exponentially large degree in ϵ of the scalars used in the approximation [LL89;
+Bür00]. Nevertheless, by exploiting the structure of determinantal and Pfaffian ideals, we show that
+this difficulty can be overcome, yielding debordering results. See [DDS22; BDS24; Dut+24; Shp25]
+for other nontrivial debordering results in various settings.
+1.2 ProofOverview Themaintoolinourproofistheisolationlemma,firstintroducedbyValiant
+and Vazirani [VV86]. This lemma, along with its derandomized variants, has found numerous appli-
+cations in theoretical computer science, including parallel algorithms for perfect matching [MVV87;
+†Specifically,werequire|(cid:70)|tobeboundedbelowbysomepolynomialinn,m,anddeg(f).Suchassumptionsarestandard
+intheliterature(forinstance,inworkonpolynomialfactorization),sinceonecanoftenachievethembypassingtoa
+suitablefieldextension.
+
+[PAGE 6]
+6 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+FGT19; ST17], polynomial identity testing [KS01; AMS10; GT20], and search-to-decision reduc-
+tions [VV86; Ben+92; GGR24], among others. To the best of our knowledge, however, this paper is
+the first to apply the isolation lemma to obtain debordering results.
+The version of the isolation lemma we use [KS01] can be stated as follows. Consider a collection
+C of monomials of individual degree at most K in variables x
+1
+,...,xℓ . Suppose we substitute each
+variable by x
+i
+(cid:55)→wz i , where the exponents z
+1
+,...,zℓ are chosen independently and uniformly from
+{0,...,M} with M ≥Kℓ/ϵ. Then, with probability at least 1−ϵ, there is a unique monomial m∈C
+that attains the minimum degree in w under this substitution.
+In this way, we reduce the number of variables to a single one while ensuring that the polynomial
+doesnotvanishaftersubstitution: theuniquemonomialofminimumdegreein wcannotbecanceled
+by others. For comparison, a Kronecker substitution x (cid:55)→wDi−1 for sufficiently large D achieves the
+i
+same effect. However, the advantage of the isolation lemma is that the exponents z need only be
+i
+polynomial in ℓ and K, whereas the Kronecker map requires that D is exponentially large.
+ToseewhythisadvantagehelpsusproveTheorem1.5,letusfirstreviewtheproofofTheorem1.3
+from [AF22]. Let f ∈Idet be a nonzero polynomial. Our goal is to compute the t×t determinant
+n,m,r
+using an f-oracle circuit. The proof in [AF22] relies on a technique from algebraic combinatorics,
+specifically standard monomial theory, called the straightening law, which expresses f as a linear
+combinationofspecialpolynomialsknownasstandardbideterminants. Eachstandardbideterminant
+isaproductofdeterminantsofsubmatricesofX =(x ),andinoursetting,everysuchbideterminant
+i,j
+includes at least one determinant of sufficiently large size.
+The argument then proceeds in two steps. The first step transforms this linear combination of
+standardbideterminantsintoasingle“canonical”standardbideterminant. Thesecondstepcomputes
+a determinant from a standard bideterminant. Our second step is identical to that in [AF22];
+therefore, we focus on the first step.
+Atahighlevel,theway[AF22]transformsalinearcombinationofstandardbideterminantsintoa
+singlestandardbideterminantisbyapplyingasequenceoflineartransformationsofthevariables,so
+that each standard bideterminant in the combination is eventually mapped to a term that equals (up
+to sign) the target standard bideterminant. However, applying this idea naively does not work, since
+terms arising from different standard bideterminants may cancel each other. To avoid this, [AF22]
+choose the linear transformations so that they effectively multiply the terms by distinct monomials
+in some new variables. As a result, terms originating from different standard bideterminants are
+“tagged” with different monomials. Finally, a Kronecker-type substitution is applied to merge these
+new variables into a single one while still maintaining the existence of nonzero terms, yielding a
+
+[PAGE 7]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 7
+polynomial of the form
+g =ϵkg +O (cid:0)ϵk+1(cid:1)
+0
+over(cid:70)(ϵ),where g isadistinguishedstandardbideterminant. Thisstandardbideterminantcanthen
+0
+beusedtocomputethes×s determinantthatweaimtocompute. ThepresenceoftheO (cid:0)ϵk+1(cid:1)term
+poses no issue for proving Theorem 1.3, as the theorem concerns only approximate computation.
+Toturnapproximatecomputationintoexactcomputation,anaturalideaistoextractthedegree-k
+homogeneouscomponentof g inϵ andthensetϵ=1. However,thisapproachdoesnotworkdirectly
+because the degree of g in ϵ can become exponentially large due to the use of the Kronecker-type
+substitution. Consequently,thecircuitobtainedbyextractingthedegree-k componentdirectlywould
+have exponential size.
+This is precisely where the isolation lemma becomes useful. By replacing the Kronecker-type
+substitution with the randomized variable substitution from the isolation lemma, we can ensure that
+thedegreeinϵ remainsonlypolynomiallylarge. Consequently,extractingthedegree-khomogeneous
+component yields a polynomial-size circuit, as desired.
+Although the high-level idea is simple, carrying it out requires substantial technical work. Unlike
+the Kronecker substitution, the isolation lemma offers only limited control over which monomial is
+isolated. In particular, the linear transformations from [AF22] produce additional “garbage” terms
+which,intheirsetting,werealwaysdominatedinthelexicographicorderandcouldbesafelyignored.
+With the isolation lemma, however, these extraneous terms may instead be isolated—something we
+mustavoid. Thus,simplycombiningtheisolationlemmawiththeanalysisof[AF22]doesnotsuffice.
+To address this, we integrate the isolation lemma with additional ideas in a subtle way, allowing us
+torecoverthedesiredtermswhilediscardingtheextraneousones. Thetechnicaldetailsaredeferred
+to Section 3.
+2 Preliminaries
+For a natural number n, we denote the set {1,2,...,n−1,n} by [n]. We will denote fields by (cid:70).
+Throughout, we will work primarily with polynomial rings with coefficients in a field. For a field
+(cid:70) and a set of indeterminates x = {x ,...,x }, we write (cid:70)[x] for the ring of polynomials in the
+1 n
+variables x ,...,x with coefficients in (cid:70). We note that in addition to (cid:70)[x] being a ring, it is also an
+1 n
+(cid:70)-vectorspaceandthatidealsof(cid:70)[x]aresubspaces. Thus,itwillmakesensetotalkaboutan(cid:70)-basis
+of an ideal in addition to a generating set for that ideal. Occasionally, we will just mention (cid:70)[x]
+without specifying the number of variables when the exact number is not important or is implied by
+context. If the variables come from an n×m matrix X =(x i,j ) 1≤i≤n , then we notate the respective
+1≤j≤m
+
+[PAGE 8]
+8 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+polynomial ring as (cid:70)[X]. In any case, when f ∈(cid:70)[x], we write deg(f) to denote the total degree of
+f. We will also write deg (f) to denote the total degree of f with respect to x specifically.
+x i
+i
+We will assume basic notions in algebraic complexity theory; see, e.g., the survey of Sapthar-
+ishi [Sap21]. In particular, the size of an algebraic circuit is the number of gates plus the number of
+wires, and scalar multiplications along wires are free. As we will be working with constant-depth
+circuits, gates are assumed to have unbounded fan-in and fan-out.
+In addition to standard algebraic circuits, we will use algebraic oracle circuits and algebraic
+branching programs, defined below.
+Definition2.1(Oraclecircuit): Let g(x)∈(cid:70)[x],where x denotes x ,...,x . A(algebraic) g-oracle
+1 n
+circuit C over (cid:70) is an algebraic circuit augmented with an additional type of gate called a g-gate. A
+g-gate with inputs f ,...,f outputs the polynomial g(f ,...,f ).
+1 n 1 n
+Inourdefinitionofalgebraicbranchingprograms,edgesareassumedtobelabeledbypolynomials
+of degree at most one.
+Definition 2.2 (Algebraic branching program): An algebraic branching program (ABP) over (cid:70)[x]
+is a directed acyclic graph Asuch that:
+• The nodes V of Aare partitioned into non-empty subsets V =V ⊔···⊔V for some integer
+0 d
+d ≥ 0 and we call V the i-th layer. Layer V has exactly one node called the source s and
+i 0
+layer V has exactly on node called the sink t.
+d
+• Each edge in Agoes from layer V i−1 to V i for some i∈[d].
+• Each edge e in Ais labeled with a polynomial γ ∈(cid:70)[x] of degree at most one.
+e
+For a path e=(e ,...,e ) from s to t, where each edge e goes from layer i−1 to layer i, define the
+1 d i
+polynomial γ :=(cid:81)d γ . Then Acomputes the polynomial (cid:80) γ .
+e i=1 e
+i
+pathefromstot e
+One motivation for the connection to algebraic branching programs is that algebraic branching
+programs on n nodes compute polynomials which are determinants of O(n)×O(n) matrices [Val79,
+Theorem 1].
+2.1 Linear Algebra Throughout, all rings will be commutative with unity. For any ring Aand
+anynaturalnumbersn,m,letAn×m bethesetofalln×mmatriceswithentriesinA. Forsuchamatrix
+M ∈An×m, we will write M =(cid:0) m i,j (cid:1) 1≤i≤n to denote that (i,j)-th entry of M by m i,j where 1≤i≤n
+1≤j≤m
+and 1≤ j≤m. For a square matrix M ∈An×n, we will denote the n×n determinant by det (M).
+n
+
+[PAGE 9]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 9
+Definition 2.3 (Elementary matrix): Let i,j be distinct elements in [n], and let z∈A. Then the
+elementary matrix E (z)∈An×n is an n×n matrix with 1’s down the main diagonal, z in position
+i,j
+(i,j), and 0’s elsewhere. Note that det (E (z))=1.
+n i,j
+Theseelementarymatricescorrespondtorowoperationswhenmultiplyingontheleft,andcolumn
+operations when multiplying on the right. Indeed if M ∈ An×m, consider E (z) ∈ An×n. Then the
+i,j
+product E (z)M isthematrixgivenbyaddingz timesrow j of M torow i of M. Similarly,ifwetake
+i,j
+E (z)∈Am×m, then the product ME (z)⊤ is the matrix given by adding z times column j of M to
+i,j i,j
+column i of M.
+Let Abe any ring and M ∈ An×m. For subsets R ⊆ [n] and C ⊆ [m], we will denote by M the
+R,C
+submatrix of M with rows given by R and columns given by C. If R= C then such a submatrix is
+principal.
+For a positive integer n, let S be the permutation group on [n], i.e., the group of bijections
+n
+σ:[n]→[n]. For a permutation σ∈S
+n
+, we may associate an n×n permutation matrix Cσ such that
+(Cσ )
+i,j
+= 1 if σ(i) = j and 0 otherwise. Note that C
+σ
+−1 = C
+σ
+⊤. The sign of a permutation σ ∈ S
+n
+is
+defined using the number of inversions (i< j such that σ(i)>σ(j)):
+sgn(σ)=(−1)|{(i,j)|1≤i<j≤n, σ(i)>σ(j)}|=±1.
+Thenwehavethatdet
+n
+(Cσ )=sgn(σ)=±1. Fora n×nmatrix M ∈An×n,wehavethat(CσMC
+σ
+⊤)
+i,j
+=
+Mσ(i),σ(j) . In other words, CσMC
+σ
+⊤ is the matrix such that (CσMC
+σ
+⊤)
+i,j
+=Mσ(i),σ(j) .
+2.2 Bitableaux
+Definition 2.4 (Partition, Young diagram): A partition is a non-increasing sequence of integers
+σ = (σ ≥ σ ≥ ··· ≥ σ ≥ 0) for some k ≥ 1. The size of a partition is the sum of the size
+1 2 k
+of its parts and is denoted |σ| = (cid:80)k σ . To such a partition σ, we can associate the transpose
+i=0 i
+σ (cid:98) = (σ (cid:98)1 ≥ ··· ≥ σ (cid:98)ℓ ) for some ℓ ≥ 1 where σ (cid:98)i := (cid:12) (cid:12) {j∈(cid:78)|σ j ≥i} (cid:12) (cid:12) . A partition σ can be given
+pictorially as a Young diagram which formally is the set of points {(i,j)| j≤σ } ⊆ (cid:78)×(cid:78). This
+i
+indexing follows the same indexing as entries of a matrix, so that the first coordinate increases as
+one traverses downwards and the second coordinate increases as one traverses to the right. We refer
+to each point of a Young diagram as a cell. The Young diagram of σ is the reflection of the Young
+(cid:98)
+diagram for σ over the diagonal y = x. Note that σ is the number of non-empty rows of the Young
+(cid:98)1
+diagram for σ. For example, if σ=(5,4,2,1) then σ=(4,3,2,2,1). Their Young diagrams can be
+(cid:98)
+seen in Figure 1.
+
+[PAGE 10]
+10 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+Figure 1. The Young diagrams for σ=(5,4,2,1) and σ=(4,3,2,2,1).
+(cid:98)
+Thesepartitionshaveanaturallexicographicorderingwhichisusefulfordescribingidealsindexed
+by partitions of a given shape or size.
+Definition 2.5: Theordering1<2<3<··· inducesalexicographicorderingonpartitions,which
+we denote by ≤ . This ordering has a minor caveat in that extending a partition makes it smaller
+lex
+with respect to ≤ . Formally, for partitions λ=(λ ≥···≥λ ) and µ=(µ ≥···≥µ ) we have that
+lex 1 t 1 s
+λ≤ µ if and only if exactly one of the following holds:
+lex
+(1) For some 1 ≤ k ≤ min{s,t}, we have that λ < µ and for all 1 ≤ i ≤ k−1 we have that
+k k
+λ =µ , or
+i i
+(2) We have that s≥ t and for all 1≤i≤ t we have that λ =µ , i.e., µ is a prefix of λ.
+i i
+≤
+lex
+≤
+lex
+Figure 2. Two examples of the order ≤ on partitions. First, we have that
+lex
+(5,4,2,1)≤ (5,4,3,2,1,1) as 2 < 3. Next, we have that (5,4,2,1)≤ (5,4,2) as
+lex lex
+(5,4,2) is a prefix of (5,4,2,1).
+Definition2.6(Youngtableau): AYoungtableau,ortableauforshort,ofshapeσisanassignment
+of positive integers to each cell of the Young diagram of σ. A Young tableau is semistandard if its
+entries are nondecreasing along the rows of the diagram and strictly increasing along the columns.
+A Young tableau is standard if its entries are both strictly increasing along the rows of the diagram
+and strictly increasing along the columns. If T is a Young tableau of shape σ, then its conjugate
+T(cid:98) is a Young tableau of shape σ
+(cid:98)
+whose entry T(i,j) in cell (i,j) is the entry T(j,i) of cell (j,i) of
+
+[PAGE 11]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 11
+T. We will also denote the i-th row of T by T . Throughout this paper, we will mostly work with
+i
+conjugate semistandard Young tableaux whose entries are strictly increasing along the rows of the
+diagram and nondecreasing along the columns, i.e., they are the conjugates of semistandard Young
+tableaux. Forexample,ifσ=(5,4,2,1),thenasemistandardtableauT forσ,aswellastheconjugate
+semistandard tableau T(cid:98) , are given in Figure 3.
+1 2 3 5
+1 1 2 4 5 1 2 4
+2 2 4 5 2 4
+3 4 4 5
+5 5
+Figure3. AYoungtableau T forσ=(5,4,2,1)aswellasitsconjugate T(cid:98) . Notethat
+T is semistandard and T(cid:98) is conjugate semistandard.
+We remark that much of the literature on straightening laws refers to what we call a conjugate
+semistandard Young tableau as just standard or semistandard. We stick to our convention as it is the
+one that is prevalent in more modern papers and texts.
+Definition 2.7: Let σ=(σ ≥···≥σ ≥0) be any partition and T a Young tableau of shape σ.
+1 k
+Then we define the size of T, denoted |T|, to be the sum of all entries of T:
+(cid:88) k (cid:88) σ i
+|T|:= T(i,j).
+i=1 j=1
+In particular, much of our analysis will center around a special set of tableau which for a given
+shapeσarethemaximalandminimalconjugatesemistandardYoungtableauofshapeσwithrespect
+to the size.
+Definition 2.8 (Canonical/anti-canonical tableau): Fix a natural number n. Let σ=(σ ≥···≥
+1
+σ
+k
+>0)beapartitionsuchthatthelengthσ
+i
+ofeachrowisatmostn. DefineKσ,n tobethetableauof
+shapeσwhererow i hasentries1,2,...,σ
+i
+. Similarly,define Kσ,n tobethetableauofshapeσwhere
+row i hasentries(n−σ
+i
++1,n−σ
+i
++2,...,n). Wecall Kσ,n and Kσ,n thecanonicalandanti-canonical
+tableaurespectively.‡ Notethat Kσ,n and Kσ,n arebothconjugatesemistandard. When nisclearfrom
+context, we will just write Kσ and Kσ . For example, if σ=(5,4,2,1) and n=7, then Kσ and Kσ are
+given in Figure 4.
+‡Insomesources,suchas[BV88],thesearereferredtoastheinitialandfinaltableau.
+
+[PAGE 12]
+12 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+1 2 3 4 5 3 4 5 6 7
+1 2 3 4 4 5 6 7
+1 2 6 7
+1 7
+Figure 4. The canonical and anti-canonical tableau for σ=(5,4,2,1) and n=7.
+2.3 Determinantal Ideals Let (cid:70) be a field. Let X =(x i,j ) 1≤i≤n be a n×m matrix of variables.
+1≤j≤m
+Wewilldenoteby(cid:70)[X]thepolynomialring(cid:70)[x |1≤i≤n, 1≤ j≤m]. Wecannaturalassociatea
+i,j
+product of minors of X to a pair of Young tableau where the minors are described by the entries of
+the Young tableau.
+Definition 2.9 (Bitableau, bideterminant): Let σ =(σ ≥···≥σ ) be a partition. An (n,m)-
+1 k
+bitableau (S | T) of shape σ is a pair of two Young tableau of shape σ with where the entries of
+S come from [n] and the entries of T come from [m]. When n and m are clear from context, we
+just call (S | T) a bitableau. For each i ∈ [σ ], write the i-th row of S and the i-th row of T as
+(cid:98)1
+S =(S(i,1),...,S(i,σ )) and T =(T(i,1),...,T(i,σ )) respectively. The σ ×σ minor of X defined
+i i i i i i
+by S and T is the matrix
+i i
+ x S(i,1),T(i,1) x S(i,1),T(i,2) ··· x S(i,1),T(i,σ) 
+i
+(cid:0) x S(i,a),T(i,b) (cid:1) 1≤a,b≤σ i =     x S(i,2) . . . ,T(i,1) x S(i,2) . . . ,T(i,2) · . · . · . x S(i,2) . . . ,T(i,σ i )     .
+ 
+x S(i,σ),T(i,1) x S(i,σ),T(i,2) ··· x S(i,σ),T(i,σ)
+i i i i
+Then the associated bideterminant (S|T)(X) is the product of all such minors over i∈[σ ]:
+(cid:98)1
+σ
+(S|T)(X):=
+(cid:89)(cid:98)1
+detσ i (cid:0) x S(i,a),T(i,b) (cid:1) 1≤a,b≤σ i .
+i=1
+An n×ndeterminantishomogeneousofdegree nsothat(S|T)(X)isahomogeneouspolynomialof
+degree |σ|. For example, if σ=(4,2,1) and (S|T) is the bitableau
+(cid:32) (cid:12) (cid:33)
+1 2 4 5 (cid:12) 1 3 5 6
+(S|T)= 3 6 (cid:12) 2 7 ,
+(cid:12)
+4 (cid:12) 3
+then the bideterminant (S|T)(X) is given by
+ 
+x x x x
+1,1 1,3 1,5 1,6
+(cid:32) (cid:33)
+ 
+ x 2,1 x 2,3 x 2,5 x 2,6 x 3,2 x 3,7 (cid:128) (cid:138)
+  x .
+4,3
+x x x x  x x
+ 4,1 4,3 4,5 4,6 6,2 6,7
+x x x x
+5,1 5,3 5,5 5,6
+
+[PAGE 13]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 13
+The following lemma shows that every monomial in (cid:70)[X] can be expressed as a bideterminant,
+and hence the bideterminants span (cid:70)[X] as an (cid:70)-vector space. The proof is immediate from the
+definition.
+Lemma 2.10: A degree d monomial (cid:81)d x is given by a bideterminant:
+i=1 r
+i
+,c
+i
+ (cid:12) 
+r r 1 (cid:12) (cid:12) c c 1 (cid:89) d
+  . . . 2 (cid:12) (cid:12) . . . 2   (X)= x r i ,c i .
+(cid:12) i=1
+r (cid:12) c
+d d
+Thus, the bideterminants span (cid:70)[X].
+While the bideterminants span (cid:70)[X], there is a specific subset of bideterminants, the standard
+bideterminants, which form an (cid:70)-basis of (cid:70)[X].
+Definition 2.11 (Standard bitableau, standard bideterminant): We call a bitableau (S|T) and
+its associated bideterminant (S|T)(X) standard if S and T are both conjugate semistandard Young
+tableaux.
+The next theorem is known in the literature as the straightening law.
+Theorem 2.12 ([DRS74, §8, Theorem 3], [dCEP80, Corollary 2.3]): Let (S | T)(X) be a
+bideterminant of shape σ. Then (S|T)(X) can be uniquely expressed as a linear combination
+(cid:88)
+(S|T)(X)= c (A|B)(X),
+A,B
+(A|B)
+where(A|B)(X)isastandardbideterminantofshapeτ≥ σ,and c ∈(cid:90)whenchar((cid:70))=0,while
+lex A,B
+c ∈(cid:90)/p(cid:90) when char((cid:70))=p>0.
+A,B
+The fact that bideterminants are homogeneous polynomials, together with Lemma 2.10 and
+Theorem 2.12, imply the following corollary.
+Corollary 2.13: The standard bideterminants form an (cid:70)-basis of (cid:70)[X]. In particular, since bideter-
+minants are homogeneous with respect to total degree, the degree-d component of (cid:70)[X] has as basis
+the standard bideterminants of shape σ such that |σ|=d.
+LetIdet betheidealof(cid:70)[X]generatedbyther×r minorsofX. Notethatthisidealisa(cid:70)-subspace
+n,m,r
+of (cid:70)[X]. We have the following crucial statement on the (cid:70)-basis of this ideal.
+Proposition 2.14 ([BC03, Corollary 1.7]): Polynomials f ∈ Idet are supported by standard
+n,m,r
+bideterminants of shape σ such that σ ≥r; that is, by those whose first row has length at least r.
+1
+
+[PAGE 14]
+14 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+Thenotionofthetotaldegreeofapolynomialistoocoarsefordifferentiatingtermsintheexpansion
+of a polynomial f ∈ Idet with respect to the standard basis. Thus, we describe a grading of the
+n,m,r
+polynomial ring (cid:70)[X] that is better suited for this purpose.
+Definition 2.15: The polynomial ring (cid:70)[X] has a natural ((cid:78)n⊕(cid:78)m)-grading. Let e ∈(cid:78)n be the
+i
+standard basis vector with a 1 in position i and 0’s in the other positions. Define e ∈(cid:78)m the same
+i
+way. Then we assign x to have degree e ⊕e . We call this assignment the multidegree. We say a
+i,j i j
+polynomial f ∈(cid:70)[X] is multihomogeneous of multidegree (s e +···+s e )⊕(t e +···+t e ) if
+1 1 n n 1 1 m m
+every monomial in f has multidegree (s e +···+s e )⊕(t e +···+t e ).
+1 1 n n 1 1 m m
+The following lemma gives the multidegree of bideterminants. In particular, the multidegree of
+canonical and anti-canonical bideterminants will allow us to extract terms of a particular shape.
+Lemma 2.16: Fix a natural number n∈(cid:90)
+≥0
+. Let σ=(σ
+1
+≥···≥σ
+d
+) be a partition such that the
+length σ of each row is at most n. Let S,T be two conjugate semistandard Young tableaux. Then a
+i
+bideterminant (S|T)(X) is multihomogeneous of multidegree (s e +···+s e )⊕(t e +···+t e ),
+1 1 n n 1 1 n n
+wheres isequaltothenumberof i’sthatappearinS and t isequaltothenumberof j’sthatappear
+i j
+in T. In particular, (Kσ |Kσ )(X) is multihomogeneous of multidegree (σ
+(cid:98)1
+e
+1
++···+σ
+(cid:98)n
+e
+1
+)⊕(σ
+(cid:98)1
+e
+1
++
+···+σ
+(cid:98)n
+e
+1
+). Moreover,fordistinctpartitionsσ̸=τ,themultidegreesof(Kσ |Kσ )(X)and(Kτ |Kτ )(X)
+are distinct, and the same holds for the multidegrees of (Kσ |Kσ )(X) and (Kτ |Kτ )(X).
+Proof: The multidegree of a standard bideterminant (S|T)(X) is immediate from Definition 2.9.
+Toseethatfordistinctpartitionsσ̸=τthemultidegreesof(Kσ |Kσ )(X)and(Kτ |Kτ )(X)aredistinct,
+wemakethefollowingobservation. Thenumberof1’sinKσ isthecoefficientofe
+1
+inthemultidegree,
+the number of 2’s in Kσ is the coefficient of e
+2
+, and so on. This allows us to get the values σ
+(cid:98)1
+,...,σ
+(cid:98)n
+which in turn completely determines σ. □
+2.4 Pfaffian Ideals WenowintroducenotationforPfaffianideals. Readersinterestedonlyinthe
+classical determinantal case may skip this part. Let x be indeterminates for 1≤i< j≤2n and let
+i,j
+x j,i :=−x i,j for1≤ j<i≤2nand x i,i =0for1≤i≤2n. Thus,X =(x i,j ) 1≤i,j≤2n isaskew-symmetric
+2n×2n matrix of variables. For notational consistency with the prior subsections, we denote the
+polynomial ring (cid:70)[x |1≤i< j≤2n] by (cid:70)[X].
+i,j
+Recall that for a skew-symmetric matrix X, the determinant when viewed as a polynomial in the
+entries of the skew-symmetric matrix is a perfect square of some other polynomial. The square root
+of det (X) is called the Pfaffian of X. For the Pfaffian of a 2n×2n matrix M ∈(cid:70)2n×2n, we use the
+2n
+notation pfaff . The Pfaffian has a more intrinsic definition given as follows:
+2n
+n
+1 (cid:88) (cid:89)
+(1) pfaff
+2n
+(X)=
+2nn!
+sgn(σ) xσ(2i−1),σ(2i).
+σ∈S
+2n
+i=1
+
+[PAGE 15]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 15
+Just like the determinant, this is a polynomial with coefficients ±1 so that it is well defined over any
+field. Toseethis,notethateverymonomialinEquation(1)appearsexactly2nn!times. Wealsohave
+that if m is odd, then det (X)=0 when X is a m×m skew-symmetric matrix so that pfaff (X)=0.
+m m
+Thus, we only consider Pfaffians on matrices of even order.
+Pfaffians are deeply connected to determinants, as indicated by the following lemma:
+Lemma 2.17 ([AF22, Lemma 2.27]): Let X be a 2n×2n skew-symmetric matrix and let E be an
+arbitrary2n×2nmatrix. Then EXE ⊤ isalsoskew-symmetricandpfaff (EXE ⊤)=det (E)pfaff (X).
+2n 2n 2n
+SincethePfaffianisonlywell-definedforskew-symmetricmatrices,wecannotconsiderallpossible
+row and column combinations when looking at Pfaffians defined on minors of a matrix.
+Definition 2.18 (Principal bitableau, bipfaffian): A bitableau (S|T) is principal if S=T, i.e., if
+thesubmatrixof X withrowsgivenbyS andcolumnsgivenby T isprincipal. Inthiscase,wedenote
+[T]:=(T | T). Since m×m determinants of skew-symmetric matrices are zero for odd m, we will
+assumeallpartitionshaveonlyevenrowlengthsinthiscase. Inparticular,|σ|willalwaysbedivisible
+by 2.
+Let σ be a partition such that the length of each row of σ is even, and let T be a Young tableau of
+shape σ. Writing the rows as T =(T(i,1),...,T(i,σ )), the submatrix of X with rows and columns
+i i
+given by T is skew-symmetric as well and thus has a well-defined principal pfaffian. The associated
+i
+bipfaffian § [T](X) is the product of all such Pfaffians defined by the rows of T:
+σ
+[T](X):=
+(cid:89)(cid:98)1
+pfaff (cid:0) x T(i,a),T(i,b) (cid:1) 1≤a,b≤σ .
+i
+i=1
+Note that the total degree deg([T](X)) is equal to |σ|/2.
+The following lemma shows that every monomial in (cid:70)[X] can be expressed as a bipfaffian and
+hence the bipfaffians span (cid:70)[X]. The proof is immediate from the definition.
+Lemma 2.19: A degree d monomial (cid:81)d x where for each 1 ≤ i ≤ d, r < c is given by a
+i=1 r
+i
+,c
+i
+i i
+bipfaffian:
+ 
+r c
+1 1 d
+r c (cid:89)
+  . . . 2 . . . 2   (X)= x r i ,c i .
+i=1
+r c
+d d
+Analogous to the classical determinantal case, a specific subset of bipfaffians form an (cid:70)-basis of
+(cid:70)[X].
+§[AF22]callthisastandardmonomial. Wedeviatefromthisasstandardmonomialisamoregeneraltermwhichalso
+referstostandardbideterminantsandotheranaloguesinstandardmonomialtheory.
+
+[PAGE 16]
+16 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+Definition 2.20 (Standard bipfaffian): A bipfaffian [S](X) is standard if S is a conjugate semis-
+tandard Young tableau.
+As in the determinantal case, the Pfaffian case also admits a straightening law.
+Theorem 2.21 ([dCP76, Theorem 6.5], [HT92, §5]): Let S be a Young tableau of shapeσ. Then
+[S](X) can be uniquely expressed as a linear combination
+(cid:88)
+[S](X)= c [A](X),
+A
+A
+where[A](X)isastandardbipfaffianofshapeτ≥ σ,andc ∈(cid:90)whenchar((cid:70))=0,whilec ∈(cid:90)/p(cid:90)
+lex A A
+when char((cid:70))=p>0.
+Lemma 2.19 and Theorem 2.21 together imply the following corollary.
+Corollary 2.22: The standard bipfaffians form an (cid:70)-basis of (cid:70)[X]. In particular, since bipfaffians
+are homogeneous with respect to total degree, the degree-d component of (cid:70)[X] has as basis the
+standard bipfaffians of shape σ such that |σ|=2d. Note that if |σ|=2d, then the number of rows
+σ of σ is at most d as each non-empty row of σ has length at least 2.
+(cid:98)1
+Let I pfaff be the ideal of (cid:70)[X] generated by the 2r×2r principal bipfaffians of X. We have the
+2n,2r
+following crucial statement.
+Proposition 2.23 ([HT92, §5]): Polynomials f ∈I pfaff are supported by standard bipfaffians of
+2n,2r
+shape σ such that σ ≥2r.
+1
+Next, we describe a grading of the polynomial ring (cid:70)[X] that is useful for the proof.
+Definition2.24: Thepolynomialring(cid:70)[X]hasanatural(cid:78)2n-grading. Lete ∈(cid:78)2n bethestandard
+i
+basis vector with a 1 in position i and 0’s in the other positions. Then we assign x to have degree
+i,j
+e +e . We call this assignment the multidegree. We say a polynomial f ∈(cid:70)[X] is multihomogeneous
+i j
+of multidegree s e +···+s e if every monomial in f has multidegree s e +···+s e .
+1 1 2n 2n 1 1 2n 2n
+Thefollowinglemmagivesthemultidegreeofbipfaffians. Itfollowsimmediatelyfromthedefinition
+and is proven similarly to Lemma 2.16 and thus we omit the proof.
+Lemma 2.25: Fix a natural number n∈(cid:90)
+≥0
+. Let σ=(σ
+1
+≥···≥σ
+k
+) be a partition such that the
+lengthofeachrowisatmost2n. LetS beaconjugatesemistandardYoungtableau. Thenabipfaffian
+[S](X) is multihomogeneous of multidegree s e +···+s e , where s is equal to the number of
+1 1 2n 2n i
+i’s that appear in S. In particular, [Kσ ](X) is multihomogeneous of multidegree σ
+(cid:98)1
+e
+1
++···+σ
+(cid:98)2n
+e
+2n
+.
+Moreover, for distinct partitions σ̸=τ, the multidegrees of [Kσ ](X) and [Kτ ](X) are distinct, and
+the same holds for the multidegrees of [Kσ ](X) and [Kτ ](X).
+
+[PAGE 17]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 17
+2.5 Isolation Lemma One crucial tool used in this work is the isolation lemma. We use the
+following version due to Klivans and Spielman [KS01].
+Lemma 2.26 ([KS01, Lemma 4]): Let C be any collection of distinct linear forms in variables
+z 1 ,...,zℓ with coefficients in the range {0,...,K} for some integer K ∈(cid:90) ≥0 . Let ϵ>0. Let z 1 ,...,zℓ
+be independently and uniformly chosen from {0,...,M} at random, where M ≥Kℓ/ϵ. Then, with
+probability at least 1−ϵ, there is a unique form in C of minimum value at z
+1
+,...,zℓ .
+A simple rephrasing of Lemma 2.26 allows us to isolate a term of a multivariate polynomial
+f(y
+1
+,...,yℓ ) under a random monomial substitution y
+i
+(cid:55)→wz i :
+Corollary 2.27: LetK ∈(cid:90) ≥0 . LetAbeanyring,andlet f(y 1 ,...,yℓ )∈A[y]beapolynomialwhose
+individual degree in each variable is at most K, i.e., deg (f)≤K for all i ∈[ℓ]. Fix ϵ >0. Choose
+y
+i
+z
+1
+,...,zℓ independentlyanduniformlyatrandomfrom{0,...,M},where M ≥Kℓ/ϵ. Let wbeanew
+indeterminate, and define φ:A[y
+1
+,...,yℓ ]→A[w] to be the ring homomorphism sending y
+i
+(cid:55)→wz i
+for each i∈[ℓ]. Then, with probability at least 1−ϵ, there exists a unique monomial m= y e 1···y eℓ
+1 ℓ
+among all monomials of f such that φ(m)=we 1 z 1 +···+eℓzℓ attains the minimum degree in w.
+2.6 ComputingtheHomogeneousComponents Therearemultiplemethodsintheliterature
+for computing the homogeneous components of a given polynomial. In this paper, we use an
+interpolation-based method and observe that it also applies in the oracle-circuit setting.
+Definition 2.28: For f ∈(cid:70)[x,t]andaninteger i∈(cid:90) ≥0 ,denotebycoeff ti (f)thecoefficientof ti in
+f when f is viewed as a univariate polynomial in t over the ring (cid:70)[x]. Note that coeff (f)∈(cid:70)[x].
+ti
+The following lemma shows that the coefficients of a polynomial computed by a g-oracle circuit C
+can be extracted by another g-oracle circuit of comparable depth. While this differs from computing
+homogeneouscomponents,thetwonotionsarecloselyrelated: thedegree-ihomogeneouscomponent
+of f ∈(cid:70)[x ,...,x ] is exactly coeff (f(tx ,...,tx )).
+1 n ti 1 n
+Lemma 2.29: Let g ∈ (cid:70)[x,t], and let f ∈ (cid:70)[x,t] be a degree-d polynomial such that for each
+α∈(cid:70),thepolynomial f(x,α)iscomputedbya g-oraclecircuit Cα ofsizeatmosts anddepthatmost
+∆. Assume that |(cid:70)|≥d+1. Then, for every 0≤i≤d, there exists a g-oracle circuit D of size O(ds)
+i
+and depth ∆+1 that computes coeff (f), with its top gate being an addition gate and bottom ∆
+ti
+layers consisting of d+1 copies of g-oracle circuits of the form Cα . Moreover, if the top gate of each
+Cα is an addition gate, then the depth bound can be improved to ∆.
+Proof: By definition,
+d
+(cid:88)
+f = coeff (f)ti.
+ti
+i=0
+
+[PAGE 18]
+18 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+Let α
+1
+,...,α
+d+1
+be d+1 distinct elements in (cid:70). Then we have that
+ αd αd−1 ··· α 1  coeff (f)   f(x,α ) 
+1 1 1 td 1
+  α 2 d α 2 d−1 ··· α 2 1     coeff td−1 (f)    f(x,α 2 )  
+  . . . . . . ... . . . . . .     . . .  =   . . .  
+    
+    
+ αd αd−1 ··· α 1 coeff (f)   f(x,α ) 
+ d d d  t   d 
+αd d+1 αd d − + 1 1 ··· α d+1 1 coeff 1 (f) f(x,α d+1 )
+The(d+1)×(d+1)matrix(αd+1−j)∈(cid:70)(d+1)×(d+1) isaVandermondematrix. Asalltheα aredistinct,
+i i
+this matrix is invertible and so there exists a (d+1)×(d+1) matrix (z )∈(cid:70)(d+1)×(d+1) such that
+i,j
+    
+coeff td (f) z 1,1 z 1,2 ··· z 1,d z 1,d+1 f(x,α 1 )
+  coeff td−1 (f)    z 2,1 z 2,2 ··· z 2,d z 2,d+1     f(x,α 2 )  
+  . . .  =   . . . . . . ... . . . . . .     . . .  
+    
+    
+  coeff t (f)     z d,1 z d,2 ··· z d,d z d,d+1     f(x,α d )  
+coeff 1 (f) z d+1,1 z d+1,2 ··· z d+1,d z d+1,d+1 f(x,α d+1 )
+Fix 0≤i≤d. We now have an explicit expression for coeff (f):
+ti
+d+1
+(cid:88)
+(2) coeff ti (f)= z d+1−i,j f(x,α j ).
+j=1
+With Equation (2), we can now describe the circuit for coeff ti (f). The scalars α 1 ,...,α d+1 are fixed
+a priori, and hence so are the z for i,j∈[d+1]. Recall that scalar multiplications along wires are
+i,j
+free. Foreach j∈[d+1],computing f(x,α
+j
+)requiresasingle g-oraclecircuitCα ofsizeatmostsand
+j
+depth ∆. Hence, evaluating all d+1 such terms requires total size O(ds). The top-level summation
+uses one addition gate and d+1 scalar multiplications by the z d+1−i,j along d+1 wires. Therefore,
+Equation (2) yields a g-oracle circuit D of size O(ds+d) = O(ds) and depth ∆+1 computing
+i
+coeff
+ti
+(f). Moreover, if the top gate of each Cα is an addition gate, then the top two layers of D
+i
+j
+consist entirely of additions and can be merged to reduce the depth bound to ∆. □
+Remark: The condition |(cid:70)|≥d+1 in Lemma 2.29, required for interpolation, is the sole reason
+ourmaintheoremsassumethebasefield(cid:70)tobesufficientlylarge. Wealsonotethatif g isgivennot
+as a black box but as a white-box circuit, then its homogeneous components can be extracted in a
+gate-by-gate fashion [Str73], which requires no lower bound on |(cid:70)|.
+3 Determinantal Ideals
+Ourapplicationofthedeterminantalstraighteninglaw(Corollary2.13),togetherwiththeisolation
+lemma (Corollary 2.27) and extraction of coefficients (Lemma 2.29), allows us to isolate a canonical
+
+[PAGE 19]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 19
+bitableau from the expansion of nonzero f ∈ Idet in the basis of standard bideterminants. In
+n,m,r
+particular, we will show that this can be done via a polynomial-sized depth-three f-oracle circuit
+using the isolation lemma (Corollary 2.27) as well as coefficient extraction (Lemma 2.29). This is
+in contrast to the proof of [AF22], where they use a Kronecker-type substitution in order to isolate
+terms. To do this, we will give a more careful analysis of the terms that arise when applying the
+substitution operators to the expression of a polynomial f(X)∈Idet .
+n,m,r
+Throughout, fix a field (cid:70). Let n,m be natural numbers, and for 1 ≤ i ≤ n and 1 ≤ j ≤ m, let
+x be indeterminates. Throughout this section, let X =(x ) be an n×m matrix of variables. Let
+i,j i,j
+1≤r ≤min(n,m) and define Idet to be the ideal in (cid:70)[X] generated by the r×r minors of X.
+n,m,r
+Our first step will be to establish a series of linear transformations that send a conjugate semistan-
+dard bitableau to the anti-canonical conjugate semistandard bitableau of the same shape.
+Definition 3.1 (Substitution operator): Let i < j. Define the operator Sub i→j which takes as
+input a tableau S and returns the tableau S ′ which is formed by taking each row of S which has an i
+butnota j,replacingthat i with j,andthensortingtherowinincreasingorder. Wealsodefineh j(S)
+i
+to be the number of times i is replaced by j after applying Sub i→j to S.
+While these substitution operators Sub i→j on their own are not injective, they are injective when
+restricted to the set of conjugate semistandard tableau if we also make use of the value of h j.
+i
+Lemma 3.2 ([dCEP80, Proposition 1.6]): Let i,j ∈ [n]. Consider a conjugate semistandard
+tableau S such that if a row in S contains an integer k ≤ i, then that same row in S contains all
+integers in {i,i+1,...,j−1}. Then Sub i→j (S) is again conjugate semistandard. Furthermore, S is
+completely determined by Sub i→j (S) and h
+i
+j(S).
+We will primarily use Lemma 3.2 in the context of successive applications. In particular, we will
+be able to completely determine the original tableau from the tableau obtained after successive
+applications of Sub i→j together with the values of h
+i
+j. We then apply these successive substitutions in
+the following lexicographic order:
+Definition 3.3 (Lexicographic ordering): We order the elements of (cid:0)[n](cid:1)={(i,j)|1≤i< j≤n}
+2
+such that (i,j)⪯(i ′ ,j ′) if either i<i ′, or i=i ′ and j≤ j ′.
+In particular, note that the hypothesis in Lemma 3.2 holds trivially for the operator Sub 1→2 .
+Furthermore, as we apply the substitution operators successively in the lexicographic ordering, the
+resulting tableaux also satisfy the hypothesis.
+Lemma3.4(implicitintheproofof[dCEP80,Corollary1.7];see[AF22,Claim3.2]foraproof):
+Fixapartitionσ. Foranaturalnumber nand1≤i< j≤nandaconjugatesemistandardtableau
+
+[PAGE 20]
+20 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+S of shape σ, define S i′,j′ where
+S i′,j′ =(Sub i′→j′ ◦···◦Sub 2→n ◦···◦Sub 2→3 ◦Sub 1→n ◦···◦Sub 1→2 )(S),
+and(i ′ ,j ′)istheimmediatepredecessorof(i,j)inthelexicographicorderingon(cid:0)[n](cid:1). Byconvention,
+2
+if (i,j)=(1,2), then we define S i′,j′ =S. Then S i′,j′ satisfies the hypothesis of Lemma 3.2 for Sub i→j ,
+meaning that if a row of S i′,j′ contains an integer k≤i, then that same row in S contains all integers
+in {i,i+1,...,j−1}.
+Lemma 3.5: Fix a partition σ. For a natural number n and 1 ≤ i < j ≤ n and a conjugate
+semistandard tableau S of shape σ, define h n,i,j as h i j(S i′,j′ ) where
+S i′,j′ =(Sub i′→j′ ◦···◦Sub 2→n ◦···◦Sub 2→3 ◦Sub 1→n ◦···◦Sub 1→2 )(S),
+and(i ′ ,j ′)istheimmediatepredecessorof(i,j)intheorderingon(cid:0)[n](cid:1). Byconvention,if(i,j)=(1,2),
+2
+then we define S i′,j′ = S. Then S is completely determined by S i,j (S) and the ordered sequence
+{h (S)} .
+n,a,b (a,b)⪯(i,j)
+Proof: We prove via induction on (i,j) in the lexicographic order. If (i,j)=(1,2), this follows from
+Lemma 3.2 as S is completely determined by Sub 1→2 (S) and h2 1 (S).
+Now, suppose (i,j) is strictly larger than (1,2) in the lexicographic ordering, and let (i ′ ,j ′) be the
+immediate predecessor of (i,j). Assume the claim holds for (i ′ ,j ′) in place of (i,j). As h (S)=
+n,i,j
+h i j(S i′,j′ ), we have that S i′,j′ (S) is completely determined by S and h n,i,j (S) via Lemma 3.2 and
+Lemma 3.4. By the induction hypothesis, S is completely determined by S i′,j′ (S) and the sequence
+{h (S)} . ThusSiscompletelydeterminedbyS (S)andthesequence{h (S)} ,
+n,a,b (a,b)⪯(i′,j′) i,j n,a,b (a,b)⪯(i,j)
+completing the proof. □
+Applying the substitution operators along the full lexicographic ordering transforms a conjugate
+semistandard tableau into the anti-canonical tableau of the same shape:
+Lemma3.6([dCEP80, statedbeforeCorollary1.7]): LetS beaconjugatesemistandardtableau
+of shape σ such that S has entries of value at most n. Then
+(Sub
+n−1→n
+◦Sub
+n−2→n
+◦Sub
+n−2→n−1
+◦···◦Sub
+2→n
+◦···◦Sub
+2→3
+◦Sub
+1→n
+◦···◦Sub
+1→2
+)(S)=Kσ.
+We now study how these substitution operators act on bideterminants (S|T)(X). From properties
+of the determinant, we see that multiplying the matrix of variables X by a elementary matrix E
+i,j
+(Definition 2.3) corresponds to applying substitution operators on S or T:
+Lemma 3.7: Let λ be a new indeterminate. Let (S|T) be a bitableau, not necessarily standard, of
+shape σ. For 0≤h≤h j(S)−1, let Ch (S) be the set of tableaux of shape σ obtained by changing
+i i→j
+
+[PAGE 21]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 21
+i to j at exactly h rows of S which contain i but not j and reordering those rows to be increasing.
+Then we have that
+hj(S)−1
+(3) (S|T)(E
+i,j
+(λ)X)=±λh
+i
+j(S)(Sub
+i→j
+(S)|T)(X)+ i(cid:88) λh (cid:88) ±(S ′|T)(X).
+h=0 S′∈Ch (S)
+i→j
+Similarly, we also have that
+hj(T)−1
+(4) (S|T)(XE
+i,j
+(λ)⊤)=±λh
+i
+j(T)(S|Sub
+i→j
+(T))(X)+ i(cid:88) λh (cid:88) ±(S|T ′)(X).
+h=0 T′∈Ch (T)
+i→j
+Proof: We only prove Equation (3) as the proof of Equation (4) is completely analogous. First,
+suppose σ is exactly one row. Then (S|T)(X) is just the determinant of some submatrix of X with
+rows specified by S and columns specified by T. Let X(cid:101) be matrix formed by replacing row i of X
+with λ times row j and let X ′=X +X(cid:101) . Thus, E
+i,j
+(λ)X =X ′. More explicitly, X ′ is formed by adding
+λ times row j to row i. We will consider cases based on if S contains i or j and make use of the
+multilinear and alternating properties of the determinant. If S does not contain i, then
+(S|T)(X ′)=(S|T)(X)
+because (S|T) does not use row i and X and X ′ differ only in row i. If S contains both i and j, then
+as the determinant is alternating and the i-th row and j-th row of X(cid:101) only differ by a multiple, we
+must have that (S|T)(X(cid:101) )=0. Therefore, by the multilinearity of the determinant we can write
+(S|T)(X ′)=(S|T)(X)+(S|T)(X(cid:101) )=(S|T)(X).
+Finally, if S contains i but not j, then by multilinearity of the determinant, we have that
+(S|T)(X ′)=(S|T)(X)+λ(S|T)(X ′)=(S|T)(X)±λ(Sub
+i→j
+(S)|T)(X).
+The ± in front of the second term comes from the fact that Sub i→j not only changes i to j but also
+reorders the entries to be in increasing order again. Reordering rows induces a change in sign that
+we must account for. Thus, we overall have that
+
+(5) (S|T)(E (λ)X)=
+ (S|T)(X)±λ(Sub i→j (S)|T)(X) if S contains i but not j,
+i,j
+(S|T)(X) otherwise.
+This gives Equation (3) in the case of a single row.
+The result for a general bitableau (S|T) of shape σ then follows via repeated application of the
+one row case. As an application of the definition of a bideterminant (Definition 2.9), we can write
+
+[PAGE 22]
+22 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+(S|T)(X) as a product of one row bideterminants:
+σ
+(cid:89)(cid:98)1
+(6) (S|T)(E (λ)X)= (S |T )(E (λ)X).
+i,j k k i,j
+k=1
+Wethenapplytheonerowcase(Equation(5))toeachfactorintheproductinEquation(6),expand
+the product, and study the terms of various degree in λ after expansion. For each 0≤h≤h j(S), it is
+i
+clearthattermsofdegreehinλareoftheform±λh(S ′|T)(X)whereS ′ isobtainedbychanging i to
+j in exactly h rows of S which contain i but not j and reordering those rows to be increasing. Since
+C i h → i j(S j ) (S)={Sub i→j (S)}, there is exactly one term of degree h i j(S) in λ, namely ±λh i j(S)(Sub i→j (S)|
+T)(X) This proves Equation (3). The proof of Equation (4) is completely analogous. □
+3.1 IsolatingOneTerm Inthissubsection,inadditiontothevariables x ,wherei∈[n]and j∈
+i,j
+[m],weintroducenewsetsofindeterminatesΛ={λ |1≤i< j≤n}andΞ={ξ |1≤i< j≤m}.
+i,j i,j
+We have that |Λ|=(cid:0)n(cid:1)=O (cid:0) n2(cid:1) and |Ξ|=(cid:0)m(cid:1)=O (cid:0) m2(cid:1). The purpose of these new indeterminates is
+2 2
+that they will allow us to keep track of the effects of substitution operators as we isolate a canonical
+bitableau.
+Define M ∈(cid:70)[Λ]n×n and N ∈(cid:70)[Ξ]m×m by
+M =E (λ )···E (λ )E (λ )···E (λ )
+1,2 1,2 1,n 1,n 2,3 2,3 2,n 2,n
+···E
+n−2,n−1
+(λ
+n−2,n−1
+)E
+n−2,n
+(λ
+n−2,n
+)E
+n−1,n
+(λ
+n−1,n
+)
+and
+N =E m−1,m (ξ m−1,m )⊤ E m−2,m (ξ m−2,m )⊤ E m−2,m−1 (ξ m−2,m−1 )⊤
+···E (ξ )⊤···E (ξ )⊤ E (ξ )⊤···E (ξ )⊤ .
+2,m 2,m 2,3 2,3 1,m 1,m 1,2 1,2
+Recall the lexicographic ordering ⪯ (Definition 3.3) on the elements of (cid:0)[n](cid:1). This induces a lexico-
+2
+graphicorderon((cid:90)
+≥0
+) ([
+2
+n]). Inthesameway,weordertheelementsof(cid:0)[m
+2
+](cid:1)={(i,j)|1≤i< j≤m},
+which induces a lexicographic order on ((cid:90) ) ([m]). This also induces a lexicographic term order on
+≥0 2
+the monomials in the variables Λ and Ξ via their degree vectors. Finally, we define the lexicographic
+order on ((cid:90) ) ([n]) ×((cid:90) ) ([m]) by comparing the first component before the second component.
+≥0 2 ≥0 2
+We use M and N to obtain polynomials in (cid:70)[X,Λ,Ξ] with some terms consisting of anti-canonical
+bideterminants.
+
+[PAGE 23]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 23
+Lemma3.8: Let f(X)∈Idet beanonzeropolynomialofdegree d. Then f(MX)canbeexpressed
+n,m,r
+as a sum
+(cid:88) (cid:88)
+(7) f(MX)=
+(cid:101)
+c
+k
+Λe k ·(Kσ |T
+k
+)(X)+
+(cid:101)
+cℓ Λeℓ·(Sℓ |Tℓ )(X),
+k
+k∈A ℓ∈A′
+such that the following hold:
+(1) Ais a nonempty finite set and A ′ is finite set disjoint from A.
+(2) All terms in Equation (7) have the form cΛe·(S|T)(X), where c∈(cid:70)×, e∈{0,1,...,d} ([
+2
+n]) ,
+and(S|T)(X)isabideterminantin Idet ofdegree d. Inparticular,ifS and T haveshapeσ,
+n,m,r
+then |σ|≤d.
+(3) T is a conjugate semistandard tableau of shape σ for k∈A.
+k k
+(4) For every ℓ ∈ A ′, there exists k = k(ℓ) ∈ A such that eℓ is strictly smaller than e
+k
+in the
+lexicographic order and the shape σ
+ℓ
+of (Sℓ |Tℓ ) equals the shape σ
+k
+.
+(5) The triples (e ,σ ,T ) are distinct as k ranges over A.
+k k k
+Proof: By Corollary 2.13 and Proposition 2.14, we can expand f(X) as a linear combination of
+standard bideterminants over (cid:70)
+(cid:88)
+f(X)= c ·(S |T )(X)
+k k k
+k∈B
+where B isnonempty,each c ∈(cid:70)×,and(S |T )(X)isastandardbideterminantin Idet ofshapeσ
+k k k n,m,r k
+where |σ |≤d for k∈A, with these bideterminants being distinct as k ranges over B. It follows that
+k
+(cid:88)
+f(MX)= c ·(S |T )(MX).
+k k k
+k∈B
+For each k ∈ B, we expand the term c ·(S | T )(MX) by repeatedly applying Lemma 3.7. This
+k k k
+expansion shows that c k ·(S k | T k )(MX) equals ±c k Λe k ·(Kσ | T k )(X) with e k =(h n,i,j (S k )) 1≤i<j≤n ∈
+k
+{0,1,...,d}
+([
+2
+n])
+plus some terms of the form ±
+(cid:101)
+cℓ Λeℓ ·(Sℓ | Tℓ )(X), each with a new index ℓ, where
+(cid:101) cℓ =±c k ,(Sℓ |Tℓ )(X)isa(notnecessarilystandard)bideterminantofshapeσ ℓ =σ k ,and eℓ isstrictly
+smaller than e k in the lexicographic order. Note that as σ ℓ =σ k , their first rows both have length
+at least r, implying that (Sℓ |Tℓ )(X)∈I
+n
+d
+,
+e
+m
+t
+,r
+by Proposition 2.14. Also note that eℓ ∈{0,1,...,d}
+([
+2
+n])
+since a substitution i(cid:55)→ j can be performed at most (σ (cid:99)ℓ ) 1 ≤d times to any tableau of shape σ ℓ . We
+add ℓ to A ′ for each such term and let k(ℓ)=k and add this k to A.
+Therefore, we have the expansion
+(cid:88) (cid:88)
+f(MX)= ±c
+k
+Λe k ·(Kσ |T
+k
+)(X)+
+(cid:101)
+cℓ Λeℓ·(Sℓ |Tℓ )(X)
+k
+k∈A ℓ∈A′
+satisfying Items 1 to 4.
+
+[PAGE 24]
+24 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+It remains to prove Item 5. Assume to the contrary that there exist distinct k ,k ∈ A such
+1 2
+that (e ,σ ,T ) = (e ,σ ,T ). As the bideterminants (S | T ) are distinct as k ranges over
+k k k k k k k k
+1 1 1 2 2 2
+A, we have S ̸= S , both of which are conjugate semistandard. From the proof above, we have
+k k
+1 2
+e k = (h n,i,j (S k )) 1≤i<j≤n and e k = (h n,i,j (S k )) 1≤i<j≤n . Note that S k and S k have the same shape
+1 1 2 2 1 2
+σ k =σ k . By Lemma 3.5, S k is completely determined by Kσ and (h n,i,j (S k )) 1≤i<j≤n , and S k is
+1 2 1 k1 1 2
+completely determined by Kσ and (h n,i,j (S k )) 1≤i<j≤n . But then if e k =e k and σ k =σ k , we must
+k2 2 1 2 1 2
+have that S =S , a contradiction. □
+k k
+1 2
+Lemma 3.9: Let f(X) ∈ Idet be a nonzero polynomial of degree d. Then f(MXN) can be
+n,m,r
+expressed as a sum
+(cid:88) (cid:88)
+(8) f(MXN)=
+(cid:98)
+c
+k
+Λe k Ξf k ·(Kσ |Kσ )(X)+
+(cid:98)
+cℓ ΛeℓΞfℓ·(Sℓ |Tℓ )(X),
+k k
+k∈A ℓ∈B
+such that the following hold:
+(1) Ais a nonempty finite set and B is finite set disjoint from A.
+(2) AlltermsinEquation(8)havetheform cΛeΞf ·(S|T)(X),where c∈(cid:70)×, e∈{0,1,...,d} ([
+2
+n]) ,
+f ∈ {0,1,...,d}
+([m
+2
+])
+, and (S | T)(X) is a bideterminant in Idet of degree at most d. In
+n,m,r
+particular, if S and T have shape σ, then |σ|≤d
+(3) For every ℓ∈B, there exists k=k(ℓ)∈Asuch that (eℓ,f
+ℓ
+) is strictly smaller than (e
+k
+,f
+k
+) in
+the lexicographic order and the shape σ
+ℓ
+of (Sℓ |Tℓ ) equals the shape σ
+k
+.
+(4) The triples (e ,f ,σ ) are distinct, where k ranges over A.
+k k k
+Proof: We use Lemma 3.8 to write f(MX) as
+(cid:88) (cid:88)
+f(MX)=
+(cid:101)
+c
+k
+Λe k ·(Kσ |T
+k
+)(X)+
+(cid:101)
+cℓ Λeℓ·(Sℓ |Tℓ )(X)
+k
+k∈A ℓ∈A′
+which satisfies Lemma 3.8. Then
+(cid:88) (cid:88)
+f(MXN)=
+(cid:101)
+c
+k
+Λe k ·(Kσ |T
+k
+)(XN)+
+(cid:101)
+cℓ Λeℓ·(Sℓ |Tℓ )(XN).
+k
+k∈A ℓ∈A′
+For each k ∈ A, we expand the term
+(cid:101)
+c
+k
+Λe k ·(Kσ | T
+k
+)(XN) by repeatedly applying Lemma 3.7.
+k
+This expansion shows that
+(cid:101)
+c
+k
+Λe k ·(Kσ
+k
+| T
+k
+)(XN) equals ±
+(cid:101)
+c
+k
+Λe k Ξf k ·(Kσ
+k
+| Kσ
+k
+)(X) with f
+k
+=
+(h m,i,j (T k )) 1≤i<j≤m ∈{0,1,...,d}
+([m
+2
+])
+, plus some terms of the form (cid:98) cℓ ΛeℓΞfℓ·(Sℓ |Tℓ )(X), each with
+a new index ℓ, where
+(cid:98)
+cℓ =±
+(cid:101)
+c
+k
+, (Sℓ | Tℓ )(X) is a (not necessarily standard) bideterminant of shape
+σ ℓ =σ k , eℓ =e k , and f ℓ is strictly smaller than f k in the lexicographic order. In particular, (eℓ,f ℓ )
+is strictly smaller than (e k ,f k ) in the lexicographic order. Note that as σ ℓ = σ k , their first rows
+both have length at least r, implying that (Sℓ | Tℓ )(X) ∈ I
+n
+d
+,
+e
+m
+t
+,r
+by Proposition 2.14. Also note that
+
+[PAGE 25]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 25
+f ℓ ∈ {0,1,...,d}
+([m
+2
+])
+since a substitution i (cid:55)→ j can be performed at most (σ (cid:99)ℓ ) 1 ≤ d times to any
+tableau of shape σ ℓ . We add ℓ to B for each such term and let k(ℓ)=k.
+For each ℓ ∈ A ′, we expand the term
+(cid:101)
+cℓ Λeℓ ·(Sℓ | Tℓ )(XN) by repeatedly applying Lemma 3.7.
+Note that (Sℓ | Tℓ ) is not necessarily standard, but Lemma 3.7 still applies. Consider any term
+(cid:98)
+cℓ′ Λeℓ′Ξfℓ′·(Sℓ′ |Tℓ′ )(X)generatedthisway,whereℓ′ isanewindex. Letk=k(ℓ)asinLemma3.8(4).
+Wehave (cid:98) cℓ′ =± (cid:101) cℓ ,(Sℓ′ |Tℓ′ )(X)isa(notnecessarilystandard)bideterminantofshapeσ ℓ′ =σ ℓ =σ k ,
+and eℓ′ = eℓ , which is strictly smaller than e
+k
+in the lexicographic order. In particular, (eℓ′,f
+ℓ′
+)
+is strictly smaller than (e k ,f k ) in the lexicographic order. Note that as σ ℓ′ = σ k , their first rows
+both have length at least r, implying that (Sℓ′ | Tℓ′ )(X)∈ I
+n
+d
+,
+e
+m
+t
+,r
+by Proposition 2.14. Also note that
+f ℓ′ ∈{0,1,...,d} ([m 2 ]) forthesamereasonasinthepreviousparagraph. Weaddℓ′ to B foreachsuch
+term and let k(ℓ′)=k.
+Therefore, we have the expansion
+(cid:88) (cid:88)
+f(MXN)= ±
+(cid:101)
+c
+k
+Λe k Ξf k ·(Kσ |Kσ )(X)+
+(cid:98)
+cℓ ΛeℓΞfℓ·(Sℓ |Tℓ )(X),
+k k
+k∈A ℓ∈B
+satisfying Items 1 to 3.
+It remains to prove Item 4. Assume to the contrary that there exist distinct k ,k ∈Asuch that
+1 2
+(e ,f ,σ )=(e ,f ,σ ). By Lemma 3.8 (5), we have T ̸= T , both of which are conjugate
+k 1 k 1 k 1 k 2 k 2 k 2 k 1 k 2
+semistandard. Fromtheproofabove,wehave f k 1 =(h m,i,j (T k 1 )) 1≤i<j≤m and f k 2 =(h m,i,j (T k 2 )) 1≤i<j≤m .
+Note that T and T have the same shape σ =σ . By Lemma 3.5, T is completely determined
+k k k k k
+1 2 1 2 1
+by Kσ and (h m,i,j (T k )) 1≤i<j≤m , and T k is completely determined by Kσ and (h m,i,j (T k )) 1≤i<j≤m .
+k1 1 2 k2 2
+But then if f = f and σ =σ , we must have that T =T , a contradiction. □
+k 1 k 2 k 1 k 2 k 1 k 2
+Next, we reformulate Lemma 3.9 by permuting the rows and columns of X, thereby transforming
+the anti-canonical bitableaux into canonical tableaux. This transformation is not essential, but it
+simplifies the notation and analysis.
+For an integer k>0, let J ∈(cid:70)k×k be the k×k matrix with 1’s along the anti-diagonal from the
+k
+bottom left to the top right and 0’s elsewhere. Note that det k (J k )=(−1) ( 2 k) =±1. The substitution
+X (cid:55)→J XJ has the effect of replacing row i with row n−i+1 and column j with column m− j+1.
+n m
+This turns an anti-canonical bitableau (Kσ |Kσ ) into a canonical one (Kσ |Kσ ).
+Corollary 3.10: Let f(X)∈Idet beanonzeropolynomialofdegree d. Then f(MJ XJ N)canbe
+n,m,r n m
+expressed as a sum
+(cid:88) (cid:88)
+(9) f(MJ
+n
+XJ
+m
+N)=
+(cid:98)
+c
+k
+Λe k Ξf k ·(Kσ |Kσ )(X)+
+(cid:98)
+cℓ ΛeℓΞfℓ·(Sℓ |Tℓ )(X),
+k k
+k∈A ℓ∈B
+
+[PAGE 26]
+26 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+such that the following hold:
+(1) Ais a nonempty finite set and B is finite set disjoint from A.
+(2) AlltermsinEquation(9)havetheform cΛeΞf ·(S|T)(X),where c∈(cid:70)×, e∈{0,1,...,d} ([
+2
+n]) ,
+f ∈{0,1,...,d}
+([m
+2
+])
+, and (S|T)(X) is a bideterminant in Idet of degree d. In particular, if
+n,m,r
+S and T have shape σ, then |σ|≤d.
+(3) For every ℓ∈B, there exists k=k(ℓ)∈Asuch that (eℓ,f
+ℓ
+) is strictly smaller than (e
+k
+,f
+k
+) in
+the lexicographic order and the shape σ
+ℓ
+of (Sℓ |Tℓ ) equals the shape σ
+k
+.
+(4) The triples (e ,f ,σ ) are distinct, where k ranges over A.
+k k k
+Next, we introduce new variables Y = {y ,...,y } and Z = {z ,...,z }. Define the diagonal
+1 n 1 m
+matrices
+D=diag(y ,...,y )∈(cid:70)[Y]n×n and D ′=diag(z ,...,z )∈(cid:70)[Z]m×m.
+1 n 1 m
+Lemma 3.11: Let (S|T)(X) be a bideterminant of degree at most d. Then
+(S|T)(DXD ′)=YsZt ·(S|T)(X),
+where s = (s ,...,s ) ∈ {0,1,...,d}n, t = (t ,...,t ) ∈ {0,1,...,d}m, s is the number of times i
+1 n 1 m i
+appears in S, t is the number of times j appears in T, i.e., (s e +···+s e )⊕(t e +···+t e ) is
+j 1 1 n n 1 1 m m
+the multidegree of (S|T)(X) with respect to the grading defined in Definition 2.15.
+Proof: Reduce to the case in which S and T each have one row, and then use the multilinearity of
+the determinant. □
+We will often simply say that (S|T)(X) in Lemma 3.11 has multidegree (s,t) rather than writing
+it as (s e +···+s e )⊕(t e +···+t e ).
+1 1 n n 1 1 m m
+Next, we introduce another variable v, and modify D and D ′ as follows:
+D(cid:101) =diag(y
+1
+v,y
+2
+v2...,y
+n
+vn)∈(cid:70)[Y,v]n×n and D(cid:101) ′=diag(z
+1
+v,z
+2
+v2,...,z
+m
+vm)∈(cid:70)[Z,v]m×m.
+Lemma 3.12: Let (S|T)(X) be a bideterminant. Then
+(S|T)(D(cid:101)XD(cid:101) ′)=YsZtv |S|+|T|·(S|T)(X),
+where (s,t) is the multidegree of (S|T)(X).
+
+[PAGE 27]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 27
+Proof: Replacing y by y vi in Dmultipliestheexpressionby vi exactlys times. Similarly,replacing
+i i i
+z by z vj in D ′ multiplies the expression by vj exactly t times. Taking all i ∈[n] and j ∈[m] into
+j j j
+account, the total exponent of v is |S|+|T|, i.e., the sum of the entries of S and of T. □
+Before proceeding, we clarify the relationship between our arguments and those in [AF22]. Much
+of our proof follows the overall structure of [AF22]: the expansions in (7), (8), and (9) already
+appearthere. However,ourstatementsrefinethosein[AF22]byprovidingmoredetailedinformation
+about the “garbage” terms (those indexed by the sets A ′ or B in (7), (8), and (9)). In particular, we
+establish additional properties of these terms that will be essential in the proof of the key technical
+lemma below, which serves as preparation for our use of the isolation lemma.
+The main difference between the two approaches lies in how a term associated with a canonical
+standard bideterminant is singled out. The proof in [AF22] uses a Kronecker-type substitution and
+therefore only needs to ensure that the lexicographically leading term is unique. In contrast, our
+argument applies the isolation lemma, which isolates a term but does not, a priori, guarantee that
+the isolated term corresponds to a canonical standard bideterminant. The following lemma shows,
+through a careful analysis that relies on the properties established in Corollary 3.10, that isolating a
+term of lowest degree in v indeed yields a canonical standard bideterminant.
+Lemma 3.13: Let f(X)∈I
+n
+d
+,
+e
+m
+t
+,r
+be a nonzero polynomial of degree d. Let g = f(MJ
+n
+D(cid:101)XD(cid:101) ′ J
+m
+N)∈
+(cid:70)[X,Λ,Ξ,Y,Z,v]. View g as a univariate polynomial in v with coefficients in (cid:70)[X,Λ,Ξ,Y,Z], and
+write g =(cid:80) coeff (g)vi,wherecoeff (g)∈(cid:70)[X,Λ,Ξ,Y,Z]denotesthecoefficientof vi in g. Choose
+i vi vi
+thesmallestinteger d
+min
+suchthatcoeff
+vdmin
+(g)̸=0. Then d
+min
+=2|Kσ |forsomeshapeσwith|σ|≤d
+and we may write coeff (g) as a finite sum
+vdmin
+(cid:88)
+(10) coeff vdmin (g)= c k Λe k Ξf kYs kZt k ·(Kσ
+k
+|Kσ
+k
+)(X),
+k∈I
+such that the following hold:
+(1) For each k∈I, c ∈(cid:70)×, (σ ) ≥r, and |σ |≤d.
+k k 1 k
+(2) The tuples (e ,f ,s ,t ) are distinct, where k ranges over I.
+k k k k
+Proof: Consider the expansion
+(cid:88) (cid:88)
+f(MJ
+n
+XJ
+m
+N)=
+(cid:98)
+c
+k
+Λe k Ξf k ·(Kσ |Kσ )(X)+
+(cid:98)
+cℓ ΛeℓΞfℓ·(Sℓ |Tℓ )(X)
+k k
+k∈A ℓ∈B
+
+[PAGE 28]
+28 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+given by Corollary 3.10. Then we have
+(cid:88) (cid:88)
+g =
+(cid:98)
+c
+k
+Λe k Ξf k ·(Kσ |Kσ )(D(cid:101)XD(cid:101) ′)+
+(cid:98)
+cℓ ΛeℓΞfℓ·(Sℓ |Tℓ )(D(cid:101)XD(cid:101) ′)
+k k
+k∈A ℓ∈B
+(11)
+(cid:12) (cid:12)
+= (cid:88)
+(cid:98)
+c
+k
+Λe k Ξf kYs kZt kv 2(cid:12) (cid:12) Kσ k (cid:12) (cid:12)·(Kσ |Kσ )(X)+ (cid:88)
+(cid:98)
+cℓ ΛeℓΞfℓYsℓZtℓv |Sℓ |+|Tℓ |·(Sℓ |Tℓ )(X),
+k k
+k∈A ℓ∈B
+where for k∈A, (s
+k
+,t
+k
+) is the multidegree of (Kσ |Kσ )(X), and for ℓ∈B, (sℓ,tℓ ) is the multidegree
+k k
+of (Sℓ |Tℓ )(X). Here, the second equality holds by Lemma 3.12.
+(cid:12) (cid:12)
+Choose k
+0
+∈ A so that (cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+is minimized, and subject to this, (e
+k 0
+,f
+k 0
+) is maximized in the
+(cid:12) (cid:12)
+lexicographic order. Let d
+0
+=2(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+. We will show that coeff
+vd0
+(g)̸=0.
+(cid:12) (cid:12)
+For any k ∈ A, consider the term
+(cid:98)
+c
+k
+Λe k Ξf kYs kZt kv 2(cid:12) (cid:12) Kσ k (cid:12) (cid:12) ·(Kσ | Kσ )(X) in Equation (11). It is
+(cid:12) (cid:12) k k (cid:12) (cid:12)
+homogeneous of degree 2 (cid:12) (cid:12)Kσ
+k
+(cid:12) (cid:12) ≥ 2(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+= d
+0
+with respect to v by the minimality of (cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+, and
+(cid:12) (cid:12)
+contributes to coeff vd0 (g) if and only if (cid:12) (cid:12)Kσ k (cid:12) (cid:12) = (cid:12) (cid:12) Kσ k0 (cid:12) (cid:12) . Even if it can potentially contribute to
+coeff (g), its (multi)degree (e ,f ,s ,t ) in the variables Λ, Ξ, Y, and Z is different from that of
+vd0 k k k k
+the term indexed by k unless k=k . To see this, suppose k̸=k . Then (e ,f ,σ )̸=(e ,f ,σ ).
+0 0 0 k k k k 0 k 0 k 0
+If σ = σ , then (e ,f ) ̸= (e ,f ). On the other hand, if σ ̸= σ , then (s ,t ) ̸= (s ,t ) by
+k k 0 k k k 0 k 0 k k 0 k k k 0 k 0
+Lemma 2.16. Overall, we always have that
+(e ,f ,s ,t )̸=(e ,f ,s ,t ).
+k k k k k 0 k 0 k 0 k 0
+Now consider ℓ∈B and the term m ℓ := (cid:98) cℓ ΛeℓΞfℓYsℓZtℓv |Sℓ |+|Tℓ |·(Sℓ |Tℓ )(X) in Equation (11). The
+degree of m ℓ in v is |Sℓ |+|Tℓ |. Let k=k(ℓ) as in Corollary 3.10. Then by Corollary 3.10 (3), Sℓ and
+Tℓ have shape σ ℓ =σ k . Note that among all bideterminants (S|T) of shape σ, the quantity |S|+|T|
+is minimized when, and only when, (S|T)=(Kσ |Kσ ). Thus, we have
+(cid:12) (cid:12)
+(cid:12) (cid:12)
+|Sℓ |+|Tℓ |≥2(cid:12)Kσ
+k
+(cid:12) ≥2(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+=d
+0
+(cid:12) (cid:12)
+and deg v (m ℓ )=|Sℓ |+|Tℓ |=d 0 if and only if (Sℓ | Tℓ )=(Kσ k |Kσ k ) and (cid:12) (cid:12)Kσ k (cid:12) (cid:12) =(cid:12) (cid:12) Kσ k0 (cid:12) (cid:12) . Even though
+this can happen, when it happens we have that (e ,f ) is smaller than or equal to (e ,f ) in
+k k (cid:12) (cid:12) k 0 k 0
+the lexicographic order by the choice of k
+0
+, noting that (cid:12) (cid:12)Kσ
+k
+(cid:12) (cid:12) =(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+. And by Corollary 3.10 (3),
+(eℓ,f ℓ ) is strictly smaller than (e k ,f k ) in the lexicographic order. Overall, either deg v (m ℓ )>d 0 , or
+(eℓ,f
+ℓ
+,sℓ,tℓ )̸=(e
+k 0
+,f
+k 0
+,s
+k 0
+,t
+k 0
+).
+(cid:12) (cid:12)
+Bytheaboveanalysis,theterm
+(cid:98)
+c
+k
+Λe k0 Ξf k0Ys k0Zt k0v 2(cid:12) (cid:12) Kσ k0 (cid:12) (cid:12)·(Kσ |Kσ )(X)isnotcanceledbyother
+0 k0 k0
+terms contributing to coeff (g) due to the uniqueness of its (multi)degree (e ,f ,s ,t ) in Λ, Ξ,
+vd0 k 0 k 0 k 0 k 0
+Y, and Z. Thus coeff (g)̸=0. The above analysis also shows that coeff (g)=0 for i <d . Thus,
+vd0 vi 0
+d =d .
+0 min
+
+[PAGE 29]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 29
+Moreover, the above analysis shows that any term that contributes to coeff (g) contains a bide-
+vd0
+terminant of the form (Kσ |Kσ )(X).
+Wethenmergethetermscontributingtocoeff (g)withthesame(multi)degreeinΛ,Ξ,Y,and Z.
+vd0
+Whenwemergetwoterms (cid:98) c k Λe k Ξf kYs kZt kvd 0 ·(Kσ k |Kσ k )(X)and (cid:98) c k′ Λe k′Ξf k′Ys k′Zt k′vd 0 ·(Kσ k′ |Kσ k′ )(X)
+with (e k ,f k ,s k ,t k ) = (e k′,f k′,s k′,t k′ ), we always have (Kσ k | Kσ k ) = (Kσ k′ | Kσ k′ ). This follows
+from Lemma 2.16 and the fact that (s k ,t k ) is the multidegree of (Kσ |Kσ )(X) and (s k′,t k′ ) is the
+k k
+multidegree of (Kσ
+k′
+|Kσ
+k′
+)(X). Thus, merging the two terms yields a scalar multiple of both.
+Aftermerging/cancelingterms,wecanwritecoeff (g)=coeff (g)intheformofEquation(10)
+vdmin vd0
+suchthatItem2holds. Furthermore,Item1holdsaswellbyCorollary3.10(2)andProposition2.14.
+□
+Lemma 3.13 helps us separate a collection of terms solely containing canonical bideterminants.
+The next lemma further applies the isolation lemma to single out one term from this collection.
+Lemma 3.14: Let f(X)∈I
+n
+d
+,
+e
+m
+t
+,r
+be a nonzero polynomial of degree d. Let g = f(MJ
+n
+D(cid:101)XD(cid:101) ′ J
+m
+N)∈
+(cid:70)[X,Λ,Ξ,Y,Z,v]. Then there exist integers z =O (cid:0) d(n2+m2)(cid:1) for each variable t ∈Λ⊔Ξ⊔Y ⊔Z,
+t
+and an integer z =O (cid:0) d2(n2+m2)(cid:1) such that for the two variable substitution maps
+v
+φ: t (cid:55)→wz t for t ∈Λ⊔Ξ⊔Y ⊔Z
+and
+ψ: v(cid:55)→wz v,
+we have that h:=(ψ◦φ)(g)∈(cid:70)[X,w] has deg
+w
+(h)=O (cid:0) d3(n3+m3)(cid:1), and that coeff
+wi
+(h)=c·(Kσ |
+Kσ )(X) for some integer i≤deg
+w
+(h), where c∈(cid:70)×, σ
+1
+≥r and |σ|≤d.
+Proof: Consider the finite sum from Lemma 3.13:
+(cid:88)
+coeff vdmin (g)= c k Λe k Ξf kYs kZt k ·(Kσ
+k
+|Kσ
+k
+)(X).
+k∈I
+The coordinates of e , f , s , and t are in {0,1,...,d} for each k ∈ I by Corollary 3.10 (2) and
+k k k k
+Lemma 3.12. Choose a sufficiently large L = Θ(cid:0) d(n2+m2)(cid:1), and pick integers z independently
+t
+and uniformly at random from {0,1,...,L}, where t ∈Λ⊔Ξ⊔Y ⊔Z. Then by Corollary 2.27, with
+high probability, there exists an integer d ′ such that the coefficient of the monomial vd minwd′ in
+φ(g) ∈ (cid:70)[X,v,w] = (cid:70)[X][v,w], has the form c·(Kσ | Kσ )(X) ∈ (cid:70)[X], where c ∈ (cid:70)×, σ
+1
+≥ r, and
+|σ|≤d. Fix the integers z such that this occurs.
+t
+By Lemma 3.12, the degree of φ(g) in v is at most O(d(n+m)). To see this, note that if a tableau
+of shape σ has |σ| ≤ d and all entries are at most n, then the sum of its entries is at most dn;
+
+[PAGE 30]
+30 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+similarly, with entries at most m the sum is at most dm. The degree of φ(g) in w is bounded by
+O(dL)=O (cid:0) d2(n2+m2)(cid:1). Choosez =deg (φ(g))+1=O (cid:0) d2(n2+m2)(cid:1). Thenthemapψ:v(cid:55)→wz
+v
+v w
+sendsthemonomialsofφ(g)bijectivelytothatof(ψ◦φ)(g)=h,preservingcoefficients. Thus,there
+exists an integer i such that coeff
+wi
+(h)=c·(Kσ |Kσ ). Finally, we have that
+deg (h)≤z ·O(d(n+m))+d ′≤O (cid:0) d2(n2+m2)(cid:1)·O(d(n+m))+O (cid:0) d2(n2+m2)(cid:1)=O (cid:0) d3(n3+m3)(cid:1) .
+w v
+□
+We are now ready to prove the main theorem in this subsection.
+Theorem 3.15: Let f(X)∈ Idet be a nonzero polynomial of degree d. Assume |(cid:70)|≥ c d3(n3+
+n,m,r 0
+m3), where c > 0 is a large enough constant. Then, there exists a depth-three f-oracle circuit
+0
+of size O (cid:0) n2m2d3(n3+m3)(cid:1) = poly(n,m,d) computing (Kσ | Kσ )(X), where σ
+1
+≥ r and |σ| ≤ d.
+Furthermore, the top gate of this circuit is an addition gate, and the bottom layer consists of
+O (cid:0) nmd3(n3+m3)(cid:1) addition gates. The total number of gates and wires, excluding those between
+the bottom addition gates and the input gates, is O (cid:0) nmd3(n3+m3)(cid:1).¶
+Proof: LethbeasinLemma3.14. Letα∈(cid:70)bearbitrary. Byconstruction,h(X,α)equals f(MαXNα ),
+where Mα (resp. Nα ) is obtained from MJ
+n
+D(cid:101) (resp. D(cid:101) ′ J
+m
+N) by substituting powers of α for the
+variables Λ, Ξ, Y, Z, and v. Specifically, if under ψ◦φ a variable is mapped to ws for some integer
+s ≥ 0, then we substitute αs for that variable here. As the map X (cid:55)→ MαXNα is a linear map, we
+can construct a depth-two f-oracle circuit Cα computing h(X,α)= f(MαXNα ) as follows: Use nm
+addition gates and O (cid:0) n2m2(cid:1) wires at the bottom layer computing the nm entries of MαXNα . The top
+gate is an f-gate connecting to the nm addition gates via nm wires. Thus, the size of Cα is O (cid:0) n2m2(cid:1).
+Let d = deg (h). By Lemma 3.14, we have that d = O (cid:0) d3(n3+m3)(cid:1) and that coeff (h) =
+w w w wi
+c·(Kσ |Kσ )(X) for some integer i ≤ d
+w
+, where c ∈(cid:70)×, σ
+1
+≥ r and |σ|≤ d. As |(cid:70)|≥ c
+0
+d3(n3+m3),
+where c >0isalargeenoughconstant,wemayassume|(cid:70)|≥d +1. ThenbyLemma2.29,wehave
+0 w
+a depth-three f-oracle circuit C of size O (cid:0) d (n2m2)(cid:1)=O (cid:0) n2m2d3(n3+m3)(cid:1) computing coeff (h)=
+w wi
+c·(Kσ |Kσ ). ThetopgateofC isanadditiongate,whichconnectstod
+w
++1=O (cid:0) d3(n3+m3)(cid:1) f-gates
+on the middle layer. And these f-gates connect to (d +1)nm=O (cid:0) nmd3(n3+m3)(cid:1) addition gates
+w
+on the bottom layer.
+The above circuit C computes c·(Kσ |Kσ )(X). By dividing the multipliers on the wires connecting
+the top addition gate by c, we can transform C into an f-oracle circuit with the same underlying
+graph that computes (Kσ |Kσ )(X). This proves the theorem. □
+¶Inthefinalcircuitconstruction,thesewireswillberemovedandreplacedbywiresconnectingtofewerinputgates(see
+Theorem3.18).Hencewestatethecircuitsizeboundexcludingthesewires,whichleadstoasharperboundforthefinal
+circuit.
+
+[PAGE 31]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 31
+3.2 Expressing Algebraic Branching Programs as Determinants The remainder of the
+proof follows [AF22], which we include here for completeness. One key idea is exploiting the close
+connection between two models: algebraic branching programs and determinants. In particular, we
+will need the following lemma:
+Lemma 3.16 ([AF22, Lemma 3.6], [Val79, Theorem 1]): Let g(y)∈(cid:70)[y] and suppose g can
+be computed by an algebraic branching program on r vertices. Then there is an r×r matrix Aover
+(cid:70)[y] whose entries are polynomials in y of degree at most 1 such that
+• det (A)=1+g(y), and
+r
+• for all 1≤k<r, det
+k
+(A[k],[k] )=1.
+Algebraicbranchingprogramsareclosedunderhomogenization,asstatedinthefollowinglemma.
+Lemma 3.17 ([AF22, Lemma 3.7]): Let g(y) ∈ (cid:70)[y] and suppose g can be computed by
+an algebraic branching program on m vertices. Let z be a new indeterminate. Then there is a
+homogeneous polynomial g(y,z) such that g = g(y,1) and g can be computed by an algebraic
+(cid:98) (cid:98) (cid:98)
+branching program on m vertices.
+3.3 Computing the Determinant of a Matrix We will use Theorem 3.15 to construct a
+constant-depth algebraic circuit of size poly(n,deg(f)) with f-oracle gates that computes the deter-
+minant, thereby resolving Question 1.4. We start by proving the following more general theorem.
+Theorem 3.18: Let f(X)∈ I
+n
+d
+,
+e
+m
+t
+,r
+be a nonzero polynomial of degree d. Let g(y
+1
+,...,yℓ )∈(cid:70)[y]
+be a polynomial computable by an algebraic branching program with at most r vertices. Assume
+|(cid:70)|≥c d3(n3+m3), where c >0 is a large enough constant. Then there is a depth-three f-oracle
+0 0
+circuit Φ of size O (cid:0) nmd4ℓr(n3+m3)(cid:1) defined over (cid:70) such that
+• if char((cid:70))=0 then Φ computes g(y), and
+• if char((cid:70))=p>0 then Φ computes g(y)pk for some k≤(cid:4) log (d)(cid:5).
+p
+Furthermore, the top layer of this circuit consists of an addition gate.
+Proof: ByLemma3.17,thereisahomogeneouspolynomialg(y,z)∈(cid:70)[y,z]suchthatg(y,1)= g(y)
+(cid:98) (cid:98)
+and g(y,z) can be computed by an algebraic branching program over (cid:70) with at most r vertices. We
+(cid:98)
+may add isolated vertices such that the algebraic branching program has exactly r vertices. Then by
+Lemma 3.16, there is a matrix A(y,z)∈(cid:70)[y,z]r×r such that
+• det (A(y,z))=1+g(y,z),
+r (cid:98)
+• det i (A(y,z) [i],[i] )=1 for all 1≤i≤r−1,
+
+[PAGE 32]
+32 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+and all entries of A(y,z) have degree at most 1 in y and z. Extend A(y,z) to an n×m matrix by
+adding 1’s to the main diagonal and 0’s elsewhere.
+By Theorem 3.15, there exists a depth-three f-oracle circuit C over (cid:70) of size O (cid:0) n2m2d3(n3+m3)(cid:1)
+computing (Kσ |Kσ )(X) such that σ
+1
+≥r and |σ|≤d. Furthermore, the top gate of C is an addition
+gate, the bottom layer of C consists of O (cid:0) nmd3(n3+m3)(cid:1) addition gates, and the total number
+of gates and wires excluding the wires between the bottom addition gates and the input gates is
+O (cid:0) nmd3(n3+m3)(cid:1). Replacing the nm input gates of C by the O(ℓ) new input gates y, z, and 1,
+and further connecting these gates to the O (cid:0) nmd3(n3+m3)(cid:1) bottom addition gates, we obtain a
+depth-three f-oracle circuit over (cid:70) of size O (cid:0) nmd3ℓ(n3+m3)(cid:1) computing
+h(y,z):=(Kσ |Kσ )(A(y,z))=(1+
+(cid:98)
+g(y,z))t
+where t :=|{i|σ ≥r}|≥1. Note that t ≤σ ≤d.
+i (cid:98)1
+First, suppose that char((cid:70))=0. Let δ be a new indeterminate. Then under the map y (cid:55)→δ· y
+i i
+and z(cid:55)→δ, we have that
+h(δ· y,δ)=(1+g(δ· y,δ))t
+(cid:98)
+=(1+δdeg(
+(cid:98)
+g) g(y,1))t
+(cid:98)
+(12) =(1+δdeg(
+(cid:98)
+g) g(y))t
+(cid:88) t (cid:129)t(cid:139)
+= δi·deg(
+(cid:98)
+g) g(y)i =1+δdeg(
+(cid:98)
+g) g(y)+···.
+i
+i=0
+Then deg (h(δ· y,δ)) ≤ t ·deg(g) ≤ dr. For each α ∈ (cid:70), we can construct from the depth-three
+δ (cid:98)
+f-oracle circuit computing h(y,z) another f-oracle circuit Cα computing h(αy,α), whose size is
+O (cid:0) nmd3ℓ(n3+m3)(cid:1) and top gate is an addition gate. Also, as |(cid:70)|≥c d3(n3+m3), where c >0 is a
+0 0
+large enough constant, we may assume |(cid:70)|≥dr+1. Therefore, by Lemma 2.29, we can compute
+coeff δdeg( (cid:98)g) (h(δ· y,δ))= g(y) using a depth-three f-oracle circuit of size
+O (cid:0) deg (h(δ· y,δ))·nmd3ℓ(n3+m3)(cid:1)=O (cid:0) nmd4ℓr(n3+m3)(cid:1) .
+δ
+Now suppose that char((cid:70))=p>0. The above computation only needs to be modified in the case
+that p| t. Letk∈(cid:78)bethelargestnaturalnumbersuchthat t =pkbforsomenaturalnumber b. Since
+pk ≤ t ≤d, we have that k≤(cid:4) log (d)(cid:5) as claimed. Then by a similar computation to Equation (12),
+p
+we get that
+(cid:88) t (cid:129)t(cid:139)
+(13) h(δ· y,δ)= δi·deg(
+(cid:98)
+g) g(y)i =1+b·δdeg(
+(cid:98)
+g)pk g(y)pk +···.
+i
+i=0
+
+[PAGE 33]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 33
+Again, deg (h(δ· y,δ)) ≤ t·deg(g) ≤ dr. For each α ∈ (cid:70), we can construct from the depth-three
+δ (cid:98)
+f-oracle circuit computing h(y,z) another f-oracle circuit Cα computing h(αy,α), whose size is
+O (cid:0) nmd3ℓ(n3+m3)(cid:1) and top gate is an addition gate. Also, as |(cid:70)|≥c d3(n3+m3), where c >0 is a
+0 0
+large enough constant, we may assume |(cid:70)|≥dr+1. Therefore, by Lemma 2.29, we have a depth-
+three f-oraclecircuitofsizeO (cid:0) nmd4ℓr(n3+m3)(cid:1)computingcoeff (h(δ·y,δ))= b·g(y)pk. By
+δdeg( (cid:98)g)pk
+dividingthemultipliersonthewiresconnectingtothetopgateby b,thiscircuitcomputing b·g(y)pk
+can be turned into a depth-three f-oracle circuit with the same underlying graph that computes
+g(y)pk. □
+The following corollaries are a debordering of the results [AF22, Corollary 3.9, Corollary 3.10] of
+Andrews and Forbes. In particular, we can use Theorem 3.18 to construct a small constant-depth
+f-oracle circuit for the determinant, which partially resolves Conjecture 1.2 posed by Grochow as
+stated before.
+Corollary3.19: Let f(X)∈Idet beanonzeropolynomialofdegreed. Lett =O (cid:0) r1/3(cid:1)andletY be
+n,m,r
+a t×t matrixofindeterminates. Assume|(cid:70)|≥c d3(n3+m3),wherec >0isalargeenoughconstant.
+0 0
+Thenthereisadepth-three f-oraclecircuitΦofsizeO (cid:0) nmd4rt2(n3+m3)(cid:1)≤O (cid:0) nmd4r5/3(n3+m3)(cid:1)
+over (cid:70) such that
+• if char((cid:70))=0 then Φ computes det (Y), and
+t
+• if char((cid:70))=p>0 then Φ computes det (Y)pk for some k≤(cid:4) log (d)(cid:5).
+t p
+Furthermore, the top gate of this circuit is an addition gate.
+Proof: Mahajan and Vinay [MV97, Theorem 2] construct an algebraic branching program on
+O (cid:0) t3(cid:1)≤r vertices which computes det (Y). Then, the total number of variables in Y is t2=O (cid:0) r2/3(cid:1).
+t
+The result then follows by applying Theorem 3.18. □
+We can also apply Theorem 3.18 to other polynomials which are important in the setting of
+algebraic complexity.
+Corollary 3.20: Let f(X) ∈ Idet be a nonzero polynomial of degree d. Let W,D be positive
+n,m,r
+integerssuchthatW(D−1)+2≤r andletY =Y ⊔···⊔Y beasetofindeterminatessuchthateach
+1 W
+Y is a D×D matrix of indeterminates. Let IMM be the iterated matrix multiplication polynomial,
+i W,D
+which is the entry in position (1,1) of the matrix product Y ···Y . Assume |(cid:70)| ≥ c d3(n3+m3),
+1 W 0
+where c > 0 is a large enough constant. Then there is a depth-three f-oracle circuit Φ of size
+0
+O (cid:0) nmd4r(n3+m3)WD2(cid:1) defined over (cid:70) such that
+• if char((cid:70))=0 then Φ computes IMM (Y), and
+W,D
+
+[PAGE 34]
+34 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+• if char((cid:70))=p>0 then Φ computes IMM (Y)pk for some k≤(cid:4) log (d)(cid:5).
+W,D p
+Furthermore, the top gate of this circuit is an addition gate.
+Proof: WehavethatIMM (Y)hasanalgebraicbranchingprogramwithW(D−1)+2≤r vertices
+W,D
+computing it. Then, the total number of variables in Y is WD2. The result then follows by applying
+Theorem 3.18. □
+4 Pfaffian Ideals
+We will now mimic the determinantal results in Section 3 for the case of the ideal I pfaff of 2r×2r
+2n,2r
+principal Pfaffians of a 2n×2n skew-symmetric matrix. Our application of the straightening law in
+the skew-symmetric case (Corollary 2.22) will be to isolate a canonical bitableau from the expansion
+of nonzero f ∈I pfaff . In particular, we will show that this can be done via a polynomial-sized depth-
+2n,2r
+three f-oracle circuit using the isolation lemma (Corollary 2.27) as well as coefficient extraction
+(Lemma2.29). Thisisincontrasttotheproofof[AF22],wheretheyuseaKronecker-typesubstitution
+in order to isolate terms.
+Throughout, fix a field (cid:70). Let n be a natural number, and for 1≤ i < j ≤2n, let x be indeter-
+i,j
+minates. Throughout this section, let X =(x ) be a 2n×2n skew-symmetric matrix of variables so
+i,j
+that for all 1≤i < j ≤2n we have that x :=−x and for all 1≤i ≤2n we have that x :=0. To
+j,i j,i i,i
+maintain notation with the prior section, we will write (cid:70)[X]=(cid:70)[x |1≤i< j≤2n]. Let 1≤r ≤n
+i,j
+and define I pfaff to be the ideal in (cid:70)[X] generated by principal Pfaffians of size 2r. As stated in
+2n,2r
+Definition 2.18, we will assume that all partitions, tableaux, and bipfaffians of shape σ are such that
+every row of σ has even length. We will omit this assumption throughout this section. The proofs
+below are similar to the ones in Section 3 and as such some details may be omitted.
+The following is proved in the same manner as Lemma 3.7 by studying the case of a single row,
+making use of Lemma 2.17, and then iterating that argument down each row.
+Lemma 4.1 (c.f. [AF22, proof of Lemma 4.1]): Recall the definition of the elementary matrices
+E from Definition 2.3. Let λ be a new indeterminate. Let S be a tableau, not necessarily standard,
+i,j
+of shape σ. For 0≤h≤h j(S)−1, let Ch (S) be the set of tableaux of shape σ obtained by changing
+i i→j
+i to j at exactly h rows of S which contain i but not j and reordering those rows to be increasing.
+Then we have that
+hj(S)−1
+(14) [S](E
+i,j
+(λ)XE
+i,j
+(λ)⊤)=±λh
+i
+j(S)[Sub
+i→j
+(S)](X)+ i(cid:88) λh (cid:88) ±[S ′](X).
+h=0 S′∈Ch (S)
+i→j
+
+[PAGE 35]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 35
+4.1 Isolating One Term In this subsection, in addition to the variables x , where i,j∈[2n],
+i,j
+weintroduceanewsetofindeterminatesΛ={λ |1≤i< j≤2n}. Wehavethat|Λ|=(cid:0)n(cid:1)=O (cid:0) n2(cid:1).
+i,j 2
+Define M ∈(cid:70)[Λ]2n×2n by
+M =E (λ )···E (λ )E (λ )···E (λ )
+1,2 1,2 1,2n 1,2n 2,3 2,3 2,2n 2,2n
+···E
+2n−2,2n−1
+(λ
+2n−2,2n−1
+)E
+2n−2,2n
+(λ
+2n−2,2n
+)E
+2n−1,2n
+(λ
+2n−1,2n
+).
+We order the elements of (cid:0)[2n](cid:1)={(i,j)|1≤i< j≤2n} such that (i,j)⪯(i ′ ,j ′) if either i<i ′, or
+2
+i=i ′and j≤ j ′. Thisinducesalexicographicorderon((cid:90) ≥0 ) ([2 2 n])whichinturninducesalexicographic
+term order on the monomials in the variables Λ via their degree vectors. We use M to obtain a
+polynomial in (cid:70)[X,Λ] with some terms consisting of anti-canonical bipfaffians.
+Lemma 4.2: Let f(X) ∈ Idet be a nonzero polynomial of degree d. Then f(MXM ⊤) can be
+2n,2r
+expressed as a sum
+(cid:88) (cid:88)
+(15) f(MXM ⊤)=
+(cid:101)
+c
+k
+Λe k ·[Kσ ](X)+
+(cid:101)
+cℓ Λeℓ·[Sℓ ](X),
+k
+k∈A ℓ∈A′
+such that the following hold:
+(1) Ais a nonempty finite set and A ′ is finite set disjoint from A.
+(2) All terms in Equation (15) have the form cΛe·[S](X), where c ∈(cid:70)×, e ∈{0,1,...,d} ([2 2 n]) ,
+and S has shape σ such that σ ≥2r and |σ|≤2d.
+1
+(3) For every ℓ ∈ A ′, there exists k = k(ℓ) ∈ A such that eℓ is strictly smaller than e
+k
+in the
+lexicographic order and the shape σ
+ℓ
+of [Sℓ ] equals the shape σ
+k
+.
+(4) The triples (e ,σ ) are distinct, where k ranges over A.
+k k
+Proof: By Corollary 2.22 and Proposition 2.23, we can expand f(X) as a linear combination of
+standard bipfaffians over (cid:70)
+(cid:88)
+f(X)= c ·[S ](X)
+k k
+k∈B
+where B is nonempty, each c ∈(cid:70)×, and [S ](X) is a standard bipfaffian in I pfaff of shape σ such
+k k 2n,2r k
+that (σ ) ≥2r and |σ |≤2d, with these standard bipfaffians being distinct as k ranges over B. It
+k 1 k
+follows that
+(cid:88)
+f(MXM ⊤)= c ·[S ](MXM ⊤).
+k k
+k∈B
+For each k ∈ B, we expand the term c ·[S ](MXM ⊤) by repeatedly applying Lemma 4.1. This
+k k
+expansion shows that c k ·[S k ](MXM ⊤) equals ±c k Λe k ·[Kσ ](X) with e k = (h 2n,i,j (S k )) 1≤i<j≤2n ∈
+k
+{0,1,...,d}
+([2
+2
+n])
+, plus some terms of the form ±
+(cid:101)
+cℓ Λeℓ ·[Sℓ ](X), each with a new index ℓ, where
+
+[PAGE 36]
+36 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+(cid:101) cℓ =±c k ,[Sℓ ](X)isa(notnecessarilystandard)bipfaffianofshapeσ ℓ =σ k ,and eℓ isstrictlysmaller
+than e k in the lexicographic order. Note that as σ ℓ =σ k , their first rows both have length at least
+2r, implying that [Sℓ ](X)∈ I pfaff by Proposition 2.23. Also note that eℓ ∈{0,1,...,d} ([2 2 n]) since a
+2n,2r
+substitution i(cid:55)→ j canbeperformedatmostonceperrow,i.e.,atmost(σ (cid:99)ℓ ) 1 ≤d timestoanytableau
+of shape σ
+ℓ
+. The fact that (σ
+(cid:99)ℓ
+)
+1
+≤d follows from the fact that all non-empty rows of σ
+ℓ
+have length
+≥2 by Corollary 2.22. We add ℓ to A ′ for each such term and let k(ℓ)=k and add this k to A.
+Therefore, we have the expansion
+(cid:88) (cid:88)
+f(MXM ⊤)= ±c
+k
+Λe k ·[Kσ ](X)+
+(cid:101)
+cℓ Λeℓ·[Sℓ ](X)
+k
+k∈A ℓ∈A′
+satisfying Items 1 to 3.
+It remains to prove Item 4. Recall that as k ranges over Athat the S are distinct. Assume to the
+k
+contrary that there exist distinct k ,k ∈ A such that (e ,σ ) = (e ,σ ). Then if σ = σ we
+1 2 k k k k k k
+1 1 2 2 1 2
+have that Kσ =Kσ . But then as Kσ =Kσ and e
+k
+=e
+k
+, by Lemma 3.5 we have that S
+k
+=S
+k
+, a
+1 2 1 2 1 2 1 2
+contradiction. □
+Let J ∈ (cid:70)2n×2n be the 2n×2n matrix with 1’s along the anti-diagonal and 0’s elsewhere. In
+2n
+particular, J =J ⊤ and so J XJ is still skew-symmetric.. Note that the map X (cid:55)→J XJ maps
+2n 2n 2n 2n 2n 2n
+the bipfaffian [Kσ ](X)(cid:55)→[Kσ ](X) for any partition σ.
+Corollary 4.3: Let f(X)∈Idet be a nonzero polynomial of degree d. Then f(MJ XJ M ⊤) can
+2n,2r 2n 2n
+be expressed as a sum
+(cid:88) (cid:88)
+(16) f(MJ
+2n
+XJ
+2n
+M ⊤)=
+(cid:101)
+c
+k
+Λe k ·[Kσ ](X)+
+(cid:101)
+cℓ Λeℓ·[Sℓ ](X),
+k
+k∈A ℓ∈A′
+such that the following hold:
+(1) Ais a nonempty finite set and A ′ is finite set disjoint from A.
+(2) All terms in Equation (16) have the form cΛe·[S](X), where c ∈(cid:70)×, e ∈{0,1,...,d} ([2 2 n]) ,
+and S has shape σ such that σ ≥2r and |σ|≤2d.
+1
+(3) For every ℓ ∈ A ′, there exists k = k(ℓ) ∈ A such that eℓ is strictly smaller than e
+k
+in the
+lexicographic order and the shape σ
+ℓ
+of [Sℓ ] equals the shape σ
+k
+.
+(4) The triples (e ,σ ) are distinct, where k ranges over A.
+k k
+Next, we introduce new variables Y ={y ,...,y }. Define the diagonal matrix
+1 2n
+D=diag(y ,...,y )∈(cid:70)[Y]2n×2n.
+1 2n
+
+[PAGE 37]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 37
+Notethat D=D ⊤ andthat DXDisstillskew-symmetricandsotakingbipfaffiansisstillwelldefined.
+Lemma 4.4: Let [S](X) be a bideterminant of degree d. Then
+[S](DXD)=Ys[S](X),
+wheres=(s ,...,s )∈{0,1,...,2d}2n,s isthenumberoftimesi appearsinS,i.e.,s e +···+s e
+1 2n i 1 1 2n 2n
+is the multidegree of [S](X) with respect to the grading defined in Definition 2.24.
+Proof: Reduce to the case in which S has only one row, and then use the multilinearity of the
+determinant and the fact that the Pfaffian is the square-root of the determinant. □
+We will often simply say that [S](X) in Lemma 4.4 has multidegree s (rather than writing it as
+s e +···+s e ).
+1 1 n n
+Next, we introduce another variable v and modify D:
+D(cid:101) =diag(y
+1
+v,y
+2
+v2...,y
+2n
+v2n)∈(cid:70)[Y,v]2n×2n.
+Note that D(cid:101) =D(cid:101) ⊤ and that D(cid:101)XD(cid:101) is still skew-symmetric and so taking bipfaffians is still well defined.
+The proof of the following lemma is similar to the one of Lemma 3.12 and is thus omitted.
+Lemma 4.5: Let [S](X) be a bipfaffian of degree d. Then
+[S](D(cid:101)XD(cid:101) )=Ysv |S|·[S](X),
+where s is the multidegree of [S](X).
+Lemma4.6: Let f(X)∈I
+2
+p
+n
+fa
+,2
+ff
+r
+beanonzeropolynomialofdegree d. Let g = f(MJ
+2n
+D(cid:101)XD(cid:101)J
+2n
+M ⊤)∈
+(cid:70)[X,Λ,Y,v]. View g as a univariate polynomial in v with coefficients in (cid:70)[X,Λ,Y], and write
+g = (cid:80) coeff (g)vi, where coeff (g) ∈ (cid:70)[X,Λ,Y] denotes the coefficient of vi in g. Choose the
+i vi vi
+smallest integer d
+min
+=O(dn) such that coeff
+vdmin
+(g)̸=0. Then d
+min
+=|Kσ | for some shape σ with
+|σ|≤2d and we may write coeff (g) as a finite sum
+vdmin
+(cid:88)
+coeff vdmin (g)= c k Λe kYs k ·[Kσ
+k
+](X),
+k∈I
+such that the following hold:
+(1) For each k∈I, c ∈(cid:70)×, (σ ) ≥2r, and |σ |≤2d.
+k k 1 k
+(2) The tuples (e ,s ) are distinct, where k ranges over I.
+k k
+Proof: Consider the expansion
+(cid:88) (cid:88)
+f(MJ
+2n
+XJ
+2n
+M ⊤)=
+(cid:101)
+c
+k
+Λe k ·[Kσ ](X)+
+(cid:101)
+cℓ Λeℓ·[Sℓ ](X),
+k
+k∈A ℓ∈A′
+
+[PAGE 38]
+38 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+given by Corollary 4.3. Then we have that
+(cid:88) (cid:88)
+g =
+(cid:101)
+c
+k
+Λe k ·[Kσ ](D(cid:101)XD(cid:101) )+
+(cid:101)
+cℓ Λeℓ·[Sℓ ](D(cid:101)XD(cid:101) )
+k
+k∈A ℓ∈A′
+(17)
+(cid:12) (cid:12)
+= (cid:88)
+(cid:101)
+c
+k
+Λe kYs kv (cid:12) (cid:12) Kσ k (cid:12) (cid:12)·[Kσ ](X)+ (cid:88)
+(cid:101)
+cℓ ΛeℓYsℓv |Sℓ |·[Sℓ ](X),
+k
+k∈A ℓ∈A′
+where for k ∈ A, s
+k
+is the multidegree of [Kσ ](X), and for ℓ ∈ B, sℓ is the multidegree of [Sℓ ](X).
+k
+Here, the second equality holds by Lemma 4.5.
+(cid:12) (cid:12)
+Choosek
+0
+∈Asothat(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+isminimized,andsubjecttothis,e
+k 0
+ismaximizedinthelexicographic
+(cid:12) (cid:12)
+order. Let d
+0
+=(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+. We will show that coeff
+vd0
+(g)̸=0.
+(cid:12) (cid:12)
+For any k∈A, consider the term
+(cid:101)
+c
+k
+Λe kYs kv (cid:12) (cid:12) Kσ k (cid:12) (cid:12)·[Kσ ](X) in Equation (17). It is homogeneous of
+(cid:12) (cid:12) k (cid:12) (cid:12)
+degree(cid:12) (cid:12)Kσ k (cid:12) (cid:12) ≥(cid:12) (cid:12) Kσ k0 (cid:12) (cid:12) =d 0 withrespectto v bytheminimalityof(cid:12) (cid:12) Kσ k0 (cid:12) (cid:12) ,andcontributestocoeff vd0 (g)
+(cid:12) (cid:12)
+if and only if (cid:12) (cid:12)Kσ k (cid:12) (cid:12) = (cid:12) (cid:12) Kσ k0 (cid:12) (cid:12) . Even if it can potentially contribute to coeff vd0 (g), its (multi)degree
+(e ,s ) in the variables Λ and Y is different from that of the term indexed by k unless k=k . To
+k k 0 0
+see this, suppose k̸=k . Then (e ,σ )̸=(e ,σ ). If σ =σ , then e ̸=e . On the other hand, if
+0 k k k k k k k k
+0 0 0 0
+σ ̸=σ , then s ̸=s by Lemma 2.25. Thus, we always have that
+k k k k
+0 0
+(e ,s )̸=(e ,s ).
+k k k k
+0 0
+Nowconsiderℓ∈B andthetermm ℓ := (cid:98) cℓ ΛeℓYsℓv |Sℓ |·[Sℓ ](X)inEquation(17). Thedegreeofm ℓ in
+v is |Sℓ |. Let k=k(ℓ) as in Corollary 4.3. Then by Corollary 4.3 (3), Sℓ has shape σ ℓ =σ k . Note that
+amongallbipfaffians[S]ofshapeσ,thequantity|S|isminimizedwhen,andonlywhen,[S]=[Kσ ].
+Thus, we have
+(cid:12) (cid:12)
+(cid:12) (cid:12)
+|Sℓ |≥ (cid:12)Kσ
+k
+(cid:12) ≥(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+=d
+0
+.
+(cid:12) (cid:12)
+and deg v (m ℓ )=|Sℓ |=d 0 if and only if [Sℓ ]=[Kσ k ] and (cid:12) (cid:12)Kσ k (cid:12) (cid:12) =(cid:12) (cid:12) Kσ k0 (cid:12) (cid:12) . Even though this can happen,
+when it happens we have that e is smaller than or equal to e in the lexicographic order by the
+k k
+(cid:12) (cid:12) 0
+choice of k
+0
+, noting that (cid:12) (cid:12)Kσ
+k
+(cid:12) (cid:12) =(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+. And by Corollary 4.3 (3), eℓ is strictly smaller than e
+k
+in the
+lexicographic order. Overall, either deg v (m ℓ )>d 0 , or (eℓ,sℓ )̸=(e k 0 ,s k 0 ).
+(cid:12) (cid:12)
+By the above analysis, the term
+(cid:98)
+c
+k
+Λe k0Ys k0v (cid:12) (cid:12) Kσ k0 (cid:12) (cid:12)·[Kσ ](X) is not canceled by other terms con-
+0 k0
+tributing to coeff (g) due to the uniqueness of its (multi)degree (e ,s ) in Λ and Y. Thus
+vd0 k
+0
+k
+0
+coeff (g) ̸= 0. The above analysis also shows that coeff (g) = 0 for i < d . Thus, d = d .
+vd0 vi 0 0 min
+(cid:12) (cid:12)
+Note that d
+min
+=(cid:12)
+(cid:12)
+Kσ
+k0
+(cid:12)
+(cid:12)
+≤O(dn) as each of the at most 2d boxes in Kσ
+k0
+have entry at most 2n.
+Moreover,theaboveanalysisshowsthatanytermthatcontributestocoeff (g)containsabipfaffian
+vd0
+oftheform[Kσ ](X). Wethenmergethetermscontributingtocoeff
+vd0
+(g)withthesame(multi)degree
+in Λ and Y. When we merge two terms (cid:98) c k Λe kYs kvd 0 ·[Kσ k ](X) and (cid:98) c k′ Λe k′Ys k′vd 0 ·[Kσ k′ ](X) with
+
+[PAGE 39]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 39
+(e k ,s k )=(e k′,s k′ ), we always have [Kσ k ]=[Kσ k′ ]. This follows from Lemma 2.25 and the fact that
+s k is the multidegree of [Kσ k ](X) and s k′ is the multidegree of [Kσ k′ ]. Thus, merging the two terms
+yields a scalar multiple of both.
+Aftermerging/cancelingterms,wecanwritecoeff (g)=coeff (g)intheformofEquation(10)
+vdmin vd0
+such that Item 2 holds. Furthermore, Item 1 holds as well by Corollary 4.3 (2) and Proposition 2.23.
+□
+Lemma 4.6 helps us separate a collection of terms solely containing canonical bipfaffians. The
+next lemma further applies the isolation lemma to single out one term from this collection.
+Lemma4.7: Let f(X)∈I
+2
+p
+n
+fa
+,2
+ff
+r
+beanonzeropolynomialofdegree d. Let g = f(MJ
+2n
+D(cid:101)XD(cid:101)J
+2n
+M ⊤)∈
+(cid:70)[X,Λ,Y,v]. Then there exist integers z = O (cid:0) dn2(cid:1) for each variable t ∈ Λ⊔Y, and an integer
+t
+z =O (cid:0) d2n2(cid:1) such that for the two variable substitution maps
+v
+φ: t (cid:55)→wz t for t ∈Λ⊔Y
+and
+ψ: v(cid:55)→wz v,
+wehavethath:=(ψ◦φ)(g)∈(cid:70)[X,w]hasdeg
+w
+(h)=O (cid:0) d3n3(cid:1)suchthatcoeff
+wi
+(h)=c·[Kσ ]forsome
+integer i≤deg (h), where c∈(cid:70)×, σ ≥2r and |σ|≤2d.
+w 1
+Proof: Consider the finite sum from Lemma 4.6:
+(cid:88)
+coeff vdmin (g)= c k Λe kYs k ·[Kσ
+k
+](X)
+k∈I
+The coordinates of e and s are in {0,1,...,d} and {0,1,...,2d} respectively for each k ∈ I by
+k k
+Corollary 4.3 (2) and Lemma 4.5. Choose a sufficiently large L =Θ(()dn2), and pick integers z
+t
+independentlyanduniformlyatrandomfrom{0,1,...,L},where t ∈Λ⊔Y. ThenbyCorollary2.27,
+with high probability, there exists an integer d ′ such that the coefficient of the monomial vd minwd′ in
+φ(g)∈(cid:70)[X,v,w]=(cid:70)[X][v,w] has the form c·[Kσ ](X)∈(cid:70)[X], where c∈(cid:70)×, σ
+1
+≥2r, and |σ|≤2d.
+Fix the integers z such that this occurs.
+t
+By Lemma 4.5, the degree of φ(g) in v is at most O(dn) as each of the at most 2d boxes has entry
+atmost2n. Thedegreeofφ(g)in wisboundedbyO(dL)=O (cid:0) d2n2(cid:1). Choosez =deg (φ(g))+1=
+v w
+O (cid:0) d2n2(cid:1). Thenthemapψ: v(cid:55)→wz v sendsthemonomialsofφ(g)bijectivelytothatof(ψ◦φ)(g)=h,
+preserving coefficients. Thus, there exists an integer i such that coeff
+wi
+(h)=c·[Kσ ](X). Finally, we
+have that
+deg (h)≤z ·O(dn)+d ′≤O (cid:0) d2n2(cid:1)·O(dn)+O (cid:0) d2n2(cid:1)=O (cid:0) d3n3(cid:1) .
+w v
+□
+
+[PAGE 40]
+40 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+We are now ready to prove the main theorem in this subsection.
+Theorem 4.8: Let f(X) ∈ I pfaff be a nonzero polynomial of degree d. Assume |(cid:70)| ≥ c d3n3,
+2n,2r 0
+where c > 0 is a large enough constant. Then there exists a depth-three f-oracle circuit of size
+0
+O (cid:0) d3n7(cid:1)=poly(n,d)computing [Kσ ](X), where σ
+1
+≥2r and |σ|≤2d. Furthermore, the top gateof
+this circuit is an addition gate, and the bottom layer consists of O (cid:0) d3n5(cid:1) addition gates. The total
+number of gates and wires excluding the wires between the bottom addition gates and the input
+gates is O (cid:0) d3n5(cid:1).
+Proof: LethbeasinLemma4.7. Letα∈(cid:70)bearbitrary. Byconstruction,h(X,α)equals f(MαXM
+α
+⊤),
+whereMα isobtainedfromMJ
+2n
+D(cid:101) bysubstitutingpowersofαforthevariablesΛ,Y,andv. Specifically,
+ifunderψ◦φ avariableismappedtows forsomeintegers≥0,thenwesubstituteαs forthatvariable
+here. As the map X (cid:55)→ MαXM
+α
+⊤ is a linear map, we can construct a depth-two f-oracle circuit Cα
+computingh(X,α)= f(MαXNα )asfollows: UseO (cid:0) n2(cid:1) addition gatesandO (cid:0) n4(cid:1) wiresat thebottom
+layer computing the 4n2 entries of MαXM
+α
+⊤. The top gate is an f-gate connecting to the n2 addition
+gates via n2 wires. Thus, the size of Cα is O (cid:0) n4(cid:1).
+Let d
+w
+= deg
+w
+(h). By Lemma 4.7, we have that d
+w
+= O (cid:0) d3n3(cid:1) and that coeff
+wi
+(h) = c·[Kσ ] for
+some integer i ≤deg (h), where c ∈(cid:70)×, σ ≥2r and |σ|≤2d. As |(cid:70)|≥ c d3n3, where c >0 is a
+w 1 0 0
+large enough constant, we may assume |(cid:70)|≥d +1. Then by Lemma 2.29, we have a depth-three
+w
+f-oracle circuit C of size O (cid:0) d
+w
+n4(cid:1)=O (cid:0) d3n7(cid:1) computing coeff
+wi
+(h)=c·(Kσ |Kσ ). The top gate of C
+is an addition gate, which connects to d +1=O (cid:0) d3n3(cid:1) f-gates on the middle layer. Then, these
+w
+f-gates connect to (d +1)n2=O (cid:0) d3n5(cid:1) addition gates on the bottom layer.
+w
+The above circuit C computes c·[Kσ ]. But by dividing the constants on the wires connecting the
+top addition gate by c, we can transform C into an f-oracle circuit with the same underlying graph
+that computes [Kσ ](X). This proves the theorem. □
+4.2 ExpressingAlgebraicBranchingProgramsasPfaffiansofaSkew-SymmetricMatrix
+The remainder of the proof follows [AF22], which we include here for completeness. One key idea is
+exploitingthecloseconnectionbetweentwomodels: algebraicbranchingprogramsanddeterminants.
+In particular, we will need the following lemma:
+Lemma4.9([AF22,Lemma4.3]): LetAbeann×nmatrix. Thenthereisa2n×2nskew-symmetric
+matrix M such that for all k∈[n], we have that pfaff
+2k
+(M[2k],[2k] )=±det
+k
+(A[k],[k] ).
+4.3 Computing the Pfaffian of a Skew-Symmetric Matrix We will use Theorem 4.8 to
+obtain a constant-depth algebraic circuit of size poly(n,deg(f)) with f-oracle gates that computes
+
+[PAGE 41]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 41
+thePfaffianofaskew-symmetricsymbolicmatrix,therebyresolvingtheanalogueofQuestion1.4for
+the Pfaffian case. We start by proving the following more general theorem.
+Theorem 4.10: Let f(X)∈ I
+2
+p
+n
+fa
+,2
+ff
+r
+be a nonzero polynomial of degree d. Let g(y
+1
+,...,yℓ )∈(cid:70)[y]
+be a polynomial computable by an algebraic branching program with at most r vertices. Assume
+|(cid:70)|≥c d3n3, where c >0 is a large enough constant. Then there is a depth-three f-oracle circuit Φ
+0 0
+of size O (cid:0) d4ℓn5r (cid:1) defined over (cid:70) such that
+• if char((cid:70))=0 then Φ computes g(y), and
+• if char((cid:70))=p>0 then Φ computes g(y)pk for some k≤(cid:4) log (d)(cid:5).
+p
+Furthermore, the top layer of this circuit consists of an addition gate.
+Proof: ByLemma3.17,thereisahomogeneouspolynomialg(y,z)∈(cid:70)[y,z]suchthatg(y,1)= g(y)
+(cid:98) (cid:98)
+and g(y,z) can be computed by an algebraic branching program over (cid:70) with at most r vertices. We
+(cid:98)
+may add isolated vertices such that the algebraic branching program has exactly r vertices. Then by
+Lemma 3.16, there is a matrix A(y,z)∈(cid:70)[y,z]r×r such that
+• det (A(y,z))=1+g(y,z),
+r (cid:98)
+• det i (A(y,z) [i],[i] )=1 for all 1≤i≤r−1,
+and all entries of A(y,z) have degree at most 1 in y and z. Extend A(y,z) to an n×n matrix by
+adding 1’s to the main diagonal and 0’s elsewhere. Then, by Lemma 4.9, there exists a 2n×2n
+skew-symmetric matrix M such that pfaff
+2k
+(M[2k],[2k] )=±det
+k
+(A[k],[k] ) for all 1≤k≤n.
+By Theorem 4.8, there exists a depth-three f-oracle circuit C over (cid:70) of size O (cid:0) d3n7(cid:1) computing
+[Kσ ](X) such that σ
+1
+≥ 2r and |σ| ≤ 2d. Furthermore, the top gate of C is an addition gate, the
+bottom layer of C consists of O (cid:0) d3n5(cid:1) addition gates, and the total number of gates and wires
+excluding the wires between the bottom addition gates and the input gates is O (cid:0) d3n5(cid:1). Replacing
+then2 inputgatesofC bytheO(ℓ)newinputgates y,z,and1,andfurtherconnectingthesegatesto
+the O (cid:0) d3n5(cid:1) bottom addition gates, we obtain a depth-three f-oracle circuit over (cid:70)of size O (cid:0) d3ℓn5(cid:1)
+
+[PAGE 42]
+42 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+computing
+h(y,z):=[Kσ ](A(y,z))
+σ
+(cid:89)(cid:98)1
+= pfaff σ (A(y,z) [σ],[σ] )
+i i i
+i=1
+σ
+(cid:89)(cid:98)1
+=± detσ/2 (A(y,z) [σ/2],[σ/2] )
+i i i
+i=1
+(cid:89) (cid:89)
+=± detσ/2 (A(y,z) [σ/2],[σ/2] )· detσ/2 (A(y,z) [σ/2],[σ/2] )
+i i i i i i
+i; σ≥2r i; σ<2r
+i i
+=±(1+g(y,z))t
+(cid:98)
+where t :=|{i|σ ≥2r}|≥1. Note that t ≤σ ≤d.
+i (cid:98)1
+First, suppose that char((cid:70))=0. Let δ be a new indeterminate. Then under the map y (cid:55)→δ· y
+i i
+and z(cid:55)→δ, we have that
+h(δ· y,δ)=±(1+g(δ· y,δ))t
+(cid:98)
+=±(1+δdeg(
+(cid:98)
+g) g(y,1))t
+(cid:98)
+(18) =±(1+δdeg(
+(cid:98)
+g) g(y))t
+=± (cid:88) t (cid:129)t(cid:139) δi·deg( (cid:98) g) g(y)i =±(cid:0) 1+δdeg( (cid:98) g) t·g(y)+···(cid:1) .
+i
+i=0
+Thendeg (h(δ·y,δ))≤ t·deg(g)≤dr. Foreachα∈(cid:70),wecanconstructfromthedepth-three f-oracle
+δ (cid:98)
+circuitcomputingh(y,z)another f-oraclecircuitCα computingh(αy,α),whosesizeisO (cid:0) d3ℓn5(cid:1)and
+top gate is an addition gate. Also, as |(cid:70)|≥c d3n3, where c >0 is a large enough constant, we may
+0 0
+assume |(cid:70)|≥dr+1. Therefore, by Lemma 2.29, we can compute coeff δdeg( (cid:98)g) (h(δ· y,δ))=±t·g(y)
+using a depth-three f-oracle circuit of size
+O (cid:0) deg (h(δ· y,δ))·d3ℓn5(cid:1)=O (cid:0) d4ℓn5r (cid:1) .
+δ
+Dividing the constants on the incoming wires to the top addition gate from Lemma 2.29 by ±t, we
+get a circuit using the same underlying graph computing g(y).
+Now suppose that char((cid:70))=p>0. The above computation only needs to be modified in the case
+that p| t. Letk∈(cid:78)bethelargestnaturalnumbersuchthat t =pkbforsomenaturalnumber b. Since
+pk ≤ t ≤d, we have that k≤(cid:4) log (d)(cid:5) as claimed. Then by a similar computation to Equation (18),
+p
+we get that
+(cid:88) t (cid:129)t(cid:139)
+(19) h(δ· y,δ)= δi·deg(
+(cid:98)
+g) g(y)i =±(1+b·δdeg(
+(cid:98)
+g)pk g(y)pk +···).
+i
+i=0
+
+[PAGE 43]
+DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS 43
+Again, deg (h(δ· y,δ)) ≤ t·deg(g) ≤ dr. For each α ∈ (cid:70), we can construct from the depth-three
+δ (cid:98)
+f-oracle circuit computing h(y,z) another f-oracle circuit Cα computing h(αy,α), whose size is
+O (cid:0) d3ℓn5(cid:1) and top gate is an addition gate. Also, as |(cid:70)| ≥ c d3n3, where c > 0 is a large enough
+0 0
+constant,wemayassume|(cid:70)|≥dr+1. ByLemma2.29,wehaveadepth-three f-oraclecircuitofsize
+O (cid:0) d4ℓn5r (cid:1)computingcoeff (h(δ· y,δ))=±·b·g(y)pk. Bydividingtheconstantsonthewires
+δdeg( (cid:98)g)pk
+connecting to the top gate by ±b, this circuit computing b·g(y)pk can be turned into a depth-three
+f-oracle circuit with the same underlying graph that computes g(y)pk. □
+Thefollowingcorollaryisadeborderingoftheresult[AF22,Corollary4.5]ofAndrewsandForbes.
+(cid:112)
+Corollary 4.11: Let f(X)∈I pfaff be a nonzero polynomial of degree d. Let t ≤O (cid:0) 3 r (cid:1) and let Y
+2n,2r
+be a t×t matrix of indeterminates. Assume |(cid:70)|≥c d3n3, where c >0 is a large enough constant.
+0 0
+Then there is a depth-three f-oracle circuit Φ of size O (cid:0) d4t2n5r (cid:1)≤O (cid:0) d4n5r5/3(cid:1) defined over (cid:70) such
+that
+• if char((cid:70))=0 then Φ computes pfaff (Y), and
+t
+• if char((cid:70))=p>0 then Φ computes pfaff (Y)pk for some k≤(cid:4) log (d)(cid:5).
+t p
+Furthermore, the top layer of this circuit consists of an addition gate.
+Proof: Mahajan, Subramany, and Vinay [MSV04, Theorem 12] construct an algebraic branching
+program on O (cid:0) t3(cid:1) ≤ r vertices which computes pfaff (Y). Then, the total number of variables is
+t
+t2≤O (cid:0) r2/3(cid:1). The result then follows by applying Theorem 4.10. □
+5 Conclusions and Open Questions
+Inthiswork,weshowedthatforanynonzero f ∈Idet ofpolynomialdegree,the t×t determinant
+n,m,r
+with t =Θ(cid:0) r1/3(cid:1) can be exactly computed by a depth-three, polynomial-size f-oracle circuit. We
+also established an analogous result for Pfaffian ideals. These results extend and deborder the work
+ofAndrewsandForbes[AF22]. Ourresultscanbeviewedasprovidingnon-principal-idealanalogsof
+the classical closure results for principal ideals, as factoring results for g | f can be viewed as closure
+results for the principal ideal generated by g. However, our results currently only hold for certain
+non-principal examples.
+We conclude with several open questions and directions:
+(1) In our main theorem Theorem 1.5, the circuit size depends polynomially on the degree
+deg(f)of f. Grochowconjecturedthatthisdependenceondeg(f)canbecompletelyremoved
+
+[PAGE 44]
+44 DEBORDERINGCLOSURERESULTSINDETERMINANTALANDPFAFFIANIDEALS
+(see Conjecture 1.2). It would be interesting to see whether the dependence can at least be
+improved to subpolynomial. Conversely, if one doubts the conjecture, it would be valuable
+to identify candidate families of polynomials in determinantal ideals that might serve as
+counterexamples.
+(2) Our results, like those of [AF22], are proved only over fields of characteristic zero or suf-
+ficiently large positive characteristic The difficulty in small characteristic is that in Theo-
+rem 3.18, the f-oracle circuit Φ does not compute g(y) directly, but only a power of g(y).
+Obtainingapolynomial-sizedcircuitthatcomputesthe p-throotofagivencircuitoverafield
+of characteristic p is currently feasible only when the number of variables is small [And20].
+This obstacle is closely related to the fact that the celebrated superpolynomial lower bound
+for constant-depth algebraic circuits in [LST25] is not known to imply subexponential-time
+deterministic PIT algorithms in small positive characteristic, even though the lower bound it-
+selfandsomeofitsproof-complexityapplicationsdoextendtothatsetting[For24;Beh+25].
+Determining whether our results, and those of [AF22], can be extended to small positive
+characteristic therefore remains an important open problem.
+(3) Itisnaturaltoaskwhethersimilarresultsonthecomplexityofidealscanbeobtainedinother
+settings. Forinstance,weexpectanalogousresultsforsymmetricdeterminantalideals(where
+the matrix variables satisfy x = x ), though we leave this for future work. As mentioned
+i,j j,i
+in the introduction, determinantal and Pfaffian ideals can all be studied within a unified
+frameworkknownasStandardMonomialTheory[LR08;Ses16]. Thekeyobservationisthat
+the corresponding determinantal varieties can be realized as affine open subsets of certain
+Schubert varieties. With this connection in place, one can develop the theory—including
+standard monomial bases and straightening laws—on these Schubert varieties and then
+restrict to the affine open subsets to obtain the desired statements about the determinantal
+ideals. Asnotedin[Mus03],thisapproachalsoappliestootheraffinevarietiessuchasladder
+determinantalideals,varietiesofcomplexes,andquivervarieties,potentiallyyieldingfurther
+cases in which one can establish complexity results for ideals.
+Acknowledgments
+We thank David Anderson, Robert Andrews, and Srikanth Srinivasan for helpful discussions. We
+also thank the anonymous reviewers of ITCS 2026 for their careful reading and insightful comments.
+References
+[AF22] Robert Andrews and Michael A. Forbes. “Ideals, Determinants, and Straightening:
+Proving and Using Lower Bounds for Polynomial Ideals”. In: Proceedings of the 54th
+
+[PAGE 45]
+REFERENCES 45
+Annual ACM Symposium on Theory of Computing. 2022, pp. 389–402. doi: 10.1145/
+3519935.3520025.
+[AMS10] Vikraman Arvind, Partha Mukhopadhyay, and Srikanth Srinivasan. “New Results on
+Noncommutative and Commutative Polynomial Identity Testing”. In: computational
+complexity 19.4 (2010), pp. 521–558. doi: 10.1007/s00037-010-0299-8.
+[And20] Robert Andrews. “Algebraic Hardness versus Randomness in Low Characteristic”. In:
+35th Computational Complexity Conference (CCC 2020). Leibniz International Proceed-
+ings in Informatics (LIPIcs). Schloss Dagstuhl – Leibniz-Zentrum für Informatik, 2020,
+37:1–37:32. doi: 10.4230/LIPIcs.CCC.2020.37.
+[BC03] Winfried Bruns and Aldo Conca. “Gröbner Bases and Determinantal Ideals”. In: Com-
+mutative Algebra, Singularities and Computer Algebra. Springer Netherlands, 2003,
+pp. 9–66. doi: 10.1007/978-94-007-1092-4_2.
+[BDS24] C. S. Bhargav, Prateek Dwivedi, and Nitin Saxena. “Learning the Coefficients: A Pre-
+sentable Version of Border Complexity and Applications to Circuit Factoring”. In: Pro-
+ceedingsofthe56thAnnualACMSymposiumonTheoryofComputing.2024,pp.130–140.
+doi: 10.1145/3618260.3649743.
+[Beh+25] Amik Raj Behera, Nutan Limaye, Varun Ramanathan, and Srikanth Srinivasan. New
+Bounds for the Ideal Proof System in Positive Characteristic. 2025. arXiv: 2506.16397.
+[Ben+92] Shai Ben-David, Benny Chor, Oded Goldreich, and Michael Luby. “On the Theory of
+Average Case Complexity”. In: Journal of Computer and System Sciences 44.2 (1992),
+pp. 193–219. doi: 10.1016/0022-0000(92)90019-F.
+[Bha+25] Somnath Bhattacharjee, Mrinal Kumar, Shanthanu S. Rai, Varun Ramanathan, Ram-
+prasad Saptharishi, and Shubhangi Saraf. Closure Under Factorization From a Result of
+Furstenberg. 2025. arXiv: 2506.23214.
+[BSV20] Vishwas Bhargava, Shubhangi Saraf, and Ilya Volkovich. “Deterministic Factorization
+of Sparse Polynomials with Bounded Individual Degree”. In: Journal of the ACM 67.2
+(2020), 8:1–8:28. doi: 10.1145/3365667.
+[Bür00] Peter Bürgisser. Completeness and Reduction in Algebraic Complexity Theory. Springer,
+2000. doi: 10.1007/978-3-662-04179-6.
+[Bür04] PeterBürgisser.“TheComplexityofFactorsofMultivariatePolynomials”.In:Foundations
+of Computational Mathematics 4.4 (2004), pp. 369–396. doi: 10.1007/s10208-002-
+0059-5.
+[BV88] Winfried Bruns and Udo Vetter. Determinantal Rings. Springer, 1988. doi: 10.1007/
+BFb0080378.
+
+[PAGE 46]
+46 REFERENCES
+[CKS19] Chi-Ning Chou, Mrinal Kumar, and Noam Solomon. “Closure Results for Polynomial
+Factorization”. In: Theory of Computing 15.1 (2019), pp. 1–34. doi: DOI:10.4086/toc.
+2019.v015a013.
+[dCEP80] Corrado de Concini, David Eisenbud, and Claudio Procesi. “Young Diagrams and De-
+terminantal Varieties”. In: Inventiones mathematicae 56.2 (1980), pp. 129–165. doi:
+10.1007/BF01392548.
+[dCEP82] Corrado de Concini, David Eisenbud, and Claudio Procesi. Hodge Algebras. Astérisque
+91. Société mathématique de France, 1982. url: https://www.numdam.org/item/AST_
+1982__91__1_0/.
+[dCP76] Corrado de Concini and Claudio Procesi. “A Characteristic Free Approach to Invariant
+Theory”.In:AdvancesinMathematics21.3(1976),pp.330–354.issn:0001-8708.doi:
+10.1016/S0001-8708(76)80003-5.
+[DDS22] PranjalDutta,PrateekDwivedi,andNitinSaxena.“DemystifyingtheBorderofDepth-3
+Algebraic Circuits”. In: 2021 IEEE 62nd Annual Symposium on Foundations of Computer
+Science (FOCS). IEEE. 2022, pp. 92–103. doi: 10.1109/FOCS52979.2021.00018.
+[DRS74] Peter Doubilet, Gian-Carlo Rota, and Joel Stein. “On the Foundations of Combinato-
+rial Theory: IX Combinatorial Methods in Invariant Theory”. In: Studies in Applied
+Mathematics 53.3 (1974), pp. 185–216. doi: 10.1002/sapm1974533185.
+[DSS22] Pranjal Dutta, Nitin Saxena, and Amit Sinhababu. “Discovering the Roots: Uniform
+Closure Results for Algebraic Classes Under Factoring”. In: Journal of the ACM 69.3
+(2022), pp. 1–39. doi: 10.1145/3510359.
+[Dut+24] Pranjal Dutta, Fulvio Gesmundo, Christian Ikenmeyer, Gorav Jindal, and Vladimir
+Lysikov. “Fixed-Parameter Debordering of Waring Rank”. In: 41st International Sympo-
+sium on Theoretical Aspects of Computer Science (STACS 2024). Leibniz International
+ProceedingsinInformatics(LIPIcs).SchlossDagstuhl–Leibniz-ZentrumfürInformatik,
+2024, 30:1–30:15. doi: 10.4230/LIPIcs.STACS.2024.30.
+[FGT19] Stephen Fenner, Rohit Gurjar, and Thomas Thierauf. “Bipartite Perfect Matching Is in
+Quasi-NC”. In: SIAM Journal on Computing 50.3 (2019), STOC16-218–STOC16-235.
+doi: 10.1137/16M1097870.
+[For24] MichaelA.Forbes.“Low-DepthAlgebraicCircuitLowerBoundsoverAnyField”.In:39th
+Computational Complexity Conference (CCC 2024). Leibniz International Proceedings in
+Informatics (LIPIcs). Schloss Dagstuhl – Leibniz-Zentrum für Informatik, 2024, pp. 31–
+1. doi: 10.4230/LIPIcs.CCC.2024.31.
+[GGR24] Sumanta Ghosh, Rohit Gurjar, and Roshan Raj. “A Deterministic Parallel Reduction
+from Weighted Matroid Intersection Search to Decision”. In: Algorithmica 86.4 (2024),
+pp. 1057–1079. doi: 10.1137/1.9781611977073.44.
+
+[PAGE 47]
+REFERENCES 47
+[Gro20] Joshua A. Grochow. “Complexity in Ideals of Polynomials: Questions on Algebraic
+ComplexityofCircuitsandProofs”.In:BulletinoftheEuropeanAssociationforTheoretical
+Computer Science 131 (2020). url: http://smtp.eatcs.org/index.php/beatcs/
+article/view/620.
+[GT20] Rohit Gurjar and Thomas Thierauf. “Linear Matroid Intersection Is in Quasi-NC”. In:
+computational complexity 29.2 (2020), p. 9. doi: 10.1007/s00037-020-00200-z.
+[HT92] Jürgen Herzog and Ngô Viêt Trung. “Gröbner Bases and Multiplicity of Determinantal
+andPfaffianIdeals”.In:AdvancesinMathematics96.1(1992),pp.1–37.doi:10.1016/
+0001-8708(92)90050-U.
+[HvMM24] Ivan Hu, Dieter van Melkebeek, and Andrew Morgan. “Polynomial Identity Testing via
+Evaluation of Rational Functions”. In: Theory of Computing 20.1 (2024). doi: http:
+//dx.doi.org/10.4086/toc.2024.v020a001.
+[Kal86] ErichKaltofen.“UniformClosurePropertiesofP-ComputableFunctions”.In:Proceedings
+of the 18th Annual ACM Symposium on Theory of Computing. 1986, pp. 330–337. doi:
+10.1145/12130.12163.
+[Kal87] Erich Kaltofen. “Single-Factor Hensel Lifting and Its Application to the Straight-Line
+ComplexityofCertainPolynomials”.In:Proceedingsofthe19thAnnualACMSymposium
+on Theory of Computing. 1987, pp. 443–452. doi: 10.1145/28395.28443.
+[Kal89] Erich Kaltofen. “Factorization of Polynomials Given by Straight-Line Programs”. In:
+Randomness and Computation, Volume 5 of Advances in Computing Research. 1989,
+pp. 375–412.
+[KS01] Adam R. Klivans and Daniel Spielman. “Randomness Efficient Identity Testing of Multi-
+variate Polynomials”. In: Proceedings of the 33rd Annual ACM Symposium on Theory of
+Computing. 2001, pp. 216–223. doi: 10.1145/380752.380801.
+[LL89] Thomas Lehmkuhl and Thomas Lickteig. “On the Order of Approximation in Approxi-
+mativeTriadicDecompositionsofTensors”.In:Theoreticalcomputerscience66.1(1989),
+pp. 1–14. doi: 10.1016/0304-3975(89)90141-2.
+[LR08] Venkatramani Lakshmibai and Komaranapuram N. Raghavan. Standard Monomial
+Theory: Invariant TheoreticApproach. Springer, 2008. doi: 10.1007/978-3-540-76757-
+2.
+[LST25] Nutan Limaye, Srikanth Srinivasan, and Sébastien Tavenas. “Superpolynomial Lower
+Bounds Against Low-Depth Algebraic Circuits”. In: Journal of the ACM 72.4 (2025),
+pp. 1–35. doi: 10.1145/3734215.
+[MSV04] Meena Mahajan, P.R. Subramanya, and V. Vinay. “The Combinatorial Approach Yields
+an NC Algorithm for Computing Pfaffians”. In: Discrete Applied Mathematics 143.1-3
+(2004), pp. 1–16. doi: 10.1016/j.dam.2003.12.001.
+
+[PAGE 48]
+48 REFERENCES
+[Mus03] Chitikila Musili. “The Development of Standard Monomial Theory-I”. In: A Tribute
+to C. S. Seshadri: Perspectives in Geometry and Representation Theory. Springer, 2003,
+pp. 385–420. doi: 10.1007/978-93-86279-11-8_24.
+[MV97] Meena Mahajan and V. Vinay. Determinant: Combinatorics, Algorithms, and Complexity.
+Tech. rep. 5. Institute of Mathematical Sciences India, 1997.
+[MVV87] KetanMulmuley,UmeshV.Vazirani,andVijayV.Vazirani.“MatchingisasEasyasMatrix
+Inversion”. In: Combinatorica 7.1 (1987), pp. 105–113. doi: 10.1007/BF02579206.
+[NW94] Noam Nisan and Avi Wigderson. “Hardness vs Randomness”. In: Journal of computer
+and System Sciences 49.2 (1994), pp. 149–167. doi: 10.1016/S0022-0000(05)80043-1.
+[Oli16] Rafael Oliveira. “Factors of Low Individual Degree Polynomials”. In: computational
+complexity 25.2 (2016), pp. 507–561. doi: 10.1007/s00037-016-0130-2.
+[Sap21] Ramprasad Saptharishi. A Survey of Lower Bounds in Arithmetic Circuit Complexity.
+Version9.0.3.July2021.url:https://github.com/dasarpmar/lowerbounds-survey/
+releases.
+[Ses16] C. S. Seshadri. Introduction to the Theory of Standard Monomials. Second Edition.
+Springer, 2016. doi: 10.1007/978-981-10-1813-8.
+[Shp25] Amir Shpilka. Improved Debordering of Waring Rank. 2025. arXiv: 2502.03150.
+[ST17] Ola Svensson and Jakub Tarnawski. “The Matching Problem in General Graphs Is in
+Quasi-NC”. In: 2017 IEEE 58th Annual Symposium on Foundations of Computer Science
+(FOCS). IEEE. 2017, pp. 696–707. doi: 10.1109/FOCS.2017.70.
+[ST21] AmitSinhababuandThomasThierauf.“FactorizationofPolynomialsGivenbyArithmetic
+Branching Programs”. In: computational complexity 30.2 (2021), p. 15. doi: 10.1007/
+s00037-021-00215-0.
+[Str73] VolkerStrassen.“VermeidungvonDivisionen”.In:Journalfürdiereineundangewandte
+Mathematik 264 (1973), pp. 184–202. url: http://eudml.org/doc/151394.
+[Val79] Leslie G. Valiant. “Completeness Classes in Algebra”. In: Proceedings of the 11th Annual
+ACM Symposium on Theory of Computing. 1979, pp. 249–261. doi: 10.1145/800135.
+804419.
+[VV86] Leslie G. Valiant and Vijay V. Vazirani. “NP is as Easy as Detecting Unique Solutions”.
+In: Theoretical Computer Science 47.1 (1986), pp. 85–93. doi: 10.1016/0304-3975(86)
+90135-0.

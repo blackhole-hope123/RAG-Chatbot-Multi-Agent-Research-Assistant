@@ -1,0 +1,677 @@
+[PAGE 1]
+INTRINSIC TIMED HAUSDORFF CONVERGENCE AND ITS
+IMPLICATIONS
+R. PERALES
+Abstract. Sakovich–Sormani introduced several notions of distance be-
+tween certain classes of Lorentzian manifolds. These distances use the
+Hausdorff and Gromov–Hausdorff distances and therefore extend naturally
+toabroaderclassofspaces. Hereweshowthat,fortimedmetricspaces,in-
+trinsic timed–Hausdorff convergence implies (timeless) Gromov–Hausdorff
+convergence as well as big bang convergence, among other related implica-
+tions.
+1. Introduction
+Sakovich and Sormani in [SS25] introduced several notions of distance be-
+tween certain classes of Lorentzian manifolds. To do this, they gave a canoni-
+cal method for converting smooth Lorentzian manifolds satisfying certain hy-
+potheses—known as causally null compactifiable—into compact timed-metric-
+spaces. ThisconversionusesthecosmologicaltimefunctionofAnderson–Gallo-
+way–Howard[AGH98]togetherwiththenulldistanceofSormani–Vega[SV16].
+Other approaches to convergence for Lorentzian manifolds were developed
+by Minguzzi–Suhr [MS24] and by Mondino–Sa¨mann [MS25]. Minguzzi–Suhr
+established a compactness theorem for “Lorentzian metric spaces” (which are
+not metric spaces). In addition, Mondino–Sa¨mann introduced the notion of
+Lorentzian Gromov–Hausdorff convergence using causal diamonds and time
+separation functions for “Lorentzian pre-length spaces” and proved a precom-
+pactness theorem.
+Inthisshortnote,weproveseveralrelationshipsbetweenSormani-Sakovich’s
+distances in the general setting of timed-metric-spaces, c.f. Conjectures 6.1-6.5
+in [SS25]. No knowledge of Lorentzian geometry is required, but applications
+to the convergence of Lorentzian manifolds are expected. We note that we
+do not use the compactness and embedding theorem for the intrinsic timed-
+HausdorffdistanceofChe–Perales–Sormani[CPS25], althoughitcouldprovide
+alternative proofs of some of the results.
+We begin by defining timed-metric-spaces and stating our first result. All
+remaining relevant definitions can be found in Section 2.
+Definition 1.1. A timed-metric-space, (X,d,τ), is a metric space, (X,d),
+endowed with a 1-Lipschitz function τ: X → [0,∞), that we call time function.
+R.PeraleswasfundedbytheAustrianScienceFund(FWF)[GrantDOI:10.55776/EFP6].
+1
+5202
+voN
+32
+]GD.htam[
+1v98381.1152:viXra
+
+[PAGE 2]
+2 PERALES
+Theorem 1.2 (Part of Conjecture 6.1 in [SS25]). If (X ,d ,τ ), j ∈ N,
+j j j
+and (X ,d ,τ ) are compact timed-metric-spaces converging in the intrin-
+∞ ∞ ∞
+sic timed Hausdorff sense as in Definition 2.4,
+(cid:16) (cid:17)
+(1) d (X ,d ,τ ),(X ,d ,τ ) → 0,
+τ−H j j j ∞ ∞ ∞
+then we have (timeless) Gromov-Hausdorff convergence:
+(cid:16) (cid:17)
+(2) d (X ,d ),(X ,d ) → 0.
+GH j j ∞ ∞
+There are special classes of timed-metric-spaces in which the time functions
+have explicit formulas. These include big bang spaces and future developed
+spaces. For big bangs, Sormani–Vega [SV14] and Sakovich–Sormani [SS25] de-
+finedBB–GH convergence,whileforfuturedevelopedspacesSakovich–Sormani
+[SS25] introduced FD–HH convergence, which agrees with the GH conver-
+gence for metric pairs defined by Che, Galaz-Garc´ıa, Guijarro, and Membrillo
+Solis [CGGGMS24]. We now state some of the relationships between intrinsic
+timed–Hausdorff convergence and these other two notions of convergence.
+Theorem 1.3 (Part of Conjecture 6.2 in [SS25]). Let (X ,d ,τ ), j ∈ N,
+j j j
+and (X ,d ,τ ) be compact timed-metric-spaces converging in the intrinsic
+∞ ∞ ∞
+timed-Hausdorff sense as in Definition 2.4,
+(cid:16) (cid:17)
+(3) d (X ,d ,τ ),(X ,d ,τ ) → 0,
+τ−H j j j ∞ ∞ ∞
+If the (X ,d ,τ ), j ∈ N, are big bang as in Definition 2.5, then (X ,d ,τ )
+j j j ∞ ∞ ∞
+is a big bang and
+(cid:16) (cid:17)
+(4) d (X ,d ,τ ),(X ,d ,τ ) → 0.
+BB−GH j j j ∞ ∞ ∞
+Theorem 1.4 (c.f. Conjecture 6.3 in [SS25]). Let (X ,d ,τ ), j ∈ N, and
+j j j
+(X ,d ,τ ) be compact timed-metric-spaces converging in the intrinsic timed-
+∞ ∞ ∞
+Hausdorff sense as in Definition 2.4,
+(cid:16) (cid:17)
+(5) d (X ,d ,τ ),(X ,d ,τ ) → 0,
+τ−H j j j ∞ ∞ ∞
+If the (X ,d ,τ ), j ∈ N, are future developed as in Definition 2.6, then
+j j j
+τ = d (τ−1(0), ), and the sequence (X ,τ−1(0)) converges as metric pairs to
+∞ ∞ ∞ j j
+(X ,τ−1(0)).
+∞ ∞
+Theorem 1.5 (Part of Conjecture 6.4 in [SS25]). Let (X ,d ,τ ), j ∈ N, and
+j j j
+(X ,d ,τ ) be compact big bang timed-metric-spaces as in Definition 2.5 such
+∞ ∞ ∞
+that
+(cid:16) (cid:17)
+(6) d (X ,d ,τ ),(X ,d ,τ ) → 0,
+BB−GH j j j ∞ ∞ ∞
+then
+(cid:16) (cid:17)
+(7) d (X ,d ,τ ),(X ,d ,τ ) → 0.
+τ−H j j j ∞ ∞ ∞
+
+[PAGE 3]
+INTRINSIC TIMED HAUSDORFF AND IMPLICATIONS 3
+Theorem 1.6 (Part of Conjecture 6.5 in [SS25]). Let (X ,d ,τ ,Y ), j ∈ N,
+j j j j
+and (X ,d ,τ ,Y ) be compact future developed timed-metric-spaces as in
+∞ ∞ ∞ ∞
+Definition 2.6 with
+(cid:16) (cid:17)
+(8) d (X ,d ,τ ,Y ),(X ,d ,τ ,Y ) → 0,
+FD−HH j j j j ∞ ∞ ∞ ∞
+then
+(cid:16) (cid:17)
+(9) d (X ,d ,τ ),(X ,d ,τ ) → 0.
+τ−H j j j ∞ ∞ ∞
+The structure of the paper is as follows. In Section 2 we review basic notions
+and results on the Gromov–Hausdorff distance, followed by the convergence
+notions for timed metric spaces introduced by Sakovich–Sormani. In Section 3
+we prove the results stated in the introduction.
+Contents
+1. Introduction 1
+2. Background 3
+2.1. Metric spaces and distances between them 3
+2.2. Timed-metric-spaces and distances between them 4
+3. Relationships between the Notions of Convergence 5
+References 12
+2. Background
+We review basic notions and results on the Gromov–Hausdorff distance,
+followed by the convergence notions for timed metric spaces introduced by
+Sakovich–Sormani, closely following [SS25]. For further background on metric
+spaces, we refer the reader to [BBI01].
+2.1. Metric spaces and distances between them. Given a metric space
+(Z,d ), the Hausdorff distance in Z between subsets, X,Y ⊂ Z, is defined
+Z
+as
+(cid:26) (cid:27)
+∀x ∈ X,∃y ∈ Y s.t. d (x,y) < ε
+(10) dZ(X,Y) = inf ε > 0 : Z
+H ∀y ∈ Y,∃x ∈ X s.t. d (x,y) < ε
+Z
+Fortwocompactmetricspaces(X,d )and(Y,d ),theGromov-Hausdorff
+X Y
+distance (GH) between them is defined by
+(11) d ((X,d ),(Y,d )) = infdZ(φ(X),ψ(Y)),
+GH X Y H
+where the infimum is over all distance preserving maps, φ : X → Z and
+ψ : Y → Z, into all possible metric spaces, Z.
+We now focus in a particular class of distance preserving maps. For that,
+let
+ℓ∞ = {(s ,s ,...) : s ∈ R, d ((s ,s ,...),(0,0,...)) < ∞}
+1 2 i ℓ∞ 1 2
+where
+d ((s ,s ,...),(r ,r ,...)) = sup{|s −r | : i ∈ N}.
+ℓ∞ 1 2 1 2 i i
+
+[PAGE 4]
+4 PERALES
+Definition 2.1. Given a separable metric space, (X,d), and a countable and
+dense collection of points N = {x ,x ,...} ⊂ X, the Fr´echet map of X given
+1 2
+by N,
+κ = κ : (X,d) → (ℓ∞,d ),
+X X,N ℓ∞
+is defined as
+(12) κ (x) = (d(x ,x),d(x ,x),...).
+X 1 2
+Fr´echet maps are distance preserving, c.f. [SS25]. Following the notation of
+Sakovich-Sormani (see Section 2.6 in [SS25]), given two compact metric spaces
+(X,d ) and (Y,d ), let
+X Y
+(13) d ((X,d ),(Y,d )) := infdℓ∞(κ (X),κ (Y))
+κ−GH X Y H X Y
+where the infimum is taken over all pairs of Fr´echet maps κ and κ . With
+X Y
+this notation, the following inequalities hold:
+(14) d ≤ d ≤ 2d .
+GH κ−GH GH
+The first inequality follows right away. The second follows from the next
+proposition, which is proven in [SS25].
+Proposition 2.2. Let (X,d ) and (Y,d ) be two compact metric spaces. If
+X Y
+(15) d (X,Y) < R
+GH
+then there exist Fr´echet maps κ : X → ℓ∞ and κ : Y → ℓ∞ such that
+X Y
+(16) dℓ∞(κ (X),κ (Y)) < 2R.
+H X Y
+More explicitly, there exist countable dense sets
+{x ,x ,...} ⊂ X and {y ,y ,....} ⊂ Y
+1 2 1 2
+such that the Fr´echet maps defined by them satisfy (16).
+2.2. Timed-metric-spaces and distances between them. Forthissection
+recall the definition of timed-metric space, Definition 1.1.
+Definition 2.3. Given a compact timed-metric-space, (X,d,τ), and a count-
+ably dense collection of points, N ⊂ X, we define the timed-Fr´echet map,
+κ = κ : X → [0,τ ]×ℓ∞ ⊂ ℓ∞,
+τ,X τ,X,N max
+by κ = (τ,κ ), where κ = κ is as in Definition 2.1 and τ =
+τ,X X X X,N max
+max τ(x).
+x∈X
+Timed-Fr´echet maps are distance preserving and restricting to them, one
+can define the intrinsic timed-Hausdorff distance.
+Definition 2.4. The intrinsic timed-Hausdorff distance between two com-
+pact timed-metric-spaces, (X ,d ,τ ) and (X ,d ,τ ), is defined as
+1 1 1 2 2 2
+(cid:16) (cid:17)
+(17) d (X ,d ,τ ),(X ,d ,τ ) = inf dℓ∞(κ (X ),κ (X ))
+τ−H 1 1 1 2 2 2 H τ1,X1 1 τ2,X2 2
+where the infimum is taken over all possible timed-Fr´echet maps κ and
+τ1,X1
+κ .
+τ2,X2
+
+[PAGE 5]
+INTRINSIC TIMED HAUSDORFF AND IMPLICATIONS 5
+We now define two special cases of timed-metric-spaces and corresponding
+intrinsic distances between them.
+Definition 2.5. A compact timed-metric-space (X,d,τ) has a big bang
+if τ−1(0) consists of a single point, that we denote as p and call it the big
+BB
+bang point, and the time function τ equals the distance function to this point:
+(18) τ(p) = d (p,p ) ∀p ∈ X.
+τ BB
+Definition2.6. Afuture-developedtimed-metric-space, (X,d,τ,Y), con-
+sists of a timed-metric-space (X,d,τ) and a set Y ⊂ X such that
+Y = τ−1(0) τ(·) = d(Y,·).
+Definition 2.7. The intrinsic BB −GH distance between two compact big
+bang timed-metric-spaces is defined as
+(19)
+(cid:0)(cid:0) (cid:1) (cid:0) (cid:1)(cid:1) (cid:0)(cid:0) (cid:1) (cid:0) (cid:1)(cid:1)
+d X ,d ,τ , X ,d ,τ = d X ,d ,p , X ,d ,p ,
+BB−GH 1 1 1 2 2 2 pt−GH 1 1 BB,1 2 2 BB,2
+where p = τ−1(0). Here,
+BB,i i
+(cid:0)(cid:0) (cid:1) (cid:0) (cid:1)(cid:1)
+d X ,d ,p , X ,d ,p
+pt−GH 1 1 BB,1 2 2 BB,2
+is defined as the infimum over all distance preserving maps φ : X → Z and
+i i
+compact metric spaces Z of sums of the form:
+(cid:0) (cid:1)
+dZ φ (X ),φ (X ) +d (φ (p ),φ (p )).
+H 1 1 2 2 Z 1 BB,1 2 BB,2
+Definition2.8. TheFD−HH distancebetweentwocompactfuture-developed
+space-times is defined as
+(cid:16) (cid:17)
+(20) d (X ,d ,τ ,Y ),(X ,d ,τ ,Y ) =
+FD−HH 1 1 1 1 2 2 2 2
+(cid:32) (cid:33)
+(cid:0) (cid:1) (cid:0) (cid:1)
+(21) = inf dZ φ (X ),φ (X ) +dZ φ (Y ),φ (Y ) ,
+H 1 1 2 2 H 1 1 2 2
+where the infimum is over all distance preserving maps φ : X → Z and over
+i i
+all metric spaces Z.
+3. Relationships between the Notions of Convergence
+Here we prove the results stated in the introduction.
+Lemma 3.1. If (X ,d ,τ ) and (X ,d ,τ ) are compact timed-metric-spaces
+1 1 1 2 2 2
+such that their intrinsic timed-Hausdorff distance is bounded above,
+(cid:16) (cid:17)
+(22) d (X ,d ,τ ),(X ,d ,τ ) < ε,
+τ−H 1 1 1 2 2 2
+then their (timeless) Gromov-Hausdorff distance is also bounded above:
+(cid:16) (cid:17)
+(23) d (X ,d ),(X ,d ) < ε.
+GH 1 1 2 2
+
+[PAGE 6]
+6 PERALES
+Proof. By definition of intrinsic timed-Hausdorff distance, Definition 2.4, there
+exist timed-Fr´echet maps φ = κ and ψ = κ such that setting Z = ℓ∞,
+τ1,X1 τ2,X2
+we have
+(24) dZ(φ(X ),ψ(X )) < ε.
+H 1 2
+Denote by F : Z → ℓ∞ the map that deletes the first coordinate, i.e.
+F(x ,x ,x ,...) = (x ,x ,...).
+1 2 3 2 3
+Then, for the Fr´echet maps κ = F ◦φ and κ = F ◦ψ by (24), we have
+X1 X2
+dℓ∞(κ (X ),κ (X )) < ε.
+H X1 1 X2 2
+This implies, recalling the definition of Gromov-Hausdorff distance, that
+(cid:16) (cid:17)
+d (X ,d ),(X ,d ) < ε,
+GH 1 1 2 2
+which is what we wanted to prove. □
+With the previous lemma at hand we establish our first main result.
+Proof of Theorem 1.2. Assume
+(cid:16) (cid:17)
+d (X ,d ,τ ),(X ,d ,τ ) → 0.
+τ−H j j j ∞ ∞ ∞
+Then, for all ε > 0 there exist N(ε) ∈ N such that for all j ≥ N(ε), we have
+(cid:16) (cid:17)
+d (X ,d ,τ ),(X ,d ,τ ) < ε.
+τ−H j j j ∞ ∞ ∞
+Thus, by applying Lemma 3.1 we obtain
+(cid:16) (cid:17)
+d (X ,d ),(X ,d ) < ε,
+GH j j ∞ ∞
+which implies (2) and concludes the proof. □
+Proof of Theorem 1.3. Assume
+(cid:16) (cid:17)
+d (X ,d ,τ ),(X ,d ,τ ) → 0.
+τ−H j j j ∞ ∞ ∞
+Thus, by definition, for all ε > 0 there exist N(ε) ∈ N such that for all
+j ≥ N(ε), we have
+(cid:16) (cid:17)
+d (X ,d ,τ ),(X ,d ,τ ) < ε.
+τ−H j j j ∞ ∞ ∞
+By definition of intrinsic timed-Hausdorff distance, Definition 2.4, there exist
+timed-Fr´echet maps φ = κ and ψ = κ such that for j ≥ N(ε) and
+j τj,Xj j τ∞,X∞
+setting Z = ℓ∞, we have
+(25) dZ(φ (X ),ψ (X )) < ε.
+H j j j ∞
+First we show that τ−1(0) consists of only one point. Assume that y ,y ∈
+∞ 1 2
+τ−1(0). Fix j ≥ N(ε). By (25) there exist x ,x ∈ X such that
+∞ j1 j2 j
+(26) d (φ (x ),ψ (y )) < ε, i = 1,2.
+Z j ji j i
+
+[PAGE 7]
+INTRINSIC TIMED HAUSDORFF AND IMPLICATIONS 7
+Since y ,y ∈ τ−1(0), by the previous inequality and considering the first
+1 2 ∞
+coordinate function of φ and ψ , we see that
+j j
+(27) τ (x ) = |τ (x )−τ (y )| < ε i = 1,2.
+j ji j ji ∞ i
+By hypotheses, τ−1(0) consists of only one point, which we denote by p , and
+j j
+d (x ,p ) = τ (x ). Hence, by the triangle inequality, (26) and (27):
+j ji j j ji
+d (y ,y ) = d (ψ (y ),ψ (y ))
+∞ 1 2 Z j 1 j 2
+≤ d (ψ (y ),φ (x ))+d (φ (x ),φ (p ))
+Z j 1 j j1 Z j j1 j j
++d (φ (p ),φ (x ))+d (φ (x ),ψ (y ))
+Z j j j j2 Z j j2 j 2
+< 4ε.
+Since ε > 0 is arbitrary, this shows that y = y . Denote by p the only point
+1 2 ∞
+in τ−1(0).
+∞
+Now we show that τ = d (p , ). First note that by (26) and (27), we
+∞ ∞ ∞
+have
+d (ψ (p ),φ (p )) ≤d (ψ (p ),φ (x ))+d (φ (x ),φ (p ))
+Z j ∞ j j Z j ∞ j ji Z j ji j j
+(28) =d (ψ (y ),φ (x ))+τ (x ) < 2ε.
+Z j i j ji j ji
+Let y ∈ X . Take x ∈ X such that
+∞ y j
+(29) d (φ (x ),ψ (y)) < ε.
+Z j y j
+By considering the first coordinate function of φ and ψ , we know that
+j j
+|τ (y)−τ (x )| < ε. Furthermore,
+∞ j y
+τ (x ) =d (φ (x ),φ (p ))
+j y Z j y j j
+≤d (φ (x ),ψ (y))+d (ψ (y),ψ (p ))+d (ψ (p ),φ (p ))
+Z j y j Z j j ∞ Z j ∞ j j
+<d (ψ (y),ψ (p ))+3ε,
+Z j j ∞
+where we used the triangle inequality, (29) and (28). We can obtain a similar
+inequality and conclude that
+|τ (y)−d (ψ (y),ψ (p ))| < 3ε.
+∞ Z j j ∞
+Since ε > 0 is arbitrary this proves that τ = d (p , ). Hence, (X ,d ,τ )
+∞ ∞ ∞ ∞ ∞ ∞
+is a BB space.
+We finally show BB-GH convergence. Denote by F : ℓ∞ → ℓ∞ the map
+given by F(x ,x ,x ,...) = (x ,x ,...). For the Fr´echet maps κ = F ◦φ
+1 2 3 2 3 Xj j
+and κ = F ◦ψ by (25) and (28), we have
+X∞ j
+(30) dℓ∞(κ (X ),κ (X ))+dℓ∞(κ (p ),κ (p )) < 3ε.
+H Xj j X∞ ∞ Xj j X∞ ∞
+Concluding that
+(cid:16) (cid:17)
+(31) d (X ,d ,τ ),(X ,d ,τ ) < 3ε.
+BB−GH j j j ∞ ∞ ∞
+□
+
+[PAGE 8]
+8 PERALES
+Proof of Theorem 1.4. Assume
+(cid:16) (cid:17)
+d (X ,d ,τ ),(X ,d ,τ ) → 0.
+τ−H j j j ∞ ∞ ∞
+Thus, by definition, for all ε > 0 there exist N(ε) ∈ N such that for all
+j ≥ N(ε), we have
+(cid:16) (cid:17)
+d (X ,d ,τ ),(X ,d ,τ ) < ε.
+τ−H j j j ∞ ∞ ∞
+By definition of intrinsic timed-Hausdorff distance, Definition 2.4, there exist
+timed-Fr´echet maps φ = κ and ψ = κ such that for j ≥ N(ε) and
+j τj,Xj j τ∞,X∞
+setting Z = ℓ∞, we have
+(32) dZ(φ (X ),ψ (X )) < ε.
+H j j j ∞
+We now show that τ = d (Y , ). Fix j ≥ N(ε). Let y ∈ X . Take
+∞ ∞ ∞ ∞
+x ∈ X such that
+y j
+(33) d (φ (x ),ψ (y)) < ε.
+Z j y j
+Since X is a FD space, there exists p ∈ Y such that
+j j
+τ (x ) = d (Y ,x ) = d (p,x ).
+j y j j y j y
+Furthermore, there exists y ∈ X such that
+p ∞
+(34) d (φ (p),ψ (y )) < ε.
+Z j j p
+Hence, considering the first coordinates of φ ,ψ we get
+j j
+(35) τ (y ) =|τ (y )−τ (p)|
+∞ p ∞ p j
+(36) ≤d (ψ (y ),φ (p)) < ε.
+Z j p j
+Then we get
+τ (y) ≤τ (x )+d (ψ (y),φ (x ))
+∞ j y Z j j y
+≤d (p,x )+ε
+j y
+≤{d (φ (p),ψ (y ))+d (ψ (y ),ψ (y))+d (ψ (y),φ (x ))}+ε
+Z j j p Z j p j Z j j y
+≤d (y ,y)+3ε.
+Z p
+In a similar way, one can get d (y ,y) ≤ τ (y)+3ε. Hence,
+Z p ∞
+|τ (y)−d (y ,y)| ≤ 3ε.
+∞ Z p
+Since ε > 0 is arbitrary, one can construct a sequence of points y ∈ X such
+i ∞
+that τ (y ) < ε and
+∞ i i
+|τ (y)−d (y ,y)| ≤ 3ε .
+∞ Z i i
+for ε ↘ 0. Since X is compact, up to a subsequence, y converges to q ∈ X
+i ∞ i ∞
+and since τ is continuous, q ∈ Y . Hence, τ (y) = d (y,q) ≥ d (Y,y).
+∞ ∞ ∞ ∞ ∞
+Since τ is 1-Lipschitz, the other inequality follows,
+∞
+τ (y) = min |τ (y)−τ (z)| ≤ min d (y,z) = d (Y,y).
+∞ ∞ ∞ ∞ ∞
+z∈Y∞ z∈Y∞
+Hence, τ = d (Y , ).
+∞ ∞ ∞
+
+[PAGE 9]
+INTRINSIC TIMED HAUSDORFF AND IMPLICATIONS 9
+Denote by F : ℓ∞ → ℓ∞ the map given by F(x ,x ,x ,...) = (x ,x ,...).
+1 2 3 2 3
+For the Fr´echet maps κ = F ◦φ and κ = F ◦ψ by (32), we have
+Xj j X∞ j
+(37) dℓ∞(κ (X ),κ (X )) < ε.
+H Xj j X∞ ∞
+and one can show that
+(38) dℓ∞(κ (Y ),κ (Y ))) < 2ε.
+H Xj j X∞ ∞
+This concludes the proof. □
+Lemma 3.2. Let (X ,d ,τ ) and (X ,d ,τ ) be two compact big bang timed-
+j j j ∞ ∞ ∞
+metric-spaces. Assume that
+(cid:16) (cid:17)
+(39) d (X ,d ,τ ),(X ,d ,τ ) < ε.
+BB−GH j j j ∞ ∞ ∞
+Then
+(cid:16) (cid:17)
+(40) d (X ,d ,τ ),(X ,d ,τ ) < 2ε.
+τ−H j j j ∞ ∞ ∞
+More explicitly, there exist countable dense sets N and N such that the
+Xj X∞
+timed-Fr´echet maps κ and κ defined by them satisfy
+τj,Xj τ∞,X∞
+(41) dℓ∞(κ (X ),κ (X )) < 2ε.
+H τj,Xj j τ∞,X∞ ∞
+The proof is very similar to the proof of Proposition 2.2, but we give all the
+details for completeness.
+Proof. Assume that
+(cid:16) (cid:17)
+(42) d (X ,d ,τ ),(X ,d ,τ ) < ε.
+BB−GH j j j ∞ ∞ ∞
+By definition of BB−GH distance, there exist a compact metric space Z and
+isometric embeddings φ : X → Z and φ : X → Z such that
+j j ∞ ∞
+(cid:0) (cid:1)
+(43) dZ φ (X ),φ (X ) +d (φ (p ),φ (p )) < ε.
+H j j ∞ ∞ Z j BB,j ∞ BB,∞
+So for all x ∈ X there exists y ∈ X such that
+j x ∞
+(44) d (φ (x),φ (y )) < ε,
+Z j ∞ x
+and for all y ∈ X there exists x ∈ X such that
+∞ y j
+(45) d (φ (x ),φ (y)) < ε.
+Z j y ∞
+Let {x′,x′,...} and {y′,y′,...} be two countably dense collection of points in
+1 2 1 2
+X and X , respectively. Applying (44) and (45), we obtain larger countably
+j ∞
+and dense collections of points,
+N = {x ,x ,x ...} = {x′,x ,x′,x ,x′,x ,...} ⊂ X
+j 1 2 3 1 y′ 2 y′ 3 y′ j
+1 2 3
+and
+N = {y ,y ,y ,....} = {y ,y′,y ,y′,y ,y′,...} ⊂ X .
+∞ 1 2 3 x′ 1 x′ 2 x′ 3 ∞
+1 2 3
+Wethendefinetimed-Fr´echetmaps,κ = (τ ,κ )andκ = (τ ,κ ),
+τXj Xj j Xj τ∞X∞ ∞ X∞
+using these collections.
+Given x ∈ X and y ∈ X that satisfy (44), we claim that
+j x ∞
+(46) d (κ (x),κ (y )) < 2ε.
+ℓ∞ τjXj τ∞X∞ x
+
+[PAGE 10]
+10 PERALES
+To prove the claim, recall that
+κ (x) =(τ (x),d (x′,x),d (x ,x),d (x′,x),d (x ,x),...)
+τjXj j j 1 j y
+1
+′ j 2 j y
+2
+′
+κ (y ) =(τ (y ),d (y ,y ),d (y′,y ),d (y ,y ),d (y′,y ),...).
+τ∞X∞ x ∞ x ∞ x′
+1
+x ∞ 1 x ∞ x′
+2
+x ∞ 2 x
+By the triangle inequality, (44) and the second term to the left of (43), we
+have
+(47) |τ (x)−τ (y )| = |d (x,p )−d (y ,p )| < 2ε.
+j ∞ x j BBj ∞ x BB∞
+Then by the fact that φ and φ are distance preserving, and the triangle
+j ∞
+inequality, we can apply (44) to see that for any i ∈ N,
+|d (x′,x)−d (y ,y )| =|d (φ (x′),φ (x))−d (φ (y ),φ (y ))|
+j i ∞ x′ x Z j i j Z ∞ x′ ∞ x
+i i
+≤d (φ (x′),φ (y ))+d (φ (x),φ (y ))
+Z j i ∞ x′ Z j ∞ x
+i
+<2ε.
+In a similar way, one obtains that for all i ∈ N
+|d (x ,x)−d (y′,y )| < 2ε.
+j y′ ∞ i x
+i
+Hence, (46) holds.
+Similarly, one can show that given x ∈ X and y ∈ X that satisfy (45), it
+y j ∞
+holds
+(48) d (κ (x ),κ (y)) < 2ε.
+ℓ∞ τjXj y τ∞X∞
+Since N ⊂ X and N ⊂ X are dense, this implies (41). □
+j j ∞ ∞
+Proof of Theorem 1.5. Assume that
+(cid:16) (cid:17)
+(49) d (X ,d ,τ ),(X ,d ,τ ) → 0,
+BB−GH j j j ∞ ∞ ∞
+Then, for all ε > 0 there exist N(ε) ∈ N such that for all j ≥ N(ε), we have
+(cid:16) (cid:17)
+(50) d (X ,d ,τ ),(X ,d ,τ ) < ε.
+BB−GH j j j ∞ ∞ ∞
+Now by Lemma 3.2, for all j ≥ N(ε) we have
+(cid:16) (cid:17)
+(51) d (X ,d ,τ ),(X ,d ,τ ) < 2ε,
+τ−H j j j ∞ ∞ ∞
+which concludes the proof of the theorem. □
+Lemma 3.3. Let (X ,d ,τ ) and (X ,d ,τ ) be two compact future developed
+j j j ∞ ∞ ∞
+timed-metric-spaces. Assume that
+(cid:16) (cid:17)
+(52) d (X ,d ,τ ),(X ,d ,τ ) < ε,
+FD−HH j j j ∞ ∞ ∞
+then
+(cid:16) (cid:17)
+(53) d (X ,d ,τ ),(X ,d ,τ ) < 2ε.
+τ−H j j j ∞ ∞ ∞
+
+[PAGE 11]
+INTRINSIC TIMED HAUSDORFF AND IMPLICATIONS 11
+More explicitly, there exist countable dense sets N and N such that the
+Xj X∞
+timed-Fr´echet maps κ and κ defined by them satisfy
+τj,Xj τ∞,X∞
+(54) dℓ∞(κ (X ),κ (X )) < 2ε.
+H τj,Xj j τ∞,X∞ ∞
+Proof. The proof is very similar to the one of Lemma 2.2. So, we use the same
+notation as in that proof and only focus in the parts where they differ.
+By definition of FF −DH, there exist a compact metric space Z and iso-
+metric embeddings, φ : X → Z and φ : X → Z, such that
+j j ∞ ∞
+(cid:0) (cid:1) (cid:0) (cid:1)
+(55) dZ φ (X ),φ (X ) +dZ φ (Y ),φ (Y ) < ε.
+H j j ∞ ∞ H j j ∞ ∞
+Construct timed-Fr´echet maps, κ = (τ ,κ ) and κ = (τ ,κ ), as
+τjXj j Xj τ∞X∞ ∞ X∞
+in the proof of Lemma 2.2. Given x ∈ X and y ∈ X that satisfy
+j x ∞
+d (φ (x),φ (y )) < ε,
+Z j ∞ x
+we claim that
+d (κ (x),κ (y )) < 2ε.
+ℓ∞ τjXj τ∞X∞ x
+The proof of the claim proceeds as in the proof of Lemma 2.2, except for (47).
+For this, note that Y = τ−1(0) ⊂ X is compact, so there exists p ∈ Y such
+j j j x j
+that
+τ (x) = d (Y,x) = d (x,p ).
+j j j x
+By the second term to the left of (55) there exist y ∈ Y such that
+px ∞
+d (φ (p ),φ (y )) < ε.
+Z j x ∞ px
+Hence,
+τ (y )−τ (x) =τ (y )−d (x,p )
+∞ x j ∞ x j x
+≤d (y ,y )−d (x,p )
+∞ x px j x
+≤d (φ (x),φ (y ))+d (φ (p ),φ (y )) < 2ε,
+Z j ∞ x Z j x ∞ px
+where we used the fact that τ = d(Y , ). In a similar way, we get the other
+∞ ∞
+inequality and conclude that
+|τ (x)−τ (y )| < 2ε.
+j ∞ x
+Thisconcludestheproofoftheclaim. Theremainingpartoftheproofproceeds
+as in the proof of the Lemma 2.2. □
+Proof of Theorem 1.6. This follows applying Lemma 3.3. □
+
+[PAGE 12]
+12 PERALES
+References
+[AGH98] Lars Andersson, Gregory J. Galloway, and Ralph Howard.
+The cosmological time function. Classical Quantum Gravity,
+15(2):309–322, 1998. 1
+[BBI01] Dmitri Burago, Yuri Burago, and Sergei Ivanov. A course in
+metric geometry, volume 33 of Graduate Studies in Mathemat-
+ics. American Mathematical Society, Providence, RI, 2001. 3
+[CGGGMS24] Mauricio Che, Fernando Galaz-Garc´ıa, Luis Guijarro, and In-
+grid Amaranta Membrillo Solis. Metric geometry of spaces of
+persistence diagrams. J. Appl. Comput. Topol., 8(8):2197–2246,
+2024. 2
+[CPS25] M Che, R Perales, and C Sormani. Gromov’s compactness
+theorem for the intrinsic timed-hausdorff distance, 2025. 1
+[MS24] Ettore Minguzzi and Stefan Suhr. Lorentzian metric spaces
+and their Gromov-Hausdorff convergence. Lett. Math. Phys.,
+114(3):Paper No. 73, 63, 2024. 1
+[MS25] Andrea Mondino and Clemens S¨amann. Lorentzian Gromov-
+Hausdorff convergence and pre-compactness, 2025. 1
+[SS25] Anna Sakovich and Christina Sormani. Introducing various no-
+tions of distances between space-times, 2025. 1, 2, 3, 4
+[SV14] Christina Sormani and Carlos Vega. Big bang spacetimes. un-
+published ideas, 2014. 2
+[SV16] Christina Sormani and Carlos Vega. Null distance on a space-
+time. Classical Quantum Gravity, 33(8):085001, 29, 2016. 1
+(R. Perales) Math Dept. University of Vienna, Oskar-Morgenstern-Platz 1,
+1090 Wien. Centro de Investigacio´n en Matema´ticas, De Jalisco s/n, Valen-
+ciana, Guanajuato, Gto. Mexico. 36023
+Email address: raquel.perales@cimat.mx

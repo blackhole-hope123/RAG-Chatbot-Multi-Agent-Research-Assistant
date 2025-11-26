@@ -1,0 +1,932 @@
+[PAGE 1]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE
+HARDY–LITTLEWOOD MAXIMAL FUNCTION
+ALEJANDROCLAROS
+Abstract. In this note, we study a quantitative extension of the John-Nirenberg
+inequality for the Hardy-Littlewood maximal function of a BMO function. More
+precisely, for every nonconstant locally integrable function f such that Mf is not
+identicallyinfinite,weprovetheinequality
+ˆ
+(cid:18)
+w(
+1
+Q) Q
+(cid:18)Mf(x)
+M
+−
+#
+e
+f
+ss
+(
+i
+x
+n
+)
+fQMf(cid:19)p
+w(x)dx
+(cid:19) p 1
+≤cn[w]A∞ p
+for every cube Q, every 1 ≤ p < ∞ and every weight w ∈ A∞, where [w]A∞
+denotestheFujii-WilsonA∞constant. Thisresultextendstheclassicalboundedness
+∥Mf∥BLO ≤ Cn∥f∥BMO ([BDS81,Ben82]). Furthermore, we show that the class
+A∞ is both necessary and sufficient for this inequality to hold, providing a new
+characterization of A∞ in terms of the action of the maximal operator on bounded
+oscillationspaces.
+1. Introduction and statement of the main results
+The theory of functions of bounded mean oscillation (BMO) plays a fundamental role
+in modern harmonic analysis. The classical John-Nirenberg theorem [JN61] states that
+functionsofboundedmeanoscillationarelocallyexponentiallyintegrable. Moreprecisely,
+if f ∈ BMO, then there exist dimensional constants c ,c > 0 such that for every cube
+1 2
+Q⊂Rn,
+|{x∈Q: |f(x)−f |>t}|≤c e−c2t/∥f∥BMO|Q|, t>0,
+Q 1
+where ˆ
+1
+∥f∥ =sup |f(x)−f |dx
+BMO |Q| Q
+´ Q Q
+withf = 1 f,andthesupremumistakenoverallcubesinRn withsidesparallelto
+Q |Q| Q
+the coordinate axes. This inequality establishes that bounded mean oscillation implies a
+formofexponentialcontrolstrongerthananyLp bound. Thispropertyalsoidentifiedthe
+BMO space as a natural endpoint substitute for L∞ in the scale of Lebesgue spaces and
+asacentralobjectinthestudyofsingularintegrals,interpolation,andpartialdifferential
+equations.
+2020 Mathematics Subject Classification. Primary30H35,42B25;Secondary42B35.
+Keywordsandphrases. BMO,John-Nirenberginequality,Muckenhouptweights,Maximalfunction.
+ThisresearchissupportedbytheBasqueGovernmentthroughtheBERC2022-2025program,bythe
+MinistryofScienceandInnovation: GrantPRE2021-099091fundedbyBCAMSeveroOchoaaccredita-
+tionCEX2021-001142-S/MICIN/AEI/10.13039/501100011033andbyESF+.
+1
+5202
+voN
+42
+]AC.htam[
+1v94981.1152:viXra
+
+[PAGE 2]
+2 A.CLAROS
+The Hardy-Littlewood maximal operator
+ˆ
+1
+Mf(x)= sup |f(y)|dy,
+|Q|
+Q∋x Q
+and the sharp maximal operator introduced by Fefferman and Stein [FS72],
+ˆ
+1
+M#f(x)= sup |f(y)−f |dy,
+|Q| Q
+Q∋x Q
+arekeytoolsinthestudyofsingularintegrals, regularity, weightedinequalities, andself-
+improvement phenomena. These operators satisfy the pointwise inequality M#f(x) ≤
+2Mf(x), and the Fefferman-Stein inequality shows that both operators are equivalent in
+Lp norms. TheexponentialintegrabilityintheJohn-Nirenberginequalitymaybeviewed
+as an endpoint version of this relation.
+Many authors have studied quantitative versions of the John-Nirenberg inequality,
+includingextensionstoweightedsettings[MPRRR23,PR19,OPRRR20,CP21],tometric
+measure spaces [Str76,ST89,FPW98,DGL20,Myy22,GK23], and even to more general
+measuresandcapacities[CS24,BCRS25]. Indeed,theweightedJohn-Nirenberg,Poincar´e,
+and Poincar´e-Sobolev inequalities can be unified within a single theory through the so-
+called self-improving phenomena (see [FPW98,MP02,PR19,GGLP]).
+In [Kar02], Karagulyan obtained an extension of the John-Nirenberg inequality, later
+refined by Canto and P´erez [CP21]. This extension shows that one can recover the
+exponential decay of the oscillation of any function once it is normalized by its sharp
+maximal function. More precisely, the main result of [CP21] established the inequality
+ˆ
+(cid:18)
+1
+(cid:18)
+M (f −f )(x)
+(cid:19)p (cid:19)
+p
+1
+Q Q w(x)dx ≤C [w] p, (1.1)
+w(Q) M#f(x) n A∞
+Q
+for every cube Q, every 1≤p<∞ and every weight w ∈A (we also refer to [LLO22]
+∞
+foradifferentproofof (1.1)). Here,M isthelocaldyadicmaximaloperator,and[w]
+Q A∞
+denotes the Fujii-Wilson A constant, introduced in [HP13], defined by
+∞
+ˆ
+1
+[w] =sup M(wχ )(x)dx.
+A∞ w(Q) Q
+Q Q
+In a classical result, Bennett, DeVore, and Sharpley [BDS81] proved that the Hardy-
+Littlewood maximal operator M maps BMO into itself. Shortly after, Bennett [Ben82]
+refinedthisresultbyprovingthatM actuallymapsBMOintoasmallerspace, thespace
+of bounded lower oscillation functions (BLO), satisfying
+∥Mf∥ ≤C ∥f∥ , (1.2)
+BLO n BMO
+foreveryfunctionf ∈BMOsuchthatMf isnotidenticallyinfinite. IntroducedbyCoif-
+man and Rochberg in [CR80], the space BLO consists of all locally integrable functions
+such that ˆ
+(cid:18) (cid:19)
+1
+∥f∥ =sup f(x)−essinff dx<∞.
+BLO Q |Q| Q Q
+From the perspective of weight theory, these spaces admit a natural characterization
+in terms of logarithms of Muckenhoupt weights, as shown in [CR80]. In fact, one can
+
+[PAGE 3]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE MAXIMAL FUNCTION 3
+write
+BLO={αlogw :w ∈A , α∈R},
+1
+and
+BMO={αlogw :w ∈A , α∈R}.
+∞
+This formulation shows the intrinsic link between bounded oscillation spaces and Muck-
+enhoupt weights, and clearly shows the strict inclusion BLO⊊BMO.
+The present note is devoted to proving a quantitative extension of the mapping prop-
+erty (1.2), analogous to (1.1). In particular, we obtain a quantitative version of this
+inequality in the spirit of the John-Nirenberg inequality. Concretely, we prove the fol-
+lowing result.
+Theorem 1.1. Let f be a nonconstant locally integrable function such that Mf is not
+identically infinite, and let w ∈ A be a weight. Then, for any cube Q and 1 ≤ p < ∞,
+∞
+we have
+ˆ
+(cid:18)
+1
+(cid:18)
+Mf(x)−essinf Mf
+(cid:19)p (cid:19)
+p
+1
+Q w(x)dx ≤c [w] p. (1.3)
+w(Q) M#f(x) n A∞
+Q
+In particular, if f ∈BMO, then for each 1≤p<∞ we have
+ˆ
+(cid:18)
+1
+(cid:18) (cid:19)p (cid:19)
+p
+1
+Mf(x)−essinfMf w(x)dx ≤c [w] p∥f∥ , (1.4)
+w(Q) Q Q n A∞ BMO
+for all cubes Q.
+Remark 1.2. The assumption that Mf is not identically infinite cannot be removed. In
+[BDS81], it is shown that this condition is necessary for the validity of the boundedness
+of M on BMO, and an explicit counterexample is provided by the function f(x)=log|x|.
+We also refer to the recent work [BGKM25], which characterizes the class of measures µ
+for which Mµ is finite almost everywhere.
+The linear dependence on p in the right-hand side of (1.3) is essential, as it yields
+exponential estimates as a direct corollary.
+Corollary 1.3. Let f be a nonconstant locally integrable function such that Mf is not
+identically infinite. Let w ∈A be a weight.
+∞
+• There exist dimensional constants c ,c >0 such that
+1 2
+(cid:18)(cid:26) (cid:27)(cid:19)
+w x∈Q: Mf(x)
+M
+−
+#
+e
+f
+ss
+(x
+in
+)
+f Q Mf >t ≤c
+1
+e − [w c ]A 2t ∞w(Q), (1.5)
+for all t>0 and all cubes Q. That is,
+(cid:13) (cid:13)
+(cid:13) (cid:13) (cid:13) Mf − M ess # in f f Q Mf(cid:13) (cid:13) (cid:13) expL(Q,w(x)dx) ≤c n [w] A∞ .
+w(Q)
+• There exist dimensional constants c ,c > 0 such that for every cube Q and for
+1 2
+every λ,γ >0 the following good-lambda inequality holds:
+(cid:18)(cid:26) (cid:27)(cid:19)
+w x∈Q:Mf(x)−essinfMf >λ,M#f(x)≤γλ ≤c
+1
+e − [w]A c2 ∞γw(Q). (1.6)
+Q
+Remark 1.4. We note that inequality (1.6) is an improvement of the classical good-
+lambda estimate of Journ´e [Jou83, p. 43], since it provides exponential decay.
+
+[PAGE 4]
+4 A.CLAROS
+The previous inequality (1.4), in the particular case p = 1, tells us that if w ∈ A
+∞
+then we have the boundedness
+∥Mf∥ ≤C [w] ∥f∥ ,
+BLOw n A∞ BMO
+where ˆ
+(cid:18) (cid:19)
+1
+∥f∥ :=sup f(x)−essinff w(x)dx.
+BLOw Q w(Q) Q Q
+Wecanalsoprovethattheconverseimplicationholds: iftheaboveinequalityissatisfied
+for all locally integrable functions f for which Mf is not identically infinite, then the
+weightw necessarilybelongstotheclassA . Thisequivalenceyieldsanewquantitative
+∞
+characterization of the A class in terms of the boundedness of the Hardy-Littlewood
+∞
+maximal operator acting on BMO.
+Theorem 1.5. Let w be a weight. Then there exist some dimensional constants c ,C
+n n
+such that
+c [w] ≤sup∥Mf∥ ≤C [w] , (1.7)
+n A∞ BLOw n A∞
+f
+where the supremum is taken over all functions f such that ∥f∥ =1 and Mf is not
+BMO
+identically infinite. As a consequence, we have the following quantitative equivalence of
+the Fujii-Wilson A constant,
+∞
+ˆ
+(cid:18) (cid:19)
+1
+[w] ≃ supsup Mf(x)−essinfMf w(x)dx.
+A∞ n f Q w(Q) Q Q
+As a direct corollary, we obtain that the class A is both necessary and sufficient for
+∞
+the validity of inequality (1.3).
+Corollary 1.6. Let w be a weight.
+• Let f be a nonconstant locally integrable function such that Mf is not identically
+infinite. If w ∈A , then for any cube Q and 1≤p<∞, we have
+∞
+ˆ
+(cid:18)
+1
+(cid:18)
+Mf(x)−essinf Mf
+(cid:19)p (cid:19)
+p
+1
+Q w(x)dx ≤c [w] p.
+w(Q) M#f(x) n A∞
+Q
+• Assume that the estimate
+ˆ
+(cid:18)
+1
+(cid:18)
+Mf(x)−essinf Mf
+(cid:19)p (cid:19)
+p
+1
+Q w(x)dx ≤Cp (1.8)
+w(Q) M#f(x)
+Q
+holds for every nonconstant locally integrable function f such that Mf is not
+identically infinite, every 1 ≤ p < ∞, and every cube Q. Then w ∈ A and
+∞
+[w] ≲ C.
+A∞ n
+Remark 1.7. A similar characterization holds for the main result of [CP21], namely
+inequality (1.1). The proof follows exactly the same argument as in the corollary above,
+replacing the use of Theorem 1.5 with [OPRRR20, Theorem 1.2].
+As usual, C denotes a positive constant, possibly varying from line to line. We write
+C to denote a constant depending only on α,β,....
+α,β,...
+
+[PAGE 5]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE MAXIMAL FUNCTION 5
+2. The unweighted case
+Inthissection,wepresenttheproofofthemainresult,Theorem1.1,intheunweighted
+setting. We first recall the following theorem from [CP21, Theorem 5.1], which extends
+the exponential-type form of (1.1) to the classical (non-dyadic) maximal function. The
+proofreliesonaresultof[Con13],whichisusedtocombineestimatesoverafinitefamily
+of different dyadic lattices and then recover the non-dyadic case.
+Theorem2.1. LetQbeanarbitrarycubeandf anonconstantlocallyintegrablefunction.
+Then for any λ>0 we have
+(cid:12)(cid:26) (cid:27)(cid:12)
+(cid:12) (cid:12) x∈Q: M((f −f Q )χ Q )(x) >λ (cid:12) (cid:12)≤Ce−cλ|Q|, (2.1)
+(cid:12) M#f(x) (cid:12)
+where C,c>0 are dimensional constants.
+Using the layer-cake formula, (2.1), and noting that Γ(p+1)1/p ≲ p, we obtain the
+following inequality,
+ˆ
+(cid:18)
+1
+(cid:18)
+M((f −f )χ )(x)
+(cid:19)p (cid:19)
+p
+1
+Q Q dx ≤C p, (2.2)
+|Q| M#f(x) n
+Q
+for each cube Q, and each 1 ≤ p < ∞ (we refer to the proof of Theorem 1.1 below for
+more details). With this preliminary estimate established, we are now in a position to
+prove the unweighted version of Theorem 1.1.
+Proposition 2.2. Let f be a nonconstant locally integrable function such that Mf is not
+identically infinite. Then, there exists a dimensional constant c >0 such that for every
+n
+1≤p<∞, we have
+ˆ
+(cid:18)
+1
+(cid:18)
+Mf(x)−essinf Mf
+(cid:19)p (cid:19)
+p
+1
+Q dx ≤c p.
+|Q| M#f(x) n
+Q
+for every cube Q.
+In the proof, we decompose Mf into two terms: the local and nonlocal parts. The
+localcontributionisestimatedusing(2.2),whereasthenonlocaltermistreatedfollowing
+ideas from [Ben82].
+Proof. Fix a cube Q and 1≤p<∞. We decompose the maximal function as
+Mf(x)=M((f −f )χ +f χ +fχ )(x)
+3Q 3Q 3Q 3Q (3Q)c
+≤M((f −f )χ )(x)+Mg(x),
+3Q 3Q
+where g(x):=f χ (x)+f(x)χ (x), and we denote by 3Q the cube with the same
+3Q 3Q (3Q)c
+center as Q and side length 3ℓ(Q). Therefore,
+Mf(x)−essinfMf ≤M((f −f )χ )(x)+Mg(x)−essinfMf
+3Q 3Q
+Q Q
+(cid:18) (cid:19)+
+≤M((f −f )χ )(x)+ Mg(x)−essinfMf ,
+3Q 3Q
+Q
+
+[PAGE 6]
+6 A.CLAROS
+where a+ =max(a,0). This yields the estimate
+ˆ ˆ
+(cid:18)
+1
+(cid:18)
+Mf −essinf Mf
+(cid:19)p (cid:19)
+p
+1 (cid:18)
+1
+(cid:18)
+M((f −f )χ )
+(cid:19)p (cid:19)
+p
+1
+Q dx ≤ 3Q 3Q dx
+|Q| M#f |Q| M#f
+Q Q
+ˆ
+(cid:18)
+1
+(cid:18)
+(Mg−essinf
+Mf)+(cid:19)p (cid:19)
+p
+1
++ Q dx
+|Q| M#f
+Q
+=:I +I .
+1 2
+By applying (2.2) over the larger cube 3Q, we obtain
+ˆ
+(cid:18)
+1
+(cid:18)
+M((f −f )χ )(x)
+(cid:19)p (cid:19)
+p
+1
+I ≤ 3Q 3Q dx
+1 |Q| M#f(x)
+3Q
+ˆ
+(cid:18) 3n (cid:18) M((f −f )χ )(x) (cid:19)p (cid:19) p 1
+≤ 3Q 3Q dx
+|3Q| M#f(x)
+3Q
+≤c p.
+n
+To estimate the second term, we bound Mg pointwise in Q. Let x ∈ Q and P be a
+cube such that x∈P. We consider two cases. First, if P ⊆3Q, then
+ˆ ˆ
+1 1
+|g(y)|dy =|f |≤ |f(y)|dy ≤essinfMf(z).
+|P| P 3Q |3Q| 3Q z∈Q
+Otherwise, if P ∩(3Q)c ̸=∅, we consider the smallest cube P¯ that contains both P and
+3Q. Since x∈Q∩P, we have |P¯|≤c |P|. Hence,
+n
+ˆ ˆ
+1 1
+|P|
+|g(y)|dy ≤
+|P|
+|g(y)−f P¯|dy+|f P¯|
+P P
+=:II +II .
+1 2
+We can estimate II trivially,
+2 ˆ
+1
+II ≤ |f(y)|dy ≤essinfMf(z).
+2 |P¯|
+P¯ z∈Q
+Using the definition of g, we have
+ˆ
+1
+II
+1
+≤c
+n |P¯|
+ˆP¯
+|g(y)−f P¯|dy
+1
+=c
+n |P¯|
+ˆP¯
+|f
+3Q
+χ
+3Q
+(y)+f(y)χ
+(3Q)c
+(y)−f P¯|dy
+1
+=c
+n |P¯|
+|f
+3Q
+χ
+3Q
+(y)+f(y)χ
+(3Q)c
+(y)−f P¯|dy
+3Qˆ
+1
++c
+n |P
+ˆ
+¯| P¯∩(3Q)c
+|f
+3Q
+χ
+3Q
+(y)+f
+ˆ
+(y)χ
+(3Q)c
+(y)−f P¯|dy
+1 1
+=c
+n |P¯|
+3Q
+|f
+3Q
+−
+ˆ
+f P¯|dy+c
+n |P¯|
+P¯∩(3Q)c
+|f
+ˆ
+(y)−f P¯|dy
+1 1 1
+≤c
+n |P¯|
+|3Q|
+|3Q| 3Q
+|f(y)−f P¯|dy+c
+n |P¯| P¯∩(3Q)c
+|f(y)−f P¯|dy
+
+[PAGE 7]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE MAXIMAL FUNCTION 7
+ˆ
+1
+=c
+n |P¯|
+P¯
+|f(y)−f P¯|dy
+≤c M#f(x).
+n
+We have proved
+ˆ
+1
+|g(y)|dy ≤c M#f(x)+essinfMf(z),
+|P| P n z∈Q
+for each cube P that contains x, and thus
+Mg(x)≤c M#f(x)+essinfMf(z),
+n
+z∈Q
+for every x∈Q. Using this estimate, we can bound I ,
+2
+ˆ
+(cid:18) 1 (cid:18) c M#f(x) (cid:19)p (cid:19) p 1
+I ≤ n dx =c ≤c p.
+2 |Q| M#f(x) n n
+Q
+This concludes the proof. □
+Thelineardependenceonpin(2.2)(andin(1.3))impliesexponential-typeintegrability
+(see [CP21, Lemma 2.3]).
+Corollary 2.3. Let f be a nonconstant locally integrable function such that Mf is not
+identically infinite. Then, there exists a dimensional constant c >0 such that
+n
+(cid:12)(cid:26) (cid:27)(cid:12)
+(cid:12) (cid:12) x∈Q: Mf(x)−essinf Q Mf >t (cid:12) (cid:12)≤2e−cnt|Q|, (2.3)
+(cid:12) M#f(x) (cid:12)
+for all t>0 and all cubes Q.
+3. Weighted estimates and the characterization of A
+∞
+A weight w ∈A satisfies
+∞
+(cid:18) (cid:19) 1
+w(E)
+≤2
+|E| 2n+1[w]A∞
+,
+w(Q) |Q|
+for every cube Q and every measurable set E ⊆ Q (we refer to [HPR12]). Using this
+property of A weights and (2.3), we can prove Corollary 1.3. We have chosen to follow
+∞
+the strategy of first establishing the unweighted case and then passing to the weighted
+estimateusingtheaboveproperty. Thisapproachavoidsrelyingonthedoublingproperty
+of A weights, whose doubling constant is known to depend doubly exponentially on
+∞
+[w] (see [HP16, p. 945] ). Our approach yields linear dependence on [w] in (1.3).
+A∞ A∞
+Proof of Corollary 1.3. Let w ∈A and fix a cube Q. Let t>0 and denote
+∞
+(cid:26) (cid:27)
+Mf(x)−essinf Mf
+E = x∈Q: Q >t .
+t M#f(x)
+By the previous property of A weights and (2.3),
+∞
+(cid:18) (cid:19) 1
+w(E )≤2
+|E
+t
+| 2n+1[w]A∞
+w(Q)
+t |Q|
+
+[PAGE 8]
+8 A.CLAROS
+≤2 (cid:0) 2e−cnt(cid:1) 2n+1[ 1 w]A∞ w(Q)
+≤21+ 2n 1 +1e2n+ − 1 c [w n ] t A∞w(Q).
+This concludes the proof of (1.5). To prove (1.6), it is enough to observe that
+(cid:26) (cid:27)
+x∈Q:Mf(x)−essinfMf >λ,M#f(x)≤γλ ⊆E ,
+1
+Q γ
+and apply (1.5). □
+Proof of Theorem 1.1. Let 1 ≤ p < ∞, w ∈ A and let Q be a cube. For each t > 0,
+∞
+define
+(cid:26) (cid:27)
+Mf(x)−essinf Mf
+E = x∈Q: Q >t .
+t M#f(x)
+By the layer-cake formula and (1.5), we have
+ˆ ˆ
+(cid:18) 1 (cid:18) Mf(x)−essinf Q Mf (cid:19)p w(x)dx (cid:19) p 1 = (cid:18) p ∞ tp−1 w(E t ) dt (cid:19) p 1
+w(Q) M#f(x) w(Q)
+Q 0
+ˆ
+≤ (cid:18) c 1 p ∞ tp−1e − [w c ]A 2t ∞ dt (cid:19) p 1
+0
+ˆ
+=cp 1 [w] A∞ (cid:18) p ∞ sp−1e−sds (cid:19) p 1
+1 c
+2 0
+=cp 1 [w] A∞ (pΓ(p))p 1
+1 c
+2
+c
+≤
+c
+1[w]
+A∞
+Γ(p+1)p 1 ,
+2
+and we obtain the desired estimate by noting that Γ(p + 1)p 1 ≲ p (see for instance
+[Gra24, Corollary 6.2.5]). □
+Remark 3.1. Using similar arguments, we could also prove variants of Theorem 1.1
+where the Lp norm is replaced by Lorentz norms Lp,q. We do not pursue that direction.
+The remainder of this section is devoted to the proof of Theorem 1.5. Within the
+proof, we will address some technical difficulties caused by the maximal operator, and
+then follow the lines of the proof of Theorem 1.2 in [OPRRR20].
+Proof of Theorem 1.5. In (1.4) (with p=1) we have already proved that
+∥Mf∥ ≤c [w] ∥f∥ ,
+BLOw n A∞ BMO
+which provides the second inequality in (1.7). To prove the first inequality, we define
+X = sup ∥Mf∥ ,
+BLOw
+∥f∥BMO=1
+where the supremum is taken over all functions f such that ∥f∥ =1 and Mf is not
+BMO
+identically infinite. We have to prove [w] ≲ X. Without loss of generality, we can
+A∞ n
+assume that X <∞.
+
+[PAGE 9]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE MAXIMAL FUNCTION 9
+Let Q be a cube. We define the auxiliary weight
+(cid:20) (cid:18) (cid:19)(cid:21)1
+v := M wχ Q 2 .
+w
+Q
+It iswellknown thatv ∈A with [v] ≤c (see forinstance [GCRdF85]). Letus define
+1 A1 n
+b := log+v = max(0,logv), which satisfies b ∈ BMO and ∥b∥ ≤ 3∥logv∥ ≤ ρ
+BMO 2 BMO n
+(see [Gra24, Proposition 6.1.4]). Using the definition of X, we obtain
+∥Mb∥ ≤∥b∥ X ≤ρ X,
+BLOw BMO n
+and hence, ˆ
+(cid:18) (cid:19)
+1
+Mb(x)−essinfMb w(x)dx≤ρ X. (3.1)
+w(Q) Q Q n
+We now estimate the essential infimum term. Fix x∈Q, and let P be any cube with
+x∈P. By Jensen’s inequality,
+ˆ ˆ
+1 1
+|b(y)|dy = log+v(y)dy
+|P| |P|
+P ˆP
+1
+≤ log(v(y)+1)dy
+|P|
+P ˆ
+(cid:18) (cid:19)
+1
+≤log v(y)dy+1
+|P|
+P
+≤log(Mv(x)+1).
+Consequently,wehaveMb(x)≤log(Mv(x)+1)foreveryx∈Q. UsingtheA condition
+1
+and that v ≥1 in Q, we have
+Mb(x)≤log([v] v(x)+1)≤log([v] +1)+logv(x)≤logc +logv(x)
+A1 A1 n
+for almost every x∈Q. Therefore,
+essinfMb(z)≤logc +essinflog(v(z)).
+n
+z∈Q z∈Q
+Using the Kolmogorov inequality together with the weak (1,1) boundedness of the max-
+imal operator (see [Gra14, p. 100]), we obtain
+essinfMb(z)≤logc +essinflog(v(z))
+n
+z∈Q z∈Qˆ
+1
+≤logc + logv
+n |Q|
+Q ˆ
+(cid:18) (cid:19)
+1
+≤logc +log v
+n |Q|
+Q
+(cid:32) ˆ (cid:18) (cid:19)1(cid:33)
+=logc +log 1 M wχ Q 2
+n |Q| w
+Q Q
+(cid:32) (cid:13) (cid:18) (cid:19)(cid:13)1 (cid:33)
+≤logc n +log 2 (cid:13) (cid:13) (cid:13) M w w χ Q (cid:13) (cid:13) (cid:13) 2
+Q L1,∞(Rn, 1 )
+|Q|
+≤logc +logc′
+n n
+=logα .
+n
+
+[PAGE 10]
+10 A.CLAROS
+Note that
+ˆ ˆ
+(cid:18) (cid:19) (cid:18) (cid:19)
+1 w(x) 1 w(x)
+log+ w(x)dx= log+ w(x)dx,
+|Q| α2w |Q| α2w
+Q n Q LQ n Q
+where L ={x∈Q:w(x)≥α2w }. Hence, for a.e. x∈L we have
+Q n Q Q
+Mb(x)−essinfMb(z)≥Mb(x)−logα
+n
+z∈Q
+≥b(x)−logα
+n
+=logv(x)−logα
+n
+(cid:18) (cid:18) (cid:19) (cid:19)
+1 1 wχ
+= log M Q (x)
+2 α2 w
+n Q
+(cid:18) (cid:19)
+1 1 w(x)
+≥ log
+2 α2 w
+n Q
+(cid:18) (cid:19)
+1 w(x)
+= log+ .
+2 α2w
+n Q
+Combining this with (3.1), we obtain
+ˆ ˆ
+(cid:18) (cid:19) (cid:18) (cid:19)
+1 1 w(x) 1 1 w(x)
+log+ w(x)dx= log+ w(x)dx
+2|Q| α2w |Q| 2 α2w
+Q n Q ˆLQ n Q
+(cid:18) (cid:19)
+1
+≤ Mb(x)−essinfMb(z) w(x)dx
+|Q| ˆLQ z∈Q
+(cid:18) (cid:19)
+1
+≤ Mb(x)−essinfMb(z) w(x)dx
+|Q| Q z∈Q
+w(Q)
+≤ ρ X.
+|Q| n
+We conclude that
+ˆ ˆ
+(cid:18) (cid:18) (cid:19)(cid:19)
+1 1 w(x)
+M(wχ )(x)dx≃ 1+log+ w(x)dx
+|Q| Q n|Q| w
+Q Q ˆ Q
+(cid:18) (cid:19)
+w(Q) 1 w(x)
+= + log+ α2 w(x)dx
+|Q| |Q| nα2w
+Q ˆ n Q
+(cid:18) (cid:19)
+w(Q) 1 w(x)
+≤3logα + log+ w(x)dx
+n |Q| |Q| α2w
+Q n Q
+w(Q) w(Q)
+≤3logα +2 ρ X
+n |Q| |Q| n
+w(Q)
+≤C X,
+n |Q|
+wherewereferto[HP13,Lemma6.2]and[Ste69]forthefirstequivalence,andinthelast
+inequality we have used the bound X ≥ 1, which remains to be proved.
+2
+
+[PAGE 11]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE MAXIMAL FUNCTION 11
+WenowestablishtheinequalityX ≥ 1. LetH ⊂Rn beahalf-spaceandletQbeany
+2
+cube intersecting both H and its complement Hc. We may assume that
+1
+w(Q∩H)≥ w(Q).
+2
+Let f = 2χ . We have ∥χ ∥ = 1, and then ∥f∥ = 1. For x ∈ H, we
+H H BMO 2 BMO
+have Mχ (x) = 1 (since small cubes centered at x are contained in H), and therefore
+H
+Mf(x) = 2. For x ∈ Hc, every cube containing x intersects H in at most half of its
+measure, and as the cube grows, the ratio tends to 1. Consequently,
+2
+1
+Mχ (x)=
+H 2
+for each x∈Hc, and thus Mf(x)=1 on Hc. In particular,
+essinfMf(z)=1.
+z∈Q
+We can now estimate the BLO seminorm of Mf:
+w
+(cid:40)
+1 if x∈Q∩H,
+Mf(x)−essinfMf(z)=
+z∈Q 0 if x∈Q∩Hc.
+Hence,
+ˆ
+(cid:18) (cid:19)
+1 w(Q∩H) 1
+Mf(x)−essinfMf(z) w(x)dx= ≥ .
+w(Q) Q z∈Q w(Q) 2
+This proves that X ≥ 1, and therefore the proof is complete. □
+2
+We will now apply this characterization of the A class to prove Corollary 1.6, which
+∞
+follows as a direct consequence of the quantitative inequalities established above.
+Proof of Corollary 1.6. The first part follows directly from Theorem 1.1. Let us now
+prove the second part. Let w be a weight and assume that inequality (1.8) holds for
+every nonconstant locally integrable function f such that Mf is not identically infinite
+and ∥f∥ =1. In particular, if f ∈BMO, then taking p=1 in (1.8) we have
+BMO
+∥Mf∥ ≤C∥f∥ .
+BLOw BMO
+By Theorem 1.5, this yields w ∈ A . In addition, by taking the supremum over f we
+∞
+obtain,
+ˆ
+(cid:18) (cid:19)
+1
+[w] ≃ supsup Mf(x)−essinfMf w(x)dx≤C.
+A∞ n f Q w(Q) Q Q
+This completes the proof. □
+Acknowledgment
+Part of this work was carried out while the author was visiting the Department of
+Mathematics at the Universidad de Buenos Aires. The author wishes to express his
+sincere gratitude to Ezequiel Rela for his hospitality during this visit.
+
+[PAGE 12]
+12 A. CLAROS
+Conflicts of Interest
+The author has no conflicts of interest to declare.
+Data Availability Statement
+Datasharingisnotapplicabletothisarticle,asnodatasetsweregeneratedoranalyzed
+during the current study.
+References
+[BCRS25] R. Basak, Y.-W. B. Chen, P. Roychowdhury, and D. Spector, The Capacitary John–
+Nirenberg Inequality Revisited, Adv. Calc. Var. 18 (2025), no. 4, 1361–1385, DOI
+10.1515/acv-2025-0022. MR4972748↑2
+[Ben82] C. Bennett, Another characterization of BLO, Proc. Amer. Math. Soc. 85 (1982), no. 4,
+552–556,DOI10.2307/2044064. MR0660603↑1,2,5
+[BDS81] C.Bennett,R.A.DeVore,andR.Sharpley,Weak-L∞ and BMO,Ann.ofMath.(2)113
+(1981),no.3,601–611,DOI10.2307/2006999. MR0621018↑1,2,3
+[BGKM25] S.Bortz,M.Gossett,J.Kasel,andK.Moen,WeightedBoundedVariationRevisited,2025.
+arXivpreprintarXiv:2510.14105.↑3
+[CP21] J.CantoandC.P´erez,Extensions of the John-Nirenberg theorem and applications,Proc.
+Amer.Math.Soc.149(2021),no.4,1507–1525,DOI10.1090/proc/15302. MR4242308↑2,
+4,5,7
+[CS24] Y.-W. Chen and D. Spector, On functions of bounded β-dimensional mean oscillation,
+Adv.Calc.Var.17(2024),no.3,975–996,DOI10.1515/acv-2022-0084. MR4767358↑2
+[CR80] R. R. Coifman and R. Rochberg, Another characterization of BMO, Proc. Amer. Math.
+Soc.79(1980),no.2,249–254,DOI10.2307/2043245. MR0565349↑2
+[Con13] J. M. Conde, A note on dyadic coverings and nondoubling Calder´on-Zygmund the-
+ory, J. Math. Anal. Appl. 397 (2013), no. 2, 785–790, DOI 10.1016/j.jmaa.2012.08.015.
+MR2979613↑5
+[DGL20] G.Dafni,R.Gibara,andA.Lavigne,BMOandtheJohn-Nirenberginequalityonmeasure
+spaces,Anal.Geom.Metr.Spaces8(2020),no.1,335–362,DOI10.1515/agms-2020-0115.
+MR4193441↑2
+[FS72] C. Fefferman and E. M. Stein, Hp spaces of several variables, Acta Math. 129 (1972),
+no.3-4,137–193,DOI10.1007/BF02392215. MR0447953↑2
+[FPW98] B.Franchi,C.P´erez,andR.L.Wheeden,Self-improvingpropertiesofJohn-Nirenbergand
+Poincar´e inequalities on spaces of homogeneous type, J. Funct. Anal. 153 (1998), no. 1,
+108–146,DOI10.1006/jfan.1997.3175. MR1609261↑2
+[GCRdF85] J.Garc´ıa-CuervaandJ.L.RubiodeFrancia,Weightednorminequalitiesandrelatedtopics,
+North-HollandMathematicsStudies,vol.116,North-HollandPublishingCo.,Amsterdam,
+1985.NotasdeMatem´atica,104.[MathematicalNotes]. MR0807149↑9
+[GGLP] I.Gardeazabal-Guti´errez,E.Lorist,andC.P´erez,Self-improving properties of generalized
+Poincar´e inequalities,Workinpreparation.↑2
+[GK23] R. Gibara and J. Kline, Fractional maximal functions and mean oscillation on bounded
+doublingmetricmeasurespaces,J.Funct.Anal.285(2023),no.10,PaperNo.110126,31,
+DOI10.1016/j.jfa.2023.110126. MR4631383↑2
+[Gra14] L.Grafakos,ClassicalFourieranalysis,3rded.,GraduateTextsinMathematics,vol.249,
+Springer,NewYork,2014. MR3243734↑9
+[Gra24] , Fundamentals of Fourier analysis, Graduate Texts in Mathematics, vol. 302,
+Springer,Cham,2024. MR4807386↑8,9
+[HP16] P.HagelsteinandI.Parissis,WeightedSolyanikestimatesfortheHardy-Littlewoodmaximal
+operator and embedding of A∞ into Ap, J. Geom. Anal. 26 (2016), no. 2, 924–946, DOI
+10.1007/s12220-015-9578-6. MR3472823↑7
+[HP13] T.Hyt¨onenandC.P´erez,SharpweightedboundsinvolvingA∞,Anal.PDE6(2013),no.4,
+777–818,DOI10.2140/apde.2013.6.777. MR3092729↑2,10
+
+[PAGE 13]
+QUANTITATIVE BMO–BLO ESTIMATES FOR THE MAXIMAL FUNCTION 13
+[HPR12] T. Hyt¨onen, C. P´erez, and E. Rela, Sharp reverse Ho¨lder property for A∞ weights
+on spaces of homogeneous type, J. Funct. Anal. 263 (2012), no. 12, 3883–3899, DOI
+10.1016/j.jfa.2012.09.013. MR2990061↑7
+[JN61] F. John and L. Nirenberg, On functions of bounded mean oscillation, Comm. Pure Appl.
+Math.14(1961),415–426,DOI10.1002/cpa.3160140317. MR0131498↑1
+[Jou83] J.-L. Journ´e, Calder´on-Zygmund operators, pseudodifferential operators and the Cauchy
+integralofCalder´on,LectureNotesinMathematics,vol.994,Springer-Verlag,Berlin,1983.
+MR0706075↑3
+[Kar02] G. A. Karagulyan, Exponential estimates for the Caldero´n-Zygmund operator and re-
+lated problems of Fourier series, Mat. Zametki 71 (2002), no. 3, 398–411, DOI
+10.1023/A:1014850924850(Russian,withRussiansummary);Englishtransl.,Math.Notes
+71(2002),no.3-4,362–373. MR1913610↑2
+[LLO22] A. K. Lerner, E. Lorist, and S. Ombrosi, Operator-free sparse domination, Forum Math.
+Sigma10(2022),PaperNo.e15,28,DOI10.1017/fms.2022.8. MR4387778↑2
+[MP02] P.MacManusandC.P´erez,Trudingerinequalitieswithoutderivatives,Trans.Amer.Math.
+Soc.354(2002),no.5,1997–2012,DOI10.1090/S0002-9947-02-02918-5. MR1881027↑2
+[MPRRR23] J.C.Mart´ınez-Perales,E.Rela,andI.P.Rivera-R´ıos,QuantitativeJohn-Nirenberginequal-
+itiesatdifferentscales,Rev.Mat.Complut.36(2023),no.2,627–661,DOI10.1007/s13163-
+022-00427-0. MR4581762↑2
+[Myy22] K. Myyryl¨ainen, Median-type John-Nirenberg space in metric measure spaces, J. Geom.
+Anal. 32 (2022), no. 4, Paper No. 131, 23, DOI 10.1007/s12220-022-00872-9. MR4376642
+↑2
+[OPRRR20] S. Ombrosi, C. P´erez, E. Rela, and I. P. Rivera-R´ıos, A note on generalized Fujii-
+Wilson conditions and BMO spaces, Israel J. Math. 238 (2020), no. 2, 571–591, DOI
+10.1007/s11856-020-2031-y. MR4145810↑2,4,8
+[PR19] C.P´erezandE.Rela,Degenerate Poincar´e-Sobolev inequalities,Trans.Amer.Math.Soc.
+372(2019),no.9,6087–6133,DOI10.1090/tran/7775. MR4024515↑2
+[Ste69] E.M.Stein,NoteontheclassLlogL,StudiaMath.32(1969),305–310,DOI10.4064/sm-
+32-3-305-310. MR0247534↑10
+[Str76] J.-O.Str¨omberg,BoundedmeanoscillationwithOrlicznormsanddualityofHardyspaces,
+Bull.Amer.Math.Soc.82(1976),no.6,953–955,DOI10.1090/S0002-9904-1976-14231-0.
+MR0419772↑2
+[ST89] J.-O.Str¨ombergandA.Torchinsky,WeightedHardyspaces,LectureNotesinMathematics,
+vol.1381,Springer-Verlag,Berlin,1989. MR1011673↑2
+BCAM - Basque Center for Applied Mathematics and Universidad del Pa´ıs Vasco/ Euskal
+Herriko Unibertsitatea UPV/EHU, Bilbao, Spain
+Email address: aclaros@bcamath.org, aclaros003@ikasle.ehu.eus

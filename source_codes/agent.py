@@ -1,8 +1,8 @@
 import os
-import openai
+from openai import OpenAI
 from typing import List
 
-openai.api_key = os.getenv("OPENAI_API_KEY")
+client = OpenAI()
 
 PROMPT_TMPL = """
 You are an academic research assistant. Use ONLY the provided context to answer the question.
@@ -26,17 +26,13 @@ def build_context(hits: List[dict]):
         parts.append(f"[{h['chunk_id']}]\n{h['text']}")
     return "\n\n".join(parts)
 
-def call_llm(prompt: str, max_tokens=500, temperature=0.0, model="gpt-4o-mini"):
-    if openai.api_key is None:
-        raise RuntimeError("OPENAI_API_KEY env var not set.")
-    # Use ChatCompletion if available, else fallback to completions
-    resp = openai.ChatCompletion.create(
+def call_llm(prompt, model="gpt-4o-mini", temperature=0.2):
+    response = client.chat.completions.create(
         model=model,
-        messages=[{"role":"user","content":prompt}],
-        max_tokens=max_tokens,
+        messages=[{"role": "user", "content": prompt}],
         temperature=temperature
     )
-    return resp["choices"][0]["message"]["content"]
+    return response.choices[0].message.content
 
 def answer_question(question: str, retriever, topk=6):
     hits = retriever.retrieve(question, topk=topk)

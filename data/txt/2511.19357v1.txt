@@ -1,0 +1,2200 @@
+[PAGE 1]
+The multivalued inverse of a quasiregular map is
+a quasiregular curve
+Elefterios Soultanis
+October 2025
+Abstract
+We observe that a proper quasiregular map f : Ω → Rn of finite
+degree d has a natural multivalued inverse f ← : f(Ω) → A (Rn) taking
+d
+values in the space A (Rn) of unordered d-tuples in Rn, and show that
+d
+the multivalued inverse is a quasiregular curve (in the sense of Pankka)
+with respect to a natural n-form on A (Rn) (suitably interpreted). We
+d
+←
+moreover show that f is a geometrically quasiconformal map onto its
+←
+image Ω = f(f(Ω)), and that the Hausdorff measure on Ω is upper
+f f
+Ahlfors regular.
+Theseresultsdemonstrateanewconnectionbetweenquasiregularmaps,
+quasiregular curves, and quasiconformal theory in metric spaces. To es-
+tablish them, we develop a theory of pull-backs of differential forms on
+A (Rn) by multi-valued Sobolev maps, which may be of independent in- d
+terest.
+1 Introduction
+1.1 Overview
+A continuous map f ∈W1,n(Mn,Nk) between oriented Riemannian manifolds
+loc
+with n≤k is a K-quasiregular ω-curve, if
+∥ω∥◦f∥Df∥n ≤K⋆f∗ω almost everywhere. (1.1)
+Here, ω isa(closed)n-formonN, ⋆f∗ω istheHodge-stardualoff∗ω, and∥ω∥
+isthepointwisecomassofω. Whenk =nandω isthevolumeformonN,(1.1)
+recovers the notion of quasiregular (QR) maps, written more classically as
+∥Df∥n ≤KJf almost everywhere, (1.2)
+where Jf = det(Df) and Df is the weak differential of f. Quasiregular maps
+have a rich theory [23, 9], and enjoy many of the same analytic properties as
+quasiconformal(QC)maps. Whiletheyarenotnecessarilyhomeomorphisms, a
+seminalresultofReshetnyak[22]statesthatQRmapsareopenanddiscrete,and
+1
+5202
+voN
+42
+]GD.htam[
+1v75391.1152:viXra
+
+[PAGE 2]
+thus in particular locally injective outside a singular branch set of topological
+dimension at most n−2 [25]. We call an open discrete map a branched cover.
+Quasiregular curves (QR curves) in turn were introduced by Pankka [20],
+and they generalize quasiregular maps by allowing the dimension of the target
+to be higher than that of the domain; for example pseudoholomorhic curves [5]
+are QR curves. Much of the classical theory of QR maps extends to QR curves
+[20,18],withonenotableexception: Reshetnyak’stheorem. Namely,QRcurves
+need not be branched covers. Indeed, if k > n, a QR curve cannot be open,
+whilethemorenon-trivialfailureofdiscretenessfollowsfromanexamplein[15].
+ComparedtoQRmaps,oneofthechallengesinQRcurvesisunderstanding
+how the choice of ω reflects the behaviour of f, see for example [7, 13] for some
+rigidity results and connections with calibrations.
+Inthispaper,weidentifyafrutherconnectionbetweenQRmapsandQRcurves:
+we construct a multi-valued inverse f ← for a QR map f : Ω → Rn of finite
+←
+degree d > 0, and show that f is naturally a QR curve (see Theorem 1.2).
+In particular, QR maps have a local (multi-valued) inverse across the singular
+branch set (and not only outside it) with suitable Sobolev regularity. Earlier,
+relatedconstructionsincludeapush-forwardoperator[9,p. 263],[21,Section4]
+and a generalized local inverse [23, Chapter II.5], [19, Section 8], both of which
+are important for obtaining modulus inequalities.
+Our approach is based on Almgren’s space of unordered tuples [2] (also
+known as the symmetric product, cf. [6, Chapter 4.K]), and brings a new
+perspective to quasiregular theory; together with a pull-back theory by multi-
+valued maps developed in this paper (see Theorems 1.1 and 4.7) we obtain e.g.
+higher integrability properties of the generalized inverse [23, Chapter II.5] (see
+Corollary 1.3 and Theorem 4.15). We describe the construction and briefly
+discuss some its advantages over alternative approaches below.
+1.2 Multi-valued inverse
+Given a non-injective (proper) branched cover f : Ω → Rn, there are several
+naturalwaystointerpretthesetvalued“inverse”mapf(Ω)∋y (cid:55)→f−1(y). One
+is to consider the natural factorization f =f¯◦P
+f
+, where P :Ω→Ω(cid:101)f :=Ω/∼
+istheprojectionontothequotientspacegivenbytheequivalencerelationx∼y
+if f(x) = f(y), and f¯: Ω(cid:101)f → f(Ω) the induced map, which in this case is a
+homeomorphismandthusinvertible. Anotherapproachistoviewthesetvalued
+inverse as a map f(Ω)→H(Ω) into the Hausdorff space of non-empty compact
+subsets of Ω. A drawback of the first approach is that the target space of the
+inverse depends on f and, more crucially, that f¯ need not be geometrically
+quasiconformal unless f is a BLD-map. The second approach, on the other
+hand, does not see the multiplicities in the preimage, and H(Ω) does not carry
+any natural differential forms, nor any bi-Lipschitz embedding in Euclidean
+space (cf. [2, Theorem 2.1]).
+Instead, we give a construction based on Almgren’s space and local degree
+theory. Let Q ≥ 1 be a natural number. The Almgren space A (Rn) of un-
+Q
+2
+
+[PAGE 3]
+ordered Q-tuples in Rn was used by Almgren in his seminal work on regularity
+of minimal currents [1], and was further explored by De Lellis et. al. [2]. It is a
+nQ-dimensional smooth orbifold, but not a manifold (unless Q=1), defined as
+d
+(cid:16)(cid:88) (cid:17)1/2
+A (Rn)=(Rn)Q/S , d ( x , y )= inf |x −y |2 ,
+Q Q A j σ(j)
+(cid:74) (cid:75) (cid:74) (cid:75) σ∈SQ
+j
+where S is the permutation group on Q elements acting naturally on (Rn)Q.
+Q
+(See Section 2.2 for more details.)
+The link between the multi-valued inverse and Almgren space is the following
+simpleobservationbasedonlocaldegreetheory. Givenaproperbranchedcover
+f :Ω→Rn of degree d>0 from an open set Ω⊂Rn, the local index ι(f,x) is
+(cid:88)
+defined for all x ∈ Ω and satisfies ι(f,x) = d, y ∈ f(Ω). Thus, f−1(y)
+x∈f−1(y)
+can be regarded as an unordered d-tuple in Ω (counted with multiplicities)
+←
+for each y ∈ f(Ω). The multi-valued inverse f of the proper branched cover
+f :Ω→Rn of finite degree d>0 is the map
+f ← :f(Ω)→A (Rn), f ← (y):= (cid:88) ι(f,x) x . (1.3)
+d
+(cid:74) (cid:75)
+x∈f−1(y)
+We refer the reader to Section 2.1 (see in particular Definition 2.1) for the
+notation and further details used here.
+1.3 Statement of results
+While it is not a manifold, A (Rn) nevertheless carries a natural n-form given
+Q
+by the trace of the volume form of Rn; that is, the n-form
+d
+(cid:88)
+tr(volRn ):= P
+j
+∗(volRn ) (1.4)
+j
+on(Rn)Q (whereP istheprojectiontothejthfactor)isS -invariant: σ∗ω =ω
+j Q
+for all σ ∈ S . Using S -invariance, we develop a pull-back theory of multi-
+Q Q
+valued maps (see Sections 4.1 and 4.2), which is of independent interest.
+Theorem 1.1. Let n,m,Q ≥ 1 be natural numbers, U ⊂ Rm open, and f ∈
+W1,p(f(Ω),A (Rn)). If ω is a S -invariant smooth k-form on (Rn)Q, and
+loc Q Q
+either k +1 ≤ p of dω = 0 and k ≤ p, then ω has a well-defined pull-back
+f∗ω ∈Lp/k(U, (cid:86)kRm) and moreover
+loc
+d(f∗ω)=f∗(dω)
+weakly.
+3
+
+[PAGE 4]
+In particular, if f : U → A (Rn) is a multi-valued (locally) Lipschitz map,
+Q
+the pull-back f∗ω of any S -invariant smooth k-form is a (locally)flat k-form
+Q
+on U in the sense of Whitney (cf. Theorem 4.7).
+Applying the definition of pull-back in the QR context we can show that,
+if f : Ω → Rn is a quasiregular map, the multi-valued inverse is a quasiregular
+curve.
+Theorem 1.2. Let f : Ω → Rn be a proper quasiregular map of finite degree
+←
+d. Then the multivalued inverse f : f(Ω) → A (Ω) is an ω-quasiregular curve,
+d
+where ω =tr(volRn ) is given by (1.4). More precisely, f ← ∈W
+l
+1
+o
+,
+c
+n(f(Ω),A
+d
+(Rn)),
+and
+∥ω∥◦f ← |Df ← |n ≤dn/2−1K (f)⋆f ←∗ω almost everywhere on Ω.
+I
+Theorems 1.1 and 1.2 together with standard arguments found e.g. in [18]
+yield in particular the higher integrability of the generalized inverse of [23,
+Chapter II.5].
+Corollary 1.3. Let f : Ω → Rn be a proper quasiregular map of finite degree
+d. Then there exists p>n such that the generalized inverse
+(cid:88)
+g :f(Ω)→Rn, g(y):= ι(f,x)x
+x∈f−1(y)
+belongs to W1,p(f(Ω),Rn).
+loc
+←
+The multi-valued inverse can also be seen as a homeomorphism f :f(Ω)→
+Ω onto its image Ω := f ← (f(Ω)) ⊂ A (Rn) (Lemma 3.1). Thus, although
+f f d
+A (Rn) is not a manifold, Ω is a metric n-manifold when equipped with the
+d f
+metric from A (Rn). In the following theorem we obtain that f ← :f(Ω)→Ω is
+d f
+geometrically quasiconformal.
+Theorem 1.4. Let f : Ω → Rn be a proper quasiregular map of finite degree
+d, and equip Ω = f ← (f(Ω)) with the metric from A (Rn) and the Hausdorff
+f d
+n-measure on Ω .
+f
+(1) Ω is n-rectifiable, upper Ahlfors n-regular and satisfies the infinitesimal
+f
+n-Poincar´e inequality;
+←
+(2) f :f(Ω)→Ω is geometrically quasiconformal. More precisely,
+f
+1 ←
+Mod Γ≤Mod f(Γ)≤K K Mod Γ
+K K n n I O n
+I O
+fir any path family Γ in f(Ω).
+We refer to (5.1) in Section 5.1 for the definition of infinitesimal Poincar´e
+inequality and further commentary. We mention here that the infinitesimal
+Poincar´e inequality is not a quantitative condition.
+4
+
+[PAGE 5]
+1.4 Main ideas and further discussion
+Theorem 1.1 follows by an approximation argument from it Lipschitz counter-
+part, Theorem 4.7, whose proof uses induction, decomposition of multi-valued
+maps(cf. [2,Proposition1.6]),andasomewhatdelicateapproximationscheme.
+We outline the main idea.
+In order to apply induction in the proof of Theorem 4.7, we will need to
+approximate a given multi-valued Lipschitz map by maps which are locally
+decomposable. A given map f : U → A (Rn) fails to be locally decomposable
+d
+on the set F := f−1(diagA (Rn)). The restriction of f to F agrees with the
+d
+map d b(f) , where b:A (Rn)→Rn is the barycenter map
+d
+(cid:74) (cid:75)
+x +···+x
+b( x ,...,x )= 1 d, (1.5)
+(cid:74) 1 d (cid:75) d
+which is √1 -Lipschitz, see Lemma 4.13 below. The equality f|
+F
+= d b(f) |
+F
+d (cid:74) (cid:75)
+impliesthatthedifferentialsofthetwofunctionsagreealmosteverywhere. How-
+ever, since F is closed and not open, we need an approximation argument for
+the induction step to work. Our approximation scheme consists of a careful
+interpolation between f and d b(f) in a neighbourhood of F.
+Themainstepintheproof(cid:74)ofTh(cid:75)eorem1.2aretheSobolevestimates, which
+we obtain in Theorem 3.7. Our argument here uses Vitali’s covering theorem,
+which is valid in high generality, and thus Theorem 3.7 probably holds e.g. in
+the setting of [19].
+TheproofofTheorem1.4employsasimilarinductionargumentasinTheo-
+rem4.7togetherwithsomemetricquasiconformaltheory. Weremarkherethat
+a large part of metric quasiconformal theory is based on the Ahlfors regularity
+of the spaces under consideration. Indeed, in our setting this property would
+←
+imply the Loewner property of the image set Ω := f(f(Ω) by a (deep) result
+f
+of Semmes [24], which in turn implies the equivalence of the various notions of
+quasiconformality in the metric setting [10]. In this paper, we establish the up-
+per Ahlfors n-regularity of Ω (Proposition 5.2), and an infinitesimal Poincar´e
+f
+inequality. ItwouldbeinterestingtoanalyzethegeometryofΩ further,inpar-
+f
+ticular whether Ω admits local bi-Lipschitz parametrizations. By Almgren’s
+f
+bi-Lipschitz embedding A (Rn) (cid:44)→ RN, Ω can be regarded as a subset of Eu-
+d f
+clidean space, and the existence of bi-Lipschitz parametrizations is linked with
+the existence of Cartan–Whitney presentations in a suitable Sobolev class [8,
+[Theorem 1.2].
+2 Preliminaries
+2.1 Branched covers and quasiregular maps
+For the notion of local degree and other topological preliminaries we refer the
+readerto[23,ChapterI.4]. Inthispaperwecallacontinuousopendiscretemap
+a branched cover. A precompact open set U ⊂ X is a normal neighbourhood
+5
+
+[PAGE 6]
+of f if ∂f(U) = f(∂U). A branched cover f : X → Y between topological
+n-manifolds has a well-defined local index ι(f,x) for every x∈X, satisfying
+(cid:88)
+deg(f,U,y)= ι(f,x).
+x∈f−1(y)∩U
+More generally, for any precompact open U ⊂X, the map
+(cid:88)
+f(U)\f(∂U)→Z, y (cid:55)→ ι(f,x)
+x∈f−1(y)
+is constant on each connected component of f(U)\f(∂U). Moreover, f is a
+local homeomorphism in some neighbourhood of a given point x ∈ X if and
+only if ι(f,x)=±1. The branch set
+B ={x∈X :|ι(f,x)|>1}
+f
+is a closed set of topological dimension at most n − 2 [25]. It follows that
+branched covers are either sense preserving (ι(f,·) ≥ 1 everywhere) or sense
+reversing (ι(f,·)≤−1 everywhere). If f :X →Y is a proper branched cover of
+degree finite d>0, then
+(cid:88)
+ι(f,x)=d for all y ∈f(X). (2.1)
+x∈f−1(y)
+Definition2.1. Letf :X →Y beaproperbranchedcoveroffinitedegreed>0
+←
+between topological n-manifolds. The multi-valued inverse f : f(X) → A (X)
+d
+of f is defined by
+← (cid:88)
+f(y)= ι(f,x) x
+(cid:74) (cid:75)
+x∈f−1(y)
+←
+It follows from (2.1) that f is well-defined.
+Recall that a Sobolev map f ∈ W1,n(Ω,Rn) (Ω ⊂ Rn open, n ≥ 2) is called
+loc
+quasiregular, if there exists K such that (1.2) holds. See [23] for an excellent
+introduction to quasiregular maps. The least constant K in (1.2) is called the
+outerdistortionanddenotedK (f). TheinnerdistortionK (f)isthesmallest
+O I
+constant K such that
+Jf ≤K min {∥Df(v)∥n} almost everywhere.
+v∈Sn−1
+Iff isquasiconformal,i.e. aquasiregularhomeomorphism,thentheinversef−1
+isquasiconformalandK (f−1)=K (f),K (f−1)=K (f). Wewillmakeuse
+O I I O
+of this fact without further mention in the sequel.
+By the seminal result of Reshetnyak [22], non-constant quasiregular maps
+are continuous, open and discrete. In particular they are sense-preserving and
+Jf ∈(0,∞) almost everywhere.
+6
+
+[PAGE 7]
+2.2 Space of unordered tuples
+Let X be a metric space and d≥1 a natural number. The Almgren space – or
+symmetric product – A (X) is the space Xd/S equipped with the metric
+d d
+d
+(cid:16)(cid:88) (cid:17)1/2
+d (x¯,y¯)= min d(x ,y )2 , (2.2)
+A j σ(j)
+σ∈Σd
+j
+for x¯ = x ,...,x , y¯= y ,...,y . Here, the action by isometries on Xd of
+1 d 1 d
+thesymm(cid:74) etricgrou(cid:75)pS is(cid:74)givenbyσ(cid:75)·(x ,...,x )=(x ,...,x ). The
+d 1 d σ−1(1) σ−1(d)
+spaceA (X)canalternativelybedescribedasasubsetoftheWassersteinspace
+d
+P (X), consisting of probability measures µ ∈ P (X) such that #spt(µ) ≤ d
+2 2
+(notehoweverthatthemetricinheritedfromP (X)differsfrom(2.2)byafactor
+√ 2
+of 1/ d). Following [2], we denote elements of A (X) either by x ,...,x of
+d 1 d
+m (cid:74) (cid:75)
+by
+(cid:88)
+a x , where the numbers a >0 satisfy
+(cid:80)ma
+=d.
+j j j j j
+(cid:74) (cid:75)
+j
+ThefollowingRademacher’stheoremformulti-valuedLipschitzmapsisfrom
+[2, Theorem 1.13]. In the statement m,n,d ≥ 1 are natural numbers and U ⊂
+Rm an open set.
+Theorem 2.2. Let f : U → A (Rn) be locally Lipschitz. Then f is differen-
+d
+tiable for almost every x ∈ U in the following sense: there are linear maps
+0
+L ,...,L :Rn →Rn so that
+1 d
+T f(x):= f (x )+L (x−x ),...,f (x )+L (x−x )
+x0 1 0 1 0 d 0 d 0
+(cid:74) (cid:75)
+satisfies T f(x )= f (x ),...,f (x ) =f(x ) and
+x0 0 1 0 d 0 0
+(cid:74) (cid:75)
+d (f(x),T f(x))
+(i) lim Ad x0 =0, and
+x→x0 |x−x 0 |
+(ii) L =L if f (x )=f (x ).
+i j i 0 j 0
+ThedifferentialDf := L ,...,L canberegardedasanelementinA (Rn×n),
+1 d d
+but note that this does no(cid:74)t determin(cid:75)e it unambiguously, cf. [2, Remark 1.11].
+If f : U → A (Rn), i = 0,1, are differentiable at x ∈ U and d +d = d,
+i di 0 1
+then the map f := f ,f : U → A (Rn) is differentiable at x ∈ U, and
+0 1 d
+D f = D f ,D f .(cid:74) (cid:75)
+x x 0 x 1
+We (cid:74)refer the rea(cid:75)der to [2, Chapter 2.2 and Chapter 4] for the theory of
+Sobolev maps W1,p(U,A (Rn)) and mention here that Sobolev maps are ap-
+loc d
+proximately differentiable almost everywhere [2, Corollary 2.7]. This follows
+from the following Lusin-type approximations by Lipschitz maps [2, Proposi-
+tion 2.5].
+Proposition 2.3. Let f ∈ W1,p(U,A (Rn)). For every λ > 0 there exists a
+d
+λ-Lipschitz map f :U →A (Rn) such that
+λ d
+(cid:90)
+λpLm({f ̸=f })≤C (d (f,d 0 )p+|Df|p)dx. (2.3)
+λ A
+{f̸=fλ} (cid:74) (cid:75)
+7
+
+[PAGE 8]
+Proof. The claim is stated with {f ̸=f } replaced by U on the right hand side
+λ
+of (2.3) in [2, Proposition 2.5], but the proof and references therein yield the
+inequality stated here.
+3 Multivalued inverse
+3.1 Basic properties for branched covers
+Throughoutthissubsection,f :X →Y isabranchedcoverofdegreedbetween
+metric spaces X,Y homeomorphic to topological n-manifolds, n≥2. We start
+with a simple lemma.
+←
+Lemma 3.1. The generalized inverse f :f(X)→A (X) is a homeomorphism
+d
+onto its image.
+In the proof we use the following notation. Let U (x,r) be the connected
+f
+component of f−1B(f(x),r) containing x. For each y ∈ f(X), there exists r
+0
+suchthatU (x,r)isanormalneighbourhoodofxforallx∈f−1(y)andr ≤r .
+f 0
+InparticulartheclosureofU (x,r)iscompactandf(∂U (x,r))=∂B(f(x),r).
+f f
+←
+Proof. It is clear that f is injective. To prove continuity, observe that
+limdiamU (x,r)=0
+f
+r→0
+for all x∈X. Indeed,
+(cid:92) (cid:16)(cid:92) (cid:17)
+U (x,2−j)=U (x,r )∩f−1 B(f(x),2−j) ={x},
+f f 0
+j j
+and since the sets U (x,2−j) are compact and nested for large enough j, it
+f
+follows that the diameters must tend to zero. (See also [23, Chapter I, Lemma
+4.9].)
+Fixy ∈f(X)andε>0. Letδ >0besmallenoughsuchthatdiamU (x,δ)<
+f
+ε for all x ∈ f−1(y) (note that #f−1(y) ≤ d). For y′ ∈ B(y,δ) we may group
+the preimages and obtain
+(cid:88) (cid:88)
+f−1(y′)= ι(f,x′)δ
+x′
+x∈f−1(y)x′∈f−1(y′)∩Ux
+(where U := U (x,δ)). Moreover ι(f,x) = (cid:80) ι(f,x′). Conse-
+x f x′∈f−1(y′)∩Ux
+quently
+(cid:88) (cid:88)
+d (f−1(y),f−1(y′))2 ≤ ι(f,x′)d(x,x′)2
+Ad
+x∈f−1(y)x′∈f−1(y′)∩Ux
+(cid:88)
+≤ ι(f,x)ε2 =dε2.
+x∈f−1(y)
+8
+
+[PAGE 9]
+This proves the claimed continuity. We complete the proof by showing f
+←−1
+:
+← ← ←
+f(f(X)) → f(X) is continuous. Suppose z = f(y ) → z = f(y). For small
+k k
+r > 0 we have f−1B(y,r) = (cid:83) U (x,r) where each U (x,r) =: U is a
+x∈f−1(y) f f x
+normal neighbourhood of x. For each k write f−1(y ) = (cid:83) (f−1(y )∩
+k x∈f−1(y) k
+U ). Since f ← (y ) → f ← (y), for large k we have that f−1(y )∩U ̸= ∅ for all
+x n k x
+x∈f−1(y) and
+d (z ,z)2 = (cid:88) (cid:88) d(x ,x)2 k − → → ∞ 0.
+A k k
+x∈f−1(y)xk∈f−1(yk)∩Ux
+From this it follows that for each x ∈ f−1(y) there exists x ∈ f−1(y ) with
+k k
+x → x, which in turn implies y = f(x ) → f(x) = y by the continuity of f.
+k k k
+This proves that f
+←−1
+is continuous.
+The next lemma relates the singular set of A (Ω) and the branch set of f.
+d
+Here, the singular set singA (X) is the union of the sets
+d
+sing A (X):={ x ,...,x : x =···=x }, k =2,...,d.
+k d 1 d 1 k
+(cid:74) (cid:75)
+We also denote sing A (X)=diagA (X).
+d d d
+Lemma 3.2. We have that
+f
+←−1(sing(A
+(X)))=f(B ).
+d f
+Proof. A point y ∈Ω′ is in f(B ) if and only if f−1(y)∩B ̸=∅. On the other
+f f
+hand, F(y)∈sing(A (Ω)) if and only if ι(f,x)>1 for some x∈f−1(y). These
+d
+two conditions are equivalent.
+Thefollowingpropositionwillbeusefullateron. Itisbasedonatheoremof
+Floyd [4], see also [17, Proposition 2.6], which states that compact paths admit
+lifts by a proper branched cover.
+Proposition 3.3. Let γ :[0,1]→f(X) be a continuous path. Then
+ι(f,x)
+f ← ◦γ = (cid:88) (cid:88) γj , (3.1)
+x
+(cid:74) (cid:75)
+x∈f−1(γ0) j
+where γj (j =1,...,ι(f,x)) are the lifts of γ by f starting at x, i.e. f◦γj =γ,
+x x
+γj(0)=x.
+x
+Proof. Byarguingasin[23,ChapterII,Corollary3.4]using[4](cf. [17,Proposi-
+tion2.6]),weseethatγ hasdtotalf-liftsγ˜ ,...,γ˜ whichsatisfy#{j : γ˜ (t)=
+1 d j
+x}=ι(f,x)forallx∈f−1(γ ). Relabelingtheseasγj forj =1,...,ι(f,x)and
+t x
+eachx∈f−1(γ ),thisimpliesf ← (γ )= (cid:80) (cid:80)ι(f,x) γj(t) forallt∈[0,1],
+0 t x∈f−1(y) j x
+(cid:74) (cid:75)
+proving (3.1).
+9
+
+[PAGE 10]
+←
+Proposition 3.4. Suppose s≥0 and E ⊂f(f(X)). Then
+Hs((f ← ◦f)−1E)≤d·Hs(E).
+←
+Proof. DenoteF =f◦f :X →A (X)andX =F(X). NotethatF :X →X
+d f f
+is a branched cover of degree d. First suppose E is contained in a compact set
+K ⊂X . For each z ∈K let r be so small that
+f 0 0
+(cid:91)
+F−1B(z ,r )= U (x ,r )
+0 0 F 0 0
+x0∈F−1(z0)
+where U (x ,r ) is a normal neighbourhood of x for each x ∈F−1(z ). Sup-
+F 0 0 0 0 0
+pose{E }isaδ-coverofE,whereδ issmallerthanhalftheLebesguenumberof
+i
+the cover {B(z ,r )} . Then E ⊂ B(z ,r ) for some z ∈ K with m = m
+0 0 z0∈K i i i i i
+preimages x ,...,x under F (m≤d). Thus
+1 m
+m
+(cid:91)
+F−1(E )= E , E =F−1(E )∩U (x ,r ).
+i i,k i,k i F k i
+k
+Moreover, since d (F(x),F(y)) ≥ d(x,y) for x,y ∈ U (x ,r ), it follows that
+A F k i
+diamE ≤ diamE for all i and k = 1,...,m . The two observations above
+i,k i i
+imply that {E } is a δ-cover of F−1E, yielding
+i,k
+(cid:88)(cid:88)
+mi
+(cid:88)
+Hs(F−1E)≤ (diamE )s ≤ d·(diamE )s.
+δ i,k i
+i k=1 i
+Taking infimum over all δ-covers and sending δ to zero we obtain
+Hs(F−1E)≤dHs(E).
+Exhausting X by compact sets and using basic convergence theorems of mea-
+f
+sures we the claim follows for general E ⊂X .
+f
+Push-forward
+Wedefineapush-forwardoperatorf asfollows: givenaBorelfunctiong :X →
+∗
+[−∞,∞], set
+(cid:88)
+f g(y)= ι(f,x)g(x), y ∈f(X). (3.2)
+∗
+x∈f−1(y)
+We record here the fact that the push-forward preserves continuity and mea-
+surability. This should be compared to [9, Lemma 14.31] and [21, Lemma 4.1]
+whereitisshownthatitpreservesSobolevregularity(resp. Lipschitzregularity
+whenf isBLD).Lateronthepush-forwardwillproveusefulinconnectionwith
+area formulae, see Lemma 3.6 and Proposition 3.9.
+10
+
+[PAGE 11]
+Lemma 3.5. If g ∈C(X), then f g ∈C(f(X)). If g :X →R∪{∞} is Borel,
+∗
+then f g :f(X)→R∪{∞} is Borel.
+∗
+Proof. Given a function g on X, define g on A (X) by
+Ad d
+g ( x ,...,x )=g(x )+···+g(x )
+Ad 1 d 1 d
+(cid:74) (cid:75)
+Observe that g is continuous (resp. Borel) if g is continuous (resp. Borel).
+Ad
+←
+Finally note that f g =g ◦f, from which both claims follow.
+∗ Ad
+3.2 Sobolev estimates
+In this subsection we specialize to quasiregular maps on Euclidean domains.
+Throughoutthissubsectionweassumethatf :Ω→Rn isaproperquasiregular
+map of degree d, where Ω⊂Rn is a domain and n≥2. The following lemma is
+a reformulation of the area formula using the push-forward operator. Together
+withTheorem3.7belowityieldsthelocalSobolevregularityofthemulti-valued
+inverse.
+Lemma 3.6. If g :X →[0,∞] is Borel, then
+(cid:90) (cid:90)
+f g(y)dHn(y)= gJfdHn.
+∗
+Ω′ Ω
+Proof. Since |B | = 0, we have that ι(f,x) = 1 Hn-a.e. x ∈ Ω. Recall that a
+f
+quasiregular map has the property (N) and thus the co-area formula holds for
+f. It follows that, for Hn-a.e. y ∈ Ω′ we have that f−1(y)∩B = ∅. The
+f
+co-area formula now yields
+(cid:90) (cid:90) (cid:90)
+(cid:88)
+f gdHn = g(x)dHn(y)= gJfdHn,
+∗
+Ω′ Ω′ x∈f−1(y) Ω
+as claimed.
+The main result of this subsection is the following curve-wise estimates for
+the multi-valued inverse. In the statement K =K (f) and K =K (f).
+I I O O
+←
+Theorem3.7. ForMod -a.e. curveγ inf(Ω),f◦γ isanabsolutelycontinuous
+n
+curve in A (Ω), and satisfies
+d
+H(γ )|γ′|≤|(f ← ◦γ)′|≤(K K )1/nH(γ )|γ′| (3.3)
+t t t I O t t
+a.e. t, where
+H(y):= (cid:0) f (∥Df∥−2)(y) (cid:1)1/2 , y ∈f(Ω). (3.4)
+∗
+Proof. If Γ is the family of paths in Ω which are not locally absolutely con-
+not
+tinuous,thenMod Γ =0. ByPoletski’sinequality[23,ChapterII,Theorem
+n not
+8.1] we have that Mod f(Γ )≤K Mod Γ =0. Thus, for Mod -a.e. γ in
+n not I n not n
+11
+
+[PAGE 12]
+Ω′,everyliftγ˜ ofγ islocallyabsolutelycontinuous. ByProposition3.3wehave
+←
+f◦γ = γ˜ ,...,γ˜ , whereγ˜ aretheliftsofγ byf (countedwithmultiplicity).
+1 d j
+Thus (cid:74) (cid:75)
+d
+d (f ← (γ ),f ← (γ ))2 ≤ (cid:88) |γ˜(t)−γ˜(s)|2, s,t∈[0,1]
+A t s l l
+l
+←
+which implies that f ◦γ is absolutely continuous whenever each lift γ˜ is abso-
+l
+←
+lutely continuous. Thus f ◦γ is absolutely continuous for Mod -a.e. γ.
+n
+We now prove (3.3). Let Γ be a path family in Ω with Mod Γ = 0 =
+0 n 0
+Mod f(Γ )sothat∥Df∥isanuppergradientoff alongeveryγ ∈/ Γ . Observe
+n 0 0
+that f(B ) is closed since f has finite degree and that |f(B )| = 0 by [23,
+f f
+Chapter II, Theorem 7.4]. If B = B(y,r) ⊂ Ω′ \ f(B ) is a ball such that
+f
+f−1B =U ∪···∪U , U and f :U →B is quasiconformal, denote by g :B →
+1 d l l l
+U the inverse of f| , for l=1,...,d. Then
+l Ul
+1≤∥Df(g (y))∥n∥Dg (y)∥n ≤K Jf(g (y))K Jg(y)=K K (3.5)
+l l O l I O I
+a.e. y ∈ B, see [26]. By Vitali’s covering theorem there exist countably many
+disjoint balls B = B(y ,r ) as above, with inverses gj : B → Uj satisfying
+(3.5) outside a n j ull set N j j j ⊂ B j , such that (cid:12) (cid:12)[Ω′\f(B f ) l ]\ (cid:83) j j B j (cid:12) (cid:12) = l 0. Denote
+E = f(B )∪Ω′\ (cid:83) B , so that |E| = 0. For each j, let Γj be a path-family
+f j j
+in B with Mod Γj = 0 such that ∥Dgj∥ is an upper gradient along γ, and
+j n l
+|γ−1(N )|=0, foreveryγ ∈/ Γj. LetΓ bythefamilyofpathsinΩ′ whichhave
+j 1
+asubcurveinsomeΓj. ThenMod Γ =0. Finally,defineΓ =Γ ∪f(Γ )∪Γ+
+n 1 2 1 0 E
+and note that Mod Γ =0.
+n 2
+Letγ ∈/ Γ . Then[0,1]canbecovereduptoanull-setbyopensetsγ−1(B ),
+2 j
+and for a.e. t∈γ−1(B ) we have
+j
+|(gj ◦γ)′|≤∥Dgj(γ )∥|γ′|
+l t l t t
+|γ′|=|(f ◦gj ◦γ)′|≤∥Df(gj(γ ))∥|(gj ◦γ)′|
+t l t l t l t
+1 (K K )1/n
+≤∥Dgj(γ )∥≤ I O .
+∥Df(gj(γ ))∥ l t ∥Df(gj(γ ))∥
+l t l t
+Thus
+|γ′| (K K )1/n|γ′|
+t ≤|(gj ◦γ)′|≤ I O t a.e. t∈γ−1(B )
+∥Df(gj(γ ))∥ l t ∥Df(gj(γ ))∥ j
+l t l t
+Since F ◦γ = gj ◦γ,...,gj ◦γ on γ−1(B ), we obtain
+1 d j
+(cid:74) (cid:75)
+|(f ← ◦γ)′|2 = (cid:88) d |(gj ◦γ)′|2 ≤(K K )2/n (cid:88) d |γ t ′|2
+t l t I O ∥Df(gj(γ ))∥2
+l l l t
+=(K K )2/nf (∥Df∥−2)(γ )|γ′|2,
+I O ∗ t t
+12
+
+[PAGE 13]
+and similarly
+|(f ← ◦γ)′|2 ≥f (∥Df∥−2)(γ )|γ′|2
+t ∗ t t
+a.e. t ∈ γ−1(B ) for every j. This proves (3.3) and finishes the proof of the
+j
+Proposition.
+← ←
+Corollary 3.8. The multivalued inverse f : f(Ω) → A (Ω) is Sobolev: f ∈
+d
+W1,n(f(Ω),A (Ω)). More precisely, the minimal n-weak upper gradient |Df ← | of
+loc d
+←
+f satisfies
+H ≤|Df ← |≤(K K )1/nH
+I O
+and
+(cid:90)
+|Df ← |ndy ≤dn/2−1K K |f−1U|
+I O
+U
+for any compact U ⊂f(Ω).
+Proof. By Theorem 3.7 (and using its notation), (K K )1/nH is a weak upper
+I O
+gradient of F. Thus |Df ← | ≤ (K K )1/nH. Using e.g. [3, Theorem 1.1] we
+I O
+←
+obtain H ≤ |Df| from the left-hand inequality in (3.3). For any compact
+U ⊂f(Ω) we have, by Lemma 3.6, that
+(cid:90) (cid:90)
+Hndy ≤dn/2−1 f (∥Df∥−n)dy
+∗
+U U
+(cid:90) Jf
+=dn/2−1 dx≤dn/2−1|f−1U|.
+∥Df∥n
+f−1U
+This completes the proof of the claim.
+3.3 Area formula
+Wecontinueassumingf :Ω→Rn isanon-constantquasiregularmapofdegree
+d. We will prove that the multi-valued inverse satisfies Lusin’s properties (N)
+and (N−1) as well as the area formula.
+←
+Proposition 3.9. The multi-valued inverse f :f(Ω)→A (Ω) satisfies Lusin’s
+d
+properties (N) and (N−1): Given E ⊂f(Ω), we have
+Hn(f ← (E))=0⇐⇒|E|=0.
+←
+Moreover, f is metrically differentiable almost everywhere on f(Ω) and satisfies
+the area formula
+(cid:90) (cid:90)
+g◦f ← Jf ← dy = gdHn, (3.6)
+f(Ω) Ωf
+←
+where Ω :=f(f(Ω))⊂A (Ω).
+f d
+13
+
+[PAGE 14]
+←
+Property(N)andtheareaformulafollowfromthepseudomonotonicityoff
+(see Lemma 3.10 below) by results in [11, 16], while the inverse Lusin property
+(N−1) is a consequence of Proposition 3.4. Recall that a map F : X → Y is
+pseudomonotone if there exists a constants K,r >0 such that
+0
+diamF(B(x,r))≤Kdiam∂F(B(x,r))
+for x∈X and r ∈(0,r ).
+0
+Lemma 3.10. Let f :Ω→Rn be a branched cover of degree d. Then for every
+compact K ⊂f(Ω) there exists r >0 such that
+0
+√
+diamF(B(y,r))≤ ddiam∂F(B(y,r))
+for all y ∈K and r ∈(0,r ).
+0
+Proof. Let r be the Lebesgue number of the open cover {B(y,r )} where,
+0 y y∈K
+for each y ∈K, r >0 is such that
+y
+(cid:91)
+f−1B(y,r )= U (x,r )
+y f y
+x∈f−1(y)
+andeachU (x,r )isanormaldomainforf compactlycontainedinΩ. Nowfor
+f y
+each y ∈K and r <r we have B(y,r)⊂B(y ,r ) for some y ∈K. Writing
+y 0 y0 0
+(cid:91)
+f−1B(y,r)= U (x,r),
+f
+x∈f−1(y)
+we have
+(cid:88)
+diamF(B(y,r))2 ≤ ι(f,x)diamU (x,r)2 ≤d max diamU (x,r)2
+f f
+x∈f−1(y)
+x∈f−1(y)
+≤d max diam∂U (x,r)2 ≤ddiam∂F(B(y,r))2.
+f
+x∈f−1(y)
+See [23, Chapter I, Lemma 4.7] for the fact that U (x,r) is a normal domain of
+f
+f and thus f(∂U (x,r))=∂B(y,r), implying
+f
+diam∂U (x,r)≤diamF(∂B(y,r))=diam∂F(B(y,r)).
+f
+Proof of Proposition 3.9. Sincef ← ∈W1,n(f(Ω),A (Rn))iscontinuousandpseu-
+loc d
+domonotone, it has Lusin’s property (N) by [11, Theorem 7.2]. Moreover, by
+←
+Corollary 3.4 in [16] f is metrically differentiable almost everywhere, while by
+←
+Corollary 3.9(1) in [16], f satisfies the area formula (3.6).
+ItremainstoproveLusin’sinverseproperty(N−1). ThisfollowsfromPropo-
+sition 3.4 with s=n: if E ⊂f(Ω) and Hn(f ← (E))=0, then
+|f−1(E)|=|(f ← ◦f)−1(f ← (E))|≤d·Hn(f ← (E))=0,
+which implies |E|=0 by the Lusin property (N) of f.
+14
+
+[PAGE 15]
+4 Multivalued inverse of QR map as a QR curve
+4.1 Differential forms on Almgren space
+Let Γ be a finite group acting by isometries on RN and let W ⊂ RN be a Γ-
+invariant open set. A smooth differential form ω ∈Ωk(W) is called Γ-invariant,
+if γ∗ω = ω for all γ ∈ Γ. Γ-invariant differential forms can be considered dif-
+ferential forms on W/Γ, even when this space is not a manifold. The particular
+case Γ=S gives rise to differential forms on Almgren space.
+d
+Definition 4.1. SupposeV ⊂Rn isanopenset, d≥1, andk ∈N. A(smooth)
+k-form on A (V) is a (smooth) S -invariant k-form ω ∈ Ωk(Vd). We denote
+d d
+the space of smooth k-forms on A (V) by Ωk(A (V)).
+d d
+An element ω ∈Ωk(A (V)) is a smooth map ω :Vd → (cid:86)k(Rn)d with
+d
+ω (v ,...,v )=ω (σv ,...,σv ), x∈Vd, v ,...,v ∈(Rn)d. (4.1)
+x 1 k σ(x) 1 k 1 k
+In particular, for each x ∈ A (V), the value ω := ω ◦σ ∈
+(cid:86)k(Rn)d
+is
+d x σ(x)
+well-definedandindepen(cid:74)d(cid:75)entofσ ∈S . Wedefine(cid:74)t(cid:75)hecomass∥ω∥:A (V)→R
+d d
+of a k-form ω ∈Ωk(A (V)) by
+d
+∥ω∥ =∥ω ∥, x ∈A (V).
+x x d
+(cid:74) (cid:75) (cid:74) (cid:75)
+This is well-defined by (4.1).
+The next lemma provides a projection map from the space of differential
+forms to the space of invariant differential forms. Later on we will need Lemma
+4.2 for Γ=S ×S ≤S as well as Γ=S .
+d0 d1 d0+d1 d
+Lemma 4.2. Let Γ be a finite group acting by linear isometries on RN, and
+W ⊂RN a Γ-invariant open set. For any ω ∈Ωk(W), define
+1 (cid:88)
+P ω = γ∗ω.
+Γ |Γ|
+γ∈Γ
+Then P : Ωk(W) → Ωk(W) is linear and continuous with respect to pointwise
+Γ
+converge of forms. Moreover, for any ω ∈Ωk(W),
+(i) P ω is Γ-invariant,
+Γ
+(ii) P ω =ω if and only if ω is Γ-invariant,
+Γ
+(iii) P (dω)=d(P ω),
+Γ Γ
+(iv) ∥P ω∥ ≤∥ω∥ .
+Γ ∞ ∞
+Proof. Linearity and continuity follow from the corresponding properties of the
+pull-back γ∗ω. The identity
+1 (cid:88) 1 (cid:88)
+γ∗(P ω)= γ∗γ∗ω = (γ◦γ )∗ω =P ω, γ ∈Γ
+0 Γ |Γ| 0 |Γ| 0 Γ 0
+γ∈Γ γ∈Γ
+15
+
+[PAGE 16]
+proves (i). To see (ii), note that if ω is Γ-invariant, then clearly P ω =ω, while
+Γ
+if P ω =ω, then ω is Γ-invariant by (i).
+Γ
+Finally,(iii)followsfromthefactthatpull-backandexteriorderivativecom-
+mute:
+1 (cid:88) 1 (cid:88)
+d(P ω)= d(γ∗ω)= γ∗(dω)=P (dω),
+Γ |Γ| |Γ| Γ
+γ∈Γ γ∈Γ
+and (iv) follows from the estimate
+1 (cid:88) 1 (cid:88)
+∥P ω ∥≤ ∥γ∗ω∥ ≤ ∥ω∥ ≤∥ω∥ .
+Γ x |Γ| ∞ |Γ| ∞ ∞
+γ∈Γ γ∈Γ
+When Γ = S acts on (Rn)d (see Section 2.2), we denote ω¯ := P ω, and
+d Sd
+single out the following corollary.
+Corollary 4.3. The map P = ω (cid:55)→ ω¯ : Ωk(Vd) → Ωk(A (V)) is a linear
+d
+projection onto Ωk(A (V)) satisfying d(Pω)=P(dω). In particular, smooth k-
+d
+formsonA (V)formavectorspaceandareclosedundertheexteriorderivative.
+d
+Canonical n-form on A (Rn)
+d
+Let α be a smooth k-form on an open set V ⊂ Rn and consider the trace
+tr (ω)=tr(ω), which is a k-form on the product Vd, defined by
+d
+d
+(cid:88)
+tr(α)= P∗α, (4.2)
+j
+j
+where P :(Rn)d →Rn is the projection to the jth factor. It is straightforward
+j
+to see from (4.2) that tr(α) is a smooth k-form on A (V).
+d
+Definition 4.4. We define a natural n-form ω
+n
+on A
+d
+(Rn) by ω
+n
+:=tr(volRn ),
+where volRn is the volume form on Rn.
+Lemma 4.5. We have that ∥ω ∥=1 pointwise everywhere.
+n
+Proof. Let v = (v1,...,vd) ∈ (Rn)d for l = 1,...,n be vectors with |v |2 =
+l l l l
+d
+(cid:88)
+|vj|2 ≤1. Then, using the Hadamard inequality and the generalized H¨older
+l
+j
+inequality, we may estimate
+d d
+(cid:88) (cid:88)
+ω (v ,...,v )= vj ∧···∧vj ≤ |vj|···|vj|
+n 1 n 1 n 1 n
+j j
+d d
+(cid:16)(cid:88) (cid:17)1/n (cid:16)(cid:88) (cid:17)1/n
+≤ |vj|n ··· |vj|n ≤1.
+1 n
+j j
+Thus ∥ω ∥ ≤ 1 everywhere. On the other hand, choosing v = (e ,0,...,0)
+n l l
+yields ω (v ,...,v ) = e ∧···∧e = 1, implying ∥ω ∥ ≥ 1. This completes
+n 1 n 1 n n
+the proof.
+16
+
+[PAGE 17]
+4.2 Pull-back by multi-valued maps
+Thepurposeofthissectionistodefinepull-backsofformsonA (Rn)bymulti-
+d
+valued maps, and to prove Theorem 1.1. The Sobolev regularity of pull-backs
+is interesting in its own right, and is also necessary for the proof of Corollary
+1.3 and other applications. We start by defining the pull-back.
+Suppose U ⊂ Rm and V ⊂ Rn are open, h : U → A (V) is approximately
+d
+differentiable at x ∈ U, and h(x) = y ,...,y and D h = D h ,...,D h
+1 d x x 1 x d
+are labelings such that (i) and (ii) in(cid:74)Theorem (cid:75)2.2 hold. By ((cid:74)4.1), the element(cid:75)
+k
+(cid:94)
+ω ◦(D h ,...,D h )∈ Rm
+y1,...,yd x 1 x d
+is independent of the permutation, i.e.
+ω ◦(D h ,...,D h )=ω ◦(D h ,...,D h )
+y σ−1(1) ,...,y σ−1(d) x σ−1(1) x σ−1(d) y1,...,yd x 1 x d
+for all σ ∈S . We denote this common element of
+(cid:86)kRm
+by ω ◦D h.
+d h(x) x
+Definition4.6. SupposeU ⊂Rm andV ⊂Rn areopensets. Letω beasmooth
+k-form on A (V) and h : U → A (V) approximately differentiable a.e. in U.
+d d
+We define a k-form h∗ω :U → (cid:86)kRm (defined almost everywhere) by
+(h∗ω) =ω ◦D h.
+x h(x) x
+whenever h is approximately differentiable at x∈U.
+WenowstatethemainresultintheproofofTheorem1.1,whichstatesthat
+pull-backs by multi-valued Lipschitz maps are flat forms.
+Theorem 4.7. Suppose U ⊂ Rm is an open set, f : U → A (Rn) is Lipschitz
+d
+and ω ∈ Ωk(A (Rn)). Then d(f∗ω) = f∗(dω) weakly. In particular, f∗ω is a
+d
+flat form on U in the sense of Whitney.
+Theorem 1.1 follows from Theorem 4.7 by a Lusin-type approximation, cf.
+Proposition2.3. TheproofofTheorem4.7ismoreinvolved;ituseslocaldecom-
+positionsofmulti-valuedfunctions,thedensityoftensorproductsofdifferential
+forms, and careful approximation arguments.
+We begin with a simple estimate of the comass of the pull-back.
+Lemma4.8. SupposeU ⊂Rm andV ⊂Rn areopensets,ω isasmoothk-form
+on A (V) and h:U →A (V) a.e. approximately differentiable. Then h∗ω is a
+d d
+measurable k-form on U and
+∥h∗ω∥ ≤∥D h∥k∥ω ∥ a.e. x∈U.
+x x x h(x)
+Remark 4.9. In particular h∗ω ∈Lp/k(U) if h∈W1,p(U,A (V)).
+loc loc d
+17
+
+[PAGE 18]
+Proof. TheapproximatedifferentialsDh ,...,Dh aremeasurable,cf. ***. For
+1 d
+all x∈U where h is approximately differentiable, we have
+∥h∗ω∥ =max{ω (Dh(v ),...,Dh(v )): |v |,...,|v |≤1}
+x h(x) 1 d 1 d
+≤∥D h∥k∥ω ∥,
+x h(x)
+completing the proof.
+Forthenextlemma,recallthedefinitionofthetensorproductofdifferential
+forms. For (open) manifolds U ,U , the projections P : U ×U → U induce
+0 1 i 0 1 i
+linear maps P∗ : Ωl(U ) → Ωl(U ×U ) which can be combined to obtain a
+i i 0 1
+bi-linear map
+P∗ :Ωl(U )×Ωr(U )→Ωk(U ×U ), (ω ,ω )(cid:55)→P∗ω ∧P∗ω
+0 1 0 1 0 1 0 0 1 1
+whenever l + r = k. The associated linear map P∗ : Ωl(U ) ⊗ Ωr(U ) →
+0 1
+Ωk(U ×U ) is injective, and
+0 1
+(cid:91)
+P∗ : Ωl(U )⊗Ωr(U )→Ωk(U ×U )
+0 1 0 1
+r+l=k
+has dense range in the natural Frechet topology on Ωk(U ×U ). We denote
+0 1
+ω ⊗ω :=P∗(ω ,ω ).
+0 1 0 1
+Note that, if ω
+i
+∈ Ωki(A
+di
+(Rn)) for i = 0,1, and we denote k = k
+0
++k
+1
+,
+d = d +d , the tensor product ω ⊗ω ∈ Ωk((Rn)d) is not S -invariant but
+0 1 0 1 d
+merely S ×S -invariant.
+d0 d1
+Lemma 4.10. Let ω
+i
+∈Ωki(Vdi), i=0,1, and k =k
+0
++k
+1
+, d=d
+0
++d
+1
+. Then
+P (ω ⊗ω )=(P ω )⊗(P ω ). (4.3)
+Sd0 ×Sd1 0 1 Sd0 0 Sd1 1
+In particular, if ω is a k -form on A (V) for each i = 0,1, then ω ⊗ω is
+i i di 0 1
+S ×S -invariant.
+d0 d1
+Proof. The last claim follows directly from (4.3) and Lemma 4.2. To show
+(4.3), let (σ
+0
+,σ
+1
+)∈S
+d0
+×S
+d1
+. For any v ∈(Rn)d, (σ
+0
+,σ
+1
+)v =:v(σ0,σ1) satisfies
+P
+0
+(v(σ0,σ1))=σ
+0
+(P
+0
+v) and P
+1
+(v(σ0,σ1))=σ
+1
+(P
+1
+v). Thus
+(σ ,σ )∗(P∗ω ∧P∗ω )(v ,...,v )=(P∗ω ∧P∗ω )(v(σ0,σ1),...,v(σ0,σ1))
+0 1 0 0 1 1 1 k 0 0 1 1 1 k
+= 1 (cid:88) sgn(θ)(P∗ω )(v(σ0,σ1),...,v(σ0,σ1))(P∗ω )(v(σ0,σ1),...,v(σ0,σ1))
+k! 0 0 θ(1) θ(k0) 1 1 θ(k0+1) θ(k)
+θ∈Sk
+1 (cid:88)
+= sgn(θ)ω (σ (P v ),...,σ (P v ))
+k! 0 0 0 θ(1) 0 0 θ(k0)
+θ∈Sk
+×ω (σ (P v ),...,σ (P v ))
+1 1 1 θ(k0+1) 1 1 θ(k)
+=P∗(σ∗ω )∧P ∗(σ∗ω )(v ,...,v )
+0 0 0 1 1 1 1 k
+18
+
+[PAGE 19]
+for all v ,...,v ∈(Rn)d. Now we can calculate
+1 k
+P (ω ⊗ω )=P (P∗ω ∧P∗ω )
+Sd0 ×Sd1 0 1 Sd0 ×Sd1 0 0 1 1
+1 (cid:88) (cid:88)
+= (σ ,σ )∗(P∗ω ∧P∗ω )
+|S ||S | 0 1 0 0 1 1
+d0 d1
+σ0∈Sd0 σ1∈Sd1
+1 (cid:88) (cid:88)
+= P∗(σ∗ω )∧P∗(σ∗ω )
+|S ||S | 0 0 0 1 1 1
+d0 d1
+σ0∈Sd0 σ1∈Sd1
+=P∗(P ω )∧P∗(P ω )=(P ω )⊗(P ω ).
+0 Sd0 0 1 Sd1 1 Sd0 0 Sd1 1
+InthenextlemmaweshowthatS ×S -invariantformshaveawell-defined
+d0 d1
+pull back by multivalued functions f = f ,f , where f : U → A (Rn) is
+0 1 i di
+Lipschitzforeachi=0,1. Weemphasizet(cid:74)hatS(cid:75) ×S -invariantformscannot
+d0 d1
+be pulled back by general multivalued Lipchitz maps f :U →A (Rn), that is,
+d
+we are using the additional information of having a decomposition in Lemma
+4.11.
+Lemma 4.11. Suppose f : U → A (V) is Lipschitz (i = 0,1), d = d +d ,
+i di 0 1
+and ω is a S ×S -invariant form on Vd. Then the pull-back f ,f ∗ω is a
+d0 d1 0 1
+well-defined k-form on U. Moreover, (cid:74) (cid:75)
+f ,f ∗(ω ⊗ω )=f∗ω ∧f∗ω
+0 1 0 1 0 0 1 1
+(cid:74) (cid:75)
+whenever ω
+i
+∈Ωki(A
+di
+(V)) (i=0,1) and k =k
+0
++k
+1
+.
+Proof. Letx∈U besuchthatf ,f aredifferentiableatx,andletf1(x),...,fdi(x)
+0 1 i i
+andD f1,...,D fdi beasinTheorem2.2(i)and(ii). (Inparticular,notethat
+x i x i
+f = f ,f isdifferentiableatxandDf = D f1,...,D fd0,D f1,...,D fd1 .)
+0 1 x 0 x 0 x 1 x 1
+Give(cid:74)n (σ ,(cid:75)σ )∈S ×S , denote (cid:74) (cid:75)
+0 1 d0 d1
+D f(σ0,σ1) =(D f σ 0 −1(1) ,...D f σ 0 −1(d0) ,D f σ 1 −1(1) ,...,D f σ 1 −1(d1) )
+x x 0 x 0 x 1 x 1
+and similarly
+(fσ0(x),fσ1(x))=(f σ 0 −1(1) (x),...,f σ 0 −1(d0) ,f σ 1 −1(1) ,...,f σ 1 −1(d1) ).
+0 1 0 0 1 1
+We define
+(f∗ω) x (v 1 ,...,v k )=ω (fσ0(x),fσ1(x)) (D x f(σ0,σ1)v 1 ,...,D x f(σ0,σ1)v k )
+0 1
+for v ,...,v ∈ T U = Rm. By the S ×S -invariance of ω, this expression
+1 k x d0 d1
+is independent of (σ ,σ ) and gives a well-defined element in
+(cid:86)kRm,
+which we
+0 1
+denote by (f∗ω) =ω ◦(D f ,D f ).
+x (f0(x),f1(x)) x 0 x 1
+19
+
+[PAGE 20]
+Inparticular,ifω
+i
+∈Ωki(A
+di
+(V)),i=0,1,thenω
+0
+⊗ω
+1
+isS
+d0
+×S
+d1
+-invariant.
+We may calculate
+f∗(ω ⊗ω )(v ,...,v )=(ω ⊗ω )((D f ,D f )v ,...,(D f ,D f )v )
+0 1 1 k 0 1 x 0 x 1 1 x 0 x 1 k
+1 (cid:88)
+= sgn(θ)ω (Df v ,...,Df v )ω (Df v ,...,Df v )
+k! 0 0 θ(1) 0 θ(k0) 1 1 θ(k0+1) 1 θ(k)
+θ∈Sk
+=(f∗ω )∧(f∗ω )(v ,...,v )
+0 0 1 1 1 k
+for every v ,...,v ∈Rm. This completes the proof.
+1 k
+Proposition 4.12. Let d ,d ≥ 1 be natural numbers, d := d +d , and let
+0 1 0 1
+U ⊂Rm be an open set. If f :U →A (Rn) are Lipschitz functions such that
+i di
+d(f∗ω)=f∗(dω) weakly for all l-forms ω ∈Ωl(A (Rn)), l≤k (i=0,1), then
+i i di
+d( f ,f ∗ω)= f ,f ∗(dω) weakly for all k-forms ω ∈Ωk(A (Rn)).
+0 1 0 1 d
+(cid:74) (cid:75) (cid:74) (cid:75)
+Proof. Denote f := f ,f , and let ω ∈Ωk(A (Rn)). Let
+0 1 d
+(cid:74) (cid:75)
+(cid:91)
+(ω )⊂ Ωl((Rn)d0)⊗Ωr((Rn)d1)
+j
+r+l=k
+be a sequence such that (ω ) →ω and (dω ) →(dω) for all x∈(Rn)d and
+j x x j x x
+sup max{∥ω ∥ ,∥dω ∥ }<∞. Then
+j j ∞ j ∞
+ω˜ :=P ω →P ω =ω,
+j Sd0 ×Sd1 j Sd0 ×Sd1
+dω˜ =P (dω )→P (dω)=dω
+j Sd0 ×Sd1 j Sd0 ×Sd1
+and sup max{∥ω˜ ∥ ,∥dω˜ ∥ } < ∞, cf. Lemma 4.2. By Lemma 4.11 each ω˜
+j j ∞ j ∞ j
+isasumoftensorproductsω ⊗ω whereω isS -invariantandf∗(ω ⊗ω )=
+0 1 i di 0 1
+(f∗ω )∧(f∗ω ). Together with the assumption that f∗(dω )=d(f∗ω) weakly
+0 0 1 1 i i i
+for S -invariant forms ω, this yields
+di
+f∗(d(ω ⊗ω ))=f∗(dω ⊗ω +(−1)degω0ω ⊗dω )
+0 1 0 1 0 1
+=f∗(dω )∧(f∗ω )+(−1)degω0(f∗ω )∧(f∗(dω ))
+0 0 1 1 0 0 1 1
+=d(f∗ω )∧(f∗ω )+(−1)degω0(f∗ω )∧d(f∗ω )
+0 0 1 1 0 0 1 1
+=d(f∗ω ∧f∗ω )=df∗(ω ⊗ω )
+0 0 1 1 0 1
+weakly. Consequently f∗(dω˜ ) = d(f∗ω˜ ) weakly. Now the pointwise conver-
+j j
+gencef∗ω˜ →f∗ω,f∗(dω˜ )→f∗(dω)togetherwiththedominatedconvergence
+j j
+theorem yield
+(cid:90) (cid:90) (cid:90)
+α∧f∗(dω)= lim α∧f∗(dω˜ )=(−1)k+1 lim dα∧f∗ω˜
+j j
+U j→∞ U j→∞ U
+(cid:90)
+=(−1)k+1 dα∧f∗ω
+U
+for all α∈Ωm−k−1(U). This proves the claim.
+c
+20
+
+[PAGE 21]
+√
+Lemma 4.13. The barycenter map (1.5) is 1/ d-Lipschitz.
+Proof. Let x¯ = x ,...,x ,y¯= y ,...,y ∈ A (Rn). By relabeling we may
+1 d 1 d d
+assume that (cid:74) (cid:75) (cid:74) (cid:75)
+d
+(cid:88)
+d2(x¯,y¯)= |x −y |2.
+A j j
+j
+Denote z =(x −y ,...,x −y )∈(Rn)d and recall that the average satisfies
+1 1 d d
+d d
+(cid:88) (cid:88)
+0≤ ∥z −b(z)∥2 = ∥z ∥2−d∥b(z)∥2.
+j j
+j j
+This yields
+d
+1(cid:88) 1
+∥b(x¯)−b(y¯)∥2 =∥b(z)∥2 ≤ ∥z ∥2 = d (x¯,y¯)2.
+d j d A
+j
+The next proposition gives uniform control of the Lipschitz constants of the
+approximations.
+Proposition 4.14. Let f :U →A (Rn) be L-Lipschitz. Given ε>0, denote
+d
+(cid:16) dist(F ,·)(cid:17)
+F ={x∈U :d (f(x),d b(f(x)) <ε}, η = 1− ε
+ε A (cid:74) (cid:75) ε ε +
+Define f :U →A (Rn) by
+ε d
+f = (1−η )f +η b(f),...,(1−η )f +η b(f) ,
+ε ε 1 ε ε d ε
+(cid:74) (cid:75)
+wheref = f ,...,f . Thenf →f locallyuniformlyandLIP(f )≤(3+2d)L.
+1 d ε ε
+(cid:74) (cid:75)
+Proof. Denote g = b(f)−f and note that f = f +η g ,...,f +η g .
+j j ε 1 ε 1 d ε d
+Observe moreover that (a) η is ε−1-Lipschitz, (b) η(cid:74)| =1, and (c) spt(η )⊂(cid:75)
+ε ε Fε ε
+B(F ,ε)⊂F . We may assume L≥1 so that (c) implies spt(η )⊂F .
+ε (1+L)ε ε 2Lε
+Fix x,y ∈U. For any σ ∈S we have
+d
+d
+(cid:16)(cid:88) (cid:17)1/2
+|f (x)−f (y)+η (x)g (x)−η (y)g (y)|2
+j σ(j) ε j ε σ(j)
+j
+d d
+(cid:16)(cid:88) (cid:17)1/2 (cid:16)(cid:88) (cid:17)1/2
+≤ |f (x)−f (y)|2 + |η (x)g (x)−η (y)g (y)|2
+j σ(j) ε j ε σ(j)
+j j
+If x,y ∈/ F , then |η (x)g (x) − η (y)g (y)| = 0, while if x ∈ F or
+2Lε ε j ε σ(j) 2Lε
+y ∈F , then min{|g (x)|,g (y)}≤2Lε and max{η (x),η (y)}≤1. Conse-
+2Lε j σ(j) ε ε
+quently
+|η (x)g (x)−η (y)g (y)|≤|η (x)−η (y)|2Lε+|g (x)−g (y)|
+ε j ε σ(j) ε ε j σ(j)
+≤2Ld(x,y)+|f (x)−f (y)|+|b(f(x))−b(f(y))|
+j σ(j)
+1
+≤2L|x−y|+ √ d (f(x),f(y))+|f (x)−f (y)|.
+A j σ(j)
+d
+21
+
+[PAGE 22]
+Thus we obtain the estimate
+d d
+(cid:16)(cid:88) (cid:17)1/2 (cid:16)(cid:88) (cid:17)1/2
+|(f ) (x)−(f ) (y)|2 ≤2 |f (x)−f (y)|2
+ε j ε σ(j) j σ(j)
+j j
++2Ld·|x−y|+d (f(x),f(y)).
+A
+Taking infimum over σ ∈S yields
+d
+d (f (x),f (y))≤3d (f(x),f(y))+2Ld|x−y|
+A ε ε A
+≤(3+2d)L|x−y|.
+Itremainstoshowthatf →f locallyuniformlyinU. SinceLIP(f )isbounded
+ε ε
+uniformly in ε, it suffices to prove pointwise convergence. To this end observe
+that
+d
+(cid:16)(cid:88) (cid:17)1/2
+d (f (x),f(x))≤η (x) |f (x)−b(f(x))|2
+A ε ε j
+j
+=η (x)d (f(x),d b(f(x) )≤2Lε.
+ε A
+(cid:74) (cid:75)
+Indeed, if x∈/ F then η (x)=0 and otherwise d (f(x),b(f(x))≤2Lε. This
+2Lε ε A
+completes the proof.
+Proof of Theorem 4.7. We prove the claim by induction on d. For d = 1 the
+result is classical. Suppose d > 1 and that g∗(dω) = d(g∗ω) weakly for any
+locally Lipschitz map g : U′ → A (Rn) from an open set U′ ⊂ Rm with l < d.
+l
+We shall decompose the original map f into sums of locally simpler maps and
+utilize Proposition 4.12.
+Denote F :=f−1(diagA (Rn)) and L=LIP(f). Observe that F is a closed
+d
+set in U, and that f =d b(f) on F.
+Given ε>0, set (cid:74) (cid:75)
+F ={x:d (f(x),b(f(x))<ε} and η (y)=(1−ε−1dist(F ,y))
+ε A ε ε +
+(cid:92)
+as in Proposition 4.14. Recall that F is open and F =F, and that (a) η
+ε ε ε
+ε>0
+is ε−1-Lipschitz, (b) η | =1, and (c) spt(η )⊂B(F ,ε)⊂F . The map
+ε Fε ε ε (1+L)ε
+f :U →A (Rm)
+ε d
+f = (1−η )f +η b(f),...,(1−η )f +η b(f)
+ε ε 1 ε ε d ε
+(cid:74) (cid:75)
+of Proposition 4.14 satisfies the following.
+(0) f is (3+2d)L-Lipschitz;
+ε
+(1) f | =f| and f | =f| ;
+ε F F ε U\F2Lε U\F2Lε
+(2) f =d b(f) on F ;
+ε ε
+(cid:74) (cid:75)
+22
+
+[PAGE 23]
+(3) For each x ∈ U there exists a ball B = B(x,r ) ⊂ U such that has a
+x x
+decomposition f | = f0 ,f1 .
+ε Bx ε,x ε,x
+(cid:74) (cid:75)
+Indeed, (0) follows from Proposition 4.14, and (1)-(2) are immediate conse-
+quences of the definition. We explain (3): given x ∈ U, if x ∈ F , then the
+ε
+claim follows from (2). If x ∈ U \F then in particular x ∈ U \F so that
+ε
+|f (x)−f (x)|>0 for some i,j ∈{1,...,d}. Now for these indices
+i j
+|(f ) (x)−(f ) (x)|=(1−η (x))|f (x)−f (x)|>0.
+ε i ε i ε i j
+By [2, Proposition 1.6] there exists a ball B = B(x,r ) ⊂ U and Lipschitz
+x x
+functionsfi :B →A (Rn)(i=0,1)withd <d,d +d =d,LIP(fi)≤CL
+ε,x x di i 0 1 x
+and f = f0 ,f1 on B .
+ε ε,x ε,x x
+Fix a(cid:74)compact(cid:75)set K ⊂ U, and let {B ,...,B } be a finite cover of
+x1 xM
+{B } where B is as in (3) for each x. Let {φ ,...φ } be a partition of
+x x∈K x 1 M
+unity subordinate to {B ,...,B }. We may express f∗ω and f∗(dω) as
+x1 xM ε ε
+M M
+(cid:88) (cid:88)
+f∗ω = φ f0 ,f1 ∗ω, f∗(dω)= φ f0 ,f1 ∗(dω) on K.
+ε l
+(cid:74)
+ε,xl ε,xl(cid:75) ε l
+(cid:74)
+ε,xl ε,xl(cid:75)
+l l
+Thus for any α∈Ωm−k−1(U) supported in K Proposition 4.12 yields
+(cid:90) M (cid:90) M (cid:90)
+(cid:88) (cid:88)
+dα∧f∗ω = dα∧(φ f0 ,f1 ∗ω)= φ dα∧ f0 ,f1 ∗ω
+ε l
+(cid:74)
+ε,xl ε,xl(cid:75) l
+(cid:74)
+ε,xl ε,xl(cid:75)
+l l
+M (cid:90)
+(cid:88)
+= d(φ α)∧ f0 ,f1 ∗ω
+l
+(cid:74)
+ε,xl ε,xl(cid:75)
+l
+M (cid:90)
+(cid:88)
+=(−1)k+1 φ α∧d( f0 ,f1 ∗ω)
+l
+(cid:74)
+ε,xl ε,xl(cid:75)
+l
+M (cid:90) (cid:90)
+(cid:88)
+=(−1)k+1 φ α∧ f0 ,f1 ∗(dω)=(−1)k+1 α∧f∗ω.
+l
+(cid:74)
+ε,xl ε,xl(cid:75) ε
+l
+The equality in the second line above follows since
+(cid:80)Mφ
+= 1 on K. Since K
+l l
+is arbitrary we obtain
+(cid:90) (cid:90)
+dα∧f∗ω =(−1)k+1 α∧f∗(dω) (4.4)
+ε ε
+U U
+for all α∈Ωm−k−1(U).
+c
+But by (2) we have that f∗γ =f∗γ almost everywhere outside F \F for
+ε 2Lε
+any differential form γ on A (Rn). Together with (0) this yields
+d
+(cid:12)(cid:90) (cid:12)
+(cid:12) β∧(f∗γ−f∗γ)(cid:12)≤C∥β∥ Ldeg(γ)∥γ∥ |F \F|− ε→ → 0 0.
+(cid:12) ε (cid:12) ∞ ∞ 2Lε
+U
+23
+
+[PAGE 24]
+for any β ∈Ωm−deg(γ)(U). Consequently
+c
+(cid:90) (cid:90) (cid:90) (cid:90)
+dα∧f∗ω = lim dα∧f∗ω (4 = .4) (−1)k+1 lim α∧f∗(dω)= α∧f∗(dω)
+ε ε
+U ε→0 U ε→0 U U
+for all α∈Ωm−k−1(U). This completes the proof.
+c
+Proof of Theorem 1.1. Note that under the assumptions in the claim f∗ω ∈
+Lp/k(U, (cid:86)kRm) and f∗(dω) ∈ Lk+ p 1(U, (cid:86)k+1Rm) by Lemma 4.8. By consider-
+loc loc
+ing an exhaustion of U by relatively compact domains, we may assume that U
+is bounded and that f ∈W1,p(U,A (Rn)). In particular f ∈W1,k(U,A (Rn)).
+d d
+By Proposition 2.3, for every λ > 0 there exists an λ-Lipschitz map f :
+λ
+U →A (Rn) with
+d
+(cid:90)
+λp|{f ̸=f }|≤C (|Df|k+|f|k).
+λ
+{f̸=fλ}
+We have that Df = Df almost everywhere outside {f ̸= f }, cf. Proposition
+λ λ
+2.3. Consequently
+(cid:12)(cid:90) (cid:12) (cid:90)
+(cid:12) β∧(f∗ω−f∗ω)(cid:12)≤C∥β∥ (∥f∗ω∥+∥f∗ω∥)
+(cid:12) λ (cid:12) ∞ λ
+{f̸=fλ}
+(cid:90)
+≤C∥β∥ ∥ω∥ (λk+|Df|k)dx
+∞ ∞
+{f̸=fλ}
+(cid:90)
+≤C∥β∥ ∥ω∥ (|Df|k+|f|k) λ − → → ∞ 0.
+∞ ∞
+{f̸=fλ}
+for all β ∈ Ωm−k(U). Similarly (either since k +1 ≤ p or since dω = 0) we
+c
+obtain
+(cid:12)(cid:90) (cid:12)
+(cid:12) α∧(f∗(dω)−f∗(dω))(cid:12)λ − → → ∞ 0.
+(cid:12) λ (cid:12)
+U
+for all α∈Ωm−k−1(U). These identities together with Theorem 4.7 imply
+c
+(cid:90) (cid:90) (cid:90)
+dα∧f∗ω = lim dα∧f∗ω =(−1)k+1 lim α∧f∗(dω)
+λ λ
+U λ→∞ U λ→∞ U
+(cid:90)
+=(−1)k+1 α∧f∗(dω)
+U
+for all α∈Ωm−k−1(U).
+c
+4.3 Proof of Theorem 1.2
+Proof of Theorem 1.2. Thefactthatf ← ∈W1,n(f(Ω),A (Rn)followsfromThe-
+loc d
+orem 3.7 and Corollary 3.8. For every y ∈ f(Ω)\f(B ) we have #f−1(y) = d
+f
+and we can find r >0 such that f−1 :B(y,r)→U (x,r) is a homeomorphism
+f
+24
+
+[PAGE 25]
+for each x ∈ f−1(y). Choose a numbering f−1(y) = {x ,...,x } and denote
+1 d
+U =U (x ,r) and g =f−1 :B(y,r)→U . Then
+j f j j j
+←
+f| = g ,...,g ,
+B(y,r) 1 d
+(cid:74) (cid:75)
+andeachg isaK (f)-quasiconformalmapbetweendomainsinRn,inparticular
+j I
+∥Dg ∥n ≤K Jg =K ⋆g∗(dx).
+j I j I j
+Observe that f ←∗ω = (cid:80)dg∗(dx) and |Df ← |2 = (cid:80)d∥Dg ∥2 a.e. on B(y,r). Con-
+j j j j
+sequently ⋆f
+←∗ω
+=
+(cid:80)dJg
+, and thus
+j j
+d d
+|Df ← |n = (cid:16)(cid:88) ∥Dg ∥2 (cid:17)n/2 ≤dn/2−1 (cid:88) ∥Dg ∥n
+j j
+j j
+d
+≤K dn/2−1 (cid:88) Jg =dn/2−1K ⋆f ←∗ω
+I j I
+j
+a.e. in B(y,r). Since |f(B )| = 0 by [23, Chapter II, Proposition 4.14], the
+f
+inequality holds a.e. on f(Ω) as claimed.
+WefinishthissectionbyprovidingaproofofCorollary1.3. Infact,Corollary
+1.3followsimmediatelyfromLemma4.13andthefollowinghigherintegrability
+← ←
+result for f. Indeed, the generalized inverse g of f is simply g =b◦f.
+Theorem 4.15. If f :Ω→Rn is a non-constant quasiregular map of degree d,
+then there exists p>n such that f ← ∈W1,p(f(Ω),A (Ω)).
+loc d
+Proof. The proof is identical to Lemma 6.1, Lemma 6.2 and Proposition 6.3 in
+[18]. The only place a minor argument is needed is at the beginning of Lemma
+6.1, where it is stated that ω = dτ for a suitable (n−1)-form τ. We need to
+ensure that τ can be chosen S -invariant. But this follows from Lemma 4.2:
+d
+ω = P ω = d(P τ), and τ′ = P τ is S -invariant. The rest of the proof(s)
+Sd Sd Sd d
+proceed exactly as in [18]. Note that d(f∗τ′)=f∗ω (a fact needed in the proof
+in [18]) holds by Theorem 1.1.
+5 Multivalued inverse of QR map as a QC map
+Throughout this section we assume that f : Ω → Rn is a proper quasiregular
+map of degree d. The main result of this section is the geometric quasiconfor-
+mality of the multi-valued inverse onto its image, Theorem 1.4, whose proof is
+presented in Section 5.2.
+25
+
+[PAGE 26]
+5.1 Image of multivalued inverse
+←
+Consider the space Ω := f(f(Ω)) equipped with the metric d from A (Ω).
+f A d
+We moreover equip Ω with its Hausdorff n-measure Hn. Since f ← :f(Ω)→Ω
+f f
+is a homeomorphism, Ω is an open n-manifold. Moreover, Hn is locally finite
+f
+by the area-formula.
+Lemma 5.1. Let Hn be the Hausdorff n-measure on Ω . Then
+f
+(i) Ω is n-rectifiable;
+f
+(ii) Hn is locally finite;
+(iii) Hn(f ← (f(B )))=0;
+f
+Proof. All three claims follow from Proposition 3.9.
+Next, we establish the upper Ahlfors n-regularity of the Hausdorff measure
+on Ω .
+f
+Proposition 5.2. For any compact set K ⊂Ω there exists r >0 such that
+f K
+Hn(B (z,r))≤ω dn/2K K rn, z ∈K, r <r .
+Ωf n I O K
+Proof. For any z ∈K, let r >0 be such that
+z
+(f ← ◦f)−1B(z,r)= (cid:91) U← (x,r)
+f◦f
+←
+x∈(f◦f)−1(z)
+and U← (x,r) is a normal neighbourhood of x for each x ∈ (f ← ◦f)−1(z). Let
+f◦f
+r be the Lebesgue number of the cover {B(z,r )} . For any z ∈ K there
+K z z∈K
+exists z ∈K such that B(z,r)⊂B(z ,r ) for r <r . Note that
+0 0 z0 K
+U← (x,r)⊂B(x,r), x∈(f ← ◦f)−1(z).
+f◦f
+Indeed, for any y ∈U (x,r) we have
+F◦f
+← ← ←
+|y−x|≤d(f(f(y)),Ff(f(x))=d(f ◦f(y),z)<r.
+Now the area formula (3.6) yields
+(cid:90) (cid:90)
+Hn(B(z,r))= Jf ← dy ≤K K (f (|Df|−2))n/2dy
+I O ∗
+← ←
+f−1B(z,r) f−1B(z,r)
+(cid:90)
+≤dn/2−1K K f (|Df|−n)dy
+I O ∗
+←
+f−1B(z,r)
+(cid:90)
+=dn/2−1K K |Df|−nJfdx
+I O
+←
+f−1(f−1B(z,r))
+(cid:88) (cid:90) Jf ←
+=dn/2−1K K dx
+I O |Df|n
+← U← (x,r)
+x∈(f◦f)−1(z) f◦f
+(cid:88)
+≤dn/2−1K K |B(x,r)|≤ω dn/2K K rn.
+I O n I O
+←
+x∈(f◦f)−1(z)
+26
+
+[PAGE 27]
+Remark 5.3. Using Proposition 3.4 (or arguing along the lines in the proof
+above of Proposition 5.2) we can obtain the lower bound
+1 (cid:88)
+Hn(B(z,r))≥ K d |U f ← ◦f (x,r)|, z ∈K, r <r K .
+O ←
+x∈(f◦f)−1(z)
+|U← (x,r)|
+A lower bound for f◦f , together with the LLC-property, would imply a
+rn
+local (1,1)-Poincar´e inequality for Ω by a deep result of Semmes [24].
+f
+In the absence of the lower bound we instead establish, in the next proposi-
+tion, an infinitesimal n-Poincar´e inequality for Ω . This is a weaker qualitative
+f
+notioncomparedtop-Poincar´einequalities,butitissufficientinordertoobtain
+the geometric quasiconformality of the multi-valued inverse.
+A metric measure space X = (X,d,µ) is said to satisfy an infinitesimal
+p-Poincar´e inequality (p-PI for short), if
+|Dg| =Lipg µ-a.e. on X (5.1)
+p
+for every g ∈ LIP(X). Here |Dg| denotes the minimal p-weak upper gradient
+p
+of g.
+Proposition 5.4. The space Ω = (Ω ,d ,Hn) satisfies (5.1) with p = n for
+f f A
+every h∈LIP(Ω ).
+f
+Inparticular,Ω isann-dimensionaldifferentiabilityspace,cf. [14,Theorem
+f
+1.1].
+Intheproofweusetheterminologyandtechniquesfrom[3]. Sincetheseare
+used only in this proof we do not recall them here but refer the reader instead
+to [3].
+←
+Proof. The map F = f ◦f : Ω → Ω is a proper branched cover of degree d.
+f
+It is almost everywhere metrically differentiable and satisfies Lusin’s properies
+(N) and (N−1). Moreover F also satisfies the modulus inequality
+Mod Γ≤CMod F(Γ)
+n n
+for path families in Ω, cf. Proposition 5.6 and [12, Lemma 3.6].
+By Lemma 5.1 we have that Hn(F(B )) = 0. For every z ∈ Ω \F(B )
+f 0 f f
+there is r > 0 so that F = F| : U (x ,r) → B(z ,r) =: B is an
+0 UF(x0,r) F 0 0 0
+analytically quasiconformal homeomorphism for every x ∈ F−1(z ). Since
+0 0
+d (F (y),F (y′)) ≥ |y −y′| we obtain that F−1 : B → U := U (x ,r) is
+A x x 0 0 0 F 0
+1-Lipschitz.
+We claim that (B ,F−1) is both a Cheeger chart and an n-weak chart.
+0 0
+Since F is metrically differentiable everywhere and has (N) and (N−1), it is
+0
+27
+
+[PAGE 28]
+not difficult to see that (B ,F ) is a Cheeger chart.1 It also follows that, if
+0 0
+(B ,F ) is n-independent (in the sense of [3]) then it is maximal, and thus an
+0 0
+n-weak chart.
+Observe that, for Mod -a.e. γ in Ω we have
+n
+|(F ◦γ)′|=md F (γ′) a.e. t. (5.2)
+0 t γt 0 t
+Let Γ be the Mod -null path family where (5.2) fails. Given ξ ∈ (Rn)∗ with
+0 n
+norm 1 and v ∈ Sn−1 such ξ(v) = 1, let Γ be the path family of curves in U
+v 0
+with γ′ =v. Then 0<Mod (Γ \Γ )≤CMod F(Γ \Γ ) and, for Mod -a.e.
+t n v 0 n v 0 n
+curve γ in F(Γ \Γ ), we have
+v 0
+|γ′|=md F (v), (F−1◦γ)′ =v a.e. t.
+t F
+0
+−1(γt) 0 0 t
+Thus
+ξ((F−1◦γ)′) 1 1
+0 t = ≥ .
+|γ′| md F (v) |DF |(F−1(γ ))
+t F
+0
+−1(γt) 0 0 0 t
+This implies
+1
+|D(ξ◦F−1)| (x)≥ a.e. x∈B .
+0 n |DF |(F−1(x)) 0
+0 0
+ConsequentlyF−1 isn-independentinB , completingtheproofthat(B ,F−1)
+0 0 0 0
+is a n-weak chart.
+Nowsince(B ,F−1)isann-dimensionalCheegerchartandn-weakchart,it
+0 0
+followsfrom[3,Theorem1.11]and[14,Theorem1.3]thatLipg =|Dg| Hn-a.e.
+n
+on Ω for any g ∈LIP(Ω ). This completes the proof.
+f f
+5.2 Quasiconformality of multi-valued inverse
+← ←
+It is not difficult to show that f is metrically quasiconformal, i.e. H(f,x)≤H
+L←(x,r)
+for all x∈f(Ω), where H(f ← ,x)=limsup f and
+r→0
+l←(x,r)
+f
+← ←
+L
+f
+←(x,r)=sup{d
+A
+(f(x),f(y)): d(x,y)≤r}
+← ←
+l
+f
+←(x,r)=sup{d
+A
+(f(x),f(y)): d(x,y)≥r}.
+In fact we have the following.
+←
+Proposition 5.5. The multi-valued inverse f of f satisfies, for small r >0:
+(cid:88)
+H
+f
+←(y,r)2 ≤ H
+f
+∗(x,r)2, y ∈f(Ω).
+x∈f−1(y)
+1Indeed, a direct calculation yields that (B0,F
+0
+−1) is a weak Cheeger chart. Since B0 is
+open,itfollowsthat(B0,F
+0
+−1)isaCheegerchart. See[12]fortheterminology.
+28
+
+[PAGE 29]
+L∗(x,r)
+Here H∗(f,x)=limsup f and
+l∗(x,r)
+r→0 f
+L∗(x,r)=sup{d (f ← (x),f ← (y)): y ∈U (x,r)}
+f A f
+l∗(x,r)=sup{d (f ← (x),f ← (y)): y ∈∂U (x,r)}.
+f A f
+Proof. Denote f−1(y) = {x ,...,x } where ι(f,x )+···+ι(f,x ) = d. Let
+1 m 1 m
+r be small enough so that f−1B(y,r) = (cid:83)mU (x ,r) and U := U (x ,r) is
+j f j j f j
+a normal domain of x , j = 1,...,m. For z ∈ B(y,r) we have f−1(z) =
+j
+(cid:83)mf−1(z)∩U
+and
+j j
+m m
+d2(f ← (y),f ← (z))= (cid:88) (cid:88) |x −x′|2 ≤ (cid:88) ι(f,x )L∗(x ,r)2.
+A j j f j
+j x′∈f−1(z)∩Uj j
+This implies L
+f
+←(y,r)2 ≤f
+∗
+L∗
+f
+(·,r)(y). Similarly, for z ∈∂B(y,r),
+m m
+d2(f ← (y),f ← (z))= (cid:88) (cid:88) |x −x′|2 ≥ (cid:88) ι(f,x )l∗(x ,r)2,
+A j j f j
+j x′∈f−1(z)∩Uj j
+implying l
+f
+←(y,r)2 ≥f
+∗
+(l
+f
+∗(·,r)2). Together these estimates yield the claim.
+←
+The next proposition states that f is analytically quasiconformal.
+←
+Proposition 5.6. The multi-valued inverse f : f(Ω) → Ω of f is an analyti-
+f
+cally quasiconformal homeomorphism, i.e.
+←
+Mod Γ≤K K Mod f(Γ)
+n I O n
+for every path family Γ in f(Ω). Moreover
+(f (|Df|−2))n/2 ≤Jf ← ≤K K (f (|Df|−2))n/2 almost everywhere. (5.3)
+∗ I O ∗
+Proof. Denote H(y):=(f (|Df|−2))1/2 and observe that
+∗
+← ←
+lim d A (f(y+hv),f(y)) =md f ← (v) a.e. y ∈f(Ω)
+h→0 |h| y
+for each v ∈ Sn−1. By considering the family Γ = {γ ⊂ f(Ω) : γ′ = v}, it
+v
+follows from a Fubini type argument and Theorem 3.7 that
+H(y)≤md f ← (v)≤(K K )1/nH(y) for all v ∈Sn−1. (5.4)
+y I O
+This implies (5.3). The remaining claim follows from (5.4). Let Γ be a path
+←
+family in f(Ω) and let ρ be admissible for f(Γ). If Γ is the exceptional family
+0
+in Theorem 3.7 then Mod Γ =0 and, for any γ ∈Γ\Γ we have
+v 0 1
+(cid:90) (cid:90) 1 (cid:90) 1
+1≤ ρds= ρ(f ← (γ ))|(f ← ◦γ)′|dt≤(K K )1/n ρ◦f ← (γ )H(γ )|γ′|dt
+← t t I O t t t
+f◦γ 0 0
+(cid:90)
+=(K K )1/n (ρ◦f ← )·Hds.
+I O
+γ
+29
+
+[PAGE 30]
+Thus (K K )1/n(ρ◦f ← )H is admissible for Γ\Γ implying
+I O 0
+(cid:90)
+Mod Γ=Mod Γ\Γ ≤K K ρn◦f ← Hndy
+n n 0 I O
+f(Ω)
+(cid:90) (cid:90)
+≤K K ρn◦f ← Jf ← dy =K K ρndHn.
+I O I O
+f(Ω) Ωf
+←
+Taking infimum over ρ yields Mod Γ ≤ K K Mod f(Γ) and completes the
+n I O n
+proof.
+Theotherinequalityrequiresmorework. Itisbasedonthefollowingpropo-
+sition and an induction argument involving a similar approximation as in the
+proof of Theorem 4.7.
+Proposition 5.7. Let h : X → Y be a homeomorphism in N1,n(X,Y) with
+loc
+|Dh|n ≤ K Jh and Lusin’s property (N) between n-rectifiable spaces satisfying
+the infinitesimal n-PI. If h−1 ∈ N1,n(Y,X) and h−1 has Lusin’s property (N),
+loc
+then |D(h−1)|n ≤KJ(h−1).
+Proof. For a Sobolev map f ∈ N1,n(Z,W) with Lusin’s properties (N) and
+(N−1)betweenn-rectifiablespacessatisfyingtheinfinitesimaln-PI,theminimal
+upper gradient |Df| of f coincides Hn-a.e. x∈Z with ∥D f∥ , where D f is
+x op x
+theapproximatedifferentialoff atx,andthevolumeJacobianof[27]coincides
+with Jf = J(D f). Thus the inequality |Df|n ≤ K Jf is equivalent with the
+x
+modulus inequality
+Mod Γ≤KMod f(Γ)
+n n
+for path families Γ in X.
+Now, by rectifiability and the infinitesimal Poincar´e inequality we have that
+Gigli’s co-tangent module Ln(T∗Z) coincides with the n-integrable sections
+Γ (T∗Z) of the co-tangent bundle given by the rectifiable atlas, cf. [14, Theo-
+n
+rems 1.2 and 1.3], Z = X,Y. The claim now follows from [12, Theorem 3.13].
+Indeed, Using the above identification (and the fact that h has Lusin’s proper-
+ties (N) and (N−1) we have that the pull-back operator h∗ constructed in [12,
+Theorem 3.4] coincides with (Dh)∗ : T∗Y → T∗X, where Dh : TX → TY is
+the bundle map given by the a.e. defined approximate differential of h. Since
+∥Dh∥ ≤KJ(Dh),
+op
+(Dh)∗ is an isomorphism, proving condition (i) in [12, Theorem 3.13], while
+condition (ii) in [12, Theorem 3.13] is satisfied since h−1 ∈N1,p(Y,X).
+loc
+Theorem 5.8. If f :Ω→Rn is a quasiregular map of finite degree d>0, then
+the multi-valued inverse satisfies f ←−1 ∈N1,n(Ω ,Rn) and
+loc f
+|Df ←−1|≤ (K I K O )1/n , |Df ←−1|n ≤K K J(f ←−1).
+← I O
+H ◦f−1
+Here
+H(y):=(f (|Df|−2)(y))1/2, y ∈f(Ω).
+∗
+30
+
+[PAGE 31]
+Proof. Wewillprovetheclaimbyinductiononthedegreeoff. DenotebyI(k)
+the induction hypothesis: f ←−1 ∈ N1,n(U ,Rn) and |Df ←−1| ≤ C(f) for every
+loc f H◦f ← −1
+quasiregular map f : U → Rn of degree ≤ k from an open set U ⊂ Rn, where
+C(f)=(K (f)K (f))1/n. When k =1, the claim is classical. Indeed, a locally
+I O
+homeomorphic quasiregular map is quasiconformal [23, Chapter III, Corollary
+3.8], and its inverse is quasiconformal with the correct bound [23, Chapter II,
+Corollary 6.5]. Thus I(1) holds.
+Suppose now that I(k) holds for some k ∈ N. We will prove that I(k+1)
+holds. Let d = k +1 and let f : Ω → Rn be a quasiregular map of degree
+d. Set A = Ω ∩diagA (Ω) and note that, for all z ∈ Ω \A there exists
+f d 0 f
+x ∈(f ← ◦f)−1(z ) and r > such that ι(f,x )<d and the map
+0 0 0 0
+f 0 :=f| U← (x0,r0) :U f ← ◦f (x 0 ,r 0 )→F−1B(z 0 ,r 0 )
+f◦f
+is a quasiregular map of degree ≤k. Denote U 0 =U f ← ◦f (x 0 ,r 0 ), B 0 =B(z 0 ,r 0 ),
+f ← :F−1B →Ω (the multivalued inverse of f ), and H = (cid:0) f (|Df |−2))1/2.
+0 0 f0 0 0 0∗ 0
+By induction hypothesis f ←−1 ∈N1,n((U ) ,Rn) and
+0 loc 0 f0
+|Df ←−1|≤ C(f 0 ) .
+0
+H ◦f
+←−1
+0 0
+By Proposition 5.7 we have that f ←−1 : (U ) → F−1B is analytically
+0 0 f0 0
+quasiconformal. Thus f
+←
+◦f
+←−1
+: (U ) → B and P := (f
+←
+◦f
+←−1)−1
+: B →
+0 0 f0 0 0 0 0
+(U ) are analytically quasiconformal (again by Proposition 5.7, since P is 1-
+0 f0 0
+Lipschitz). Thusf
+←−1|
+=f
+←−1◦P
+isanalyticallyquasiconformalandmoreover
+B0 0 0
+|Df
+←−1|=|D(f ←−1◦P
+)|≤|Df
+←−1|◦P
+|DP |
+0 0 0 0 0
+C(f ) H ◦f
+←−1
+C(f)
+≤ 0 ·C(f) 0 = on B .
+← ← ← 0
+H ◦f−1 C(f )H ◦f−1 H ◦f−1
+0 0
+Byrepeatingthisargumentforallpointsz ∈Ω \Aitfollowsthatf
+←−1|
+∈
+0 f Ωf\A
+N1,n(Ω \A,Rn) with
+loc f
+|Df
+←−1|≤ C(f)
+a.e. on Ω \A. (5.5)
+← f
+H ◦f−1
+Fix a smooth function φ:R→[0,1] such that φ=1 in a neighbourhood of
+0, sptφ⊂(−1,1) and LIP(φ)≤2. For each ε>0 set
+G :=φ
+(cid:16)f ◦b−f
+←−1(cid:17)
+f ◦b+
+(cid:16)
+1−φ
+(cid:16)f ◦b−f
+←−1(cid:17)(cid:17)
+f
+←−1.
+ε ε ε
+Note that G = f ◦b in a neighbourhood of A, G = f
+←−1
+in Ω \B(A,ε), and
+ε ε f
+G ∈N1,n(Ω ,Rn).2
+ε loc f
+2Indeed,forallpointsinB(A,ε)\A,Gε isacompositionofmapsinN1,n.
+31
+
+[PAGE 32]
+Writing G =f ←−1+φ (cid:16) f◦b−f ←−1 (cid:17) (f ◦b−f ←−1) we have
+ε ε
+|DG |≤|Df ←−1|+|f ◦b−f ←−1| (cid:12) (cid:12)Dφ◦ (cid:16)f ◦b−f
+←−1(cid:17)(cid:12)
+(cid:12)
+ε (cid:12) ε (cid:12)
++φ
+(cid:16)f ◦b−f
+←−1(cid:17)
+|D(f ◦b−f
+←−1)|
+ε
+≤|Df
+←−1|+|f
+◦b−f
+←−1|·2χ (cid:16)f ◦b−f
+←−1(cid:17)|D(f
+◦b−f
+←−1)|
+(−1,1) ε ε
++φ
+(cid:16)f ◦b−f
+←−1(cid:17)
+|D(f ◦b−f
+←−1)|
+ε
+≤|Df
+←−1|+3|D(f
+◦b−f
+←−1)|.
+Moreover
+G −f
+←−1
+=φ
+(cid:16)f ◦b−f
+←−1(cid:17)
+(f ◦b−f
+←−1)
+ε ε
+which converges to 0 locally uniformly. Together with the uniform bound
+|DG | ≤ |Df
+←−1|
++ 3|D(f ◦ b − f
+←−1)|
+(independent of ε), this implies that
+ε
+f ←−1 ∈N1,n(Ω ,Rn). Since Hn(A)=0, (5.5) implies the bound on of the min-
+loc f
+imal upper gradient in the claim. The inequality |Df
+←−1|n
+≤ K K J(f
+←−1)
+fol-
+I O
+lowsfromProposition5.7. Thiscompletestheinductionstepandtheproof.
+We close the paper with the proof of Theorem 1.4.
+Proof of Theorem 1.4. The first claim (1) is contained in Lemma 5.1, Propo-
+sition 5.2 and Proposition 5.4. Indeed, n-rectifiability follows from the fact
+that Ω is the image of a Sobolev map from an open set in Rn with property
+f
+(N), upperAhlforsn-regularityprovedinProposition5.2, andtheinfinitesimal
+Poincar´e inequality in Proposition 5.4.
+Thesecondclaim(2)followsbycombiningProposition5.6andTheorem5.8.
+Indeed,theanalyticquasiconformalityoftheinversef
+←−1,givenbyTheorem5.8,
+is equivalent with the modulus inequality
+←
+Mod f(Γ)≤K K Mod Γ
+n I O n
+for path families in f(Ω).
+References
+[1] FrederickJ.AlmgrenJr. Almgren’s big regularity paper, volume1ofWorld
+Scientific Monograph Series in Mathematics. World Scientific Publishing
+Co., Inc., River Edge, NJ, 2000. Q-valued functions minimizing Dirichlet’s
+integral and the regularity of area-minimizing rectifiable currents up to
+codimension 2, With a preface by Jean E. Taylor and Vladimir Scheffer.
+32
+
+[PAGE 33]
+[2] Camillo De Lellis and Emanuele Nunzio Spadaro. Q-valued functions re-
+visited. Mem. Amer. Math. Soc., 211(991):vi+79, 2011.
+[3] Sylvester Eriksson-Bique and Elefterios Soultanis. Curvewise characteriza-
+tions of minimal upper gradients and the construction of a Sobolev differ-
+ential. Anal. PDE, 17(2):455–498, 2024.
+[4] E. E. Floyd. Some characterizations of interior maps. Ann. of Math. (2),
+51:571–575, 1950.
+[5] M. Gromov. Pseudo holomorphic curves in symplectic manifolds. Invent.
+Math., 82(2):307–347, 1985.
+[6] AllenHatcher.Algebraictopology.CambridgeUniversityPress,Cambridge,
+2002.
+[7] Susanna Heikkil¨a, Pekka Pankka, and Eden Prywes. Quasiregular curves
+of small distortion in product manifolds. J. Geom. Anal., 33(1):Paper No.
+1, 44, 2023.
+[8] Juha Heinonen and Stephen Keith. Flat forms, bi-Lipschitz parameteri-
+zations, and smoothability of manifolds. Publ. Math. Inst. Hautes E´tudes
+Sci., (113):1–37, 2011.
+[9] Juha Heinonen, Tero Kilpel¨ainen, and Olli Martio. Nonlinear potential
+theory of degenerate elliptic equations. Dover Publications, Inc., Mineola,
+NY, 2006. Unabridged republication of the 1993 original.
+[10] Juha Heinonen and Pekka Koskela. Quasiconformal maps in metric spaces
+with controlled geometry. Acta Math., 181(1):1–61, 1998.
+[11] Juha Heinonen, Pekka Koskela, Nageswari Shanmugalingam, and
+Jeremy T. Tyson. Sobolev classes of Banach space-valued functions and
+quasiconformal mappings. J. Anal. Math., 85:87–139, 2001.
+[12] Toni Ikonen, Danka Luˇci´c, and Enrico Pasqualetto. Pullback of a quasi-
+conformalmapbetweenarbitrarymetricmeasurespaces. Illinois J. Math.,
+68(1):137–165, 2024.
+[13] Toni Ikonen and Pekka Pankka. Liouville’s theorem in calibrated geome-
+tries. arxiv: 2410.02722, 2024.
+[14] Toni Ikonen, Enrico Pasqualetto, and Elefterios Soultanis. Abstract and
+concretetangentmodulesonLipschitzdifferentiabilityspaces. Proc.Amer.
+Math. Soc., 150(1):327–343, 2022.
+[15] Tadeusz Iwaniec, Gregory C. Verchota, and Andrew L. Vogel. The failure
+ofrank-oneconnections. Arch. Ration. Mech. Anal., 163(2):125–169, 2002.
+33
+
+[PAGE 34]
+[16] M. B. Karmanova. Area and co-area formulas for mappings of the Sobolev
+classes with values in a metric space. Sibirsk. Mat. Zh., 48(4):778–788,
+2007.
+[17] Rami Luisto. A characterization of BLD-mappings between metric spaces.
+J. Geom. Anal., 27(3):2081–2097, 2017.
+[18] Jani Onninen and Pekka Pankka. Quasiregular curves: H¨older continuity
+andhigherintegrability.ComplexAnal.Synerg.,7(3):PaperNo.26,9,2021.
+[19] Jani Onninen and Kai Rajala. Quasiregular mappings to generalized man-
+ifolds. J. Anal. Math., 109:33–79, 2009.
+[20] Pekka Pankka. Quasiregular curves. Ann. Acad. Sci. Fenn. Math.,
+45(2):975–990, 2020.
+[21] PekkaPankkaandElefteriosSoultanis.Pull-backofmetriccurrentsandho-
+mological boundedness of BLD-elliptic spaces. Anal. Geom. Metr. Spaces,
+7(1):212–249, 2019.
+[22] Ju.G.Reˇsetnjak. Spatialmappingswithboundeddistortion. Sibirsk. Mat.
+Zˇ., 8:629–658, 1967.
+[23] SeppoRickman.Quasiregularmappings,volume26ofErgebnissederMath-
+ematik und ihrer Grenzgebiete (3) [Results in Mathematics and Related
+Areas (3)]. Springer-Verlag, Berlin, 1993.
+[24] S. Semmes. Finding curves on general spaces through quantitative topol-
+ogy, with applications to Sobolev and Poincar´e inequalities. Selecta Math.
+(N.S.), 2(2):155–295, 1996.
+[25] JussiV¨ais¨al¨a. Discreteopenmappingsonmanifolds. Ann.Acad.Sci.Fenn.
+Ser. A I No., 392:10, 1966.
+[26] JussiV¨ais¨al¨a.Lecturesonn-dimensionalquasiconformalmappings.Lecture
+Notes in Mathematics, Vol. 229. Springer-Verlag, Berlin-New York, 1971.
+[27] Marshall Williams. Geometric and analytic quasiconformality in metric
+measure spaces. Proc. Amer. Math. Soc., 140(4):1251–1266, 2012.
+34

@@ -34,7 +34,7 @@ def load_embeddings_mapping(path="indices/texts.pkl"):
 if __name__ == "__main__":
     # small CLI: reads indices/chunk_texts.txt and builds embeddings/index
     txts = []
-    p = Path("indices/chunk_texts.txt")
+    p = Path("indices/chunk_texts.txt") 
     if not p.exists():
         raise RuntimeError("Run src/chunking.py first to produce indices/chunk_texts.txt")
     raw = p.read_text(encoding="utf-8").split("<<CHUNK_DELIM>>")

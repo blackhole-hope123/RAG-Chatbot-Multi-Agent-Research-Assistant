@@ -1,0 +1,5017 @@
+[PAGE 1]
+FROM DISCRETE ITERATION IN THE UNIT DISC TO
+CONTINUOUS SEMIGROUPS OF HOLOMORPHIC FUNCTIONS
+ARGYRIOSCHRISTODOULOUANDKONSTANTINOSZARVALIS
+Abstract. The main goal of this article is to bring together the theories of
+holomorphic iteration in the unit disc and semigroups of holomorphic func-
+tions. We develop a technique that allows us to partially embed the orbit of
+a holomorphic self-map f of the disc, into a semigroup which captures the
+asymptoticbehaviouroftheorbit. Thisextendsthesemigroup-ficationproce-
+dure introduced by Bracci and Roth to non-univalent functions. We use our
+techniqueinordertoobtainsharpestimatesfortheratewithwhichtheorbits
+of f converge to the attracting fixed point; a fundamental, yet underdevel-
+oped, concept in discrete iteration. Moreover, our semigroup-fication allows
+ustoevaluatetheslopeoftheorbitsoff,andprovethattheybehavesimilarly
+toquasi-geodesiccurvespreciselywhentheyconvergenon-tangentially.
+Contents
+1. Introduction 1
+2. Preliminaries 7
+3. Holomorphic dynamics 10
+4. Hyperbolic geometry 12
+5. Internally tangent simply connected domains 17
+6. Fundamental domain and semigroup-fication 23
+7. Embedding orbits into trajectories 29
+8. Rates of convergence 34
+9. Composition operators 44
+Acknowledgments 46
+References 46
+1. Introduction
+One of the most prominent results on the topic of holomorphic iteration in the
+unitdiscDofthecomplexplaneisthefamousDenjoy–WolffTheorem,whichstates
+thattheiteratesofaholomorphicself-mapf ofDconvergetoauniquepointτ D,
+∈
+whenever f is not conjugate to a Euclidean rotation. This result, however, does
+not provide any information on the manner in which the iterates approach the
+Denjoy–Wolff point τ. Decipheringtheprecisenatureofthisconvergencehasbeen
+2020 Mathematics Subject Classification. Primary: 30D05,37F44;Secondary: 30C45,30D40,
+30F45.
+Key words and phrases. Holomorphic iteration; semigroup of holomorphic functions; rate of
+convergence;fundamentaldomain;Koenigsfunction.
+1
+5202
+voN
+42
+]VC.htam[
+1v22091.1152:viXra
+
+[PAGE 2]
+2 A.CHRISTODOULOUANDK.ZARVALIS
+the topic of research for several decades [2,3,14,21,23,25,26,39]; yet many of its
+elements remain unclear.
+On the other hand, in the theory of semigroups of holomorphic functions—
+another branch of holomorphic dynamics—the asymptotic behaviour of the trajec-
+tories of a semigroup is very well-understood. This is the culmination of almost
+fivedecadesofresearchandnumerousinfluentialarticles,suchas[6,7,11,15,18,19,
+24,36], to name a few.
+This article aims at bringing together these two aspects of holomorphic dynam-
+ics of the unit disc, by developing a technique that allows us to partially embed
+the orbits of any holomorphic self-map of D into a trajectory of a semigroup of
+holomorphic functions. This enables us to draw from the large pool of results and
+techniques present in the theory of semigroups in order to evaluate the slope and
+therateatwhichtheiteratesoftheself-mapapproachtheDenjoy–Wolffpoint;two
+fundamental concepts in iteration theory. This technique is inspired by, and is in
+fact an extension of, a remarkable “semigroup-fication” result obtained recently by
+Bracci and Roth [22].
+To formally state our results, we start by defining the iterates of a holomorphic
+function f: D D as the n-fold compositions fn :=f f f, for n N. We
+→ ◦ ◦···◦ ∈
+also write f0 = IdD. By the Denjoy–Wolff Theorem, if f does not have any fixed
+points in D, there exists a unique τ ∂D such that fn(z) converges to τ for all
+∈ { }
+z D. We say that such a holomorphic map f is non-elliptic and the point τ is
+∈
+called its Denjoy–Wolff point.
+An important tool in iteration theory of the unit disc is the “linearisation” of
+non-ellipticmaps,describedasfollows. AdomainΩ Ciscalledstarlikeatinfinity
+⊆
+if Ω+t Ω for all t 0. Similarly, Ω is called asymptotically starlike at infinity
+⊆ ≥ (cid:83)
+if Ω+1 Ω and the domain Ω(cid:101) := ∞ (Ω n) is starlike at infinity. For any
+⊆ n=1 −
+non-elliptic f: D D, there exist a domain Ω asymptotically starlike at infinity
+→
+and an onto holomorphic map h: D Ω so that h f = h+1, called a Koenigs
+→ ◦
+domain and a Koenigs function for f, respectively. Both Ω and h are unique up
+to translation, and there are essentially only three possibilities for the domain Ω(cid:101),
+that determine the type of f: if Ω(cid:101) is a horizontal strip, f is called hyperbolic; if Ω(cid:101)
+is a horizontal half-plane, f is called parabolic of positive hyperbolic step; and if Ω(cid:101)
+is the complex plane, f is called parabolic of zero hyperbolic step.
+ThetheorysurroundingtheKoenigsdomainandKoenigsfunctionistheproduct
+oftheworkofValiron[41],Pommerenke[39],BakerandPommerenke[3]andCowen
+[29] (see also [2]). The article [29], in particular, proves the existence of domains
+on which a self-map of the disc is well-behaved, that are key to our analysis. A
+simply connected domain U D is called a fundamental domain of a holomorphic
+map f: D → D if f is univa ⊆ lent on U, f(U) ⊆ U, and (cid:83) n N f − n(U) = D, where
+f n(U) denotes the preimage of U under the iterate fn. ∈
+−
+Our first step in the semigroup-fication of a non-elliptic map f is to find a
+fundamental domain of f that interacts particularly well with a Koenigs function
+of f, and whose hyperbolic geometry is comparable with the hyperbolic geometry
+ofDclosetotheDenjoy–Wolffpoint. Todescribethis,weequipadomainD,whose
+complementC Dcontainsatleasttwopoints,withthehyperbolicdistanced
+D
+(, )
+\ · ·
+induced by the hyperbolic metric λ (z)dz (see Section 4 for details).
+D
+| |
+
+[PAGE 3]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 3
+TheoremA. Letf: D Dbeanon-ellipticmapwithDenjoy–Wolffpointτ ∂D,
+→ ∈
+Koenigs function h and Koenigs domain Ω. There exists a fundamental domain
+V D of f such that h is univalent on V, h(V) is starlike at infinity and
+⊆
+(cid:91) (cid:91)
+(1.1) (h(V) t)= (Ω n).
+− −
+t 0 n N
+≥ ∈
+When f is hyperbolic or parabolic of zero hyperbolic step, any sequence z n D
+{ } ⊆
+converging non-tangentially to τ is eventually contained in V, and
+λD(z
+n
+)
+(1.2) lim =1.
+n → + ∞ λ V (z n )
+Using Theorem A as our basis, we can define ϕ t (z) := h
+|
+−V 1(h
+|
+V (z)+t) for any
+z V andallt 0. SincehisunivalentonV andh(V)isstarlikeatinfinity,(ϕ )is
+t
+∈ ≥
+awell-definedsemigroupofholomorphicfunctionsinV (i.e. afamilyofcommuting
+holomorphic maps ϕ : V V which is continuous with respect to t 0 and such
+t
+→ ≥
+thatϕ =Id ). Thus,therestrictionoff inV canbeembeddedintothesemigroup
+0 V
+(ϕ ), which we call the semigroup-fication of f in V.
+t
+Since the linearisation and the type of a semigroup are defined similarly to the
+case of self-maps (see Section 3), we can use (1.1) to show that f and (ϕ ) have
+t
+the same type. Moreover, the limit (1.2) in Theorem A allows us to show that,
+in many cases, the hyperbolic distances dD and d
+V
+are Lipschitz equivalent close
+to the Denjoy–Wolff point of f. This equivalence, along with the fact that V is a
+fundamental domain for f, imply that the sequence fn(z) and the curve ϕ (z),
+t
+{ }
+with t [0,+ ), exhibit similar asymptotic behaviour in D, for all z V. So,
+∈ ∞ ∈
+even though our semigroup is only defined on a subdomain of D, it “captures” the
+dynamical properties of f.
+These core elements of the semigroup-fication of f in V are collected in the
+following theorem.
+TheoremB. Letf: D Dbeanon-ellipticmapwithDenjoy–Wolffpointτ ∂D,
+→ ∈
+and let (ϕ ) be the semigroup-fication of f in V. Then
+t
+(a) ϕ
+1
+f
+V
+and ϕ
+n
+(z)=fn(z), for any z V and all n N;
+≡ | ∈ ∈
+(b) f and (ϕ ) have the same type (hyperbolic, parabolic of zero hyperbolic step
+t
+or parabolic of positive hyperbolic step);
+(c) lim ϕ (z) τ =0, for all z V; and
+t
+t + | − | ∈
+(d) f→or a∞ny z V, fn(z) converges to τ non-tangentially if and only if ϕ (z)
+t
+∈ { }
+converges to τ non-tangentially as t + ;
+→ ∞
+Havingestablishedoursemigroup-ficationtechnique,weshowhowtheextensive
+literature in the theory of semigroups can be used in order to shed light into the
+manner in which orbits approach the Denjoy–Wolff point.
+First,givenz D,wedefinetheslopeoftheorbit fn(z) asthesetofaccumula-
+∈ { }
+tionpointsofthesequence arg(1 τfn(z)) ,whichwedenotebySlopeD(fn(z))
+{ − } ⊆
+[ π,π]. Note that fn(z) converges to τ non-tangentially if and only if the set
+−2 2 { }
+SlopeD(fn(z)) contains neither
+{−
+π
+2}
+nor
+{
+π
+2}
+. The analysis of the slope of orbits
+ofanon-ellipticmapdatesbacktoWolff[42]andValiron[41];foramoderntreatise
+of the subject, we refer to [21,23].
+
+[PAGE 4]
+4 A.CHRISTODOULOUANDK.ZARVALIS
+Wesaythatacurveγ: [0,+ ) Dlands atapointζ ∂Diflim
+t +
+γ(t)=ζ.
+∞ → (cid:8) ∈ (cid:9)→ ∞
+The slope of γ is defined as the cluster set of arg(1 ζγ(t)): t 0 , as t + ,
+− ≥ → ∞
+and is denoted by SlopeD(γ).
+Also, a γ: [0,+ ) D is called a hyperbolic quasi-geodesic of D if there exist
+∞ →
+A 1 and B 0 so that
+≥ ≥
+ℓD(γ;[t
+1
+,t
+2
+]) AdD(γ(t
+1
+),γ(t
+2
+))+B, for all 0 t
+1
+<t
+2
+,
+≤ ≤
+where ℓD(γ;[t
+1
+,t
+2
+]) denotes the hyperbolic length of γ between γ(t
+1
+) and γ(t
+2
+).
+The concept of quasi-geodesic curves originates in Gromov’s hyperbolicity theory
+(see,forexample,[28]),andtheyconstituteaclassofcurvescloselyrelatedto—yet
+far more wieldy than—the “elusive” class of geodesics of a metric space. Recently,
+quasi-geodesics were employed in holomorphic dynamics [19,43], in order to obtain
+deepresultsabouttheasymptoticbehaviourofsemigroupsofholomorphicfunctions
+in D.
+Our first application of Theorem B shows that the slope of any orbit of a non-
+ellipticf iscompletelydeterminedbytheslopeofthetrajectoriesofitssemigroup-
+fication. Inparticular,thisdemonstratesthattheorbitsoff canbeembeddedinto
+f-invariant, Lipschitz curves of the same slope.
+TheoremC. Letf: D Dbeanon-ellipticmapwithDenjoy–Wolffpointτ ∂D,
+→ ∈
+and (ϕ t ) its semigroup-fication in V. For any z D, there exists some n 0 N such
+∈ ∈
+thatη
+z
+: [0,+ ) Dwithη
+z
+(t)=ϕ
+t
+(fn0(z))isawell-defined, Lipschitzcurvethat
+∞ →
+lands at τ and satisfies:
+(a) fn(z)=η (n n ), for all n n ;
+z 0 0
+− ≥
+(b) f(η ([0,+ ))) η ([0,+ )); and
+z z
+∞ ⊆ ∞
+(c) SlopeD(fn(z))=SlopeD(η
+z
+).
+Moreover, η z is a hyperbolic quasi-geodesic of D if and only if fn(z) converges to
+{ }
+τ non-tangentially.
+Note that Theorem C also tells us that the orbits of f can be embedded into f-
+invariantquasi-geodesicsofD,whenevertheyconvergenon-tangentially. Usingthis
+weprovethat,inthiscase,thesumofthehyperbolicdistancesbetweenconsecutive
+termsoftheorbitiscontrolledbythedistancebetweenthestartingandtheending
+term. This property can be thought of as a discrete analogue of a famous result
+fromthetheoryofsemigroupsofholomorphicfunctions,statingthatnon-tangential
+trajectories of a semigroup are quasi-geodesic curves (see [19, Theorem 1.2]).
+Corollary 1.1. For any non-elliptic map f :D D, the following conditions are
+→
+equivalent:
+(a) For any z D, there exist constants A 1 and B 0 so that for all
+∈ ≥ ≥
+integers 0 n<m, we have
+≤
+m 1
+(cid:88)−
+dD(fk(z),fk+1(z)) AdD(fn(z),fm(z))+B.
+≤
+k=n
+(b) Theorbit fn(z) convergestotheDenjoy–Wolffpointoff non-tangentially,
+{ }
+for some z D.
+∈
+
+[PAGE 5]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 5
+Next, we turn our attention to the rate with which the orbits of a non-elliptic
+map move towards the Denjoy–Wolff point. Applying our semigroup-fication tech-
+nique and using established results on the rates of convergence of semigroups of
+holomorphic functions, we obtain the following estimate.
+Theorem D. Let f : D D be a non-elliptic map whose Koenigs domain is not
+→
+the whole complex plane. For every z D and every ε>0, there exists a constant
+∈
+c:=c(z,ε) such that
+1
+dD(z,fn(z)) logn+c, for all n N.
+≥ 4+ε ∈
+The inequality in Theorem D is best possible, in the sense that there exists a
+non-elliptic map f for which
+dD(z,fn(z)) 1
+lim = .
+n + logn 4
+→ ∞
+This can be achieved, for example, for the function f(z) = k 1(k(z)+1), where
+−
+k: D C
+(cid:0)
+,
+1(cid:3)
+is the Koebe function (see also Remark 8.6).
+→ \ −∞ −4
+Moreover, it is currently not known whether there exist non-elliptic maps whose
+Koenigs domain is C. If they do exist, then one would probably need to employ
+techniques different from ours in order to obtain a result similar to Theorem D.
+The rate appearing in Theorem D merits some comments. When f is hyper-
+bolic or parabolic of positive hyperbolic step, the estimate in Theorem D can be
+improved; i.e. the term 1 logn may be replaced by a larger quantity. A detailed
+4+ε
+analysis of these two cases will be carried out in Section 8.
+Thebehaviourofparabolicmapsofzerohyperbolicstep,however,isnotoriously
+chaoticandnogeneralestimateontheirrateofconvergenceexistsintheliterature;
+especially for non-univalent maps. This is the main contribution of Theorem D.
+The quantity dD(z,fn(z)) is sometimes called the divergence rate of f since it
+measures how quickly fn(z) moves away from z (see [2] or [17, Section 9.1]). The
+term rate of convergence is typically reserved for Euclidean quantities such as the
+following, which is merely an equivalent form of Theorem D.
+Theorem D*. Let f :D D be a non-elliptic map whose Koenigs domain is not
+→
+the whole complex plane. For every z D and every ε > 0, there exists a positive
+∈
+constant c:=c(z,ε) such that
+1 fn(z) c n−2+ 1 ε
+−| |≤
+The inequality in Theorem D* is best possible in the same sense as the one
+appearing in Theorem D.
+AnotherEuclideanrateofconvergencewhichhasaprominentroleinthetheory
+ofsemigroupsofholomorphicfunctionsisthequantity fn(z) τ (see,forexample,
+| − |
+[17, Chapter 16]). Simple arguments in hyperbolic geometry allow us to obtain the
+next corollary of Theorem D.
+Corollary 1.2. Let f: D D be a non-elliptic map with Denjoy–Wolff point
+→
+τ ∂D and whose Koenigs domain is not the whole complex plane. For all z D,
+∈ ∈
+we have that
+log fn(z) τ 1
+limsup | − | .
+logn ≤−4
+n
+
+[PAGE 6]
+6 A.CHRISTODOULOUANDK.ZARVALIS
+If, in addition, fn(z) converges to τ non-tangentially for some z D, then 1 can
+{ } ∈ 4
+be replaced by 1.
+2
+In the special case where the boundary of the Koenigs domain of f has positive
+logarithmiccapacity,weproveasharperestimatefortheEuclideanrate fn(z) τ
+| − |
+that will be stated in Theorem 8.9. The arguments of this result combine our
+semigroup-fication technique with estimates for the harmonic measure, and are
+inspired by a result of Betsakos [10, Theorem 1] for semigroups of holomorphic
+functions.
+In order to prove Theorem D, we employ our semigroup-fication to study the
+geometry of domains Ω⊊C satisfying Ω+1 Ω, that are not necessarily asymp-
+⊆
+toticallystarlikeatinfinity. Suchadomainalwayscarriesahyperbolicdistanced ,
+Ω
+for which we prove the following estimate.
+Proposition 1.3. Let Ω ⊊ C be a domain satisfying Ω+1 Ω. For any z Ω,
+⊆ ∈
+we have that
+d (z,z+n) 1
+Ω
+(1.3) liminf .
+n logn ≥ 4
+AsasimpleexampleofthedomainsdescribedbyProposition1.3, onecanthink
+of ΩN :=C n: n N . Of course, a generic domain of this type can be vastly
+\{− ∈ }
+morecomplicatedandthusitshyperbolicgeometryisparticularlydifficulttohandle
+directly. This is evident by the lack of estimates similar to (1.3) in the literature;
+even for (seemingly) simple cases such as ΩN.
+For ΩN in particular, our techniques allow us to prove that the limit inferior in
+(1.3) is in fact a limit (see Proposition 8.4). That is,
+d (z,z+n) 1
+lim
+ΩN
+= , for all z ΩN.
+n + logn 4 ∈
+→ ∞
+As such, the estimate in Proposition 1.3 is sharp.
+We end the Introduction with an application of Theorem D to operator theory.
+For a holomorphic map f: D D we define the composition operator C f : X X
+→ →
+withC (g)=g f,whereX iseithertheHardyspaceHp,forp 1,ortheBergman
+f
+◦ ≥
+space Ap, for p 1 and α > 1, in the unit disc. Littlewood’s Subordination
+α ≥ −
+Principle tells us that such a composition operator is always bounded. Observe
+that the operator C f n :=C fn is also well-defined and bounded, and write ∥ C f n ∥ Hp
+and ∥ C f n ∥Ap α for the norms of C f n in Hp and Ap α , respectively.
+A result of Arosio and Bracci [2, Proposition 5.8] shows that the limits
+ℓ = lim log ∥ C f n ∥ Hp , ℓ = lim log ∥ C f n ∥Ap α,
+p p,α
+n + n n + n
+→ ∞ → ∞
+exist for any non-elliptic f: D D. The existence of ℓ p and ℓ p,α also follows from
+→
+standardoperator-theoreticarguments, sincethesequantitiesarethelogarithmsof
+the spectral radii of the operator C in Hp and Ap, respectively (see, for example,
+f α
+[30, Theorem 3.9] for the case of ℓ ).
+p
+In particular, if f is hyperbolic ℓ = (2+α)ℓ > 0, while if f is parabolic
+p,α p
+ℓ =ℓ =0(seeCorollary9.3). Itthereforeseemsthat, inthecaseofaparabolic
+p,α p
+f, a more precise estimate for the asymptotic behaviour of ∥ C f n ∥ Hp and ∥ C f n ∥Ap α
+would be attainable. Using our analysis on the rate of convergence, we can indeed
+provide such a precise estimate.
+
+[PAGE 7]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 7
+Corollary 1.4. Let f: D D be a non-elliptic map whose Koenigs domain is not
+→
+the whole complex plane. For all p 1 and α> 1, we have that
+≥ −
+(a) liminf log ∥ C f n ∥ Hp 1 ; and
+n logn ≥ 2p
+(b) liminf log ∥ C f n ∥Ap α 2+α .
+n logn ≥ 2p
+Moreover, the inequalities in Corollary 1.4 are sharp, due to the sharpness of
+Theorem D (or equivalently Theorem D*).
+Structure of the article. In Section 2 we review two concepts from complex
+analysis relevant to our work. Additional information on holomorphic iteration,
+as well as the basic concepts from the theory of one-parameter semigroups can be
+found in Section 3. Section 4 contains an exposition of the basics of hyperbolic
+geometry, along with a few new results.
+Our extension of the Bracci–Roth semigroup-fication is spread across Sections
+5 and 6. In particular, in Section 5 we develop a theory for two simply connected
+domains D D , whose boundaries are similar close to some prime end ζ of
+1 2
+⊆
+D . We show that in such a scenario, the hyperbolic distances d and d are
+2 D1 D2
+Lipschitzequivalentclosetoζ. Theseresultsmightbeofindependentinterest. The
+constructions involved in Theorems A and B are realised in Section 6.
+Section7containstheproofofTheoremCanditscorollary, Corollary1.1, while
+our result on the rate of convergence, Theorem D, and its consequences are proved
+in Section 8. Section 8 also includes lower bounds on the Euclidean rate of conver-
+gence, which do not appear in the literature, but can be easily derived by known
+results. Finally, Section 9 contains a proof of Corollary 1.4.
+2. Preliminaries
+2.1. Boundaries of simply connected domains. Our analysis often requires
+us to discuss the manner in which sequences or curves approach the boundary
+of a simply connected domain. Since the Euclidean boundary of simply connected
+domainscanbeverypathological,weturntothepowerfultheoryofprimeends and
+the Carath´eodory topology that help streamline many arguments. For a profound
+presentation of the theory surrounding prime ends, along with the proof of all the
+facts we mention here, we refer to [17, Chapter 4] and [38, Chapter 2].
+ConsidertheextendedcomplexplaneC(cid:98) :=C equippedwiththespherical
+∪{∞}
+metric. Let D ⊊ C be a simply connected domain and γ : [0,1] C(cid:98) a Jordan
+→
+arc. The trace C := γ([0,1]) is called a cross cut of D if γ((0,1)) D and
+⊆
+γ(0),γ(1) ∂ D, where ∂ D is the boundary of D in C(cid:98). When C is a cross cut
+∈ ∞ ∞
+of D, the open set D C consists of two open connected components A and B
+\
+satisfying∂A D =∂B D =C D. Anull-chain ofD isasequenceofcrosscuts
+∩ ∩ ∩
+C that satisfies the following three conditions:
+n
+{ }
+(i) C
+n
+C
+m
+= , for all n,m N, n=m;
+∩ ∅ ∈ ̸
+(ii) for each n 2, the sets C D and C D lie in different connected
+1 n+1
+≥ ∩ ∩
+components of D C ;
+n
+\
+(iii) the spherical diameter of C converges to 0, as n + .
+n
+→ ∞
+When D is bounded, the third condition may be stated in terms of the Euclidean
+diameter. Given a null-chain C and n 2, the interior part of C is defined
+n n
+{ } ≥
+
+[PAGE 8]
+8 A.CHRISTODOULOUANDK.ZARVALIS
+as the connected component of D C that does not contain C D. We use V
+n 1 n
+\ ∩
+to denote the interior part of C . Two null-chains C and C are said to be
+n
+{
+n
+} {
+n′
+}
+equivalent if for every n 2 there exists m N so that
+≥ ∈
+V V and V V ,
+m′
+⊆
+n m
+⊆
+n′
+where V is the interior part of C . This is indeed an equivalence relation on the
+n′ n′
+null-chains of D. An equivalence class is called a prime end of D, and the set of
+all equivalence classes is denoted by ∂ D. The impression of a prime end ζ of D,
+C
+represented by a null-chain C , is the non-empty set
+n
+{ }
+(cid:92)
+(2.1) I(ζ):= V ,
+n
+n N
+∈
+wheretheclosuresaretakeninC(cid:98). Itiseasytoseethattheimpressionisindependent
+of the choice of the null-chain.
+The prime ends of a simply connected connected domain D ⊊C induce a topol-
+ogy on D ∂ D that agrees with the usual topology in D, which is called the
+C
+∪
+Carath´eodory topology of D. This topology takes its name from a celebrated the-
+orem of Carath´eodory which shows that any Riemann map f: D D can be ex-
+→
+tended to a homeomorphism f: D ∂D D ∂ C D. As a slight abuse of notation
+∪ → ∪
+we use the same symbol for the Riemann map and its Carath´eodory extension.
+This homeomorphism allows us to transfer several notions, standard in the unit
+disc setting, to domains whose boundary is too difficult to handle in Euclidean
+terms. Most relevant to our setting is the notion of “non-tangential convergence”
+which we now define. For the rest of this subsection, let D ⊊ C be a simply
+connected domain and f: D ∂D D ∂ C D the Carath´eodory extension of a
+∪ → ∪
+Riemann map. Given σ ∂D and R>1, the set
+∈
+(cid:26) (cid:27)
+σ z
+(2.2) S(σ,R):= z D: | − | <R
+∈ 1 z
+−| |
+iscalledaStolzangleoftheunitdiskatσ. Asequence z
+n
+Dwithlim
+n +
+z
+n
+=
+σ ∂D is said to converge to σ non-tangentially if t { her } e ⊆ exists R > 1 → suc ∞ h that
+∈
+z S(σ,R). Throughout the text we follow the terminology described bellow.
+n
+{ }⊆
+Definition 2.1. Let ζ ∂
+C
+D and suppose that σ ∂D is the unique point with
+∈ ∈
+f(σ)=ζ. Consider a sequence w D and a curve γ: [0,+ ) D.
+n
+{ }⊆ ∞ →
+(i) Wewritethatlim w =ζ intheCarath´eodorytopologyof Dprovided
+n + n
+that lim f
+1→
+(w
+∞
+)=σ.
+n + − n
+(ii) We say t → hat ∞ w converges to ζ non-tangentially in D if and only if
+n
+{ }
+f 1(w ) converges to σ non-tangentially.
+− n
+{ }
+(iii) We say that γ lands at ζ if lim f 1(γ(t))=σ in the Euclidean topol-
+t + −
+ogy of D. In addition, γ lands a → t ζ ∞non-tangentially if the curve f
+−
+1 γ is
+◦
+contained in a Stolz angle at σ.
+Carath´eodory’s Theorem also allows us to discuss the angle with which a se-
+quence or curve approach a prime end; a task often impossible with the Euclidean
+topology.
+Definition 2.2. Fix a prime end ζ ∂ D and denote by σ the unique point of
+C
+∈
+∂D with f(σ)=ζ.
+
+[PAGE 9]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 9
+(i) Let z n D be a sequence converging to σ. Then, its slope in D, denoted
+{ }⊆
+bySlopeD(z
+n
+),istheclustersetofarg(1 σ¯z
+n
+),asn + . Thedefinition
+− → ∞
+extends naturally to any curve γ : [0,+ ) D landing at σ, and we will
+∞ →
+use the notation SlopeD(γ).
+(ii) Let z D a sequence converging to ζ in the Carath´eodory topology
+n
+{ } ⊆
+of D. Then, its slope in D, denoted by Slope (z ), is the cluster set
+D n
+of arg(1 σ¯f 1(z )), as n + . The slope Slope (γ) of a curve γ :
+− − n → ∞ D
+[0,+ ) D landing at ζ is defined similarly.
+∞ →
+Note that, by definition
+Slope
+D
+(z
+n
+)=SlopeD(f
+−
+1(z
+n
+)), and Slope
+D
+(γ)=SlopeD(f
+−
+1
+◦
+γ).
+Thus the slope is a conformally invariant quantity. Furthermore, the slope of a
+sequence or curve is always a non-empty subset of [ π,π]. Particularly for curves,
+−2 2
+Slope (γ) is a continuum.
+D
+Due to the definition of non-tangential convergence and (2.2), we see that a se-
+quence z Dconvergestoζ ∂ Dnon-tangentiallyifandonlyifSlope (z )
+{ n }⊆ ∈ C D n ⊆
+( π,π) and similarly for a curve of D landing at ζ. On the other hand, we say
+−2 2
+that z convergestoζ tangentially ifandonlyifSlope (z ) π,π . Ifγ isa
+{ n } D n ⊆{−2 2}
+curve of D that lands at ζ, we say that it lands tangentially if Slope (γ)= π
+D {−2}
+orSlope (γ)= π (theconnectednessofSlope (γ)impliesthatitcannotcontain
+D {2} D
+both π and π). Let us emphasise that the absence of non-tangential convergence
+−2 2
+is different from tangential convergence.
+2.2. Harmonic measure. One of our results on the rate of convergence requires
+techniques involving the harmonic measure. All the information presented in this
+subsection can be found in [5,34].
+Let D C be a domain whose Euclidean boundary ∂D is non-polar; i.e. has
+⊆
+positive logarithmic capacity. Let E be a Borel subset of ∂D. Then, the harmonic
+measure of E with respect to D is exactly the solution of the generalized Dirichlet
+problem
+(cid:40)
+∆u=0 in D,
+u=χ on ∂D.
+E
+For z D we will use ω(z,E,D) to denote this solution. By definition, ω(,E,D)
+∈ ·
+is a harmonic function on D for every choice of Borel set E ∂D, while ω(z, ,D)
+⊆ ·
+is a Borel probability measure on ∂D, for each z D. Thus, we have that 0
+∈ ≤
+ω(z,E,D) 1, for any Borel set E ∂D and all points z D.
+≤ ⊆ ∈
+Animportantaspectoftheharmonicmeasureisthatitsatisfiesasubordination
+principle. Todescribethis,considertwodomainsD ,D withnon-polarboundaries,
+1 2
+and Borel sets E ∂D and E ∂D . Let f :D D be a holomorphic map
+1 1 2 2 1 2
+⊆ ⊆ →
+that extends continuously (in Euclidean terms) to E , with f(E ) E . Then
+1 1 2
+⊆
+(2.3) ω(z,E ,D ) ω(f(z),E ,D ), for all z D ,
+1 1 2 2 1
+≤ ∈
+with equality if and only if f is a homeomorphism between D E and D E .
+1 1 2 2
+∪ ∪
+Moreover, the subordination principle yields a domain monotonicity property.
+Thatis,givenD D withnon-polarboundariesandaBorelsetE ∂D ∂D ,
+1 2 1 2
+⊆ ⊆ ∩
+we have
+(2.4) ω(z,E,D ) ω(z,E,D ), for all z D .
+1 2 1
+≤ ∈
+
+[PAGE 10]
+10 A.CHRISTODOULOUANDK.ZARVALIS
+Particularly for the case of the unit disc, for any Borel set E ∂D and any
+⊆
+z D, we have that
+∈
+1 (cid:90) 1 z 2
+ω(z,E,D)= −| | dθ, for all z D.
+2π eiθ z 2 ∈
+| − |
+E
+WheneverE ∂Disanarcontheunitcircle,simplecalculationsleadtothehandy
+⊆
+formula
+(cid:18) (cid:19)
+1 diam[E]
+(2.5) ω(0,E,D)= arcsin .
+π 2
+In this setting we also have the following, much deeper, result
+Theorem 2.3 ([33,40]). Let E D 0 be a continuum and let d := diam[E].
+⊆ \{ }
+Denote by D the connected component of D E that contains 0. Let E d be an arc
+\
+on ∂D satisfying diam[E
+d
+]=d (in the extremal case when d=2, we take E
+d
+to be
+a half-circle). Then
+(2.6) ω(0,E,D) ω(0,E
+d
+,D).
+≥
+3. Holomorphic dynamics
+3.1. Iteration in the unit disc. Wenowpresentcertainsupplementarymaterial
+from the theory of holomorphic iteration. For further details and the proofs of all
+the results we mention here and in the Introduction, we refer to the book [1].
+Recall that we denote by τ ∂D the Denjoy–Wolff point of a non-elliptic, holo-
+∈
+morphicmapf: D D. TheJulia–Carath´eodorytheoremimpliesthattheangular
+derivative f (τ):=
+→∠lim
+f (z) of f at τ exists and satisfies f (τ) (0,1]. This
+′ z τ ′ ′
+→ ∈
+canbeusedtogiveafirstclassificationofnon-ellipticmaps; thatis,f ishyperbolic
+if f (τ)<1 and it is parabolic otherwise.
+′
+Another important aspect of the behaviour of f close to τ is given by Julia’s
+Lemma, which states that
+τ f(z)2 τ z 2
+(3.1) | − | f ′ (τ)| − | , for all z D.
+1 f(z)2 ≤ 1 z 2 ∈
+−| | −| |
+This condition immediately implies that Euclidean discs internally tangent to D at
+τ (called horodiscs) are mapped inside themselves under f.
+We now describe the Koenigs domain and the Koenigs function of a self-map in
+greater detail. To reiterate, given a non-elliptic f :D D there exists a domain Ω
+→
+and a holomorphic function h:D Ω, with h(D)=Ω, such that
+→
+(3.2) h(f(z))=h(z)+1, for all z D.
+∈
+The pair h and Ω are only unique up to biholomorphism, and so we say that Ω
+is a Koenigs domain and h a Koenigs function. Moreover, Ω can be chosen to be
+(cid:83)
+asymptoticallystarlikeatinfinity;i.e. Ω+1
+⊆
+ΩandthedomainΩ(cid:101) :=
+n N
+(Ω
+−
+n)
+∈
+satisfies Ω(cid:101)+t Ω(cid:101), for all t 0. When f is univalent, Ω is simply connected and h
+⊆ ≥
+is simply a Riemann map. As of yet, it is not known whether Ω can be the whole
+complex plane.
+As we mentioned in the Introduction, there are only three possibilities for the
+domain Ω(cid:101), up to translation of course. That is, Ω(cid:101) is either a horizontal strip
+z C: Im z < a , for some a > 0; the upper (or lower) half-plane H = z
+{ ∈ | | } { ∈
+C: Imz >0 (or H); orthewholecomplexplaneC. Thesethreecasesdetermine
+} −
+
+[PAGE 11]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 11
+thetypeoff ashyperbolic,parabolicofpositivehyperbolicstep,orparabolicofzero
+hyperbolic step, respectively. This agrees with the classification using the angular
+derivative we mentioned in the beginning of this section. Also, the term hyperbolic
+step used to distinguish the parabolic cases refers to an equivalent characterisation
+of the type of f using hyperbolic geometry (see, for example, [1, Section 4.6]). For
+simplicity,wesaypositive-parabolic andzero-parabolic forthetwocasesofparabolic
+self-maps.
+The type of a non-elliptic map has important implications on the slope with
+which its orbits approach the Denjoy–Wolff point. For a hyperbolic f: D D,
+→
+Wolff [42] showed that for each z ∈ D there exists some θ z ∈ ( − π 2 ,π 2 ) so that
+SlopeD(fn(z))= θ
+z
+. Note that this implies that each orbit fn(z) converges to
+τ non-tangentially
+{
+. M
+}
+orerecently,theauthorsof[21]proved
+(cid:83){
+z D
+Slo
+}
+peD(fn(z))=
+(
+−
+π
+2
+,π
+2
+). Next, for a positive-parabolic f we have that eithe∈r SlopeD(fn(z)) =
+{−
+π
+2}
+for all z
+∈
+D or SlopeD(fn(z)) =
+{
+π
+2}
+for all z
+∈
+D; see [23, Remark 2.3]
+and [39]. In any case, all orbits of positive-parabolic maps converge tangentially.
+For zero-parabolic maps, the situation is far more chaotic. In [23] the authors
+show that the slope of fn(z) is independent of the choice of z D; that is
+{ } ∈
+SlopeD(fn(z
+1
+))=SlopeD(fn(z
+2
+)),forallz
+1
+,z
+2
+D. Theyalsoprovethatgivenany
+∈
+compact, connected set Θ [ π,π], there exists a zero-parabolic map f :D D
+⊆ −2 2 →
+such that SlopeD(fn(z)) = Θ, for any z D. This discussion verifies the fact that
+∈
+either all orbits of f converge non-tangentially to the Denjoy–Wolff point or none
+does. Thus, instead of writing that fn(z) converges to τ non-tangentially for all
+{ }
+z D, we simply say that fn converges to τ non-tangentially.
+∈ { }
+3.2. Semigroupsofholomorphicfunctions. Thetheoryofone-parametersemi-
+groupsofholomorphicfunctionswasinitiatedbytheworkofBerksonandPortain
+[6],asaby-productofananalysisoncompositionoperators. Ithassinceflourished,
+withmanyofitsadvancesbeinginfluentialinfieldssuchasgeometricfunctionthe-
+ory, operator theory and the theory of conformal invariants, to name a few. For a
+complete presentation of this elegant topic containing most recent results, we refer
+the interested reader to [17].
+Eventhoughsemigroupsaretypicallystudiedinthecontextoftheunitdisc,the
+majority of their theory remains valid in any simply connected domain D ⊊C. As
+such, we say that a family (ϕ ), for t 0, of holomorphic functions ϕ :D D, is
+t t
+≥ →
+a semigroup in D if
+(i) ϕ =Id;
+0
+(ii) ϕ =ϕ ϕ , for all t,s 0; and
+t+s t s
+◦ ≥
+(iii) lim ϕ (z)=z.
+t 0 t
+→
+An important consequence of the definition is that every function ϕ : D D is
+t
+→
+univalent (see [17, Theorem 8.1.17]).
+If(ϕ )isasemigroupinD,usingtheCarath´eodoryextensionofaRiemannmap
+t
+g: D D and the continuous version of the Denjoy–Wolff Theorem in the unit
+→
+disc [17, Theorem 8.3.1], we obtain that there exists a unique τ D ∂ D of D
+C
+∈ ∪
+such that lim ϕ (z)=τ, in the Carath´eodory topology of D, for all z D. If
+t + t
+τ ∂ D, we s → ay ∞ that (ϕ ) is non-elliptic, and the prime end τ ∂ D is cal ∈ led the
+C t C
+∈ ∈
+Denjoy–Wolff prime end of (ϕ ). Evidently, when the Euclidean boundary of D is
+t
+“simple”(inthecaseofadisc, forinstance), the Denjoy–Wolffprime endismerely
+
+[PAGE 12]
+12 A.CHRISTODOULOUANDK.ZARVALIS
+a point, which we call the Denjoy–Wolff point of (ϕ ). For a thorough analysis on
+t
+the difference between “attracting” prime ends and points, we refer to [16].
+The linearisation through the Koenigs function we described in the case of dis-
+crete iteration extends to semigroups. That is, for a non-elliptic semigroup (ϕ ) in
+t
+D, there exists a Koenigs domain Ω⊊C and a Koenigs function h:D Ω, with
+→
+h(D)=Ω, such that
+(3.3) h(ϕ (z))=h(z)+t, for all z D and all t 0.
+t
+∈ ≥
+Just like before, the Koenigs domain and the Koenigs function are uniquely deter-
+mined up to translation. An important difference with the discrete case, however,
+isthataKoenigsdomainofasemigroupisalwayssimplyconnected,andaKoenigs
+functionisalwaysunivalent;i.e. hisaRiemannmapofΩ. Assuch,forsemigroups
+a Koenigs domain is always different from C. The construction of h and Ω along
+with their properties can be found in [17, Chapter 9].
+Moreover, Ω is a domain starlike at infinity, meaning that Ω+t Ω, for all
+⊆
+t 0. So, there are three mutually exclusive possibilities for the simply connected
+≥ (cid:83)
+domain (Ω t): ahorizontalstrip,ahorizontalhalf-plane,andallofC. Justas
+t 0 −
+in the prev≥ious section, we say that the semigroup is hyperbolic, positive-parabolic
+and zero-parabolic, respectively in these three cases.
+For a non-elliptic semigroup (ϕ ) in a simply connected domain D, we say that
+t
+the curve η : [0,+ ) D with η (t) = ϕ (z), for some z D, is a trajectory of
+z z t
+∞ → ∈
+(ϕ ). Weoftendenotethetrajectoryη by(ϕ (z)),forsimplicity. Bythecontinuous
+t z t
+version of the Denjoy–Wolff Theorem we mentioned, each trajectory lands at the
+Denjoy–Wolff prime end τ ∂ D. The slope Slope (η ) of a trajectory is in a
+∈ C D z
+one-to-one analogy with the discrete setting. That is, if (ϕ ) is hyperbolic, then
+t
+Slope (η )= θ with θ ( π,π) depending on z D. When (ϕ ) is positive-
+D z { z } z ∈ −2 2 ∈ t
+parabolic, either Slope (η ) = π for all z D or Slope (η ) = π for
+D z {−2} ∈ D z {2}
+all z D. Finally, when (ϕ ) is zero-parabolic all trajectories have the same
+t
+∈
+slope, whichcanbeanycontinuumin[ π,π]; formoreinformationsee[17,24,36].
+−2 2
+Note that if a trajectory lands at τ non-tangentially, then all trajectories do so as
+well. Also, in order for trajectories to land non-tangentially, (ϕ ) has to be either
+t
+hyperbolic or zero-parabolic.
+The rate of convergence of semigroups has been the topic of extensive research
+overthepasttwentyyearsandhasbeenaninspirationforseveralinfluentialarticles,
+such as [9–12,15], to name a few. Out of this vast literature, the estimate most
+relevant to our analysis is the following, taken from [17, Theorem 16.3.3].
+Theorem 3.1. Let (ϕ t ) be a non-elliptic semigroup in D with Denjoy–Wolff point
+τ ∂D. For every z D there exists a positive constant c:=c(z) so that
+∈ ∈
+c
+ϕ (z) τ , for all t 0.
+t
+| − |≤ √t ≥
+4. Hyperbolic geometry
+We now present the main ideas from hyperbolic geometry required for our tech-
+niques. For more information on the rich theory of hyperbolic geometry we refer
+to the books [1, Chapter 1],[17, Chapter 5] and the article [4].
+We start by defining the hyperbolic metric in the unit disc D as
+dz
+(4.1) λD(z)dz = | | , for all z D.
+| | 1 z 2 ∈
+−| |
+
+[PAGE 13]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 13
+The hyperbolic length of a piecewise C1-smooth curve γ: [a,b] D is defined as
+→
+b
+(cid:90) (cid:90)
+(4.2) ℓD(γ)= λD(z)dz = λD(γ(t))γ
+′
+(t)dt.
+| | | |
+γ a
+The definition extends naturally to the case where γ is defined on any interval
+I R. In addition, given a<t
+1
+t
+2
+<b, we define
+⊆ ≤
+(cid:90)
+t2
+(4.3) ℓD(γ;[t
+1
+,t
+2
+])= λD(γ(t))γ
+′
+(t)dt.
+| |
+t1
+The hyperbolic metric gives rise to the hyperbolic distance of D which is defined
+as
+dD(z,w)=infℓD(γ),
+γ
+wheretheinfimumistakenoverallpiecewiseC1-smoothcurvesγ inDjoiningzand
+w. The hyperbolic distance dD can be computed explicitly and has the following
+closed-form formula:
+1 1 w¯z + z w
+(4.4) dD(z,w)= log| − | | − |, z,w D.
+2 1 w¯z z w ∈
+| − |−| − |
+A curve γ: I D defined on an interval I R is called a (hyperbolic) geodesic
+→ ⊆
+of D if for any t 1 t 2 in I we have that
+≤
+ℓD(γ;[t
+1
+,t
+2
+])=dD(γ(t
+1
+),γ(t
+2
+)).
+Since we will not be considering any type of geodesic other than a hyperbolic geo-
+desic,inmostcaseswewillomittheterm“hyperbolic”. Furthermore,wesometimes
+also refer to the trace of γ when using the term geodesic.
+Simple geometric arguments show that the geodesics of D are parts of circles
+or straight lines that are perpendicular to the unit circle ∂D. Hence, every two
+distinct points z,w D can be joined by a unique geodesic of D.
+∈
+The hyperbolic geometry of D proves to be quite useful when working with
+sequences converging to the boundary of D, as indicated by the following lemma
+taken from [17, Lemma 1.8.6]
+Lemma 4.1. Let z n , w n be sequences in D and ζ ∂D. Write
+{ } { } ∈
+C :=limsupdD(z
+n
+,w
+n
+).
+n
+(a) If C < + and z converges to ζ, then so does w . If, in addition,
+n n
+∞ { } { }
+z
+n
+converges to ζ non-tangentially in D, then the same is true for w
+n
+.
+(b) If C = 0 and the limit lim arg (cid:0) 1 ζz (cid:1) = θ [ π,π] exist { s, t } hen
+n + − n ∈ −2 2
+(cid:0) (cid:1) → ∞
+lim arg 1 ζw =θ.
+n
+n + −
+→ ∞
+We now want to extend the hyperbolic metric to domains other than the unit
+disc. In particular, we are interested in domains D C for which C D contains
+⊆ \
+at least two points. For such a domain, called a hyperbolic domain, there exists a
+universal covering π: D D, i.e. a local biholomorphism that has the path lifting
+→
+property, which is unique up to pre-composition with a M¨obius automorphism of
+theunitdisc. WhenDisasimplyconnecteddomain,otherthanthecomplexplane,
+π is a Riemann map.
+
+[PAGE 14]
+14 A.CHRISTODOULOUANDK.ZARVALIS
+Itisknown(see[4,Theorem10.3])thatthereisauniquemetricλ (z)dz inD,
+D
+| |
+that is independent of the choice of the universal covering and satisfies
+(4.5) λ
+D
+(π(z˜))π
+′
+(z˜) dz˜ =λD(z˜)dz˜, for all z˜ D.
+| || | | | ∈
+This metric is called the hyperbolic metric of D.
+Equipped with the hyperbolic metric, we define the hyperbolic length of a piece-
+wise C1-smooth curve γ :I D, defined on an interval I R, as
+→ ⊆
+(cid:90) (cid:90)
+(4.6) ℓ (γ)= λ (z)dz = λ (γ(t))γ (t)dt.
+D D D ′
+| | | |
+γ I
+Also, just as before, for t t in I, we write
+1 2
+≤
+(cid:90)
+t2
+(4.7) ℓ (γ;[t ,t ])= λ (γ(t))γ (t)dt.
+D 1 2 D ′
+| |
+t1
+Equation (4.5) essentially tells us that the universal covering is a local isometry
+of the hyperbolic metric. This can be used to show that π preserves hyperbolic
+lengths of curves in the following way. Let γ: I D be a piecewise C1-smooth
+→
+curve and γ˜: I D a lift of γ; i.e. a curve satisfying π γ˜ =γ. Then,
+→ ◦
+(cid:90) (cid:90)
+ℓ (γ)= λ (γ(t))γ (t)dt= λ (π γ˜(t))π (γ˜(t)) γ˜ (t)dt
+D D ′ D ′ ′
+| | ◦ | || |
+I I
+(cid:90)
+(4.8) = λD(γ˜(t))γ˜
+′
+(t)dt=ℓD(γ˜).
+| |
+I
+We can now define the hyperbolic distance between z,w D as
+∈
+(4.9) d (z,w)=infℓ (γ),
+D D
+γ
+where the infimum is taken over all piecewise C1-smooth curves γ in D joining z
+andw. Thehyperbolicdistancebetweenanyz,w D isalsogivenbythefollowing
+∈
+(see [1, Definition 1.7.1,Proposition 1.9.25]):
+(4.10) d
+D
+(z,w)=inf dD(z˜,w˜): z˜ π
+−
+1( z ) and w˜ π
+−
+1( w ) .
+{ ∈ { } ∈ { } }
+Note that from (4.10) we immediately have that
+(4.11) d
+D
+(π(z˜),π(w˜)) dD(z˜,w˜), for all z˜,w˜ D,
+≤ ∈
+meaning that even though π is a local isometry, it globally contracts hyperbolic
+distances. When π is a Riemann map, however, we have equality in (4.11) for
+all z˜,w˜ D. That is, the hyperbolic distance of a simply connected domain is a
+∈
+conformally invariant quantity.
+Let us now introduce some notation in a hyperbolic domain D. For a point
+w D and R>0, we use D (w,R) to denote the hyperbolic disk of D centred at
+D
+∈
+w and of radius R; that is
+(4.12) D (w,R)= z D :d (z,w)<R .
+D D
+{ ∈ }
+Also, if γ: I D is a curve defined on some interval I R and z D, for
+→ ⊆ ∈
+convenience we write
+d (z,γ):=inf d (z,γ(t)): t I .
+D D
+{ ∈ }
+
+[PAGE 15]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 15
+Oneofthemainadvantagesofworkingwiththehyperbolicmetricisanextension
+of the classical Schwarz–Pick Lemma stating that if f: D D is a holomorphic
+1 2
+→
+map between hyperbolic domains D ,D , then
+1 2
+(4.13) d (f(z),f(w)) d (z,w), z,w D .
+D2
+≤
+D1
+∈
+1
+In other words, holomorphic maps contract hyperbolic distances. This gives rise
+to the domain monotonicity property of the hyperbolic distance, where if D D
+1 2
+⊆
+then
+(4.14) d (z,w) d (z,w), z,w D .
+D2
+≤
+D1
+∈
+1
+Thegeodesicsofahyperbolicdomainareexactlythecurvesthatlifttogeodesics
+oftheunitdisc. Thatis,acurveγ: I D,forsomeintervalI R,isa(hyperbolic)
+→ ⊆
+geodesic of a hyperbolic domain D, if there exists a geodesic γ˜: I D of D so that
+→
+π γ˜ =γ.
+◦
+When D is a simply connected hyperbolic domain, the conformal invariance
+of the hyperbolic distance implies that for every z,w there exists a unique geo-
+desic γ: [0,1] D of D joining z and w. Furthermore, in this case γ satisfies
+→
+d (z,w)=ℓ (γ). With the terminology of the Carath´eodory topology introduced
+D D
+in Section 2.1 we also have that if γ: [0,+ ) D is a geodesic of D satisfying
+∞ →
+lim d (γ(0),γ(t))=+ , then γ lands at some prime end of D.
+t + D
+→ ∞ ∞
+The situation in multiply connected domains is much more subtle. It turns
+out that if D is a multiply connected hyperbolic domain and z,w D, there are
+∈
+infinitely many geodesics of D joining z and w. Moreover, any two such geodesics
+are not homotopic to one-another. It is also known that the geodesics of D might
+not be minimisers of the hyperbolic distance (see, for example, [1, Proposition
+1.9.30]). So, following [1], we say that a geodesic γ: I D of D is minimal if for
+→
+any t t in I we have
+1 2
+≤
+ℓ (γ;[t ,t ])=d (γ(t ),γ(t )).
+D 1 2 D 1 2
+Every pair of points z,w D can be connected by a minimal geodesic (see [1,
+∈
+Proposition 1.9.29]). Let us also emphasise once again that in simply connected
+hyperbolic domains the notions of geodesics and minimal geodesics coincide.
+We now study the geodesics in some special cases of hyperbolic domains. First,
+suppose that L is a Euclidean line or circle in C and R the reflection in L. We say
+that a set A C is symmetric with respect to L if R(A)=A.
+⊆
+When a hyperbolic domain is symmetric with respect to some line or circle L,
+then any connected component of D L is a geodesic of D. This fact seems to
+∩
+be well-known to experts—a version for simply connected domains can be found in
+[17, Proposition6.1.3]—butwewereunabletolocateareferenceandsoweprovide
+a proof below.
+Proposition 4.2. Suppose that D is a hyperbolic domain that is symmetric with
+respecttothelineorcircleL. Then,theconnectedcomponentsofD Laregeodesics
+∩
+of D.
+Proof. First, observe that since the domain D is symmetric with respect to L, the
+set D L has non-empty interior. Also, using a M¨obius transformation, we can
+∩
+assumewithoutlossofgeneralitythatL=R. Let(a,b)beaconnectedcomponent
+of D R and let γ: (a,b) D be the curve with γ(t) = t. Fix some x 0 (a,b)
+∩ → ∈
+(that is γ(x 0 ) = x 0 ) and consider the unique universal covering π: D D of D
+→
+
+[PAGE 16]
+16 A.CHRISTODOULOUANDK.ZARVALIS
+with the properties π(0)=x and π (0)>0. Because D is symmetric with respect
+0 ′
+to R, we have that the function g: D D with g(z) = π(z) is holomorphic, and
+→
+in fact it is a universal covering of D. Moreover, we have that g(0)=x =x and
+0 0
+g (0) = π (0) = π (0) > 0. Thus g π by uniqueness, i.e. π(z) = π(z) for all
+′ ′ ′ ≡
+z D.
+∈
+Now, let γ˜: (a,b) D be the unique curve satisfying π γ˜ = γ and γ˜(x 0 ) = 0
+→ ◦
+(the uniqueness of the lift γ˜ follows from the path lifting property). Then, for all
+t (a,b)
+∈
+(cid:16) (cid:17)
+γ(t)=π(γ˜(t))=π γ˜(t) .
+(cid:16) (cid:17)
+So,becauseγ(t) R,weobtainthatπ γ˜(t) =γ(t),meaningthatγ˜(t)isalsoalift
+∈
+ofγ thatsatisfiesγ˜(x )=0. Againbyuniqueness,weconcludethatγ˜(t) ( 1,1),
+0
+∈ −
+for all t (a,b), which implies that γ˜ is a reparametrisation of a geodesic of D, as
+required. ∈ □
+As an application of Proposition 4.2, consider the hyperbolic domain ΩN :=
+C n: n N . This can be thought of as an infinitely connected version of a
+\{− ∈ }
+“Koebe-like” domain (i.e. a slit plane) and will prove important for our analysis of
+the rates of convergence in Section 8.
+Note that ΩN is symmetric with respect to the real axis, and so by Proposition
+4.2 the interval ( 1,+ ) is a geodesic of ΩN. We are now going to prove that this
+− ∞
+geodesic is in fact minimal (Lemma 4.4 to follow). For that, we need an important
+reflection principle for the hyperbolic metric due to Minda [37, Theorem 3]. Below
+we state a special version of this principle that is best suited to our purposes.
+Theorem 4.3 ([37]). Let D be a hyperbolic domain. Consider a vertical line L=
+z C: Re z =x
+0
+, for some x
+0
+R, and denote by R the reflection in L. Write
+{ ∈ } ∈
+D
+−
+=D z C: Re z <x
+0
+and D+ =D z C: Re z >x
+0
+.
+∩{ ∈ } ∩{ ∈ }
+If D = and R(D ) D+, then for any piecewise C1-smooth curve γ in D
+− − −
+̸ ∅ ⊆
+we have that ℓ (γ) ℓ (R γ), with equality if and only if D is symmetric with
+D D
+≥ ◦
+respect to L.
+Lemma 4.4. The curve γ: ( 1,+ ) ΩN with γ(t)=t is a minimal geodesic of
+− ∞ →
+ΩN.
+Proof. As mentioned earlier, Proposition 4.2 already tells us that γ is a geodesic.
+Fix t ,t ( 1,+ ) with t t . We assume, towards a contradiction, that
+1 2 1 2
+∈ − ∞ ≤
+there exists a minimal geodesic δ: [0,1] ΩN joining γ(t
+1
+) and γ(t
+2
+) that is not
+→
+a reparametrisation of γ . Then, γ and δ are not homotopic to one another.
+|
+[t1,t2]
+ConsidertheverticallineL= z C: Rez = 1 andletRbethereflectioninL.
+Also, write Ω−N = ΩN z C { : R ∈ e z < 1 an − d } Ω+ N = ΩN z C: Re z > 1 .
+∩{ ∈ − } ∩{ ∈ − }
+In order for δ to lie in a different homotopy class from γ, the trace δ([0,1]) has
+to intersect the domain Ω−N . So, we can find r
+1
+,r
+2
+(0,1) with r
+1
+< r
+2
+so that
+∈
+δ((r
+1
+,r
+2
+)) Ω−N and δ(r
+1
+),δ(r
+2
+) L. Moreover, the restriction of δ to the interval
+⊆ ∈
+[r
+1
+,r
+2
+]isaminimalgeodesicofΩN joiningδ(r
+1
+)andδ(r
+2
+). Thatisℓ
+ΩN
+(δ;[r
+1
+,r
+2
+])=
+d (δ(r ),δ(r )). UsingMinda’sreflectionprincipleasstatedinTheorem4.3,along
+ΩN 1 2
+with the fact that ΩN is not symmetric with respect to L, we obtain
+d (δ(r ),δ(r ))=ℓ (δ;[r ,r ])>ℓ (R δ;[r ,r ]).
+ΩN 1 2 ΩN 1 2 ΩN
+◦
+1 2
+
+[PAGE 17]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 17
+But, because the points δ(r ),δ(r ) lie in L, the restriction of R δ to [r ,r ] is a
+1 2 1 2
+◦
+curve in ΩN joining δ(r
+1
+) and δ(r
+2
+). So the definition of the hyperbolic distance
+in (4.9) implies that d (δ(r ),δ(r )) ℓ (R δ;[r ,r ]), and we have reached a
+contradiction.
+ΩN 1 2
+≤
+ΩN
+◦
+1 2
+□
+Aswecanseefromthepreviousresults,determiningthegeodesicsofahyperbolic
+domain is quite a difficult endeavour. So it is often convenient to work with a
+broader class of curves that have similar properties. If D is a hyperbolic domain,
+we will say that a curve γ: [0,+ ) D satisfying lim d (γ(0),γ(t))=+
+t + D
+is a (hyperbolic) quasi-geodesic o ∞ f D → if there exist const → ant ∞ s A 1 and B 0 ∞ so
+≥ ≥
+that
+(4.15) ℓ (γ;[t ,t ]) Ad (γ(t ),γ(t ))+B, for all 0 t t .
+D 1 2 D 1 2 1 2
+≤ ≤ ≤
+If we need to emphasise the constants A and B, we may call γ an (A,B)-quasi-
+geodesic. It is easy to see that γ is a quasi-geodesic if and only if γ is a
+[T,+ )
+| ∞
+quasi-geodesic, for some T > 0. So, in order to show that a curve is a quasi-
+geodesic, it suffices to consider its “tail”.
+Notice that by the definition of the hyperbolic distance d we also have that
+D
+d (γ(t ),γ(t )) ℓ (γ;[t ,t ]), regardless of whether γ is a quasi-geodesic. Thus
+D 1 2 D 1 2
+≤
+the quasi-geodesics of a hyperbolic domain are exactly the curves whose length
+is comparable to the hyperbolic distance. The most important result pertaining
+quasi-geodesics is the famous Shadowing Lemma. This result comes from Gro-
+mov’s Hyperbolicity Theory (see, for example, [28]), but the statement for simply
+connected domains we present below can be found in [17, Theorem 6.9.8].
+Theorem 4.5 ([17]). Assume that D ⊊ C is a simply connected domain and that
+η: [0,+ ) D is an (A,B)-quasi-geodesic of Ω. Then, η lands at some ζ ∂ D,
+C
+∞ → ∈
+andthereexistsageodesicγ: [0,+ ) D ofD landingatζ,andaconstantR>0
+∞ →
+depending only on A and B, such that
+d (η(t),γ)<R, for all t [0,+ ).
+D
+∈ ∞
+We end this section by presenting an estimate for the hyperbolic distance in
+simply connected domains known as the “Distance Lemma” (see [17, Theorem
+5.3.1]). For this, we use δ (z):=dist(z,∂D) to denote the Euclidean distance of a
+D
+point z D from the boundary ∂D of a domain D C.
+∈ ⊆
+Lemma 4.6. Let D ⊊C be a simply connected domain and let z 1 ,z 2 D. Then
+∈
+(cid:18) (cid:19) (cid:90)
+1 z z dz
+1 2
+(4.16) log 1+ | − | d (z ,z ) | | ,
+D 1 2
+4 min δ (z ),δ (z ) ≤ ≤ δ (z)
+D 1 D 2 D
+{ } γ
+where γ is any piecewise C1-smooth curve in D joining z and z .
+1 2
+5. Internally tangent simply connected domains
+Here we develop one of the main tools of our analysis, which roughly shows that
+whentwosimplyconnecteddomains“look”verysimilarclosetoaprimeend, their
+hyperbolic geometries around the prime end are comparable.
+First, we make the following definition.
+
+[PAGE 18]
+18 A.CHRISTODOULOUANDK.ZARVALIS
+Definition 5.1. Let D ⊊ C be a simply connected domain and suppose that
+γ: [0,+ ) D is a geodesic of D. A hyperbolic sector around γ of amplitude
+∞ →
+R>0 in D is the set
+S (γ,R)= z D :d (z,γ)<R .
+D D
+{ ∈ }
+In most of our results we also use the notation
+(cid:0) (cid:1)
+S γ ,R = z D :d (z,γ ))<R , for t 0,
+D
+|
+[t0,+
+∞
+)
+{ ∈
+D
+|
+[t0,+
+∞
+)
+}
+0
+≥
+to denote the “tail” of a hyperbolic sector. Observe that the tail of any hyperbolic
+sector is also a hyperbolic sector. Moreover, for any 0 t t we have the
+0 1
+≤ ≤
+following “monotonicity”
+(cid:0) (cid:1) (cid:0) (cid:1)
+S γ ,R S γ ,R .
+D
+|
+[t1,+
+∞
+)
+⊆
+D
+|
+[t0,+
+∞
+)
+Explicitly computing hyperbolic sectors is a difficult endeavour in most cases.
+In the right half-plane H= z C: Re z >0 , however, simple arguments carried
+{ ∈ }
+out in [18, Lemma 4.4] show that hyperbolic sectors are essentially the same as
+Euclidean angular sectors, as stated below.
+Lemma 5.2 ([18]). Let γ: [0,+ ) H be a geodesic of the right half-plane H,
+∞ →
+with γ([0,+ )) R +. Then, for any R>0 we have
+∞ ⊆
+SH(γ,R)=DH(γ(0),R) reiθ: r >γ(0), θ <β ,
+∪{ | | }
+where β(R)=β (0,π/2) satisfies dH(1,eiβ)=R.
+∈
+The simple geometry of sectors in H allows us to show that hyperbolic sectors
+around different geodesics, landing at the same prime end ζ, are eventually con-
+tainedinoneanother. Thisresultiswell-knowntoexperts,butweprovideasketch
+of the proof for the sake of completeness.
+Proposition 5.3. Let D ⊊ C be a simply connected domain and ζ ∂ C D. If
+∈
+γ ,γ : [0,+ ) D are geodesics of D landing at ζ, then for every R > 0, there
+1 2
+∞ →
+exist R ,R >0 and t 0 so that
+1 2 0
+≥
+(cid:0) (cid:1)
+S γ ,R S (γ ,R) S (γ ,R )
+D 2
+|
+[t0,+
+∞
+) 1
+⊆
+D 1
+⊆
+D 2 2
+Proof. ConjugatingwithanappropriateRiemannmapallowsustoassumethatDis
+therighthalf-planeHandζ = ,whileγ
+1
+([0,+ ))=[x
+1
+,+ )andγ
+2
+([0,+ ))=
+∞ ∞ ∞ ∞
+x+i: x [x ,+ ) , for some x ,x >0. Then, by Lemma 5.2 we have that for
+2 1 2
+{ ∈ ∞ }
+any R>0
+SH(γ
+1
+,R)=DH(x
+1
+,R) reiθ: r >x
+1
+, θ <β ,
+∪{ | | }
+for some β(R) = β (0,π/2) satisfying dH(1,eiβ) = R. Since the M¨obius map
+∈
+z z+i is a hyperbolic isometry of H, we obtain that
+(cid:55)→
+SH(γ
+2
+,R)=DH(x
+2
++i,R) reiθ+i: r >x
+2
+, θ <β .
+∪{ | | }
+TheresultnoweasilyfollowsfromelementaryargumentsinEuclideangeometry. □
+Remark 5.4. Although not explicitly stated, the proof of [18, Lemma 4.6] shows
+that every hyperbolic sector of a simply connected domain D is a hyperbolically
+convex set; that is, for every z,w S (γ,R), the geodesic of D joining z and w is
+D
+∈
+contained in S (γ,R).
+D
+
+[PAGE 19]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 19
+It is easy to see that a hyperbolic sector can be written as a union of hyperbolic
+discs around the points of the geodesic γ, which is similar to the definition of a
+“hyperbolic approach region” given in [1, Definition 2.2.5]. Also, in [1, Lemma
+2.2.7 (iii)] it is shown that when Ω = D, hyperbolic sectors around a geodesic are
+equivalent to the standard Stolz regions we defined in (2.2).
+Hyperbolic sectors allow us to characterise the notion of non-tangential conver-
+gencegiveninDefinition2.1,asstatedinthefollowingresulttakenfrom[18,Propo-
+sition 4.5].
+Proposition 5.5 ([18]). Let D ⊊ C be a simply connected domain and z n D
+{ } ⊆
+a sequence, such that z ζ ∂ D in the Carath´eodory topology of D. The
+n C
+→ ∈
+sequence z converges to ζ non-tangentially if and only if there exists a geodesic
+n
+{ }
+γ: [0,+ ) D of D landing at ζ, and a number R > 0, such that z is
+n
+∞ → { }
+eventually contained in the sector S (γ,R).
+D
+The following definition is in some sense an extension of a standard notion in
+complex analysis, that of an inner tangent (see, for example, [1, Definition 2.4.8]
+and [34, Definition V. 5.1]).
+Definition 5.6. Let D 1 D 2 ⊊ C be two simply connected domains and ζ
+⊆ ∈
+∂ D . We say that D is internally tangent to D at ζ, if there exists a geodesic
+C 2 1 2
+γ: [0,+ ) D of D , landing at ζ, such that for any R>0, there exists t 0
+2 2 0
+∞ → ≥
+so that
+S (γ ,R) D .
+D2
+|
+[t0,+
+∞
+)
+⊆
+1
+Remark 5.7. Note that due to Proposition 5.3, Definition 5.6 is independent of
+the choice of the geodesic γ. Moreover, the notion of internally tangent domains is
+conformally invariant. Also, by Proposition 5.5, we can immediately see that D is
+1
+internally tangent to D at ζ if and only if it eventually contains any sequence of
+2
+D converging non-tangentially to ζ.
+2
+OnecanexpectthatwhenD isinternallytangenttoD atsomeζ ∂ D ,the
+1 2 C 2
+∈
+boundaries of D and D look very similar close to ζ. This idea is made precise in
+1 2
+the next lemma.
+Lemma 5.8. Let D 1 D 2 ⊊C be two simply connected domains such that D 1 is
+⊆
+internally tangent to D at ζ ∂ D . Then, there exists a unique prime end ζ
+2 C 2 1
+∈ ∈
+∂ D of D with the following property: If C is a null-chain of D representing
+C 1 1 n 1
+{ }
+ζ , γ: [0,+ ) D is a geodesic of D landing at ζ ∂ D and R>0, then for
+1 2 2 C 2
+∞ → ∈
+all n 2 there exists t >0 so that
+n
+≥
+(cid:0) (cid:1)
+(5.1) S γ ,R V ,
+D2
+|
+[tn,+
+∞
+)
+⊆
+n
+where V is the interior part of C . Moreover, ζ has the same impression as ζ.
+n n 1
+Proof. Using a conformal map we can assume that D 2 = D and ζ = 1 ∂D.
+∈
+Moreover, due to Proposition 5.3 we can choose the geodesic γ: [0,+ ) D so
+∞ →
+that γ([0,+ )) [0,1) and lim
+t +
+γ(t) = 1. In this setting SD(γ,R) can be
+∞ ⊆ → ∞
+thought of as a standard Stolz angle given by (2.2).
+Since D 1 is internally tangent to D at 1, there exists some t 0 >0 so that
+(cid:0) (cid:1)
+(5.2) SD γ
+|
+[t0,+
+∞
+)
+,R
+⊆
+D
+1
+.
+We are going to construct the desired prime end ζ ∂ D . Let C(1,r ) be the
+1 C 1 n
+∈
+Euclideancirclecentredat1andofradiusr >0,where r isastrictlydecreasing
+n n
+{ }
+
+[PAGE 20]
+20 A.CHRISTODOULOUANDK.ZARVALIS
+sequence converging to 0. Omitting the first few terms, if necessary, we have that
+(cid:0) (cid:1)
+C(1,r
+n
+)
+∩
+SD γ
+|
+[t0,+
+∞
+)
+,R
+̸
+=
+∅
+, for all n
+∈
+N.
+Then, due to (5.2) we have that C(1,r ) D = . Let C be the connected
+n 1 n
+∩ (cid:0) ̸ ∅ (cid:1)
+component of C(1,r
+n
+)
+∩
+D
+1
+that intersects SD γ
+|
+[t0,+
+∞
+)
+,R . Due to our choice of
+the sequence r , we have that C is a null-chain of D . We are going to show
+n n 1
+{ } { }
+that the prime end ζ ∂ D represented by C has the desired properties.
+1 C 1 n
+∈ { }
+Fix n 2 and let V be the interior part of C . Then,
+n n
+≥
+(cid:0) (cid:1)
+(5.3) SD γ
+|
+[t0,+
+∞
+)
+,R
+∩
+D(1,r
+n
+)
+⊆
+V
+n
+,
+where D(1,r ) is the Euclidean disc bounded by C(1,r ). We can also choose
+n n
+t t large enough so that
+n 0
+≥
+(cid:0) (cid:1)
+(5.4) SD γ
+|
+[tn,+
+∞
+)
+,R
+⊆
+D(1,r
+n
+).
+Note that since
+(cid:0) (cid:1) (cid:0) (cid:1)
+SD γ
+|
+[tn,+
+∞
+)
+,R
+⊆
+SD γ
+|
+[t0,+
+∞
+)
+,R ,
+we can combine (5.3) and (5.4) in order to obtain that
+(cid:0) (cid:1) (cid:0) (cid:1)
+SD γ
+|
+[tn,+
+∞
+)
+,R
+⊆
+SD γ
+|
+[t0,+
+∞
+)
+,R
+∩
+D(1,r
+n
+)
+⊆
+V
+n
+,
+asrequiredfor(5.1). Furthermore,becauseV D(1,r ),weimmediatelygetthat
+n n
+⊆
+the impression of ζ is the singleton 1 .
+1
+{ }
+Now,if C isanyothernull-chainrepresentingζ ,thensincetheinteriorpartsof
+{
+n′
+}
+1
+C and C are eventually contained in one another we get that (5.1) will also
+{
+n
+} {
+n′
+}
+holdforV
+n′
+. Finally,ifζ(cid:101)1
+∈
+∂
+C
+D
+1
+isanyprimeend,differentfromζ
+1
+,representedby
+some null-chain C(cid:102)n , then the interior parts of C
+n
+and C(cid:102)n are eventually disjoint,
+meaning that ζ { is th } e unique prime end of D satisfying (5.1). □
+1 1
+Remark 5.9. Whenever the simply connected domain D is internally tangent
+1
+to D at ζ ∂ D , we are going to say that the prime end ζ ∂ D given by
+2 C 2 1 C 1
+∈ ∈
+Lemma 5.8 is the prime end of D associated to ζ.
+1
+The main result of this section, given below, further explores the similarities
+between internally tangent domains alluded to in Lemma 5.8, by showing that if
+D isinternallytangenttoD atζ,thenthehyperbolicgeometriesofD andD are
+1 2 1 2
+similar close to ζ. This is inspired by the localization results given in [18, Section
+3].
+Theorem 5.10. Let D 1 D 2 ⊊C be two simply connected domains such that D 1
+⊆
+is internally tangent to D at ζ ∂ D . Fix any geodesic γ :[0,+ ) D of D
+2 C 2 2 2
+∈ ∞ →
+landing at ζ and a number K > 1. Then, for any R > 0 there exists some t 0
+1
+≥
+such that
+(a) S (γ ,R) D ,
+(b) λ
+D2
+(z) |
+[t1,+
+λ ∞
+)
+(z) ⊆ Kλ
+1
+(z), for all z S (γ ,R),
+(c) d D2 (z,w ≤ ) D d 1 (z ≤ ,w) D2 Kd (z,w), fo ∈ r a D ll 2 z,w | [t1,+ S ∞ ) (γ ,R).
+D2
+≤
+D1
+≤
+D2
+∈
+D2
+|
+[t1,+
+∞
+)
+Proof. Let z D 2 and c > 0. Take a Riemann map ϕ: D D 2 , with ϕ(0) = z.
+∈ →
+Then, ϕ(DD(0,c)) = D
+D2
+(z,c) due to the conformal invariance of the hyperbolic
+distance. So, using (4.5), we get
+1
+(5.5) λ (z)= λ (0).
+DD2 (z,c) ϕ(0) DD(0,c)
+| ′ |
+
+[PAGE 21]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 21
+But, the function z (tanhc)z maps D conformally onto DD(0,c), meaning that
+(cid:55)→
+1
+(5.6) λ
+DD(0,c)
+(0)=
+tanhc
+λD(0).
+Combining (5.5) with (5.6) we get that
+1 1 1
+(5.7) λ (z)= λ (0)= λ (z).
+DD2 (z,c) ϕ(0) tanhc DD(0,c) tanhc D2
+| ′ |
+Now, fix a hyperbolic sector S (γ,R) and a number K > 1 as in the statement
+D2
+of the theorem. We can then choose c > 0 large enough so that 1 < K. Since
+tanhc
+D is internally tangent to D at ζ, there exists t 0 so that S (γ ,R) is
+1 2 0
+≥
+D2
+|
+[t0,+
+∞
+)
+contained in D .
+1
+We claim that there exists t t so that for any z S (γ ,R), we have
+1
+≥
+0
+∈
+D2
+|
+[t1,+
+∞
+)
+that D (z,c) D .
+D2
+⊆
+1
+If this were not the case, then there would exist a sequence t [t ,+ ), with
+n 0
+{ } ⊆ ∞
+n +
+t fo n r −− e → v − e − r − ∞ y → n + ∈ ∞ N , a , n s d o a th s a e t qu D en D c 2 e (z o n f , p c) oi ∩ nt D s 1 c { z ̸ = n } ∅ ⊆ . D N 2 ot w e it t h ha z t n { ∈ z n S } D2 c ( o γ n | v [t e n r , g + e ∞ s ) n ,R on ) - ,
+tangentially to ζ in D
+2
+. Choose a sequence w
+n ∈
+D
+D2
+(z
+n
+,c)
+∩
+D
+1
+c, for n
+∈
+N; that
+is d
+D2
+(w
+n
+,z
+n
+) < c for all n
+∈
+N. According to Lemma 4.1 (a), this means that
+w also converges to ζ non-tangentially in D . But, the fact that w is not
+n 2 n
+{ } { }
+contained in D contradicts the equivalent definition of internally tangent domains
+1
+given in Remark 5.7.
+With our claim proved, notice that since t t , we have that S (γ ,R)
+1
+≥
+0 D2
+|
+[t1,+
+∞
+)
+is contained in S (γ ,R) D , which yields (a). Let us now consider a
+D2
+|
+[t0,+
+∞
+)
+⊆
+1
+point z S (γ ,R). By the domain monotonicity of the hyperbolic metric
+∈
+D2
+|
+[t1,+
+∞
+)
+(4.14), our claim, and (5.7), we have that
+1
+λ (z) λ (z) λ (z)= λ (z)<Kλ (z).
+D2 ≤ D1 ≤ DD2 (z,c) tanhc D2 D2
+This last inequality is (b). For (c), let z,w S (γ ,R) and let η: [0,1]
+∈
+D2
+|
+[t1,+
+∞
+)
+→
+D be the geodesic of D joining z and w. By Remark 5.4 the hyperbolic sector
+2 2
+S (γ ,R) is a hyperbolically convex set and thus contains the geodesic η.
+D2
+|
+[t1,+
+∞
+)
+Also, η([0,1]) D , due to part (a). So, by the domain monotonicity of the
+1
+⊆
+hyperbolic metric (4.14), we have
+(cid:90) (cid:90)
+d (z,w) d (z,w) λ (ζ)dζ K λ (ζ)dζ =K d (z,w). □
+D2
+≤
+D1
+≤
+D1
+| |≤
+D2
+| |
+D2
+η η
+As a corollary of Theorem 5.10 we show that whenever D is internally tangent
+1
+to D , the two domains share many quasi-geodesics. Before proving this result,
+2
+stated in Corollary 5.12 to follow, we require a corollary of the Shadowing Lemma
+(Theorem 4.5) that can be found in [17, Corollary 6.3.9].
+Corollary 5.11 ([17]). Let D ⊊ C be a simply connected domain and ζ ∂ C D.
+∈
+If η: [0,+ ) D is a quasi-geodesic of D landing at ζ and z D, then z
+n n
+∞ → { }⊆ { }
+converges to ζ non-tangentially in D if and only if there exists a constant R > 0,
+so that
+d
+D
+(z
+n
+,η) R, for all n N.
+≤ ∈
+Corollary 5.12. Let D 1 D 2 ⊊ C be simply connected domains such that D 1 is
+⊆
+internally tangent to D at ζ ∂ D . Also, let ζ ∂ D be the prime end of D
+2 C 2 1 C 1 1
+∈ ∈
+associated to ζ.
+
+[PAGE 22]
+22 A.CHRISTODOULOUANDK.ZARVALIS
+(a) For any quasi-geodesic η : [0,+ ) D of D landing at ζ there exists
+2 2 2
+∞ →
+a constant t 0 so that η ([t ,+ )) D , and η : [t ,+ ) D is a
+1 2 1 1 2 1 1
+≥ ∞ ⊆ ∞ →
+quasi-geodesic of D . When η ([0,+ )) D , t can be chosen to be zero.
+1 2 1 1
+∞ ⊆
+(b) Any quasi-geodesic η : [0,+ ) D of D landing at ζ is also a quasi-
+1 1 1 1
+∞ →
+geodesic of D landing at ζ in the Carath´eodory topology of D .
+2 2
+Proof. For part (a), let η : [0,+ ) D be an (A,B)-quasi-geodesic of D . By
+2 2 2
+∞ →
+theShadowingLemma,Theorem4.5,thereexistsageodesicγ: [0,+ ) D ofD
+2 2
+∞ →
+andaconstantR>0,sothatη (t) S (γ,R),forallt 0. ForanyfixedK >1,
+2
+∈
+D2
+≥
+Theorem 5.10 implies that there exists t 0 such that S (γ ,R) D
+0
+≥
+D2
+|
+[t0,+
+∞
+)
+⊆
+1
+and
+(5.8) λ (z) Kλ (z), for all z S (γ ,R).
+D1
+≤
+D2
+∈
+D2
+|
+[t0,+
+∞
+)
+We can also find t 0, so that
+1
+≥
+η (t) S (γ ,R) D , for all t t .
+2
+∈
+D2
+|
+[t0,+
+∞
+)
+⊆
+1
+≥
+1
+Thisalreadyshowsthatη ([t ,+ ))liesinD . Also, using (5.8), wehavethatfor
+2 1 1
+∞
+all t s t
+1
+≤ ≤
+(cid:90) (cid:90)
+ℓ (η ;[s,t])= λ (z)dz K λ (z)dz
+D1 2 D1
+| |≤
+D2
+| |
+η2|[s,t] η2|[s,t]
+=Kℓ (η ;[s,t]) KA d (η (s),η (t))+KB
+D2 2
+≤
+D2 2 2
+KAd (η (s),η (t))+KB.
+≤
+D1 2 2
+Therefore η : [t ,+ ) D is a (KA,KB)-quasi-geodesic of D . If, in addition,
+2 1 1 1
+∞ →
+weassumethatη ([0,+ )) D ,thensettingB =KB+ℓ (η ;[0,t ])weobtain
+2
+∞ ⊆
+1 ′ D1 2 1
+that η : [0,+ ) D is a (KA,B )-quasi-geodesic of D .
+2 1 ′ 1
+∞ →
+For part (b), let η be a quasi-geodesic of D landing at ζ ∂ D (recall that
+1 1 1 C 1
+∈
+the prime end ζ was constructed in Lemma 5.8). Because D is internally tangent
+1 1
+to D at ζ ∂ D , there exists a geodesic γ : [0,+ ) D of D landing at
+2 C 2 2 2 2
+∈ ∞ →
+ζ, such that γ ([0,+ )) D . We claim that there exist constants t 0 and
+2 1 2
+∞ ⊆ ≥
+R > 0, so that η (t) S (γ ,R), for all t t . If this were not the case, there
+′ 1
+∈
+D2 2 ′
+≥
+2
+n +
+would exist a sequence t n [0,+ ), with t n → ∞ + , so that η 1 (t n ) is
+{ } ⊆ ∞ −−−−−→ ∞ { }
+not contained in any hyperbolic sector of D around γ . Observe that η (t )
+2 2 1 n
+{ }
+converges to ζ non-tangentially in D due to Corollary 5.11. But, from part (a),
+1 1
+γ is also a quasi-geodesic of D . Therefore using Corollary 5.11, again, along with
+2 1
+the domain monotonicity of the hyperbolic distance 4.14, we can find a constant
+d>0 so that
+d (η (t ),γ ) d (η (t ),γ ) d,
+D2 1 n 2
+≤
+D1 1 n 2
+≤
+which implies that η (t ) is contained in the sector S (γ ,d), leading to a
+{
+1 n
+}
+D2 2
+contradiction. Hence,wehavethatη iseventuallycontainedinahyperbolicsector
+1
+of D. This immediately yields that η
+1
+lands at ζ in the Carath´eodory topology of
+D . The fact that η is a quasi-geodesic of D follows from arguments similar to
+2 1 2
+those in part (a). □
+CombiningCorollary5.12withCorollary5.11immediatelyyieldsthatinternally
+tangent domains share any sequences converging non-tangentially.
+Corollary 5.13. Let D 1 D 2 ⊊ C be simply connected domains such that D 1 is
+⊆
+internally tangent to D at ζ ∂ D . Also, let ζ ∂ D be the prime end of D
+2 C 2 1 C 1 1
+∈ ∈
+associated to ζ. Any sequence z D converging non-tangentially to ζ in D is
+n 2 2
+{ }⊆
+
+[PAGE 23]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 23
+eventuallycontainedinD andconvergesnon-tangentiallytoζ inD . Conversely,
+1 1 1
+any sequence z D converging non-tangentially to ζ in D also converges to
+n 1 1 1
+{ }⊆
+ζ non-tangentially in D .
+2
+Using Corollary 5.13 we can prove a transitivity property for internally tangent
+domains.
+Corollary 5.14. Let D 1 D 2 D 3 ⊊ C be simply connected domains and ζ
+⊆ ⊆ ∈
+∂ D .
+C 3
+(a) AssumethatD isinternallytangenttoD atζ. ThenD isalsointernally
+1 3 2
+tangent to D at ζ, and D is internally tangent to D at the prime end of
+3 1 2
+D associated to ζ.
+2
+(b) If D is internally tangent to D at ζ and D is internally tangent to D
+2 3 1 2
+at the prime end of D associated to ζ, then D is internally tangent to D
+2 1 3
+at ζ.
+Proof. For part (a), the fact that D is internally tangent to D at ζ follows im-
+2 3
+mediately from the definition. Let ζ ∂ D be the prime end of D associated
+2 C 2 2
+∈
+to ζ. We now show that D is internally tangent to D at ζ . Let z D be a
+1 2 2 n 2
+{ }⊆
+sequenceconvergingnon-tangentiallytoζ inD . DuetoRemark5.7,ourgoalisto
+2 2
+show that z is eventually contained in D . Since D is internally tangent to D
+n 1 2 3
+{ }
+at ζ, Corollary 5.13 implies that z is eventually contained in D and converges
+n 3
+{ }
+to ζ in D . But, D is also internally tangent to D at ζ, meaning that z is
+3 1 3 n
+{ }
+eventually contained in D , again due to Remark 5.7, as required. Part (b) follows
+1
+from similar arguments. □
+In most of our results, we will consider a domain D D that is internally
+⊆
+tangent to D at a point ζ ∂D. In this case many of our previous statements and
+∈
+arguments are simpler, since the use of the Carath´eodory topology for D ∂ CD is
+∪
+not necessary as it coincides with the Euclidean topology of D. Furthermore, in
+this setting the notion of internally tangent domains is closely related to another
+importantpropertyofconformalmaps,called“semi-conformality”or“isogonality”
+on the boundary. The version of this property we require is stated below and is
+a special case of a celebrated result by Ostrowski (see, for example, [34, Theorem
+5.5, p. 177]). We also refer to [35] for a recent exploration of semi-conformality.
+Theorem 5.15. If D D is a simply connected domain internally tangent to D
+at ζ ∂D, there exists a ⊆ Riemann map ϕ: D D so that ∠limϕ(z)=ζ and
+∈ → z ζ
+→
+(cid:18) (cid:19)
+1 ζϕ(z)
+∠limarg − [0,2π).
+z ζ 1 ζz ∈
+→ −
+6. Fundamental domain and semigroup-fication
+With most of the necessary preliminary material in place, we now develop an
+extension of the “semigroup-fication” technique introduced by Bracci and Roth in
+[22], that will allow us to partially embed any holomorphic self-map of D into a
+continuous semigroup. In particular, in this section we prove Theorems A and B.
+Let us start with the formal definition of a fundamental domain.
+Definition 6.1. Let f: D D be holomorphic. We say that a set U D is a
+→ ⊆
+fundamental domain for f if it satisfies the following properties:
+
+[PAGE 24]
+24 A.CHRISTODOULOUANDK.ZARVALIS
+(i) U is simply connected,
+(ii) f(U) U,
+⊆
+(iii) f is univalent on U,
+(iv) for every z 0 D, there exists n 0 N such that fn(z 0 ) U, for all n n 0 .
+∈ ∈ ∈ ≥
+Note that condition (iv) is equivalent to the condition D= (cid:83)+ n= ∞ 1 f − n(U), where
+f n(U) denotes the preimage of U under the nth iterate of f, that was stated in
+−
+the Introduction.
+The existence of a fundamental domain was first established by Cowen [29,
+Proposition 3.1, Theorem 3.2], and was based on an earlier construction by Pom-
+merenke [39, Theorem 2]. He also showed that whenever f is non-elliptic and fn
+{ }
+converges non-tangentially, the fundamental domain is internally tangent to the
+unit disc at the Denjoy–Wolff point. A construction similar to Cowen’s appears in
+[27, Theorem 2.2]. For the case of a zero-parabolic map, Contreras, D´ıaz-Madrigal
+andPommerenke[26,Theorem5.1]gaveanentirelydifferentconstructionofafun-
+damental domain which is always internally tangent to the disc. All these results
+can be summed up in the following theorem. For a more holistic approach on the
+concept of fundamental domains we refer to [1, Section 3.5].
+Theorem 6.2 ([26,29]). Let f: D D be a non-elliptic map with Denjoy–Wolff
+→
+point τ ∂D, and suppose that h: D C is a Koenigs function for f. There
+∈ →
+exists a fundamental domain U for f on which h is univalent. If, in addition, f is
+hyperbolic or zero-parabolic, U can be chosen to be internally tangent to D at τ.
+AkeystepinthetechniquedevelopedbyBracciandRothisamethodofproduc-
+ingastarlikeatinfinitysubdomainofanasymptoticallystarlikeatinfinitydomain,
+given in [22, Lemma 7.6].
+Lemma 6.3 ([22]). Let Ω ⊊ C be a domain asymptotically starlike at infinity.
+There exists a non-empty, simply connected, starlike at infinity domain Ω Ω
+∗
+⊆
+which satisfies
+(cid:91) (cid:91)
+(Ω n)= (Ω t).
+∗
+− −
+n N t 0
+∈ ≥
+Adopting the terminology from [22], we call the subdomain Ω the starlike-
+∗
+fication ofΩ. In[22, Theorem9.2]itisshownthatthestarlike-ficationofaspecific
+typeofsimplyconnecteddomaineventuallycontainsallnon-tangentiallyconverging
+sequences, as stated below.
+Theorem 6.4 ([22]). Let Ω ⊊ C be a simply connected domain, asymptotically
+(cid:83)
+starlikeatinfinity, suchthat (Ω n)isnotastrip. ConsideraRiemannmap
+n N −
+h: D Ω satisfying lim t + h∈ − 1(w 0 +t) = ζ ∂D, for some (any) w 0 Ω. If
+z n → D converges non-t→ang∞entially to ζ in D th ∈ en h(z n ) is eventually co ∈ ntained
+{ }⊆ { }
+in Ω .
+∗
+Todescribeourextensionofsemigroup-fication,fortherestofthissectionwefix
+a non-elliptic map f: D D with Denjoy–Wolff point τ ∂D, a Koenigs domain
+→ ∈
+Ω⊊CandaKoenigsfunctionh: D Ω. Also, supposethatU isthefundamental
+→
+domain for f given by Theorem 6.2.
+Lemma 6.5. The domain h(U) is asymptotically starlike at infinity and satisfies
+(cid:91) (cid:91)
+(6.1) (h(U) n)= (Ω n).
+− −
+n N n N
+∈ ∈
+
+[PAGE 25]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 25
+Proof. We first show that h(U)+1 h(U). Let h(z) h(U), for some z U.
+⊆ ∈ ∈
+Then, because h is a Koenigs function for f we have that h(z)+1=h(f(z)). But,
+U is a fundamental domain for f, meaning that f(z) U. So, h(f(z)) h(U).
+∈ ∈
+Since Ω is itself asymptotically starlike at infinity, to complete the proof it suffices
+to show (6.1). Note that we trivially have h(U) Ω and so
+⊆
+(cid:91) (cid:91)
+(h(U) n) (Ω n).
+− ⊆ −
+n N n N
+∈ ∈
+(cid:83)
+Fortheinverseinclusion,letw
+∈ n N
+(Ω
+−
+n). Then,w+N
+∈
+ΩforsomeN
+∈
+N.
+Write h(z)=w+N, for some z D ∈. Again from the fact that U is a fundamental
+∈
+domain for f, we have that fn0(z) U for some n
+0
+N. So,
+∈ ∈
+w+N +n =h(z)+n =h(fn0(z)) h(U).
+0 0
+∈
+Therefore, w (h(U) N n ) (cid:83) (h(U) n). □
+∈ − − 0 ⊆ n N −
+∈
+Lemma 6.5 allows us to apply Lemma 6.3 on h(U) in order to obtain a simply
+connected, starlike at infinity subdomain h(U) h(U). Moreover, h(U) satisfies
+∗ ∗
+⊆
+(cid:91) (cid:91) (cid:91) (cid:91)
+(6.2) (h(U) n)= (h(U) t)= (h(U) n)= (Ω n).
+∗ ∗
+− − − −
+n N t 0 n N n N
+∈ ≥ ∈ ∈
+The first equality follows from simple arguments, the second from Lemma 6.3 and
+the third is (6.1).
+Recall that h is univalent on U due to Theorem 6.2. Thus, we can define
+(6.3) V :=h U− 1(h(U) ∗ ),
+|
+which is a simply connected subdomain of D (see Figure 1). In fact, we are going
+to show that V is a fundamental domain for f that is internally tangent to D at τ,
+the Denjoy–Wolff point of f, whenever U is internally tangent to D.
+h
+Ω
+h(U)
+D U V h(U) ∗
+h U− 1
+|
+Figure 1. Constructing the domain V.
+Lemma6.6. ThesetV isafundamentaldomainforf. Inaddition,V isinternally
+tangent to D at τ whenever U has the same property.
+
+[PAGE 26]
+26 A.CHRISTODOULOUANDK.ZARVALIS
+Proof. Using a translation we can assume, without loss of generality, that 0
+∈
+h(U) . We first show that V is a fundamental domain. Note that V is simply
+∗
+connected by construction and f is univalent on V since V U and U was a
+⊆
+fundamentaldomain. Now,foranyz V,wehavethath(f(z))=h(z)+1 h(U)
+∗
+∈ ∈
+because h(U) is starlike at infinity. Since h is univalent on U, we obtain that
+∗
+f(z)=h U− 1(h(z)+1) V, showing that f(V) V.
+| ∈ ⊆
+Let z
+0
+D. Because U is a fundamental domain, there exists n
+0
+N, so that
+∈ ∈
+fn0(z
+0
+) U. So, h(z
+0
+)+n
+0
+=h(fn0(z
+0
+)) h(U), meaning that
+∈ ∈
+(cid:91) (cid:91)
+h(z ) (h(U) n)= (h(U) n),
+0 ∗
+∈ − −
+n N n N
+∈ ∈
+using(6.2). Weconcludethatthereexistsn
+1
+Nsothath(fn1(z
+0
+))=h(z
+0
+)+n
+1
+∈ ∈
+h(U) ∗ ,andtheunivalenceofhonU impliesthatfn1(z 0 )=h U− 1(h(z 0 )+n 1 ) V,
+| ∈
+as required for part (iv) of Definition 6.1. This concludes the proof that V is a
+fundamental domain for f.
+Suppose now that U is internally tangent to D at τ. We split the proof in two
+cases depending on the type of f. First, we assume that f is hyperbolic. Then
+(cid:83)
+(Ω n) is a horizontal strip and, up to conjugation with a translation, we
+n N −
+can∈assume that
+(cid:91) (cid:91)
+(h(U)
+∗
+n)= (Ω n)= x+iy C: y <y
+0
+=:S
+0
+,
+− − { ∈ | | }
+n N n N
+∈ ∈
+for some y (0,+ ). Note the inclusion h(U) h(U) S . Denote by
+0 ∗ 0
+∈ ∞ ⊆ ⊆
++ the prime end of the infinity of S accessed through the positive real axis.
+0
+∞
+We will show that h(U) is internally tangent to + ∂ S . Because S is
+∗ C 1 0
+∞ ∈
+symmetric with respect to the real axis, Proposition 4.2 tells us that the half-line
+γ(t) = t, with t 0, is a hyperbolic geodesic of S that lands at the prime end
+1
+≥
++ . Also, simple calculations show that for any t 0 the hyperbolic sector
+1
+∞(cid:0) (cid:1) ≥
+S
+S0
+γ
+|
+[t1,+
+∞
+)
+,R is contained in a half-strip of the form S
+δ,x1
+=
+{
+x+iy
+∈
+C: x
+1
+<
+x, y <δ ,forsomex
+1
+Rdependingont
+1
+andR,andsomeδ (0,y
+0
+)depending
+| | } ∈ ∈
+only on R. Let us fix some R > 0 and let x 0 R be the number for which
+∈
+S (γ,R) S (i.e. the x obtained for t = 0). Consider the vertical line
+S1
+⊆
+δ,x0 0
+segment L = x+iy C: x = x
+0
+, y < δ . Because L is compactly contained
+(cid:83) { ∈ | | }
+in S = (h(U) n), there exists some n so that L+n h(U) . But
+0 n N ∗ − 0 0 ⊆ ∗
+h(U) is star∈like at infinity, so L+n +t h(U) , for all t > 0. This means that
+∗ 0 ∗
+⊆
+S
+δ,x0
+∩{
+z
+∈
+C: Re
+(cid:0)
+z
+≥
+x
+0
++n
+0
+}(cid:1) ⊆
+h(U)
+∗
+. So, we can choose some t
+0
+≥
+0 large
+enough so that S γ ,R is contained in h(U) , as required for h(U) to
+S1
+|
+[t0,+
+∞
+) ∗ ∗
+beinternallytangenttoS . Now, bythetransitivitypropertyofinternallytangent
+1
+domains, Corollary 5.14 (a), we get that h(U) is also internally tangent to S at
+0
++ ∂ S . As a slight abuse of notation, let us also denote by + ∂ h(U)
+C 0 C
+∞ ∈ ∞ ∈
+the prime end of h(U) associated to + ∂ S . Corollary 5.14 (a) also yields
+C 0
+∞ ∈
+that h(U) is internally tangent to h(U) at + ∂ h(U). But recall that h
+∗ C U
+∞ ∈ |
+mapsU conformallyontoh(U)andV conformallyontoh(U) . So,bytheconformal
+∗
+invarianceofthenotionofinternallytangentdomainsweobtainthatV isinternally
+tangent to U at the prime end of U associated to τ. As U was already internally
+tangent to D at τ, a final use of the transitivity property of internally tangent
+domains, Corollary 5.14 (b), yields that V is internally tangent to D at τ.
+(cid:83) (cid:83)
+Iff isparabolic,then (Ω n)isnotastripandsoneitheris (h(U) n),
+n N − n N −
+due to (6.1). Write τ ∈∂ U for the prime end of U associated to τ∈, which exists
+U C
+∈
+
+[PAGE 27]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 27
+because U was assumed to be internally tangent to D at τ. Take a Riemann map
+ϕ: D U with ϕ(τ) = τ U (we identify ϕ with its Carath´eodory extension, for
+→
+simplicity). Let z n D be a sequence that converges non-tangentially in D to
+{ } ⊆
+τ. Due to Remark 5.7, in order to prove that V is internally tangent to D at τ,
+it suffices to show that z is eventually contained in V. Corollary 5.13 implies
+n
+{ }
+that z is eventually contained in U and converges non-tangentially in U to τ .
+n U
+{ }
+Hence, by deleting finitely many terms from z if necessary, we have that the
+n
+{ }
+sequence ϕ − 1(z n ) D converges to τ non-tangentially in D. Now, recall that
+{ } ⊆
+h U maps U conformally onto h(U), meaning that h U ϕ: D h(U) is a Riemann
+| | ◦ →
+map. Itiseasytoseethatforanyw 0 Ω,wehavethatlim t + ϕ − 1 h U− 1(w 0 +
+∈ → ∞ ◦ |
+t) = τ. Therefore, we can apply Theorem 6.4 to the asymptotically starlike at
+infinitydomainh(U),theRiemannmaph ϕandthesequence ϕ 1(z ) inorder
+U − n
+| ◦ { }
+to obtain that h ϕ(ϕ 1(z )) = h (z ) is eventually contained in h(U) .
+U − n U n ∗
+{ | ◦ } { | }
+Finally, recalling that, by construction, h maps V conformally onto h(U) yields
+U ∗
+that z is eventually contained in V, as | required. □
+n
+{ }
+Collecting the material we presented so far, we can see that Theorem A has
+alreadybeenproved. Tobemoreprecise,thefundamentaldomainV weconstructed
+satisfiesallnecessaryproperties,sincehisunivalentonV,itsimageh(V)=h(U) is
+∗
+starlikeatinfinity,and(1.1)ofTheoremAisexactly(6.2). Furthermore,whenf is
+hyperbolicorzero-parabolic,U isinternallytangenttoDatτ,duetoTheorem6.2,
+andthussoisV,duetoLemma6.6. Thus,(1.2)ofTheoremAfollowsimmediately
+from Theorem 5.10 (a) and (b).
+We now move on to the semigroup-fication of f, Theorem B. Define the semi-
+group ϕ t : V
+→
+V by ϕ t (z) = h
+|
+−V 1(h
+|
+V (z)+t), for any t
+≥
+0. It is easy to see
+that h V : V C is a Koenigs function of ϕ t , with Koenigs domain h(U) ∗ . More-
+| →
+over, (ϕ ) is non-elliptic and (6.2) shows that ϕ and f have the same “type”, i.e.
+t t
+both are either hyperbolic, zero-parabolic or positive-parabolic. By construction
+we have that f =ϕ , meaning that we have embedded f into (ϕ ), in the domain
+V 1 t
+|
+V. Inductively this yields that fn(z) = ϕ
+n
+(z), for any z V and all n N. The
+∈ ∈
+semigroup (ϕ ) will be called the semigroup-fication of f in V.
+t
+These facts already prove (a) and (b) of Theorem B.
+Let us discuss the convergence of the trajectories of the semigroup-fication (ϕ )
+t
+of f. We start with two general results about semigroups in simply connected
+domains. Firstly, we prove that for any semigroup (ψ ) in a simply connected
+t
+domain D, the function t ψ (z) is a Lipschitz function between the complete
+t
+(cid:55)→
+metric spaces (R +, ) and (D,d
+D
+), for any z D.
+|·| ∈
+Lemma 6.7. Let D ⊊ C be a simply connected domain and suppose that (ψ t )
+is a non-elliptic semigroup in D. Then, for every z D there exists a constant
+∈
+c:=c(z)>0, so that
+d (ψ (z),ψ (z)) ct t , for all t ,t 0.
+D t1 t2
+≤ |
+1
+−
+2
+|
+1 2
+≥
+Proof. Let g be a Koenigs function of (ψ ) and write Ω := g(D) for the Koenigs
+t
+domain. Recall that g is univalent, and Ω is simply connected and starlike at
+infinity. Fix z D. By the conformal invariance of the hyperbolic distance, we
+∈
+have
+(6.4) d (ψ (z),ψ (z))=d (g(z)+t ,g(z)+t ), for all t t 0.
+D t1 t2 Ω 1 2 2
+≥
+1
+≥
+
+[PAGE 28]
+28 A.CHRISTODOULOUANDK.ZARVALIS
+Applying Lemma 4.6 to the horizontal line segment joining g(z)+t and g(z)+t ,
+1 2
+we get
+(cid:90)
+t2
+dt
+d (g(z)+t ,g(z)+t ) .
+Ω 1 2
+≤ δ (g(z)+t)
+Ω
+t1
+However, the Koenigs domain of a non-elliptic semigroup is starlike at infinity,
+meaning that δ (g(z)+t) is an increasing function of t 0. Thus, we have that
+Ω
+≥
+(cid:90)
+t2
+dt 1
+(t t ), for all t t 0.
+2 1 2 1
+δ (h(z)+t) ≤ δ (h(z)) − ≥ ≥
+Ω Ω
+t1
+Combining all of the above yields d (ψ (z),ψ (z)) 1 (t t ), for all
+t t 0.
+D t1 t2 ≤ δΩ(h(z)) 2 − 1
+□
+2 1
+≥ ≥
+As a corollary of Lemma 6.7 we obtain an alternative proof for a recent result
+obtained by the second named author and Betsakos in [13, Corollary 6.2], where it
+was shown that when D is bounded we can use the Euclidean metric of D instead
+of d in Lemma 6.7. Also, our technique provides a simple, explicit Lipschitz
+D
+constant that depends on the Euclidean geometries of D and the Koenigs domain
+of the semigroup.
+Corollary 6.8 ([13]). Let D ⊊ C be a bounded simply connected domain and
+suppose that (ϕ ) is a non-elliptic semigroup in D. Then, for every z D there
+t
+∈
+exists a constant c=c(z)>0, so that
+ϕ (z) ϕ (z) ct t , for all t ,t 0.
+|
+t1
+−
+t2
+|≤ |
+1
+−
+2
+|
+1 2
+≥
+Proof. Fix z D and t t 0. Set δ :=diamD (0,+ ). Using the left-hand
+2 1
+∈ ≥ ≥ ∈ ∞
+side inequality of Lemma 4.6, we have
+(cid:18) (cid:19)
+1 ϕ (z) ϕ (z)
+d (ϕ (z),ϕ (z)) log 1+ |
+t2
+−
+t1
+|
+D t1 t2
+≥ 4 min δ (ϕ (z)),δ (ϕ (z))
+{
+D t1 D t2
+}
+(cid:18) (cid:19)
+1 ϕ (z) ϕ (z)
+log 1+ |
+t2
+−
+t1
+|
+≥ 4 δ
+1 |
+ϕt2 (z)
+−
+ϕt1 (z)
+|
+δ ,
+≥ 41+
+|
+ϕt2 (z)
+−
+ϕt1 (z)
+|
+δ
+where the last inequality follows from the fact that log(1+x) x , for x > 1.
+≥ 1+x −
+Rearranging, we get that
+1 ϕ (z) ϕ (z) ϕ (z) ϕ (z)
+d (ϕ (z),ϕ (z)) |
+t2
+−
+t1
+| |
+t2
+−
+t1
+|.
+D t1 t2
+≥ 4δ+ ϕ (z) ϕ (z) ≥ 8δ
+|
+t2
+−
+t1
+|
+Finally, by the previous lemma, there exists c (z)>0 so that d (ϕ (z),ϕ (z))
+0 D t1 t2
+≤
+c (z)(t t ), which yields the desired inequality for the constant c(z):=8δ c (z).
+0 2 1 0
+− □
+Returningtothesemigroup-fication(ϕ )off inV,Lemma6.7allowsustoprove
+t
+thatthetrajectoriesof(ϕ )landatτ,theDenjoy–Wolffpointoff,intheEuclidean
+t
+topology of D.
+
+[PAGE 29]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 29
+Lemma 6.9. For any z V the curve η z : [0,+ ) D with η z (t) = ϕ t (z) lands
+∈ ∞ →
+at τ. That is,
+lim η (t) τ = lim ϕ (z) τ =0.
+z t
+t + | − | t + | − |
+→ ∞ → ∞
+If,inaddition, fn convergestoτ non-tangentially,thenη landsnon-tangentially
+z
+{ }
+in D.
+Proof. Fixsomez V. Notethatitsufficestoshowthatlim ϕ (z) τ =0,
+∈
+n
+→
++
+∞|
+tn
+− |
+for any sequence t [0,+ ) converging to + , and that this convergence is
+n
+{ } ⊆ ∞ ∞
+non-tangential whenever fn converges non-tangentially. Suppose that t is
+n
+{ } { }
+such a sequence, and observe that f
+⌊
+tn⌋ (z) = ϕ
+⌊
+tn⌋
+(z), by construction of the
+semigroup-fication, where is the floor function. Thus, using the domain mono-
+⌊·⌋
+tonicity of the hyperbolic distance (4.14) and Lemma 6.7 yields that
+dD (cid:16) f
+⌊
+tn⌋ (z),ϕ
+tn
+(z) (cid:17) =dD (cid:0) ϕ
+⌊
+tn⌋
+(z),ϕ
+tn
+(z) (cid:1)
+≤
+d
+V
+(cid:0) ϕ
+⌊
+tn⌋
+(z),ϕ
+tn
+(z) (cid:1)
+c t t <c,
+n n
+≤ |⌊ ⌋− |
+for some constant c>0 depending on z and for all n N. The results now follow
+immediately from the convergence of (cid:8) f
+⌊
+tn⌋ (z) (cid:9) and L ∈ emma 4.1 (a). □
+To conclude the proof of Theorem B, note that (c) has been proved in Lemma
+6.9. We now have to prove (d). That is, we have to show that fn converges to
+{ }
+τ non-tangentially if and only if the trajectory (ϕ (z)) lands at τ non-tangentially
+t
+in D, for any z V. The forward implication also follows from Lemma 6.9. For
+∈
+the converse, assume that (ϕ
+t
+(z)) lands at τ non-tangentially in D, for any z V.
+∈
+Then, since fn(z) ϕ (z): t 0 , for any z V (part (a) of Theorem B), we
+t
+{ } ⊆ { ≥ } ∈
+immediately have that fn(z) converges non-tangentially.
+{ }
+WeendthissectionbyexaminingtheDenjoy–Wolffprimeendofthesemigroup-
+fication, whenever fn converges non-tangentailly. Then, f is either hyperbolic
+{ }
+orzero-parabolic, meaningthatthefundamentaldomainV isinternallytangentto
+D at τ, as already discussed. Write τ V ∂ C V for the prime end of V associated
+∈
+to τ. According to Lemma 6.9 (ϕ
+t
+(z)) lands at τ non-tangentially in D, for any
+z V. Thus, using Corollary 5.13 we can easily show that (ϕ (z)) lands at τ
+t V
+∈
+non-tangentially in V. All of the above are summarised in the following lemma.
+Lemma 6.10. If fn converges to τ non-tangentially, then the Denjoy–Wolff
+{ }
+prime end of (ϕ ) is τ ∂ V and (ϕ ) converges to τ non-tangentially in V.
+t V C t V
+∈
+7. Embedding orbits into trajectories
+With the semigroup-fication of non-elliptic maps now in place, we can proceed
+with the proof of Theorem C and its corollary, Corollary 1.1.
+We first record an immediate corollary of Theorem 5.15, which states that the
+slopeofasequenceorcurveremainsunchangedwhenconsideredthroughadomain
+internally tangent to D.
+Corollary 7.1. Let D D be a simply connected domain that is internally tangent
+⊆
+to D at ζ ∂D.
+∈
+(a) If
+{
+z
+n }⊆
+D is a sequence converging to ζ with SlopeD(z
+n
+)
+⊆
+(
+−
+π
+2
+,π
+2
+), then
+SlopeD(z
+n
+)=Slope
+D
+(z
+n
+).
+(b) Ifγ: [0,+
+∞
+)
+→
+Disasmoothcurvelandingatζ andSlopeD(γ)
+⊆
+(
+−
+π
+2
+,π
+2
+),
+then SlopeD(γ)=Slope
+D
+(γ).
+
+[PAGE 30]
+30 A.CHRISTODOULOUANDK.ZARVALIS
+Furthermore, we need a remarkable result from the theory of continuous semi-
+groups. In [19] the authors prove that for semigroups in D, trajectories land at
+τ non-tangentially if and only if they are quasi-geodesics of D. Using a Riemann
+mapandtheconformallyinvariantnatureofnon-tangentialconvergenceandquasi-
+geodesics, we can translate this result to any simply connected domain D ⊊C.
+Theorem 7.2 ([19,Theorem1.2]). Let(ϕ )beanon-ellipticsemigroupinasimply
+t
+connected domain D ⊊ C with Denjoy–Wolff prime end τ ∂ C D. Fix z D.
+∈ ∈
+Then, the trajectory (ϕ (z)) lands non-tangentially at τ if and only if (ϕ (z)) is a
+t t
+hyperbolic quasi-geodesic.
+For the convenience of the reader we restate Theorem C below.
+TheoremC. Letf :D Dbeanon-ellipticmapwithDenjoy–Wolffpointτ ∂D,
+→ ∈
+and (ϕ t ) its semigroup-fication in V. For any z D, there exists some n 0 N such
+∈ ∈
+that η z : [0,+ ) D with η z (t) = ϕ t (fn0(z)) is a well-defined, Lipschitz curve
+∞ →
+that lands at τ and satisfies:
+(a) fn(z)=η (n n ), for all n n ;
+z 0 0
+− ≥
+(b) f(η ([0,+ ))) η ([0,+ )); and
+z z
+∞ ⊆ ∞
+(c) SlopeD(fn(z))=SlopeD(η
+z
+).
+Moreover, η z is a hyperbolic quasi-geodesic of D if and only if fn(z) converges to
+{ }
+τ non-tangentially.
+Proof. To begin with, let us recall some elements of the construction of (ϕ ) in
+t
+Section 6. Since f is non-elliptic, (ϕ t ) is also non-elliptic. Also, if h: D Ω is
+→
+the Koenigs function for f used in the construction of V, then h is univalent on
+V and h
+V
+is a Koenigs function for the semigroup-fication (ϕ
+t
+). Now, fix z D.
+| ∈
+Since V is a fundamental domain, there exists n 0 N such that fn(z) V, for
+∈ ∈
+every n n
+0
+. Thus, wemayconsiderthewell-definedcurveη
+z
+:[0,+ ) Dwith
+≥ ∞ →
+η
+z
+(t)=ϕ
+t
+(fn0(z)). We are going to show that η
+z
+has the desired properties.
+Firstly, from Theorem B (a) we have that ϕ (z) = fn(z), for all z V and all
+n
+∈
+n
+∈
+N. Hence, for n
+≥
+n
+0
+, fn(z) = fn
+−
+n0(fn0(z)) = ϕ
+n
+−
+n0
+(fn0(z)) = η
+z
+(n
+−
+n
+0
+)
+and (a) is satisfied. As η is a trajectory of the semigroup (ϕ ), it lands at τ in the
+z t
+Euclidean topology of D (Lemma 6.9). Because V D is bounded, Corollary 6.8
+⊆
+tells us that η is a Lipschitz curve. Furthermore, as h is a Koenigs function, we
+z
+have that
+h (f(η (t)))=h (η (t))+1=h (ϕ (fn0(z)))+1
+V z V z V t
+| | |
+(7.1) =h (ϕ (fn0(z)))=h (η (t+1)).
+V t+1 V z
+| |
+Using the univalence of h in (7.1) yields
+V
+|
+(7.2) f(η (t))=η (t+1), for all t 0,
+z z
+≥
+which immediately implies (b).
+We now move on to condition (c). In order to prove that, we will first show that
+(7.3) SlopeD(η
+z
+)=
+∪
+w
+∈
+ηz
+SlopeD(fn(w)),
+where we use w η to abbreviate w η ([0,+ )). Because of (b), the inclusion
+z z
+∈ ∈ ∞
+∪
+w
+∈
+ηz
+SlopeD(fn(w))
+⊆
+SlopeD(η
+z
+) holds trivially. For the reverse inclusion, let
+
+[PAGE 31]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 31
+s SlopeD(η
+z
+). By definition, there exists a strictly increasing sequence t
+n
+∈ { } ⊆
+[0,+ ) with lim t =+ satisfying
+n + n
+∞ → ∞ ∞
+lim arg(1 τ¯η (t ))=s.
+z n
+n + −
+→ ∞
+Consider the sequence x [0,1) with x := t t . Potentially taking a
+n n n n
+{ } ⊆ −⌊ ⌋
+subsequence, we may assume that lim x = x [0,1]. Write z = η (x )
+n + n 0 0 z 0
+V. Then f
+⌊
+tn⌋ (z
+0
+) = f
+⌊
+tn⌋ (η
+z
+(x
+0
+)) = η →
+z
+(x ∞
+0
++ t
+n
+) b ∈ y an inductive use of (7.2) ∈ .
+⌊ ⌋
+Applying the domain monotonicity property of the hyperbolic distance (4.14) and
+Lemma 6.7, we get
+dD(f
+⌊
+tn⌋ (z
+0
+),η
+z
+(t
+n
+)) d
+V
+(f
+⌊
+tn⌋ (z
+0
+),η
+z
+(t
+n
+))=d
+V
+(η
+z
+(x
+0
++ t
+n
+),η
+z
+(t
+n
+))
+≤ ⌊ ⌋
+(7.4) =d (cid:0) ϕ (fn0(z)),ϕ (fn0(z) (cid:1) cx + t t ,
+V x0+
+⌊
+tn⌋ tn
+≤ |
+0
+⌊
+n
+⌋−
+n
+|
+for some positive constant c depending on fn0(z) i.e. depending only on the point
+z thatwasfixedinitially. Usingtheconvergenceof x oninequality (7.4)implies
+n
+{ }
+thatlim
+n +
+dD(f
+⌊
+tn⌋ (z
+0
+),η
+z
+(t
+n
+))=0. So,Lemma4.1(b)isapplicableandyields
+that s is → als ∞ o an accumulation point of arg(1 τ¯f
+⌊
+tn⌋ (z
+0
+)) which means that
+{ − }
+s Slope(fn(w)), as required.
+∈∪
+w
+∈
+ηz
+Having established (7.3), we may proceed to the final step of the proof of (c). We
+distinguish three cases depending on the type of f.
+If f is positive-parabolic then either SlopeD(fn(w)) =
+{−
+π
+2}
+for all w
+∈
+D, or
+Slope(fn(w))=
+{
+π
+2}
+for all w
+∈
+D. In any case
+∪ w ∈ ηz
+SlopeD(fn(w)) is a singleton,
+which by (7.3) leads to condition (c).
+If f is zero-parabolic then, as we mentioned in Section 3 (see [23, Theorem 2.9]),
+we have that
+(7.5) SlopeD(fn(w
+1
+))=SlopeD(fn(w
+2
+)), for all w
+1
+,w
+2
+D.
+∈
+Thus we may write
+∪
+w
+∈
+ηz
+SlopeD(fn(w))=SlopeD(fn(η
+z
+(0))=SlopeD(fn(fn0(z)))=SlopeD(fn(z)).
+Therefore, (c) is a direct consequence of (7.3).
+Finally, in the case where f is hyperbolic, the semigroup-fication (ϕ ) is also hy-
+t
+perbolic. Hence, if η (t) = ϕ (w) is a trajectory of (ϕ ), for some w V, then
+w t t
+∈
+Slope (η ) is a singleton contained in ( π,π). However, by Corollary 7.1 we
+V w −2 2
+know that in this case Slope
+V
+(η
+w
+) = SlopeD(η
+w
+). Therefore, SlopeD(η
+z
+) is again
+a
+tu
+s
+r
+i
+n
+ng
+le
+le
+a
+t
+d
+o
+s
+n
+t
+,
+o
+sa
+S
+y
+lop {
+θ
+eD }
+.
+(f
+B
+n(
+y
+η z
+(
+(
+7
+0
+.
+)
+3
+)
+)
+)
+w
+=
+e
+S
+g
+lo
+et
+pe
+t
+D
+h
+(
+a
+f
+t
+n ∪ (f w n∈ 0 η ( z z
+S
+)
+l
+)
+o
+)
+p
+=
+eD
+S
+(f
+lo
+n
+p
+(
+e
+w
+D
+)
+(
+)
+fn
+=
+(z { ))
+θ
+} =
+wh
+θ
+ich
+an
+in
+d
+{ }
+condition (c) is proved.
+To conclude the proof of the theorem, suppose that fn(z) converges to τ non-
+{ }
+tangentially in D. We are going to show that the curve η
+z
+= (ϕ
+t
+(fn0(z))) we
+constructed is a quasi-geodesic of D. Observe that f has to be either hyperbolic or
+zero-parabolic. In any case the fundamental domain V we constructed in Section 6
+is internally tangent to D at τ. If τ V ∂ C V is the prime end of V associated to τ,
+∈
+then Lemma 6.10 implies that τ is the Denjoy–Wolff prime end of (ϕ ) and (ϕ )
+V t t
+convergestoτ non-tangentiallyinV. Thusanytrajectoryof(ϕ ),andsothecurve
+V t
+η , is a quasi-geodesic of V landing at τ , due to Theorem 7.2. Using Corollary
+z V
+5.12 yields that η
+z
+is also a quasi-geodesic of D. Conversely, if η
+z
+=(ϕ
+t
+(fn0(z))) is
+a quasi-geodesic of D, then it necessarily lands at τ non-tangentially. By condition
+(c), fn(z) converges to τ non-tangentially as well. □
+{ }
+
+[PAGE 32]
+32 A.CHRISTODOULOUANDK.ZARVALIS
+Before exploring the ramifications of Theorem C to the orbits of our self-map,
+we provide an immediate corollary of Theorem C concerning semigroups in D.
+Corollary 7.3. Let (ϕ t ) be a semigroup in D. Fix z D and consider the trajec-
+∈
+tory η
+z
+: [0,+ ) D, with η
+z
+(t) = ϕ
+t
+(z), for some z D. Then SlopeD(η
+z
+) =
+∞ → ∈
+SlopeD(ϕn
+t0
+(z)), for any t
+0 ≥
+0.
+This result can certainly be obtained by arguments far simpler than the ones
+used in Theorem C. We record it here, however, since to the best of our knowledge
+it does not appear in the literature.
+Let us now consider a non-elliptic self-map of D that converges to its Denjoy–
+Wolffpointnon-tangentially. Thefactthattheorbitsofsuchafunctioncanalways
+beembeddedinquasi-geodesicsofDseemstoimplythattheyshouldapproachthe
+Denjoy–Wolff point in a “controlled” manner.
+To explore this idea we first prove a result which characterises sequences that
+behave like quasi-geodesic curves in any planar hyperbolic domain, not necessarily
+simplyconnected(orevenδ-Gromovhyperbolicforthatmatter). Thismightbeof
+independent interest.
+Lemma 7.4. Let D be a hyperbolic domain and
+{
+z n
+}
++ n=∞0 a sequence in D, such
+that the sequence d (z ,z ) is bounded and lim d (z ,z )=+ . Then
+D n n+1 n + D 0 n
+the following are e { quivalent: } → ∞ ∞
+(a) There exist constants A 1 and B 0 so that for any integers 0 n<m,
+≥ ≥ ≤
+we have
+m 1
+(cid:88)−
+d (z ,z ) Ad (z ,z )+B.
+D k k+1 D n m
+≤
+k=n
+(b) There exists a quasi-geodesic γ: [0,+ ) D and a sequence t
+n
+∞ → { } ⊆
+[0,+ ) increasing to + , such that z n =γ(t n ), for all n N 0 .
+∞ ∞ ∈ ∪{ }
+Proof. Assume that condition (a) holds. We are going to construct the desired
+quasi-geodesic γ. For n N 0 , let γ n : [0,1] D be a minimal geodesic of D
+∈ ∪{ } →
+with γ (0)=z and γ (1)=z . That is
+n n n n+1
+(7.6) ℓ
+D
+(γ
+n
+;[t,s])=d
+D
+(γ(t),γ(s)), for any 0 s<t 1, and all n N.
+≤ ≤ ∈
+Then, consider γ : [0,+ ) D to be the curve defined by γ(t) = γ (t t ),
+t
+∞ → ⌊ ⌋ −⌊ ⌋
+where denotes the floor function. It is easy to see that γ(n) = γ (0) = z for
+n n
+⌊·⌋
+all n N 0 , so all that remains to be proven is that γ is a quasi-geodesic of D.
+∈ ∪{ }
+Fix t ,t [0,+ ) with t t . Let n be the largest integer with n t and m
+1 2 1 2 1
+∈ ∞ ≤ ≤
+the smallest integer with m t . If n+1=m, we immediately get that
+2
+≥
+(7.7)
+ℓ (γ;[t ,t ])=ℓ (γ ;[t n,t n])=d (γ (t ),γ (t ))=d (γ(t ),γ(t )),
+D 1 2 D n 1 2 D n 1 n 2 D 1 2
+− −
+
+[PAGE 33]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 33
+due to (7.6) and the definition of γ. Thus, we assume that n+1 < m. Then,
+because n t t m, we have that
+1 2
+≤ ≤ ≤
+m 1 m 1
+(cid:88)− (cid:88)−
+ℓ (γ;[t ,t ]) ℓ (γ;[n,m])= ℓ (γ;[k,k+1])= ℓ (γ ;[0,1])
+D 1 2 D D D k
+≤
+k=n k=n
+m 1 m 1
+(cid:88)− (cid:88)−
+= d (γ (0),γ (1))= d (z ,z )
+D k k D k k+1
+k=n k=n
+Ad (z ,z )+B =Ad (γ(n),γ(m))+B
+D n m D
+≤
+(7.8) Ad (γ(t ),γ(t ))+Ad (γ(n),γ(t ))+Ad (γ(t ),γ(m))+B,
+D 1 2 D 1 D 2
+≤
+wherewehaveused(7.6)andcondition(a)for z . Inaddition,sincethesequence
+n
+{ }
+s { a d t D is ( fi z e n s ,z M n+1 ) } [0 is ,+ bou ) n . de N d o b w y , a b s e s c u a m u p se tio b n o , th we p h o a in v t e s t γ h ( a n t ) M an = d s γ u ( p t n )∈ N b d el D o ( n z g n , t z o n+ th 1 e )
+1
+∈ ∞
+minimal geodesic γ we have that
+n
+(7.9) d (γ(n),γ(t )) d (γ(n),γ(n+1))=d (z ,z )<M.
+D 1 D D n n+1
+≤
+Similarly, γ(t ) and γ(m) belong to the minimal geodesic γ , and so
+2 m 1
+−
+(7.10) d (γ(t ),γ(m)) d (γ(m 1),γ(m))=d (z ,z )<M
+D 2 D D m 1 m
+≤ − −
+Applying (7.9) and (7.10) to (7.8) we obtain
+(7.11) ℓ (γ;[t ,t ]) Ad (γ(t ),γ(t ))+2AM +B.
+D 1 2 D 1 2
+≤
+Note that (7.11) holds trivially even when n+1 = m due to (7.7). Thus γ is a
+(A,B ) quasi-geodesic of D, where B =2AM +B.
+′ ′
+−
+For the converse, assume that γ is a quasi-geodesic with the properties stated in
+(b). Then, there exist constants A 1 and B 0 such that
+≥ ≥
+(7.12) ℓ (γ;[s ,s ]) Ad (γ(s ),γ(s ))+B,
+D 1 2 D 1 2
+≤
+for all 1 s 1 s 2 . Fix n,m N with n<m. Then
+≤ ≤ ∈
+m 1 m 1 m 1
+(cid:88)− (cid:88)− (cid:88)−
+d (z ,z )= d (γ(t ),γ(t )) ℓ (γ;[t ,t ])
+D k k+1 D k k+1 D k k+1
+≤
+k=n k=n k=n
+=ℓ (γ;[t ,t ]) Ad (γ(t ),γ(t ))+B
+D n m D n m
+≤
+=Ad (z ,z )+B,
+D n m
+which is exactly condition (a). □
+Having Lemma 7.4 at our disposal allows us to prove Corollary 1.1, restated
+below. Recall that we use the notation f0 =Id.
+Corollary 7.5. For any non-elliptic map f :D D, the following conditions are
+→
+equivalent:
+(a) For any z D, there exist constants A 1 and B 0 so that for all
+∈ ≥ ≥
+integers 0 n<m, we have
+≤
+m 1
+(cid:88)−
+(7.13) dD(fk(z),fk+1(z)) AdD(fn(z),fm(z))+B.
+≤
+k=n
+(b) Theorbit fn(z) convergestotheDenjoy–Wolffpointoff non-tangentially,
+{ }
+for some z D.
+∈
+
+[PAGE 34]
+34 A.CHRISTODOULOUANDK.ZARVALIS
+Proof. Let τ ∂D be the Denjoy–Wolff point of a non-elliptic map f: D D.
+∈ →
+Supposethatcondition(a)holdsandfixz D. DuetotheDenjoy–WolffTheorem,
+∈
+wehavethatlim
+n +
+dD(f0(z),fn(z))=+ . Also,bytheSchwarz–PickLemma
+(4.13), the sequen → ce ∞ dD(fn(z),fn+1(z)) is ∞ bounded above by dD(z,f(z)). Thus
+{ }
+Lemma 7.4 is applicable to the sequence fn(z) and implies that there exists a
+{ }
+quasi-geodesic γ : [0,+ ) D of D, such that fn(z) γ([0,+ )). By the
+∞ → { } ⊆ ∞
+Shadowing Lemma, Theorem 4.5, γ lands at τ non-tangentially, and thus fn(z)
+{ }
+converges to τ non-tangentially.
+Conversely, suppose that fn(z) converges to τ non-tangentially, for some (and
+{ }
+hence for all) z D. By Theorem C we have that there exists some n 0 N such
+∈ ∈
+that the curve η z : [0,+ ) D with η z (t) = ϕ t (fn0(z)) lands at τ and satisfies
+∞ →
+η
+z
+(0) = fn0(z) and f(η
+z
+(t)) = η
+z
+(t+1), for all t [0,+ ) (the latter condition
+∈ ∞
+is (7.2) in the proof of Theorem C). Moreover, η
+z
+is a quasi-geodesic of D. Note
+that these properties of η
+z
+imply that fn+n0(z) = η
+z
+(n), for all n N. Using the
+∈
+Denjoy–WolffTheoremandtheSchwarz–PickLemma, again, wehavethatLemma
+7.4 is applicable to the sequence
+{
+fn+n0(z)
+}
++ n=∞0 . So, we can find constants A
+≥
+1
+and B 0 such that for all 0 n<m
+′
+≥ ≤
+m 1
+(cid:88)−
+dD(fk+1+n0(z),fk+n0(z)) A dD(fn(z),fm(z))+B
+′
+.
+≤
+k=n
+Setting
+(cid:88)
+n0
+B =B
+′
++ dD(fk+1(z),fk(z))+A max dD(fn(z),fm(z)) ,
+k=0
+·n,m
+≤
+n0 { }
+we obtain that for all 0 n<m
+≤
+m 1
+(cid:88)−
+dD(fk+1(z),fk(z)) A dD(fn(z),fm(z))+B,
+≤
+k=n
+which is exactly (7.13). □
+8. Rates of convergence
+In this section we examine a fundamental quantity that governs the asymptotic
+behaviouroftheorbitsofanon-ellipticmap;therateofconvergence totheDenjoy–
+Wolff point. Our main goal is to prove Theorem D from the Introduction, and
+establish several of its corollaries.
+Westartwithabriefrundownoftheresultsthatarealreadyknown. Firstofall,
+wheneverf ishyperbolic,aninductiveuseofJulia’sLemma(3.1),alongwithsimple
+arguments, yields that for every z D there exists a positive constant c:=c(z) so
+∈
+that
+(8.1) fn(z) τ c(f
+′
+(τ)) n , for all n N.
+| − |≤ ∈
+For a proof, see [32, Proposition 3.1]. Note that (8.1) implies (see [32, Theorem
+7.1] for details) that for every z D there exists a constant c:=c(z) so that
+∈
+n 1
+(8.2) dD(z,fn(z)) log +c, for all n N.
+≥ 2 f (τ) ∈
+′
+
+[PAGE 35]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 35
+Forthecasewheref ispositive-parabolic,theauthorsof[11,Theorem7.2]prove
+that for each z D there exists a positive constant c depending on z such that
+∈
+c
+fn(z) τ , n N.
+| − |≤ n ∈
+Wehavetopointoutthat[11]mentionsthatthisinequalityisonlytrueforunivalent
+f (see [11, Remark 7.3]), but a minor modification of their arguments shows that
+it holds in general. For a proof of this, see [32, Proposition 3.4]. In similar to the
+hyperbolic case, we may find
+dD(z,fn(z)) logn+c, for all n N,
+≥ ∈
+for some constant c:=c(z); see [32, Theorem 7.4].
+Moreover,[31,Theorem1.7]showsthatincertainsubclassesofpositive-parabolic
+maps, there exists c such that for all z D the following limit exists
+∈
+lim (nfn(z) τ )=c.
+n + | − |
+→ ∞
+As we can see, our main contribution to the topic of the rates of convergence is
+for zero-parabolic self-maps of the unit disc. So, the reader can safely assume that
+all functions we deal with in this section are of this type.
+We start our analysis with the special case where the orbits of our self-map f
+converge to the Denjoy–Wolff point non-tangentially. This restriction allows us to
+use the material of Section 5 in order to relate the rate of convergence of f to
+thatofitssemigroup-fication. Notethatthisresultcontainsnoassumptionsonthe
+Koenigs domain of f.
+Theorem 8.1. Let f : D D be a non-elliptic map with Denjoy–Wolff point
+→
+τ ∂D. If fn(z) converges to τ non-tangentially, for some (and hence any)
+∈ { }
+z D, then for every z D and every ε > 0, there exists a constant c := c(z,ε)
+∈ ∈
+such that
+1
+dD(z,fn(z)) logn+c, for all n N.
+≥ 4+ε ∈
+Proof. Let (ϕ ) be the semigroup-fication of f in V. Since fn(z) converges non-
+t
+{ }
+tangentially, f is either hyperbolic or zero-parabolic and the same is true for its
+semigroup-fication. In either case, the fundamental domain V is internally tangent
+to D at τ. Fix z D and let n 0 N be the smallest positive integer such that
+∈ ∈
+fn(z) V,foreveryn n . Thefactthat fn(z) convergestoτ non-tangentially
+0
+∈ ≥ { }
+implies that the trajectory (ϕ t (fn0(z))) also converges to τ non-tangentially in D
+(see Lemma 6.9). Therefore, there exists a geodesic γ : [0,+ ) D of D landing
+∞ →
+at τ and some R > 0 such that fn(z) ϕ
+t
+(fn0(z)) : t 0 SD(γ,R). Fix
+{ }∪{ ≥ } ⊆
+ε > 0 and let K = 1+ ε. Since V is internally tangent to D at τ, Theorem 5.10
+4
+implies that there exists some t
+1
+≥
+0 such that SD(γ
+|
+[t1,+
+∞
+)
+,R)
+⊆
+V, and
+(8.3) dD(w
+1
+,w
+2
+) d
+V
+(w
+1
+,w
+2
+) KdD(w
+1
+,w
+2
+),
+≤ ≤
+for all w
+1
+,w
+2
+∈
+SD(γ
+|
+[t1,+
+∞
+)
+,R). For the sake of simplicity, write z
+0
+=fn0(z)
+∈
+V.
+R
+Th
+ec
+e
+a
+n
+l
+,
+lin
+th
+g
+er
+t
+e
+ha
+e
+t
+xi
+f
+s
+n
+ts
+(z
+n
+0 )
+1
+= ∈ ϕ
+N
+n (
+s
+z
+u
+0
+c
+)
+h
+, w
+th
+e
+at
+als
+ϕ
+o
+t (
+g
+z 0
+e
+)
+t t ∈ ha
+S
+t
+D
+f
+(γ
+n | (
+[
+z
+t1
+0
+,
+)
++
+∞
+∈
+) ,
+S
+R
+D
+)
+(
+,
+γ
+|
+f
+[
+o
+t1
+r
+,+
+a
+∞
+ll
+) ,
+t
+R ≥ ),
+n
+fo
+1
+r
+.
+
+[PAGE 36]
+36 A.CHRISTODOULOUANDK.ZARVALIS
+everyn n . Usingthetriangleinequalityand(8.3), weobtainthatforalln n
+1 1
+≥ ≥
+dD(z,fn(z
+0
+)) dD(fn1(z
+0
+),fn(z
+0
+)) dD(0,fn1(z
+0
+)) dD(0,z)
+≥ − −
+1
+d
+V
+(fn1(z
+0
+),fn(z
+0
+)) dD(0,fn1(z
+0
+)) dD(0,z)
+≥ K − −
+1
+(8.4) =
+K
+d
+V
+(ϕ
+n1
+(z
+0
+),ϕ
+n
+(z
+0
+))
+−
+dD(0,fn1(z
+0
+))
+−
+dD(0,z).
+Our goal now is to estimate the quantity d (ϕ (z ),ϕ (z )) in (8.4). First, write
+V n1 0 n 0
+τ ∂ V for the prime end of V associated to τ, which exists because V is
+V C
+∈
+internally tangent to D at τ (see Lemma 5.8). Recall that τ V is the Denjoy–Wolff
+prime end of the semigroup-fication (ϕ ) and (ϕ ) converges to τ non-tangentially
+t t V
+in V (see Lemma 6.10). Let C : D V be a Riemann map with C(1) = τ V ,
+→
+where, as per usual, we have identified C with its Carath´eodory extension. Then,
+by defining ψ t := C − 1 ϕ t C, we get a semigroup (ψ t ) of D with Denjoy–Wolff
+◦ ◦
+point 1. Let w
+0
+:= C
+−
+1(z
+0
+) D. By the conformal invariance of the hyperbolic
+∈
+distance and the triangle inequality, we have
+d
+V
+(ϕ
+n1
+(z
+0
+),ϕ
+n
+(z
+0
+))=dD(ψ
+n1
+(w
+0
+),ψ
+n
+(w
+0
+))
+(8.5)
+≥
+dD(0,ψ
+n
+(w
+0
+))
+−
+dD(0,ψ
+n1
+(w
+0
+)).
+But using the formula for the hyperbolic distance in D, (4.4), and the (Euclidean)
+triangle inequality, we have
+1 1+ ψ (w ) 1 1 1
+n 0
+(8.6) dD(0,ψ
+n
+(w
+0
+))= log | | log logn+c
+0
+,
+2 1 ψ (w ) ≥ 2 ψ (w ) 1 ≥ 4
+n 0 n 0
+−| | | − |
+for some real constant c depending on w , where the last inequality follows from
+0 0
+rate of convergence of (ψ ) given by Theorem 3.1. Combining (8.4), (8.5) and (8.6)
+t
+implies that for all n n , we have
+1
+≥
+1 1
+dD(z,fn(z
+0
+)) logn+c
+1
+= logn+c
+1
+,
+≥ 4K 4+ε
+where
+c
+1
+=
+c
+0
+dD(0,ψ
+n1
+(w
+0
+))
+dD(0,fn1(z
+0
+)) dD(0,z).
+K − K − −
+As a result, we have found a constant c such that
+1
+1
+(8.7) dD(z,fn+n0(z))=dD(z,fn(z
+0
+)) logn+c
+1
+,
+≥ 4+ε
+foralln n . Thisisthedesiredinequality, butonlyforn n +n . Forthefirst
+1 0 1
+≥ ≥
+n +n 1 terms we work as follows. Let
+0 1
+−
+(cid:26) (cid:27)
+1
+c
+2
+:=min dD(z,fn(z)) logn: n=1,2,...,n
+0
++n
+1
+1 .
+− 4+ε −
+Then, trivially
+1
+(8.8) dD(z,fn(z)) logn+c
+2
+,
+≥ 4+ε
+for all n=1,2,...,n +n 1. Tracing back the dependencies of all the constants
+0 1
+−
+involvedintheproof,wecanseethatc andc dependonlyonzandε. Thussetting
+1 2
+c:=min c ,c and combining (8.7) with (8.8), we obtain the desired rate. □
+1 2
+{ }
+
+[PAGE 37]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 37
+In order to obtain Theorem D, we have to eliminate the additional assumption
+ofnon-tangentialconvergencefromTheorem8.1. Ourcourseofactionisasfollows:
+Let f: D D be a non-elliptic map with Koenigs domain Ω. Suppose that
+→
+Ω⊊C,andletw 0 C Ω. Uptotranslation,wecanassumethatw 0 = 1. SinceΩ
+∈ \ −
+isasymptoticallystarlikeatinfinity,wehavethatΩ ΩN,whereΩN =C n: n
+⊆ \{− ∈
+N is the domain we introduced in Section 4. Examining this “extremal” Koenigs
+}
+domain ΩN will allow us to estimate the rate of any non-elliptic map.
+We first require estimates on the slit plane K =C ( , 1], presented in the
+\ −∞ −
+next lemma. These are well-known (see, for example, [15, Remark 6.3]) and easy
+(cid:16) (cid:17)2
+to prove due to the fact that the function g: D K with g(z) = 1+z 1 is a
+→ 1 z −
+−
+Riemann map of K.
+Lemma 8.2. Consider the slit plane K = C ( , 1]. Then, for each z K,
+\ −∞ − ∈
+there exists a positive constant c:=c(z) such that
+1 1
+(8.9) logt c d (z,z+t) logt+c, for all t 1.
+K
+4 − ≤ ≤ 4 ≥
+Next, we show that certain distances in ΩN can be realised as the rate of con-
+vergence of a non-elliptic self-map of the disc.
+Lemma 8.3. There exists a point z 0 D and a non-elliptic map f: D D, such
+∈ →
+that fn converges to the Denjoy–Wolff point of f non-tangentially, and
+{ }
+(8.10) d
+ΩN
+(1,1+n)=dD(z
+0
+,fn(z
+0
+)), for all n
+∈
+N.
+Proof. Let π: D ΩN be the unique universal covering with π(0)=0 and π ′ (0)>
+→
+0. Consider the curve γ: [0,+ ) ΩN with γ(t)=t. Since ΩN is symmetric with
+∞ →
+respect to the the real axis, Proposition 4.2 shows that γ is a geodesic of ΩN. In
+particular, the arguments in the proof of Proposition 4.2 show that π(z) = π(z),
+for all z D, and that the geodesic γ˜: [0,+ ) D of D with γ˜([0,+ ))= [0,1)
+∈ ∞ → ∞
+is the unique lift of γ starting at 0, i.e. π γ˜ =γ and γ˜(0)=0. Thus, there exists
+◦
+some point z (0,1) such that π(z )=1. Observe that γ˜(1)=z . Now, consider
+0 0 0
+∈
+the holomorphic function g: ΩN ΩN with g(z)=z+1. Since g(0)=1, π(0)=0
+→
+and π(z 0 ) = 1, there exists a unique lift f: D D of g so that π f = g π
+→ ◦ ◦
+and f(0) = z (see, for example, [1, Proposition 1.6.14]). That is, we have that
+0
+π(f(z))=π(z)+1 for all z D. Moreover, since g has no fixed points in ΩN, f is
+∈
+a non-elliptic self-map of D. Let us write τ ∂D for the Denjoy–Wolff point of f.
+∈
+Wenowprovethat fn(z ) convergestoτ non-tangentially. Considerthefunction
+0
+{ }
+h(z)= f(z), z D, which is a holomorphic self-map of D. Then, for all z D we
+∈ ∈
+have that
+(cid:16) (cid:17)
+π(h(z))=π f(z) =π(f(z))=π(z)+1=π(z)+1.
+Furthermore, h(0) = f(0) = z = z since z (0,1). Thus the uniqueness of f
+0 0 0
+∈
+implies that f h, and so fn(0) (0,1) for all n N. We conclude that fn(0)
+≡ ∈ ∈ { }
+converges to 1 and is contained in the geodesic γ˜, as desired.
+Our final task is showing (8.10). Fix n N. In Lemma 4.4 we showed that the
+∈
+curve γ is in fact a minimal geodesic of ΩN. So,
+(8.11) d (1,1+n)=ℓ (γ;[1,1+n]).
+ΩN ΩN
+But, from the fact that π is a local isometry for the hyperbolic metric of ΩN (see
+(4.8)) we have that ℓ
+ΩN
+(γ;[1,1+n])=ℓD(γ˜;[1,1+n]). Also, γ˜(1)=z
+0
+and, by the
+
+[PAGE 38]
+38 A.CHRISTODOULOUANDK.ZARVALIS
+arguments above, γ˜(1+n)=fn(z 0 ). Since γ˜ is a geodesic of D we obtain that
+(8.12) ℓD(γ˜;[1,1+n])=dD(γ˜(1),γ˜(1+n))=dD(z
+0
+,fn(z
+0
+)).
+So, (8.11) and (8.12) yield (8.10). □
+Using Lemma 8.3 and the rate of convergence derived in Theorem 8.1 we prove
+amoregeneralestimateinΩN. Thiswillcertainlyproveusefullaterinthissection,
+but it might also be of independent interest.
+Proposition 8.4. For every z ΩN and every ε > 0, there exist two constants
+∈
+c 1 :=c 1 (z,ε) R and c 2 :=c 2 (z)>0 such that
+∈
+1 1
+(8.13)
+4+ε
+logn+c
+1
+≤
+d
+ΩN
+(z,z+n)
+≤ 4
+logn+c
+2
+, for all n
+∈
+N.
+Proof. Fix z ΩN. Note that since ΩN is asymptotically starlike at infinity, the
+∈
+quantity d
+ΩN
+(z,z + n) is well-defined for all n
+∈
+N. Considering the slit-plane
+K := C ( , 1], we can see that K ΩN. Moreover, there exists some n 0 :=
+\ −∞ − ⊆
+n 0 (z) N such that z+n K, for all n n 0 . By the triangle inequality and the
+∈ ∈ ≥
+domain monotonicity of the hyperbolic distance we get that for all n n
+0
+≥
+d (z,z+n) d (z,z+n )+d (z+n ,z+n)
+ΩN
+≤
+ΩN 0 ΩN 0
+d (z,z+n )+d (z+n ,z+n)
+≤
+ΩN 0 K 0
+(8.14) =d (z,z+n )+d (z+n ,z+n +n n ).
+ΩN 0 K 0 0
+−
+0
+But, distances of the form d (z,z +t) were evaluated in Lemma 8.2, where we
+K
+showed that
+1
+(8.15) d (z+n ,z+n +n n ) log(n n )+c ,
+K 0 0 0 0 z
+− ≤ 4 −
+for some constant c depending only on z, and for all n > n . Combining (8.14)
+z 0
+and (8.15) yields that
+1
+d (z,z+n) log(n n )+c +d (z,z+n ), for all n>n .
+ΩN
+≤ 4 −
+0 z ΩN 0 0
+The right-hand side inequality of (8.13) follows by observing that for all n N
+∈
+1
+d (z,z+n) logn+c +max d (z,z+m): m=1,2,...,n .
+ΩN
+≤ 4
+z
+{
+ΩN 0
+}
+We move on to the left-hand side inequality. By Lemma 8.3 we can find a point
+z 0 Dandanon-ellipticmapf: D Dsothat fn convergestoitsDenjoy–Wolff
+∈ → { }
+point non-tangentially, and
+(8.16) d
+ΩN
+(1,1+n)=dD(z
+0
+,fn(z
+0
+)), for all n
+∈
+N.
+The non-tangential convergence of fn implies that Theorem 8.1 is applicable,
+{ }
+and so for any ε>0 we may find a constant c:=c(z ,ε) such that
+0
+1
+(8.17) dD(z
+0
+,fn(z
+0
+)) logn+c, for all n N.
+≥ 4+ε ∈
+Combining (8.16) and (8.17) yields that
+1
+(8.18) d (1,1+n) logn+c.
+ΩN
+≥ 4+ε
+A simple use of the triangle inequality yields
+d (z,z+n) d (1,1+n) d (1,z) d (1+n,z+n).
+ΩN
+≥
+ΩN
+−
+ΩN
+−
+ΩN
+
+[PAGE 39]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 39
+But d (1+n,z+n) d (1,z) by the Schwarz–Pick lemma applied to the holo-
+ΩN
+≤
+ΩN
+morphic self-map of ΩN with z z+n. Therefore, we can conclude that
+(cid:55)→
+1
+(8.19) d (z,z+n) d (1,1+n) 2d (1,z) logn+c 2d (1,z),
+ΩN
+≥
+ΩN
+−
+ΩN
+≥ 4+ε −
+ΩN
+which is exactly the desired inequality. □
+Note that as an immediate consequence of Proposition 8.4 we obtain that
+d (z,z+n) 1
+lim
+ΩN
+= , for all z ΩN.
+n + logn 4 ∈
+→ ∞
+Proposition 8.4 allows us to obtain estimates on hyperbolic distances in a class
+of domains larger than the class of asymptotically starlike at infinity domains, as
+stated below. This is Proposition 1.3 from the Introduction.
+Corollary 8.5. Let Ω ⊊ C be a domain satisfying Ω+1 Ω. For any z Ω we
+⊆ ∈
+have that
+d (z,z+n) 1
+Ω
+liminf .
+n logn ≥ 4
+Proof. SinceΩisnotthewholecomplexplane,thepropertyΩ+1 Ωimpliesthat
+⊆
+Ωisahyperbolicdomain. Thusthequantityd (z,z+n)iswell-defined. Moreover,
+Ω
+there exists a translation T(z) = z + c, for some c C, so that T(Ω) ΩN.
+∈ ⊆
+Therefore, using the conformal invariance and the domain monotonicity of the
+hyperbolicdistance,weobtainthatd (z,z+n) d (z+c,z+c+n),forallz Ω
+and all n N. The result now follow
+Ω
+s immediat
+≥
+ely
+Ω
+fr
+N
+om Proposition 8.4.
+∈□
+∈
+We now use Proposition 8.4 in order to eliminate the assumption of the non-
+tangential convergence from Theorem 8.1 and thus prove Theorem D.
+Theorem D. Let f : D D be a non-elliptic map whose Koenigs domain is not
+→
+the whole complex plane. Then, for every z D and every ε > 0 there exists a
+∈
+constant c:=c(z,ε) such that
+1
+(8.20) dD(z,fn(z)) logn+c, for all n N.
+≥ 4+ε ∈
+Proof. LethbetheKoenigsfunctionoff andΩ⊊CbeitsKoenigsdomain. Using
+a translation, we may assume without loss of generality that Ω ΩN. Since h is a
+⊆
+Koenigs function, we have that h(fn(z)) = h(z)+n, for all z D and all n N.
+∈ ∈
+Therefore,bytheSchwarz–PickLemma(4.13)andthedomainmonotonicity(4.14),
+we deduce that
+dD(z,fn(z))
+≥
+d
+Ω
+(h(z),h(z)+n)
+≥
+d
+ΩN
+(h(z),h(z)+n),
+for all z D and all n N. Proposition 8.4 now yields (8.20). □
+∈ ∈
+Remark 8.6. It is known that the inequality (8.20) that appears in Theorem D is
+sharp, in the sense that we can find a non-elliptic map f: D D so that
+→
+dD(z,fn(z)) 1
+(8.21) lim = , for all z D.
+n + logn 4 ∈
+→ ∞
+This is due to the fact that if K = C ( , 1] is the slit-plane used earlier and
+\ −∞ −
+g: D K a Riemann map, then Lemma 8.2 shows that the non-elliptic, univalent
+→
+map f: D D defined by f(z)=g − 1(g(z)+1) satisfies (8.21).
+→
+We note, however, that the non-elliptic map f: D D that was defined in the
+→
+
+[PAGE 40]
+40 A.CHRISTODOULOUANDK.ZARVALIS
+proof of Lemma 8.3 provides an alternative example of a function satisfying (8.21)
+that is not univalent.
+WithTheoremDatourdisposalwecannowproceedtoevaluatingtheEuclidean
+rate at which the iterates of a non-elliptic map approach the Denjoy–Wolff point.
+First, we have an equivalent formulation of Theorem D, as stated in Theorem
+D* of the Introduction.
+Theorem D*. Let f :D D be a non-elliptic map whose Koenigs domain is not
+→
+the whole complex plane. Then, for every z D and every ε > 0 there exists a
+∈
+positive constant c:=c(z,ε) such that
+1 fn(z) c n−2+ 1 ε.
+−| |≤
+This follows immediately from Theorem D, the triangle inequality and the next
+estimate derived by formula (4.4)
+(8.22) e
+−
+2dD(0,z) 1 z 2e
+−
+2dD(0,z), for all z D.
+≤ −| |≤ ∈
+Next, using standard manipulations, we provide estimates on the Euclidean dis-
+tance between the orbit and the Denjoy–Wolff point.
+Theorem 8.7. Let f: D D be a non-elliptic map with Denjoy–Wolff point τ
+→ ∈
+∂D. Then, for every z D and every ε > 0 there exists a positive constant c 1 :=
+∈
+c (z,ε) such that
+1
+(8.23) fn(z) τ c
+1
+n−4+ 1 ε, for all n N.
+| − |≤ ∈
+If, in addition, fn converges to τ non-tangentially, then for every z D and
+{ } ∈
+every ε>0 there exists a positive constant c :=c (z,ε) such that
+2 2
+(8.24) fn(z) τ c
+2
+n−2+ 1 ε, for all n N.
+| − |≤ ∈
+Proof. We start with the proof of (8.23). Fix z D and ε > 0. Since f is non-
+∈
+elliptic and its Denjoy–Wolff point is τ, Julia’s Lemma yields the existence of a
+constant R >0 such that fn(z) τ 2 R(1 fn(z)2), for all n N. Note that
+| − | ≤ −| | ∈
+R only depends on the choice of z. In fact, the least possible R for which this
+inequality holds is exactly R = z τ 2/(1 z 2). Using elementary calculations,
+| − | −| |
+the formula for dD in (4.4) and the triangle inequality, we find that
+1 fn(z)
+fn(z) τ 2 4R −| | =4Re − 2dD(0,fn(z))
+| − | ≤ 1+ fn(z)
+| |
+(8.25) 4Re2dD(0,z)e 2dD(z,fn(z)).
+−
+≤
+Recall that by Theorem D, for the chosen z and ε, there exists a constant c :=
+0
+c (z,ε) so that
+0
+1
+(8.26) dD(z,fn(z)) logn+c
+0
+, for all n N.
+≥ 4+ε ∈
+Applying (8.26) to (8.25) implies that
+1
+|
+fn(z)
+−
+τ
+|≤
+2√RedD(0,z)e
+−
+c0
+n4+ 1 ε
+,
+as desired.
+For the proof of (8.24), assume that fn converges to τ non-tangentially. As a
+{ }
+result, for a fixed z D, there exists a Stolz angle of D with vertex at τ which
+∈
+
+[PAGE 41]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 41
+contains the orbit fn(z) . To be more precise, there exists some K > 1 so that
+{ }
+fn(z) τ K(1 fn(z)), for all n N (see (2.2)). Proceeding just like we did
+a | bove, − we | o ≤ btain (8 − .2 | 4). | ∈ □
+The next corollary summarises most of our results in this section so far, and
+includes Corollary 1.2 from the Introduction.
+Corollary 8.8. Let f : D D be a non-elliptic map with Denjoy–Wolff point
+→
+τ ∂D, and whose Koenigs domain is not the whole complex plane. Then:
+∈
+(a) liminf dD(z,fn(z)) 1, for all z D;
+n logn ≥ 4 ∈
+(b) limsuplog | fn(z) − τ | 1, for all z D;
+logn ≤−4 ∈
+n
+(c) if fn converges to τ non-tangentially, then limsuplog | fn(z) − τ | 1, for
+{ } logn ≤−2
+n
+all z D.
+∈
+Proof. Let ε>0 and fix z D. Then, by Theorem D, there exists a real constant
+∈
+c := c(z,ε) such that dD(z,fn(z)) 1 logn+c, for every n N. Dividing by
+≥ 4+ε ∈
+logn and taking limits as n + , we find
+→ ∞
+dD(z,fn(z)) 1
+liminf .
+n logn ≥ 4+ε
+The choice of ε > 0 was arbitrary, so letting ε 0, we deduce (a). The proofs of
+statements (b) and (c) are similar, albeit with t → he use of Theorem 8.7. □
+We now establish a sharper rate for the special case where the Koenigs domain
+Ω has non-polar boundary. Observe that this condition implies that Ω ⊊ C, but
+is certainly not satisfied by all Koenigs domains; the boundary of the extremal
+domain ΩN we used above, for example, has zero logarithmic capacity. The proof
+of our estimate uses the harmonic measure and is inspired by [11, Theorem 5.3].
+Theorem 8.9. Let f : D D be a non-elliptic map with Denjoy–Wolff point τ
+→
+and Koenigs domain Ω. Suppose that ∂Ω is non-polar. Then, for each z D there
+∈
+exists a positive constant c:=c(z) such that
+c
+fn(z) τ , for all n N.
+| − |≤ √n ∈
+Proof. Leth: D ΩbeaKoenigsfunctionforf and(ϕ t )thesemigroup-ficationof
+→
+f on V. Fix z D. Since V is a fundamental domain for f, there exists an n 0 N
+∈ ∈
+such that fn(z) V, for all n n
+0
+. Write z
+0
+= fn0(z), so that fn(z
+0
+) = ϕ
+n
+(z
+0
+),
+∈ ≥
+for every n N. Also define the sequence of curves γ n = ϕ t (z 0 ) : t n D for
+∈ { ≥ } ⊆
+n N. For the rest of the proof we consider n N to be fixed. Observe that
+∈ ∈
+(8.27) fn(z ) τ = ϕ (z ) τ diam[γ ].
+0 n 0 n
+| − | | − |≤
+Recallthatfothesemigroup-ficationwehavelim ϕ (z ) τ =0(seeLemma
+t + t 0
+→ ∞| − |
+6.9). So, without loss of generality we may assume that ϕ (z ) = 0, for all t n.
+t 0
+̸ ≥
+As a result, we can apply Theorem 2.3 and formula (2.5), to find
+(cid:18) (cid:19)
+1 diam[γ ]
+n
+(8.28) ω(0,γ
+n
+,D γ
+n
+) arcsin .
+\ ≥ π 2
+Combininginequalities(8.27)and(8.28),weobtain fn(z
+0
+) τ 2πω(0,γ
+n
+,D γ
+n
+).
+| − |≤ \
+Since the Koenigs function h : D Ω is holomorphic, the subordination principle
+→
+
+[PAGE 42]
+42 A.CHRISTODOULOUANDK.ZARVALIS
+in (2.3) gives ω(0,γ
+n
+,D γ
+n
+) ω(h(0),h(γ
+n
+),Ω h(γ
+n
+)). Note that the harmonic
+\ ≤ \
+measureiswell-definedandnon-trivialonΩ h(γ ),since∂Ωisnon-polar. Usinga
+n
+\
+translation, wecanalwaysassumethath(0)=0, forthesakeofsimplicity. As(ϕ )
+t
+is a semigroup on V, each curve γ is a subset of V. In addition, the function h is
+n
+univalentonV,anditsrestrictionh isaKoenigsfunctionfor(ϕ ). Consequently,
+V t
+|
+h(γ )= h(z )+t:t n =:Γ . Summing up, we have
+n 0 n
+{ ≥ }
+(8.29) fn(z ) τ 2π ω(0,Γ ,Ω Γ ).
+0 n n
+| − |≤ \
+So our goal is to estimate the harmonic measure in the right-hand side of (8.29).
+As ∂Ω is non-polar, we can find some w C and δ (0,1) so that the intersection
+∈ ∈
+D(w,δ) (C Ω) is non-empty and non-polar. The fact that Ω is asymptotically
+∩ \
+starlike at infinity means that for each k N, the intersection C
+k
+:=D(w k,δ)
+∈ − ∩
+(C Ω) remains non-empty and non-polar. For each m N consider the domain
+\ ∈
+D m = C k m C k . Notice that Ω D m while D m D m+1 , for all m N.
+\∪ ≥ ⊆ ⊆ ∈
+Furthermore, consider the complements of horizontal half-strips
+S
+m
+:=C z C:Imz [Imw δ,Imw+δ],Rez ( ,Rew m+δ] , m N.
+\{ ∈ ∈ − ∈ −∞ − } ∈
+Byconstruction,wehavethatS
+m
+S
+m+1
+andS
+m
+D
+m
+,foreverym N. Finally,
+⊆ ⊆ ∈
+consider the vertical half-plane
+H
+m
+:= z C:Rez >Rew m+δ , m N.
+{ ∈ − } ∈
+Then Γ n H m S m D m , for all m N large enough. Let us note that the
+⊆ ⊆ ⊆ ∈
+inclusions H
+m
+S
+m
+D
+m
+hold for all m N, but Γ
+n
+H
+m
+might not hold for
+⊆ ⊆ ∈ ⊆
+the first few m. Thus increasing m and relabelling as necessary, we can assume
+that
+(8.30) Γ
+n
+H
+m
+S
+m
+D
+m
+and 0 H
+m
+, for all m N.
+⊆ ⊆ ⊆ ∈ ∈
+For m N let us write x m := Rew m+δ, which due to (8.30) satisfies x m < 0
+∈ −
+(see Figure 2 for this construction).
+w 1+iδ
+−
+w 1 iδ
+− − h(z 0 )+n
+x
+1
+0
+Figure 2. The construction in the proof of Theorem 8.9
+Now consider the M¨obius transformations
+z 1 x z xm+1
+Ψ m (z)= z − +1 − − x m m and Φ m (z)= 1 − − x x x m m m − + − 1 1 1 z .
+It is easy to check that Ψ maps H conformally onto the unit disc. Observe
+m m
+that the half-line Γ is a hyperbolic geodesic of the half-plane H , emanating
+n m
+
+[PAGE 43]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 43
+from h(z ) + n and landing at . Hence, by the conformal invariance of the
+0
+∞
+hyperbolic distance, Ψ
+m
+(Γ
+n
+) is a geodesic in D, emanating from Ψ
+m
+(h(z
+0
+)+n)
+and landing at Ψ ( ) = 1. In addition, Φ is a conformal automorphism of the
+m m
+∞
+unit disk fixing 1. As a consequence, the curve Φ m Ψ m (Γ n ) is a geodesic of D
+◦
+emanating from Φ Ψ (h(z )+n) and landing at 1. Direct calculations show
+m m 0
+◦
+that Φ Ψ (h(z )+n)= h(z0)+n , which in turn leads to
+m ◦ m 0 h(z0)+n
+−
+2xm
+(8.31) lim Φ Ψ (h(z )+n)=0.
+m m 0
+m + ◦
+→ ∞
+Intuitively, (8.31) tells us that as m increases to + , the curve Φ Ψ (Γ )
+m m n
+∞ ◦
+“transforms” into the radius of D landing at 1. We deduce that
+lim ω(0,Φ
+m
+Ψ
+m
+(Γ
+n
+),D (Φ
+m
+Ψ
+m
+(Γ
+n
+)))=1.
+m + ◦ \ ◦
+→ ∞
+SinceM¨obiusmapsarehomeomorphismsoftheRiemannsphere,thesubordination
+principle of the harmonic measure, (2.3), holds with equality. So, we get that
+lim ω(0,Γ ,H Γ )=1.
+n m n
+m + \
+→ ∞
+Recall that H
+m
+S
+m
+D
+m
+, for all m N, due to (8.30). So, the domain
+⊆ ⊆ ∈
+monotonicity property of harmonic measure, (2.4), and the fact that the harmonic
+measure is always bounded above by 1, imply that
+(8.32) lim ω(0,Γ ,S Γ )= lim ω(0,Γ ,D Γ )=1.
+n m n n m n
+m + \ m + \
+→ ∞ → ∞
+Because of (8.32), there exists m 0 N so that
+∈
+(8.33) ω(0,Γ ,D Γ ) 2ω(0,Γ ,S Γ ), for all m m .
+n m n n m n 0
+\ ≤ \ ≥
+BytheconstructionofthedomainsD ,wehavethatΩ D . Hence,combining
+m
+⊆
+m0
+(8.29),(8.33)withanotheruseofthedomainmonotonicityoftheharmonicmeasure,
+yields
+(8.34) fn(z ) τ 4π ω(0,Γ ,S Γ ).
+|
+0
+− |≤
+n m0
+\
+n
+For the final steps of the proof, consider the slit plane
+D :=C w m
+0
++δ t:t 0 ,
+\{ − − ≥ }
+and observe that S D, for every m = 1,2,...,m . With a final use of the
+m 0
+⊆
+monotonicity property of the harmonic measure on (8.34), we get that
+(8.35) fn(z ) τ 4π ω(0,Γ ,D Γ ).
+0 n n
+| − |≤ \
+However, by [11, Proposition 3.5], there exists a positive constant c depending on
+0
+z (and by extension on z) such that
+0
+c
+0
+(8.36) ω(0,Γ ,D Γ ) .
+n n
+\ ≤ √n
+A combination of (8.35) and (8.36) leads to
+4πc
+(8.37) fn+n0(z) τ = fn(z ) τ 0 .
+0
+| − | | − |≤ √n
+Sincenwaschosenarbitrarily,(8.37)istrueforeveryn N. Nownotethatsincen
+0
+∈
+is fixed, wecan finda constant c >0dependingonz sothat fn(z) τ c /√n,
+1 1
+| − |≤
+for every n=1,2,...,n . Taking c=max 4πc ,c yields the desired
+0 0 1
+{ }
+c
+fn(z) τ , for all n N. □
+| − |≤ √n ∈
+
+[PAGE 44]
+44 A.CHRISTODOULOUANDK.ZARVALIS
+We conclude this section by examining the lower bounds for the rates of conver-
+gence to the Denjoy–Wolff point. the proof requires the following result of Arosio
+and Bracci [2, Definition 2.5, Proposition 5.8].
+Proposition 8.10 ([2]). Let f : D D be a non-elliptic map with Denjoy–Wolff
+→
+point τ. Then
+lim
+dD(z,fn(z))
+=
+logf
+′
+(τ)
+, for all z D.
+n + n − 2 ∈
+→ ∞
+The original result of Arosio and Bracci is in fact valid for any non-elliptic self-
+mapoftheunitballinC n,wheredDisreplacedbytheKobayashimetric. Moreover,
+in [2, Proposition 5.8] the term
+logf′(τ)
+is simply logf (τ). This is due to a small
+2 ′
+discrepancy in the definition of the hyperbolic metric of D.
+Corollary 8.11. Let f : D D be a non-elliptic map with Denjoy–Wolff point
+→
+τ. Then, for every z D and every ε (0,1) there exists a positive constant
+∈ ∈
+c :=c (z,ε) such that
+0 0
+fn(z) τ c
+0
+(εf
+′
+(τ)) n , for all n N.
+| − |≥ ∈
+Proof. Fix z D. By some quick computations and (4.4), we obtain
+∈
+(8.38) fn(z) τ 1 fn(z) e 2dD(0,fn(z)) e2dD(0,z)e 2dD(z,fn(z)),
+− −
+| − |≥ −| |≥ ≥
+for all n N. Fix ε (0,1). Then (logε)/2 > 0 and due to Proposition 8.10,
+∈ ∈ −
+there exists some n 0 N such that
+∈
+(cid:18) (cid:19)
+logf (τ) logε
+(8.39) dD(z,fn(z)) ′ n, for all n n
+0
+.
+≤ − 2 − 2 ≥
+Combining (8.38) and (8.39), we deduce
+fn(z) τ e2dD(0,z)(εf (τ)) n ,
+′
+| − |≥
+for all n n . The result for the first n 1 terms follows by simple modifications
+0 0
+≥ −
+of the constant involved. Note that this new constant will depend on the number
+n which is exclusively dependent on the choice of z and ε. □
+0
+An analogue of Corollary 8.11 is satisfied by semigroups in D; cf. [12, Theorem
+2.4]. In particular, the result in [12] is sharp. Thus, considering a non-elliptic self-
+map f of the unit disc that is the ϕ term of a non-elliptic semigroup (ϕ ), we can
+1 t
+see that the lower bound in 8.11 is also sharp.
+9. Composition operators
+Here we apply our work on the rate of convergence carried out in Section 8, to
+obtainestimatesforthenormsofcompositionoperators. Thetheoryofcomposition
+operators is often intertwined with holomorphic dynamics, as is evident by articles
+suchas[8,14,20,32]. Letusstartwithabriefrundownofthenecessarybackground.
+For a complete presentation of all the material mentioned here we refer to [30,44].
+The Hardy space Hp of the unit disc, for p 1, consists of all holomorphic
+≥
+functions g :D C such that
+→
+2π
+(cid:90)
+sup g(reiθ)pdθ <+ .
+| | ∞
+r [0,1)
+∈ 0
+
+[PAGE 45]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 45
+For a holomorphic map f: D D, we define the composition operator C f : Hp
+→ →
+Hp as C (g) = g f. According to Littlewood’s Subordination Principle, every
+f
+◦
+such composition operator acting on a Hardy space is well-defined and bounded.
+This statement can be made more precise by means of the following result:
+Lemma 9.1 ([30, Corollary 3.7]). Let f : D D be a holomorphic function and
+→
+consider the composition operator C :Hp Hp, p 1. Then
+f
+→ ≥
+(cid:18) (cid:19)1 (cid:18) (cid:19)1
+1 p 1+ f(0) p
+1 f(0)2 ≤|| C f || Hp ≤ 1 | f(0) | ,
+−| | −| |
+where
+Hp
+denotes the norm of an operator with respect to the Hardy space Hp.
+∥·∥
+The aforementioned Hardy space can be essentially considered as a special in-
+stance of a wider class of Banach spaces of analytic functions. Indeed, for p 1
+≥
+and α > 1, we consider the weighted Bergman space Ap of the unit disc, which
+− α
+consists of all holomorphic functions g :D C such that
+→
+(cid:90)
+g(z)p(1 z 2)αdA(z)<+ ,
+| | −| | ∞
+D
+where by dA we denote the normalized Lebesgue area measure. For a holomorphic
+f: D → D, the composition operator C f : Ap α → Ap α is defined similarly to the case
+of Hp. Once again, Littlewood’s Subordination Principle certifies that C acting
+f
+on a Bergman space is well-defined and bounded; in particular:
+Lemma 9.2 ([44, Section 11.3]). Let f : D D be a holomorphic function and
+→
+consider the composition operator C :Ap Ap, p 1, α> 1. Then
+f α → α ≥ −
+(cid:18) (cid:19)2+α (cid:18) (cid:19)2+α
+1 p 1+ f(0) p
+1 f(0)2 ≤|| C f ||Ap α≤ 1 | f(0) | ,
+−| | −| |
+where ∥·||Ap
+α
+denotes the norm of an operator with respect to the weighted Bergman
+space Ap.
+α
+Notethatiff: D → Disanon-ellipticmap,theoperatorC f n :=C fn isbounded
+for all n (both on Hp and Ap). In particular, by Lemmas 9.1 and 9.2, the growth
+α
+of the norms ∥ C f n ∥ Hp and ∥ C f n ∥Ap α can be estimated by the quantity 1 −| fn(0) | .
+But, due to (8.22) the quantities dD(0,fn(0)) and 1 fn(0) are equivalent. Thus,
+−| |
+we can use Propostion 8.10 of Arosio and Bracci to obtain the following:
+Corollary 9.3. Let f : D D be a non-elliptic map with Denjoy–Wolff point
+→
+τ ∂D. Then
+∈ (a) lim log ∥ C f n ∥ Hp = logf ′ (τ) , for all p 1;
+n + n − p ≥
+(b) → lim ∞ log ∥ C f n ∥Ap α = (2+α)logf ′ (τ) , for all p 1 and all α> 1.
+n + n − p ≥ −
+→ ∞
+Note that if f is parabolic, f (τ) = 1 and hence both limits in Corollary 9.3
+′
+equal 0. So, as mentioned in the Introduction, Corollary 9.3 does not provide a
+precise description for the growth of the respective norms in the parabolic case.
+ReplicatingtheargumentsusedintheproofofCorollary9.3wementionedabove,
+but using Theorem D* instead of Propostion 8.10, we can obtain the precise esti-
+mate demonstrated in Corollary 1.4.
+
+[PAGE 46]
+46 A. CHRISTODOULOUANDK. ZARVALIS
+Acknowledgments
+For the first named author, the research project is implemented in the frame-
+work of H.F.R.I call “3rd Call for H.F.R.I.’s Research Projects to Support Faculty
+Members & Researchers” (H.F.R.I. Project Number: 24979).
+References
+[1] M. Abate, Holomorphic dynamics on hyperbolic Riemann surfaces, De Gruyter Studies in
+Mathematics,vol.89,DeGruyter,Berlin,2023.
+[2] L. Arosio and F. Bracci, Canonical models for holomorphic iteration, Trans. Amer. Math.
+Soc.368(2016),no.5,3305–3339.
+[3] I. N. Baker and Ch. Pommerenke, On the iteration of analytic functions in a halfplane. II,
+J.LondonMath.Soc.(2)20(1979),no.2,255–258.
+[4] A. F. Beardon and D. Minda, The hyperbolic metric and geometric function theory, Quasi-
+conformalmappingsandtheirapplications,Narosa,NewDelhi,2007,pp.9–56.
+[5] D. Beliaev, Conformal maps and geometry, Advanced Textbooks in Mathematics, World
+ScientificPublishingCo.Pte.Ltd.,Hackensack,NJ,2020.
+[6] E.BerksonandH.Porta,Semigroupsofanalyticfunctionsandcompositionoperators,Michi-
+ganMath.J.25(1978),no.1,101–115.
+[7] D. Betsakos, On the asymptotic behavior of the trajectories of semigroups of holomorphic
+functions,J.Geom.Anal.26(2016),no.1,557–569.
+[8] , On the eigenvalues of the infinitesimal generator of a semigroup of composition
+operators,J.Funct.Anal.273(2017),no.7,2249–2274.
+[9] ,Ontherateofconvergenceofhyperbolicsemigroupsofholomorphicfunctions,Bull.
+Lond.Math.Soc.47(2015),no.3,493–500.
+[10] ,Ontherateofconvergenceofparabolicsemigroupsofholomorphicfunctions,Anal.
+Math.Phys.5(2015),no.2,207–216.
+[11] D.Betsakos,M.D.Contreras,andS.D´ıaz-Madrigal,Ontherateofconvergenceofsemigroups
+of holomorphic functions at the Denjoy–Wolff point, Rev. Mat. Iberoam. 36 (2020), no. 6,
+1659–1686.
+[12] D. Betsakos, F. J. Cruz-Zamorano, and K. Zarvalis, On the rates of convergence of orbits
+in semigroups of holomorphic functions (2025), available at https://arxiv.org/abs/2503.
+20388.
+[13] D.BetsakosandK.Zarvalis,Semigroupsofholomorphicfunctions;rectifiabilityandLipschitz
+propertiesoftheorbits,Canad.J.Math.(2025),1–30,availableathttps://doi.org/10.4153/
+S0008414X25101223.
+[14] P. S. Bourdon, V. Matache, and J. H. Shapiro, On convergence to the Denjoy-Wolff point,
+IllinoisJ.Math.49(2005),no.2,405–430.
+[15] F.Bracci,Speedsofconvergenceoforbitsofnon-ellipticsemigroupsofholomorphicself-maps
+of the unit disk,Ann.Univ.MariaeCurie-Sk(cid:32)lodowskaSect.A73(2019),no.2,21–43.
+[16] F.BracciandA.M.Benini,TheDenjoy–WolffTheoreminsimplyconnecteddomains(2024),
+availableathttps://arxiv.org/abs/2409.11722.
+[17] F. Bracci, M. D. Contreras, and S. D´ıaz-Madrigal, Continuous semigroups of holomorphic
+self-maps of the unit disc,SpringerMonographsinMathematics,Springer,Cham,2020.
+[18] F. Bracci, M. D. Contreras, S. D´ıaz-Madrigal, and H. Gaussier, Non-tangential limits and
+theslopeoftrajectoriesofholomorphicsemigroupsoftheunitdisc,Trans.Amer.Math.Soc.
+373(2020),no.2,939–969.
+[19] F. Bracci, M. D. Contreras, S. D´ıaz-Madrigal, H. Gaussier, and A. Zimmer, Asymptotic
+behavioroforbitsofholomorphicsemigroups,J.Math.PuresAppl.(9)133(2020),263–286.
+[20] F. Bracci, E. A. Gallardo-Guti´errez, and D. Yakubovich, Complete frequencies for Koenigs
+domains,J.Eur.Math.Soc.(2025),availableathttps://doi.org/10.4171/JEMS/1730.
+[21] F.BracciandP.Poggi-Corradini,OnValiron’stheorem,Futuretrendsingeometricfunction
+theory, Rep. Univ. Jyv¨askyla¨ Dep. Math. Stat., vol. 92, Univ. Jyv¨askyla¨, Jyv¨askyla¨, 2003,
+pp.39–55.
+[22] F.BracciandO.Roth,Semigroup-ficationofunivalentself-mapsoftheunitdisc,Ann.Inst.
+Fourier(Grenoble)73(2023),no.1,251–277(English,withEnglishandFrenchsummaries).
+
+[PAGE 47]
+FROM DISCRETE ITERATION TO CONTINUOUS SEMIGROUPS 47
+[23] M.D.Contreras,F.J.Cruz-Zamorano,andL.Rodr´ıguez-Piazza,The slope problem in dis-
+crete iteration,DiscreteContin.Dyn.Syst.45(2025),no.6,1928–1947.
+[24] M. D. Contreras and S. D´ıaz-Madrigal, Analytic flows on the unit disk: angular derivatives
+and boundary fixed points,PacificJ.Math.222(2005),no.2,253–286.
+[25] M.D.Contreras,S.D´ıaz-Madrigal,andC.Pommerenke,Iterationintheunitdisk:thepara-
+boliczoo,Complexandharmonicanalysis,DEStechPubl.,Inc.,Lancaster,PA,2007,pp.63–
+91.
+[26] , Second angular derivatives and parabolic iteration in the unit disk, Trans. Amer.
+Math.Soc.362(2010),no.1,357–388.
+[27] , Some remarks on the Abel equation in the unit disk, J. Lond. Math. Soc. (2) 75
+(2007),no.3,623–634.
+[28] M. Coornaert, T. Delzant, and A. Papadopoulos, G´eom´etrie et th´eorie des groupes, Lec-
+ture Notes in Mathematics, vol. 1441, Springer-Verlag, Berlin, 1990 (French). Les groupes
+hyperboliquesdeGromov.[Gromovhyperbolicgroups];WithanEnglishsummary.
+[29] C.C.Cowen,Iterationandthesolutionoffunctionalequationsforfunctionsanalyticinthe
+unit disk,Trans.Amer.Math.Soc.265(1981),no.1,69–95.
+[30] C. C. Cowen and B. D. MacCluer, Composition operators on spaces of analytic functions,
+StudiesinAdvancedMathematics,CRCPress,BocaRaton,FL,1995.
+[31] F.J.Cruz-Zamorano,CharacterizationoffiniteshiftviaHerglotz’srepresentation,J.Math.
+Anal.Appl.542(2025),no.1,PaperNo.128883,10pp.
+[32] F. J. Cruz-Zamorano and K. Zarvalis, Extremal rate of convergence in discrete hyperbolic
+and parabolic dynamics (2025),availableathttps://arxiv.org/abs/2510.12501.
+[33] C. H. FitzGerald, B. Rodin, and S. E. Warschawski, Estimates of the harmonic measure of
+a continuum in the unit disk,Trans.Amer.Math.Soc.287(1985),no.2,681–685.
+[34] J.B.GarnettandD.E.Marshall,Harmonicmeasure,NewMathematicalMonographs,vol.2,
+CambridgeUniversityPress,Cambridge,2005.
+[35] P.Gumenyuk,M.Kourou,A.Moucha,andO.Roth,Hyperbolicdistortionandconformality
+at the boundary,Adv.Math.470(2025),PaperNo.110251,52.
+[36] G.Kelgiannis,Trajectories of semigroups of holomorphic functions and harmonic measure,
+J.Math.Anal.Appl.474(2019),no.2,1364–1374.
+[37] D. Minda, A reflection principle for the hyperbolic metric and applications to geometric
+function theory,ComplexVariablesTheoryAppl.8(1987),no.1-2,129–144.
+[38] Ch.Pommerenke,Boundarybehaviourofconformalmaps,Grundlehrendermathematischen
+Wissenschaften[FundamentalPrinciplesofMathematicalSciences],vol.299,Springer-Verlag,
+Berlin,1992.
+[39] , On the iteration of analytic functions in a halfplane, J. London Math. Soc. (2) 19
+(1979),no.3,439–447.
+[40] A. Yu. Solynin, The harmonic measure of continua of fixed diameter, Zap. Nauchn. Sem.
+Leningrad.Otdel.Mat.Inst.Steklov.(LOMI)144(1985),146–148,178(Russian).Analytic
+numbertheoryandthetheoryoffunctions,6.
+[41] G. Valiron, Sur l’it´eration des fonctions holomorphes dans un demi-plan, Bull. Sci. Math.
+55(1931),105–128(French).
+[42] J. Wolff, Sur l’it´eration des fonctions holomorphes dans un demi-plan, Bull. Soc. Math.
+France57(1929),195–203(French).
+[43] K.Zarvalis,Quasi-geodesicsandbackwardorbitsundersemigroupsofholomorphicfunctions,
+IllinoisJ.Math.67(2023),no.1,185–202.
+[44] K.Zhu,Operatortheoryinfunctionspaces,Second,MathematicalSurveysandMonographs,
+vol.138,AmericanMathematicalSociety,Providence,RI,2007.
+Department of Mathematics, Aristotle University of Thessaloniki, 54124, Thessa-
+loniki, Greece
+Email address: argyriac@math.auth.gr
+Department of Mathematics, Aristotle University of Thessaloniki, 54124, Thessa-
+loniki, Greece
+Email address: zarkonath@math.auth.gr

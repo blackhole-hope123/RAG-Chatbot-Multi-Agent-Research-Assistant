@@ -1,0 +1,969 @@
+[PAGE 1]
+Existence of multiple constant mean curvature hypersurfaces
+for varying Riemannian metrics
+XIAOXIANG JIAO AND WENDUO ZOU
+Abstract
+Given a closed Riemannian manifold (Mn+1,g),3≤ n+1≤7.In this paper,we will prove
+that for any c > 0,suppose the number of closed c−CMC hypersurfaces is finite,then there
+exists a metric h on M such that the c−CMC hypersurfaces in (M,g) are also c−CMC
+hypersurfacesin(M,h)andthenumberofc−CMC hypersurfacesin(M,h)isstrictlygreater
+than the number of c−CMC hypersurfaces in (M,g).Moreover,we will give a precise upper
+n+1
+boundfortheL 2 normof(g−h),whichdependsonthemetricgandthenumberofc−CMC
+hypersurfaces in (M,g).
+1 Introduction
+(cid:80)
+Let M be a Riemannian manifold,a hypersurface in M is called a c-constant mean curvature
+hypersurface (c−CMC hypersurface) if it is a critical point of the functional:
+Ac =Area−cVol. (1.1)
+If c = 0,such a hypersurface is called a minimal hypersurface which is a critical point of the area
+functional.
+The existence of minimal hypersurfaces and CMC hypersuraces is a fundamental problem in
+differential geometry.Min-max theory for minimal hypersurfaces is a powerful tool for showing the
+existenceofclosedminimalhypersurfaces.TheworksofAlmgren[1],pitts[15],andSchoen-Simon[16]
+have shown that every closed Riemannian manifold Mn+1,3≤n+1≤7,contains a smooth,closed
+minimal hypersurfaces. In[26],Zhou and Zhu developed the min-max theory for CMC hypersur-
+faces and constructed closed CMC hypersurfaces in closed Riemannian manifold of any prescirbed
+constant mean curvature.
+AnotherimportantproblemistheexistenceofmultipleminimalhypersurfacesandCMChyper-
+surfacesinclosedmanifold.In[20],YauconjecturedthateveryclosedRiemannianmanifoldcontains
+infinitelymanyclosedminimalsurfaces.Bycombiningthemin-maxtheoryofminimalhypersurfaces
+andvolumespectrumofRiemannianmanifoldwhichwasintroducedbyGromov[5,6]andwasproved
+by Liokumovich-Marques-Neves[9] that it satisfies a weyl law,Irie-Marques-Neves[7]showed that
+Yau,s conjecture is true for generic metric on closed manifold Mn+1(3≤n+1≤7).Later Song[18]
+proved that Yau,s conjecture is true for any metric on closed manifold Mn+1(3 ≤ n+1 ≤ 7).In
+1
+5202
+voN
+42
+]GD.htam[
+1v20191.1152:viXra
+
+[PAGE 2]
+higher dimension case,Li[8] proved that any closed manifold Mn+1(n+1 ≥ 8) contains infinitely
+many closed minimal hypersurfaces with the Hausdorff dimension of the singular set is less than or
+equal to n−7.
+In the case of CMC hypersurfaces,Dey[3] made use of the gap between the k-width and (k+1)-
+width toconstruct some homotopy classes that satisfythe homotopy conditions ofmin-max theory
+ofCMChypersurfaceswithsmallmeancurvature,heshowedthatthelowerboundofthenumberof
+c−CMC hypersurfaces increases as the mean curvature tends to zero.In the large mean curvature
+regime,Ye[21] proved that M contains at least µ(M) c−CMC spheres if c is large enough and the
+scalar curvature function of M is Morse.Where µ(M) is the Morse number of M.Later,Pacard and
+Xu[14]provedthatM containsatleastcat(M)c−CMC sphereswhencislargeenoughwithoutthe
+hypothesis of scalar curvature function above.Here cat(M) is the Lusternik-Schnirelmann category
+ofM.However,bytheresultsofMazzeoandPacard[13],thoseCMCspheresdonotexhausttheCMC
+hypersurfaces with large mean curvature.
+Recently Mazurowski and Zhou[10] introduced the half-volume spectrum of Riemannian man-
+ifold and proved that half-volume spectrum also satisfies a Wely law,combined with the min-max
+theory of a novel functional developed by them in [11],they showed that for a generic metric on a
+closedmanifoldMn+1(3≤n+1≤5),thereexistinfinitelymanydistinctclosedCMChypersurfaces
+inM,andeachencloseshalfofthevolumeofM.Furthermore,MazurowskiandZhou[12]provedthat
+any closed manifold Mn+1 (3 ≤ n+1 ≤ 7) equipped with a generic metric satisfies the following:
+for any constant c > 0, Mn+1 either contains infinitely many c-CMC hypersurfaces, or contains
+infinitely many CMC hypersurfaces with mean curvature less than c but enclosing half the volume
+of M.
+However, since the min-max theory of CMC hypersurfaces is operated on the space of Cacciop-
+poli sets,which is a contractible space.This leads to the homotopy conditions in the CMC min-max
+theory being much harder to achieve than the homotopy conditions in the min-max theory of min-
+imal hypersurfaces.Thus the existence of multiple CMC hypersurfaces in closed manifold is hard to
+handle. It still left open the question of the how many Riemannian metrics on a closed manifold
+admits multiple c−CMC hypersurfaces for any given constant c.It was conjectured by Zhou[25]
+that every closed Riemannian manifold Mn+1(3 ≤ n+1 ≤ 7) admits at least two distinct closed
+hypersurfaces with constant mean curvature c for every c>0.This can be seen as a higher dimen-
+sion analog of Arnold,s conjecture[2] of existence of closed curves with constant geodesic curvature
+in Riemannian 2-sphere.
+Inthispaper,weshowthatforanyRiemannianmetricsgonaclosedsmoothmanifoldMn+1(3≤
+n+1≤7)andanyconstantc>0,supposethenumberofclosedc−CMC hypersurfacesisfinite,then
+we can perturb g to get a metric h such that (M,h) contains more c−CMC hypersurfaces than
+(M,g).Moreover,wewillgiveapreciseupperboundfortheLn+ 2 1 normof(g−h),whichdependson
+the metric g and the number of c−CMC hypersurfaces in (M,g).
+We now state the main theorem and some corollaries.
+Let(Mn+1,g)beaclosedRiemannianmanifoldwith3≤n+1≤7.WeusethenotationC(M)to
+2
+
+[PAGE 3]
+indicatethespaceofCaccioppolisets.LetΠbetheclassofallF-continuousmapsϕ:[0,1]→C(M)
+satisfy
+1) ϕ(0)=0,ϕ(1)=M;
+2) ϕ has no cencentration of mass,i.e
+limsup{||∂ϕ(x)||(B (p))|p∈M,x∈[0,1]}=0.
+r
+r→0
+The one parameter Almgren-Pitts width of (M,g) is defined to be:
+W(M,g)= inf sup M(∂ϕ(x)).
+ϕ ∈Πx∈[0,1]
+and the Ac-min-max value of Π is defined to be:
+Wc(M,g)= inf sup [M(∂ϕ(x))−cHn+1(ϕ(x))].
+ϕ ∈Πx∈[0,1]
+For any c > 0,we denote by Pc the class of smooth,closed,almost embedded c−CMC hyper-
+g
+surface in (M,g) and P(cid:101)c represents the class of open set Ω such that ∂Ω is a smooth,closed,almost
+g
+embedded c−CMC hypersurface with respect to the inward unit normal of Ω in (M,g).
+Theorem 1.1(Main Theorem).Let (Mn+1,g) be a closed Riemannian manifold of dimension
+3≤n+1≤7.Suppose#Pc isfinite,and#P(cid:101)c =N.Thenforanyk ∈N+,thereexistsaRiemannian
+g g
+metric h on M and a constant a(n) depending only the dimension of M such that:
+(1) # P(cid:101)c ≥N +k;
+h
+(2) Pc ⊂ Pc;
+g h
+(3) ||h−g||
+L n+ 2 1 (M,g)
+≤a(n)[Wc(
+c
+M,g)]n+ 2 1k(N + k−
+2
+1)n+ 2 1.
+1.2.Remark:Proposition 3.4 in this paper states that Wc(M,g) depends continuously on the
+metric g.Furthermore,the magnitude of the perturbation form g to h increases as the number of
+CMC hypersurfaces increases, and decreases as the mean curvature c increases.
+Since W(M,g) coincides with ω (M,g) when (M,g) has positive Ricci curvature [22,23],where
+1
+ω (M,g) is the 1−width of (M,g).Then by Corollary 1.3 in [19] (see also Theorem 1.3 in [4]) we
+1
+have the following corollary:
+Corollary 1.3.With the hypothesis and notations in Theorem 1.2,there exists a constant a(n)
+n
+depending only the dimension of M such that ||h−g||
+L n+ 2 1 (M,g)
+≤ a(n)[(vol(M,
+c
+g))n+1]n+ 2 1k(N +
+k−1)n+ 2 1.
+2
+3
+
+[PAGE 4]
+By Remark 1.2 we have the following corollary holds.
+Corollary 1.4.Let (Mn+1,g) be a Riemannian manifold with dimension 3 ≤ n+1 ≤ 7,then
+there exist a sequence of Riemannian metric {g i } i∈N and two sequences of positive real number
+{c i } i∈N,{N i } i∈N with both two sequences tend to infinity such that
+1) g i converges to g in Ln+ 2 1-topology;
+2) # P(cid:101) g c i i ≥N i .
+1.5 Outline of Paper. In Section 2,we first recall some basic notions used in this paper.We
+then review the min-max theory of CMC hypersurfaces developed by Zhou-Zhu[26].
+In Section 3,we give the proof of Theorem 1.1.The proof is divided into three parts.In the first
+part,we show that the the Ac-min-max value Wc(M,g) depends continuously on the Riemannian
+metric.In the second part,we show that Theorem 1.1 holds when k = 1 via a suitable conformal
+perturbation of the metric.In the third part,we construct a sequence of metrics {g } such
+i i=1,...,m(k)
+thatforeachg ,thenumberofc−CMC hypersurfacesin(M,g )isstrictlygreaterthanthenumber
+i i
+of c−CMC hypersurfaces in (M,g ),and ||g −g || admits a suitable upper bound,
+i−1 i i−1 n+1
+L 2 (M,gi)
+we further prove that ||g −g || concides with ||g −g || .Finally using the
+i i−1 n+1 i i−1 n+1
+L 2 (M,gi) L 2 (M,g)
+subadditivity of the norm,we deduce that Theorem 1.1 holds.
+1.6 Acknowledgements.This work is Supported by the National Natural Science Foundation
+of China(Grant no. 11071248).
+2 Notation and Preliminaries
+2.1 Notation
+Let Mn+1 be a closed Riemannian manifold of dimension 3 ≤ n+1 ≤ 7.We first collect some
+notions in geometric measure theory.For interested readers,we refer to [17] and [15] for further
+materials.
+a) Hn: n-dimensional Hausdorff measure;
+b) C(M): the space of Caccioppoli sets in M;
+c) Z (M,Z ): the space of n−dimensional mod 2 flat cycles in M.
+n 2
+d) V (M): the space of n-dimensional varifolds on M.
+n
+e) |T|: the varifold induced by T ∈Z (M,Z ).
+n 2
+f) ∂Ω: the (reduced)-boundary of Caccioppoli set Ω as a current.
+4
+
+[PAGE 5]
+g) M : the mass norm in an open set U on the space of flat cycles.(M deontes the M ).
+U M
+h) F: flat norm on Z (M,Z ) and C(M).
+n 2
+i) F: the varifold F-metric on V (M) and F-metric on C(M).By convention the F-metric on
+n
+C(M) is
+F(Ω ,Ω )=F(Ω ,Ω )+F(|∂Ω |,|∂Ω |)
+1 2 1 2 1 2
+j) ||V||,||T||:the associated Radon measure on M of V ∈V (M) and T ∈Z (M,Z ).
+n n 2
+k) B (p): the geodesic ball of (M,g).
+r
+2.2 Almost embedded hypersurface and Acfunctional
+Definition 2.1 (Almost embedded hypersurface). Let ϕ:(cid:80)n →M be a smooth immersion,we
+say that ϕ : (cid:80)n is an almost embedding hypersurface if for any p∈ ϕ((cid:80)) where ϕ fails to be
+embedded,there exists a neighborhood U of p such that:
+1) (cid:80)∩ϕ−1(U) is decomposed into a disjoint union of finite pieces (cid:80) ,i=1,...l,and ϕ restrect
+i
+on each (cid:80) is an embedding;
+i
+2) for each i,any other ϕ((cid:80) ),j ̸=i,lies on one side of ϕ((cid:80) );
+j i
+Remark 2.2. By the maximum principle of CMC hypersurface in[4],we know that an almost
+embedded CMC hypersurfaces locally only decomposes into two embedded pieces.Moreover,if we
+denotethepointsinϕ((cid:80))wherefailstobeembeddedasS((cid:80) ),thenS((cid:80) )iscontainedinacountable
+union of connected embedded (n−1)-dimensional submanifolds.In particular,ϕ((cid:80))\S((cid:80) ) is open
+and dense in ϕ((cid:80)).
+Given c>0,define the Ac-functional on C(M) as
+Ac(Ω)=Hn(∂Ω)−Hn+1(Ω). (2.1)
+The first variation for Ac along vector field X is given by
+(cid:90) (cid:90)
+δAc| (X)= div XdHn−c g(X,v )dHn (2.2)
+Ω ∂Ω ∂Ω
+∂Ω ∂Ω
+where v is the outward normal on ∂Ω.Suppose (cid:80)=∂Ω is a smooth hypersurface of M and Ω is
+∂Ω
+a critical point of Ac,then by the first variation formula of volume,we have (cid:80) has constant mean
+curvature c with respect to the −v .
+∂Ω
+2.3 Min-Max theory for CMC hypersurfaces
+We first recall some basic notations in min-max theory of CMC hypersurfaces.
+Definition 2.3.Let ϕ:[0,1]→C(M) be a F-continuous map,we call ϕ a sweepout if ϕ satisfies
+the following conditions:
+1) ϕ(0)=0,ϕ(1)=M;
+5
+
+[PAGE 6]
+2) ϕ has no cencentration of mass,i.e
+limsup{||∂ϕ(x)||(B (p))|p∈M,x∈[0,1]}=0. (2.4)
+r
+r→0
+Let Π denotes the collection of all sweepouts of M.Now we can define the Ac-min-max value of
+Π.
+Definition 2.4.For every c>0,the Ac-min-max value of Π is defined by:
+Wc(M,g)= inf sup Ac(ϕ(x)).
+ϕ ∈Πx∈[0,1]
+Proposition 2.5.For any metric g on M,we have Wc(M,g) is positive.
+Proof. BytheinterpolationresultsofZhou[23,Theorem5.1](seealso[24,Theorem1.11andTheorem
+1.12]),wecanfurtherrequirethatsweepoutiscontinuousinF-topology.Thenthepropositionfollows
+from the isopermetric inequality as in the Remark 3.10 in [26].
+Definition 2.6.A sequence {ϕ i } i∈N ∈Π is called a min-max sequence if
+limsup[ sup Ac(ϕ (x))]=Wc(M,g)
+i
+i→∞ x∈[0,1]
+If {ϕ i } i∈N is a min-max sequence,the critical set of {ϕ i } is defined by
+C({ϕ })={V ∈V (M)|V = lim |∂ϕ (x )| as varifolds with lim Ac(ϕ (x ))=Wc(M,g)}
+i n
+j→∞
+ij j
+j→∞
+ij j
+Thefollowingmin-maxtheoremessentiallyfollowsfrom[26,Theorem3.8].Thediscreteversionof
+min-maxtheoryofCMChypersurfaceswasfirstlyprovedbyZhouandZhuin[26],andthecontinuous
+version in higher dimension was proved by Dey in [3].We will only outline the necessary changes to
+the proof of Theorem 3.8 in [26].
+Theorem 2.7([26,Theorem 3.8]).Let Mn+1(3 ≤ n+1 ≤ 7) be a closed Riemannian manifold
+andc>0.ThenthereexistsanopensetΩsuchthat(cid:80)=∂Ωisanontrivial,smooth,closed,almostem-
+bedded c-CMC(with respect to the inward unit normal) hypersurface.Moreover, Ac(Ω)=Wc(M,g).
+Proof. By the interpolation results of Zhou[23,Theorem 5.1](see also [24,Theorem 1.11 and Theo-
+rem1.12]),thereexistsamin-maxsequence{ϕ i } i∈N continuousintheF-topology.Thenthepulltight
+procedure [26,Proposition 4.4] works for {ϕ i } i∈N.Thus we obtain a min-max sequence {Φ i } i∈N con-
+tinuousintheF-topologyandeachV ∈C({Φ })hasc-boundedfirstvariation.Sincethedeformation
+i
+process in [26,Theorem 5.6] was only made to the points Φ (x) close to Wc(M,g),then by Propo-
+i
+sition 2.5 we deduce that after the deformation process in [26,Theorem 5.6] we still get a sequence
+of sweepout.Then we complete the proof by applying the Theorem 6.1 in [26].
+6
+
+[PAGE 7]
+3 Proof of the main theorems
+Let Ω be a Caccioppoli set,let M (∂Ω) denotes the mass of ∂Ω in an open subset U ⊂ M with
+U g
+respect a Riemannian metric g.(M(∂Ω) denotes the M (∂Ω) ).We first prove that the definition
+g1 M g
+of Caccioppoli set is independent of choice of metrics.
+Lemma 3.1. Let g ,g be two Riemannian metrics on M. Suppose Ω is a Caccioppoli set in
+1 2
+(M,g ), then Ω is also a Caccioppoli set in (M,g ).
+1 2
+Proof. Suppose Ω is a Caccioppoli set in (M,g ), let X be a vector field such that ∥X∥ ≤
+1 g2
+1.Let Hn+1 denote the (n+1)−dimensional Hausdorff measure with respect to g ,since for every
+gi i
+measurable subset A,we have
+(cid:90) (cid:112) det(g )
+Hn+1(A)= i dHn+1. (3.1)
+gi (cid:112)
+det(g )
+gj
+A j
+√ √ √
+Where
+√det(gi)
+canberepresentedas
+√det(gi(∂xk,∂xl)
+inlocalcoordinateonM .Notethat
+√det(gi)
+det(gj) det(gj(∂xk,∂xl) √ det(gj)
+is a well defined continuous function on M, hence sup
+√det(gi)(x)
+is finite,thus we have
+x∈M
+det(gj)(x)
+(cid:90) (cid:90)
+(cid:32)(cid:112)
+det(g )
+(cid:33)
+div XdHn+1 = div 2 X dHn+1
+g2 g2 g1 (cid:112)
+det(g )
+g1
+Ω Ω 1
+(cid:112)
+det(g )(x)
+≤ sup 2 M(∂Ω) . (3.2)
+x∈M
+(cid:112)
+det(g 1 )(x)
+g1
+By the proof above,we have the following corollary
+Corollary 3.2.Let g ,g be two Riemannian metrics on M,For any Ω ∈ C(M) and any open
+1 2 √
+subset U ⊂M,we have M (∂Ω) ≤sup √det(g2)(x)M (∂Ω) .
+U g2 x∈M
+det(g1)(x)
+U g1
+The proof of the next proposition follows closely from Lemma 2.1 in [7].
+Proposition 3.3.Wc(M,g) depends continuously on the metric g(in the C0 topology).
+Proof. Suppose there is a sequence of Riemannian metrics {g i } i∈N that converges to g in C0 topol-
+ogy.Given ϵ>0,let ϕ:[0,1]→C(M) is a sweepout such that
+sup Ac(ϕ(t))≤Wc(M,g)+ϵ. (3.3)
+g
+t∈[0,1]
+where Ac(Ω) is the Ac of Ω with respect to g.
+g
+7
+
+[PAGE 8]
+SincetheflatnormofaCaccioppolisetΩisequaltothe(n+1)-dimensionalHausdorffmeasure
+of Ω,then by Lemma 3.1 and Corollary 3.2 we see that the definition of sweepout is independent of
+choice of metrics.Thus by (3.1),(3.3)and Corollary 3.2 we have
+Wc(M,g )≤ sup Ac (ϕ(t))
+i gi
+t∈[0,1]
+(cid:112) (cid:112)
+det(g )(x) det(g )(x)
+≤ inf i · sup Ac(ϕ(t))+(sup i −
+(cid:112) g (cid:112)
+x∈M det(g)(x) t∈[0,1] x∈M det(g)(x)
+(cid:112)
+det(g )(x)
+inf i )·( sup M(ϕ(t)) )
+(cid:112) g
+x∈M det(g)(x) t∈[0,1]
+(cid:112) (cid:112)
+det(g )(x) det(g )(x)
+≤ inf i ·(Wc(M,g)+ϵ)+(sup i −
+(cid:112) (cid:112)
+x∈M det(g)(x) x∈M det(g)(x)
+(cid:112)
+det(g )(x)
+inf i )·( sup M(ϕ(t)) ). (3.4)
+(cid:112) g
+x∈M det(g)(x) t∈[0,1]
+Since sup M(ϕ(t)) is finite by (3.3) and ϵ>0 is arbitrary,we get
+t∈[0,1] g
+limsup Wc(M,g )≤Wc(M,g). (3.5)
+i→∞ i
+Similarly,let ϕ :[0,1]→C(M) be a sequence of sweepout such that
+i
+sup Ac (ϕ (t))≤Wc(M,g )+ϵ. (3.6)
+gi i i
+t∈[0,1]
+Then by the same reason we have
+(cid:112) (cid:112)
+det(g)(x) det(g)(x)
+Wc(M,g)≤ inf ·(Wc(M,g )+ϵ)+(sup −
+(cid:112) i (cid:112)
+x∈M det(g i )(x) x∈M det(g i )(x)
+(cid:112)
+det(g)(x)
+inf )·( sup M(ϕ (t)) ). (3.7)
+x∈M
+(cid:112)
+det(g i )(x) t∈[0,1]
+i gi
+By (3.1),(3.5),(3.6) we have {sup t∈[0,1] M(ϕ i (t)) gi } i∈N is bounded,since ϵ>0 is arbitrary,we have
+Wc(M,g)≤liminf Wc(M,g ) (3.8)
+i→∞ i
+For any c>0,we denote by Pcthe class of smooth,closed,almost embedded c−CMC hypersur-
+g
+face and P(cid:101)c represents the class of open set Ω such that ∂Ω is a smooth,closed,almost embedded
+g
+c−CMC hypersurface with respect to the inward unit normal of Ω in (M,g).We also denote by
+P c ⊂P(cid:101)c the class of open set Ω such that Ac(Ω)≤Wc(M,g).
+g g g
+Proposition 3.4. Let Mn+1(3 ≤ n+1 ≤ 7) be a closed smooth manifold and let g be a
+riemannian metric on M.Suppose # Pc <∞ and #P(cid:101)c =N,then there exists a Riemannian metric
+g g
+h on M such that
+8
+
+[PAGE 9]
+(1) # P(cid:101)c ≥N +1;
+h
+(2) Pc ⊂ Pc;
+g h
+(3) ||h−g||
+L n+ 2 1 (M,g)
+≤a(n)(Wc(
+c
+M,g)N)n+ 2 1.
+where a(n) is a constant depending only on the dimension of M.
+Proof. Let {Ω
+i
+}
+i=1,...,N
+be the enumeration of P(cid:101)
+g
+c and { (cid:80)
+j
+}
+j=1,...,(N+m)
+be the enumeration of
+P
+g
+c.Note that ∂Ω
+k
+̸=∂Ω
+l
+if k ̸=l.Since # P(cid:101)
+g
+c and # P
+g
+c is finite,there exists connected open subset
+{U } in M such that
+i i=1,...,N
+i) U ⊂Ω ;
+i i
+ii) U (cid:84) U =∅ for any k ̸=l;
+k l
+iii) The intersection of U :=
+(cid:83)N
+U and
+(cid:83)N+m(cid:80)
+is empty.
+i=1 i i=1 i
+Let {f } be the smooth function on M such that
+i i=1,...,N
+i) suppf ⊂U ;
+i i
+ii) f (x)≥0 for any x∈M;
+i
+iii) (cid:82) Ui |f i |n+ 2 1 =1.
+Define f = (cid:80)N f ,g = (1+tf)g for t ≥ 0.By the construction of {f } ,we have Pc ⊂
+i=1 i t i i=1,...,N g
+Pc .Thefollowingargumentissimilartotheproofofproposition3.1in[7].Sinceg| =g | ,then
+gt M\U t M\U
+we have M
+g
+(∂Ω
+i
+)=M
+gt
+(∂Ω
+i
+) for every Ω
+i
+∈P(cid:101)
+g
+c.Moreover,we have
+(cid:90) (cid:90)
+A g c t (Ω i )=A g c(Ω i )−c( (1+tf) n+ 2 1 dH g n+1− 1dH g n+1)
+Ωi Ωi
+(cid:90)
+≤A g c(Ω i )−c (tf) n+ 2 1 dH g n+1
+Ωi
+≤A g c(Ω i )−ct n+ 2 1 . (3.9)
+Let t
+0
+>0,suppose for any t∈[0,t
+0
+],every Ω∈P(cid:101)
+g
+c
+t
+satisfies that ∂Ω⊂M \U.We will show
+Wc(M,g)
+t
+0
+≤(
+c
+)n+ 2 1. (3.10)
+By Theorem 2.10 we have Wc(M,g
+t
+)=A
+g
+c
+t
+(Ω
+it
+) for some Ω
+it
+∈P(cid:101)
+g
+c.We will prove (3.10) in the
+following two cases respectively.
+Case 1: Suppose there exits Ω ∈ P c such that Wc(M,g ) = Ac (Ω ). Then we know
+it0 g t0 gt0 it0
+from Proposition 2.5 that Ac (Ω )>0.Hence (3.9) implies (3.10) is true.
+gt0 it0
+9
+
+[PAGE 10]
+Case 2: SupposeWc(M,g
+t0
+)onlycanberealizedbytheA
+g
+c
+t0
+(Ω
+it0
+)forsomeΩ
+it0
+∈P(cid:101)
+g
+c\P c
+g
+,i.e.
+Ac(Ω )>Wc(M,g).
+g it0
+Then we claim that at least one of the following statements is true:
+Claim 3.5 : There exists {t } ⊂ [0,t ] with t ≤ t for any j ∈ {1,...,k} and exists
+j j=1,...,k 0 j j+1
+{Ω
+j
+}
+j=1...k
+∈P(cid:101)
+g
+c satisfies
+(i) Ω
+1
+∈P c
+g
+,Ω
+2
+∈P(cid:101)
+g
+c\P c
+g
+;
+(ii) Ac (Ω )=Ac (Ω )=Wc(M,g ) for j =1,...,(k−1);
+gtj j gtj j+1 tj
+(iii) Ac (Ω )=Ac (Ω )=Wc(M,g ).
+gtk k gtk it0 tk
+Define σ :[0,t ]→R2 by
+0
+σ(t)=(t,Wc(M,g ))
+t
+Define ψ :[0,t ]→R2,i=1,...,N by
+i 0
+ψ (t)=(t,Ac (Ω ))
+i gt i
+Denotes the image of ψ by Γ .Intuitively,claim 3.5 describes the evolutionary process of the image
+i i
+of σ among {Γ } as t increases,which starts at (0,Wc(M,g)) and ends at (t ,Ac (Ω )).
+i i=1,...,N 0 gt0 it0
+From Proposition 3.3 and the assumption on t ,we deduce that the image of σ is entirely
+0
+contained in a path-connected component of
+(cid:83)N
+Γ .More precisely,the image of σ is contained in
+i=1 i
+the path-connected component C that contains some Γ such that
+i0
+Ac(Ω )=Wc(M,g)
+g i0
+By the fact that Wc(M,g ) = Ac (Ω ),together with the continuity of Wc(M,g ),we deduce
+that Γ ⊂C and Claim 3
+t
+.
+0
+5 is true
+g
+.
+t0 it0 t
+it0
+Throughout the following proof,we will use the notations used in Claim 3.5.Firstly for every
+i∈{1,...,N} and t∈[0,t ],we have
+0
+dA g c d t t (Ω i ) =−c (cid:90) n+ 2 1 (1+tf) n− 2 1 fdH g n+1
+Ωi
+(cid:90) n+1
+≤−c 2 t n− 2 1 f n+ 2 1 dH g n+1
+Ωi
+n+1
+n−1
+=−c t 2
+2
+d(−ctn+
+2
+1)
+= (3.11)
+dt
+Then by (3.9) and Claim 3.5,
+n+1
+Ac (Ω )=Ac (Ω )≤Wc(M,g)−ct 2 (3.12)
+gt1 2 gt1 1 1
+10
+
+[PAGE 11]
+Applying (3.11) we obtain
+n+1
+Ac (Ω )=Ac (Ω )≤Wc(M,g)−ct 2 (3.13)
+gt2 3 gt2 2 2
+By an induction argument we deduce that
+n+1
+Ac (Ω )=Ac (Ω )≤Wc(M,g)−ct 2 (3.14)
+gtk it0 gtk k k
+Finally by (3.11) we have
+n+1
+Wc(M,g )=Ac (Ω )≤Wc(M,g)−ct 2 (3.15)
+t0 gto it0 0
+Combining (3.15) and Proposition 2.5 we deduce that (3.10) holds.To show part (3) of the Propo-
+sition,it suffices to obtain the Ln+ 2 1 distance between g and g (Wc(M,g))n+ 2
+1
+.Denotes g (Wc(M,g))n+ 2
+1
+as
+c c
+h,then we have
+(cid:90)
+||h−g|| n+1 =( |h−g| g n+ 2 1 dH g n+1)n+ 2 1
+L 2 (M,g) M
+=( Wc(M c ,g) )n+ 2 1( (cid:90) |fg| g n+ 2 1 dH g n+1)n+ 2 1
+M
+Wc(M,g)
+=a(n)( N)n+ 2 1
+c
+Proof of Theorem 1.1:
+Since Proposition 3.4 holds,we only need to deal with the case when k ≥2.By the the proof of
+Proposition 3.4,there exists a smooth and nonnegative function f on M,such that the intersection
+1
+of the union of all c−CMC hypersurface in (M,g) with suppf is empty and there exits t ∈
+1
+[0,(Wc(
+c
+M,g))n+ 2 1] with #P(cid:101)
+(
+c
+1+tf1).g
+≥N +1.Define t(cid:101)1 as
+t(cid:101)1 =inf{t|#P(cid:101)
+(
+c
+1+tf1).g
+≥N +1}
+Case 1: Suppose that t(cid:101)1 > 0,then by the construction of f
+1
+there exists t
+1
+> 0 and ϵ
+1
+> 0 such
+that if we denote (1+t f ).g as g then we have
+1 1 1
+(1) Pc ⊂ Pc ;
+g g1
+(2) #P(cid:101)c ≥N +1 ;
+g1
+(3) Wc(M,g)−Wc(M,(1+t f ).g)=ϵ ;
+1 1 1
+(4) ||g
+1
+−g||
+L n+ 2 1 (M,g)
+≤a(n)(Wc(
+c
+M,g)N)n+ 2 1.
+It follows from the process above that there exists positive real numbers {t } and smooth
+i i=2....,n(k)
+nonnegative functions {f } on M,where n(k) ≤ k,such that if we denote g =
+(cid:81)j=i(1+
+i i=2,...,n(k) i j=2
+t f ).g for every i≥2,then we have
+i i 1
+11
+
+[PAGE 12]
+(a) Pc ⊂ Pc ;
+gi−1 gi
+(b) Wc(M,g
+i
+)−Wc(M,g
+i−1
+)≤ ϵ
+k
+1;
+(c) ||g
+i
+−g
+i−1
+||
+L n+ 2 1 (M,gi−1)
+≤a(n)[Wc(M
+c
+,gi−1)(#P(cid:101)
+g
+c
+i−1
+)]n+ 2 1;
+(d) #P(cid:101)c ≥#P(cid:101)c +1,#P(cid:101)c <#P(cid:101)c+k,#P(cid:101)c ≥#P(cid:101)c+k.
+gi gi−1 gn(k)−1 g gn(k) g
+Since
+(cid:90)
+||g i −g i−1 || L n+ 2 1 (M,gi−1) =( M |g i −g i−1 | g n i + 2 − 1 1 dH g n i + − 1 1 )n+ 2 1
+(cid:90) i−1
+=( [ (cid:89) (1+t j f j )t i f i |g| gi−1 ] n+ 2 1 dH g n i + − 1 1 )n+ 2 1
+M j=1
+(cid:90) i−1 i−1
+=( [ (cid:89) (1+t j f j )t i f i |g| g ] n+ 2 1 [ (cid:89) (1+t j f j )]−n+ 2 1 dH g n i + − 1 1 )n+ 2 1
+M j=1 j=1
+(cid:90) i−1
+=( [ (cid:89) (1+t j f j )t i f i |g| g ] n+ 2 1 dH g n+1)n+ 2 1
+M j=1
+(cid:90)
+=( |g i −g i−1 | g n+ 2 1 dH g n+1)n+ 2 1
+M
+=||g −g || . (3.16)
+i i−1 n+1
+L 2 (M,g)
+Thus we have
+n(k)
+(cid:88)
+||g −g|| ≤ ||g −g || +||g −g||
+n(k)
+L
+n+
+2
+1
+(M,g)
+i i−1
+L
+n+
+2
+1
+(M,g)
+1
+L
+n+
+2
+1(M,g)
+i=2
+n(k)
+(cid:88)
+= ||g −g || +||g −g||
+i i−1
+L
+n+
+2
+1
+(M,gi−1)
+1
+L
+n+
+2
+1(M,g)
+i=2
+≤ n (cid:88) (k) a(n)[ Wc(M c ,g i−1 ) (#P(cid:101) g c i−1 )]n+ 2 1 +a(n)( Wc(M c ,g) N)n+ 2 1
+i=2
+≤ k (cid:88) −1 a(n)[ Wc(M,g) (N +i)]n+ 2 1
+c
+i=0
+Wc(M,g) k−1
+(by h¨older inequality)≤a(n)[ ]n+ 2 1k(N + )n+ 2 1. (3.17)
+c 2
+Case 2: Supposethatt(cid:101)1 =0.Inthiscase,Wc(M,(1+tf
+1
+).g)mightincreaseastincreasesandthus
+(3)inCase1maynotholdanymore.Therefore,somemodificationsneedtobemadeherecompared
+with Case 1.By induction and (3.16) we have one of the following two statements is true.
+(i) Thereexist{t } >0,{ϵ } >0andsmoothnonnegativefunctions{f }
+i i=1,...,m(k) i i=1,...,m(k) i i=1,...,m(k)
+on M.For each i,let g =
+(cid:81)j=i(1+t
+f ).g with g =g,then we have
+i j=1 i i 1 0
+12
+
+[PAGE 13]
+(1) Pc ⊂ Pc ;
+gi−1 gi
+(2) #P(cid:101)c ≥#P(cid:101)c +1,#P(cid:101)c <#P(cid:101)c+k,#P(cid:101)c ≥#P(cid:101)c+k;
+gi gi−1 gm(k)−1 g gm(k) g
+(3) t(cid:101)i :=inf{t|#P(cid:101)
+(
+c
+1+tfi).gi−1
+≥#P(cid:101)
+g
+c
+i−1
++1}=0 for every i;
+(4) ||g −g || =ϵ ;
+i i−1 n+1 i
+L 2 (M,g)
+(5) (cid:80)m
+i=
+(
+1
+k)ϵ
+i
+≤a(n)[Wc(
+c
+M,g)]n+ 2 1k(N + k−
+2
+1)n+ 2 1..
+(ii) There exist {t } > 0,{ϵ } > 0(where m > 0) and smooth nonnegative
+i i=1,...,m(k) i i=1,...,m(k)−m
+functions {f } on M.For each i,let g =
+(cid:81)j=i(1+t
+f ).g with g =g,then we have
+i i=1,...,m(k) i j=1 i i 1 0
+(1) Pc ⊂ Pc ;
+gi−1 gi
+(2) #P(cid:101)c ≥#P(cid:101)c +1 , #P(cid:101)c <#P(cid:101)c+k , #P(cid:101)c ≥#P(cid:101)c+k ;
+gi gi−1 gm(k)−1 g gm(k) g
+(3) t(cid:101)i :=inf{t|#P(cid:101)
+(
+c
+1+tfi).gi−1
+≥#P(cid:101)
+g
+c
+i−1
++1}=0fori≤m(k)−m,andt(cid:101)i :=inf{t|#P(cid:101)
+(
+c
+1+tfi).gi−1
+≥
+#P(cid:101)c +1}>0 for i=m(k)−m+1;
+gi−1
+(4) ||g i −g i−1 || L n+ 2 1 (M,g) =ϵ i fori=1,...,(m(k)−m),||g i −g i−1 || L n+ 2 1 (M,g) ≤a(n)[ Wc(M,g c m(k)−m) (#P(cid:101) g c i−1 )]n+ 2 1
+for i=(m(k)−m+1),...,k
+(5) a(n)[Wc(M
+c
+,gi−1)(N+i−1)]n+ 2 1−ϵ
+i
+≥ (cid:80)k
+j=
+−
+i
+1a(n) (cid:2) [Wc(M
+c
+,gi)(N+j)]n+ 2 1−[Wc(M
+c
+,gi−1)(N+
+j)]n+ 2 1 (cid:3) for i=1,...,(m(k)−m);
+Firstly suppose (i) holds,then
+m(k)
+(cid:88)
+||g −g || ≤ ||g −g ||
+m(k) 0 n+1 i i−1 n+1
+L 2 (M,g) L 2 (M,g)
+i=1
+= m (cid:88) (k) ϵ
+i
+≤a(n)[ Wc(M
+c
+,g) ]n+ 2 1k(N + k−
+2
+1 )n+ 2 1.
+i=1
+Now suppose (ii) holds,then we have
+m(k)−m m(k)
+(cid:88) (cid:88)
+||g −g || ≤ ||g −g || + ||g −g ||
+m(k) 0 n+1 i i−1 n+1 i i−1 n+1
+L 2 (M,g) L 2 (M,g) L 2 (M,g)
+i=1 i=m(k)−m+1
+≤ m( (cid:88) k)−m ϵ i + m (cid:88) (k) a(n)[ Wc(M,g c m(k)−m ) (#P(cid:101) g c i−1 )]n+ 2 1
+i=1 i=m(k)−m+1
+13
+
+[PAGE 14]
+≤ m( (cid:88) k)−m (cid:2) k (cid:88) −1 a(n)[ Wc(M,g i−1 ) (N +j)]n+ 2 1 −[ k (cid:88) −1 a(n)[ Wc(M,g i ) (N +j)]n+ 2 1 (cid:3)
+c c
+i=1 j=i−1 j=i
++ m (cid:88) (k) a(n)[ Wc(M,g c m(k)−m ) (#P(cid:101) g c i−1 )]n+ 2 1
+i=m(k)−m+1
+= k (cid:88) −1 a(n)[ Wc(M,g) (N +i)]n+ 2 1 − k (cid:88) −1 a(n)[ Wc(M,g m(k)−m ) (N +i)]n+ 2 1+
+c c
+i=0 i=m(k)−m
++ m (cid:88) (k) a(n)[ Wc(M,g c m(k)−m ) (#P(cid:101) g c i−1 )]n+ 2 1
+i=m(k)−m+1
+≤ k (cid:88) −1 a(n)[ Wc(M,g) (N +i)]n+ 2 1
+c
+i=0
+Wc(M,g) k−1
+(by h¨older inequality)≤a(n)[ ]n+ 2 1k(N + )n+ 2 1.
+c 2
+References
+[1] F. Almgren. The theory of varifolds. Mimeographed notes,Princeton, 1965.
+[2] V. I. Arnold. Arnold’s problems. Springer, 2004.
+[3] A. Dey. Existence of multiple closed CMC hypersurfaces with small mean curvature. J.
+Differential Geom ,125(2), 379–403, 2023.
+[4] P. Glynn-Adey, Y. Liokumovich. Ricci curvature, and minimal hypersurfaces. J. Differential
+Geom,105(1), 33–54, 2017.
+[5] M. Gromov.In Dimension, nonlinear spectra and width.In Geometric aspects of functional
+analysis (1986/87),volume 1317 of Lecture Notes in Math.,1317, 132–184, Springer, Berlin,
+1988.
+[6] M. Gromov. Isoperimetry of waists and concentration of maps. Geom. Funct. Anal, 13(1),
+178–215, 2003.
+[7] K. Irie, F. C. Marques, A. Neves. Density of minimal hypersurfaces for generic metrics. Ann.
+of Math,963–972, 2018
+[8] Y. Li. Existence of infinitely many minimal hypersurfaces in higher-dimensional closed mani-
+folds with generic metrics. J. Differential Geom,124(2), 381–395, 2023
+14
+
+[PAGE 15]
+[9] Y. Liokumovich, F. C. Marques, A. Neves. Weyl law for the volume spectrum. Ann. of Math,
+187(3), 933–961, 2018.
+[10] L. Mazurowski, X. Zhou. The half-volume spectrum of a manifold. Calc. Var. Partial Differ-
+ential Equations, 64, 155, 2025.
+[11] L. Mazurowski, X. Zhou. Infinitely many half-volume constant mean curvature hypersurfaces
+via min-max theory. arXiv preprint arXiv:2405.00595,2024.
+[12] L. Mazurowski, X. Zhou. An alternative for constant mean curvature hypersurfaces. arXiv
+preprint arXiv:2408.13864,2024.
+[13] R. Mazzeo, F. Pacard. Foliations by constant mean curvature tubes. Communications in
+analysis and geometry, 13(4), 633–670, 2005.
+[14] F.PacardandX.Xu. Constantmeancurvaturespheresinriemannianmanifolds. Manuscripta
+mathematica, 128:275–295, 2009.
+[15] J. Pitts. Existence and regularity of minimal surfaces on Riemannian manifolds. Princeton
+University Press, 1981.
+[16] R. Schoen and L. Simon. Regularity of stable minimal hypersurfaces. Comm. Pure Appl.
+Math., 34:741–797, 1981.
+[17] L. Simon. Lectures on geometric measure theory. Proceedings of the Centre for Mathematical
+Analysis, Australian National University, 3, 1983.
+[18] A. Song. Existence of infinitely many minimal hypersurfaces in closed manifolds. Ann. of
+Math., 197(3):859–895, 2023.
+[19] Z.Wang. Conformalupperboundsforthevolumespectrum. Geom.Funct.Anal.,31:992–1012,
+2021.
+[20] S.-T. Yau.Problem section.In Seminar on differential geometry, volume 102 of Annals of
+Mathematics Studies, Princeton University Press, 1982.
+[21] R. Ye. Foliation by constant mean curvature spheres. Pacific Journal of Mathematics,
+147(2):381–396, 1991.
+[22] X. Zhou. Min-max minimal hypersurface in (Mn+1,g) with Ric > 0 and 2 ≤ n ≤ 6. J.
+Differential Geom., 100(1):129–160, 2015.
+[23] X.Zhou. Min-maxhypersurfaceinmanifoldofpositiveRiccicurvature. J. Differential Geom.,
+105(2):291–343, 2017.
+[24] X. Zhou. On the multiplicity one conjecture in min-max theory. Annals of Mathematics,
+192(3):767–820, 2020.
+[25] X. Zhou. Mean curvature and variational theory.In ICM—International Congress of Mathe-
+maticians.Vol. IV. Sections 5–8, 2696–2717, EMS Press, Berlin, 2023.
+[26] X. Zhou and J. Zhu. Min-max theory for constant mean curvature hypersurfaces. Invent.
+Math., 218(2):441–490, 2019.
+15
+
+[PAGE 16]
+Xiaoxiang Jiao
+School of Mathematical Sciences, University of Chinese Academy of Sciences
+19A Yuquan Road, Beijing, 100049, China
+E-mail: xxjiao@ucas.ac.cn
+Wenduo Zou
+School of Mathematical Sciences, University of Chinese Academy of Sciences
+19A Yuquan Road, Beijing, 100049, China
+E-mail: zouwenduo23@mails.ucas.ac.cn
+16

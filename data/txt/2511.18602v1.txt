@@ -1,0 +1,2156 @@
+[PAGE 1]
+SHARP ESTIMATES FOR SOME INTEGRAL-GEOMETRIC QUANTITIES
+RELATED TO TRANSVERSALITY, CURVATURE AND VISIBILITY
+SILOUANOSBRAZITIKOSANDDIMITRIS-MARIOSLIAKOPOULOS
+Abstract. Weinvestigateintegral-geometricquantitiesarisingfromharmonicanalysiswhich
+measure visibility and transversality. Motivated by their applications in multilinear Kakeya
+problems and affine-invariant measures on surfaces, we derive exact lower and upper bounds
+employinggeometricandfunctionalinequalitiesofconvexgeometry.
+1. Introduction
+In the intersection of convex geometry, integral geometry, and harmonic analysis, certain
+fundamental quantities have recently emerged that capture essential geometric properties of
+surfaces and vector fields. A central object of study in this paper, as well as in recent literature,
+isafamilyofintegral-geometricquantitiesthatmeasuretheglobaltransversalityofvectorfields.
+Let S=(S,σ,v) be a generalised d-hypersurface, defined as a triple where (S,σ) is a σ-finite
+measure space and v :S →Rd is a measurable vector field. For a j-tuple of such hypersurfaces,
+(S ,...,S ) with j ≤d, the quantities Qp for p>0 were defined in [6] as:
+1 j j
+(cid:32) (cid:33)1/jp
+(cid:90) (cid:90)
+Qp(S ,...,S ):= ··· |v (x )∧···∧v (x )|pdσ (x )...dσ (x )
+j 1 j 1 1 j j 1 1 j j
+Sj S1
+where|v ∧···∧v |denotesthej-dimensionalvolumeoftheparallelotopespannedbythevectors
+1 j
+v ,...,v . These quantities effectively provide an Lp average of the joint transversality of the
+1 j
+vector fields over the product space S ×···×S . In the diagonal case, where S =···=S =S,
+1 j 1 j
+we use the abbreviated notation Qp(S). These quantities have found significant applications,
+j
+particularly in the context of multilinear Kakeya problems and in the development of affine-
+invariant measures on surfaces.
+Afoundationalresultinthestudyofthesequantitieswasrecentlyprovidedin[6].Theauthors
+established a general Finner-type inequality which provides an upper bound for Qp in terms of
+j
+quantitieswithasmallernumberofvectorfields.Specifically,ifA ⊆{1,...,j}andα arepositive
+i i
+numbers for 1 ≤ i ≤ m, such that for all 1 ≤ l ≤ j, (cid:80)m α χ (l) = 1, then {(A ,α )}m is
+i=1 i Ai i i i=1
+called a uniform cover of {1,...,j}. Moreover, if A ⊆ {1,...,j}, let Π (S ,...,S ) = (S )
+A 1 j n n∈A
+be a projection. The authors of [6] proved that
+m
+(cid:89)
+(1) Qp(S ,...,S )≤ Qp (Π (S ,...,S ))αiki/j.
+j 1 j ki Ai 1 j
+i=1
+Theproofofthisinequalityreliesonageometriclemmaconcerningthevolumeofparallelotopes,
+followedbyanapplicationoftheabstractFinnerinequalityontheresultingproductoffunctions.
+Whilethisinequalityissharpingeneral,itssharpnessistypicallyachievedforsystemsofmutually
+orthogonal vectors.
+Date:November25,2025.
+1
+5202
+voN
+32
+]AF.htam[
+1v20681.1152:viXra
+
+[PAGE 2]
+Our primary contribution is to provide a refinement of this inequality, which is sensitive to
+the angular configuration of the vectors involved. This result, Theorem 2.1, establishes a tighter
+upper bound by introducing a term that explicitly quantifies the geometric arrangement of the
+vector fields. We show that:
+(cid:32)m (cid:33)1/(jp)
+(cid:89)
+(2) Qp(S ,...,S )≤ Qp (Π (S ,...,S ))αiki · sup ρ(x)1/j.
+j 1 j
+i=1
+ki Ai 1 j
+x∈ΠnSn
+The novel factor ρ(x) is defined through the Gram matrix of the unit directions of the vectors:
+(detC(x))1/2
+ρ(x):= ,
+(cid:81)m (detC (x))α,/2
+i=1 A,i
+where C(x) is the Gram matrix of the unit vectors {vˆ (x )}j and C (x) are its principal
+n n n=1 Ai
+submatrices.Thisfactorρ(x)servesasan“angulardeficit”term;itisequalto1whenthevectors
+are orthogonal and strictly less than 1 otherwise.
+Our proof operates on a local level first. We begin with the classical Gram identity, which
+allows us to establish an exact local identity at each point x=(x ,...,x ):
+1 j
+m
+(cid:89) (cid:94)
+|v ∧···∧v |p =( | v |αip)ρ(x)p
+1 j n
+i=1 n∈Ai
+This identity elegantly separates the norms of the projected sub-parallelotopes from the angular
+dependence captured by ρ(x). The final inequality is then obtained by integrating this local
+identityandapplyingtheabstractFinnerinequalitytotheproductoffunctionsF =| (cid:86) v |p.
+i n∈Ai n
+Thislocal-to-globalapproachisthekeytopreservingthegeometricinformationcontainedinthe
+angles between the vectors.
+The second contribution of our present work is to prove a generalisation of this inequality,
+when p=1, concerning mixed volumes, starting from an inequality proved in [2, Theorem 1.5],
+improving an inequality in [8, Theorem 1.2]. This appears here as Theorem 3.3.
+Anothercentralthemein[6]isthestudyofsharpinequalitiesinthediagonalcase,particularly
+for p = 1,2. A key result there, Theorem 1.2, demonstrates that the sequence Qp(S) exhibits a
+j
+specific monotonicity property, with the unit sphere Sd−1 acting as the extremizer:
+Qp (Sd−1)
+Qp (S)≤ j+1 Qp(S), for p∈{1,2}.
+j+1 Qp(Sd−1) j
+j
+This result is derived from the deep log-concavity properties of mixed volumes (for p = 1)
+and mixed discriminants (for p = 2), as captured by the Aleksandrov-Fenchel and Aleksandrov
+inequalities, respectively.
+Ourworkapproachestheproblemforothervaluesofp.Werestrictourselvestothecasewhere
+we have a general measure on the sphere and we establish a general sharp inequality, showing
+that for 1 < p < 2, the uniform measure is the unique maximizer, whereas for p > 2, it is not
+a maximizer. This generalises the work of Tilli, [14, Theorem 4.1], where the planar case was
+considered,onlyforp=1.Moreover,weshowthatforp>2themaximizerisadiscretemeasure
+on the sphere supported on {±e ,...,±e }.
+1 d
+In the last section, we provide sharp bounds for visibility. In [6] the quantities Qp(S) were
+j
+related to the notion of visibility which has arisen in harmonic analysis [11] in connection with
+the multilinear Kakeya problem.
+2
+
+[PAGE 3]
+Let S=(S,σ,v) be a generalised d-hypersurface, let 1≤p<∞ and let
+(cid:40) (cid:18)(cid:90) (cid:19)1/p (cid:41)
+Kp =Kp(S):= y ∈Rd : |⟨y,v(x)⟩|pdσ(x) ≤1 .
+S
+Then Kp is a closed, balanced and convex subset of Rd which has nonempty interior, and which
+under certain mild conditions on S will be compact. The p-visibility of S is defined by
+visp(S):=vol(Kp(S))−1/d.
+Notethatthisdefinitiondiffersfromsomeoftheliterature([11,15,16]),where,inthecasep=1,
+vis1(S)istakentobevol(K1(S))−1 ratherthanvol(K1(S))−1/d.Thefollowingwasprovedin[6].
+Proposition 1.1. Let k +···+k =d. We have
+1 m
+(cid:18) σ(E ,S)...σ(E ,S) (cid:19)1/d
+vis(S)∼ inf 1 m ,
+d Ej∈Gd,kj |E 1 ∧···∧E m |
+and the infimum is essentially achieved when each E is the span of some k vectors from the
+j j
+principal directions of the John ellipsoid of K(S).
+Applying this to m = 1 we obtain the following characterization of the quantity Q1(S) in
+d
+terms of visibility:
+Corollary 1.2. We have
+(cid:18)(cid:90) (cid:90) (cid:19)1/d
+vis(S)∼ ··· |v(x )∧···∧v(x )|dσ(x )...dσ(x ) = Q1(S).
+d 1 d 1 d d
+S S
+In our work, we establish a sharp version, in terms of the constants that depend on d and
+k . One of the ingredients of the proof in [6] was an inequality from [15, Theorem 3.1]. We first
+i
+observe that this inequality is in fact the reverse Santal´o or Bourgain Milman inequality, see for
+example [3, Theorem 8.2.2], which provides a lower bound for the product of the volume of a
+convexbodyanditspolar.Whileitisanopenproblemtofindtheexactlowerboundforgeneral
+convexbodies,itisknownintheclassofgeneralisedzonoids,whichisthecaseforΠS.Moreover,
+thefactthattheclassofextremisersofthisinequalityarealsoextremisersfortheaffine-invariant
+Loomis–Whitney inequality allows us to obtain a sharp inequality for the upper bound.
+On the other hand, for the lower bound, instead of using the axes of the John ellipsoid, we
+use the axes of the Binet ellipsoid. Utilizing the isotropicity present there, with the aid of a
+refinement of the Continuous Brascamp–Lieb inequality, see Lemma 5.6, we are able to obtain
+a sharp lower bound. We note that the lower bound is also connected with the reverse Loomis–
+Whitney inequalities from [12] and [1]. Here we prove such an inequality for all zonoids and
+k-dimensional projections, see Theorem 5.8.
+Finally, we obtain sharp bounds for visp for other values of p. In Theorem 5.12, a sharp
+inequality for p=2 is obtained, while in Theorem 5.19, we prove that in general
+(cid:18)(cid:90) (cid:90) (cid:19)1/pd
+visp(S)∼ ··· |v(x )∧···∧v(x )|pdσ(x )...dσ(x ) = Qp(S).
+d,p 1 d 1 d d
+S S
+TheproofproceedsviaLewis’sposition.Theadvantagethereisthatthetransformationpreserves
+volume, so it does not change visp, and, in a sense, places the body in an isotropic position,
+allowing the use of the continuous Brascamp–Lieb inequality.
+3
+
+[PAGE 4]
+2. Proof of Inequality (2)
+Inthissection,forafixedp,weprovideanupperboundforthequantityQp(S)bythegeometric
+j
+means of the quantities Qp(S) for i < j and a quantity that is sensitive to the angles of the
+i
+corresponding vectors. This is a refinement of inequality (1).
+Theorem 2.1. For each x=(x ,...,x )∈
+(cid:81)j
+S define the unit vectors
+1 j n=1 n
+(cid:40)
+v (x )/|v (x )|, v (x )̸=0,
+vˆ (x ):= n n n n n n
+n n
+u˜ , v (x )=0,
+n n n
+where each u˜ is an arbitrary unit vector. Let
+n
+(cid:0) (cid:1)j
+C(x):= ⟨vˆ (x ),vˆ (x )⟩
+a a b b a,b=1
+be the Gram matrix of the unit directions and for each A denote by C (x) the corresponding
+i Ai
+principal submatrix. Define
+(detC(x))1/2
+(3) ρ(x):= .
+m
+(cid:89)
+(detC (x))αi/2
+Ai
+i=1
+Then the following inequality holds:
+(cid:18) m (cid:19)1/(jp)
+(cid:89)
+(4) Qp(S ,...,S ) ≤ Qp (Π (S ,...,S ))αiki · sup ρ(x)1/j.
+j 1 j
+i=1
+ki Ai 1 j
+x∈(cid:81) n Sn
+In particular,
+m
+(cid:89)
+Qp(S ,...,S )≤supρ(x)1/j Qp (Π (S))αiki/j,
+j 1 j
+x
+ki Ai
+i=1
+where
+(cid:0) (cid:1)1/2
+det(⟨u ,u ⟩)
+a b a,b
+supρ(x) = sup .
+m
+x (u1,...,uj)∈V1×···×Vj (cid:89)(cid:0)
+det(⟨u ,u ⟩)
+(cid:1)αi/2
+a b a,b∈Ai
+i=1
+Proof. The classical Gram identity yields, at any point x where all v (x )̸=0,
+n n
+j
+(cid:16)(cid:89) (cid:17)
+(5) |v (x )∧···∧v (x )|2 = |v (x )|2 detC(x).
+1 1 j j n n
+n=1
+Consequently, for any p>0,
+j
+(6) |v ∧···∧v |p = (cid:16)(cid:89) |v |p (cid:17)(cid:0) detC (cid:1)p/2 .
+1 j n
+n=1
+For any subset A⊂{1,...,j} the same identity applied to the vectors indexed by A gives
+(7) (cid:12) (cid:12) (cid:94) v (cid:12) (cid:12) p = (cid:16) (cid:89) |v |p (cid:17)(cid:0) detC (cid:1)p/2 ,
+(cid:12) n(cid:12) n A
+n∈A n∈A
+where C denotes the corresponding principal submatrix of C.
+A
+4
+
+[PAGE 5]
+Using (7) for each A and multiplying the powers α , and observing that the condition
+i i
+(cid:80)
+α χ (n) = 1 causes the product of scalar norms to cancel, we arrive at the exact local
+i i Ai
+identity
+(8) |v ∧···∧v |p =
+(cid:16)(cid:89) m (cid:12)
+(cid:12)
+(cid:94)
+v
+(cid:12)
+(cid:12)
+αip(cid:17)
+ρ(x)p,
+1 j (cid:12) n(cid:12)
+i=1 n∈Ai
+whereρ(x)isdefinedby (3).Theverificationisdirect:multiplyingtheright-handsideyieldsthe
+full product of |v |p and the ratio of determinants which is precisely ρ(x)p.
+n
+Define for each i the function
+F (cid:0) (x ) (cid:1) := (cid:12) (cid:12) (cid:94) v (x ) (cid:12) (cid:12) p .
+i n n∈Ai (cid:12) n n (cid:12)
+n∈Ai
+Integrating identity (8) over
+(cid:81)
+S with respect to the product measure dµ :=
+(cid:81)j
+dσ (x )
+n n n=1 n n
+yields
+(cid:90)
+Q (S ,...,S )jp = |v ∧···∧v |pdµ(x)
+j 1 j 1 j
+(cid:81)
+n
+Sn
+(cid:90) (cid:16)(cid:89) m (cid:17)
+= F ((x ) )αi ρ(x)pdµ(x).
+(cid:81) n Sn i=1
+i n n∈Ai
+By the abstract Finner inequality we have
+(cid:90) (cid:89) m
+Fαidµ≤
+(cid:89) m (cid:16)(cid:90)
+F
+(cid:89)
+dσ
+(cid:17)αi
+.
+i i n
+i=1 i=1 (cid:81) n∈Ai Sn n∈Ai
+Using that ρ(x)p ≤(sup ρ(x))p for all x we get
+x
+(cid:90) (cid:16)(cid:89) (cid:17)
+Q (S)jp = Fαi ρpdµ
+j i
+i
+(cid:90)
+(cid:89)
+≤(supρ(x))p Fαidµ
+i
+x
+i
+≤(supρ(x))p
+(cid:89) m (cid:16)(cid:90)
+F
+(cid:89)
+dσ
+(cid:17)αi
+.
+i n
+x i=1 (cid:81) n∈Ai Sn n∈Ai
+Taking the (jp)-th root and recalling that (cid:82)
+(cid:81)
+n∈Ai
+Sn
+F
+i
+=Q
+ki
+(Π
+Ai
+(S))kip yields inequality (4).
+□
+Remark 2.2. The proof gives immediately a stronger formulation where the factor sup ρ(x)1/j
+x
+may be replaced by the more precise
+R:=
+(cid:16)(cid:90) (cid:16)(cid:89) m (cid:16)
+(cid:82)
+F
+i
+(cid:17)αi (cid:17)
+ρpdµ
+(cid:17)1/(jp)
+≤supρ(x)1/j,
+F
+i x
+i=1
+so that one has the refined inequality
+m
+(cid:16)(cid:89) (cid:17)1/(jp)
+Q (S)≤ Q (Π (S))αiki ·R.
+j ki Ai
+i=1
+The factor R depends explicitly on the Gram matrices (hence on the mutual directions of the
+v ) and quantifies the angular deficit compared with the angle-blind bound.
+n
+5
+
+[PAGE 6]
+3. Generalised Be´zout Type Inequality
+Inthissection,wegiveaB´ezout-typeinequalityconcerningmixedvolumesofanarbitraryconvex
+body K ⊂ Rd and a finite family of zonoids. An immediate consequence is an upper bound for
+the quantity Q1(S).
+j
+We introduce some terminology and notation. For every non-empty τ ⊂ [d] := {1,...,d} we
+set F = span{e : j ∈ τ} and E = F⊥, where e ,...,e is the standard basis of Rd. Given
+τ j τ τ 1 d
+s ≥ 1 and σ ⊂ [d] we say that (not necessarily distinct) sets σ ,...,σ ⊆ σ form an s-uniform
+1 r
+cover of σ if every j ∈σ belongs to exactly s of the sets σ .
+i
+We start with the affine local Loomis–Whitney inequality proved in [2].
+Theorem 3.1 (Affine local Loomis–Whitney, [2]). Let {w ,...,w } be a basis of Rd. Let r ≥1
+1 d
+and let (σ ,...,σ ) be a uniform cover of σ ⊆[d] with weights (p ,...,p ). Set
+1 r 1 r
+F =span{w :j ∈σ}, F =span{w :j ∈σ },
+σ j σi j i
+and denote d := |σ | and p := (cid:80)r p . For E = F⊥ and E = F⊥ the following holds for
+i i i=1 i σ σ σi σi
+every convex body K ⊂Rd:
+(9) |K|p−1|P (K)|≤ (cid:81)r i=1 |∧ j∈σi w j |pi (cid:81)r i=1 (cid:0) d d − − | d σ i | (cid:1)pi (cid:89) r |P (K)|pi.
+Eσ |∧
+j∈σ
+w
+j
+| (cid:0)d(cid:1)p−1 Eσi
+|σ| i=1
+We also need the following useful formula for mixed volumes.
+Lemma 3.2. Let E ∈G and let L ,...,L be compact convex subsets of E⊥. If K ,...,K
+d,k 1 d−k 1 k
+are convex bodies in Rd, then
+(cid:18) (cid:19)
+d
+(10) V(K ,...,K ,L ,...,L )=V (P (K ),...,P (K ))V (L ,...,L ).
+k 1 k 1 d−k E E 1 E k E⊥ 1 d−k
+Using the two results above, we prove the following inequality for mixed volumes.
+Theorem 3.3. Let r > s ≥ 1, let σ ⊂ [d], and let (σ ,...,σ ) be an s-uniform cover of σ. For
+1 r
+every convex body K and zonoids Z (j ∈σ) in Rd we have
+j
+(cid:81)r (cid:0)d−di (cid:1)(cid:0)d(cid:1) r
+(11) |K|r−sV (cid:0) K[d−|σ|],(Z ) (cid:1)s ≤ i=1 d−|σ| di (cid:89) V (cid:0) K[d−|σ |],(Z ) (cid:1) ,
+j j∈σ (cid:0)d(cid:1)r i j j∈σi
+|σ| i=1
+where d :=|σ | for each i.
+i i
+Proof. Let {w }d be a (not necessarily orthonormal) basis of Rd. With the notation of Theo-
+i i=1
+rem 3.1, apply Lemma 3.2 with k =d−|σ|, K =···=K =K, and L =[0,w ] for j ∈σ.
+1 d−|σ| j j
+This yields
+(cid:18) (cid:19)
+1 d (cid:0) (cid:1)
+(12) |P (K)|= V K[d−|σ|],([0,w ]) .
+Eσ |∧ w | |σ| j j∈σ
+j∈σ j
+Similarly, for each i,
+(cid:18) (cid:19)
+1 d (cid:0) (cid:1)
+(13) |P (K)|= V K[d−|σ |],([0,w ]) .
+Eσi |∧
+j∈σi
+w
+j
+| d
+i
+i j j∈σi
+Applying Theorem 3.1 with p =1/s for all i (so that p=r/s) gives
+i
+(14) |K|r s −1|P Eσ (K)|≤ (cid:81)r i= | 1 ∧ | j ∧ ∈ j σ ∈ w σi j w | j |1 s (cid:81)r i= (cid:0) 1 d (cid:0) (cid:1) d d r s − − − | d σ 1 i | (cid:1)1 s (cid:89) r |P Eσi (K)|1 s.
+|σ| i=1
+6
+
+[PAGE 7]
+Substitute (12) and (13) into (14), then raise both sides to the power s. After simplification
+one obtains
+(cid:81)r (cid:0)d−di (cid:1)(cid:0)d(cid:1) r
+(15) |K|r−sV (cid:0) K[d−|σ|],([0,w ]) (cid:1)s ≤ i=1 d−|σ| di (cid:89) V (cid:0) K[d−|σ |],([0,w ]) (cid:1) .
+j j∈σ (cid:0)d(cid:1)r i j j∈σi
+|σ| i=1
+Mixedvolumesareinvariantundertranslationsthus,ifL =[x ,y ]arearbitrarylinesegments
+j j j
+and we set z =y −x , then
+j j j
+(cid:0) (cid:1) (cid:0) (cid:1)
+V K[d−|σ|],(L ) =V K[d−|σ|],([0,z ]) .
+j j∈σ j j∈σ
+Hence (15) holds for any family of line segments whose directions are pairwise linearly indepen-
+dent, so we have
+(cid:81)r (cid:0)d−di (cid:1)(cid:0)d(cid:1) r
+(16) |K|r−sV (cid:0) K[d−|σ|],(L ) (cid:1)s ≤ i=1 d−|σ| di (cid:89) V (cid:0) K[d−|σ |],(L ) (cid:1)
+j j∈σ (cid:0)d(cid:1)r i j j∈σi
+|σ| i=1
+Let Z =
+(cid:80)m
+S be a zonotope expressed as a Minkowski sum of line segments S ,...,S ,
+j1 ℓ=1 ℓ 1 m
+and fix j ∈σ. Since j belongs exactly to s of the sets σ , applying (16) we have
+1 1 i
+m
+r−s (cid:0) (cid:1) (cid:88) r−s (cid:0) (cid:1)
+|K| s V K[d−|σ|],Z j1 ,(L j ) j∈σ\{j1} = |K| s V K[d−|σ|],S l ,(L j ) j∈σ\{j1}
+l=1
+m
+≤ (cid:88) c1 s (cid:89) V (cid:0) K[d−|σ i |],(L j ) j∈σi (cid:1)1 s (cid:89) V (cid:0) K[d−|σ i |],S l ,(L j ) j∈σ\{j1} (cid:1)1 s
+l=1 i i
+j1∈/σi j1∈σi
+(cid:34) m (cid:35)
+=c1 s (cid:89) V (cid:0) K[d−|σ i |],(L j ) j∈σi (cid:1)1 s (cid:88) (cid:89) V (cid:0) K[d−|σ i |],S l ,(L j ) j∈σ\{j1} (cid:1)1 s
+i l=1 i
+j1∈/σi j1∈σi
+(cid:20) m (cid:21)1
+≤c1 s (cid:89) V (cid:0) K[d−|σ i |],(L j ) j∈σi (cid:1)1 s (cid:89) (cid:88) V (cid:0) K[d−|σ i |],S l ,(L j ) j∈σ\{j1} (cid:1) s
+i i l=1
+j1∈/σi j1∈σi
+=c1 s (cid:89) V (cid:0) K[d−|σ i |],(L j ) j∈σi (cid:1)1 s (cid:89) V (cid:0) K[d−|σ i |],Z ji ,(L j ) j∈σ\{j1} (cid:1)1 s,
+i i
+j1∈/σi j1∈σi
+where we also used H¨older’s inequality. Repeating this argument for the other coordinates will
+give us (11) for arbitrary zonotopes Z . Using the continuity of mixed volumes, together with
+j
+the fact that every zonoid is a limit of zonotopes, the result follows. □
+Corollary 3.4. Let S ,...,S be generalised d-hypersurfaces with 1 ≤ j ≤ d − 1. Suppose
+1 j
+(σ ,...,σ ) a s-uniform cover of σ ={1,...,j} and that |σ |=d .Then
+1 r i i
+r
+Q1(S ,...,S )≤q (cid:89) Q1 (cid:0) (S ) (cid:1)d sj i ,
+j 1 j di j j∈σi
+i=1
+where
+q = 1 (cid:18) d!ω d (cid:19)1/j (cid:32) (cid:89) r (cid:0) d j i (cid:1) ω d−dj (cid:33)1/sj .
+ω d r/sj (d−j)!ω d−j i=1 (cid:0) d d i (cid:1) d i !
+Proof. We apply Theorem 3.2 for σ = {1,...,j}, K = Bd and Z = Π(S ) and we have the
+2 i i
+result. □
+7
+
+[PAGE 8]
+4. Bounds In The Diagonal Case
+In the diagonal case—that is, when all hypersurfaces coincide—the problem is to establish a
+sharp comparison between Qp (S) and Qp(S). For p=1,2,∞, this was completely resolved in
+j+1 j
+[6], where it was shown that the ratio is maximized by the uniform measure on the sphere.
+Inthissection,weprovethatfor0<p<2theuniformmeasureonthespherealsomaximizes
+Qp(S)
+the ratio 2 among all probability measures on the sphere.
+Qp(S)
+1
+Moreover, we prove that the maximizer changes when p > 2 and we prove that, in fact, it is
+a discrete measure.
+Let µ be a probability measure on the sphere Sd−1. Then, since Qp(S) = 1, it suffices to give a
+1
+sharp upper bound for
+(cid:90) (cid:90) (cid:90) (cid:90)
+(17) |x∧y|pdµ(x)dµ(y)= (1−⟨x,y⟩2) p 2dµ(x)dµ(y).
+Sd−1 Sd−1 Sd−1 Sd−1
+The following theorem asserts that this functional is indeed maximized for the uniform measure
+on the sphere for 0<p<2, while for p>2 the uniform measure is not a maximizer.
+Theorem 4.1. Let Sd−1 ⊂ Rd be the unit sphere and let µ be a probability measure on Sd−1.
+For p>0 define
+(cid:90)(cid:90)
+I (µ):= (1−⟨x,y⟩2)p/2dµ(x)dµ(y).
+p
+Sd−1×Sd−1
+Then:
+(1) For0<p<2theuniformsurfacemeasureσ onSd−1 maximizesI (µ)amongprobability
+p
+measures µ.
+(2) For every p > 2 the uniform measure is not a maximizer; in fact a discrete measure
+supported on the four points {±e ,±e }⊂S1 gives a strictly larger value.
+1 2
+Proof. For the case 0 < p < 2 write α = p ∈ (0,1) and set F(t) = (1−t2)α for t ∈ [−1,1]. By
+2
+the generalised binomial theorem,
+∞ (cid:18) (cid:19)
+(cid:88) α
+(1−u)α = (−1)kuk, |u|<1,
+k
+k=0
+so with u=t2,
+∞ (cid:18) (cid:19)
+(cid:88) α
+F(t)=1+ c t2k, c = (−1)k.
+k k k
+k=1
+For α∈(0,1) the sign of (cid:0)α(cid:1) is (−1)k−1 for k ≥1, hence c <0 for all k ≥1.
+k k
+Let µ be any probability measure on Sd−1 and let X,X′ be independent with law µ. Then,
+∞
+I (µ)=E(cid:2) F(⟨X,X′⟩) (cid:3) =1+ (cid:88) c E(cid:2) ⟨X,X′⟩2k(cid:3) .
+p k
+k=1
+Thus it suffices to prove that for each k ≥1,
+E (cid:2) ⟨X,X′⟩2k(cid:3) ≥E (cid:2) ⟨U,U′⟩2k(cid:3) ,
+µ σ
+where U,U′ are independent uniform on Sd−1.
+Define the k-th moment symmetric tensor
+(cid:90)
+M(k)(µ):= x⊗kdµ(x)∈Symk(Rd).
+Sd−1
+8
+
+[PAGE 9]
+With the natural inner product on symmetric tensors one checks
+∥M(k)(µ)∥2 =E(cid:2) ⟨X,X′⟩2k(cid:3) .
+The orthogonal group O(d) acts on Symk(Rd) by R·T = R⊗kT, and averaging over O(d) is
+theorthogonalprojectionP ontothesubspaceofO(d)-invarianttensors.Consequentlyforany
+inv
+tensor T,
+∥T∥2 =∥P T∥2+∥(I−P )T∥2 ≥∥P T∥2.
+inv inv inv
+For T = M(k)(µ) the projection P M(k)(µ) equals the k-th moment tensor of the averaged
+inv
+(cid:82)
+measure R µdR, which is the uniform measure σ. Hence
+O(d) ∗
+∥M(k)(µ)∥2 ≥∥M(k)(σ)∥2,
+as required.
+Now, since each c <0 and ∥M(k)(µ)∥2 ≥∥M(k)(σ)∥2, we get
+k
+(cid:88) (cid:88)
+I (µ)=1+ c ∥M(k)(µ)∥2 ≤1+ c ∥M(k)(σ)∥2 =I (σ).
+p k k p
+k≥1 k≥1
+Therefore σ maximizes I when 0<p<2.
+p
+For p>2, let d=2 and consider
+µ= 1(δ +δ +δ +δ ).
+4 e1 −e1 e2 −e2
+For X,X′ ∼ µ independent there are 16 ordered pairs; exactly 8 of these are orthogonal pairs
+giving |X∧X′|p =1, and the rest give 0. Hence
+8
+I (µ)= ·1= 1.
+p 16 2
+For the uniform σ on S1,
+1 (cid:90) π
+I (σ)= sinpθdθ.
+p π
+0
+But for p>2 one has sinpθ <sin2θ on a set of positive measure, so
+1 (cid:90) π
+I (σ)< sin2θdθ = 1.
+p π 2
+0
+ThusI (µ)>I (σ)foreveryp>2.Thesameconstructionembeddedinhigherdimensions(take
+p p
+the four points ±e ,±e ∈Sd−1) yields a counterexample for every d≥2. □
+1 2
+Theorem 4.2. Let S be a (d−1)-dimensional smooth hypersurface in Rd, and let σ be a prob-
+ability measure on S. Let v : S → Sd−1 be a measurable vector field taking values on the unit
+sphere. For any p≥2, define
+(cid:90)(cid:90)
+(cid:12) (cid:12)p
+J
+p
+(v,σ):= (cid:12)v(x)∧v(y)(cid:12) dσ(x)dσ(y).
+S×S
+Then
+1
+J (v,σ)≤1− .
+p d
+Moreover, equality holds if the push-forward measure µ := v σ (i.e. µ(A) = σ(v−1(A))) is
+#
+supported on the set {±e ,...,±e } for some orthonormal basis {e }d and satisfies µ({e })+
+1 d i i=1 i
+µ({−e })=1/d for all i=1,...,d.
+i
+9
+
+[PAGE 10]
+Proof. Let µ = v σ be the push-forward measure on Sd−1, so that for any measurable set
+#
+A⊂Sd−1, µ(A)=σ(v−1(A)). Then, by change of variables,
+(cid:90)(cid:90)
+(cid:12) (cid:12)p
+J
+p
+(v,σ)= (cid:12)u∧w(cid:12) dµ(u)dµ(w)=:I
+p
+(µ).
+Sd−1×Sd−1
+For u,w ∈Sd−1, we have
+|u∧w|2 =1−⟨u,w⟩2 ∈[0,1].
+Let t=⟨u,w⟩2 ∈[0,1] and α=p/2≥1. Since (1−t)α ≤1−t for t∈[0,1], it follows that
+|u∧w|p =(1−⟨u,w⟩2)α ≤1−⟨u,w⟩2.
+Integrating this inequality with respect to µ⊗µ gives
+(cid:90)(cid:90)
+I (µ)≤ (1−⟨u,w⟩2)dµ(u)dµ(w)=:I (µ).
+p 2
+Sd−1×Sd−1
+Define the moment matrix
+(cid:90)
+M = u⊗udµ(u).
+Sd−1
+Then trM =1, and
+(cid:90)(cid:90) d
+(cid:88)
+⟨u,w⟩2dµ(u)dµ(w)=∥M∥2 = λ2,
+F i
+Sd−1×Sd−1
+i=1
+where λ ,...,λ are the eigenvalues of M. By the Cauchy–Schwarz inequality,
+1 d
+d (cid:32) d (cid:33)2
+(cid:88) 1 (cid:88) 1
+λ2 ≥ λ = .
+i d i d
+i=1 i=1
+Hence,
+d
+(cid:88) 1
+I (µ)=1− λ2 ≤1− .
+2 i d
+i=1
+Combining inequalities,
+1
+J (v,σ)=I (µ)≤I (µ)≤1− .
+p p 2 d
+Equality conditions. Equality holds if and only if:
+(i) (1−⟨u,w⟩2)α = 1−⟨u,w⟩2 for µ⊗µ-almost every (u,w). For α > 1, this occurs only
+when ⟨u,w⟩2 ∈ {0,1} almost everywhere. (For p = 2, this inequality is an equality for
+all u,w.)
+(ii) (cid:80) λ2 = 1/d, i.e. all eigenvalues of M are equal to 1/d. This is equivalent to M = 1I ,
+i i d d
+which happens precisely when µ is distributed uniformly over an orthonormal basis and
+its negatives, with µ({e })+µ({−e })=1/d for each i.
+i i
+This completes the proof. □
+Remark. Forp=2,theinequalitystep(1−t)p/2 ≤1−tisanequalityforallt,soallprobability
+measures µ with M = 1I achieve the bound. For p > 2, equality additionally requires that
+d d
+⟨u,w⟩2 ∈{0,1} µ⊗µ-almost everywhere, which forces µ to be discrete as above.
+10
+
+[PAGE 11]
+5. Sharp Estimates for Visibility
+We start by recalling the principal definitions and objects that will be used throughout this
+section. The projection body of a generalised d-hypersurface S = (S,σ,v) is the convex body
+Π(S) with support function
+(cid:90)
+h Π(S) (y)= |⟨y,v(x)⟩|dσ(x).
+S
+We will denote its polar as
+K(S)=Π(S)◦
+and the visibility of S by
+(18) vis(S)=|K(S)|−1/d.
+More generally, for 1≤p<∞ we can define the covex body Kp(S) as the body with norm
+(cid:18)(cid:90) (cid:19)1/p
+(19) ∥y∥ Kp(S) = |⟨y,v(x)⟩|pdσ(x)
+S
+and through this the p-visibility of S as
+(20) visp(S)=|Kp(S)|−1/d.
+One of the central ideas in the works of Guth [11] and Zhang [15] was to factorize vis(S)—that
+is, to express it, up to absolute constants, as a product whose factors are the quantities
+(cid:90) (cid:90)
+σ(E,S)= ··· |E⊥∧υ(x )∧···∧υ(x )|dσ(x )...dσ(x ).
+1 d 1 d
+S S
+In what follows, we provide a sharp comparison between the visibility and the product.
+5.1. Case p=1. We start with a crucial identity that was proved in [6, Theorem 3.7].
+(cid:90) (cid:90) d!
+(21) ··· |υ(x )∧...···∧υ(x )|dσ(x )...dσ(x )= |Π(S)|
+1 d 1 d 2d
+S S
+Thefirstmainstepin[15,Theorem3.1]assertsthatundertheassumptionh Π(S) (y)≥1,wehave
+(cid:90) (cid:90)
+··· |υ(x )∧...···∧υ(x )|dσ(x )...dσ(x )≳vis(S)d.
+1 d 1 d
+S S
+Usingtheabovecrucialidentityandthedefinitionofvisibility,weobservethattheaboveTheorem
+is equivalent to
+|Π(S)||Π(S)◦|≳1.
+Note that the last one is the so-called reverse Santal´o inequality. For general convex bodies it
+was conjectured by Mahler that for all symmetric convex bodies K ⊆Rn,
+4n
+|K||K◦|≥ .
+n!
+Note that we obtain the lower bound for all images of the cube. Bourgain and Milman first
+proved in [5] that the above inequality holds for an absolute constant c instead of 4. However,
+Gordon, Meyer and Reisner proved in [10] that Mahler’s conjecture is true for all convex bodies
+that are zonoids.
+Note that Π(S) is a convex and compact set. Moreover, the assumption h Π(S) (y) ≥ 1 implies
+that Π(S) contains the unit Euclidean Ball. Therefore, it has non-empty interior which means
+that it is a convex body. From the above discussion we end up with the following theorem.
+11
+
+[PAGE 12]
+Theorem 5.1. Let S be a hypersurface. If Π(S) has non-empty interior, then
+(cid:90) (cid:90)
+··· |υ(x )∧...···∧υ(x )|dσ(x )...dσ(x )≥(2vis(S))d.
+1 d 1 d
+S S
+Moreover, we have equality if and only if Π(S)=T(Bd ) and T ∈GL(d,R).
+∞
+A similar identity to (21) was proved in [6], regarding “the factors of visibility”.
+(cid:90) (cid:90)
+(22) σ(E,S)= ··· |E⊥∧υ(x )∧···∧υ(x )|dσ(x )...dσ(x )
+1 d 1 d
+S S
+(cid:90) (cid:90)
+= ··· |P (υ(x ))∧···∧P (υ(x ))|dσ(x )...dσ(x )
+E 1 E d 1 d
+S S
+k !
+= i |P (Π(S))|.
+2ki E
+Ontheonehand,togiveanupperboundforvisibility,wewillusethefollowingaffineLoomis–
+Whitney inequality from [2].
+Theorem5.2(AffineLoomis–Whitneyinequality). Let{w }d beabasisofRd andlet(σ ,...,σ )
+i i=1 1 m
+beauniformcoverof[d]withweights(p ,...,p ).LetH =span{w :j ∈σ },andp=
+(cid:80)m
+p .
+1 m i j i i=1 i
+Then, for every compact K ⊆Rd we have
+m
+(cid:89)
+|K|≤BL |P (K)|pi,
+2 Hi
+i=1
+where BL :=
+(cid:81)m
+i=1
+|∧
+k∈σi
+w
+k
+|pi
+.
+2 |∧d w |
+i=1 i
+On the other hand, to give a lower bound we will use the reverse dual Loomis–Whitney
+inequality from [1].
+Theorem 5.3 (Reverse dual Loomis Whitney). There exists an absolute constant C > 0, such
+that for every centered convex body K ∈ Rd, there exists an orthonormal basis {w }d of Rd
+i i=1
+such that for any uniform cover (σ ,...,σ ) of [d] with weights (p ,...,p ), p =
+(cid:80)m
+p and
+1 m 1 m i=1 i
+H =span{w :j ∈σ } we have
+i j i
+m
+(cid:89)
+C(p−1)d|K|≤ |K∩H |pi.
+i
+i=1
+We are now in position to formulate and prove the following theorem.
+Theorem 5.4. Let d +···+d =d. Then,
+1 m
+(cid:32) (cid:33)1/d (cid:32) (cid:33)1/d
+σ(E ,S)...σ(E ,S) σ(E ,S)...σ(E ,S)
+a inf 1 m ≤vis(S)≤b inf 1 m
+d Ej∈Gd,dj |E 1 ∧···∧E m | d Ej∈Gd,dj |E 1 ∧···∧E m |
+(cid:16) 2dC(m−1)d (cid:17)1/d (cid:16) d! (cid:17)1/d
+with a = and b = .
+d (cid:81)m ω2(cid:81)m
+d !
+d 2d(cid:81)m
+d !
+i=1 i i=1 i i=1 i
+Proof. Let {w }d be a basis of Rn, let (σ ,...,σ ) be a 1-uniform cover of [d] with |σ |=k ,
+i i=1 1 m i i
+and for i = 1,...,m, set E = span{w : j ∈ σ }. Then, k +···+k = d and |∧n w | =
+i j i 1 m i=1 i
+|E ∧···∧E |. For the upper bound, we successively apply the reverse Santal´o inequality and
+1 m
+12
+
+[PAGE 13]
+the affine Loomis–Whitney inequality, taking H =E and p =1 for i=1,...,m so that
+i i i
+1 d!
+vis(S)d = ≤ |Π(S)|
+|K(S)| 4d
+m
+d! (cid:89)
+≤ BL |P (Π(S))|
+4d 2 Ei
+i=1
+=
+d! (cid:81)m
+i=1
+|∧
+j∈σi
+w
+i
+|(cid:89) m 2di
+σ(E ,S)
+4d |∧n w | d ! i
+i=1 i i=1 i
+= d! (cid:89) m |∧ w | σ(E 1 ,S)...σ(E m ,S) .
+2d(cid:81)m d ! j∈σi i |E ∧···∧E |
+i=1 i i=1 1 m
+Since |∧ w |≤1, we arrive at the desired upper bound
+j∈σi i
+(cid:32) (cid:33)1/d(cid:32) (cid:33)1/d
+d! σ(E ,S)...σ(E ,S)
+(23) vis(S)≤ 1 m .
+2d(cid:81)m
+d ! |E ∧···∧E |
+i=1 i 1 m
+Forthelowerbound,weselectanorthonormalbasis{u }d ,asprescribedbythereversedual
+i i=1
+Loomis–Whitney inequality applied to the body K(S). Setting E = span{u : j ∈ σ }, where
+i j i
+(σ ,...,σ ) is the 1-uniform cover of [d] as above, we obtain
+1 m
+1
+vis(S)d =
+|K(S)|
+C(m−1)d
+≥
+(cid:81)m |K(S)∩E |
+i=1 i
+C(m−1)d (cid:89) m
+≥ |P (Π(S))|
+(cid:81)m ω2 Ei
+i=1 i i=1
+C(m−1)d(cid:81)m 2di (cid:89) m
+= i=1 σ(E ,S)
+(cid:81)m ω2(cid:81)m
+d !
+i
+i=1 i i=1 i i=1
+2dC(m−1)d σ(E ,S)...σ(E ,S)
+= 1 m
+(cid:81)m ω2(cid:81)m
+d ! |E ∧···∧E |
+i=1 i i=1 i 1 m
+and we have
+(cid:32) (cid:33)1/d(cid:32) (cid:33)1/d
+2dC(m−1)d σ(E ,S)...σ(E ,S)
+1 m ≤vis(S),
+(cid:81)m ω2(cid:81)m
+d ! |E ∧···∧E |
+i=1 i i=1 i 1 m
+as promised. □
+AcloserexaminationoftheproofofTheorem5.3revealsthatthesubspaceswhichreversethe
+dualLoomis–Whitneyinequalitywerederivedfromanorthonormalbasisthatrendersthelinear
+map placing the body in the isotropic position a diagonal matrix. For a sharp lower bound we
+can take a different route by choosing the orthonormal basis from the Lewis position.
+Proposition 5.5 (Lewis position). Let (S,σ) be a finite measure space and v :S →Rd measur-
+able with
+(cid:90)
+∥v(x)∥pdσ(x)<∞ (1<p<∞).
+2
+S
+Define for A∈L(Rd) the functional
+(cid:16)(cid:90) (cid:17)1/p
+a(A):= ∥Av(x)∥pdσ(x)
+2
+S
+13
+
+[PAGE 14]
+Then there exists an invertible matrix u∈GL(d) such that
+a(u)=1 and a∗(u−1)=d,
+where a∗ is the dual norm on L(Rd) defined by a∗(B)=sup |tr(BTA)|. Moreover, for such
+a(A)≤1
+u the following isotropic identity holds
+(cid:90) 1
+(24) ∥uv(x)∥p−2(uv(x)) ⊗(uv(x))dσ(x) = I .
+2 d d
+S
+Additionally, the above also holds for p=1, provided that the vector field v satisfies some extra
+assumptions, namely
+v ∈L1(S;Rd), σ({x: v(x)=0})=0, ess. span{v(x):x∈S}=Rd.
+The proof of the above can be found in the Appendix. The isotropic identity proves useful in
+conjunction with the continuous Brascamp–Lieb inequality. In our case, we require the following
+refinement of the one proved in [4] (see also [7] for its approximate form).
+Theorem 5.6 (Continuous Brascamp–Lieb on S). Let S be a hypersurface equipped with a
+positive measure µ. Let v : S → Rn be measurable with v(x) ̸= 0 for µ-almost every x ∈ S, and
+assume the normalization
+(cid:90) v(x)⊗v(x)
+(25) I = dµ(x).
+d ∥v(x)∥2
+S 2
+Define the unit directions u(x) := v(x)/∥v(x)∥ ∈ Sn−1 and suppose we are given a measurable
+2
+familyofnon-negativefunctionsf :R→[0,∞),x∈S thatmeetstheusualtechnicalintegrability
+x
+conditions.
+Then the following inequality holds:
+(cid:90) (cid:16)(cid:90) (cid:0) (cid:1) (cid:17) (cid:16)(cid:90) (cid:16)(cid:90) (cid:17) (cid:17)
+(26) exp log f (⟨y,u(x)⟩) dµ(x) dy ≤exp log f (t)dt dµ(x) .
+x x
+Rn S S R
+Starting with an arbitrary S = (S,v,µ), we find u according to Proposition 6.2 and let
+w ,...,w be an orthonormal basis that renders u a diagonal map. In other words, for all
+1 d
+i=1,...,d we have
+u(w )=λ w ,
+i i i
+for some λ . Moreover, we obtain a new vector field z = uv. The relation to the original field v
+i
+arises from the linear equivariance of K(S ); one has K(S )=u−TK(S ), hence
+v z v
+vis(S)=|detu|−1/dvis(S ).
+z
+We can express the volume of K(S ) using the formula
+z
+(cid:90)
+d!|K(S
+z
+)|= e−∥y∥K(Sz)dx.
+Rd
+14
+
+[PAGE 15]
+Set dµ(x) := d∥uv(x)∥ dσ(x). The last integral can now be bounded using the continuous
+2
+Brascamp–Lieb inequality on S as Theorem 5.6 for the function f (t)=e−|t|/d as follows:
+x
+(cid:90) (cid:90) (cid:26) (cid:90) (cid:27)
+e−∥y∥K(Sz)dy = exp − |⟨y,uv(x)⟩|dσ(x) dy
+Rd Rd S
+(cid:90) (cid:26) (cid:90) (cid:12) (cid:12) (cid:28) uv(x) (cid:29)(cid:12) (cid:12) (cid:27)
+= Rd exp − S (cid:12) (cid:12) y, ∥uv(x)∥ 2 (cid:12) (cid:12) ∥uv(x)∥ 2 dσ(x) dy
+(cid:90) (cid:26)(cid:90) (cid:27)
+= exp logf (⟨y,uv(x)⟩)dµ(x) dy
+x
+Rd S
+(cid:26)(cid:90) (cid:16)(cid:90) (cid:17) (cid:27)
+≤exp log f (t)dt dµ(x)
+x
+S R
+(cid:26)(cid:90) (cid:27)
+=exp log(2d)dµ(x)
+S
+=(2d)d,
+since
+(cid:90) (cid:90) (cid:90) (cid:90)
+d=tr(I )= tr (cid:0) s(x)⊗s(x) (cid:1) dµ(x)= ∥s(x)∥2dµ(x)= 1dµ(x)=d ∥uv(x)∥ dσ(x).
+d 2 2
+S S S S
+Combining the above yields
+(d!)1/d
+(27) vis(S )≥ .
+z 2d
+Now, we need an upper bound for the product of σ(E ,S). First, we pass to the vector field z.
+i
+(cid:90) (cid:90)
+··· |P (v(x ))∧···∧P (v(x ))|dσ(x )...dσ(x )=
+Ei 1 Ei ki 1 ki
+S S
+1 (cid:90) (cid:90)
+··· |P (uv(x ))∧···∧P (uv(x ))|dσ(x )...dσ(x ).
+(cid:81) λ Ei 1 Ei ki 1 ki
+j∈σi j S S
+Using the Cauchy-Schwarz inequality, we obtain
+(cid:12) (cid:12)
+1 (cid:90) ··· (cid:90) (cid:12) (cid:12)P (cid:18) z(x 1 ) (cid:19) ∧···∧P (cid:18) z(x ki ) (cid:19)(cid:12) (cid:12) (cid:89) ki ∥z(x )∥ dσ(x )...dσ(x )
+(cid:81) λ (cid:12) Ei ∥z(x )∥ Ei ∥z(x )∥ (cid:12) j 2 1 ki
+j∈σi j S S(cid:12) 1 2 ki 2 (cid:12) j=1
+≤ 1 (cid:34) (cid:90) ··· (cid:90) (cid:12) (cid:12) (cid:12)P (cid:18) z(x 1 ) (cid:19) ∧···∧P (cid:18) z(x ki ) (cid:19) (cid:12) (cid:12) (cid:12) 2 (cid:89) ki ∥z(x )∥ dσ(x )...dσ(x ) (cid:35)1/2
+(cid:81) λ (cid:12) Ei ∥z(x )∥ Ei ∥z(x )∥ (cid:12) j 2 1 ki
+j∈σi j S S(cid:12) 1 2 ki 2 (cid:12) j=1
+(cid:34) (cid:90) (cid:90)
+(cid:89)
+ki (cid:35)1/2
+× ··· ∥z(x )∥ dσ(x )...dσ(x )
+j 2 1 ki
+S Sj=1
+1
+(cid:18)
+k !
+(cid:19)1/2
+= i .
+(cid:81)
+j∈σi
+λ
+j
+dki
+Therefore, using that σ is an 1-uniform cover and (27) multiplication gives
+(28)
+(cid:89)
+m (cid:18)
+k i !
+(cid:19)1/2
+(cid:89)
+m (cid:18)
+k i !
+(cid:19)1/2
+2ddd/2vis(S)d (cid:89)
+m
+(cid:112) k !
+σ(E ,S)...σ(E ,S) dki dki i
+1 m ≤ i=1 = i=1 ≤ i=1 .
+(cid:81)
+|E ∧···∧E | |w ∧···∧w | λ |detu| d!
+1 m 1 d j∈[d] j
+We therefore obtain the following theorem.
+15
+
+[PAGE 16]
+Theorem 5.7. Let d +···+d =d. Then,
+1 m
+(cid:32) (cid:33)1/d (cid:32) (cid:33)1/d
+σ(E ,S)...σ(E ,S) σ(E ,S)...σ(E ,S)
+c inf 1 m ≤vis(S)≤b inf 1 m
+d Ej∈Gd,dj |E 1 ∧···∧E m | d Ej∈Gd,dj |E 1 ∧···∧E m |
+1 (cid:16) d! (cid:17)1/d 1(cid:16) d! (cid:17)1/d
+with c = √ √ and b = .
+d 2 d (cid:81)m i=1 d i ! d 2 (cid:81)m i=1 d i !
+We close this section with a reverse Loomis–Whitney inequality for Π(S) and, in general, for
+allzonoids.ThiswasfirstobtainedforallconvexbodiesK (butwhenthedimensionofsubspaces
+is n−1) in [9] and later the authors [12] obtained an optimal dependence on the dimension.
+We will work as before with the linear map u and the induced orthonormal basis w . Having
+i
+alreadyanupperboundforthevolumeofprojections,weonlyneedalowerboundforthevolume.
+2d (cid:90) (cid:90)
+|detu||Π(S)|= ··· |uv(x )∧···∧uv(x )|dσ(x )...dσ(x )
+d! 1 d 1 d
+S S
+(cid:12) (cid:12)
+= 2d (cid:90) ··· (cid:90) (cid:12) (cid:12) uv(x 1 ) ∧···∧ uv(x d ) (cid:12) (cid:12) (cid:89) d ∥uv(x )∥ dσ(x )...dσ(x )
+d! (cid:12)∥uv(x )∥ ∥uv(x )∥ (cid:12) j 2 1 d
+S S(cid:12) 1 2 d 2(cid:12) j=1
+≥ 2d (cid:90) ··· (cid:90) (cid:12) (cid:12) (cid:12) uv(x 1 ) ∧···∧ uv(x d ) (cid:12) (cid:12) (cid:12) 2 (cid:89) d ∥uv(x )∥ dσ(x )...dσ(x )
+d! (cid:12)∥uv(x )∥ ∥uv(x )∥ (cid:12) j 2 1 d
+S S(cid:12) 1 2 d 2(cid:12) j=1
+(cid:18)
+2
+(cid:19)d
+= .
+d
+Using (22) and (28), we obtain the following reverse Loomis–Whitney inequality.
+Theorem 5.8. Let S=(S,σ,v) a generalised d-hypersurface. There exists an orthonormal basis
+{w }d of Rd such that for any 1-uniform cover (σ ,...,σ ) of [d] and E =span{w :j ∈σ }
+i i=1 1 m i j i
+we have
+√
+(cid:89) m ( d)d
+(29) |P (Π(S))|≤ |Π(S)|.
+Ej (cid:81)m (cid:112)
+d !
+j=1 j=1 j
+If we take S = Sd−1, v(x) = x, and µ an isotropic measure on the sphere and if Z is the
+zonoid generated from that measure, the above yields a reverse Loomis–Whitney inequality for
+all zonoids.
+Corollary 5.9. For every zonoid Z ⊆Rd there exists an orthonormal basis {w }d of Rd such
+i i=1
+that for any 1-uniform cover (σ ,...,σ ) of [d] and E =span{w :j ∈σ } we have
+1 m i j i
+√
+(cid:89) m ( d)d
+|P (Z)|≤ √ |Z|.
+Ei (cid:81)m
+d !
+i=1 i=1 i
+Remark 5.10. Let K be a convex body in Rd and consider the projection body Π(K) with
+support function h (u) = |P (K)| =
+1(cid:82)
+|⟨θ,u⟩|σ (θ) where σ is the area measure of
+Π(K) u⊥ 2 Sd−1 K K
+K. Then, Corollary 5.9 provides an orthonormal basis {u ,...,u } of Rd, such that
+1 d
+d √
+(cid:89)
+(30) |P (K)|≤( d)d|Π(K)|.
+⟨ui⟩
+i=1
+16
+
+[PAGE 17]
+Noticing that |P (Π(K))| = 2h (u ) = 2|P (K)| and using successively the Santal´o in-
+equality |Π(K)||Π
+⟨u
+∗
+i⟩
+(K)| ≤ ωd and
+Π(K
+Zh
+)
+an
+i
+g’s ineq
+u
+u
+⊥
+i ality (cid:0)2d(cid:1) /dd ≤ |K|d−1|Π∗(K)| we conclude
+2 d
+that
+(cid:89) d ddω2 √ √
+(31) |P (K)|≤ d ( d)d|K|d−1 ≤(c d)d|K|d−1,
+u⊥
+i 2d
+(cid:0)2d(cid:1)
+i=1 d
+recovering the reverse Loomis–Whitney inequality from [12].
+5.2. Case p=2. In this subsection we will prove analogous results with the case p = 1. Recall
+that the convex body K2(S) has the norm
+(cid:18)(cid:90) (cid:19)1/2
+∥y∥ K2(S) = |⟨y,v(x)⟩|2dσ(x) ,
+S
+whichmeansitisanellipsoid.Inordertoprovideboundsforvis2(S)withrespecttoσ(E,·),where
+E ∈ G , we first establish a sharp Loomis–Whitney inequality and its reverse counterpart for
+d,k
+ellipsoids. The subsequent theorem of [2] is essential for this endeavor.
+Theorem 5.11. Let {w ,...,w } be a basis of Rd, let m≥1 and let (σ ,...,σ ) be a uniform
+1 d 1 m
+cover of [d] with weights (p ,...,p ). Let E =span{w :k ∈σ } and dim(E )=|σ |=d then
+1 m j k j j j j
+for all non-negative integrable functions f :E −→R we have
+j j
+(32) (cid:90) (cid:89) m f (cid:0) P (x) (cid:1) dx≤ (cid:81)m j=1 |∧ k∈σj w k |p 2 j (cid:89) m (cid:18)(cid:90) f (x)dx (cid:19)pj .
+Rd j=1 j Ej |∧d j=1 w j | j=1 Ej j
+Moreover, if f is a log-concave function
+(33) (cid:90) fd(x)dx≥ 1 (cid:81)m j=1 dp j jdj (cid:89) m (cid:32) (cid:90) fdj(x)dx (cid:33)pj .
+BL dd
+Rd 2 j=1 Ej
+Theorem 5.12 (Ellipsoids and Brascamp–Lieb). Let E ⊂ Rd be an ellipsoid and {w ,...,w }
+1 d
+a basis of Rd. Let m ≥ 1 and let (σ ,...,σ ) a uniform cover of [d] with weights (p ,...,p ).
+1 m 1 m
+Let F = span{w : k ∈ σ } and dim(F ) = |σ | = d let {P } be orthogonal projections onto
+j k j j j j Fj
+subspaces F with dimF =d . Then
+j j j
+(34) c ell (cid:89) |P E|pj ≤|E|≤C BL (cid:89) |P E|pj,
+BL Fj ell 2 Fj
+2
+j j
+where
+(35) C = ω d and c = ω d (cid:89) m (cid:32) d j dj/2(cid:33)pj
+ell (cid:81) ωpj ell dd/2 ω
+j dj j=1 dj
+and ω =|Bm|=πm/2/Γ(m +1) is the volume of the unit Euclidean ball in Rm. Moreover, the
+m 2 2
+constant C is optimal (it cannot be decreased uniformly for all ellipsoids).
+ell
+Proof. Write the ellipsoid in the quadratic form representation
+E ={x∈Rd : xTM−1x≤1},
+with M a symmetric positive definite d × d matrix. Choose A such that M = AAT. Then
+E =A(Bd) where Bd is the unit Euclidean ball in Rd. Consequently
+2 2
+√
+(36) |E|=ω det(A)=ω detM.
+d d
+17
+
+[PAGE 18]
+For each projection P the image P E equals (P A)(Bd) (up to identification with F ), hence
+Fj Fj Fj 2 j
+(cid:113)
+(cid:0) (cid:1)
+(37) |P E|=ω det(P A)=ω det P MPT .
+Fj dj Fj dj Fj Fj
+Combine (36) and (37) to write the ratio appearing in (34):
+|E| ω (detM)1/2
+= d · .
+(cid:81) j |P Fj E|pj (cid:81) j ω d p j j (cid:81) j (cid:0) det(P Fj MP F T j ) (cid:1)pj/2
+Thus to prove (34) with the constant (35) it suffices to show
+(38) detM1/2 ≤BL (cid:89) det (cid:0) P MPT (cid:1)pj/2 for every M >0.
+2 Fj Fj
+j
+Thedeterminantinequality(38)ispreciselytheGaussian(matrix)formulationoftheBrascamp–
+Lieb inequality in this orthogonal-projection setting. Equivalently, one may deduce (38) by eval-
+uating the functional Brascamp–Lieb inequality on centered Gaussian functions. Concretely, for
+any symmetric positive definite covariance matrix M consider the Gaussian density on Rd with
+covariancematrixM;evaluatingtheBrascamp–LiebfunctionalatthemarginalGaussians,using
+the matrix identity (cid:80) p P = I and the formula (cid:82) e−π⟨M−1x,x⟩dx = det(M)1/2 yields the
+j j Fj d Rd
+inequality
+(cid:90)
+(cid:32)
+(cid:90)
+(cid:33)pj
+e−π⟨M−1x,x⟩dx≤BL
+2
+(cid:89)
+e
+−π⟨(PFj MP
+F
+T
+j
+)−1y,y⟩
+dy .
+Rd j Fj
+Computing these Gaussian integrals explicitly gives
+detM1/2 ≤BL (cid:89) det (cid:0) P MPT (cid:1)pj/2 .
+2 Fj Fj
+j
+Inserting (38) into the ratio we obtain
+|E| ω
+≤ d BL ,
+(cid:81)
+j
+|P
+Fj
+E|pj (cid:81)
+j
+ω
+d
+p
+j
+j 2
+which is exactly (34). The constant C is optimal because equality holds for Gaussian (and
+ell
+hence ellipsoidal) examples for which M is a suitably aligned scalar multiple of the identity. In
+particular,ifAisadiagonalmatrixwiththecoordinateaxesalignedwiththeF ’sinthenatural
+j
+way, then equality is achieved up to the normalization constants ω .
+m
+For the left hand inequality, we notice that
+⟨M−1x,x⟩=⟨(AAT)−1x,x⟩=⟨A−TA−1x,x⟩=⟨A−1x,A−1x⟩=∥A−1x∥2
+2
+therefore the function e−π⟨M−1x,x⟩ is log-concave. Then, applying (33) yields
+(cid:90) e−πd⟨M−1x,x⟩dx≥ 1 (cid:81)m j=1 dp j jdj (cid:89) m (cid:32) (cid:90) e−πdj⟨M−1xj,xj⟩dx (cid:33)pj
+BL dd j
+Rd 2 j=1 Fj
+√
+(cid:112)
+We make the change of variables y = dx and y = d x to the left-hand integral and the
+j j j
+right-hand integrals respectively
+(cid:90) e−π⟨M−1y,y⟩dy ≥ 1 (cid:81)m j=1 dp j jdj/2 (cid:89) m (cid:32) (cid:90) e−π⟨M−1xj,xj⟩dx (cid:33)pj ,
+BL dd/2 j
+Rd 2 j=1 Fj
+18
+
+[PAGE 19]
+which translates into
+(39) (detM)1/2 ≥ 1
+(cid:81)m
+j=1
+dp
+j
+jdj/2
+(cid:89)
+m
+det(P MPT )pj/2.
+BL dd/2 Fj Fj
+2
+j=1
+Finally (37) implies
+|E|≥ 1 ω d (cid:89)
+m (cid:32) dd
+j
+j/2(cid:33)pj
+(cid:89)
+m
+|P (E)|pj.
+BL dd/2 ω Fj
+2
+j=1
+dj
+j=1
+□
+To express the aforementioned inequality in terms of the σ parameters, we begin by repre-
+senting the ellipsoid as a projection body. Consider an ellipsoid E =A(Bd). Apply the following
+2
+properties of the projection body Π:
+ΠR(L)=|det(R)|R−TΠL, for any R∈GL , and Π(rL)=rd−1ΠL, for any r >0,
+d
+to obtain
+(40) E =Π (cid:0) R(Sd−1) (cid:1) ,
+where R is the linear transformation given by
+(cid:32) (cid:33) 1
+|det(A)| d−1
+(41) R= A−T.
+2ω
+d−1
+A combination of the above yiels the following Theorem.
+Theorem 5.13. Let S = (S,v,σ) a d-hypersurface and {w ,...,w } a basis of Rd. Let m ≥ 1
+1 d
+andlet(σ ,...,σ )auniformcoverof[d]withweights(p ,...,p ).LetF =span{w :k ∈σ }
+1 m 1 m j k j
+and dim(F )=|σ |=d . We can find a d-hypersurface G related to S such that,
+j j j
+m m
+(42) c 1 (cid:89) σ(F ,G)pj/d ≤vis2(S)≤c BL1/d(cid:89) σ(F ,G)pj/d,
+BL1/d j 2 2 j
+2 j=1 j=1
+where
+(43) c = 1 √ (cid:89) m (cid:18)2djdd j j/2(cid:19)pj/d and c = 1 (cid:89) m (cid:18) 2dj (cid:19)pj/d .
+1 ω
+d
+1/d d
+j=1
+ω dj d j ! 2 ω
+d
+1/d
+j=1
+ω dj d j !
+Proof. Since K2(S) is an ellipsoid
+1 1
+(44) vis2(S)d = = |K2(S)◦|.
+|K2(S)| ω2
+d
+Moreover, there is T ∈ GL such that K2(S) = T(Bd). Define R ∈ GL as in (41) to write
+d 2 d
+K2(S)◦ =Π (cid:0) R(Sd−1) (cid:1) . Consider the vector field v(x)=x and the measure ν by
+d|K2(S)|
+dν = h−(d+1)dσ .
+2ω K2(S) Sd−1
+d−1
+It is classical that this is the generating measure of K2(S)◦ as a zonoid where σ is the
+Sd−1
+normalized cone measure on Sd−1. Define the d-hypersurface G=(Sd−1,id,ν). From this point
+of view it is immediate that
+2k
+(45) K2(S)◦ =Π(G) and |P (Π(G))|= σ(E,G), E ∈G
+E k! d,k
+and (42) follows from (34) for Π(G). □
+19
+
+[PAGE 20]
+Remark 5.14. For the sake of completeness we compute the measure ν. Let E be an ellipsoid.
+We wish to find the generating measure of E, as a zonoid. We calculate the integral
+(cid:90)
+|⟨x,y⟩|dy
+E
+in two ways. First, we make a change to polar coordinates
+(cid:90) (cid:90) (cid:90) 1/∥θ∥E
+|⟨x,y⟩|dy =dω rd−1|⟨x,rθ⟩|drdσ (θ)
+d Sd−1
+E Sd−1 0
+(cid:90) (cid:18)(cid:90) 1/∥θ∥E (cid:19) dω (cid:90)
+=dω |⟨x,θ⟩| rddr dσ (θ)= d |⟨x,θ⟩|∥θ∥−(d+1)σ (θ).
+d Sd−1 d+1 E Sd−1
+Sd−1 0 Sd−1
+Next,ifE =A(Bd)withA∈GL ,then|detA|= |E| andh (x)=∥ATx∥ .Usingtherotational
+2 d ωd E 2
+invariance
+(cid:90) (cid:90) (cid:90)
+|⟨x,y⟩|dy =|detA| |⟨x,Ay⟩|dy =|detA| |⟨ATx,y⟩|dy
+E Bd Bd
+2 2
+2ω
+= d−1|detA|∥ATx∥
+d+1 2
+2ω |E|
+= d−1 h (x).
+d+1 ω E
+d
+Combining the two calculations, we conclude that
+(cid:90)
+h (x)= |⟨x,θ⟩|dν(θ)
+E
+Sd−1
+with
+dω2
+dν(θ)= d dσ (θ).
+2ω |E| Sd−1
+d−1
+In what follows, we derive lower and upper bounds for vis2(S) by employing the corresponding
+σ quantities.
+For E ∈G and the d−hypersurface S=(S,σ,v) define
+d,k
+(cid:18)(cid:90) (cid:19)1/2
+σ (E,S):= |E⊥∧v(x )∧···∧v |2dσ(x )...dσ(x )
+2 1 k 1 k
+S
+(cid:18)(cid:90) (cid:19)1/2
+= |P (v(x ))∧···∧P (v )|2dσ(x )...dσ(x ) .
+E 1 E k 1 k
+S
+For the covariance matrix TS of S we have
+(cid:90)
+TS = v(x)⊗v(x)dσ(x)
+S
+and we know that
+(cid:90) (cid:90)
+(46) d!det(TS)= ··· |v(x
+1
+)∧···∧v(x
+d
+)|2dσ(x
+1
+)...dσ(x
+d
+)=Q2
+d
+(S)2d
+S S
+Since
+(cid:90)
+P
+E
+TSP
+E
+= P
+E
+(v(x))⊗P
+E
+(v(x))dσ(x)
+S
+using (46) implies
+(cid:112)
+(47) σ
+2
+(E,S)= k!det(P
+E
+TSP
+E
+).
+20
+
+[PAGE 21]
+Proposition 5.15. Let S = (S,σ,v) a generalised d-hypersurface and{w ,...,w } a basis of
+1 d
+Rd, let m ≥ 1 and let (σ ,...,σ ) a uniform cover of [d] with weights (p ,...,p ). Let E =
+1 m 1 m j
+span{w :k ∈σ } and dim(E )=|σ |=d
+k j j j j
+(cid:114) d! (cid:89) m (cid:18) ddi (cid:19)pi/2 1 (cid:89) m √ (cid:89) m (cid:18) 1 (cid:19)pi/2 (cid:89) m
+i σ (E ,S)pi ≤Q2(S)d ≤ d! BL σ (E ,S)pi
+dd d ! BL 2 i d d ! 2 2 i
+i 2 i
+i=1 i=1 i=1 i=1
+Proof. Using the above representation for σ , Proposition follows from (38) and (39). □
+2
+Theorem 5.16. Let S=(S,σ,v) be a generalised d-hypersurface. Then,
+(cid:18)
+1 (cid:89)
+d (cid:19)1/d
+(48) vis2(S)= σ (e ,S)
+ω 2 i
+d
+i=1
+where {e ,...,e } is the usual orthonormal basis of Rd. Moreover,
+1 d
+√
+1 d
+(49) √ Q2(S)≤vis2(S)≤ √ Q2(S)
+( d!ω )1/d d ( d!ω )1/d d
+d d
+Proof. Since K2(S) is an ellipsoid
+1 1
+(50) vis2(S)d = = |K2(S)◦|.
+|K2(S)| ω2
+d
+Moreover, the length of each axis is
+(cid:18)(cid:90) (cid:19)1/2 (cid:18)(cid:90) (cid:19)1/2
+h K2(S)o (e i )=∥e i ∥ K2(S) = |⟨e i ,v(x)⟩|2dσ(x) = |e⊥ i ∧v(x)|2dσ(x) =σ 2 (e i ,S).
+S S
+Therefore,
+d
+(cid:89)
+|K2(S)◦|=ω σ (e ,S).
+d 2 i
+i=1
+Substituting into (50), we obtain the first assertion. For the inequality, apply Proposition 5.15
+for E =span(e ) and p =1. Since BL =1, this yields
+i i i 2
+(cid:114) d! (cid:89) d √ (cid:89) d
+σ (e ,S)≤Q2(S)≤ d! σ (e ,S)
+dd 2 i d 2 i
+i=1 i=1
+Substituting into the above double inequality, we obtain the second assertion. □
+5.3. Bounds for all p≥1. To start with we offer an upper bound for visp(S).
+Proposition 5.17. Let S=(S,σ,v) be a hypersurface. For every p≥1 we have
+1
+c1/p
+visp(S)= ≤ d,p Qp(S),
+|Kp(S)|1/d ω1/d 1
+d
+(cid:0) (cid:1) (cid:0) (cid:1)
+where c d,p = d+ p pω ω d− d 1 Γ Γ p+ (cid:0)2 1 d+ Γ p+1 d (cid:1) + 2 1 .
+2
+21
+
+[PAGE 22]
+Proof. Our starting point will be the following inequality (see for example in [13, p.76]) that
+holds for every convex body K and every symmetric convex body C and p>0.
+(cid:32) (cid:33)1/d (cid:32) (cid:33)1/p
+|K| d+p 1 (cid:90)
+(51) ≤ ∥x∥pdx
+|C| d |K| C
+K
+For K =Bd and C =Kp(S) the above inequality becomes
+2
+(cid:32) (cid:33)1/d (cid:32) (cid:33)1/p
+ω d+p(cid:90)
+d ≤ ∥x∥p dx
+|Kp(S)| dω Kp(S)
+d Bd
+2
+Using polar coordinates to evaluate we get
+(cid:90) (cid:90) (cid:90) 1
+∥x∥p dx=dω ∥rθ∥p rd−1drdσ (θ)
+Kp(S) d Kp(S) Sd−1
+Bd Sd−1 0
+2
+(cid:32) (cid:33)(cid:32) (cid:33)
+(cid:90) 1 (cid:90)
+=dω rd+p−1dr ∥θ∥p dσ (θ)
+d Kp(S) Sd−1
+0 Sd−1
+dω (cid:90)
+= d ∥θ∥p dσ (θ).
+d+p Kp(S) Sd−1
+Sd−1
+UsingthedefinitionofthenormoftheconvexbodyKp(S)weobtain∥θ∥p = (cid:82) |⟨θ,v(x)⟩|pdσ(x)
+Kp(S) S
+and the formula (cid:82) |⟨θ,y⟩|pdσ (θ)=c ∥y∥p for y =v(x) implies
+Sd−1 Sd−1 d,p 2
+(cid:90) (cid:90) (cid:90)
+∥θ∥p dσ (θ)= |⟨θ,v(x)⟩|pdσ(x)dσ (θ)
+Kp(S) Sd−1 Sd−1
+Sd−1 Sd−1 S
+(cid:90) (cid:90)
+= |⟨θ,v(x)⟩|pdσ (x)dσ (θ)
+Sd−1 S
+S Sd−1
+(cid:90)
+=c ∥v(x)∥pdσ(x)
+d,p 2
+S
+=c Qp(S)p.
+d,p 1
+Combining all the above, we obtain the upper bound. □
+The transition from Qp to Qp is achieved by making use of Lewis’ position.
+1 d
+Proposition 5.18. With the notation above we have
+(cid:16)dd(cid:17)1/(2d)
+Qp(S) ≤ inf a(A) ≤ Qp(S),
+d A∈GL(d) d! d
+|detA|=1
+where
+(cid:16)(cid:90) (cid:17)1/p
+a(A):= ∥Av(x)∥pdσ(x) .
+2
+S
+Proof. Firstweprovethelowerbound.FixA∈GL(d)with|detA|=1.Forevery(x ,...,x )∈
+1 d
+Sd Hadamard’s inequality gives
+d
+(cid:12) (cid:12) (cid:89)
+(cid:12)Av(x
+1
+)∧···∧Av(x
+d
+)(cid:12)≤ ∥Av(x
+i
+)∥
+2
+.
+i=1
+Therefore, since |det(A)|=1,
+(cid:90) (cid:12) (cid:12)v(x 1 )∧···∧v(x d ) (cid:12) (cid:12) p dσ⊗d ≤ (cid:90) (cid:89) d ∥Av(x i )∥p 2 = (cid:16)(cid:90) ∥Av(x)∥p 2 dσ(x) (cid:17)d .
+Sd Sd i=1 S
+22
+
+[PAGE 23]
+This is true for every A with |detA|=1, therefore we obtain the left-hand side inequality.
+Weturntotheupperbound.LetubethematrixthatsatisfiestheequalitiesfromLemma6.2,
+z(x):=uv(x), w(x):=∥uv(x)∥p−2 and the matrix
+2
+(cid:90)
+M := w(x)z(x)⊗z(x)dσ(x)
+S
+equals 1I , so detM =(1/d)d. Thus, from the properties of mixed discriminants we obtain
+d d
+(cid:16) d 1(cid:17)d = |de d t ! u|2 (cid:90) (cid:12) (cid:12)v(x 1 )∧···∧v(x d ) (cid:12) (cid:12) 2(cid:89) d ∥uv(x i )∥p 2 −2dσ⊗d.
+Sd
+i=1
+Applying H¨older’s inequality on Sd with exponents α= p and β = p we get
+2 p−2
+(cid:90) (cid:12) (cid:12)v(x 1 )∧···∧v(x d ) (cid:12) (cid:12) 2(cid:89) d ∥uv(x i )∥p 2 −2dσ⊗d ≤Qp j (S)2d (cid:16)(cid:90) (cid:89) d ∥uv(x i )∥p 2 dσ⊗d (cid:17)(p−2)/p .
+Sd
+i=1
+Sd
+i=1
+The second factor factorizes:
+(cid:90) (cid:89) d (cid:16)(cid:90) (cid:17)d
+∥uv(x )∥pdσ⊗d = ∥uv(x)∥pdσ(x) =a(u)pd =1pd =1,
+i 2 2
+Sd i=1 S
+because a(u)=1 by Lewis’ normalization. Hence
+(cid:90) d
+(cid:12) (cid:12)v(x 1 )∧···∧v(x d ) (cid:12) (cid:12) 2(cid:89) ∥uv(x i )∥p 2 −2dσ⊗d ≤Qp j (S)2d.
+Sd
+i=1
+Plugging this bound into the previous identity yields
+(cid:16)1(cid:17)d |detu|2
+≤ Qp(S)2d,
+d d! j
+hence
+(cid:16)d!(cid:17)1/2
+(52) |detu|≥ Qp(S)−d.
+dd j
+Set
+A:=(detu)−1/du.
+Then |detA|=1 and using homogeneity of a(·) we have a(A)=(detu)−1/da(u)=(detu)−1/d.
+From the lower bound on |detu| we obtain
+(cid:16)dd(cid:17)1/(2d)
+a(A)≤ Qp(S),
+d! j
+which completes the proof. □
+The above proposition allows us to prove our main Theorem for this section, completing the
+comparison of visp and Qp.
+j
+Theorem 5.19. With the notation above there exist positive constants C (d,p),C (d,p) depend-
+1 2
+ing only on d,p such that
+C (d,p)Qp(S) ≤ visp(S) ≤ C (d,p)Qp(S).
+1 d 2 d
+Combining with Proposition 5.18, one has
+visp(S) ≍ inf a(A) ≍ Qp(S).
+d,p d,p d
+A∈GL(d)
+|detA|=1
+23
+
+[PAGE 24]
+Proof. We first derive the upper bound for visp. Using the Proposition 5.18 there exists A ∈
+0
+GL(d) with |detA |=1 such that
+0
+(cid:18)(cid:90) (cid:19)1/p
+∥A v(x)∥pdσ(x) ≤C Qp(S).
+0 2 d d
+S
+Observe that if we replace the field v by v(A0) :=A
+0
+v, then the associated body Kp transforms
+by the linear map (AT)−1 on the ambient space and hence
+0
+|Kp(S(A0))|=|det(AT)−1||Kp(S)|=|detA |−1|Kp(S)|.
+0 0
+Since |detA |=1, the visibility is invariant:
+0
+visp(S(A0))=visp(S).
+Using the bound from Proposition 5.17 to the vector field v(A0) =A
+0
+v we obtain
+(cid:18)(cid:90) (cid:19)1/p
+visp(S)=visp(S(A0))≤c ∥A v(x)∥pdσ(x) ≤c C Qp(S).
+d,p 0 2 d,p d d
+S
+For the other bound, by Lewis’ lemma as previously, there exists u ∈ GL(d) with a(u) = 1,
+the dual normalization a∗(u−1)=d and the the isotropic identity
+(cid:90) 1
+(53) ∥uv(x)∥p−2(uv(x))(uv(x))T dσ(x)= I .
+2 d d
+S
+Setz(x):=uv(x)anddefinethemeasureµonS bydµ(x):=∥z(x)∥pdσ(x).Takingtracein(53)
+2
+gives
+(cid:90)
+µ(S)=d ∥z∥pdσ =d.
+2
+S
+We first use the well-known formula for the volume of the polar body
+(cid:16)d (cid:17) (cid:90) (cid:16) 1(cid:90) (cid:17)
+Γ +1 |Kp(z)| = exp − |⟨y, z(x) ⟩|pdµ(x) dy.
+p
+Rd
+d
+S
+∥z(x)∥2
+Since (cid:82) (cid:0) z (cid:1) ⊗ (cid:0) z (cid:1) dµ = I , we are in position to apply the continuous Brascamp–Lieb
+S ∥z∥2 ∥z∥2 d
+inequality, Lemma 5.6 for the isotropic measure µ and the one–dimensional functions G (t) =
+x
+exp
+(cid:0)
+−
+1|t|p(cid:1)
+, which yields
+d
+(cid:16)d (cid:17) (cid:16)(cid:90) (cid:16)(cid:90) (cid:17) (cid:17) (cid:16)(cid:90) (cid:17)d
+Γ +1 |Kp(z)|≤exp log e− d 1|t|p dt dµ(x) = e− d 1|t|p dt .
+p
+S R R
+The one–dimensional integral rescales as
+(cid:90) (cid:90) (cid:16)1 (cid:17)
+e− d 1|t|p dt=d1/p e−|s|p ds=d1/p2Γ +1 .
+p
+R R
+Thus
+dd/p(2Γ(1 +1))d
+|Kp(z)|≤ p .
+Γ(d +1)
+p
+Therefore
+Γ(d +1)1/d
+(54) visp(S )=|Kp(z)|−1/d ≥ p =:c (d,p).
+z d1/p2Γ(1 +1) 0
+p
+To transfer this bound from z =uv back to the original field v we use the linear equivariance
+of Kp: one has Kp(z)=u−TKp(v), hence |Kp(z)|=|detu|−1|Kp(v)|. Consequently
+visp(S)=|Kp(v)|−1/d =|detu|−1/dvisp(S ).
+z
+24
+
+[PAGE 25]
+Combining this with (54) yields
+visp(S)≥c (d,p)|detu|−1/d.
+0
+It remains to lower bound |detu|−1/d in terms of Qp(S). Observe that
+j
+(cid:90) (cid:90)
+(cid:12) (cid:12)v(x 1 )∧···∧v(x d ) (cid:12) (cid:12) p =|detu|−p (cid:12) (cid:12)z(x 1 )∧···∧z(x d ) (cid:12) (cid:12) p .
+Sd Sd
+By Hadamard’s inequality, for each (x ,...,x )∈Sd,
+1 d
+d
+(cid:12) (cid:12) (cid:89)
+(cid:12)z(x
+1
+)∧···∧z(x
+d
+)(cid:12)≤ ∥z(x
+i
+)∥
+2
+.
+i=1
+Raising to the power p and integrating over Sd gives
+(cid:90) (cid:12) (cid:12)det[z(x)] (cid:12) (cid:12) p ≤ (cid:90) (cid:89) d ∥z(x i )∥p 2 = (cid:16)(cid:90) ∥z(x)∥p 2 dσ(x) (cid:17)d =a(u)pd =1.
+Sd Sd i=1 S
+Therefore,
+Qp(S)d ≤|detu|−1.
+d
+Combining with the previous displayed inequality yields
+visp(S)≥c (d,p)Qp(S).
+0 d
+□
+Acknowledgements. The authors acknowledge support by the Hellenic Foundation for Re-
+search and Innovation (H.F.R.I.) under the call “Basic research Financing (Horizontal support
+of all Sciences)” under the National Recovery and Resilience Plan “Greece 2.0” funded by the
+European Union–NextGeneration EU(H.F.R.I. Project Number:15445).
+References
+[1] DavidAlonso-Guti´errezandSilouanosBrazitikos.ReverseLoomis–Whitneyinequalitiesviaisotropicity.Pro-
+ceedings of the American Mathematical Society,149(2):817–828,2021.
+[2] DavidAlonso-Guti´errez,JulioBernu´es,SilouanosBrazitikos,andAnthonyCarbery.Onaffineinvariantand
+local Loomis–Whitney type inequalities. Journal of the London Mathematical Society, 103(4):1377–1401,
+2021.
+[3] ShiriArtstein-Avidan,ApostolosGiannopoulos,andVitaliD.Milman.Asymptoticgeometricanalysis.Part
+I, volume 202 of Mathematical Surveys and Monographs. American Mathematical Society, Providence, RI,
+2015.
+[4] F.Barthe.AContinuousVersionoftheBrascamp–LiebInequalities,pages53–63.SpringerBerlinHeidelberg,
+Berlin,Heidelberg,2004.
+[5] J.BourgainandV.D.Milman.NewvolumeratiopropertiesforconvexsymmetricbodiesinRn.Inventiones
+Mathematicae,88(2):319–340,1987.
+[6] SilouanosBrazitikos,AnthonyCarbery,andFinlayMacIntyre.Onsomeintegral-geometricquantitiesrelated
+totransversality,curvatureandvisibility.Indiana Univ. Math. J.Toappear.
+[7] Silouanos Brazitikos and Apostolos Giannopoulos. Continuous version of the approximate geometric
+Brascamp–Liebinequalities.The Journal of Geometric Analysis,32(6):174,2022.
+[8] SilouanosBrazitikos,ApostolosGiannopoulos,andDimitris-MariosLiakopoulos.Uniformcoverinequalities
+forthevolumeofcoordinatesectionsandprojectionsofconvexbodies.AdvancesinGeometry,18(3):345–354,
+2018.
+[9] Stefano Campi, Peter Gritzmann, and Paolo Gronchi. On the reverse Loomis–Whitney inequality. Discrete
+& Computational Geometry,60(1):115–144,2018.
+[10] Y. Gordon, M. Meyer, and S. Reisner. Zonoids with minimal volume-product–a new proof. Proceedings of
+the American Mathematical Society,104(1):273–276,1988.
+[11] Larry Guth. The endpoint case of the Bennett-Carbery-Tao multilinear Kakeya conjecture. Acta Math.,
+205(2):263–286,2010.
+25
+
+[PAGE 26]
+[12] Alexander Koldobsky, Christos Saroglou, and Artem Zvavitch. Estimating volume and surface area of a
+convex body via its projections or sections. Studia Mathematica, 244:245–264, 2019. Published online: 29
+June2018.
+[13] V.D.MilmanandA.Pajor.Isotropicpositionandinertiaellipsoidsandzonoidsoftheunitballofanormed
+n-dimensional space,pages64–104.SpringerBerlinHeidelberg,Berlin,Heidelberg,1989.
+[14] P. Tilli. Isoperimetric inequalities for convex hulls and related questions. Transactions of the American
+Mathematical Society,362(9):4497–4509,2010.
+[15] RuixiangZhang.TheendpointperturbedBrascamp–Liebinequalitieswithexamples.Anal.PDE,11(3):555–
+581,2018.
+[16] PavelZorin-Kranich.Kakeya–Brascamp–Liebinequalities.Collect. Math.,71(3):471–492,2020.
+6. Appendix
+Lemma 6.1 (Continuous Brascamp–Lieb inequality on S). Let S be a hypersurface equipped
+with a positive measure µ. Let v :S →Rn be measurable with v(x)̸=0 for µ-almost every x∈S,
+and assume the normalization
+(cid:90) v(x)⊗v(x)
+(55) I = dµ(x).
+d ∥v(x)∥2
+S 2
+Define the unit directions u(x) := v(x)/∥v(x)∥ ∈ Sn−1 and suppose we are given a measurable
+2
+familyofnon-negativefunctionsf :R→[0,∞),x∈S thatmeetstheusualtechnicalintegrability
+x
+conditions.
+Then the following inequality holds:
+(cid:90) (cid:16)(cid:90) (cid:0) (cid:1) (cid:17) (cid:16)(cid:90) (cid:16)(cid:90) (cid:17) (cid:17)
+(56) exp log f (⟨y,u(x)⟩) dµ(x) dy ≤exp log f (t)dt ,dµ(x) .
+x x
+Rn S S R
+Proof. Theproofusesthepush-forwardofµunderthemapu:S →Sn−1 andthedisintegration
+of µ with respect to that map.
+Define the push-forward measure ν := u µ on Sn−1 by the rule that for every measurable
+#
+Φ:Sn−1 →R,
+(cid:90) (cid:90)
+Φ(u(x))dµ(x)= Φ(ω)dν(ω).
+S Sn−1
+By assumption (55) we obtain
+(cid:90) (cid:90)
+(57) ω⊗ωdν(ω)= u(x)⊗u(x)dµ(x)=I.
+Sn−1 S
+Next apply the measure disintegration theorem to decompose µ along the fibres of u: there
+exists a family of probability (or finite) measures µ supported on the fibres u−1(ω) such
+ωω∈Sn−1
+that for every nonnegative measurable g :S →R
+(cid:90) (cid:90) (cid:16)(cid:90) (cid:17)
+g(x)dµ(x)= g(x)dµ (x) dν(ω).
+ω
+S Sn−1 u−1({ω})
+(We may take the measures µ finite; one can normalize if desired — the argument below is
+ω
+unaffected.)
+Define for ν-almost every ω ∈Sn−1 the function
+(cid:16)(cid:90) (cid:17)
+(58) F (t):=exp logf (t),dµ (x) , t∈R.
+ω x ω
+u−1(ω)
+Bytheintegrabilityassumptions,F iswelldefined(possiblytakingthevalue0)forν-a.e.ω and
+ω
+every t.
+26
+
+[PAGE 27]
+For each fixed y ∈Rn apply the disintegration identity to the function x(cid:55)→logf (⟨y,u(x)⟩):
+x
+(cid:90) (cid:0) (cid:1) (cid:90) (cid:16)(cid:90) (cid:17)
+log f (⟨y,u(x)⟩) ,dµ(x)= logf (⟨y,ω⟩),dµ (x) ,dν(ω)
+x x ω
+S Sn−1 u−1(ω)
+(cid:90)
+(cid:0) (cid:1)
+= log F (⟨y,ω⟩) ,dν(ω).
+ω
+Sn−1
+Hence the left-hand side of (56) can be written as
+(cid:90) (cid:16)(cid:90) (cid:17) (cid:90) (cid:16)(cid:90) (cid:17)
+exp logf (⟨y,u(x)⟩)dµ(x) dy = exp logF (⟨y,ω⟩)dν(ω) dy.
+x ω
+Rn S Rn Sn−1
+Now apply the standard continuous Brascamp–Lieb inequality on the sphere for the measure
+ν (which satisfies the normalization (57)) and the family F :
+ω
+(cid:90) (cid:16)(cid:90) (cid:17) (cid:16)(cid:90) (cid:16)(cid:90) (cid:17) (cid:17)
+(59) exp logF (⟨y,ω⟩),dν(ω) ,dy ≤exp log F (t),dt ,dν(ω) .
+ω ω
+Rn Sn−1 Sn−1 R
+(cid:82)
+It remains to relate F to the integrals of the original f . By definition of F and Jensen’s
+R ω x ω
+inequality applied to the probability measure proportional to µ on the fibre we have for ν-a.e.
+ω
+ω:
+(cid:90) (cid:90) (cid:16)(cid:90) (cid:17) (cid:16)(cid:90) (cid:16)(cid:90) (cid:17) (cid:17)
+F (t)dt= exp logf (t)dµ (x) dt≤exp log f (t)dt dµ (x) .
+ω x ω x ω
+R R u−1({ω}) u−1({ω}) R
+Substituting this bound into (59) yields
+(cid:90) (cid:16)(cid:90) (cid:17) (cid:16)(cid:90) (cid:90) (cid:16)(cid:90) (cid:17) (cid:17)
+exp logF (⟨y,ω⟩)dν(ω) dy ≤exp log f (t)dt dµ (x)dν(ω) .
+ω x ω
+Rn Sn−1 Sn−1 u−1({ω}) R
+Using the disintegration identity once again to recombine the fibre integrals into an integral
+over S gives
+(cid:90) (cid:16)(cid:90) (cid:17) (cid:16)(cid:90) (cid:16)(cid:90) (cid:17) (cid:17)
+exp logf (⟨y,u(x)⟩)dµ(x) dy ≤exp log f (t)dt dµ(x) ,
+x x
+Rn S S R
+which is precisely (56) and completes the proof. □
+Lemma 6.2 (Lewis position). Let (S,σ) be a finite measure space and v : S → Rd measurable
+with
+(cid:90)
+∥v(x)∥pdσ(x)<∞ (1<p<∞).
+2
+S
+Define for A∈L(Rd) the functional
+(cid:16)(cid:90) (cid:17)1/p
+a(A):= ∥Av(x)∥pdσ(x)
+2
+S
+Then there exists an invertible matrix u∈GL(d) such that
+a(u)=1 and a∗(u−1)=d,
+where a∗ is the dual norm on L(Rd) defined by a∗(B)=sup |tr(BTA)|. Moreover, for such
+a(A)≤1
+u the following isotropic identity holds
+(cid:90) 1
+(60) ∥uv(x)∥p−2(uv(x))(uv(x))T dσ(x) = I .
+2 d d
+S
+27
+
+[PAGE 28]
+Proof. Since a is a norm, the existence of u with a(u) = 1 and dual normalization is exactly
+Lewis’s theorem.
+For the other part, define the linear functional
+L(B):=tr(u−TB).
+By the choice a∗(u−1)=d we have
+sup L(A)=a∗(u−1)=d, and L(u)=tr(u−Tu)=tr(I)=d.
+a(A)≤1
+Hence the linear functional L attains its supremum on the unit ball {A : a(A) ≤ 1} at A = u.
+This implies that the matrix 1u−T belongs to the subdifferential of a at u:
+d
+1
+u−T ∈∂a(u).
+d
+If Φ := ap, for p > 1 the map a is Fr´echet differentiable at u and the subdifferential relation
+yields
+1 p
+u−T ∈∂a(u) =⇒ u−T ∈∂Φ(u).
+d d
+For p>1 the subdifferential of Φ is a singleton equal to the gradient, so the above becomes an
+equality of matrices:
+p
+(61) ∇Φ(u) = u−T.
+d
+The derivative of Φ at A in direction H is
+(cid:90)
+DΦ(A)[H]=p ∥Av(x)∥p−2⟨Av(x), Hv(x)⟩dσ(x).
+2
+S
+Writing the inner product as a trace one gets the matrix representation of the gradient
+(cid:90)
+∇Φ(A) = p ∥Av(x)∥p−2(Av(x))v(x)T dσ(x).
+2
+S
+Plugging A=u into the gradient formula and equating with (61) gives
+(cid:90) p
+p ∥uv(x)∥p−2(uv(x))v(x)T dσ(x) = u−T.
+2 d
+S
+Cancel the factor p and transpose both sides:
+(cid:90) 1
+∥uv(x)∥p−2v(x)(uv(x))T dσ(x) = u−1.
+2 d
+S
+Multiply on the left by u and on the right by uT to obtain the symmetric matrix identity
+(cid:90) 1
+∥uv(x)∥p−2(uv(x))(uv(x))T dσ(x) = I ,
+2 d d
+S
+which is precisely the claimed isotropic identity. □
+Even for the case where p=1, the preceding lemma remains valid. However, the requirement
+of an additional non-vanishing constraint, coupled with the resultant divergence in the method
+of proof, necessitates its independent enunciation and demonstration.
+Proposition 6.3. Let (S,σ) be a finite measure space and let v :S →Rd satisfy
+v ∈L1(S;Rd), σ({x: v(x)=0})=0, ess. span{v(x):x∈S}=Rd.
+Define
+(cid:90)
+a(A):= ∥Av(x)∥ dσ(x) (A∈L(Rd)).
+2
+S
+28
+
+[PAGE 29]
+Then there exists an invertible matrix u∈GL(d) such that
+a(u)=1 and a∗(u−1)=d.
+Moreover, if
+uv(x)
+ζ(x):= (defined a.e.)
+∥uv(x)∥
+2
+is the canonical measurable selection, then it satisfies the matrix identity
+1 (cid:90)
+u−T = ζ(x)v(x)T dσ(x),
+d
+S
+and consequently
+(cid:90) (uv(x))⊗(uv(x)) 1
+dσ(x)= I .
+∥uv(x)∥ d d
+S 2
+Proof. As in the above proof, from Lewis theorem we obtain an invertible matrix u ∈ GL(d)
+with a(u)=1 and
+1
+u−T ∈∂a(u).
+d
+Set ρ:Rd →R, ρ(t)=∥t∥ . The subdifferential ∂ρ(t) is defined by
+2
+∂ρ(t)={s∈Rd : ρ(t+h)−ρ(t)≥⟨s,h⟩ for all h∈Rd}.
+We verify the two standard facts:
+(i) If t̸=0 then ρ is differentiable at t and
+(cid:110) t (cid:111)
+∂ρ(t)= .
+∥t∥
+2
+Indeed, the directional derivative at t in direction h equals ⟨t/∥t∥ ,h⟩, so the only possible
+2
+subgradient is t/∥t∥ , and it satisfies the defining inequality.
+2
+(ii) If t=0 then
+∂ρ(0)={s∈Rd : ∥s∥ ≤1}.
+2
+Indeed, if s ∈ ∂ρ(0) then ∥h∥ ≥ ⟨s,h⟩ for all h. Taking h on the unit sphere gives ⟨s,u⟩ ≤ 1
+2
+for all ∥u∥ = 1, hence ∥s∥ ≤ 1. Conversely, if ∥s∥ ≤ 1 then ⟨s,h⟩ ≤ ∥s∥ ∥h∥ ≤ ∥h∥ by
+2 2 2 2 2 2
+Cauchy–Schwarz, so s∈∂ρ(0).
+Since u is invertible and σ({v = 0}) = 0, we have uv(x) ̸= 0 for a.e. x. Hence for a.e. x the set
+∂ρ(uv(x)) is the singleton {uv(x)/∥uv(x)∥ }. Define
+2
+uv(x)
+ζ(x):= for a.e. x.
+∥uv(x)∥
+2
+This ζ is measurable because x(cid:55)→uv(x) is measurable and t(cid:55)→t/∥t∥ is continuous on Rd\{0}
+2
+and ∥ζ(x)∥ =1 a.e.
+2
+The hypothesis 1u−T ∈∂a(u) means that for every matrix H ∈L(Rd)
+d
+(cid:68)1 (cid:69)
+(62) a(u+H)−a(u) ≥ u−T, H .
+d HS
+Fix an arbitrary matrix H ∈L(Rd) and set
+(cid:90)
+ϕ(t):=a(u+tH)= ∥uv(x)+tHv(x)∥ dσ(x), t∈R.
+2
+S
+ϕ(t)−ϕ(0)
+Byconvexitytheone–sidedderivativeϕ′ (0)= lim exists(possibly+∞).Fora.e.x
++ t→0+ t
+the scalar function g (t):=∥uv(x)+tHv(x)∥ is convex in t and its right derivative at 0 equals
+x 2
+g′ (0)= (cid:10) ζ(x), Hv(x) (cid:11) ,
+x+
+29
+
+[PAGE 30]
+because ζ(x) is the unique element of ∂∥ · ∥(uv(x)) for a.e. x. Moreover, since |⟨ζ,Hv⟩| ≤
+∥H∥ ∥v∥ ∈L1 dominated convergence allows passing the derivative inside the integral, hence
+op 2
+(cid:90)
+(63) ϕ′ (0)= (cid:10) ζ(x), Hv(x) (cid:11) dσ(x).
++
+S
+On the other hand, the subgradient inclusion 1u−T ∈∂a(u) implies that for every t>0
+d
+ϕ(t)−ϕ(0) (cid:68)1 (cid:69)
+≥ u−T, H .
+t d HS
+Passing to the limit t→0+ we obtain
+(cid:68)1 (cid:69)
+(64) ϕ′ (0)≥ u−T, H .
++ d HS
+Applying the same reasoning to −H gives
+(cid:68)1 (cid:69)
+(65) ϕ′ (0)≤ u−T, H .
++ d HS
+Combining (64) and (65) yields equality
+(cid:68)1 (cid:69)
+(66) ϕ′ (0)= u−T, H .
++ d HS
+Comparing (63) and (66) we obtain, for every H,
+(cid:68)1 u−T, H (cid:69) = (cid:90) (cid:10) ζ(x), Hv(x) (cid:11) dσ(x).
+d HS S
+Since both sides are continuous linear functionals of H, the above identity implies the matrix
+equality
+1 (cid:90)
+u−T = ζ(x)v(x)T dσ(x).
+d
+S
+If we take the transpose of the matrix identity and conjugate by u:
+1 (cid:90)
+u−1 = v(x)ζ(x)T dσ(x).
+d
+S
+Multiplying on the left by u and on the right by uT gives
+1 (cid:16)(cid:90) (cid:17) (cid:90)
+I =u v(x)ζ(x)T dσ(x) uT = (uv(x))ζ(x)T uT.
+d d
+S S
+uv(x)
+Substituting ζ(x)= yields
+∥uv(x)∥
+2
+1 (cid:90) (uv(x))T (cid:90) (uv(x))(uv(x))T
+I = (uv(x)) dσ(x)= dσ(x),
+d d ∥uv(x)∥ ∥uv(x)∥
+S 2 S 2
+which is the desired isotropic identity. This completes the proof. □
+Remark.
+• Passing the pointwise inequality to the integral is justified because |⟨ζ(x),Hv(x)⟩| ≤
+∥H∥ ∥v(x)∥ and v ∈L1.
+op 2
+• Theuniquenessandmeasurabilityofζ(x)followfromuv(x)̸=0a.e.;ifuv =0onaposi-
+tive–measuresetonemustinterprettheresultasanassertionaboutsomemeasurablese-
+lectionfromtheunitballthere(thesameproofworksbutrequiresameasurable–selection
+remark).
+30
+
+[PAGE 31]
+Department of Mathematics & Applied Mathematics, University of Crete, Voutes Campus, 70013
+Heraklion, Greece
+Email address:silouanb@uoc.gr, dimliako1@gmail.com
+31

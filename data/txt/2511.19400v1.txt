@@ -1,0 +1,2711 @@
+[PAGE 1]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS
+FOR EVOLUTION EQUATIONS
+ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Abstract. WestudytheWignerkernelandtheGabormatrixassociatedwiththepropagators
+ofabroadclassoflinearevolutionequations,includingthecomplexheat,wave,andHermite
+equations. Withintheframeworkoftime-frequencyanalysis,wederiveexplicitexpressionsfor
+the Wigner kernels of Fourier multipliers and establish quantitative decay estimates for the
+correspondingGabormatrices. Theseresultsareobtainedundersymbolregularityconditions
+formulated in the Gelfand-Shilov scale and ensure exponential off-diagonal decay or quasi-
+diagonality of the matrix representation. We believe this approach can be extended to more
+general symbols in the pseudodifferential setting, improving the existing results in terms of
+theirGabormatrixdecay.
+For the complex heat equation, we obtain closed-form formulas exhibiting both dissipative
+andoscillatorybehaviorgovernedrespectivelybytherealandimaginarypartsofthediffusion
+parameter. ThemodulusoftheGabormatrixisshowntodisplayGaussiandecayandtemporal
+spreading consistent with diffusion phenomena. In contrast, the complex Hermite equation is
+analyzed via H¨ormander’s metaplectic semigroup, where the propagator decomposes as the
+product of a real Hermite semigroup and a fractional Fourier transform. In this setting, the
+GabormatrixretainsitsGaussianshapewhileundergoingapurerotationonthetime-frequency
+plane,reflectingthesymplecticstructureoftheunderlyingflow.
+Theanalysisprovidesaunifiedoperator-theoreticandphase-spaceperspectiveonparabolic
+and hyperbolic evolution equations, linking the geometry of their symbols with the sparsity
+and localization properties of their Gabor representations. Explicit formulas are given in a
+formsuitablefornumericalcomputationandvisualizationofphase-spacedynamics.
+1. Introduction
+TheWignerdistribution,introducedbyWignerin1932inthecontextofquantumphysicsasa
+joint quasiprobability distribution for position and momentum with applications to Schr¨odinger-
+type problems [28], has been refined and extended over subsequent decades, leading to general-
+izations such as the cross-Wigner distribution introduced in [24]:
+(cid:90) (cid:16) y(cid:17) (cid:16) y(cid:17)
+W(f,g)(x,ξ)= f x+ g x− e−2πiξ·ydy, (x,ξ)∈R2d, f,g ∈L2(Rd).
+2 2
+Rd
+We write Wf = W(f,f). This era marked a pinnacle for time-frequency representations. Fol-
+lowing Gabor’s seminal work of 1946 [16], the short-time Fourier transform (STFT)
+(cid:90)
+V f(x,ξ)= f(y)g(x−y)e−2πiξ·ydy, (x,ξ)∈R2d, f,g ∈L2(Rd)
+g
+Rd
+2020 Mathematics Subject Classification. 42B37,35B65.
+Key words and phrases. Wignertransform,short-timeFouriertransform,symplecticgroup,metaplecticoper-
+ators,complexheatequation,complexHermiteequation,waveequation.
+1
+5202
+voN
+42
+]PA.htam[
+1v00491.1152:viXra
+
+[PAGE 2]
+2 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+emerged as a powerful tool for decomposing and analyzing signals in the phase-space domain
+using time-frequency shifts
+π(x,ξ)g(y)=e2πiξyg(y−x), (x,ξ)∈R2d, g ∈L2(Rd).
+Withinthisframework,Gabormatrices provideanaturalrepresentationofoperatorswithrespect
+to time-frequency shifts. For a linear continuous operator T :S(Rd)→S′(Rd), g ∈S(Rd)\{0},
+and dual window γ with ⟨g,γ⟩=1, the time-frequency representation of T is
+(cid:90) (cid:90)
+Tf(x)= ⟨Tπ(z)g,π(w)g⟩⟨f,π(z)γ⟩π(w)γdzdw, f ∈S(Rd),
+R2d R2d
+and the coefficients
+(1) h(z,w)=⟨Tπ(z)g,π(w)g⟩=V (Tπ(z)g)(w), z,w ∈R2d,
+g
+definetheso-calledGabormatrixofT,actinganalogouslytomatricesintheEuclideanframework.
+Additional structures on these matrices greatly facilitate the numerical analysis of linear op-
+erators. Sparsity plays a pivotal role, as sparse matrices exhibit lower computational complexity,
+enabling tailored efficient algorithms. The counterpart of sparsity for Gabor matrices is off-
+diagonal decay estimates, such as
+(2)
+|⟨Tπ(z)g,π(w)g⟩|≤Ce−ε|z−w|1/µ
+, C >0, µ>0,
+see [11] and reference there, in particular [10]. In view of (1), Gabor matrices are related to the
+STFT, while a more Wigner distribution-oriented perspective was proposed more recently in [6].
+Following the original idea of Wigner, for a given linear operator T continuous from S(Rd) to
+S′(Rd) there exists an operator K :S(R2d)→S′(R2d) that we may refer to as Wigner operator,
+such that the intertwining relation
+W(Tf,Tg)=KW(f,g), f,g ∈S(Rd)
+holds. The kernel k ∈ S′(R4d) of K is called the Wigner kernel of T and it is therefore
+W
+characterized by
+(cid:90)
+W(Tf,Tg)(z)= k (z,w)W(f,g)(w)dw, f,g ∈S(Rd),
+W
+R2d
+where the integral must be interpreted in the distributional sense. Wigner analysis consists of
+adopting a time-frequency perspective on T, possibly a hyperbolic or a parabolic operator, and
+in obtaining information about Tf directly from W(Tf).
+The Wigner kernel of T and its Gabor matrix are related by
+(3) |⟨Tπ(z)g,π(w)g⟩|2 =k ∗(Wg⊗Wg)(z,w), z,w ∈R2d,
+W
+weaddress[8]forthedetails. Inparticular, bychoosingg asaGaussian, weseethatoff-diagonal
+estimatessuchas(2)correspondtoquasi-diagonalityintheWignerkernelperspective. Recallthat
+a kernel k ∈S′ is quasi-diagonal if k∗Φ, where Φ is a Gaussian, is concentrated on the diagonal
+∆ = {(x,y) : x = y} [18]. Quasi-diagonality is therefore another manifestation of sparsity
+conditionsforoperatorswithinafunctionalframework. Twoaspectspreventpointwiseestimates
+of the Wigner kernel: the fact that the Wigner kernel is generally a tempered distribution and
+the presence of the ghost frequencies, inevitably introduced by the Wigner distribution W(Tf).
+Therefore, the filtering in (3) is not only essential to obtain pointwise estimates for the Wigner
+kernel, but also fundamental in mitigating ghost frequencies.
+When T is a Fourier integral operator (FIO) or the propagator of a Schr¨odinger equation
+with quadratic Hamiltonian and bounded perturbation, off-diagonal decay is generally violated.
+
+[PAGE 3]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 3
+Nevertheless, a similar form of localization can still be established, in which the Gabor matrix is
+concentrated along the graph of the Hamiltonian flow. In general, it is possible to obtain decay
+estimates in the form
+|⟨Tπ(z)g,π(w)g⟩|≤Ce−ε|w−χz|1/µ , z,w ∈R2d,
+for C,ε,µ > 0, where χ denotes a 2d×2d (real) symplectic matrix describing the underlying
+Hamiltonianflow.See[11]withparticularreferenceto[9]. CorrespondingestimatesfortheWigner
+kernel of Schr¨odinger propagators are in [5, 6, 7].
+In this work, addressing the off-diagonal decay (2) and the quasi-diagonality property, we
+considertheWignerkernelandtheGabormatrixofthepropagatorsforthecomplexheatequation
+(cid:40)
+∂ u=γ∆ u t≥0, x∈Rd,
+(4) t x
+u(0,x)=u (x),
+0
+with γ =α+iβ ∈C\{0}, α>0, and for the wave equation
+
+∂ u−∆ u=0 t∈R, x∈Rd,
+ tt x
+(5) u(0,x)=u (x),
+0
+∂
+u(0,x)=u (x).
+t 1
+For both these problems, the propagator can be expressed in terms of a Fourier multiplier with
+symbol σ(t,ξ), ξ ∈Rd. Specifically, for (4),
+(6) σ(t,ξ)=e−4π2γt|ξ|2 , t>0, ξ ∈Rd,
+and for (5), under the assumption u =0,
+0
+sin(2π|ξ|t)
+(7) σ(t,ξ)= , t∈R, ξ ∈Rd\{0}.
+2π|ξ|
+BothsuchsymbolscanbeseenaselementsoftheH¨ormander’sclassS0 (R2d),henceapreliminary
+0,0
+information about the Wigner kernel is provided by [12], and about the Gabor matrix by [11].
+The analysis here will be deeper, addressing the peculiarities of (6), (7) in the framework of
+classes of Fourier multipliers. Namely, in Section 3, we derive general formulas for the Wigner
+kernel and Gabor matrix of operators σ(t,D ) with σ(t,·) ∈ S′(Rd), see Theorem 3.3 and (29)
+x
+below. Motivated by the core examples (6) and (7), we shall introduce in Section 4 the classes of
+symbols σ(ξ) satisfying, for µ≥0, ν >0,
+(8) |∂ασ(ξ)|≤C|α|+1(α!)µe−ε|ξ|1/ν , ξ ∈Rd,
+ξ
+valid for (6) with µ=ν =1/2, and the larger class
+(9) |∂ασ(ξ)|≤C|α|+1(α!)µ, ξ ∈Rd,
+ξ
+valid for (7) with µ = 0, with |ξ| large. For both these classes, we have off-diagonal behavior
+(2) for σ(D ), with the basic remark that, for σ(ξ) satisfying the more restrictive condition (8),
+x
+we obtain an additional regularization with respect to the dual variable, namely for the Gabor
+matrix (see Theorem 4.5, estimate (55)):
+(10) |⟨σ(D
+)π(z)g,π(w)g⟩|≤Ce−ε(|ξ|2+|η|2)ρ/2 e−ε|x−y|1/µ
+,
+x
+z =(x,ξ)∈R2d, w =(y,η)∈R2d. As for the Wigner kernel, it is of the form
+k (z,w)=δ(ξ−η)a(x,ξ,y,η),
+W
+
+[PAGE 4]
+4 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+where a(x,ξ,y,η) under the assumption (8) satisfies the same estimates as in (10), see Remark
+4.2. Astrikingresultisthatinthecaseµ=0in(9)thekernelk (z,w)maypresentsingularities,
+W
+but it is compactly supported near the diagonal |z−w|≤const, see Theorem 4.3.
+Explicit expressions, adapted to numerical computations, for (6), (7) are given in Sections 5
+and 6, representing the core of the paper. For the complex heat equation in Section 5, the Gabor
+matrixiscomputedfirst,withevaluationsintheconstantsintheGaussiandecay(10)anddisplay
+of the temporal spreading, see Proposition 5.3. The Wigner kernel, in the purely parabolic case
+β =0, is given by
+(cid:18) |x−y|2 (cid:19)
+k (x,ξ,y,η)=δ(ξ−η)(8παt)d/2exp − −8π2αt|ξ|2 ,
+W 2αt
+whereas the expression for β ̸=0 exhibits both the dissipative and oscillatory behavior, see (73).
+The analysis of the wave propagator in Section 6 starts with the computation of the Wigner
+kernel. Special attention is devoted to the case d≤3, see Theorem 6.2. For d=1 one obtains
+sin(4π(t−|x−y|)ξ)
+k (x,ξ,y,η)=δ(ξ−η)χ ,
+W |x−y|≤t 4πξ
+with χ characteristic function. Similar expressions are obtained for d = 2,d = 3 in terms of the
+BesselfunctionJ . TheGabormatrixisthencomputed,withparticularattentiontotheclassical
+0
+problem of the lacunas, cf. [1, 2, 3]. Namely, for d = 1, d = 3 the kernel of the propagator of
+the wave equation vanishes in some interior regions. The Wigner transform produces ghost
+frequencies in such lacunas, whereas the Gabor matrix re-establishes the behavior of the kernel
+of the propagator, by exhibiting there a rapid decay.
+Sections 7 and 8 are devoted to the alternative approach provided by the use of complex
+metaplectic operators. Standard metaplectic operators in Mp(d,R) were used in [7] to compute
+theWignerkernelofSchr¨odingerpropagators. Whendealingwiththeparaboliccase,itisnatural
+to refer to operators in Mp (d,C) of H¨ormander [20], quantization of the symplectic matrices in
++
+Sp (d,C), sub-semigroup of the complex symplectic group Sp(d,C).
++
+Recalling the basic facts of the corresponding calculus, we recapture in this setting the results
+of Section 5, and obtain new results in Section 8 for the complex Hermite equation:
+ ∂
+t
+u=(θ+iµ) (cid:0)
+4
+1
+π
+∆−π|x|2(cid:1) u,
+u(0,x)=u (x),
+0
+with θ >0 and µ∈R.
+In terms of metaplectic operators, the Gabor matrix is expressed by Corollary 8.1, and the
+Wigner kernel by Corollary 8.2. The Gabor matrix satisfies global Gaussian estimates, with a
+rotation on the time-frequency plane, reflecting the presence of the parameter µ̸=0.
+WefinallyobservethattheresultsofSections3and4allowapplicationstomoregeneralclasses
+of Cauchy problems for constant-coefficient equations of hyperbolic or parabolic type. Namely,
+the operators are given by
+m
+(cid:88)
+(11) P(∂ ,D )=∂m+ a (D )∂m−k, (t,x)∈R×Rd,
+t x t k x t
+k=1
+where the coefficients a (ξ) are polynomials of arbitrary degree, not necessarily homogeneous.
+k
+Considering the forward Cauchy problem with Schwartz initial data, well-posedness is ensured
+by the forward Hadamard-Petrowsky condition:
+(12) (τ,ζ)∈C×Rd, P(iτ,ζ)=0 ⇒ ℑ(τ)≥−C
+
+[PAGE 5]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 5
+for some C >0.
+Fourier analysis shows that the solution can be written in terms of the fundamental solution
+(13) E(t,x)=F−1 σ(t,ξ),
+ξ→x
+where σ(t,ξ) satisfies an associated ordinary differential equation in the time variable. If P
+satisfies the Hadamard-Petrowsky condition (12), then σ(t,·) ∈ S′(Rd) and we may apply the
+results of Section 3. To meet the results of Section 4, we have to assume stronger conditions on
+P in (11). Namely, in [11, Section 5.2.5] it was observed that
+(14) (τ,ζ)∈C×Cd, P(iτ,ζ)=0 ⇒ ℑ(τ)≥−C(1+|ℑ(ζ)|)r,
+for some r ≥1 and C >0, implies (9) for µ=1−1/r, with a new constant C. The stronger con-
+dition(8), grantingtheestimates(10), issatisfiedbytheso-calledPetrowskyparabolicoperators
+P, see [17] for a detailed study.
+Applications of our methods to general classes of operators are challenging, even though we
+hope the present study will pave the way for future developments.
+Structure of the paper. The paper is organized as follows. In Section 2 we recall the basic
+toolsfromtime-frequencyanalysis,Wignerdistributions,andoperatorkernels. Section3provides
+explicit formulas for the Wigner kernel and the Gabor matrix of a general Fourier multiplier.
+Section 4 focuses on multipliers whose symbols belong to Gelfand-Shilov classes, establishing off-
+diagonal decay for both the Gabor matrix and the Wigner kernel. Sections 5 and 6 contain the
+coreapplications: Section5treatsthecomplexheatequation,givingclosed-formexpressionsand
+sharpGaussiandecayestimates,whileSection6addressesthewaveequationindimensionsd≤3,
+including the analysis of lacunas and ghost frequencies. Finally, Section 7 develops a metaplectic
+approach, recovering the previous results and extending them to the complex Hermite equation.
+2. Preliminaries
+Notations in the sequel are standard. In the case there is no ambiguity, we write y2 for |y|2,
+y ∈ Rd, and xy for the scalar product x·y, x,y ∈ Rd. As usual, ⟨y⟩ = (1+y2)1/2. Notations
+for time-frequency analysis, already used in the Introduction, and for matrix calculus are the
+following.
+Given z =(x,ξ)∈R2d, the related time-frequency shift acting on a function or distribution f
+on Rd are defined by
+π(z)f(t)=M T f(t)=e2πiξtf(t−x), t∈Rd.
+ξ x
+We adopt the unitary Fourier transform
+(cid:90) (cid:90)
+f(cid:98)(ξ)= f(x)e−2πix·ξdx, f(x)= f(cid:98)(ξ)e2πix·ξdξ, f ∈S(Rd).
+Rd Rd
+If F is either R of C, we denote by Fd×d the set of d×d matrices with coefficients in F, by
+GL(d,F) the group of d×d invertible matrices with coefficients in F, and by Sym(d,F) the set of
+d×dsymmetricmatriceswithcoefficientsinF,thatisQ⊤ =Q. IfQ∈Sym(d,R),wewriteQ≥0
+(resp, Q≤0) if Q is positive semi-definite (resp. negative semi-definite). For S ,S ∈C2d×2d,
+1 2
+ 
+A B
+S
+j
+= j j , A
+j
+,B
+j
+,C
+j
+,D
+j
+∈Cd×d, j =1,2,
+C D
+j j
+
+[PAGE 6]
+6 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+we define
+ 
+A O B O
+1 1
+ 
+ O A O B 
+ 2 2 
+S
+1
+⊗S
+2
+:= ,
+ C O D O 
+ 1 1 
+ 
+O C O D
+2 2
+where O = O is the d×d null matrix. Similarly, we write I = I , the d×d identity matrix.
+d d
+Finally, if f and g are functions on Rd, f ⊗g(x,y)=f(x)g(y).
+2.1. Symplectic analysis. Recall the standard symplectic matrix
+ 
+O I
+(15) J = .
+−I O
+A matrix S ∈ R2d×2d is symplectic if S⊤JS = J. We denote by Sp(d,R) the group of 2d×2d
+symplectic matrices. The symplectic group is generated by J and by matrices in the form
+ 
+E−1 O
+(16) D
+E
+= ,
+O E⊤
+where E ∈GL(d,R) and
+ 
+I O
+(17) V
+Q
+= ,
+Q I
+where Q∈Sym(d,R).
+The metaplectic group Mp(d,R) is the double cover of Sp(d,R). Moreover, the covering πMp :
+Mp(d,R) → Sp(d,R) is a group homomorphism with kernel {±id }. The metaplectic group is
+L2
+generated by the operators
+Ff =i−d/2fˆ,
+(18) T f(x)=im|det(E)|1/2f(Ex), E ∈GL(d,R),
+E
+p f(x)=Φ (x)f(x), Q∈Sym(d,R),
+Q Q
+f ∈ L2(Rd), where m = argdet(E) and Φ (x) = eiπQx·x is a chirp. With an abuse of notation,
+Q
+for the rest of this work, we will denote Ff =fˆ.
+2.2. Tools from operator theory.
+Definition 2.1. Consider f,g ∈L2(Rd). The cross-Wigner distribution W(f,g) is
+(cid:90) (cid:16) y(cid:17) (cid:16) y(cid:17)
+(19) W(f,g)(x,ξ)= f x+ g x− e−2πiyξdy.
+2 2
+Rd
+If f = g we write Wf := W(f,f), the so-called Wigner distribution of f. For a thorough study
+of this distribution we refer to [14].
+
+[PAGE 7]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 7
+Lemma 2.2 (Covariance property; see, e.g., Corollary 217 in [13]). Let S(cid:98) ∈ Mp(d,R), and let
+S = πMp(S(cid:98)) denote the projection of S(cid:98) on Sp(d,R). Then, for any u ∈ S(Rd), the Wigner
+distribution of S(cid:98)u satisfies
+W(S(cid:98)u)(x,ξ)=Wu (cid:0) S−1(x,ξ) (cid:1) , (x,ξ)∈R2d.
+The Schwartz kernel of a continuous and linear operator T : S(Rd) → S′(Rd) is the (unique)
+tempered distribution k ∈S′(R2d) such that:
+T
+(20) ⟨Tf,g⟩=⟨k ,g⊗f¯⟩, f,g ∈S(Rd).
+T
+The Schwartz kernel of a (Kohn-Nirenberg) pseudodifferential operator
+(cid:90)
+σ(x,D)f(x)= fˆ(η)e2πix·ησ(x,η)dη
+Rd
+is given by:
+k (x,y)=F−1σ(x,x−y),
+T 2
+where F is the partial Fourier transform with respect to the second d variables:
+2
+(cid:90)
+(21) F F(x,ξ)= F(x,y)e−2πiy·ξdy, F ∈S(R2d).
+2
+Rd
+In particular, if σ(x,D) is a Fourier multiplier
+σ(x,D)f(x)=F−1(σfˆ)(x)=(E∗f)(x),
+where E =F−1σ, we obtain k (x,y)=F−1σ(x−y)=E(x−y).
+T
+Definition 2.3. The Bessel function J of the first kind of order zero, is defined by the power
+0
+series
+(cid:88) ∞ (−1)m (cid:16)z(cid:17)2m
+(22) J (z)= .
+0 (m!)2 2
+m=0
+Equivalently, J is defined by the integral representation
+0
+1 (cid:90) 2π
+J (z)= eizcosθdθ.
+0 2π
+0
+It satisfies J (0) = 1 and arises naturally as the Fourier transform of the uniform measure on a
+0
+circle.
+We will use the following classical lemma [15, Appendix A], valid for ℜρ>0.
+Lemma 2.4 (Gaussian integral). For ρ∈C with ℜρ>0 and c∈Cd,
+(cid:90) exp (cid:0) −2πρ|ξ|2+2πc·ξ (cid:1) dξ =(2ρ)−d/2 exp (cid:16) π c·c (cid:17) ,
+2ρ
+Rd
+where we denote c·c= (cid:80)d c2, c=(c ,...,c )∈Cd.
+k=1 k 1 d
+We now exhibit a characterization of smooth symbols σ ∈ C∞(R2d) for a (Weyl) pseudodiffe-
+rential operator
+(cid:90) (cid:16)x+y (cid:17)
+Op (σ)f(x)= f(y)σ ,ξ e2πi(x−y)·ξdydξ, f ∈S(Rd),
+w 2
+R2d
+in terms of the continuous Gabor matrix, see Theorem 5.2.10 in [11], and [9, 10].
+
+[PAGE 8]
+8 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Definition 2.5. For 0≤µ<∞, and 0≤ν ≤∞, we write f ∈Sµ(Rd) if f ∈C∞(Rd) and, for
+ν
+every α∈Nd,
+(23) (cid:12) (cid:12)∂αf(ξ) (cid:12) (cid:12)≤C|α|+1(α!)µe−ε|ξ|1/ν , ξ ∈Rd,
+ξ
+for positive constants C and ε. For ν =∞ we understand 1/ν =0 and ε=0.
+In what follows, if v : R2d → R is a sub-multiplicative weight, i.e., v(z +w) ≤ v(z)v(w),
+≥0
+z,w ∈ R2d, we write m ∈ M (R2d) if m : R2d → R satisfies m(z+w) ≲ m(z)v(w) for every
+v ≥0
+z,w ∈R2d.
+Theorem 2.6. Let µ ≥ 1/2, and m ∈ M (R2d). Assume g ∈ Sµ(Rd) and the following growth
+v µ
+condition on the weight v:
+v(z)≲eε|z|1/µ , z ∈R2d,
+for every ε>0. Then the following properties are equivalent for σ ∈C∞(R2d):
+(i) The symbol σ satisfies
+|∂ασ(z)|≲m(z)C|α|(α!)µ, ∀z ∈R2d, ∀α∈N2d.
+(ii) There exists ε>0 such that
+(cid:18) (cid:19)
+w+z 1
+(24) |⟨Op (σ)π(z)g,π(w)g⟩|≲m e−ε|w−z|µ, ∀z,w ∈R2d.
+w 2
+The Theorem above applies to Fourier multipliers Op (σ) = σ(D ), since they coincide with
+w x
+their Weyl form, see [11, Theorem 5.2.10] for the proof. The following estimate will be used in
+the next section.
+Lemma 2.7. If 0 < ν < ∞, µ ≥ 1/2, for every ε ,ε > 0, there exist C > 0 and ε > 0 such
+1 2 3
+that
+(25) e−ε1|ξ+η|1/ν e−ε2|ξ−η|1/µ ≤Ce−ε3(|ξ|2+|η|2)ρ/2 , ξ,η ∈Rd,
+(cid:16) (cid:17)
+with ρ=min 1, 1 .
+ν µ
+Proof. Without loss of generality, assume 1 ≤ 1 (the case 1 > 1 is symmetric by swapping ν
+ν µ ν µ
+and µ). Thus, ρ= 1.
+ν
+(cid:112)
+Step 1: Compact Case (Bounded Norms). Let r = |ξ|2+|η|2. For r ≤1, the left-hand side
+is continuous and bounded above by 1 (since the exponents are non-positive). The right-hand
+side is at least e−ε3 for some small ε
+3
+>0. Let
+M
+=supe−ε1|ξ+η|1/ν−ε2|ξ−η|1/µ
+,
+r≤1
+then choose C ≥Meε3 to ensure the inequality holds for r ≤1.
+Step 2: Large Norms. For r > 1, normalize by setting ξˆ= ξ/r, ηˆ = η/r, so |ξˆ|2 +|ηˆ|2 = 1.
+The left-hand side of (25) becomes:
+e−ε1r1/ν|ξˆ+ηˆ|1/ν−ε2r1/µ|ξˆ−ηˆ|1/µ
+.
+The inequality is equivalent to:
+−ε r1/ν|ξˆ+ηˆ|1/ν −ε r1/µ|ξˆ−ηˆ|1/µ ≤logC−ε rρ =logC−ε r1/ν,
+1 2 3 3
+or, by rearranging,
+logC
+ε |ξˆ+ηˆ|1/ν +ε r1/µ−1/ν|ξˆ−ηˆ|1/µ ≥ε − .
+1 2 3 r1/ν
+
+[PAGE 9]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 9
+Since r >1 and 1/µ−1/ν ≥0, r1/µ−1/ν ≥1. The term −logC/r1/ν is bounded below for r >1,
+so we need the left side to be bounded below by a positive constant for large r, adjusted by C.
+Step 3: Critical Directions. The inequality is tightest where the left-hand side exponent is
+least negative, i.e., where ε |ξˆ+ηˆ|1/ν +ε r1/µ−1/ν|ξˆ−ηˆ|1/µ is minimized.
+1 2
+√
+• Critical direction for 1/ν: This occurs when |ξˆ−ηˆ|=0 (so ηˆ=ξˆ, and |ξˆ|=|ηˆ|=1/ 2).
+√
+Then |ξˆ+ηˆ|= 2, and the left side becomes:
+√
+ε ( 2)1/ν +ε r1/µ−1/ν ·0=ε 21/(2ν).
+1 2 1
+This is constant, so:
+logC
+ε 21/(2ν) ≥ε − .
+1 3 r1/ν
+We choose ε =ε 21/(2ν)/2>0, and adjust C for the remainder.
+3 1 √
+• Other direction (|ξˆ+ηˆ|=0): Here ηˆ=−ξˆ, |ξˆ−ηˆ|= 2, and the left side is:
+√
+ε ·0+ε r1/µ−1/ν( 2)1/µ =ε 21/(2µ)r1/µ−1/ν.
+1 2 2
+Since 1/µ−1/ν ≥0, this is at least ε 21/(2µ) (or grows with r), exceeding ε for large r.
+2 3
+• Intermediate directions: Both terms are positive, so the sum is larger, making the left-
+hand side exponent more negative, favoring the inequality.
+Step 4: General Case and Constants. If 1/ν > 1/µ, swap roles: ρ = 1/µ, and ε ≤ ε 21/(2µ).
+3 2
+In general, it is enough to define:
+1 (cid:16) (cid:17)
+ε = min ε 21/(2ν),ε 21/(2µ)
+3 2 1 2
+and choose C sufficiently large to handle the compact case and any finite r where the inequality
+might be tightest. This completes the proof.
+3. Wigner kernel and Gabor matrix of the Fourier Multiplier σ(t,D )
+x
+In this section we will exhibit the explicit expression for the Wigner kernel of the Fourier
+multiplier σ(t,D ) defined by
+x
+(26) σ(t,D )f(x) = (E(t,·)∗f)(x), f ∈S(Rd).
+x
+We start with the general definition of Wigner kernel.
+Definition 3.1. Given a continuous linear operator T : S(Rd) → S′(Rd), the Wigner operator
+associated to T is the linear operator K :S(R2d)→S′(R2d) such that
+KW(f,g):=W(Tf,Tg), f,g ∈S(Rd).
+Its Schwartz kernel k is called the Wigner kernel of T:
+W
+(cid:90)
+(27) KW(f,g)(z)= k (z,w)W(f,g)(w)dw, z ∈R2d, f,g ∈S(Rd).
+W
+R2d
+Such an operator K (resp. Wigner kernel k ) exists and is unique, as proved in Theorem 3.3
+W
+of [6]:
+Theorem 3.2. Let T : S(Rd) → S′(Rd) be continuous and linear. Let k ∈ S′(R2d) be its
+T
+Schwartz kernel, defined as in (20). Then,
+(28) k (x,ξ,y,η)=Wk (x,y,ξ,−η)
+W T
+is the unique tempered distribution satisfying (27).
+
+[PAGE 10]
+10 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+For any fixed t∈R, define for short T =σ(t,D ). Then,
+t x
+T(cid:100)t f(ξ)=σ(t,ξ)f(cid:98)(ξ), σ(t,ξ)∈S′(Rd
+ξ
+), f ∈S(Rd).
+Theorem 3.3. The Wigner kernel of the Fourier multiplier T =σ(t,D ) is given by
+t x
+(29) k (x,ξ,y,η)=δ(ξ−η)W(σ(t,·))(ξ,y−x)=δ(ξ−η)W(E(t,·))(x−y,ξ),
+W
+where σ(t,·)∈S′(Rd) is the multiplier symbol and E(t,·)∈S′(Rd) is defined in (13).
+Proof. Using
+W(f,g)(x,ξ)=W(fˆ,gˆ)(ξ,−x)
+(see, e.g., [11, Formula (1.84)]), we can write
+(cid:90)
+W(f,g)(x,ξ)= f(cid:98) (cid:0) ξ+ η
+2
+(cid:1) g
+(cid:98)
+(cid:0) ξ− η
+2
+(cid:1) e2πix·ηdη, f,g ∈S(Rd).
+Rd
+Hence
+(cid:90)
+W(T
+t
+f,T
+t
+g)(x,ξ)= σ (cid:0) t,ξ+ η
+2
+(cid:1) σ (cid:0) t,ξ− η
+2
+(cid:1) f(cid:98) (cid:0) ξ+ η
+2
+(cid:1) g
+(cid:98)
+(cid:0) ξ− η
+2
+(cid:1) e2πix·ηdη.
+Rd
+Thus, if
+M (ξ,η)=σ
+(cid:0)
+t,ξ+
+η(cid:1)
+σ
+(cid:0)
+t,ξ−
+η(cid:1)
+,
+t 2 2
+then
+W(T
+t
+f,T
+t
+g)(x,ξ)=F
+η
+−
+→
+1
+x
+(cid:16) M
+t
+(ξ,η)f(cid:98) (cid:0) ξ+ η
+2
+(cid:1) g
+(cid:98)
+(cid:0) ξ− η
+2
+(cid:1)(cid:17)
+=F
+η
+−
+→
+1
+x
+(M
+t
+(ξ,η))∗F
+η
+−
+→
+1
+x
+(cid:16) f(cid:98) (cid:0) ξ+ η
+2
+(cid:1) g
+(cid:98)
+(cid:0) ξ− η
+2
+(cid:1)(cid:17)
+(cid:90) (cid:18)(cid:90) (cid:19)
+= e2πi(x−y)sM (ξ,s)ds W(f,g)(y,ξ)dy
+t
+Rd Rd
+(cid:90)
+= κ (ξ,x−y)W(f,g)(y,ξ)dy
+t
+Rd
+where we set
+(cid:90)
+(30) κ (ξ,s):= e2πis·νM (ξ,ν)dν.
+t t
+Rd
+Let us compute κ (ξ,s) explicitly. We have
+t
+(cid:90) (cid:90)
+κ (ξ,s)= e2πis·νM (ξ,ν)dν = e2πis·νσ (cid:0) t,ξ+ ν(cid:1) σ (cid:0) t,ξ− ν(cid:1) dν =W(σ(t,·))(ξ,−s),
+t t 2 2
+Rd Rd
+by the definition of the Wigner distribution in (19). This proves the first identity in (29). Since
+W(σ(t,·))(ξ,−s)=W(E(t,·))(s,ξ) we obtain the second identity.
+Remark 3.4. The Wigner kernel of the Fourier multiplier above could be inferred also from
+Theorem 3.2. Namely, using (28), it boils down to computing the Wigner distribution of the
+Schwartz kernel k (x,y)=E(t,x−y). In detail, we compute
+T,t
+(cid:90) (cid:0) (cid:1)
+W(k
+T,t
+)(x,ξ,y,η)= E (cid:0) t,x−ξ+ v1−
+2
+v2 (cid:1) E (cid:0) t,x−ξ− v1−
+2
+v2 (cid:1) e−2πi y·v1+η·v2 dv
+1
+dv
+2
+.
+R2d
+Set
+s=(v −v )/2, l=v , v =2s+l, v =l,
+1 2 2 1 2
+
+[PAGE 11]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 11
+so that dv dv =2ddsdl. Then
+1 2
+(cid:90) (cid:90) (cid:0) (cid:1)
+W(k )(x,ξ,y,η)=2d E(t,x−ξ+s) E(t,x−ξ−s)e−2πi 2y·s+(y+η)·l dsdl
+T,t
+Rd Rd
+(cid:18)(cid:90) (cid:19)(cid:18)(cid:90) (cid:19)
+=2d e−2πi(y+η)·ldl E(t,x−ξ+s) E(t,x−ξ−s)e−4πiy·sds .
+Rd Rd
+The first integral gives a Dirac delta
+(cid:90)
+e−2πi(y−η)·ldl=δ(y+η).
+Rd
+Hence
+(cid:90)
+W(k )(x,ξ,y,η)=2dδ(y+η) E(t,x−ξ+s) E(t,x−ξ−s)e−4πiy·sds.
+T,t
+Rd
+Now set u=2s, so that du=2dds. The factor 2d cancels, and we obtain
+(cid:90)
+W(k )(x,ξ,y,η)=δ(y+η) E (cid:0) t,x−ξ+ u(cid:1) E (cid:0) t,x−ξ− u(cid:1) e−2πiy·udu.
+T,t 2 2
+Rd
+By definition, the integral is exactly the Wigner distribution of E(t,·):
+(cid:90)
+W(E(t,·))(x−ξ,y)= E (cid:0) t,x−ξ+ u(cid:1) E (cid:0) t,x−ξ− u(cid:1) e−2πiy·udu.
+2 2
+Rd
+Therefore, the final result is
+W(k )(x,ξ,y,η)=δ(y+η)W(E(t,·))(x−ξ,y).
+T,t
+Using (28), we obtain
+k (x,ξ,y,η)=W(k )(x,y,ξ,−η)=δ(ξ−η)W(E(t,·))(x−y,ξ).
+W T,t
+Inthenextsections,weshallcomputealsotheGabormatrixoftheFouriermultiplierσ(t,D )
+x
+in (26), with σ ∈ S′(Rd), where the Gabor matrix is defined in (1) in the Introduction. We fix
+now the window g(t)=e−π|t|2, t∈Rd, so that h∈S′(R4d)∩C∞(R4d). From (3) we can write
+(31) |h(z,w)|2 =(k ∗Φ)(z,w), z =(x,ξ),w =(y,η)∈R2d,
+W
+where
+(32)
+Φ(z,w)=(Wg⊗Wg)(z,w)=2de−2π(|z|2+|w|2).
+Combining (31) with Theorem 3.2 and using the symmetric properties of Φ, we deduce
+(33) |h(z,w)|2 =(Wk ∗Φ)(x,y,ξ,−η),
+T
+whereasbeforek ∈S′(R2d)istheSchwartzkernelofT. Inthesequelweshallusethefollowing
+T
+result to compute |h(z,w)|.
+Proposition 3.5. Let T : S(Rd) → S′(Rd) be a linear and continuous map, k be its Schwartz
+T
+kernel, then
+(34) |h(z,w)|=|V k (x,y,ξ,−η)|, z =(x,ξ),w =(y,η)∈R2d,
+Ψ T
+where V is the short-time Fourier transform with the window
+Ψ
+(35)
+Ψ(x,y)=e−π(x2+y2).
+
+[PAGE 12]
+12 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Assume further T =σ(D) with σ ∈S′(Rd), E =F−1σ ∈S′(Rd), then
+(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12)
+(36) |h(z,w)|=(cid:12) H(x,y,ξ,η,r)E(r)dt(cid:12),
+(cid:12) Rd (cid:12)
+where H ∈S(Rd) with
+r
+(37) |H(x,y,ξ,η,r)|=2−d/2exp (cid:16) − π (cid:0) (ξ−η)2+(x−y−r)2(cid:1)(cid:17) .
+2
+In the proof, we shall use the following well-known identities, see [11].
+Lemma 3.6. With Φ as in (32) and Ψ as in (35) we have
+Wf ∗Φ=|V f|2
+Ψ
+for every f ∈S′.
+Lemma 3.7. Taking as before g(t)=e−π|t|2, t∈Rd, we have
+(cid:16) π (cid:17)
+|⟨π(z)g,π(w)g⟩|=2−d/2exp − (w−z)2 , z,w ∈R2d.
+2
+Proof of Proposition 3.5. From (33), taking f =k ∈S′(R2d) in Lemma 3.6, we have
+T
+|h(z,w)|2 =|Wk ∗Φ(x,y,ξ,−η)|=|V k (x,y,ξ,−η)|2
+T Ψ T
+and (34) is proven. Assuming further T =σ(D) we have k (x,y)=E(x−y), hence
+T
+(cid:12)(cid:90) (cid:12)
+|V Ψ k T (x,y,ξ,−η)|= (cid:12) (cid:12) exp (cid:0) −π[(λ−x)2+(µ−y)2] (cid:1) E(λ−µ)e−2πi(λξ−µη)dλdµ (cid:12) (cid:12).
+(cid:12) R2d (cid:12)
+Setting r =λ−µ, dλ=dr, and using (34), we obtain
+(cid:12)(cid:90) (cid:12)
+(cid:12) (cid:12)
+|h(z,w)|=(cid:12) H(x,y,ξ,η,r)E(r)dr(cid:12),
+(cid:12) Rd (cid:12)
+where, for g(t)=e−π|t|2, t∈Rd, as before,
+H(x,y,ξ,η,r)=e−2πirξ⟨π(y,η)g,π(x−r,ξ)g⟩.
+By applying Lemma 3.7, we then obtain (37), thereby concluding the proof.
+Remark 3.8. Under more precise information on E, we may deduce estimates for h(z,w). In
+particular, if E(r)dr is a positive Borel measure, then from (36) and (37), we obtain
+(cid:90) (cid:16) π (cid:17)(cid:90) (cid:16) π (cid:17)
+|h(z,w)|≤ |H(x,y,ξ,η,r)|E(r)dr ≤2−d/2exp − (ξ−η)2 exp − (x−y−r)2 E(r)dr
+2 2
+Rd Rd
+(cid:16) π (cid:17)(cid:16) (cid:16) π (cid:17) (cid:17)
+=2−d/2exp − (ξ−η)2 exp − (·)2 ∗E (x−y).
+2 2
+
+[PAGE 13]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 13
+4. Fourier multipliers with symbols in Gelfand-Shilov classes
+Omittingforsimplicityt-dependenceweshallnowconsider(29)undermorepreciseinformation
+on the symbol σ, in the framework of the Gelfand-Shilov classes Sµ(R2d) defined in (23). As a
+ν
+preliminary step, assume
+|σ(ξ)|≤C, ξ ∈Rd,
+for some C >0, that is σ ∈L∞(Rd). Then, from (29) we have
+(38) k (z,w)=δ(ξ−η)a(x−y,ξ), z =(x,ξ), w =(y,η),
+W
+where
+(39) a(s,ξ)=Wσ(ξ,s)=F−1 b(ξ,s),
+r→s
+with
+b(ξ,r)=σ(ξ+r/2)σ(ξ−r/2),
+satisfying
+(40) |b(ξ,r)|≤C2, ξ,r ∈Rd.
+From (39) we have that a(x−y,ξ) is the kernel of a Fourier multiplier acting on the x-variables,
+depending on the parameter ξ ∈ Rd, with L2-norm bounded uniformly by C2, in view of (40).
+Approaching further the case of the propagators of heat and wave equations, we may consider
+the symbols σ(ξ) satisfying for every α∈Nd
+|∂ασ(ξ)|≤C , ξ ∈Rd.
+α
+By applying Theorem 1.3 and Theorem 1.4 in [12], we have that for every integer N ≥ 0, the
+kernel (39) can be written as
+a(x−y,ξ)=⟨x−y⟩−Na (x−y,ξ),
+N
+where a (x−y,ξ) is again the kernel of an L2-bounded convolution operator in the x-variables.
+N
+We want to give more precise information on a(x−y,ξ) for symbols σ as in (23). We first
+limit our attention to the relevant cases (µ,ν)=(1/2,1/2), (µ,ν)=(0,∞).
+Theorem 4.1. Let σ satisfy (23) with µ=ν =1/2, i.e., σ ∈S1/2(Rd). Then, the Wigner kernel
+1/2
+of σ(D ) is given by
+x
+(41) k (z,w)=δ(ξ−η)a(x−y,ξ), z =(x,ξ), w =(y,η)∈R2d,
+W
+where a∈C∞(R2d) satisfies
+(42)
+|a(s,ξ)|≤Ce−ε|ξ|2 e−ε|s|2
+,
+for some C >0 and ε>0.
+Proof. According to (39),
+a(s,ξ)=Wσ(ξ,s).
+Since σ ∈ S1/2(Rd), then Wσ ∈ S1/2(R2d), see for example [25]. In particular, for some ε > 0
+1/2 1/2
+and C >0,
+|Wσ(ξ,s)|≤Ce−ε(|ξ|2+|s|2), ξ ∈Rd, s∈Rd.
+Hence, we obtain (42).
+
+[PAGE 14]
+14 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Remark 4.2. In view of the product by δ(ξ−η) we may re-write (41) and (42) as
+k (z,w)=δ(ξ−η)a˜(x,ξ,y,η), z =(x,ξ), w =(y,η),
+W
+with
+|a˜(x,ξ,y,η)|≤Ce− 2 ε(|ξ|2+|η|2)e−ε|x−y|2 .
+Theorem 4.3. Assume µ=0 and ν =∞ in (23), that is for every α∈Nd
+(43) |∂ασ(ξ)|≤C|α|+1, ξ ∈Rd,
+ξ
+for some constant C >0. Then, the Wigner kernel of σ(D ) is given by
+x
+(44) k (z,w)=δ(ξ−η)χ a(x−y,ξ),
+W {|x−y|≤T}
+where χ is the characteristic function of the region {(x,y) ∈ R2d : |x−y| ≤ T}, with
+{|x−y|≤T}
+T >0 depending on C in (43) and a(x−y,ξ) defined as before, cf. (38) and (39).
+Proof. In view of (39), the identity (44) amounts to prove that
+a(s,ξ)=F−1 b(ξ,s),
+r→s
+with
+b(ξ,r)=σ(ξ+r/2)σ(ξ−r/2)
+supported in the region |s| ≤ T for a constant T independent of ξ. To this end, we begin by
+observing that under the assumption (43), for a new constant C >0,
+(45) |∂αb(ξ,r)|≤C|α|+1, ξ,r ∈Rd.
+r
+Hence, b(ξ,r) extends to an entire function with respect to r
+(cid:88)∂βb(ξ,0)
+F(ξ,ζ)= ζβ, ξ ∈Rd, ζ =r+iv ∈Cd.
+β!
+β
+We now evaluate F(ξ,r+iv) by Taylor expanding at the point r ∈Rd:
+(cid:88)∂βb(ξ,r)
+F(ξ,r+iv)= (iv)β
+β!
+β
+and from (45) it follows
+(46) |F(ξ,r+iv)|≤C eC2|v|,
+1
+with constants C ,C depending only on C in (45). We then apply the Theorem of Paley-
+1 2
+Wiener-Schwartz,see[19,Theorem7.3.1]. From(46),wehavethatF(ξ,ζ)istheFourier-Laplace
+transform of a distribution with compact support in {|s|≤T}, with T depending on C in (46),
+2
+hence T is independent of the parameter ξ. This concludes the proof.
+About possible extensions of Theorems 4.1 and 4.3 to symbols σ(ξ) satisfying the general
+estimates (23) we note that a version of Theorem 4.1 can be easily proven under the assumption
+µ = ν > 1/2 by using Teofanov’s results in [25]. We provide here the following counterpart of
+Theorem 4.3 in the case µ>0.
+
+[PAGE 15]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 15
+Theorem 4.4. Let σ satisfy (23) with µ>0, ν =∞, i.e.,
+(47) |∂α(ξ)|≤C|α|+1(α!)µ, ξ ∈Rd.
+ξ
+Then, the Wigner kernel of σ(D ) is given by
+x
+k (z,w)=δ(ξ−η)a (x−y)a (x−y,ξ), z =(x,ξ), w =(y,η),
+W 1 2
+where a ∈C∞(Rd) satisfies
+1
+(48) |a
+(s)|≤Ce−ε|s|1/µ
+1
+for some C >0, ε>0, and a (x−y,ξ) is the kernel of a bounded convolution operator
+2
+(cid:13)(cid:90) (cid:13)
+(cid:13) a (x−y,ξ)g(y)dy(cid:13) ≤C∥g∥ , g ∈L2(Rd),
+(cid:13) 2 (cid:13) 2
+Rd 2
+with C independent of ξ. We address the proof below for the expression of a .
+2
+Proof. Using again (29) we write
+k (z,w)=δ(ξ−η)F−1 b(ξ,x−y),
+W r→x−y
+where now, for a new constant C >0,
+(49) |∂α∂βb(ξ,r)|≤C|α|+|β|+1(α!β!)µ,
+ξ r
+in view of standard estimates on factorials, from (47). Integrating by parts, we have for N ≥0,
+(cid:90)
+(50) |x−y|2Na(x−y,ξ)= e2πi(x−y)rb (ξ,r)dr,
+N
+Rd
+with
+1
+(51) b (ξ,r)= ∆Nb(ξ,r).
+N (2π)2Nd r
+In view of (49),
+(52) |∂α∂βb (ξ,r)|≤C2N+|α|+|β|+1((2N)!α!β!)µ.
+ξ r N
+Define now for ε>0
+(cid:88) ∞ |s|2N
+(53) h(s)= ε2N , s∈Rd.
+((2N)!)µ
+N=0
+We have h∈C∞(Rd) and for a new constant ε>0,
+h(s)∼eε|s|1/µ
+(|s|→∞),
+here ∼ denotes the usual asymptotic equivalence, see for example the proof of Proposition 5.2.4
+in [11]. We set
+1
+a (s)=
+∼e−ε|s|1/µ
+.
+1 h(s)
+We have from (50), (51) and (53),
+(cid:90)
+h(x−y)a(x−y,ξ)= e2πi(x−y)r˜b(ξ,r)dr
+Rd
+with
+˜b(ξ,r)= (cid:88) ∞ ε2N b (ξ,r).
+((2N)!)µ N
+n=0
+
+[PAGE 16]
+16 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+If ε > 0 is chosen sufficiently small, the series is uniformly convergent and ˜b ∈ L∞(Rd ×Rd).
+ξ r
+More precisely, for all α,β we have from (52),
+|∂α∂β˜b(ξ,r)|≤C|α|+|β|+1(α!β!)µ.
+x r
+To sum up,
+a(x−y,ξ)=a (s)a (x−y,ξ),
+1 2
+with
+(cid:90)
+a (x−y,ξ)= e2πi(x−y)r˜b(ξ,r)dr
+2
+Rd
+kernel of a bounded convolution operator, as required.
+LetuspasstothestudyoftheGabormatrixforGelfand-Shilovsymbols. Thefollowingresult
+is an easy application of Lemma 2.7.
+Theorem 4.5. Consider the Gabor matrix of the multiplier σ(D ), with symbol σ satisfying
+x
+(23), i.e., σ ∈ Sµ(Rd), with µ,ν ≥ 1/2, and window g ∈ S1/2(Rd). For new constants C and ε,
+ν 1/2
+if ν =∞ we have the estimate
+(54) |⟨σ(D )π(z)g,
+π(w)g⟩|≤Ce−ε|w−z|1/µ
+,
+x
+with z =(x,ξ), w =(y,η)∈R2d. If 1/2≤ν <∞, we obtain
+(55) |⟨σ(D )π(z)g,
+π(w)g⟩|≤Ce−ε(|ξ|2+|η|2)ρ/2 e−ε|x−y|1/µ
+,
+x
+(cid:16) (cid:17)
+with ρ=min 1, 1 .
+ν µ
+Proof. The first part follows from formula (24) with weight m = const. The second follows by
+fixing in (24) the weight m(ξ)=e−ε1|ξ|1/ν and using Lemma 2.7.
+Relevantmodelexamplesfortheprecedingresultsarethet-dependentsymbolsσ(t,·)∈Sµ(Rd)
+ν
+of the propagators (6) and (7), namely:
+(i) The wave equation: σ(ξ) is given by
+sin(2π|ξ|t)
+σ(t,ξ)= , t∈R, ξ ∈Rd\{0},
+2π|ξ|
+with µ=0, ν =∞. In fact, for a constant C >0 depending on t,
+|∂ασ(ξ)|≤C|α|+1, ξ ∈Rd.
+ξ
+(ii) The complex heat equation:
+σ(t,ξ)=e−4π2γtξ2 , t>0, ξ ∈Rd,
+with γ ∈C, ℜγ >0, µ= 1, ν = 1.
+2 2
+In fact, the Gaussian is in the Gelfand-Shilov class S1/2(Rd), cf., e.g., [26, 27].
+1/2
+Finally, we compare the estimates in Theorem 4.1, Theorem 4.3, Theorem 4.4 for the Wigner
+kernel with those in Theorem 4.5 for the Gabor matrix. Generally speaking, the asymptotic
+off-diagonaldecayoftheWignerkernelisstronger,attheexpenseofalossofsmoothness,dueto
+the presence in (38) of the factor δ(ξ−η) and the possible local singularities of the convolution
+term a(x−y,ξ).
+
+[PAGE 17]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 17
+More precisely, in the case (µ,ν) = (0,∞), in view of (44), the Wigner kernel is compactly
+supported in a neighborhood of the origin for the variables r =ξ−η and s=x−y. Whereas in
+(54), for the Gabor matrix we cannot improve the exponential estimates with µ = 1/2. In fact,
+the presence of the window g ∈S1/2(Rd) provides smoothness, but gives such a threshold to the
+1/2
+decay.
+Similarly, for the case 0 < µ < 1/2, ν = ∞, the decay given in Theorem 4.4 is stronger
+than that in (54). For µ ≥ 1/2, ν = ∞, the estimates for the Wigner kernel and Gabor matrix
+essentially coincide, as well as in the case (ν,µ)=(1/2,1/2) treated in Remark 4.2 and (55).
+Explicit computations for the wave and complex heat equations follow in the next sections.
+4.1. Applications to Cauchy problems for operators with constant coefficients. As an
+introduction to the computations in the next sections for heat and wave equations, we recall the
+results in [10, 11] concerning the Cauchy problem for general linear partial differential operators
+withconstantcoefficientsP(∂,D )oftheform(11),(12)andcorrespondingpropagatorsσ(t,D )
+x x
+in (13), see [23]. We argue under the strong Hadamard-Petrowsky condition (14), namely for
+C >0, r ≥1
+(τ,ζ)∈C×Cd, P(iτ,ζ)=0 =⇒ ℑ(τ)≥−C(1+|ℑ(ζ)|)r.
+Thisconditionissatisfiedbythewaveequationand, asweshallverifyinthenextsection, bythe
+complex heat equation. Concerning the Gabor matrix, we have:
+Theorem 4.6. Assume P satisfies (14) for some C >0, r ≥1, and set µ=max{1/2,1−1/r}.
+If g ∈S1/2(Rd) then σ(t,D ) satisfies
+1/2 x
+1
+(56) |⟨σ(t,D )π(z)g,π(w)g⟩|≤Ce−ε|w−z|µ, z,w ∈R2d,
+x
+for some ϵ>0 and for a new constant C >0. The constants ϵ and C are uniform when t lies in
+bounded subsets of [0,+∞).
+Let us show how Theorem 4.6 can be deduced from the preceding Theorem 4.5. We need the
+following result, see [11, Theorem 5.2.19].
+Theorem 4.7. Assume P satisfies (14) for some C > 0, r ≥ 1. Then, the symbol σ(t,ξ) of the
+corresponding propagator satisfies the estimates
+|∂ασ(t,ξ)|≤C(t+1)|α|+t(α!)µ, t≥0, α∈Nd
+ξ
+with µ=1−1/r, for a new constant C >0.
+In view of Theorem 4.7, under the assumptions of Theorem 4.6 we have σ(t,·)∈Sµ (Rd) with
+∞
+µ≥1/2,andthen(56)followsfromthefirstpartofTheorem4.5. Forthecomplexheatequation,
+the estimates (56) will be improved in the next section, see (10) and the second part of Theorem
+4.5.
+The preceding results give also information on the Wigner kernel of the propagators σ(t,D )
+x
+in Theorem 4.6. Namely, since σ(t,·)∈Sµ (Rd) with µ=1−1/r, r ≥1, in view of Theorem 4.7,
+∞
+we may apply Theorems 4.3 and 4.4 to the corresponding k . In the case µ > 0, the estimate
+W
+for the term a in (48) keeps valid with dependence on t:
+1
+|a
+(s)|≤Ce−ε|s|1/µ
+, s=x−y,
+1
+where now the limitation µ≥1/2 disappears.
+Theorem 4.3 gives an interesting application to hyperbolic problems. We recall that the oper-
+ator P(∂ ,D ) is called hyperbolic with respect to t if the direction N = (1,0,...,0) ∈ R×Rd
+t x
+
+[PAGE 18]
+18 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+is noncharacteristic for P, i.e., its principal symbol does not vanish at N, and P satisfies (12).
+Note that P is not required to be strictly hyperbolic, namely the roots of the principal symbol
+are allowed to coincide.
+Proposition 4.8. Assume that P(∂ ,D ) is hyperbolic with respect to t. Then, the condition
+t x
+(14) is satisfied with r =1 for some C >0.
+For the proof, see for example [11, Proposition 5.2.21]. Relevant example is given by the wave
+equation. It follows from Proposition 4.8 that for hyperbolic operators µ=1−1/r =0 and from
+Theorem4.7wehavethatthesymbolσ(t,ξ)ofthecorrespondingpropagatorbelongstoS0 (Rd)
+∞
+for any fixed t ∈ R. Hence, we conclude that k (x,ξ,y,η) is supported in a strip |x−y| ≤ T
+W
+with T depending on t. A much more precise analysis will be given in Section 6 for the wave
+equation, by including estimates in the possible lacunas of the region |x−y|≤T.
+5. The complex heat equation
+This section will contain the thorough study of the complex heat operator, showing the prop-
+erties of the related multiplier and, consequently, the related Gabor matrix decay. Then, the
+Wignerdistributionofthesolutionwillbeexhibited,aswellasitsWignerkernel. Finally,theex-
+plicitcomputationforitsGabormatrixwillbecarriedout,showingtheexactconstantappearing
+in the decay estimates.
+Namely, consider the initial value problem:
+(57) ∂ u=(α+iβ)∆u, u(0,x)=u (x),
+t 0
+where α+iβ ∈C\{0}, α≥0, are fixed constants. Let us define
+(58) γ :=α+iβ ∈C\{0}.
+Applying the Fourier transform in space to both sides of (57) yields:
+∂ uˆ(t,ξ)=−4π2(α+iβ)|ξ|2uˆ(t,ξ),
+t
+with initial condition uˆ(0,ξ)=uˆ (ξ). Solving this ODE gives:
+0
+uˆ(t,ξ)=e−4π2(α+iβ)t|ξ|2
+uˆ (ξ).
+0
+Applying the inverse Fourier transform:
+(cid:16) (cid:17)
+(59) u(t,x)=F−1 e−4π2(α+iβ)t|ξ|2 uˆ (ξ) (x).
+0
+The inverse Fourier transform of the exponential factor is a complex Gaussian kernel. Therefore,
+the solution can be written explicitly as:
+1 (cid:90) (cid:18) |x−y|2 (cid:19)
+u(t,x)= exp − u (y)dy.
+(4π(α+iβ)t)d/2 4(α+iβ)t 0
+Rd
+This represents the convolution of the initial data u (x) with a complex-valued heat kernel:
+0
+u(t,x)=(K ∗u )(x),
+t 0
+where
+1 (cid:18) |x|2 (cid:19)
+(60) K (x)= exp − .
+t (4π(α+iβ)t)d/2 4(α+iβ)t
+When α = 1 and β = 0, we get the heat equation, while α = 0 and β = 1 corresponds to the
+Schr¨odinger equation.
+
+[PAGE 19]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 19
+Let us define the propagator
+(61) σ(t,D )f
+:=e−4π2γt|D|2
+f =K ∗f.
+x t
+A first step consists in inferring decay properties of the related Gabor matrix by means of the
+existing results in the literature:
+Proposition 5.1. Theequation(57)withα>0satisfies(14)withr =2, hencetheGabormatrix
+of σ(t,D ) satisfies (56) in Theorem 4.6 with 1/µ=2. In detail,
+x
+|⟨σ(t,D )π(z)g,π(w)g⟩|≤Ce−ε|w−z|2 , z,w ∈R2d.
+x
+Proof. By writing ζ =ξ+iη with ξ,η ∈Rd, the dispersion relation in (14),
+P(iτ,ζ)=0
+gives
+τ =i(α+iβ)|ζ|2 =i(α+iβ) (cid:0) |ξ|2−|η|2+2iξ·η (cid:1) .
+Taking the imaginary part,
+−ℑτ =−α|ξ|2+α|η|2+2βξ·η.
+By Young’s inequality,
+2|ξ·η|≤ε|ξ|2+ε−1|η|2, ε>0.
+Therefore
+(cid:16) (cid:17)
+−ℑτ ≤(−α+|β|ε)|ξ|2+ α+|β|ε−1 |η|2.
+Choosing ε=α/|β| (any ε>0 if β =0), the coefficient of |ξ|2 vanishes, and we obtain
+(cid:16) (cid:17)
+−ℑτ ≤ α+ β2 |η|2 =C|ℑζ|2.
+α
+This shows that condition (14) holds with r =2, uniformly in d≥1. Consequently, by Theorem
+4.6, the symbol satisfies the Gevrey-type bounds with index µ= 1, and the Gabor matrix of the
+2
+propagator exhibits the corresponding off-diagonal decay.
+Note that we used the assumption α > 0. If α = 0 (Schr¨odinger free particle) the estimate (14)
+is false.
+Theorem 4.5 refines and improves the estimate above.
+Corollary 5.2 (CorollaryofTheorem4.5). The Gabor matrix of the propagator σ(t,D ) in (61)
+x
+with α>0 satisfies
+(62)
+|⟨σ(t,D )π(z)g, π(w)g⟩|≤Ce−ε(|z2|2+|w2|2)e−ε|z1−w1|2 , z =(z ,z ) w =(w ,w )∈R2d.
+x 1 2 1 2
+Proof. Thepropagatorσ(t,D )hassymbolσ (ξ)=e−4π2γt|ξ|2 intheGelfand-ShilovclassS1/2(Rd),
+x t 1/2
+so that it satisfies (23) with µ=ν =1/2 and (55) gives, for ν =µ=1/2, the estimate (62).
+Subsection 5.1 below contains the explicit computations of the Gabor matrix for the heat
+operator σ(t,D ) in (61).
+x
+
+[PAGE 20]
+20 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+5.1. Gabor matrix of the propagator. In what follows we compute explicitly the Gabor
+matrixoftheevolutionoperatorσ(t,D )in(61),withkernelK definedin(60),whereγ =α+iβ
+x t
+as in (58), α≥0 and β ∈R. The Gabor matrix of σ(t,D ) with respect to the Gaussian window
+x
+g(t)=e−πt2, t∈Rd, is given by
+G (z,w)= (cid:10) σ(t,D )(π(z)g), π(w)g (cid:11) , w,z ∈R2d.
+t x
+For time-frequency shifts, for x,η ∈Rd, we have (see, e.g., [11, Chapter 1])
+M (cid:92) T g(ξ)=e2πi(η−ξ)·xg(ξ−η).
+η x (cid:98)
+Since g is the Gaussian, g =g and we obtain
+(cid:98)
+(cid:92) (cid:92)
+(63) π(z)g(ξ)=e2πi(z2−ξ)·z1g(ξ−z ), π(w)g(ξ)=e2πi(w2−ξ)·w1g(ξ−w ).
+2 2
+K(cid:99)t (ξ)=e−4π2γt|ξ|2, Parseval’s identity, and formulas (63) give
+(cid:90)
+G
+t
+(z,w)= K(cid:99)t (ξ)e2πi(z2−ξ)·z1g(ξ−z
+2
+)e2πi(w2−ξ)·w1g(ξ−w
+2
+)dξ
+Rd
+(cid:90)
+(64) = e−4π2γt|ξ|2 e2πi(z2−ξ)·z1g(ξ−z )e−2πi(w2−ξ)·w1g(ξ−w )dξ.
+2 2
+Rd
+We observe that
+g(ξ−z )g(ξ−w )=exp (cid:0) −π|ξ−z |2−π|ξ−w |2(cid:1) .
+2 2 2 2
+Collecting the exponential terms we obtain
+−π|ξ−z |2−π|ξ−w |2−4π2γt|ξ|2 =−2πρ |ξ|2+2πξ·(z +w )−π(|z |2+|w |2),
+2 2 t 2 2 2 2
+where we set
+(65) ρ :=1+2πγt.
+t
+Moreover,
+exp(2πi(z −ξ)·z ) exp(−2πi(w −ξ)·w )=exp(2πi(z ·z −w ·w )) exp(πiξ·(w −z )).
+2 1 2 1 2 1 2 1 1 1
+We therefore introduce the complex vector
+(66) c:=(z +w )+i(w −z )∈Cd.
+2 2 1 1
+With these notations the integrand in (64) can be rewritten as
+(cid:16) (cid:17) (cid:16) (cid:17) (cid:16) (cid:17)
+(67) exp −2πρ |ξ|2+2πc·ξ exp −π(|z |2+|w |2) exp 2πi(z ·z −w ·w ) .
+t 2 2 2 1 2 1
+Applying Lemma 2.4 to (67) with ρ=ρ we obtain
+t
+(cid:16) (cid:17) (cid:16) (cid:17) (cid:16) π (cid:17)
+(68) G (z,w)=(2ρ )−d/2 exp −π(|z |2+|w |2) exp 2πi(z ·z −w ·w ) exp c·c ,
+t t 2 2 2 1 2 1 2ρ
+t
+where c is defined in (66).
+In what follows we estimate the Gabor matrix from above, computing the explicit parameter
+ε appearing in (62).
+Proposition 5.3 (Estimates for the Gabor matrix). For α>0, t>0, β ∈R, define
+(cid:32) (cid:115) (cid:33)
+π 8παt
+(69) ε=ε(t,α,β)= 1− 1− .
+4 (1+2παt)2+(2πβt)2
+
+[PAGE 21]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 21
+Then, the Gabor matrix G (z,w) can be estimated as follows:
+t
+1 (cid:16) ε (cid:17)
+(70) |G (z,w)|≤ exp − (|z |2+|w |2)−ε|z −w |2 ,
+t 2d/2[(1+2παt)2+(2πβt)2]d/4 2 2 2 1 1
+with the parameter ε defined in (69).
+Proof. Observe that
+(cid:18) (cid:20) (cid:21)(cid:19)
+πc·c
+|G (z,w)|=(2|ρ |)−d/2exp ℜ −π(|z |2+|w |2) ,
+t t 2ρ 2 2
+t
+where ρ is defined in (65) and c in (66).
+t
+Let a=z +w , b=w −z , d=z −w . Then the real exponent is the quadratic form
+2 2 1 1 2 2
+Q=(ℜδ−π/2)|a|2−(ℜδ)|b|2−2(ℑδ)(a·b)−(π/2)|d|2,
+where δ =π/(2ρ ). Observe that the term
+t
+1
+|z |2+|w |2 = (|a|2+|d|2)
+2 2 2
+contributes to the decay via the coefficients of |a|2 and |d|2 in Q. From the expression for Q we
+can infer that the coefficient of |a|2 is ℜδ− π, whereas the coefficient of |d|2 is −π.
+2 2
+The term |z −w |2 =|b|2 is governed by the coefficient of |b|2, which is −ℜδ. Let us compute
+1 1
+ℜδ. We have
+ρ =1+2π(α+iβ)t=1+2παt+2πiβt,
+t
+so that
+|ρ |2 =(1+2παt)2+(2πβt)2.
+t
+Hence
+π 1+2παt
+ℜδ = · .
+2 |ρ |2
+t
+Finally, for α>0, t>0,
+Q≤−ε(|a|2+|b|2+|d|2),
+with ε defined in (69). From that it follows that the Gabor matrix can be controlled by the
+right-hand side of (70).
+The value of ε=ε(t,α,β) in (69) satisfies
+π
+0<ε≤ , α>0, t>0, β ∈R,
+4
+and the equality
+π
+ε=
+4
+is achieved when
+1
+β =0 and t= .
+2πα
+AsshowninFigure1,theGabormatrixoftherealheatpropagatorexhibitsanisotropicGaussian
+decay in phase space: rapid in position shift y, slower in frequency shift η:
+(cid:16) (cid:17)
+|G ((0,0),(y,η))| ≲ exp − ε(t)η2−ε(t)y2 .
+t 2
+
+[PAGE 22]
+22 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+This asymmetry, governed by the parameter ε(t) := ε(t,1,0), reflects the intrinsic scaling of
+diffusion and ensures off-diagonal decay of the form (2), confirming the sparsity of the Gabor
+representation even at large times:
+• t=0: Sharp, isotropic Gaussian, peak =1.
+• t=1: Slight elongation along η, peak ≈0.50.
+• t=2: Clear elliptical shape, peak ≈0.35.
+• t=5: Strongly anisotropic: narrow in y, broad in η, peak ≈0.18.
+Figure 1. Upper bound on the Gabor matrix elements |G ((0,0),(y,η))| from
+t
+(70)fortherealheatequation(d=1,α=1,β =0)attimest=0,1,2,5. Alog-
+arithmic color scale levels=[1e-8,1e-4,1e-2,1e-1,1]andwhite contour lines
+ensure visibility across the full dynamic range. At t=0, the bound matches the
+exact Gabor overlap (peak =1). As t increases, the support spreads anisotropi-
+cally:
+Fast decay in y (rate ε(t,1,0)): narrow in position shift.
+Slow decay in η (rate ε(t,1,0)/2): broad in frequency shift. This anisotropic de-
+cay confirms the sparsity of the Gabor representation for parabolic propagators.
+Figure 2 (top) considers the complex heat equation with parameters α = 1 and β = 1, hence
+γ =1+i, in dimension d=1. The picture displays the magnitude of the Gabor matrix element
+(cid:12) (cid:12)
+(71) (cid:12)⟨σ(t,D
+x
+)π(0,0)g, π(y,η)g⟩(cid:12),
+with Gaussian window g(t)=e−πt2, as in (70). Namely, we have the estimate:
+(cid:18) (cid:19)
+(cid:12) (cid:12)G t (cid:0) (0,0),(y,η) (cid:1)(cid:12) (cid:12) ≤ √ (cid:16) 1 (cid:17)1/4 exp −ε(t,1,1)y2− ε(t, 2 1,1) η2 ,
+2 (1+2πt)2+(2πt)2
+ThebehavioroftheGabormatrixelements(71)inthecasewheretheimaginarypartβ dominates
+over the real part α is displayed in Figure 2 (bottom) for a comparison.
+Comparison between Real and Complex Heat Bounds. Figure1showstheboundforthe
+real heat equation (α = 1, β = 0), while Figure 2 illustrates the corresponding bound for the
+complex heat case (α = β = 1 and α = 0.1, β = 1), both in dimension d = 1 and evaluated at
+times t=0,1,2,5.
+Analytical form. Both bounds derive from the same inequality
+(cid:18) (cid:19)
+1 ε(t)
+|G ((0,0),(y,η))| ≤ √ exp −ε(t)y2− η2 ,
+t 2D(t)1/4 2
+
+[PAGE 23]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 23
+Figure 2. The magnitude of the Gabor matrix elements G ((0,0),(y,η)) from
+t
+(68)withparametersd=1,α+iβ =1+i(top)andα+iβ =0.1+i(bottom)at
+timest=0,1,2,5. Alogarithmiccolorscale levels=[1e-8,1e-4,1e-2,1e-1,1]
+and white contour lines ensure visibility across the full dynamic range. The pre-
+dominance of the heat parameter α with respect to the Schr¨odinger parameter
+β reflects on the angle between the horizontal axis and the axle shafts, which
+increases as α reduces. Moreover as t increases, the support spreads anisotropi-
+cally along the axle shafts.
+but with different denominators and diffusion rates:
+(cid:40) (1+2παt)2 (real case, β =0),
+D(t)=
+(1+2παt)2+(2πβt)2 (complex case, β ̸=0).
+Hence,foridenticalαandt,thecomplexheatcaseyieldsalargerD(t)andconsequentlyasmaller
+prefactor and a weaker diffusion rate ε(t).
+Quantitative comparison. At (y,η)=(0,0) the peak values are (α=1):
+t 0 1 2 5
+Real heat (β =0) 1.000 0.262 0.192 0.124
+Complex heat (β =1) 1.000 0.228 0.164 0.105
+The difference grows with t: the complex heat case exhibits roughly a 15% lower amplitude
+and slightly broader Gaussian profiles.
+Geometric features. Both bounds produce axis-aligned ellipses in the (y,η)-plane, corresponding
+to purely anisotropic diffusion: fast decay in y (rate ε) and slower decay in η (rate ε/2). No
+rotation appears in the bound, since its exponent lacks the mixed term yη responsible for the
+phase-spacetilt. Therotationdescribedinthecomplexcase(Figure2)emergesonlyintheexact
+Gabor matrix, where the imaginary part of γ =α+iβ introduces such coupling.
+
+[PAGE 24]
+24 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+To sum up, the real heat equation produces a tighter, higher-amplitude ellipse, while the
+complex heat equation yields a broader, lower one. Both confirm anisotropic diffusion; only the
+full complex propagator (not its bound) shows the expected symplectic rotation.
+5.2. Wigner Distribution and Wigner Kernel of the Complex Heat Equation. Inwhat
+follows we compute explicitly the Wigner distribution of the solution. Then, we will focus on its
+Wigner kernel.
+Wigner Distribution of the Solution. To compute the Wigner distribution of u(t,x), we
+write:
+(cid:90) (cid:16) y(cid:17) (cid:16) y(cid:17)
+Wu(t,x,ξ)= u t,x+ u t,x− e−2πiξ·ydy.
+2 2
+Rd
+Using the linearity and convolution properties of the Wigner transform, for α̸=0 and t>0:
+(cid:16) (cid:16) (cid:17)(cid:17)
+(72) W(u(t,·))(x,ξ)=W F−1 e−4π2(α+iβ)t|·|2 uˆ (x,ξ)
+0
+(cid:16) (cid:104) (cid:16) (cid:17)(cid:105)(cid:17)
+=W F−1 e−4π2iβt|·|2FF−1 e−4π2αt|·|2 uˆ (x,ξ)
+0
+(cid:18) (cid:19)
+= (4πα
+1
+t)d/2 W
+F−1e−4π2iβt|·|2F(e−
+4
+|·
+α
+|2
+t ∗u 0 ) (x,ξ)
+(cid:18) (cid:19)
+= (4πα 1 t)d/2 W e− 4 |· α |2 t ∗u 0 (x−4πβtξ,ξ).
+We now compute the Wigner distribution of the Gaussian-smoothed function:
+W (φ t ∗u 0 )(x,ξ), where φ t
+(x)=e−|
+4
+x
+α
+|2
+t.
+If v =φ∗u , then the Wigner distribution satisfies:
+0
+Wv(x,ξ)=Wφ(x,ξ)∗ Wu (x,ξ),
+x 0
+that is, convolution in the position variable x. The Wigner of the Gaussian φ is given by (see,
+t
+e.g., [11, Lemma 1.3.12])
+Wφ t
+(x,ξ)=(8παt)d/2e−|
+2
+x
+α
+|2 te−8π2αt|ξ|2
+.
+Hence, the Wigner distribution of the smoothed function is:
+W (φ ∗u )(x,ξ)=Wφ (x,ξ)∗ Wu (x,ξ),
+t 0 t x 0
+that is:
+(cid:18)(cid:90) (cid:19)
+W (φ t ∗u 0 )(x,ξ)=(8παt)d/2 Wu 0 (x−y,ξ)e−| 2 y α |2 t dy ·e−8π2αt|ξ|2 .
+Rd
+Finally,
+(cid:18)(cid:90) (cid:19)
+(73) W(u(t,·))(x,ξ)=2d/2 Wu 0 (x−4πβtξ−y,ξ)e−| 2 y α |2 t dy ·e−8π2αt|ξ|2 .
+Rd
+Observethattheresultencapsulatesbothdissipativeandoscillatorybehaviorgovernedbyαand
+β, respectively.
+Wigner Kernel of the Complex Heat Equation. The theory developed above can be
+applied to the solution operator of the complex heat equation, having fundamental solution
+(cid:18) |·|2 (cid:19)
+E(t,·)=exp − , α≥0, t>0.
+4(α+iβ)t
+
+[PAGE 25]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 25
+First, we consider the case α>0. Writing γ =α+iβ as in (58),
+E (cid:0) t,x+ u(cid:1) E (cid:0) t,x− u(cid:1) =exp (cid:18) − 1(cid:104) (|x|2+ |u|2 ) (cid:16) 1 + 1 (cid:17) +(x·u) (cid:16) 1 − 1 (cid:17)(cid:105)(cid:19) .
+2 2 4t 4 γ γ¯ γ γ¯
+Since
+1 1 2α 1 1 2iβ
++ = , − =− ,
+γ γ¯ α2+β2 γ γ¯ α2+β2
+we obtain
+(cid:18) (cid:19) (cid:18) (cid:19) (cid:18) (cid:19)
+E (cid:0) t,x+ u(cid:1) E (cid:0) t,x− u(cid:1) =exp − α |x|2 exp − α |u|2 exp i β x·u .
+2 2 2t(α2+β2) 8t(α2+β2) 2t(α2+β2)
+Thus
+W(E(t,·))(x,ξ)=exp
+(cid:18)
+− α |x|2
+(cid:19)(cid:90)
+exp (cid:0) −a|u|2+ib·u (cid:1) du,
+2t(α2+β2)
+Rd
+with
+α β
+a= , b= x−2πξ.
+8t(α2+β2) 2t(α2+β2)
+Using the Gaussian integral
+(cid:90) (cid:16)π(cid:17)d/2 (cid:18) |b|2(cid:19)
+e−a|u|2+ib·udu=
+exp − , a>0,
+a 4a
+Rd
+we obtain
+(cid:18) 8πt(α2+β2) (cid:19)d/2 (cid:18) α 2t(α2+β2)(cid:12) (cid:12)2 (cid:19)
+W(E(t,·))(x,ξ)= exp − |x|2− (cid:12)2πξ− β x(cid:12) .
+α 2t(α2+β2) α (cid:12) 2t(α2+β2) (cid:12)
+Set
+α β 8π2t(α2+β2)
+a:= , κ:= , b:= .
+2t(α2+β2) 4πt(α2+β2) α
+Then
+(74) W(E(t,·))(x,ξ)=
+(cid:16) 8πt(α2+β2) (cid:17)d/2
+exp
+(cid:0) −a|x|2(cid:1)
+exp
+(cid:0) −b|ξ−κx|2(cid:1)
+.
+α
+Equivalently, W(E(t,·)) is a Gaussian in (x,ξ) centered on the affine subspace ξ = κx, with
+quadratic form diagonal in the variables {x, ξ−κx}.
+For the Wigner kernel we obtain
+k (x,ξ,y,η)=δ(ξ−η)
+(cid:16) 8πt(α2+β2) (cid:17)d/2
+exp
+(cid:0) −a|x−y|2(cid:1)
+exp
+(cid:0) −b|ξ−κ(x−y)|2(cid:1)
+W α
+=δ(ξ−η) (cid:16) 8πt(α2+β2) (cid:17)d/2 exp (cid:16) − α |x−y|2 (cid:17) exp (cid:16) − 8π2t(α2+β2) |ξ−κ(x−y)|2 (cid:17) .
+α 2t(α2+β2) α
+If α = 0 and β ̸= 0 we are in the case of the Schr¨odinger free particle. Here the solution can
+be expressed as the action of a metaplecric operator S(cid:98)t ∈Mp(d,R) as follows:
+u(t,·)=S(cid:98)t u
+0
+,
+where the related symplectic matrix S ∈Sp(d,R) is given by
+t
+ 
+I 4πβtI
+S
+t
+= ,
+O I
+
+[PAGE 26]
+26 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+see, e.g., [22]. Using Lemma 2.2, the Wigner of u(t,·)=E(t,·)∗u is given by
+0
+W(u(t,·))(x,ξ)=Wu (S−1(x,ξ))=Wu (x−4πβtξ,ξ),
+0 0
+according to (72) for α=0. The Wigner kernel k was already computed in [6, Section 7]:
+W
+k (x,ξ,y,η)=δ((x,ξ)−S (y,η))=δ(x−y+4πβη,ξ−η).
+W t
+5.2.1. Real heat kernel (β =0). Let E(t,x)=exp (cid:0) −|x|2/(4αt) (cid:1) with α>0, t>0. Specializing
+the general formula (74) to β =0 yields
+(cid:18) |x|2 (cid:19)
+W(E(t,·))(x,ξ)=(8παt)d/2 exp − − 8π2αt|ξ|2 ,
+2αt
+so that the Wigner kernel simplifies to
+(cid:18) |x−y|2 (cid:19)
+k (x,ξ,y,η)=δ(ξ−η)(8παt)d/2 exp − −8π2αt|ξ|2 .
+W 2αt
+6. The Wave Equation
+Let us now consider the Cauchy problem for the wave equation:
+∂ u−∆ u=0, (t,x)∈R×Rd,
+tt x
+with initial data
+u(0,x)=u (x), ∂ u(0,x)=u (x).
+0 t 1
+The solution can be expressed in the form
+u(t,x)=T u (x)+∂ T u (x),
+t 1 t t 0
+where T is the Fourier multiplier
+t
+(cid:90)
+(75) T
+t
+f(x)= e2πix·ξσ(t,ξ)f(cid:98)(ξ)dξ,
+Rd
+with symbol
+sin(2π|ξ|t)
+σ(t,ξ)= , ξ ∈Rd\{0}.
+2π|ξ|
+Thesymbolσ(t,ξ)satisfiesthecondition(23)withµ=0andν =∞. Inthiscase,bothTheorem
+4.5 and 4.6 give the same Gabor matrix decay:
+|⟨σ(t,D )π(z)g,π(w)g⟩|≤Ce−ε|w−z|2 , z,w ∈R2d,
+x
+where g is the Gaussian window (or any window g ∈S1/2).
+1/2
+In the following, limiting our attention to dimension d ≤ 3, we shall first discuss the Wigner
+kernelk . ApreliminaryresultisgivenbyTheorem4.3,showingthatk iscompactlysupported
+W W
+in the s=x−y variable, see (44) and the comments at the end of Section 4.
+
+[PAGE 27]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 27
+6.1. Wignerkernelofthewaveequationford≤3. Forthespecificwavemultiplierσ(t,D ),
+x
+d ≤ 3, we have additional information that allows us to compute the Wigner kernel explicitly.
+Let d≤3, then
+(cid:90) (cid:90)
+(76) (σ(t,D )f)(x)= f(x−y)dµ (y)= f(x−y)m (y)dy,
+x t t
+Rd Rd
+where
+(77) µ (y)=m (y)dy
+t t
+is a positive Borel measure supported in B (0) with total mass t (see, e.g., [23, Chapter 4]), and
+t
+we denoted by m (y) its density with respect to Lebesgue measure dy.
+t
+In detail, for d = 1, dµ (y) = 1χ (y)dy; for d = 2, dµ (y) = (2π)−1(t2−|y|2)−1/2dy; for
+t 2 [−t,t] t +
+d=3, dµ (y)=(4πt)−1dσ .
+t ∂Bt(0)
+Proposition 6.1. Let d≤3 and σ(t,D )f)(x) in (76). Then for all f,h∈S(Rd) one has
+x
+(78)
+(cid:90)(cid:90) (cid:16) (cid:17)
+W(σ(t,D )f,σ(t,D )h)(x,ξ)= e−2πi(y−y′)·ξW(f,h) x− y+y′ , ξ dµ (y)dµ (y′).
+x x 2 t t
+Rd×Rd
+Proof. Set T =σ(t,D ). Since µ is positive we may apply Fubini–Tonelli:
+t x t
+(cid:90)
+W(T f,T h)(x,ξ)= e−2πiu·ξ(T f)(x+ u)(T h)(x− u)du
+t t t 2 t 2
+Rd
+(cid:90)(cid:90) (cid:90)
+= dµ (y)dµ (y′) e−2πiu·ξf (cid:0) x−y+ u(cid:1) h (cid:0) x−y′− u(cid:1) du.
+t t 2 2
+Rd×Rd Rd
+Changing variables u=2v, du=2ddv:
+(cid:90) (cid:90)
+e−2πiu·ξf (cid:0) x−y+ u(cid:1) h (cid:0) x−y′− u(cid:1) du=2d e−4πiv·ξf(x−y+v)h(x−y′−v)dv.
+2 2
+We recenter the arguments at x−
+y+y′
+:
+2
+(cid:16)(cid:16) (cid:17) (cid:17) (cid:16)(cid:16) (cid:17) (cid:17)
+f(x−y+v)h(x−y′−v)=f x− y+y′ + 2v+y′−y h x− y+y′ − 2v+y′−y .
+2 2 2 2
+We then set w =2v+y′−y; then v = w−(y′−y) and dv = dw. The exponential factor becomes
+2 2d
+e−4πiv·ξ =e−2πi(w−(y′−y))·ξ =e−2πiw·ξe+2πi(y′−y)·ξ.
+By substituting, we obtain
+(cid:90)
+2d e−4πiv·ξf(x−y+v)h(x−y′−v)dv
+Rd
+(cid:90) (cid:16)(cid:16) (cid:17) (cid:17) (cid:16)(cid:16) (cid:17) (cid:17)
+=e−2πi(y−y′)·ξ e−2πiw·ξf x− y+y′ + w h x− y+y′ − w dw.
+2 2 2 2
+Rd
+(cid:16) (cid:17)
+The integral in w is exactly W(f,h) x−
+y+y′
+,ξ . Therefore
+2
+(cid:90) e−2πiu·ξf (cid:0) x−y+ u(cid:1) h (cid:0) x−y′− u(cid:1) du=e−2πi(y−y′)·ξW(f,h) (cid:16) x− y+y′ ,ξ (cid:17) .
+2 2 2
+Rd
+Plugging this into the double average with respect to dµ (y)dµ (y′) we obtain (78).
+t t
+Using the definition (27), we can now infer the Wigner kernel of σ(t,D ).
+x
+
+[PAGE 28]
+28 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Theorem 6.2. The Wigner kernel of σ(t,D ) for d≤3, defined in (76), is given by
+x
+(cid:90)
+k (x,ξ,y,η)=δ(η−ξ) e−2πir·ξm (cid:0) x−y+ r(cid:1) m (cid:0) x−y− r(cid:1) dr
+W t 2 t 2
+Rd
+=δ(η−ξ)Wm (x−y,ξ).
+t
+Proof. From Proposition 6.1 we know that
+(cid:90)(cid:90)
+W(T f,T h)(x,ξ)= e−2πi(a−b)·ξW(f,h) (cid:0) x− a+b,ξ (cid:1) dµ (a)dµ (b).
+t t 2 t t
+We want to rewrite this as
+(cid:90)(cid:90)
+W(T f,T h)(x,ξ)= k (x,ξ,y,η)W(f,h)(y,η)dydη.
+t t W
+Since the right-hand side of the first formula leaves the frequency variable unchanged, we must
+have a Dirac factor δ(η−ξ) in k . Moreover, the spatial argument is shifted by a+b, which we
+W 2
+encode by a delta constraint y =x− a+b. Therefore
+2
+(cid:90)(cid:90)
+k (x,ξ,y,η)=δ(η−ξ) e−2πi(a−b)·ξδ (cid:0) y−x+ a+b(cid:1) dµ (a)dµ (b).
+W 2 t t
+Introduce the change of variables s = a+b and r = a−b (so a = s+ r, b = s− r). Then
+2 2 2
+δ
+(cid:0)
+y−x+
+a+b(cid:1)
+=δ(y−x+s), and
+2
+(cid:90)
+k (x,ξ,y,η)=δ(η−ξ) e−2πir·ξdµ (cid:0) x−y+ r(cid:1) dµ (cid:0) x−y− r(cid:1) .
+W t 2 t 2
+Equivalently, if µ has a density m with respect to Lebesgue measure,
+t t
+(cid:90)
+k (x,ξ,y,η)=δ(η−ξ) e−2πir·ξm (cid:0) x−y+ r(cid:1) m (cid:0) x−y− r(cid:1) dr.
+W t 2 t 2
+Rd
+Define, for each ξ ∈Rd, the kernel on s∈Rd
+(cid:90)
+κ (s,ξ):= e−2πir·ξdµ (cid:0) s+ r(cid:1) dµ (cid:0) s− r(cid:1) .
+t t 2 t 2
+Rd
+Then
+k (x,ξ,y,η)=δ(η−ξ)κ (x−y,ξ).
+W t
+Example 6.3. If d=1, then dµ (y)= 1χ (y)dy, and, for s∈R,
+t 2 [−t,t]
+κ(1)(s,ξ)=
+1(cid:90)
+e−2πirξχ (cid:0) s+ r(cid:1) χ (cid:0) s− r(cid:1) dr =χ
+sin (cid:0) 4π(t−|s|)ξ (cid:1)
+.
+t 4 [−t,t] 2 [−t,t] 2 {|s|≤t} 4πξ
+R
+Hence
+(cid:0) (cid:1)
+sin 4π(t−|x−y|)ξ
+k (x,ξ,y,η)=δ(η−ξ)χ .
+W {|x−y|≤t} 4πξ
+See Figure 3 for a visual representation.
+Example 6.4. Let s:=x−y, let s:=s/|s| for s̸=0, decompose ξ =ξ +ξ with ξ :=(ξ·s)s
+(cid:98) ∥ ⊥ ∥ (cid:98) (cid:98)
+(cid:113)
+and ξ :=ξ−ξ , and set r(s):= t2−
+|s|2
+. Then:
+⊥ ∥ 4
+Case d=2.
+1
+k (cid:0) x,ξ,y,η (cid:1) =δ(η−ξ)κ(2)(ξ;s), where κ(2)(ξ;s)= {|s|<2t} J (cid:0) 4πr(s)|ξ | (cid:1) .
+W t t 2π 0 ⊥
+
+[PAGE 29]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 29
+Case d=3.
+k (cid:0) x,ξ,y,η (cid:1) =δ(η−ξ)κ(3)(ξ;s), κ(3)(ξ;s)= r(s) 1 J (cid:0) 4πr(s)|ξ | (cid:1) .
+W t t 8πt2 {|s|<2t} 0 ⊥
+Proof. Case d=2. Here dµ (y)= 1 (t2−|y|2)−1/2dy, hence
+t 2π +
+1 (cid:90) 1 1
+κ(2)(ξ;s)= e−2πir·ξ {|s+r/2|<t} {|s−r/2|<t} dr.
+t (2π)2 R2 (cid:112) t2−|s+r/2|2 (cid:112) t2−|s−r/2|2
+The constraints describe the intersection of the two discs of radius t centered at ±s, a symmetric
+“lens.” Placing coordinates so that s=(|s|,0) and writing r =(u,v), the integration in u can be
+carried out, leaving
+(cid:90) r(s) e−4πiv(ξ·e⊥)
+dv, r(s)=
+(cid:113)
+t2−
+|s|2
+.
+(cid:112) r(s)2−v2 4
+−r(s)
+Using the classical identity
+(cid:90) a e−ikv
+√ dv =πJ (ak),
+0
+a2−v2
+−a
+(where J is the Bessel function of the first kind of order zero, defined in (22)), we obtain
+0
+1
+κ(2)(ξ;s)= {|s|<2t} J (cid:0) 4πr(s)|ξ | (cid:1) .
+t 2π 0 ⊥
+Case d=3. Heredµ (y)= 1 dσ (y). Thetwodeltaconditions|s±r/2|=tforcer =2v
+t 4πt ∂Bt(0)
+with v in the circle
+C(s)={v ∈R3 : v ⊥s, |v|=r(s)}, |s|<2t.
+Therefore
+1 (cid:90)
+κ(3)(ξ;s)= e−4πiv·ξdσ (v).
+t (4πt)2 C
+C(s)
+The integral is the Fourier transform of the uniform measure on a circle of radius r(s),
+1 (cid:90) e−4πiv·ξdσ (v)=J (cid:0) 4πr(s)|ξ | (cid:1) .
+2πr(s) C 0 ⊥
+C(s)
+Multiplying by 2πr(s) gives
+(cid:90)
+e−4πiv·ξdσ (v)=2πr(s)J (cid:0) 4πr(s)|ξ | (cid:1) .
+C 0 ⊥
+C(s)
+Thus
+κ(3)(ξ;s)= r(s) 1 J (cid:0) 4πr(s)|ξ | (cid:1) .
+t 8πt2 {|s|<2t} 0 ⊥
+
+[PAGE 30]
+30 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+6 t (1)(s, ), t=1
+4 0.8
+2 0.6
+0 0.4
+2 0.2
+4 0.0
+62 1 0 1 2 0.2
+s
+)1(t
+6
+5
+4
+3
+2
+1
+00.0 0.5 1.0 1.5 2.0
+|s|
+| |
+t (2)( ;s), t=1 0.15
+0.10
+0.05
+0.00
+0.05
+)2(t
+6
+4
+2
+0
+2
+4
+62 1 0 1 2
+s
+| |
+t (3)( ;s), t=1
+0.03
+0.02
+0.01
+0.00
+0.01
+)3(t
+Figure 3. Kernels of Examples 4.5 and 4.6. Left: κ(1)(s,ξ) from Example 4.5.
+t
+Center: κ(2)(ξ;s) in dimension d = 2. Right: κ(3)(ξ;s) in dimension d = 3. All
+t t
+plots are shown for t=1.
+6.2. Gabor matrix of the wave equation for d≤3. For the wave multiplier T in (75), the
+t
+connection between the Gabor matrix and the Wigner kernel in (3), written for the Gaussian
+function g(t)=e−π|t|2, t∈Rd, gives the explicit expression of the Gabor matrix below. We refer
+to Figure 4 for a visual representation in dimension d=1.
+Theorem 6.5. The related Gabor matrix for d≤3 is given by
+(cid:90)
+(79)|⟨T π(z)g,π(w)g⟩|2 =2−de−π|ξ−η|2 exp (cid:0) −π|x−y−u|2(cid:1)
+t
+Rd
+(cid:20)(cid:90) (cid:16) π (cid:17) (cid:16) r(cid:17) (cid:16) r(cid:17) (cid:21)
+× exp − 4 |r|2 m t u+ 2 m t u− 2 e−2πir·ξ+ 2 η dr du,
+Rd
+where z =(x,ξ), w =(y,η)∈R2d.
+Proof. Taking the Gaussian function φ(t) = e−πt2 its Wigner distribution is [11, Lemma 1.3.12]
+Wφ(x,ξ)=2d/2e−2π(x2+ξ2) so that the function Φ=Wg⊗Wg in (3) is given by
+Φ(w,z)=Wφ(w)Wφ(z)=2de−2π(w2+z2), w,z ∈R2d.
+By the given relation, for z =(x,ξ), w =(y,η),
+(cid:90)
+|⟨T π(z)g,π(w)g⟩|2 =k ∗Φ(z,w)= k (x′,ξ′,y′,η′)Φ(x−x′,ξ−ξ′,y−y′,η−η′)dx′dξ′dy′dη′.
+t W W
+R4d
+Substituting Φ and the expression for k :
+W
+(cid:90) (cid:16) r(cid:17) (cid:16) r(cid:17)
+k (x′,ξ′,y′,η′)=δ(η′−ξ′) e−2πir·ξ′ m x′−y′+ m x′−y′− dr.
+W t 2 t 2
+Rd
+The integral on the right-hand side becomes
+(cid:90) (cid:16) r(cid:17) (cid:16) r(cid:17)
+2d δ(η′−ξ′)e−2πir·ξ′ m x′−y′+ m x′−y′−
+t 2 t 2
+× e−2π|(x−x′,ξ−ξ′)|2 e−2π|(y−y′,η−η′)|2 dx′dy′dξ′dη′dr.
+Integrate over η′ using the delta function (η′ =ξ′):
+(cid:90) (cid:16) r(cid:17) (cid:16) r(cid:17)
+2d e−2πir·ξ′ m x′−y′+ m x′−y′−
+t 2 t 2
+× e−2π|x−x′|2 e−2π|ξ−ξ′|2 e−2π|y−y′|2 e−2π|η−ξ′|2 dx′dy′dξ′dr.
+
+[PAGE 31]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 31
+The integral over ξ′ is
+(cid:90)
+exp (cid:0) −2π|ξ−ξ′|2−2π|η−ξ′|2−2πir·ξ′(cid:1) dξ′
+(cid:90)
+= exp (cid:0) −4π|ξ′|2+4π(ξ+η)·ξ′−2πir·ξ′−2π(|ξ|2+|η|2) (cid:1) dξ′
+(cid:90)
+= exp (cid:0) −4π|ξ′|2+[4π(ξ+η)−2πir]·ξ′−2π(|ξ|2+|η|2) (cid:1) dξ′
+(cid:18) (cid:19)
+π ξ+η
+=exp(−π|ξ−η|2)exp − |r|2−2πir· .
+4 2
+The last equality is obtained completing the square (with complex linear term). Namely, let
+p=4π(ξ+η), q =−2πr, a=4π,
+then
+(cid:18) |p|2−|q|2 p·q (cid:19) (cid:18) π ξ+η (cid:19)
+2−dexp +i =2−dexp π|ξ+η|2− |r|2−2πir· .
+4a 2a 4 2
+The remaining integral over x′,y′ is computed as follows. Set u=x′−y′. Then it becomes
+(cid:90) (cid:20)(cid:90) exp (cid:0) −2π|x−x′|2−2π|y−(x′−u)|2(cid:1) dx′ (cid:21) m (cid:16) u+ r(cid:17) m (cid:16) u− r(cid:17) du.
+t 2 t 2
+The inner integral over x′ is
+(cid:90)
+exp (cid:0) −4π|x′|2+4π(x+y+u)·x′−2π(|x|2+|y+u|2) (cid:1) dx′
+=2−dexp (cid:0) π|x+y+u|2−2π(|x|2+|y+u|2) (cid:1)
+=2−dexp (cid:0) −π|x−y−u|2(cid:1) dx′.
+Thus, the expression is
+(cid:90)
+exp (cid:0) −π|ξ−η|2(cid:1) 2−d exp (cid:0) −π|x−y−u|2(cid:1)
+(cid:20)(cid:90) (cid:18) π ξ+η (cid:19) (cid:16) r(cid:17) (cid:16) r(cid:17) (cid:21)
+× exp − |r|2−2πir· m u+ m u− dr du,
+4 2 t 2 t 2
+as required.
+Corollary 6.6. For the Gabor matrix in (79) we have the estimate
+(cid:112) π π
+|⟨T π(x,ξ)g,π(y,η)g⟩|≤ C exp(− |x−y|2)exp(− |ξ−η|2), (x,ξ),(y,η)∈R2d,
+t t 4 2
+where
+C =∥I∥ ·vol(B
+(0))·e4πt2
+, t>0.
+t ∞ 2t
+Proof. Let us work on the expression (79).
+Let α=x−y, β =ξ−η, and define
+(cid:90) (cid:16) π (cid:17) (cid:16) r(cid:17) (cid:16) r(cid:17)
+(80) I(u)= exp − |r|2 m u+ m u− dr.
+4 t 2 t 2
+Rd
+Noting that the phase factor has modulus 1,
+(cid:90)
+|⟨T π(z)g,π(w)g⟩|2 ≤2−de−π|β|2 e−π|α−u|2 I(u)du.
+t
+Rd
+
+[PAGE 32]
+32 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+We now compute I(u) in (80) using the explicit densities of µ in (77).
+t
+Case d=1. Here m (y)= 1χ (y). The product m (u+r/2)m (u−r/2) is nonzero only if
+t 2 [−t,t] t t
+|u+r/2|≤t and |u−r/2|≤t.
+This implies
+|r|
+|u|+ ≤t ⇒ |r|≤2(t−|u|) .
+2 +
+Hence,
+I(u)=
+(cid:90) (t−|u|)+ e−πr2/4· 1
+dr =
+1(cid:90) 2(t−|u|)+ e−πs2/4ds= √
+π·erf
+(cid:0) √
+π(t−|u|)
+(cid:1)
+.
+4 2 +
+−(t−|u|)+ 0
+√
+Thus, I(u) is supported in |u|≤t, bounded by π, and smooth except at |u|=t.
+Case d=2. m (y) = 1 (t2 − |y|2)−1/2. This is the density of the uniform measure on the disk
+t 2π +
+B (0). ThefunctionI(u)istheGaussian-weightedautocorrelationoftheindicatorofthe
+t
+disk. By radial symmetry and known properties of the Funk–Hecke theorem or direct
+computation (see e.g., [23, Chapter 4]), I(u) is bounded, supported in |u| ≤ 2t, and
+decays smoothly away from the origin.
+Case d=3. Here m (y)= 1 dσ , the normalized surface measure on the sphere ∂B (0). Then
+t 4πt ∂Bt(0) t
+(cid:18) 1 (cid:19)2(cid:90) (cid:20)(cid:90) (cid:16) r (cid:17) (cid:21)(cid:20)(cid:90) (cid:16) r (cid:17) (cid:21)
+I(u)=
+e−π|r|2/4
+δ u+ −y dσ(y) δ u− −z dσ(z) dr.
+4πt 2 2
+R3 ∂Bt ∂Bt
+This is the Gaussian convolution of the surface measure with itself, which is bounded,
+supported in |u|≤2t, and smooth in the interior.
+In all cases d≤3, we have:
+sup |I(u)|≤M <∞, supp(I)⊂B (0).
+2t
+u∈Rd
+We can now majorize the Gabor matrix as follows:
+(cid:90)
+|⟨T π(z)g,π(w)g⟩|2 ≤e−π|β|2 ·∥I∥ e−π|α−u|2 du.
+t ∞
+|u|≤2t
+By convexity, we obtain
+1 1
+|α−u|2 ≥ |α|2−|u|2 ≥ |α|2−4t2 for |u|≤2t,
+2 2
+and thus
+e−π|α−u|2 ≤e−π 2 |α|2 e4πt2 .
+So
+(cid:90)
+e−π|α−u|2 du≤e4πt2 e−π 2 |α|2 ·vol(B 2t (0)).
+|u|≤2t
+Therefore,
+|⟨T t π(z)g,π(w)g⟩|2 ≤C t e−π|β|2 e−π 2 |α|2 ,
+with
+C =∥I∥ ·vol(B
+(0))·e4πt2
+.
+t ∞ 2t
+This gives the claim.
+Compared to [11, Example 5.2.22] we compute the decay in α=x−y, uniformly with respect
+to the time variable t∈R.
+
+[PAGE 33]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 33
+Figure 4. ThemagnitudeoftheGabormatrixG (0,w)=⟨T π(0,0)g,π(y,η)g⟩
+t t
+for the one-dimensional wave equation outlined for y ∈ [−6,6], η ∈
+[−6,6] at times t = 0, 1, 2, 5, using a logarithmic color scale with
+levels=[1e-8,1e-4,1e-2,1e-1,1]. The early and intermediate stages of the
+one-dimensionalwaveevolutionarecaptured: astincreases,thespreadingpropa-
+gationtypicalofthesolutionsofwaveequationsmanifestsitselfthorughastretch-
+ing effect of the Gabor matrix.
+6.3. Lacunas and ghost frequencies. A Petrovsky lacuna is an interior region where the fun-
+damental solution of a linear hyperbolic partial differential equation vanishes, see [1, 2]. For the
+waveequationlacunasappearforeveryodddimensiond. ThecorrespondingWignerkernelelim-
+inateslacunas, atleastinpart, becauseoftheappearancethereoftheghostfrequencies, whereas
+the Gabor matrix re-establishes lacunas, in the sense that the matrix presents an asymptotic
+rapid decay in such regions. The case d=1 gives a simple evidence of the phenomena, with the
+warning that we have to refer to the propagator corresponding to initial data with u =0 in (5),
+1
+namely the Fourier multiplier with symbol
+∂ σ(t,ξ)=cos(2πξt)=
+1(cid:0) e2πiξt+e−2πiξt(cid:1)
+t 2
+and kernel
+E(t,x)=F−1 (cid:0) cos(2πξt) (cid:1) = 1(cid:0) δ (x)+δ (x) (cid:1)
+ξ→x 2 t −t
+where δ (x) are the Dirac distributions at the points x = ±t, that is δ (φ) = φ(±t), for
+±t ±t
+φ∈S(R). The lacuna in this case is given by the interval (−t,t). According to Theorem 3.3 we
+have
+1
+k (z,w)= δ(ξ−η)W(δ +δ )(s,ξ), s=x−y, z =(x,ξ), w =(y,η).
+W 2 t −t
+By applying [11, Proposition 1.3.6 (iv)], we have
+W(δ +δ )(s,ξ)=Wδ (s,ξ)+Wδ (s,ξ)+2ℜ(W(δ ,δ ))(s,ξ)
+t −t t −t t −t
+=δ (s)⊗1 +δ (s)⊗1 +cos(4πξt)δ(s)⊗1 ,
+t ξ −t ξ ξ
+so that we conclude
+1 (cid:0) (cid:1)
+k (z,w)= δ(ξ−η) δ (s)⊗1 +δ (s)⊗1 +cos(4πξt)δ(s)⊗1 .
+W 2 t ξ −t ξ ξ
+Note the appearance of the ghost term cos(4πξt)δ(s)⊗1 at s = 0, center of the lacuna |s| < t.
+ξ
+Instead, the Gabor matrix, provided by the short-time Fourier transform with Gaussian window,
+
+[PAGE 34]
+34 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+reads
+(cid:16) π (cid:17)(cid:90) ∞ (cid:16) π (cid:17)
+G (z,w)=exp − (ξ−η)2 exp − (s−r) E(t,r)dr
+t 2 2
+−∞
+1 (cid:16) π (cid:17)(cid:16) (cid:16) π (cid:17) (cid:16) π (cid:17)(cid:17)
+= exp − (ξ−η)2 exp − (s+t)2 +exp − (s−t)2 , s=x−y,
+2 2 2 2
+where the ghost term at s=0 does not appear, being the Gabor matrix there
+(cid:16) π (cid:17) (cid:16) π (cid:17)
+exp − (ξ−η)2 exp − t2 .
+2 2
+In dimension d=3, the propagation is given by the density measure 1 dσ and the lacuna
+4πt ∂Bt(0)
+is given by the region |s|<t, s∈R3. The estimates in Corollary 6.6 can be improved as follows,
+with rapid decay with respect to t∈R for s=x−y in the lacuna.
+Proposition 6.7. Let T be the wave propagator in dimension d = 3. Then, the Gabor matrix
+t
+in (79) satisfies the estimate
+|⟨T π(z)g,π(w)g⟩|≤t exp
+(cid:0) −π(|x−y|−t)2(cid:1)
+exp
+(cid:0) −π|ξ−η|2(cid:1)
+,
+t 2 2
+where t>0, z =(x,ξ), w =(y,η)∈R2d.
+Proof. From Proposition 3.5 and Remark 3.8, we have
+(cid:90)
+|⟨T t π(z)g,π(w)g⟩|=exp (cid:0) −π 2 |ξ−η|2(cid:1) e− π 2 |s−r|2 dµ t (r),
+with s = x − y and dµ (r) = (4πt)−1dσ (r), cf. (77). We normalize the Gaussian as
+t ∂Bt(0)
+g(t)=23/4e−π|y|2, y ∈R3.
+(cid:12) (cid:12)
+Since |s−r|≥(cid:12)|s|−|r|(cid:12), we can estimate
+(cid:90) (cid:90) (cid:90)
+e− π 2 |s−r|2 dµ t (r)≤ e− π 2 (|s|−|r|)2 dµ t (r)=e− π 2 (|s|−t)2 dµ t (r),
+(cid:82)
+where dµ (r)=t, and the conclusion follows.
+t
+7. A metaplectic approach
+Metaplectic arguments have been used extensively for the analysis of Schr¨odinger equations
+with real quadratic Hamiltonians, for the propagator of the corresponding Cauchy problem can
+be represented as a one parameter subgroup of Mp(d,R). Even though the evolution of (57) is
+not in Mp(d,R), metaplectic arguments can still be applied to simplify the computation of the
+Wigner operator (73), and there are situations, such as the complex Hermite equation, where
+they become indispensable.
+7.1. A glimpse on the H¨ormander’s metaplectic semigroup. The complex symplectic
+group Sp(d,C) is the group of matrices S ∈ C2d×2d satisfying S⊤JS = J, where J is as in
+(15). Other than by J, it is generated by matrices in the form D and V , as in (16) and (17),
+E Q
+respectively, with E ∈ GL(d,C) and Q ∈ Sym(d,C). Extending the metaplectic representation
+to Sp(d,C) so that for every S ∈ Sp(d,C), all the corresponding metaplectic operators Sˆ are
+bounded on L2(Rd) is not feasible. For the sake of concreteness, if Q ∈ Sym(d,C), the operator
+p f(x) = eiπQx·xf(x) is bounded on L2(Rd) if and only if ℑ(Q) ≥ 0. Therefore, an analogue
+Q
+of the metaplectic representation for complex symplectic matrices needs to restrict Sp(d,R) to
+a subsemigroup of it, thereby associating to every admissible S ∈ Sp(d,C) an operator bounded
+on L2(Rd), defined up to a phase factor. A sufficient positivity condition on these symplectic
+
+[PAGE 35]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 35
+matrices for the L2 boundedness of the corresponding operators, together with the form of the
+corresponding metaplectic operators, was established by Ho¨rmander in [20]. We consider here an
+equivalent formulation proved in the same paper.
+Definition 7.1. We say that an operator Sˆ:L2(Rd)→L2(Rd) is in the metaplectic semigroup,
+here denoted by Mp (d,C), if Sˆ=Sˆ TˆSˆ , where Sˆ ,Sˆ ∈Mp(d,R) and
++ 1 2 1 2
+Tˆ =Tˆ ⊗...⊗Tˆ ,
+1 d
+where, for j =1,...,d, Tˆ has one of the following forms
+j
+Tˆ g(t)=p g(t)=e−παjt2 g(t), for some α ≥0,
+j iαj j
+or
+T(cid:98)j g(x)=R
+ϑj
+g(x)=
+cosh(
+1
+ϑ )1/2
+(cid:90) ∞ gˆ(η) exp (cid:18) −
+cosh
+π
+(ϑ )
+(cid:2) (x2+η2)sinh(ϑ
+j
+)−2ixη (cid:3) (cid:19) dη,
+j −∞ j
+for some ϑ ≥0 (g ∈L2(R)).
+j
+For the rest of this work, if Sˆ∈Mp (d,C), the decomposition Sˆ=Sˆ TˆSˆ of Definition 7.1 is
++ 1 2
+understood.
+Remark 7.2. Observe that if α = ϑ = 0 for some j = 1,...,d in Definition 7.1, the two
+j j
+operators defining Tˆ have the same expression: Tˆ =id .
+j j L2
+For the properties of Mp (d,C) we address [20]. In particular, it is proven in [20] that the
++
+double cover πMp :Mp(d,R)→Sp(d,R) extends to a double cover of a subsemigroup of Sp(d,C)
+constructed as follows. For α,ϑ≥0, H¨ormander considered
+   
+1 0 coshϑ −isinhϑ
+V iα =  and R ϑ = ,
+iα 1 isinhϑ coshϑ
+thereby defining T = πMp(Tˆ) = T ⊗...⊗T , where T = V or T = R , correspondingly.
++ 1 d j iαj j ϑj
+Consequently, πMp(Sˆ)=S TS , with S =πMp(Sˆ ) and T as above.
++ 1 2 j j
+Definition 7.3. We set Sp (d,C)=πMp(Mp (d,C)).
++ + +
+It was proven by H¨ormander that Sp (d,C)⊂Sp(d,C) is a subsemigroup. The tensor nature
++
+of the operator Tˆ in Definition 7.1 suggests that a deeper study of tensor products of operators
+in Mp (d,C) is needed. The following result generalizes Theorem B1 in [4] to H¨ormander’s
++
+framework.
+Lemma 7.4. Let Sˆ ,Sˆ ∈Mp (d,C). There exists a unique operator Sˆ∈Mp (2d,C) such that
+1 2 + +
+Sˆ(f ⊗g)=Sˆ f ⊗Sˆ g, f,g ∈L2(Rd).
+1 2
+Moreover, if S =πMp(Sˆ ), j =1,2, then πMp(Sˆ)=S ⊗S .
+j + j + 1 2
+Proof. Since Mp (d,C) ⊆ B(L2(Rd)), the existence and the uniqueness of Sˆ := Sˆ ⊗ Sˆ ∈
++ 1 2
+B(L2(Rd)) follow by standard operator theory, see e.g. [21, Theorem 2.6.12]. We have to prove
+that Sˆ∈Mp (d,C) and that its projection is S =S ⊗S .
++ 1 2
+Let Sˆ(1),Sˆ(2),Sˆ(1),Sˆ(2) ∈Mp(d,R) and Tˆ ,Tˆ be such that
+1 1 2 2 1 2
+Sˆ =Sˆ(1)Tˆ Sˆ(2), j =1,2.
+j j j j
+
+[PAGE 36]
+36 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Then,
+Sˆ=Sˆ ⊗Sˆ =(Sˆ(1)Tˆ Sˆ(2))⊗(Sˆ(1)Tˆ Sˆ(2)).
+1 2 1 1 1 2 2 2
+Since Sˆ and
+(Sˆ(1)⊗Sˆ(1))(Tˆ ⊗Tˆ )(Sˆ(2)⊗Sˆ(2))
+1 2 1 2 1 2
+are bounded on L2(Rd) and they act the same on tensors f ⊗g, f,g ∈L2(Rd),
+Sˆf =(Sˆ(1)⊗Sˆ(1))(Tˆ ⊗Tˆ )(Sˆ(2)⊗Sˆ(2))f, f ∈L2(R2d),
+1 2 1 2 1 2
+by uniqueness of tensor products of bounded operators on L2(Rd).
+By [4, Theorem B1], Sˆ(1) ⊗Sˆ(1),Sˆ(2) ⊗Sˆ(2) are in Mp(2d,R) with projections S(1) ⊗S(1)
+1 2 1 2 1 2
+and S(2) ⊗ S(2), respectively. On the other hand, the same claim holds trivially for Tˆ ⊗ Tˆ
+1 2 1 2
+by construction, for Tˆ and Tˆ are themselves tensor products and πMp(Tˆ ⊗Tˆ ) = T ⊗T by
+1 2 + 1 2 1 2
+definition. Consequently, Sˆ∈Mp (2d,C) and
++
+πMp(Sˆ)=πMp(Sˆ(1)⊗Sˆ(1))πMp(Tˆ ⊗Tˆ )πMp(Sˆ(2)⊗Sˆ(2))=(S(1)⊗S(1))(T ⊗T )(S(2)⊗S(2))
++ + 1 2 + 1 2 + 1 2 1 2 1 2 1 2
+=(S(1)T S(2))⊗(S(1)T S(2))=S ⊗S .
+1 1 1 2 2 2 1 2
+This concludes the proof.
+Example 7.5. Let Q∈Sym(d,C) with ℑ(Q)≥0. The operator
+(81) p f(x)=Φ (x)f(x),
+Q Q
+where Φ (x) = eiπQx·x is a complex Gaussian, is metaplectic with projection πMp(p ) = V ,
+Q + Q Q
+where V is defined precisely as in (17). Moreover, if P ∈Sym(d,C) with ℑ(P)≤0, the Fourier
+Q
+multiplier
+m f =F−1(Φ fˆ)
+P −P
+is metaplectic with projection V⊤.
+P
+7.2. Metaplectic analysis of the complex heat equation. A metaplectic operator Sˆ in
+Mp(d,R) satisfies
+W(Sˆf,Sˆg)=T W(f,g),
+S−1
+where T f(z) = f(S−1z) is a linear rescaling, thus the Wigner operator of Sˆ consists of a
+S−1
+rescaling of the phase-space domain, and, consequently, its Wigner kernel k is the distribution
+W
+k (z,w)=δ ,
+W w=S−1z
+which is concentrated on the manifold {z = Sw}. The propagator of the Cauchy problem (57),
+which defines the one parameter semigroup {Sˆ} ⊂ Mp (d,C) expressed by (59) does not
+t t≥0 +
+satisfy this property: by decomposing
+Sˆ =Sˆ Tˆ,
+t 1
+where Sˆ =m ∈Mp(d,R) and Tˆ =m ∈Mp (d,C), we obtain by (73) that
+1 −4πβtI 4πiαtI +
+W(Sˆf,Sˆg)(z)=K′W(f,g)(S−1z),
+1
+
+[PAGE 37]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 37
+where the contribution of K′ cannot be shifted onto the phase-space variable z. Above, we are
+omitting the dependence on t of Sˆ and Tˆ to simplify the notation. To get a deeper insight, we
+1
+begin by exhibiting the Wigner operator of Gaussian multipliers
+m f(x)=F−1(φ fˆ)(x), P ≥0, P ∈Rd×d symmetric,
+−iP P
+where φ (u)=e−πPu·u, using metaplectic arguments.
+P
+Proposition 7.6. For every real symmetric matrix P ≥0 and every f,g ∈L2(Rd),
+(82) W(m f,m g)=(m ⊗p )W(f,g),
+−iP −iP −iP/2 2iP
+up to a phase factor, where p is defined as in (81).
+2iP
+Proof. Let f,g ∈L2(Rd). Observe that
+m g =m g¯.
+−iP −iP
+Let A (cid:91) ∈ Mp(2d,R) be the metaplectic operator so that W(f,g) = A (cid:91) (f ⊗g¯), specifically
+1/2 1/2
+A (cid:91) =F T , where F is defined as in (21), and T is defined as in (18) with
+1/2 2 Ew 2 Ew
+ 
+I I/2
+E
+w
+= .
+I −I/2
+(cid:91)
+Explicitly, the projection of A is
+1/2
+ 
+I I O O
+2 2
+ 
+O O I −I
+A 1/2 =   2 2 ,
+O O I I 
+ 
+ 
+−I I O O
+see also [7] for the details. Then,
+(cid:91) (cid:91) (cid:91)−1(cid:91)
+W(m f,m g)=A (m ⊗m )(f ⊗g¯)=A (m ⊗m )A A (f ⊗g¯)
+−iP −iP 1/2 −iP −iP 1/2 −iP −iP 1/2 1/2
+(cid:91) (cid:91)−1
+=A (m ⊗m )A W(f,g).
+1/2 −iP −iP 1/2
+By arguing at the level of the symplectic projections, we obtain
+   
+I I O O I O −iP O I O O −I
+2 2 2
+   
+O O I −IO I O −iPI O O I 
+A 1/2 (V − ⊤ iP ⊗V − ⊤ iP )A− 1/ 1 2 =   O O I 2 I 2     O O I O      O I I O 2   
+   2 
+   
+−I I O O O O O I O −I I O
+2
+ 
+I O −iP/2 O
+ 
+O I O O
+=   O O I O    =V − ⊤ iP/2 ⊗V 2iP .
+ 
+ 
+O 2iP O I
+
+[PAGE 38]
+38 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Therefore, (82) follows up to a phase factor by the fact that the double covering πMp is a homo-
++
+morphism.
+As a corollary, we retrieve (73).
+Corollary 7.7. Consider the propagator S(cid:98)t ∈ Mp
++
+(d,C) of (57), expressed in (59). Then, for
+every t≥0 and x,ξ ∈Rd,
+W(u(t,·))(x,ξ)=e−8π2αt|ξ|2F−1(e−2π2αt|·|2
+⊗1)∗Wu (x+4πβtξ,ξ).
+0
+In particular, if t>0,
+W(u(t,·))(x,ξ)=(2παt)−d/2e−8π2αt|ξ|2 [(e−|·|2/2αt⊗δ)∗Wu
+](x+4πβtξ,ξ).
+0
+Proof. For t=0 there is nothing to say. Let t>0. A simple restatement of (59), gives
+u(t,x)=m u (x)=m m u (x),
+−4πi(α+iβ)tI 0 −4πiαtI 4πβtI 0
+yielding
+W(u(t,·))(x,ξ)=W(S(cid:98)t u
+0
+)(x,ξ)=W(m
+4πβtI
+m
+−4πiαtI
+u
+0
+)(x,ξ)
+=W(m u )(x+4πβtξ,ξ).
+−4πiαtI 0
+By Proposition 7.6 with P =4παtI, for y,η ∈Rd,
+W(m u )(y,η)=(m ⊗p )Wu (y,η)
+−4πiαtI 0 −2πiαtI 8πiαtI 0
+=e−8π2αt|η|2F−1(e−2π2αt|·|2
+⊗1)∗Wu (y,η),
+0
+whence
+W(u(t,·))(x,ξ)=W(m u )(x+4πβtξ,ξ)
+−4πiαtI 0
+=e−8π2αt|ξ|2F−1(e−2π2αt|·|2
+⊗1)∗Wu (x+4πβtξ,ξ)
+0
+=(2παt)−d/2e−8π2αt|ξ|2 [(e−|·|2/2αt⊗δ)∗Wu
+](x+4πβtξ,ξ).
+0
+This concludes the proof.
+In conclusion, metaplectic arguments simplified the computation of the Wigner operator for
+thecomplexheatsemigroup,astheburdencomputationofSection5reducedbasicallytoamatrix
+multiplication. Then, we turn our attention to the Hermite equations.
+7.3. The Hermite semigroup. Consider the Cauchy problem
+(cid:40) (cid:16) (cid:17)
+∂ u= 1 ∆−2π|x|2 u,
+(83) t 2π
+u(0,x)=u ,
+0
+with u ∈S′(Rd), whose evolution is expressed by the one-parameter semigroup
+0
+1 (cid:90)
+(84) R u (x)= u
+(η)e−πtanh(2t)(|x|2+|η|2)e2πixη/cosh(2t)dη,
+2t 0 cosh(2t)d/2 (cid:99)0
+Rd
+see [15, Chapter 5.2]. In (84), we are adopting the abuse of notation R = R , where Θ =
+2t Θ
+(2t,...,2t) ∈ Rd . In this section, we will therefore study the Wigner kernel and the Gabor
+≥0
+matrix of the operators R in full generality.
+Θ
+
+[PAGE 39]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 39
+Remark 7.8. Our interest in the full-general setting is also justified by the fact that the operator
+R , with Θ = (ϑ ,...,ϑ )t, for t,ϑ ,...,ϑ ≥ 0, defines the propagator for the anisotropic
+Θ 1 d 1 d
+Hermite equation
+(cid:40) ∂ u= (cid:80)d (cid:16) ϑj ∂2 −πϑ x2 (cid:17) u,
+t j=1 4π∂x2 j j
+j
+u(0,x)=u (x).
+0
+Proposition 7.9. For Θ=(ϑ ,...,ϑ )∈Rd , we have
+1 j ≥0
+(85) W(R f,R g)=T√ R T √ W(f,g), f,g ∈L2(Rd)
+Θ Θ 2I2d (Θ,Θ) 1/ 2I2d
+up to a phase factor, where the rescalings are defined as in (18).
+Proof. Let f,g ∈L2(Rd). First, observe that if ϑ≥0 then
+R g =R g¯.
+ϑ ϑ
+Since R =
+(cid:78)d
+R , we obtain that
+Θ j=1 ϑj
+(86) R g =R g¯,
+Θ Θ
+holdswheneverg = (cid:78)d g ,g ∈L2(R),j =1,...,d,andthereforeastandarddensityargument
+j=1 j j
+shows that (86) holds for every g ∈L2(Rd). Arguing similarly to Proposition 7.6,
+(cid:91) (cid:91) (cid:91)−1(cid:91)
+W(R f,R g)=A (R ⊗R )(f ⊗g¯)=A (R ⊗R )A A (f ⊗g¯)
+Θ Θ 1/2 Θ Θ 1/2 Θ Θ 1/2 1/2
+(cid:91) (cid:91)−1
+=A (R ⊗R )A W(f,g).
+1/2 Θ Θ 1/2
+At the level of Sp (d,C),
++
+ 
+cosh(ϑ ) ... 0 −isinh(ϑ )/2 ... 0
+1 1
+ 
+
+
+. .
+.
+... . .
+.
+. .
+.
+... . .
+.
+
+
+ 
+ 
+ 0 ... cosh(ϑ ) 0 ... −isinh(ϑ )/2 
+A (R ⊗R )A−1 = d d 
+1/2 Θ Θ 1/2  
+ 2isinh(ϑ ) ... 0 cosh(ϑ ) ... 0 
+ 1 1 
+  . . . ... . . . . . . ... . . .  
+ 
+ 
+0 ... 2isinh(ϑ ) 0 ... cosh(ϑ )
+d d
+=D√ (R ⊗R )D √ ,
+2I2d Θ Θ 1/ 2I2d
+Formula (85) follows by observing R ⊗R =R .
+Θ Θ (Θ,Θ)
+Recall that if T :S′(Rd)→S′(Rd) and T :S′(Rd)→S′(Rd) have kernels k ∈S′(R2d) and
+1 2 T1
+k ∈S′(R2d), the composition T T has kernel k given by
+T2 1 2 T1T2
+(cid:90)
+(87) k (x,y)= k (x,z)k (z,y)dz,
+T1T2 T1 T2
+Rd
+(see Theorem 4.6 in [5]). By writing explicitly the Fourier transform in the definition of R ,
+Θ
+Θ=(ϑ ,...,ϑ )∈Rd , and integrating the Gaussian, we easily see that the kernel k′ of R
+1 d ≥0 (Θ,Θ)
+
+[PAGE 40]
+40 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+is given by
+ 
+d d
+(88) k′(x,ξ,y,η)= (cid:89) [sinh(ϑ j )]−1 exp− tanh π (ϑ ) (cid:88)(cid:0) x2 j +ξ j 2+y j 2+η j 2(cid:1) 
+j
+j=1 j=1
+ϑj̸=0
+ 
+d d
+2π (cid:88) (cid:89)
+×exp
+sinh(ϑ )
+(x
+j
+y
+j
++ξ
+j
+η
+j
+) δ
+xj=yj
+δ
+ξj=ηj
+.
+j
+j=1 j=1
+ϑj=0
+A straightforward application of (87) on (88), using that the kernels of T are
+2±1/2I
+K (z,w)=2±d/2δ ,
+± w=2±1/2z
+yields the following corollary.
+Corollary 7.10. The Wigner kernel k of R is given by
+W Θ
+ 
+d d
+(89) k W (x,ξ,y,η)= (cid:89) [sinh(ϑ j )]−1 exp− tan 2 h π (ϑ ) (cid:88)(cid:0) x2 j +ξ j 2+y j 2+η j 2(cid:1) 
+j
+j=1 j=1
+ϑj̸=0
+ 
+d d
+4π (cid:88) (cid:89)
+×exp
+sinh(ϑ )
+(x
+j
+y
+j
++ξ
+j
+η
+j
+) δ
+xj=yj
+δ
+ξj=ηj
+.
+j
+j=1 j=1
+ϑj=0
+Proposition 7.11. The modulus of the Gabor matrix G(z,w) of R is
+Θ
+ 
+d d
+(90)|G(z,w)|=2−d (cid:89) sinh(ϑ j )−1/2 exp− π 4 (cid:88)(cid:2) 1+e−ϑj (cid:3) (z j −w j )2 
+j=1 j=1
+ϑj̸=0
+ 
+d d
+×exp− π 4 (cid:88)(cid:2) 1−e−ϑj (cid:3) (z j +w j )2  (cid:89) exp (cid:16) − π 2 (z j −w j )2 (cid:17) .
+j=1 j=1
+ϑj=0
+In particular, we obtain the modulus of the Gabor matrix G (z,w) of the evolution operator of
+t
+(83):
+(cid:104) π(cid:16) (cid:17)(cid:105)
+|G (z,w)|=2−d[sinh(2t)]−d/2exp − (1+e−t)|z−w|2+(1−e−t)|z+w|2 .
+t 4
+Proof. It is a straightforward computation accompanied by a standard tensorization argument,
+using (33). By the expression (89) it is clear that we just need to argue for each j separately.
+Therefore, for each j =1,...,d, we convolve the corresponding factor of (89) with the Gaussian
+2e−2π|·|2. The identity (90) is then obtained by taking the product over j, and observing that
+cosh(ϑ )−sinh(ϑ )=exp(−ϑ ).
+j j j
+
+[PAGE 41]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 41
+8. The complex Hermite equation
+Finally, we consider the Cauchy problem
+(cid:40) (cid:16) (cid:17)
+∂ u=(ϑ+iµ) 1 ∆−π|x|2 u,
+(91) t 4π
+u(0,x)=u ∈S(Rd),
+0
+with ϑ>0 and µ∈R. With an abuse of notation, the propagator is given by the operator
+(cid:90)
+R u (x)=cosh((ϑ+iµ)t)−d/2 u (η)e−πtanh((ϑ+iµ)t)(|x|2+|η|2)e2πixη/cosh((ϑ+iµ)t)dη.
+(ϑ+iµ)t 0 (cid:99)0
+Rd
+TocomputeR explicitly,weworkatthelevelofmetaplecticprojections. Specifically,using
+(ϑ+iµ)t
+that
+    
+cosh((ϑ+iµ)t)I −isinh((ϑ+iµ)t)I cosh(ϑt)I −isinh(ϑt)I cos(µt)I sin(µt)I
+ =  ,
+isinh((ϑ+iµ)t)I cosh((ϑ+iµ)t)I isinh(ϑt)I cosh(ϑt)I −sin(µt)I cos(µt)I
+(cid:124) (cid:123)(cid:122) (cid:125)(cid:124) (cid:123)(cid:122) (cid:125)
+=:Rϑt =Sµt
+we obtain
+R =R F ∈Mp (d,C),
+(ϑ+iµ)t ϑt µt +
+where F denotes the Fractional Fourier transform with parameter µt:
+µt
+(cid:90)
+F f(ξ)=(1−icot(µt))d/2 f(x)eiπ(|x|2+|ξ|2)/tan(µt)e−2πixξ/sin(µt)dx, f ∈S(Rd)
+µt
+Rd
+(if sin(µt) ̸= 0). We omit the correct choice of the branch of the square root for simplicity.
+Moreover F = id and F = T , k ∈ Z, up to a phase factor. Observe that if
+2kπ L2 π+2kπ −I
+g(t) = e−π|t|2, F g = g for every µ ∈ R and for every t ≥ 0. Thus, the Gabor matrix of the
+µt
+propagator (91) is given by
+⟨R π(z)g,π(w)g⟩=⟨R F π(z)g,π(w)g⟩=⟨R π(S z)F g,π(w)g⟩
+(ϑ+iµ)t ϑt µt ϑt µt µt
+=⟨R π(S z)g,π(w)g⟩.
+ϑt µt
+By applying Proposition 7.11, we obtain:
+Corollary 8.1. The Gabor matrix of the evolution operator of (91) satisfies for t>0
+(cid:12) (cid:12)⟨R
+(ϑ+iµ)t
+π(z)g,π(w)g⟩ (cid:12) (cid:12)=2−d[sinh(ϑt)]−d/2 exp (cid:16) − π
+4
+(1+e−ϑt)|S
+µt
+z−w|2 (cid:17)
+(cid:16) π (cid:17)
+×exp − (1−e−ϑt)|S z+w|2 .
+4 µt
+See Figure 5 for a visual representation. As for the Wigner kernel k , we use the composition
+W
+law of kernels (87).
+Corollary 8.2. For t>0, the Wigner kernel k of the evolution operator of (91) is
+W
+(cid:18) (cid:19) (cid:18) (cid:19)
+k (z,w)=[sinh(ϑt)]−d exp − 2π (cid:0) |z|2+|w|2(cid:1) exp 4π S−1w·z , z,w ∈R2d.
+W tanh(ϑt) sinh(ϑt) µt
+
+[PAGE 42]
+42 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Figure 5. Plots in logarithmic color scale of |G (z,w)| =
+t
+(cid:12) (cid:12)
+(cid:12)⟨R
+(ϑ+iµ)t
+π(z)g, π(w)g⟩(cid:12) for the complex Hermite equation with random
+parameters ϑ = 0.7 and µ = 1.3, outlined for z = (0,1). The panels correspond
+to times t=01, 2, 5. The peak of the Gabor matrix undergoes a clear rotation
+in the (y,η)-plane induced by the fractional Fourier transform component F ,
+µt
+its Gaussian shape and width remain constant, and it undergoes an exponential
+dumping due to the coefficient (2sinh(ϑt))−1/2. Hence, unlike the complex heat
+equation displayed in Figure 2, there is no diffusion or spreading, but a rigid
+rotation of the localization region in phase space.
+Proof. Since F ∈ Mp(d,R) and has projection S , we know that its Wigner kernel is the
+µt µt
+distribution kF
+µt
+(z,w)=δ
+w=Sµtz
+. On the other hand, the Wigner kernel k
+W
+′ of R
+ϑt
+is given by
+(89), with Θ=(ϑt,...,ϑt)∈Rd :
+>0
+(cid:18) (cid:19) (cid:18) (cid:19)
+k′ (z,w)=[sinh(ϑt)]−d exp − 2π (cid:0) |z|2+|w|2(cid:1) exp 4π z·w .
+W tanh(ϑt) sinh(ϑt)
+Therefore, by (87), we see that the Wigner kernel k of R is
+W (ϑ+iµ)t
+(cid:90)
+k (z,w)= k′ (z,ζ)δ dζ =k′ (cid:0) z,S−1w (cid:1)
+W W w=Sµtζ W µt
+R2d
+(cid:18) (cid:19) (cid:18) (cid:19)
+=[sinh(ϑt)]−d exp − 2π (cid:0) |z|2+|S−1w|2(cid:1) exp 4π S−1w·z .
+tanh(ϑt) µt sinh(ϑt) µt
+Since S is a rotation, the assertion follows.
+µt
+Acknowledgements
+The three authors have been supported by the Gruppo Nazionale per l’Analisi Matematica,
+la Probabilit`a e le loro Applicazioni (GNAMPA) of the Istituto Nazionale di Alta Matematica
+(INdAM). Gianluca Giacchi has been supported by the SNSF starting grant “Multiresolution
+methods for unstructured data” (TMSGI2 211684).
+References
+[1] M.F.Atiyah,R.Bott,andL.Ga˙rding.Lacunasforhyperbolicdifferentialoperatorswithconstantcoefficients.
+I.Acta Math.,124:109–189,1970.
+[2] M.F.Atiyah,R.Bott,andL.Ga˙rding.Lacunasforhyperbolicdifferentialoperatorswithconstantcoefficients.
+II.Acta Math.,131:145–206,1973.
+[3] A.Chertock,C.Leonard,andS.Tsynkov.Findingtheshapeoflacunaeofthewaveequationusingartificial
+neuralnetworks.InAppliedmathematicalanalysisandcomputations.II,volume472ofSpringerProc.Math.
+Stat.,pages269–283.Springer,Cham,[2024]©2024.
+
+[PAGE 43]
+WIGNER AND GABOR PHASE-SPACE ANALYSIS OF PROPAGATORS FOR EVOLUTION EQUATIONS 43
+[4] E.CorderoandG.Giacchi.Symplecticanalysisoftime-frequencyspaces.J.Math.PuresAppl.(9),177:154–
+177,2023.
+[5] E. Cordero, G. Giacchi, and E. Pucci. Understanding of linear operators through Wigner analysis. J. Math.
+Anal. Appl.,543(1):PaperNo.128955,24,2025.
+[6] E. Cordero, G. Giacchi, and L. Rodino. Wigner representation of Schr¨odinger propagators. arXiv preprint
+arXiv:2311.18383,2023.
+[7] E.Cordero,G.Giacchi,andL.Rodino.Wigneranalysisofoperators.PartII:Schr¨odingerequations.Comm.
+Math. Phys.,405(7):PaperNo.156,39,2024.
+[8] E. Cordero, G. Giacchi, and L. Rodino. Wigner kernel and Gabor matrix of operators. Monatsh. Math.,
+207(1):1–15,2025.
+[9] E.Cordero,F.Nicola,andL.Rodino.ExponentiallysparserepresentationsofFourierintegraloperators.Rev.
+Mat. Iberoam.,31(2):461–476,2015.
+[10] E. Cordero, F. Nicola, and L. Rodino. Gabor representations of evolution operators. Trans. Amer. Math.
+Soc.,367(11):7639–7663,2015.
+[11] E. Cordero and L. Rodino. Time-Frequency Analysis of Operators, volume 75 of De Gruyter Studies in
+Mathematics.DeGruyter,Berlin,[2020]©2020.
+[12] E.CorderoandL.Rodino.Wigneranalysisofoperators.PartI:Pseudodifferentialoperatorsandwavefronts.
+Appl. Comput. Harmon. Anal.,58:85–123,2022.
+[13] M. A. de Gosson. Symplectic Methods in Harmonic Analysis and in Mathematical Physics, volume 7 of
+Pseudo-Differential Operators. Theory and Applications.Birkh¨auser/SpringerBaselAG,Basel,2011.
+[14] M.A.deGosson.TheWignerTransform.AdvancedTextbooksinMathematics.WorldScientificPublishing
+Co.Pte.Ltd.,Hackensack,NJ,2017.
+[15] G.B.Folland.Harmonic Analysis in Phase Space,volume122ofAnnals of Mathematics Studies.Princeton
+UniversityPress,Princeton,NJ,1989.
+[16] D. Gabor. Theory of communication. Part 1: The analysis of information. J. Instn. Electr. Eng. - Pt. III,
+93:429–441,1946.
+[17] I. M. Gelfand and G. E. Shilov. Generalized Functions. Vol. 3. AMS Chelsea Publishing, Providence, RI,
+2016.Theoryofdifferentialequations,Translatedfromthe1958Russianoriginal[MR0106410]byMeinhard
+E.Mayer,Reprintofthe1967Englishtranslation[MR0217416].
+[18] G.GiacchiandL.Rodino.Metaplecticoperatorswithquasi-diagonalkernels.Math.Nachr.,pages1–21,2025.
+[19] L. Ho¨rmander. The Analysis of Linear Partial Differential Operators. I, volume 256 of Grundlehren der
+mathematischenWissenschaften[FundamentalPrinciplesofMathematicalSciences].Springer-Verlag,Berlin,
+secondedition,1990.DistributiontheoryandFourieranalysis.
+[20] L. H¨ormander. Symplectic classification of quadratic forms, and general Mehler formulas. Math. Z.,
+219(3):413–449,1995.
+[21] R. V. Kadison and J. R. Ringrose. Fundamentals of the Theory of Operator Algebras. Vol. I, volume 15 of
+GraduateStudiesinMathematics.AmericanMathematicalSociety,Providence,RI,1997.Elementarytheory,
+Reprintofthe1983original.
+[22] H.Knutsen.NotesonHardy’suncertaintyprinciplefortheWignerdistributionandSchro¨dingerevolutions.
+J. Math. Anal. Appl.,525(1):127116,2023.
+[23] J. Rauch. Partial Differential Equations, volume 128 of Graduate Texts in Mathematics. Springer-Verlag,
+NewYork,1991.
+[24] H. H. Szu and J. A. Blodgett. Wigner distribution and ambiguity function. AIP Conference Proceedings,
+65(1):355–381,121980.
+[25] N.Teofanov.Modulationspaces,Gelfand-Shilovspacesandpseudodifferentialoperators.Sampl.TheorySignal
+Image Process.,5(2):225–242,2006.
+[26] N. Teofanov. Ultradistributions and time-frequency analysis. In Pseudo-differential operators and related
+topics,volume164ofOper. Theory Adv. Appl.,pages173–192.Birkha¨user,Basel,2006.
+[27] J. Toft. The Bargmann transform on modulation and Gelfand-Shilov spaces, with applications to Toeplitz
+andpseudo-differentialoperators.J. Pseudo-Differ. Oper. Appl.,3(2):145–227,2012.
+[28] E.Wigner.Onthequantumcorrectionforthermodynamicequilibrium.Phys. Rev.,40:749–759,Jun1932.
+
+[PAGE 44]
+44 ELENACORDERO,GIANLUCAGIACCHI,ANDLUIGIRODINO
+Universita` di Torino, Dipartimento di Matematica, via Carlo Alberto 10, 10123 Torino, Italy
+Email address: elena.cordero@unito.it
+Universita` della Svizzera italiana, East Campus, Sector D, Via la Santa 1, 6962 Lugano, Switzer-
+land.
+Email address: gianluca.giacchi@usi.ch
+Universita` di Torino, Dipartimento di Matematica, via Carlo Alberto 10, 10123 Torino, Italy
+Email address: luigi.rodino@unito.it

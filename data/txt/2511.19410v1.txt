@@ -1,0 +1,1441 @@
+[PAGE 1]
+POWERS OF ABELIAN VARIETIES OVER Q(t) NOT
+ISOGENOUS TO A JACOBIAN
+OLIVIER DE GAAY FORTMAN AND ANANTH N. SHANKAR
+Abstract. We prove the existence of abelian varieties over Q(t) with
+no power isogenous to a Jacobian. Moreover, given a positive integer
+N, we prove the existence of abelian varieties over Q(t) with maximal
+monodromy such that the nth power is not isogenous to a Jacobian for
+n ≤ N. We make use of an Arakelov inequality established by Lu and
+Zuo,aswellasintersectiontheoreticmethods,toproveourmainresults.
+1. Introduction
+Every abelian variety A over an algebraically closed field is dominated
+by a Jacobian, but not always isogenous to one: over C this follows from a
+countabilityargument,overQthiswasprovenbyChai–OortandTsimerman
+[CO12; Tsi12], and over F (t) this was proven by the second named author
+p
+and Tsimerman [ST25].1
+This leaves open the question whether some power of A is isogenous to a
+Jacobian. In[GFS25],thefirstnamedauthorandSchreiedershowedthatthe
+answer is again no in general: for any g ≥ 4, there exists a complex abelian
+variety of dimension g with no power isogenous to a Jacobian, and for g = 5
+one can find intermediate Jacobians of smooth cubic threefolds among such
+examples. The authors ask whether one can find abelian varieties over Q
+with no power isogenous to a Jacobian, see [GFS25, Remark 1.6].
+The first main result of this paper says that if g ≥ 16 is a power of 2,
+then such examples exist at least over Q(t). By a Jacobian, we mean the
+Jacobian of a projective stable curve of compact type.
+Theorem 1.1. Let g = 2d with d ≥ 4. Then there exists an abelian variety
+A of dimension g over Q(t) with no power An isogenous to a Jacobian.
+Let A be the moduli space of principally polarized abelian varieties of
+g
+dimensiong. Apointx ∈ A iscalledHodge generic ifxisnotcontainedina
+g
+specialsubvarietyofA ofpositivecodimension—equivalently,theassociated
+g
+Mumford–Tate group is GSp . In [Tsi12], Tsimerman showed that one can
+2g
+find CM abelian varieties of dimension g ≥ 4 which are not isogenous to
+a Jacobian; in [MZ20] and [ST25], the authors (using different methods)
+showed that there are also Hodge generic Q points of A with that property.
+g
+Date: November 25, 2025.
+1Thecaseoffinitefieldsisexpectedtobedifferentassuggestedbyheuristics,indepen-
+dently offered by [ST18] and Poonen.
+1
+5202
+voN
+42
+]GA.htam[
+1v01491.1152:viXra
+
+[PAGE 2]
+2 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+As the proof of Theorem 1.1 shows, for g = 2d ≥ 16, there are x ∈
+A (Q(t)), the geometric generic point of a special curve C ⊂ A , such that
+g g
+A has no power isogenous to a Jacobian. It is natural to ask whether there
+x
+exist Hodge generic points x ∈ A (Q(t)) with that same property. Our
+g
+second main result says that at least for bounded powers, the answer is yes.
+Theorem 1.2. Let g = 2d ≥ 16 and N ≥ 1. Then there exists a Hodge
+generic point x = [A] ∈ A (Q(t)) such that the corresponding abelian variety
+g
+A over Q(t) has no power An with n ≤ N which is isogenous to a Jacobian.
+1.1. Outline of proof. We now briefly describe our methods. Let A be
+g,[r]
+themodulispaceofprincipallypolarizedabelianvarietiesofdimensiongwith
+symplectic level r ≥ 3 structure. The proof of Theorem 1.1 uses an Arakelov
+inequality due to Lu and Zuo [LZ19, Theorem 1.4], which says in particular
+that given a smooth proper curve C ⊂ A with induced abelian scheme
+g,[r]
+π: A → C, one has deg(π Ω ) < (g/2)·deg(Ω ) whenever g ≥ 12 and C
+∗ A/C C
+isgenericallycontainedintheTorellilocus. Ontheotherhand, thisbecomes
+anequalityifC isaShimuracurveofMumfordtype(cf.Definition3.3),from
+which Lu and Zuo deduce that such Shimura curves cannot be generically
+contained in the Torelli locus if g ≥ 12. We apply their Arakelov inequality
+to show that, more generally, the n-th power An cannot be isogenous to a
+η¯
+Jacobian for every n, for η ∈ C the generic point.
+We prove the above for Shimura curves of Mumford type C ⊂ A which
+g,[r]
+are not necessarily smooth. Such curves exist in A for each r ≥ 3. For
+g,[r]
+technical reasons, we proceed in the second part of the paper to assume
+that r is prime. We pick a suitable surface S ⊂ A that contains C as
+g,[r]
+well as Hodge generic points. Theorem 1.1 implies that the induced abelian
+scheme B → S has the property that the n-th power Bn is not isogenous
+η¯
+to a Jacobian for every n, where now η ∈ S denotes the generic point of S.
+Bounding n, we then use an intersection-theoretic argument to find a curve
+C ⊂ S over Q that satisfies the conclusion of Theorem 1.2.
+gen
+1.2. Acknowledgements. WewouldliketothankEmilianoAmbrosi,Philip
+Engel, Stefan Schreieder and Jacob Tsimerman for stimulating discussions.
+O.d.G.F.hasreceivedfundingfromtheERCConsolidatorGrantFourSurf
+№101087365. A.S. was partially supported by the NSF grant DMS-2338942,
+the Institute for advanced studies (via the NSF grant DMS-2424441), and a
+Sloan research fellowship.
+2. Notation and conventions
+We work in characteristic zero. For an integer r ≥ 3, we denote by A
+g,[r]
+the moduli scheme of g-dimensional principally polarized abelian varieties
+with symplectic level r structure, and by X → A the universal family.
+g,[r]
+For an abelian scheme f: A → S over a smooth variety S, the Hodge line
+bundle is the line bundle det(f Ω ), which we often simply denote by
+∗ A/S
+L = det(f Ω ). IfS isapropercurve,thenthedegreeofthevectorbundle
+∗ A/S
+
+[PAGE 3]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 3
+f Ω is the degree of its determinant L. A Shimura curve C ⊂ A will
+∗ A/S g,[r]
+be an irreducible component of a one-dimensional Shimura subvariety of
+A . A subvariety Z ⊂ A is said to have maximal monodromy if the
+g,[r] g,[r]
+map πét(Z) → πét(A ) is surjective.
+1 1 g,[r]
+3. Shimura curves of Mumford type
+In this section, we explain the definition of Shimura curves of Mumford
+type, which are certain special curves C ⊂ A . We follow the construction
+g,[r]
+of [VZ04, Section 5], see also [LZ19, p. 52].
+Let d > 1 be an integer. Let F be a totally real field of degree d over
+Q. Let A be a quaternion algebra over F, which is which at one real place
+of F and ramified at its other real places. Let D = Cor (A) be the
+F/Q
+corestrictionofA,whichisacentralsimplealgebraoverQ. Thatis,putD =
+1
+⊗ (cid:0) A⊗ Q(cid:1),whereσ rangesoverHom(F,Q),andthenD = (D )Gal(Q/Q).
+σ F,σ 1
+Lemma 3.1. Let F and A be as above. Then either one of the following
+conditions holds:
+(1) We have D ≃ M (Q) and d is odd.
+2d
+(2) WehaveD ≃ M (B)forsomenon-splitquaternionalgebraB over
+2d−1 √
+Q, which splits over a quadratic extension L = Q( b) of Q which is
+imaginary if and only if d is even.
+Proof. This is shown in [VZ04, Lemma 5.7]. Alternatively, see [Moo24,
+Proposition 4.2, item (3)]. □
+Remark 3.2. Let d > 1 be an integer, let F be a totally real number field
+of degree d, and let Σ be the set of places of F. Let A be a quaternion
+algebra which is split at one real place of F and ramified at its other real
+places. Such an algebra exists because for every finite set R ⊂ Σ of non-
+complex places such that |R| is even, there exists a quaternion algebra A
+over F which ramifies exactly at the places v ∈ R (see [Voi21, Theorem
+14.6.1]). If d is even then D = Cor (A) ≃ M (B) for some non-split
+F/Q 2d−1
+quaternion algebra, see Lemma 3.1. If d is odd, then one can choose A such
+that D ≃ M (Q) (resp. D ≃ M (B) for some non-split B). Indeed, this
+2d 2d−1
+is true because corestriction of Brauer groups along a finite morphism of
+schemes commutes with base change (see [CTS21, Proposition 3.8.1]), and
+the corestriction map of Brauer groups attached to a finite extension of local
+fields commutes with the local invariant (see [Lor08, p. 237, Theorem 10]).
+Let again d > 1, F a totally real field of degree d over Q, A a quaternion
+algebra over F which is split at one real place of F and ramified at its other
+real places, and D = Cor (A). By Lemma 3.1, there is an embedding
+F/Q
+(3.1) D (cid:44)→ M (Q), ϵ ∈ {0,1}.
+2d+1
+Let O ⊂ A be an order in A, and let O1 ⊂ O∗ be the subgroup of units that
+have reduced norm one. Let σ: F → R be such that A⊗ R ≃ M (R);
+F,σ 2
+
+[PAGE 4]
+4 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+then the image of O1 ⊂ A∗ in GL (R) ⊂ M (R) under this isomorphism is
+2 2
+contained in SL (R), which gives a natural embedding O1 (cid:44)→ SL (R). Let
+2 2
+Γ ⊂ O1beafiniteindextorsion-freearithmeticsubgroup. ThenC := Γ\His
+1
+asmoothpropercurve,see[Shi94,Chapter9]. ThediagonalembeddingO →
+⊗ (cid:0) A⊗ Q(cid:1) induces an embedding O1 → D∗, the embedding
+σ∈Hom(F,Q) F,σ
+(3.1) induces an embedding D∗ (cid:44)→ GL (Q), and the composition
+2d+ϵ
+πét(C ) = Γ (cid:44)→ O1 (cid:44)→ D∗ (cid:44)→ GL (Q), ϵ ∈ {0,1},
+1 1 2d+ϵ
+corresponds to a local system on the curve C , which, by [VZ04, Lemma
+1
+5.10], underlies a family of g-dimensional polarized abelian varieties
+B → C , g = 2d+ϵ−1.
+1 1
+Definition 3.3. Let r ≥ 3 be an integer. A Shimura curve of Mumford type
+in A (see [VZ04]) is a proper Shimura curve C ⊂ A of the following
+g,[r] g,[r]
+form. Consider a polarized abelian scheme B → C as defined above. Pick
+1 1
+anétalecoverC → C withpull-backB → C ,sothatthereisaprincipally
+2 1 2 2
+polarizedabelianschemeA → C isogenoustothepolarizedabelianscheme
+2 2
+B → C , such that A → C carries a symplectic level r structure. This
+2 2 2 2
+gives a morphism C → A , and we let C ⊂ A denote its image.
+2 g,[r] g,[r]
+Let us say that the Shimura curve of Mumford type C is split (resp. non-
+split) if we are in case (1) (resp. (2)) of Lemma 3.1.
+In dimension g = 4, the construction of such curves is due to Mumford
+(cf. [Mum69]), whence the name.
+Remark 3.4. Let r ≥ 3 be an integer and let C ⊂ A be a Shimura
+g,[r]
+curve of Mumford type. Then there exists an integer s ≥ 3 with r | s and a
+Shimura curve of Mumford type C′ ⊂ A which is smooth, and such that
+g,[s]
+C′ dominates C with respect to the finite étale cover A → A . Indeed,
+g,[s] g,[r]
+this follows from [Del71, Proposition 1.15] (compare [GFS25, Lemma B.6]).
+Let C ⊂ A be a Shimura curve of Mumford type. Consider the corre-
+g,[r]
+sponding family of g-dimensional principally polarized abelian varieties
+(cid:40)
+2d−1 in case (1),
+(3.2) f: A → C, where g =
+2d in case (2).
+Then, by [VZ04, Lemma 5.9], we have for the generic fiber A of f, that
+η
+ Q in case (1);
+
+
+a totally definite (resp. indefinite)
+(3.3) End(A )⊗Q= 
+η  q
+is
+u
+e
+a
+v
+t
+e
+e
+n
+rn
+(
+io
+re
+n
+sp
+a
+.
+lg
+o
+e
+d
+b
+d
+ra
+)
+over Q if d in case (2).
+Lemma 3.5. In the above notation, the geometric generic fiber A is simple.
+η¯
+More precisely, End(A )⊗Q = End(A )⊗Q, and this is given by (3.3).
+η¯ η
+
+[PAGE 5]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 5
+Proof. Let Γ′ ⊂ Γ be a finite index subgroup. It suffices to prove that
+the representation of Γ′ induced by the Betti local system is irreducible.
+This follows from the general fact that if G is a Q-algebraic group and V
+a representation of G such that VC is irreducible, then VC stays irreducible
+when restricted to any Zariski-dense subgroup of G(Q). □
+4. Abelian schemes over special curves with no power
+isogenous to a Jacobian
+The goal of this section is to prove our first main theorem, i.e. Theorem
+1.1 from the introduction. The candidate for the abelian variety over Q(t)
+that will turn out not to admit any power isogenous to a Jacobian, will be
+given by the geometric generic fiber of the natural abelian scheme over a
+Shimura curve of Mumford type C ⊂ A defined in the previous section.
+g,[r]
+4.1. Generalities on Hodge line bundles of abelian schemes.
+Lemma 4.1. Let S be a smooth variety over C.
+(1) Let π: S′ → S a morphism of smooth varieties. Let f: A → S
+be an abelian scheme with base change f′: A′ → S′. Define L =
+det(f Ω ) and L′ = det(f′Ω ). Then π∗(L) ≃ L′.
+∗ A/S ∗ A′/S′
+(2) Let ϕ: A → A be an isogeny of abelian schemes f : A → S. Let
+1 2 i i
+L = det(f Ω ). There is a canonical isomorphism L ≃ L .
+i i∗ Ai/S 1 2
+Proof. This is well-known, and can e.g. be deduced from the canonical iso-
+morphism f Ω ≃ e∗Ω where e: S → A denotes the origin section. □
+∗ A/S A/S
+Let f: A → C be an abelian scheme of relative dimension g over a
+smooth proper curve C, with Hodge line bundle L = det(f Ω ). We
+∗ A/C
+have deg(L) ≤ (g/2)·deg(Ω ) by [Fal83]. Let π: C′ → C be a finite mor-
+C
+phism of smooth proper curves, of degree d ≥ 1 and ramification divisor
+R ⊂ C′. Let A′ → C′ denote the base change of A → C along π, and define
+L′ = det(f′Ω ) as the Hodge line bundle of A′ → C′.
+∗ A′/C′
+Lemma 4.2. In the above situation, let m ∈ Z such that deg(L)+m =
+≥0
+(g/2)·deg(Ω ). Then deg(L′)+d·m = (g/2)·(deg(Ω )−deg(R)).
+C C′
+Proof. By Lemma 4.1, we have deg(L′) = d · deg(L). Moreover, we have
+deg(Ω′ ) = d·deg(Ω )+deg(R). From these two equalities, we conclude
+C C
+that deg(L′)+d·m = d·(g/2)·Ω = (g/2)·(deg(Ω )−deg(R)). □
+C C′
+Lemma 4.3. Let Z be a smooth variety over C. Let f: A → Z be an abelian
+scheme, and g: An → Z its n-th self fiber product over Z. Let h: Q → Z
+be an abelian scheme and ϕ: An → Q an isogeny of abelian schemes. Define
+the associated Hodge line bundles as L = det(f Ω ), L = det(g Ω )
+f ∗ A/Z g ∗ An/Z
+and L = det(h Ω ). Then the following assertions are true.
+h ∗ Q/Z
+(1) We have L ≃ L ≃ (L )⊗n.
+h g f
+(2) Assume that Z is a curve and that deg(L ) = (g/2)·deg(Ω ). Then
+f Z
+deg(L ) = (ng/2)·deg(Ω ).
+h Z
+
+[PAGE 6]
+6 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+Proof. ThefirstitemfollowsfromLemma4.1andthecanonicalisomorphism
+g Ω ≃ (f Ω )⊕n. If Z is a curve and deg(L ) = (g/2)·deg(Ω ), then
+∗ An/Z ∗ A/Z f Z
+it follows that deg(L ) = deg(L ) = n·deg(L ) = (ng)/2·deg(Ω ). □
+h g f Z
+4.2. Arakelov bound for Shimura curves. Werecallthefollowingresult:
+Theorem 4.4 (Möller). Let C ⊂ A be a smooth irreducible component
+g,[r]
+of a one-dimensional Shimura subvariety of A . Then the corresponding
+g,[r]
+abelian scheme f: A → C reaches the Arakelov bound. In particular, if C is
+proper and the local system R1f Q has no non-trivial unitary part, then
+∗
+(4.1) deg(L) = (g/2)·deg(Ω ), L = det(f Ω ).
+C ∗ A/C
+Proof. See [Möl11, Theorem 1.2]. □
+Corollary 4.5. Any smooth Shimura curve of Mumford type C ⊂ A
+g,[r]
+satisfies the equality (4.1).
+Proof. Such a curve is smooth and proper, and the natural abelian scheme
+f: A → C hasnonon-trivialunitarypartinR1f Q,becausethemonodromy
+∗
+is irreducible and non-compact. □
+4.3. Proof of the theorem for special curves. We have the following
+result, of which Theorem 1.1 is a direct consequence (as we show below).
+Theorem 4.6. Let g = 2d with d ≥ 4. Let r ≥ 3 and let C ⊂ A be a
+g,[r]
+proper curve which is a Shimura curve of Mumford type, see Definition 3.3.
+Let A → C be the induced abelian scheme. Then no power of the geometric
+generic fiber A is isogenous to the Jacobian of a stable curve.
+η¯
+Proof. Assume for a contradiction that for some n ≥ 1, there exists a sta-
+ble compact type curve X = ∪ X over Q(t), with irreducible components
+i i
+X ,...,X (which are smooth projective connected curves over Q(t)), such
+1 k
+thatAn isisogenoustotheJacobianJX = JX ×···×JX . ByLemma3.5,
+η¯ 1 k
+the abelian variety A is simple. Hence, by Poincaré irreducibility, we have
+η¯
+that An′ is isogenous to JX for some n′ ≤ n. In other words, to arrive at a
+η¯ 1
+contradiction, we may assume that k = 1, and that there exists an isogeny
+(4.2) An → JX
+η¯
+between An and the Jacobian JX of a smooth projective connected curve
+η¯
+X over Q(t). In view of Remark 3.4, up to replacing A by some finite
+g,[r]
+étale cover A → A with r | r′ and C by an irreducible component of
+g,[r′] g,[r]
+its preimage, we may assume that C is smooth, and that the kernel of (4.2)
+is the geometric generic fiber M ⊂ An[r] of a subgroup scheme M ⊂ An[r]
+η¯ η¯
+which is finite étale over C. Taking the quotient by M yields an abelian
+scheme An/M → C such that (An/M) = JX.
+η¯
+Consider the polarization on An pulled back from the canonical polariza-
+η¯
+tion on JX under (4.2). As A is principally polarized, we can view this
+η¯
+polarization as an n × n-matrix with values in End(A ). As End(A ) =
+η¯ η¯
+End(A ) by Lemma 3.5, this yields a polarization on An which extends to
+η η
+
+[PAGE 7]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 7
+a polarization on the abelian scheme An → C, which in turn descends to a
+principal polarization on An/M → C as it does so on the geometric generic
+fiber. We then let C˜ → C be a finite étale cover so that if M˜ ⊂ A˜ → C˜
+denotes the pull-back of M ⊂ A → C, then the principally polarized abelian
+scheme Q˜ := A˜n/M˜ → C˜ admits a sympletic level s structure, for some
+s ≥ 3. This gives a finite morphism C˜ → A , and we let C′ ⊂ A
+ng,[s] ng,[s]
+denote its image. Define Q′ → C′ as the induced abelian scheme over C′.
+Note that C′ ⊂ A is a special subvariety. Hence, by [GFS25, Lemma
+ng,[s]
+B.6], there exists a finite étale cover A → A with s | s′ and a
+ng,[s′] ng,[s]
+smooth special subvariety C′′ ⊂ A which is an irreducible component
+ng,[s′]
+of the preimage of C in A . Up to replacing C˜ by a finite étale cover,
+ng,[s′]
+we may thus assume that C′ is smooth.
+The situation may be depicted in the following diagram, in which the
+three curves C′,C˜ and C are smooth, the morphism C˜ → C′ is finite, the
+morphism C˜ → C is finite étale, and the two squares are cartesian:
+Q˜ (cid:111)(cid:111) A˜n
+(cid:127)(cid:127) (cid:30)(cid:30) (cid:127)(cid:127) (cid:32)(cid:32)
+Q′ C˜ An
+A (cid:111)(cid:111) (cid:63)
+(cid:31)(cid:31)
+(cid:95) C′
+(cid:0)(cid:0) (cid:31)(cid:31)
+C (cid:31)
+(cid:126)(cid:126)(cid:127)
+(cid:47)(cid:47) A .
+ng,[s] g,[r]
+Consider the abelian schemes f: A → C,g: An → C, h˜: Q˜ → C˜, and
+h′: Q′ → C′, and define L ,L ,L and L as the respective Hodge line
+f g h˜ h′
+bundles of these families. As C ⊂ A is a smooth Shimura curve of
+g,[r]
+Mumford type, we have by Corollary 4.5 that deg(L ) = (g/2)·deg(Ω ).
+f C
+By Lemmas 4.2 and 4.3, we therefore obtain:
+ng
+(4.3) deg(L ) = ·deg(Ω ).
+h˜
+2
+C˜
+The geometric generic fibers of Q˜ → C˜ and Q′ → C′ are canonically iso-
+morphic as principally polarized abelian varieties, and by construction iso-
+morphic to the Jacobian JX of the smooth projective connected curve X
+over Q(t). Therefore, the smooth curve C′ ⊂ A is contained in the
+ng,[s]
+closed Torelli locus, and intersects the open Torelli locus non-trivially. As
+g = 2d > 11, this implies by [LZ19, Theorem 1.4] that
+ng
+(4.4) deg(L ) < ·deg(Ω ).
+h′ C′
+2
+The morphism C˜ → C′ is a finite morphism of smooth curves. Therefore, by
+Lemma4.2,thestrictinequality(4.4)impliesthatwehaveastrictinequality
+deg(L ) < (ng/2)·deg(Ω ), which contradicts (4.3). □
+h˜ C˜
+
+[PAGE 8]
+8 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+Proof of Theorem 1.1. We must provide an abelian variety of dimension g =
+2d ≥ 16 over Q(t) with no power isogenous to a Jacobian. Let r ≥ 3 be
+an integer and C ⊂ A a non-split Shimura curve of Mumford type (cf.
+g,[r]
+Definition 3.3); such a pair (r,C) exists by Remark 3.2. Since C ⊂ A is
+g,[r]
+a Shimura curve, it is defined over Q. Let A → C be the natural abelian
+scheme. The geometric generic fiber A is a g-dimensional abelian variety
+η¯
+over Q(t) which, by Theorem 4.6, has no power isogenous to a Jacobian. □
+5. Correspondences for moduli of polarized abelian varieties
+In this section, we generalize the classical notion of Hecke correspondence
+A ← A → A attachedtoanelementa ∈ GSp (Q) ,bydefiningcor-
+g,[r] a g,[r] 2g +
+respondencesA ← A → A betweenA andamodulispaceofpo-
+g,[r] a g,δ,[r] g,[r]
+larizedabelianvarietiesA ofarbitrarypolarizationtypeδ = (δ ,...,δ ).
+g,δ,[r] 1 g
+Fix integers g ≥ 1 and r ≥ 3, as well as an ordered sequence of positive
+integers δ = (δ ,...,δ ) with δ | δ for all i. Let Λ = Z2g, with basis
+1 g i i+1
+{e ,...,e ;f ,...,f }. Let Λ = ⟨e ,...,e ;δ f ,...,δ f ⟩. We view Λ as a
+1 g 1 g δ 1 g 1 1 g g
+symplecticlattice, withsymplecticformQdeterminedbyQ(e ,f ) = δ and
+i j ij
+Q(e ,e ) = Q(f ,f ) = 0, and we view Λ as a non-degenerate alternating
+i j i j δ
+lattice, with alternating form defined the restriction of Q to Λ ⊂ Λ.
+δ
+Definition 5.1. ([BL04, Section 8.3.2]) Let (A,λ ) be a g-dimensional po-
+A
+larized complex abelian variety, of polarization type δ. A symplectic level
+r structure is an isomorphism ϕ¯: A[r] ≃ (Z/r)2g that lifts to a symplectic
+isomorphism ϕ: H (A,Z) ≃ Λ .
+1 δ
+Remark 5.2. As the reduction map Sp (Z) → Sp (Z/r) is surjective, a
+2g 2g
+symplecticlevelrstructureonaprincipallypolarizedcomplexabelianvariety
+(A,λ ) is an isomorphism of symplectic Z/r-modules A[r] ≃ (Z/r)2g.
+A
+Forr ≥ 3, thereisafinemodulispaceA ofpolarizedabelianvarieties
+g,δ,[r]
+of dimension g with polarization type δ equipped with a symplectic level r
+structure; this follows e.g. from [MF82, Theorem 7.9] and the remark below
+that theorem. We recall the complex uniformization of this moduli space.
+LetΓ
+δ
+⊂ Sp
+2g
+(Q)bethesubgroupofmatricesthatpreserveΛ
+δ
+⊂ Λ
+δ
+⊗Z Q =
+Q2g. Define Γ (r) = Ker(Γ → GL (Z/r)), and let H be the Siegel upper
+δ δ 2g g
+half space. Then (see e.g. [BL04, Theorem 8.3.2]), we have:
+A (C) = Γ (r)\H .
+g,δ,[r] δ g
+WewillusethisuniformizationtoconstructcorrespondencesbetweenA
+g,δ,[r]
+and A = A . For ease of notation, put Γ = Γ = Sp (Z),
+g,[r] g,(1,...,1),[r] (1,...,1) 2g
+so that Γ(r) = Ker(cid:0) Sp (Z) → Sp (Z/r) (cid:1).
+2g 2g
+Definition 5.3. For a ∈ GSp (Q) , define A as the complex variety with
+2g + a
+A (C) = Γ (r)\H , Γ (r) = a−1Γ(r)a∩Γ (r) ⊂ GSp (Q).
+a a g a δ 2g
+
+[PAGE 9]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 9
+Define a correspondence consisting of two finite étale maps p and p ,
+1 2
+(5.1) A (cid:111)(cid:111) p1 A p2 (cid:47)(cid:47) A ,
+g,[r] a g,δ,[r]
+where p (Γ (r)·x) = Γ(r)·ax and p (Γ (r)·x) = Γ (r)·x.
+1 a 2 a δ
+View H
+g
+as the open subset of the Grassmannian GrassC(g,Λ⊗Z C), Λ =
+Z2g, consisting of those g-dimensional complex vector subspaces V ⊂ Λ⊗Z C
+that satisfy V ⊕V = Λ⊗Z C as well as the Riemann bilinear relations with
+respect to Q. Then for a point x ∈ H
+g
+associated to a subspace V ⊂ Λ⊗Z C,
+the image of x ∈ H in A (C) = Γ (r)\H corresponds to the abelian
+g g,δ,[r] δ g
+variety A = V/Λ , polarized by Q: Λ ×Λ → Z, with symplectic level r
+δ δ δ
+structure induced by the canonical identification H (A,Z) = Λ . Similarly,
+1 δ
+the image of ax ∈ H in ∈ A (C) = Γ(r)\H corresponds to the abelian
+g g,[r] g
+variety B = aV/Λ, principally polarized by Q: Λ×Λ → Z, with symplectic
+level r structure induced by H (B,Z) = Λ. In particular, if we define B′
+1
+as the abelian variety B′ = V/Λ, principally polarized by Q: Λ×Λ → Z,
+then by multiplying a ∈ GSp (Q) by a large enough integer, we obtain
+2g +
+isogenies
+A = V/Λ f (cid:47)(cid:47) B′ = V/Λ g (cid:47)(cid:47) B = aV/Λ
+δ
+such that g∗(λ ) = m·λ for some m ≥ 1, and such that f∗(λ ) = λ .
+B B′ B′ A
+Consequently, the composition h = g◦f satisfies h∗(λ ) = m·λ .
+B A
+Lemma 5.4. Consider (5.1). Then p (resp. p ) pulls back the Hodge line
+1 2
+bundle on A (resp. A ) to the Hodge line bundle on A .
+g,[r] g,δ,[r] a
+Proof. This follows from the above considerations and Lemma 4.1. □
+Definition 5.5. Consider the correspondence (5.1). For a subvariety Z ⊂
+A , define the Hecke translate of Z by a ∈ GSp (Q) as the equidimen-
+g,δ,[r] 2g +
+sional closed subscheme
+τ (Z) = p (p−1(Z)) ⊂ A .
+a 1 2 g,[r]
+When δ = (1,...,1), the correspondence (5.1) is a classical Hecke corre-
+spondence on A , so in that case, Definition 5.5 reduces to the standard
+g,[r]
+definition of a Hecke translates of a subvariety of A .
+g,[r]
+6. Morphisms between moduli spaces of polarized abelian
+varieties attached to symmetric bilinear forms
+In this section, we consider a positive definite integral symmetric bilin-
+ear form α ∈ M (Z), and use it to define a morphism of moduli spaces
+n
+Φ: A → A . We study some properties of the morphism Φ.
+g,[r] g,δ,[r]
+Notation 6.1. Let n and g be positive integers. Let α ∈ M (Z) be a
+n
+symmetric matrix whose associated bilinear form on Zn is positive definite.
+For a principally polarized abelian variety (A,λ ) of dimension g, we get an
+A
+isogeny α: An → An, and put λ = λn ◦α, where λn: An → (An)∨ is the
+α A A
+
+[PAGE 10]
+10 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+diagonal polarization. Then λ is a polarization on An by [GFS25, Lemma
+α
+5.2]. Let δ = (δ ,...,δ ) with δ | δ be the type of this polarization.
+1 ng i i+1
+As in Section 5, we put Λ = Z2g and let Q: Λ×Λ → Z be the standard
+symplectic form. Define Qn: Λn×Λn → Z as the diagonal symplectic form
+induced by Q, and put Q (x,y) = Qn(αx,y) for x,y ∈ Λn. Then Q
+α α
+defines a non-degenerate alternating form on Λn. Let Q : Λ×Λ → Z be the
+δ
+non-degenerate alternating form defined by the block matrix (cid:0) 0 D(cid:1) where
+−D 0
+D = diag(δ ,...,δ ), and fix an isomorphism of alternating lattices
+1 ng
+f: (Λ,Q ) −→ ∼ (Λ,Q ), with reduction f¯: (Z/r)2ng −→ ∼ (Z/r)2ng.
+α δ
+Let r ≥ 3 be an integer. Let ϕ¯: A[r] −→ ∼ (Z/r)2g be a sympletic level r
+structure of the principally polarized abelian variety (A,λ ), which lifts
+A
+to a symplectic isomorphism ϕ: H (A,Z) −→ ∼ Λ (cf. Definition 5.1). The
+1
+isomorphism ϕn: H (An,Z) = H (A,Z)n −→ ∼ Λn identifies the alternating
+1 1
+form on H (An,Z) associated to the polarization λ with the alternating
+1 α
+form Q on Λn. If ϕ¯n: An[r] −→ ∼ (Z/r)2ng denotes the induced symplectic
+α
+level r structure of the principally polarized abelian variety (An,λn), then
+A
+thecompositionϕ¯ = f¯◦ϕ¯ndefinesasympleticlevelrstructureϕ¯ : An[r] −→ ∼
+α α
+(Z/r)2ng on the polarized abelian variety (An,λ ), in the sense of Definition
+α
+5.1. This construction yields a morphism of moduli spaces
+(6.1) Φ: A → A , (A,λ ,ϕ) (cid:55)→ (An,λ ,ϕ¯ ).
+g,[r] ng,δ,[r] A α α
+WeestablishsomepropertiesofthemorphismΦinthefollowingproposition.
+Proposition 6.2. Consider the above notation. Assume r ≥ 3 is prime.
+(1) The morphism Φ defined in (6.1) is finite.
+(2) Let Z ⊂ A be a subvariety with End(X ) = Z, where η ∈ Z is the
+g,[r] η¯
+generic point and X → A the universal family. Let Z′ = Φ(Z).
+g,[r]
+Then every irreducible component of Φ−1(Z′) that dominates Z′ is
+equal to Z. Moreover, the morphism Φ| : Z → Z′ is birational;
+Z
+in fact, there is a dense open subset U′ ⊂ Z′, with preimage U =
+(Φ| )−1(U′) ⊂ Z, such that the map U → U′ is an isomorphism.
+Z
+(3) Let Z ⊂ A be as in item (2), such that Z = C is a curve. Let
+g,[r]
+C′ = Φ(C). Then Φ−1(C′) is the union of C and some closed points.
+To prove this proposition, we need two lemmas.
+Lemma 6.3. Let S be an irreducible variety over C, with generic point
+η ∈ S. Let A → S be an abelian scheme. Assume that End(A ) = Z. Then
+η¯
+the set of x ∈ S(C) such that End(A ) = Z is analytically dense in S(C).
+x
+Proof. The set of points x ∈ S(C) such that End(A ) ̸= Z is a countable
+x
+union ∪ Z (C) ⊊ S(C) where Z ⊊ S are strictly contained algebraic subva-
+i i i
+rieties. Hence the complement of this set is analytically dense. □
+Lemma 6.4. Let A be an abelian variety, with End(A) = Z. Let B be
+another abelian variety and assume An ≃ Bn for some n ≥ 1. Then A ≃ B.
+
+[PAGE 11]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 11
+Proof. The hypotheses imply that A and B are isogenous, and there are
+primitive generators ϕ ∈ Hom(A,B) and ψ ∈ Hom(B,A). The isomorphism
+An ≃ Bn and its inverse Bn ≃ An are therefore given by n × n-matrices
+(a ϕ) ∈ M (Hom(A,B)) and (b ψ) ∈ M (Hom(B,A)), with a ,b ∈ Z.
+ij n ij n ij ij
+As ψ ◦ ϕ = [m]: A → A for some m ∈ Z, the composition is of the form
+(b ψ)◦(a ϕ) = ([c ·m]). This matrix is the identity, thus m ∈ {±1}. □
+ij ij ij
+Proof of Proposition 6.2. To ease notation, write A = A and A =
+g g,[r] g,δ
+A . To prove item (1), one first proves that Φ is proper, which holds by
+g,δ,[r]
+the theory of Néron models and the valuative criterion of properness.
+Next, fix a principally polarized abelian variety with symplectic level r
+structure (A,λ ,ϕ¯) that defines a point x = [(A,λ ,ϕ¯)] ∈ A . The set
+A A g
+Φ−1(Φ(x)) is the set of y = [(B,λ ,ψ¯)] ∈ A such that (An,λ ,ϕ¯ ) ≃
+B g α α
+(Bn,λ ,ψ¯). Any such B is isogenous to A, hence Φ−1(Φ(x)) cannot have
+B
+irreducible components of positive dimension, which implies that Φ−1(Φ(x))
+is a finite set of points. Thus Φ is proper and quasi-finite, hence finite.
+Next, we prove (2) in the case where Z = {x} is a closed point x =
+[(A,λ ,ϕ¯ )] ∈ A (C) such that End(A) = Z. We need to show that
+A 1 g
+Φ−1(Φ(x)) = {x}. Let y = [(B,λ ,ϕ¯ )] ∈ A (C) such that Φ(x) = Φ(y).
+B 2 g
+Then An ≃ Bn, which by Lemma 6.4 implies that A ≃ B as abelian va-
+rieties; this isomorphism must preserve the principal polarizations because
+End(A) = Z. So we may assume (B,λ ) = (A,λ ). The isomorphism
+B A
+(An,λ ) ≃ (B,λ ) = (An,λ ) is then given by a matrix τ ∈ GL (Z).
+α B α n
+Let τ¯: A[r]n −→ ∼ A[r]n be the reduction of τ. Since τ compatible with the
+level structures ϕ¯ and ϕ¯ , it follows that τ¯ = (ϕ¯n)−1 ◦ϕ¯n, where ϕ¯n is
+1,α 2,α 2 1 i
+the diagonal symplectic level r structure on (An,λn) induced by ϕ¯. Hence
+A i
+τ¯ ∈ GL (Z/r) is a diagonal matrix and the entry τ¯ ∈ (Z/r)∗ satisfies
+n ii
+τ¯ ·ϕ¯ = ϕ¯ . But any two symplectic level r structures on a principally po-
+ii 2 1
+larizedabelianvarietyofdimensiongdifferbyauniqueelementofSp (Z/r),
+2g
+see Remark 5.2, hence τ¯ ·Id ∈ Sp (Z/r). Thus, (τ¯ )2 = 1. Since r is a
+ii 2g 2g ii
+prime number, this implies that τ¯ = ±1 ∈ (Z/r)∗, so that ϕ¯ = ±ϕ¯ hence
+ii 2 1
+(A,λ ,ϕ¯ ) and (A,λ ,ϕ¯ ) are isomorphic principally polarized abelian va-
+A 1 A 2
+rieties with symplectic level structure. We conclude that Φ−1(Φ(x)) = {x}.
+Next, we prove item (2) in general. Let Z ⊂ A be as in that item, with
+g
+Z′ = Φ(Z) ⊂ A the image under Φ. We first note that each irreducible
+ng,δ
+componentofΦ−1(Z′)thatdominatesZ′ isequaltoZ,becausebytheabove
+we have that Φ−1(Φ(x)) = {x} for any very general point x ∈ Z(C).
+Next, let π: Z˜ → Z be a strong resolution of singularities (so that, in
+particular, π−1(Z ) → Z is an isomorphism, where Z ⊂ Z is the
+sm sm sm
+smooth locus of Z). Let Ψ: Z˜ → Z′ be the composition of Z˜ → Z with
+Z → Z′. As Z˜ and as we work in characteristic zero, we can apply generic
+smoothness on the target, to deduce the existence of a dense open subset
+U′ ⊂ Z′ such that the morphism U˜ → U′ is smooth, where U˜ = Ψ−1(U′).
+Let U = (Φ| )−1(U′) ⊂ Z, and observe that U˜ = π−1(U).
+Z
+
+[PAGE 12]
+12 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+We claim that U˜ → U′ is an isomorphism. To prove this, let S ⊂ Z(C)
+be the set of points x = [(A,λ ,ϕ¯)] ∈ Z(C) such that End(A) = Z. Then S
+A
+is dense because End(X ) = Z, see Lemma 6.3, hence S ∩U ∩Z ̸= ∅. Let
+η¯ sm
+x = [(A,λ ,ϕ¯ )] ∈ S ∩U ∩Z . As π−1(Z ) → Z is an isomorphism,
+A 1 sm sm sm
+there is a unique preimage x˜ ∈ Z˜ of x ∈ Z. As Φ−1(Φ(x)) = {x}, we have
+Ψ−1(Ψ(x˜)) = {x˜}. This means that the smooth morphism U˜ → U′ has zero-
+dimensional fibers, so it is smooth and quasi-finite, hence étale. Moreover,
+it is proper, hence finite étale. The fact that Ψ−1(Ψ(x˜)) = {x˜} then implies
+that U˜ → U′ is an isomorphism, as claimed.
+The image of π−1(Z
+sm
+)∩U(cid:101) in U′ is a dense open subset of U′. Replace U′
+by this image, so that U˜ = Ψ−1(U′) is contained in π−1(Z ). In particular,
+sm
+we have U = π(U˜) ⊂ Z , which implies that U˜ → U is an isomorphism,
+sm
+hence U → U′ is an isomorphism. Altogether, this proves item (2).
+Finally, item (3) is a direct consequence of items (1) and (2). □
+Examples of subvarieties Z ⊂ A that satisfy the condition on the en-
+g,[r]
+domorphismring in item(2) of Proposition 6.2 are provided by thefollowing
+lemma, which we record here for later use.
+Lemma 6.5. Let Z ⊂ A be a subvariety with maximal monodromy.
+g,δ,[r]
+Then End(X ) = Z, where f: X → A denotes the universal family and
+η¯ g,δ,[r]
+η ∈ Z the generic point.
+Proof. Consider the canonical variation of Hodge structure with underlying
+local system local system R1f Q on A . Any subvariety Z ⊊ A
+∗ g,δ,[r] g,δ,[r]
+containedinthelocusoft ∈ A suchthatEnd(X ) ̸= ZsatisfiesZ ⊂ S for
+g,δ,[r] t
+some Hodge locus S ⊊ A of this VHS. Such a Hodge locus S is a special
+g,δ,[r]
+subvariety of A , and hence πét(S) → πét(A ) is not surjective. □
+g,δ,[r] 1 1 g,δ,[r]
+7. Hecke translates of images of subvarieties of A in A
+g ng
+By the construction of Section 6, to any symmetric positive definite α ∈
+M (Z), one can associate a finite morphism Φ: A → A . By Section
+n g,[r] ng,δ,[r]
+5, to any a ∈ GSp (Q) one can associate a Hecke correspondence τ
+2ng + a
+between A and A . For a curve in a surface C ⊂ S ⊂ A , one
+ng,δ,[r] ng,[r] g,[r]
+thusobtainsanestedsequenceofsubschemesτ (Φ(C)) ⊂ τ (Φ(S)) ⊂ A .
+a a ng,[r]
+The goal of this section is to prove Theorem 7.2 below, which roughly says
+that when the curve C and the surface S are proper and sufficiently generic,
+theratiodeg(C)/deg(S)doesnotchangewhenapplyingΦandτ toC ⊂ S.
+a
+7.1. Hecke correspondences and degrees of curves and surfaces. For
+a proper variety X of dimension d and L ,...,L ∈ Pic(X), consider the
+1 d
+intersection number (L ···L ) ∈ Z, see [Kol96, Chapter VI, Definition 2.6]
+1 d
+or [Deb01, Definition 1.7]. Hodge line bundles, and degrees of proper subva-
+rieties of moduli spaces of abelian varieties, are defined as follows.
+Definition 7.1. For a moduli space of abelian varieties A , let L =
+g,δ,[r] g,δ
+det(f Ω ) be the Hodge line bundle on A , where f: X → A
+∗ X/A g,δ,[r] g,δ,[r]
+g,δ,[r]
+
+[PAGE 13]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 13
+denotes the universal family. We put L = L ∈ Pic(A ). For an
+g g,(1,...,1) g,[r]
+irreducible subvariety Z ⊂ A which is proper and of dimension d, we
+g,δ,[r]
+define the degree of Z to be the d-th self intersection number (L | )d of the
+g,δ Z
+pull-back L | ∈ Pic(Z) of the Hodge line bundle L to Z.
+g,δ Z g,δ
+Let n,g ≥ 1 and r ≥ 3 be integers. Let α ∈ M (Z) be symmetric and
+n
+positive definite, and let a ∈ GSp (Q) . Combining the constructions in
+2ng +
+Sections 5 and 6, we obtain the following diagram, in which the maps p and
+1
+p are finite étale, and the morphism Φ is finite (cf. Proposition 6.2):
+2
+A
+a
+(7.1)
+p1 p2
+(cid:124)(cid:124) (cid:35)(cid:35)
+(cid:111)(cid:111) Φ
+A A A .
+ng,[r] ng,δ,[r] g,[r]
+We can now state the main result of this section, which is one of the main
+technical ingredients in our proof of Theorem 1.2.
+Theorem 7.2. Let g,n ≥ 1 and r ≥ 3. Let α ∈ M (Z) be symmetric and
+n
+positive definite, and a ∈ GSp (Q) . Let C˜ ⊂ S˜ be a smooth curve in
+2ng +
+a smooth proper surface, and S˜ → S a proper birational morphism onto a
+surface S ⊂ A . Let C ⊂ S be the image of C˜, and C′ = Φ(C). Assume:
+g,[r]
+(1) The morphism of curves C˜ → C is birational.
+(2) The maps πét(C˜) → πét(S˜) and πét(S˜) → πét(A ) are surjective.
+1 1 1 1 g,[r]
+(3) There is no irreducible curve D ⊂ S with D ̸= C so that τ (C′) and
+a
+τ (D′) share an irreducible component, where D′ = Φ(D).
+a
+(4) The integer r ≥ 3 is a prime number.
+Then for each irreducible component C# ⊂ τ (C′) there exists an irreducible
+a
+component S# ⊂ τ (S′) with C# ⊂ S#, such that
+a
+deg(C#) deg(C′) deg(C)
+= = .
+deg(S#) deg(S′) deg(S)
+The rest of Section 7 is devoted to the proof of Theorem 7.2.
+7.2. Étale covers of curves in surfaces with maximal monodromy.
+Letg ≥ 1,r ≥ 3beintegers. LetC˜ ⊂ S˜beasmoothcurveinasmoothproper
+surface. Let S˜ → S be a proper birational morphism onto a surface S ⊂
+A ,letC ⊂ S betheimageofC˜,andassumeC˜ → C isbirational. Assume
+g,[r]
+moreover that πét(C˜) → πét(S˜) and πét(S˜) → πét(A ) are surjective.
+1 1 1 1 g,[r]
+Lemma7.3. Letp: A → A beafiniteétalecover. LetR = ⊔n R (resp.
+g,[r] i=1 i
+B = ⊔m B ), with B ⊂ R ⊂ A, be the decomposition of the inverse image
+j=1 j
+of S (resp. C) into connected components. Then these connected components
+are irreducible, we have n = m, and there is exists a permutation σ ∈ S
+n
+such that for each i, we have R | = B as étale covers of C.
+σ(i) C i
+
+[PAGE 14]
+14 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+Proof. To prove the lemma, we may assume that A is connected. It then
+suffices to show that the pull-backs of A to S and C, which are étale covers
+R → S and B → C, are irreducible. Pulling these covers further back to S(cid:101)
+and C(cid:101) , we obtain étale covers R(cid:101) → S(cid:101) and B(cid:101) → C(cid:101) . These are connected by
+the assumptions on monodromy, and hence irreducible because C(cid:101) and S(cid:101) are
+smooth. Thus R and B are irreducible. □
+We continue with the above notation. Let n ≥ 1 be an integer, and let
+α ∈ M (Z) be symmetric and positive definite matrix. Let a ∈ GSp (Q) ,
+n 2ng +
+and consider diagram (7.1). Define
+C′ = Φ(C) and S′ = Φ(S).
+Then C′ ⊂ S′ ⊂ A , and we define a one-dimensional (resp. two-
+ng,δ,[r]
+dimensional) subscheme B′ (resp. R′) of A as follows:
+a
+(7.2) B′ ⊂ R′ ⊂ A B′ = p−1(C′), R′ = p−1(S′).
+a 2 2
+Lemma 7.4. The following assertions are true.
+(1) The varieties B′ and R′ have the same number of irreducible compo-
+nents.
+(2) Each irreducible component B′ ⊂ B′ of the curve B′ is contained in
+i
+a unique irreducible component R′ ⊂ R′ of the surface R′.
+i
+(3) We have B′ = R′| as étale covers of C′.
+i i C′
+Proof. Let A be the fiber product of A and A over A . Denote by
+a g,[r] ng,δ,[r]
+q : A → A the finite étale cover of A induced by p : A → A .
+2 g,[r] g,[r] 2 a ng,δ,[r]
+We let B ⊂ R ⊂ A be the inverse image of C ⊂ S ⊂ A in A. This gives
+g,[r]
+finite étale covers
+B → C, R → S.
+By Lemma 7.3, we have decompositions into connected components
+(7.3) B = ⊔m B , R = ⊔m R , with B ⊂ R (i ∈ {1,...,m}),
+i=1 i i=1 i i i
+and the schemes B and R are irreducible for each i.
+i i
+Remark that in the following diagram, each square is cartesian:
+(cid:111)(cid:111) (cid:63)(cid:95) (cid:111)(cid:111) (cid:63)(cid:95)
+A R B
+Ψ
+(cid:121)(cid:121) (cid:127)(cid:127) (cid:126)(cid:126)
+A (cid:111)(cid:111) (cid:63)(cid:95) R′ (cid:111)(cid:111) (cid:63)(cid:95) B′
+a
+(7.4)
+q2
+(cid:15)(cid:15) (cid:15)(cid:15) (cid:15)(cid:15)
+(cid:111)(cid:111) (cid:63)(cid:95) (cid:111)(cid:111) (cid:63)(cid:95)
+p2 A
+g,[r]
+S C
+Φ
+(cid:15)(cid:15) (cid:122)(cid:122) (cid:15)(cid:15) (cid:0)(cid:0) (cid:15)(cid:15) (cid:127)(cid:127)
+A (cid:111)(cid:111) (cid:63)(cid:95) S′ (cid:111)(cid:111) (cid:63)(cid:95) C′.
+ng,δ,[r]
+
+[PAGE 15]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 15
+As πét(C˜) → πét(S˜) and πét(S˜) → πét(A ) are surjective, the curve C and
+1 1 1 1 g,[r]
+the surface S have maximal monodromy. Consequently, by Proposition 6.2
+and Lemma 6.5, the morphisms C → C′ and S → S′ are birational, and are
+in fact an isomorphism over a dense open subset of the target. Let U′ ⊂ S′
+be a dense open subset with preimage U = (Φ| )−1(U′), such that U → U′
+S
+is an isomorphism. Let R′ ⊂ R′ and R ⊂ R denote the respective inverse
+U′ U
+images in R′ and R. As the squares in (7.4) are cartesian, the square
+R (cid:47)(cid:47) R′
+U U′
+(cid:15)(cid:15) (cid:15)(cid:15)
+U (cid:47)(cid:47) U′
+is cartesian. Since U → U′ is an isomorphism, the map
+(7.5) R −→ ∼ R′
+U U′
+is an isomorphism. Moreover, as R → S is finite étale, the components of R
+dominate S. Hence R ⊂ R is dense open, so that by (7.3), we have
+U
+R = (R ) ⊔···⊔(R ) ,
+U U 1 U m
+with (R ) ⊂ R a dense open subset for each i. In view of (7.5), this yields
+U i i
+a decomposition
+(7.6) R′ = (R′ ) ⊔···⊔(R′ )
+U′ U′ 1 U′ m
+of R′ into connected components, and the (R′ ) are irreducible. As U′ ⊂
+U′ U′ i
+S′ is dense open and the irreducible components of R′ dominate S′, the
+inverse image R′ ⊂ R′ of U′ ⊂ S′ is dense open. Thus, (7.6) implies
+U′
+that the decomposition of R′ into its irreducible components is of the form
+R′ = R′ ∪···∪R′ , R′ = Ψ(R ), with R′ ̸= R′ for all i ̸= j. An analogous
+1 m i i i j
+argument shows that B′ composes into irreducible components as follows:
+(7.7) B′ = B′ ∪···∪B′ , B′ = Ψ(B ), B′ ̸= B′ ∀i ̸= j.
+1 m i i i j
+This shows in particular that B′ and R′ have the same number of irreducible
+components B′ and R′, and that B′ ⊂ R′ for each i.
+i i i i
+AssumeB′ ⊂ R′ forsomei,j ∈ {1,...,m}. Weclaimthati = j. Toprove
+i j
+this, consider the morphism Ψ| : R → R′, and define E ⊂ (Ψ| )−1(B′)
+Ri i i Ri j
+as a one-dimensional irreducible component of (Ψ| )−1(B′). We have
+Ri j
+Φ(q (E)) = p (Ψ(E)) = p (B′) = C′,
+2 2 2 j
+hence q (E) ⊂ Φ−1(C′). As Φ−1(C′) = C ∪ {x ,...,x } for some closed
+2 1 k
+points x ∈ A by item (3) of Proposition 6.2, and as q is finite, it
+i g,[r] 2
+follows that q (E) = C. Thus, E is contained in q −1(C) = B, hence
+2 2
+E ⊂ B ∩R = B , which implies E = B . As E ⊂ (Ψ| )−1(B′), we have
+i i i Ri j
+Ψ(E) = B′, and we conclude that B′ = Ψ(B ) = Ψ(E) = B′. Hence i = j.
+j i i j
+
+[PAGE 16]
+16 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+Finally, let D ⊂ R′| be an arbitrary irreducible component of R′| .
+i C′ i C′
+Then D ⊂ p−1(C′) = B′. By (7.7), this implies D = B′ for some j. As
+2 j
+D ⊂ R′, we get B′ ⊂ R′, so that i = j by the above, and hence D = B′. □
+i j i i
+7.3. Proof of Theorem 7.2. The goal of this subsection is to complete
+the proof of Theorem 7.2. We continue with the notation of Section 7.2.
+Consider diagram (7.1). As a consequence of Lemma 7.4, we can write
+(7.8) R′ = R′ ∪···∪R′ , B′ = B′ ∪···∪B′ ,
+1 m 1 m
+with B′ ⊂ R′ for each i ∈ {1,...,m}, and B′ ̸= B′ and R′ ̸= R′ for i ̸= j.
+i i i j i j
+For each i, define a curve in a surface C′′ ⊂ S′′ ⊂ A as follows:
+i i ng,[r]
+C′′ = p (B′) ⊂ p (R′) = S′′.
+i 1 i 1 i i
+Note that, by definition of τ (see Definition 5.5), we have by (7.8) that
+a
+τ (C′) = C′′∪···∪C′′, τ (S′) = S′′∪···∪S′′′.
+a 1 m a 1 m
+The varieties C′′ and S′′ are irreducible for each i, but we do not claim that
+i i
+the curves C′′ (resp. the surfaces S′′) are pairwise distinct.
+i i
+Theorem 7.2 is a direct consequence of the following proposition.
+Proposition 7.5. Let i ∈ {1,...,m}. Assume there is no irreducible curve
+D ⊂ S with D ̸= C and C′′ ⊂ τ (D′), where D′ = Φ(D). Then, we have
+i a
+deg(C′′) deg(C′) deg(C)
+(7.9) i = = .
+deg(S′′) deg(S′) deg(S)
+i
+Proof. Denotethepull-backsoftheHodgelinebundles(cf.Definition7.1)to
+the surfaces S and S′ by M = L | ∈ Pic(S) and M′ = L | ∈ Pic(S′).
+g S ng,δ S′
+Consider the morphism Φ| : S → S′. By item (1) of Lemma 4.1, we have
+S
+Φ∗(L ) = L⊗n ∈ Pic(A ). Therefore, (Φ| )∗(M′) = M⊗n ∈ Pic(S).
+ng,δ g g,[r] S
+The projection formula (cf. [Deb01, Proposition 1.10]) applied to Φ| : S →
+S
+S′ thus gives n2 · deg(S) = (Φ|∗(M′)·Φ|∗(M′)) = (M′·M′) = deg(S′),
+S S
+where we used the fact that Φ| : S → S′ is birational (cf. Proposition 6.2
+S
+and Lemma 6.5) in the second equality. For analogous reasons, we have
+n2·deg(C) = deg(C′).Thesecondequalityin(7.9)followsthenbycombining
+the two equalities n2·deg(S) = deg(S′) and n2·deg(C) = deg(C′).
+It remains to prove the first equality in (7.9). Define
+d = deg(R′ → S′), e = deg(R′ → S′′).
+i i i i i
+By Lemma 7.4, we have that B′ = R′ × C′, hence
+i i S′
+(7.10) d = deg(B′ → C′).
+i i
+We claim that B′ is equal to the fiber product R′ × C′′. To see this,
+i i S′′ i
+i
+observe first that B′ is contained in and therefore an irreducible component
+i
+of this fiber product. Letting E′ denote any irreducible component of this
+fiber product, we need to prove E = B′. Define D′ = p (E′). As E′ ⊂ R′,
+i 2 i
+we have D′ = p (E′) ⊂ p (R′) = S′ = Φ(S). Therefore, there exists a curve
+2 2 i
+D ⊂ S such that Φ(D) = D′. If C ̸= D, then there is an irreducible curve
+
+[PAGE 17]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 17
+D ⊂ S with D ̸= C and C′′ ⊂ τ (D′), which contradicts our hypothesis.
+i a
+Hence C = D, so that E′ ⊂ B′, hence E′ = B′ for some j. Consequently,
+j
+B′ = E′ ⊂ R′,hencei = j bytheseconditemofLemma7.4,sothatE = B′.
+j i i
+Consequently, B′ = R′ × C′′, and therefore
+i i S′′ i
+i
+(7.11) e = deg(B′ → C′′).
+i i i
+By Lemma 5.4 and the projection formula as in [Deb01, Proposition 1.10],
+we have
+(7.12) d ·deg(S′) = deg(R′) = e ·deg(S′′),
+i i i i
+(7.13) deg(B′ → C′)·deg(C′) = deg(B′) = deg(B′ → C′′)·deg(C′′).
+i i i i i
+Together, (7.10), (7.11) and (7.13) imply:
+(7.14) d ·deg(C′) = deg(B′) = e ·deg(C′′).
+i i i i
+From (7.12) and (7.14), it follows that
+deg(S′′) d deg(C′′)
+i = i = i .
+deg(S′) e deg(C′)
+i
+This proves the first equality in (7.9), and we are done. □
+8. Hecke translates of a curve in a surface avoiding that
+surface
+In this section, we find a curve in a surface whose non-trivial Hecke trans-
+lates avoid that surface, and deduce consequences thereof. Together with
+the main result of the previous section (cf. Theorem 7.2), this analysis will
+allow us to prove Theorem 1.2 in the next section.
+Proposition 8.1. Let g ≥ 2, r ≥ 3. Let S ⊂ A be a proper surface de-
+g,[r]
+fined over Q and π: S˜ → S a projective birational morphism with S˜ smooth,
+S˜ and π defined over Q, such that πét(S˜) → πét(A ) is surjective. Then
+1 1 g,[r]
+for any d ≥ 1, there is a smooth irreducible curve C˜ ⊂ S˜ defined over Q with
+image C ⊂ S, such that C˜ → C is birational, πét(C˜) → πét(S˜) surjective,
+1 1
+deg(C) ≥ d, and τ(C) ̸⊂ S for every non-trivial Hecke correspondence τ.
+Proof. The morphism π is the blow-up π: S˜ = Bl (S) → S of S in a closed
+Z
+subschemeZ ⊂ S. LetL ∈ Pic(S)bethepull-backoftheHodgelinebundle.
+Then L is ample, and for m ≫ 0, the line bundle L′ := π∗(L⊗m)⊗O (−E)
+S˜
+on S˜ is ample, where E ⊂ S˜ denotes the exceptional divisor.
+Let x ∈ S(K) be any point. As τ(x) equidistributes in A for any
+g,[r]
+sequence of Hecke correspondences τ with growing degree, it follows that
+τ(x) ⊂ S for at most finitely many Hecke correspondences τ. Let I denote
+the finite set of non-trivial Hecke correspondences τ that satisfy τ (x) ⊂ S.
+i i
+For each τ ∈ I, we will now find a point x ∈ S such that τ (x )∩S = ∅.
+i i i i
+Let τ∨ denote the Hecke correspondence dual to τ . Suppose a point y ∈ S
+i i
+has the property that there is a point z ∈ S ∩ τ (y). Then, y ∈ τ∨(z),
+i i
+
+[PAGE 18]
+18 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+and so y ∈ S ∩τ∨(S). Therefore, any point x ∈ S \τ∨(S) would satisfy
+i i i
+τ (x)∩S = ∅. We now observe that τ(S) ̸⊂ S for every non-trivial Hecke
+i
+correspondenceτ (againbyequidistribution), andthereforethesetS\τ∨(S)
+i
+is non-empty, giving us the required x .
+i
+By Bertini’s theorem, we can find a smooth irreducible curve C˜ ⊂ S˜
+defined over Q, such that:
+(i) We have (L′·C˜) ≥ md.
+(ii) The curve C˜ is not contained in the exceptional divisor E ⊂ S˜.
+(iii) The curve C := π(C˜) ⊂ S contains the set {x}∪{x } ∈ S(K).
+i i∈I
+By (ii), the induced map ρ: C˜ → C is birational, so that
+(cid:16) (cid:17) (cid:16) (cid:17)
+L′·C˜ = (cid:0) π∗(L⊗m)⊗O (−E) (cid:1) ·C˜
+S˜
+= mdeg (ρ∗(L| ))−(E ·C˜)
+C˜ C
+(cid:16) (cid:17)
+= mdeg (L| )− E ·C˜
+C C
+≤ m(L·C).
+Here, we used that (E ·C˜) ≥ 0 (see (ii)) in the inequality on the last line.
+In view of (i), it follows that m(L·C) ≥ (L′ ·C˜) ≥ md, hence (L·C) ≥ d.
+Consequently, deg(C) = (L·C) ≥ d. By the Lefschetz hyperplane theorem,
+the map πét(C˜) → πét(S˜) is surjective. As C contains x, we have τ(C) ̸⊂ S
+1 1
+for every τ ̸= τ , i ∈ I. As C contains x , we have τ (C) ̸⊂ S for τ . □
+i i i i
+Corollary 8.2. Let g,n ≥ 1,r ≥ 3. Let α ∈ M (Z) be symmetric and
+n
+positive definite, and let a ∈ GSp (Q) . Let C ⊂ S ⊂ A be as in
+2ng + g,[r]
+Proposition 8.1. Then there is no irreducible curve D ̸= C with D ⊂ S, such
+that τ (Φ(C)) and τ (Φ(D)) ⊂ A share an irreducible component.
+a a ng,[r]
+Proof. Suppose that this was the case. Let A → C and B → D be the
+natural principally polarized abelian schemes. Then the geometric generic
+fibers of the abelian schemes An → C and Bn → D, and hence of the
+abelian schemes A → C and B → D, are isogenous; as C has maximal
+monodromy, the polarization on A → C is unique (cf. Lemma 6.5), so the
+latterisogeny mustrespectpolarizations uptoscale. In particular, thereis a
+Heckeoperatorτ onA suchthatD ⊂ τ(C). Notethatτ(C)isirreducible
+g,[r]
+because C˜ is smooth and irreducible and πét(C˜) → πét(A ) is surjective.
+1 1 g,[r]
+Thus, τ(C) = D ⊂ S, which contradicts Proposition 8.1. □
+9. Powers of abelian schemes over generic curves
+The goal of this section is to prove our second main theorem.
+Proof of Theorem 1.2. Let d ≥ 4 and g = 2d. Fix N ≥ 1. Let r ≥ 3 be a
+prime number. Let C ⊂ A be a Shimura curve of Mumford type; such
+sp g,[r]
+a curve exists in view of Remark 3.2.
+
+[PAGE 19]
+POWERS OF ABELIAN VARIETIES NOT ISOGENOUS TO A JACOBIAN 19
+We claim that there exists a projective surface S ⊂ A defined over Q,
+g,[r]
+a projective birational morphism π: S˜ → S with S˜ smooth, S˜ and π defined
+over Q, such that C ⊂ S and such that the map πét(S˜) → πét(A )
+sp 1 1 g,[r]
+is surjective. To prove this, we consider the Baily–Borel compactification
+A ⊂ A . By repeatedly blowing up A and A in the singular
+g,[r] g,[r] g,[r] g,[r]
+locus of C
+sp
+, we obtain smooth varieties A(cid:101) ⊂ A(cid:101)BB containing a smooth
+curve C˜
+sp
+⊂ A(cid:101)⊂ A(cid:101)BB , and compatible birational morphisms A(cid:101)BB → A
+g,[r]
+,
+A(cid:101)→ A
+g,[r]
+andC˜
+sp
+→ C
+sp
+. BytheLefschetzhyperplanetheoremforsmooth
+quasi-projective varieties [GM88], that concerns general hypersurfaces in a
+smooth quasi-projective variety, we can find a smooth curve C˜
+mon
+⊂ A(cid:101) such
+thatπ
+1
+ét(C˜
+mon
+) → π
+1
+ét(A(cid:101))issurjectiveandsuchthatC˜
+mon
+∩C˜
+sp
+= ∅. Wethen
+define S˜ ⊂ A(cid:101)BB as a general complete intersection of ample hypersurfaces
+containing the smooth disconnected curve C˜
+sp
+⊔C
+mon
+⊂ A(cid:101) , such that S˜ is
+not contained in the exceptional locus of the birational morphism A(cid:101)BB →
+A
+g,[r]
+. Then S˜ is smooth by [AK79]. Moreover, S˜ is projective, and S˜ ⊂ A(cid:101)
+because the boundary A(cid:101)BB \A(cid:101) has codimension g. Since S˜ contains C˜
+mon
+,
+the map π
+1
+ét(S˜) → π
+1
+ét(A(cid:101)) is surjective. As the map π
+1
+ét(A(cid:101)) → π
+1
+ét(A
+g,[r]
+) is
+an isomorphism, it follows that the map πét(S˜) → πét(A ) is surjective.
+1 1 g,[r]
+Define S ⊂ A
+g,[r]
+as the image of S˜ under A(cid:101) → A
+g,[r]
+. As S˜ ⊂ A(cid:101) is not
+contained in the exceptional locus, S˜ is the proper transform of S, hence
+S˜ → S is projective and birational. This establishes the above claim.
+Our goal is to construct a curve C ⊂ S with maximal monodromy defined
+over Q, with the property that the geometric generic fiber of the induced
+abelianschemeA → C hasnon-thpowerforn ≤ N isogenoustoaJacobian.
+This suffices to prove the theorem, because any such a curve defines a Hodge
+generic Q(t) point of A , and hence of A , that satisfies the conclusion of
+g,[r] g
+Theorem 1.2.
+For each n with 1 ≤ n ≤ N, let L ∈ Pic(A ) be the Hodge line
+n ng,[r]
+bundle on the Baily–Borel compactification A ⊃ A . Let k > 0
+ng,[r] ng,[r] n
+such that L ⊗
+n
+kn = ι∗
+n
+(O(1)) for a closed embedding ι
+n
+: A
+ng,[r]
+(cid:44)→ PNn into
+some projective space PNn . Let I
+n
+be a finite set and H
+n,i
+⊂ A
+ng,[r]
+⊂ PNn
+(i ∈ I ) be hypersurfaces such that, for H = H ∩A , we have:
+n n,i n,i ng,[r]
+(cid:92)
+(9.1) T = H .
+ng,[r] n,i
+1≤n≤N
+i∈In
+Let deg(Z ⊂ PNn) denote the degree of a subvariety of PNn . Then
+(9.2) deg(C ⊂ PNn) = k ·deg(C) and deg(S ⊂ PNn) = k2 ·deg(S).
+n n
+Let
+(9.3) d = max (cid:8) k ·deg (cid:0) H ⊂ PNn (cid:1)(cid:9) .
+n n,i
+1≤n≤N
+i∈In
+
+[PAGE 20]
+20 OLIVIERDEGAAYFORTMANANDANANTHN.SHANKAR
+By Proposition 8.1, there exits a smooth curve C˜ ⊂ S˜ defined over Q, whose
+image we denote by C ⊂ S, such that C˜ → C is birational, πét(C˜) → πét(S˜)
+1 1
+is surjective, τ(C) ̸⊂ S for every non-trivial Hecke correspondence τ, and
+(9.4) deg(C) > d·deg(S).
+Our goal is to show that C works.
+Letη ∈ C bethegenericpointofC andletA → C betheinducedabelian
+scheme. Assumeforacontradictionthatforsomeintegernwith1 ≤ n ≤ N,
+we have an isogeny
+(9.5) An → JX,
+η¯
+where X is a compact type curve over Q(t). Let λ (resp. λ ) be the
+A,η¯ JX
+principal polarization of A (resp. JX), and let µ be the polarization on
+η¯
+An obtained by pulling back λ to An along (9.5). As C has maximal
+η¯ JX η¯
+monodromy,wehaveEnd(A ) = Z,seeLemma6.5. By[GFS25,Lemma5.2],
+η¯
+thisimpliesthatthereexistsasymmetricpositivedefinitematrixα ∈ M (Z)
+n
+suchthatµ = λ , seeNotation6.1. Considerthemorphismofmodulispaces
+α
+Φ: A → A , (A,λ ,ϕ¯) (cid:55)→ (An,λ ,ϕ¯ ),
+g,[r] ng,δ,[r] A α α
+where δ = (δ ,...,δ ) is the type of the polarization λ . Consider the
+1 ng α
+generic point η ∈ C ⊂ A of the curve C. There exists an element
+g,[r]
+a ∈ GSp (Q) and a Q(t) point ξ ∈ A , with (JX,λ ) as underlying
+2ng + ng,[r] JX
+principally polarized abelian variety over Q(t), such that with respect to the
+correspondence A ← p −1 A − p →2 A of Definition 5.3, we have
+ng,[r] a ng,δ,[r]
+ξ ∈ τ (Φ(η)) = p (p−1(Φ(η))).
+a 1 2
+We define S′ = Φ(S) and C′ = Φ(C), so that C′ ⊂ S′ ⊂ A . Let
+ng,δ,[r]
+C# ⊂ τ (C′) be the irreducible component of τ (C′) with ξ ∈ C#. By
+a a
+Corollary 8.2, there is no irreducible curve D ̸= C with D ⊂ S such that
+C# ⊂ τ (Φ(D)). Therefore, by Theorem 7.2, there exists an irreducible
+a
+component S# ⊂ τ (S′) with C# ⊂ S#, such that
+a
+deg(C#) deg(C)
+(9.6) = .
+deg(S#) deg(S)
+As ξ ∈ T , we have C# ⊂ T , hence (9.1) implies that C# ⊂ H
+ng,[r] ng,[r] n,i
+for each i ∈ I . By construction, S ⊂ A contains a Shimura curve of
+n g,[r]
+Mumford type, hence by Theorem 4.6, we have S# ̸⊂ T = (cid:84) H .
+ng,[r] n,i∈In n,i
+Thus, S# ̸⊂ H for some i ∈ I . Since the irreducible components of
+n,i n
+S#∩H have dimension at least one, they have dimension exactly one. In
+n,i
+particular, the intersection S#∩H = S#∩H is transverse, so that
+n,i n,i
+deg(S#∩H ⊂ PNn) = deg(S# ⊂ PNn)·deg(H ⊂ PNn).
+n,i n,i
+
+[PAGE 21]
+REFERENCES 21
+As C# ⊂ H , we have C# ⊂ S# ∩H ⊊ S#, hence C# is an irreducible
+n,i n,i
+component of the purely one-dimensional scheme S#∩H . Consequently,
+n,i
+deg(C# ⊂ PNn) ≤ deg(S#∩H ⊂ PNn)
+n,i
+= deg(S# ⊂ PNn)·deg(H ⊂ PNn),
+n,i
+and hence, by (9.2) and (9.3), we get
+(9.7) deg(C#) ≤ k ·deg(S#)·deg(H ⊂ PNn) ≤ d·deg(S#).
+n n,i
+From (9.6) and (9.7), we deduce deg(C) ≤ d · deg(S), which contradicts
+(9.4). Thus, the n-th power An of the geometric generic fiber A of the
+η¯ η¯
+abelian scheme A → C is not isogenous to a Jacobian, for every n ≤ N. □
+References
+[AK79] Allen Altman and Steven Kleiman. “Bertini theorems for hyper-
+surface sections containing a subscheme”. In: Comm. Algebra 7.8
+(1979), pp. 775–790.
+[BL04] Christina Birkenhake and Herbert Lange. Complex abelian vari-
+eties. Second. Vol. 302. Grundlehren der mathematischen Wis-
+senschaften. Springer-Verlag, Berlin, 2004, pp. xii+635.
+[CO12] Ching-Li Chai and Frans Oort. “Abelian varieties isogenous to a
+Jacobian”. In: Ann. of Math. (2) 176.1 (2012), pp. 589–635.
+[CTS21] Jean-LouisColliot-ThélèneandAlexeiN.Skorobogatov.TheBrauer-
+Grothendieckgroup.Vol.71.ErgebnissederMathematikundihrer
+Grenzgebiete.3.Folge.Springer,Cham,[2021]©2021,pp.xv+453.
+[Deb01] Olivier Debarre. Higher-Dimensional Algebraic Geometry. Uni-
+versitext. Springer-Verlag, New York, 2001, pp. xiv+233.
+[Del71] Pierre Deligne. “Travaux de Shimura”. In: Séminaire Bourbaki,
+23ème année (1970/1971). Lecture Notes in Math., Vol. 244.
+Springer, Berlin-New York, 1971, Exp. No. 389, pp. 123–165.
+[Fal83] Gerd Faltings. “Arakelov’s theorem for abelian varieties”. In: In-
+vent. Math. 73.3 (1983), pp. 337–347.
+[GFS25] OlivierdeGaayFortmanandStefanSchreieder.“Abelianvarieties
+with no power isogenous to a Jacobian”. In: Compositio Mathe-
+matica 161.6 (2025), 1404–1457.
+[GM88] Mark Goresky and Robert MacPherson. Stratified Morse theory.
+Vol. 14. Ergebnisse der Mathematik und ihrer Grenzgebiete (3).
+Springer-Verlag, Berlin, 1988, pp. xiv+272.
+[Kol96] János Kollár. Rational Curves on Algebraic Varieties. Vol. 32.
+ErgebnissederMathematikundihrerGrenzgebiete.3.Folge.Springer-
+Verlag, Berlin, 1996, pp. viii+320.
+[Lor08] Falko Lorenz. Algebra: Volume II: Fields with Structure, Algebras
+and Advanced Topics. Universitext. New York: Springer, 2008.
+
+[PAGE 22]
+22 REFERENCES
+[LZ19] Xin Lu and Kang Zuo. “The Oort conjecture on Shimura curves
+in the Torelli locus of curves”. In: J. Math. Pures Appl. (9) 123
+(2019), pp. 41–77.
+[MF82] David Mumford and John Fogarty. Geometric Invariant Theory.
+Second. Vol. 34. Ergebnisse der Mathematik und ihrer Grenzge-
+biete. Springer-Verlag, Berlin, 1982, pp. xii+220.
+[Möl11] Martin Möller. “Shimura and Teichmüller curves”. In: J. Mod.
+Dyn. 5.1 (2011), pp. 1–32.
+[Moo24] BenMoonen.“AclassificationofShimuracurvesinA ”.In:Cana-
+g
+dian Journal of Mathematics (2024), 1–27.
+[Mum69] DavidMumford.“AnoteofShimura’spaper“Discontinuousgroups
+and abelian varieties””. In: Math. Ann. 181 (1969), pp. 345–351.
+[MZ20] David Masser and Umberto Zannier. “Abelian varieties isogenous
+to no Jacobian”. In: Ann. of Math. (2) 191.2 (2020), pp. 635–674.
+[Shi94] Goro Shimura. Introduction to the arithmetic theory of automor-
+phic functions. Vol. 11. Publications of the Mathematical Society
+of Japan. Reprint of the 1971 original, Kanô Memorial Lectures,
+1. Princeton University Press, Princeton, NJ, 1994, pp. xiv+271.
+[ST18] AnanthN.ShankarandJacobTsimerman.“Unlikelyintersections
+in finite characteristic”. In: Forum Math. Sigma 6 (2018), Paper
+No. e13, 17.
+[ST25] Ananth N. Shankar and Jacob Tsimerman. “Abelian varieties not
+isogenous to Jacobians over global fields”. In: Duke Mathematical
+Journal (2025), pp. 1–25.
+[Tsi12] Jacob Tsimerman. “The existence of an abelian variety over Q
+isogenous to no Jacobian”. In: Ann. of Math. (2) 176.1 (2012),
+pp. 637–650.
+[Voi21] John Voight. Quaternion Algebras. Vol. 288. Graduate Texts in
+Mathematics. Springer, Cham, [2021] ©2021, pp. xxiii+885.
+[VZ04] Eckart Viehweg and Kang Zuo. “A characterization of certain
+Shimura curves in the moduli stack of abelian varieties”. In: J.
+Differential Geom. 66.2 (2004), pp. 233–287.

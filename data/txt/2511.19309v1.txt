@@ -1,0 +1,2143 @@
+[PAGE 1]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR
+GENERALIZED NONLOCAL PERIMETERS
+LUCIA DE LUCA, ANTONIA DIANA, AND MARCELLO PONSIGLIONE
+Abstract. We prove the existence and the 1-Ho¨lder continuity in time of flat flows for
+2
+periodicLipschitzsubgraphs,whoseevolutionisgovernedbythegradientflowofgeneralized
+nonlocal perimeters. Moreover, we show that the flat flow satisfies the semigroup property
+and, as a consequence, the generalized perimeter decreases along the evolution.
+Finally,weprovethathalfspacesareglobalminimizersofthegeneralizednonlocalperime-
+ters and act as attractors for the dynamics.
+Our theory covers several generalized perimeters, including fractional and Riesz-type
+perimeters (defined on entire periodic subgraphs through suitable renormalization proce-
+dures) and the Minkowski pre-content.
+Keywords: Geometricevolutionequations,Minimizingmovements,Lipschitzsub-
+graph
+AMS subject classifications: 53C44, 49M25, 35A15.
+Contents
+1. The minimizing movements scheme 4
+2. Existence of flat solutions 10
+3. Examples of generalized perimeters 11
+4. Convergence to the halfspace 20
+References 30
+Geometric flows describe the evolution of sets in which each point on the moving boundary
+evolves according to a specific law involving local or nonlocal quantities related to the shape
+of the set. In this work we focus on curvature flows, which have a gradient flow structure. A
+classical example is provided by the mean curvature flow [23], where the evolution is formally
+driven by the gradient flow of the Euclidean perimeter, so that the boundary velocity is
+proportional to its first variation, that is the standard mean curvature. This geometric flow
+has been generalized in several directions, notably to weak formulations involving anisotropic
+and crystalline perimeters [1, 9, 22].
+In [21] a level set approach to the classical mean curvature flow is analyzed; within this
+framework, the evolution of a set is represented via the superlevel sets of an auxiliary level
+set function that solves a degenerate parabolic equation. A variational approach to the mean
+curvature flow, as well as to its anisotropic and crystalline variants, was proposed in [1, 28].
+It is based on a minimizing movements scheme, which can be viewed as an implicit Euler
+discretization of the gradient flow of the perimeter functional with respect to a suitable L2-
+Riemannian structure. The discrete evolution satisfies a H¨older continuity estimate in time,
+1
+5202
+voN
+42
+]PA.htam[
+1v90391.1152:viXra
+
+[PAGE 2]
+2 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+and by applying Ascoli-Arzel`a compactness arguments, one can pass to the limit as the time
+step tends to zero, thereby obtaining a H¨older continuous evolution, known as the flat flow.
+In [7], it was shown that this step-by-step minimization can be used to construct level set
+solutions, connecting the approaches in [21] and [1, 28].
+Morerecently, attentionhasalsoturnedtononlocalevolutions[30],wherethelocalperime-
+ters and curvatures are replaced by quantities depending on the whole set. The fractional
+perimeter is a prominent example, and the corresponding evolution is referred to as the frac-
+tional mean curvature flow [25, 4] (see also [14, 15]). Alongside the fractional perimeter, a
+class of generalized nonlocal perimeters is analyzed in [10] (see also [31, 8, 5]). This family
+consists of functionals satisfying certain structural assumptions; the most relevant is a con-
+vexity property known as submodularity. Such a property ensures that the first variation
+of a (sufficiently smooth) generalized perimeter, referred to as generalized nonlocal curva-
+ture, is monotone with respect to set inclusion. Exploiting this monotonicity, [10] establishes
+that geometric evolutions driven by generalized nonlocal curvatures satisfy the comparison
+principle; in particular, existence and, under suitable regularity assumptions, uniqueness of
+a viscosity level set solution are provided, extending the results of [7] to this generalized
+nonlocal framework.
+We stress that, within the level set formulation, existence, uniqueness and regularity prop-
+erties of the level set function typically translate into properties holding only for almost every
+level.
+In this paper, we revisit the results in [10] to recover qualitative properties of the solutions
+that are not merely generic with respect to the initial set (namely, with respect to the level of
+thelevelsetfunction), butareinsteadsatisfiedbyanyflatflowstartingfromaspecificclassof
+initial sets, that is entire Lipschitz subgraphs (a class that is preserved along the flow). Since
+we work with entire (non-compact) solutions, this setting does not fall under the assumptions
+of [10], which focuses on compact sets. Therefore, we first adapt the approach of [10] to the
+non-compact periodic setting. Notice that the perimeter of unbounded subgraphs is generally
+infinite, motivatingourrestrictiontoaperiodicframework, whereanotionofsurfaceareaper
+unit cell can be introduced, at least for local perimeters. For nonlocal perimeters, this notion
+is more subtle. Indeed, scaling arguments suggest that the fractional surface per unit volume
+of an entire periodic hypersurface is infinite. Our examples of nonlocal perimeters in this
+framework employ specific renormalization procedures, allowing for a meaningful definition
+of the fractional perimeter for periodic sets. On the one hand, our results apply to a broad
+class of generalized perimeters; on the other hand, they rely on techniques and tools that are
+availableonlywithinourframeworkofLipschitzsubgraphs. Consequently, mostoftheresults
+in this paper cannot have a clear extension to evolutions starting from arbitrary initial sets.
+For instance, to the best of our knowledge, it is currently unknown whether the fractional
+mean curvature flow, starting from an initial set of finite fractional perimeter, enjoys H¨older
+continuity in time.
+We now describe our results in more detail. We introduce and analyze flat flows of periodic
+Lipschitz subgraphs for general nonlocal perimeters. Following [10], a generalized perimeter
+is a non-negative map P defined on measurable sets, finite on sufficiently smooth sets (here,
+sets with Lipschitz boundary), invariant under translations and modifications on negligible
+sets, lower semicontinuous with respect to L1 convergence, and satisfying the submodularity
+loc
+condition.
+Given a Lipschitz subgraph and a positive time step parameter, the minimizing movements
+scheme produces a discrete-in-time evolution by iteratively solving incremental minimization
+
+[PAGE 3]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS3
+problems. Using geometric and variational arguments, we establish discrete H¨older-in-time
+estimates for these solutions. Specifically, we follow [28] which relies on the fact that the
+Euclidean perimeter of the evolving set is uniformly bounded and the sets satisfy uniform
+density estimates. These properties are not known for general nonlocal curvature flows,
+not even for the fractional mean curvature flow starting from a bounded regular set. In
+contrast, periodic Lipschitz graphs trivially satisfy density estimates and have uniformly
+bounded surface per unit cell. This regularity-in-time allows to use Ascoli-Arzel`a Theorem
+in order to pass to the limit as the time step vanishes, obtaining a H¨older continuous in time
+evolution, that is the flat flow. Remarkably, this flat flow satisfies the semigroup property so
+that the generalized nonlocal perimeter decreases in time.
+A natural question concerns the asymptotic behavior of the flat flow as t → +∞. While for
+volumepreservingmeancurvatureflowsaswellasforsurfacediffusiondynamicstheattractors
+arecompactsets[24,20,17,16,27,26],inourperiodicsubgraphsettingthenaturalcandidates
+are periodic halfspaces. In Proposition 1.4, we show that periodic halfspaces minimize any
+generalized perimeter P within the class of periodic Lipschitz subgraphs. This result is new
+even for fractional perimeters: while the local minimality of halfspaces was established in [29]
+(see also [2, 13]), a global minimality based on a natural notion of fractional perimeter for
+periodic subgraphs was still missing.
+Given their minimality, halfspaces are natural candidate attractors for the dynamics. If
+halfspaces are the only critical points of P within Lipschitz subgraphs, compactness argu-
+ments show that the discrete evolution converges to a halfspace as t → +∞. In Proposition
+4.1, we prove that a quantitative version of this assumption guarantees convergence of the
+flat flow to a halfspace. Such a result is classical for the Euclidean perimeter [19, 32] and has
+been recently extended to fractional perimeters in [6], where the asymptotic behavior of sets
+near entire cones, along with H¨older continuity properties of the solution, was established
+in the level set framework. On the one hand, our results extend [6] to generalized nonlocal
+perimeters, providing H¨older continuity of the flat flow (with exponent 1/2) rather than of
+the level set function; on the other hand, our framework is restricted to the periodic setting.
+Finally, we present several classes of generalized perimeters to which our abstract results
+apply. First, fractional perimeters [31, 3] arising from nonlocal interactions, defined via
+double integrals with power-law kernels. We present two natural extensions to periodic entire
+sets: the first one is defined on subsets of the (d − 1)-dimensional torus times R and the
+interactionsaremodulatedbytheclassicalfractionalkernelinvolvingtheRiemanniandistance
+on the torus; the second one is defined on periodic subsets of Rd endowed with the Euclidean
+distance, using a renormalization procedure that subtracts the infinite tail of a reference
+halfspace. We then extend the fractional framework to Riesz-type perimeters and to the
+0-fractional perimeter [18], as well as to the Minkowski pre-content [10]. These examples
+demonstrate the flexibility of our scheme and the broad applicability of our results.
+The paper is organized as follows. In Section 1 we introduce notation, the formal definition
+of generalized nonlocal perimeter, the discrete scheme and continuity properties for discrete
+solutions. Section 2 presents the main existence theorem for the flat flow. Section 3 illus-
+trates examples of generalized perimeters covered by our theory and Section 4 addresses the
+asymptotic convergence to periodic halfspaces.
+Acknowledgements: LDL and AD are members of the Gruppo Nazionale per l’Analisi
+Matematica, la Probabilit`a e le loro Applicazioni (GNAMPA) of the Istituto Nazionale di
+Alta Matematica (INdAM).
+
+[PAGE 4]
+4 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+LDL acknowledges the financial support of PRIN 2022HKBF5C “Variational Analysis of
+complex systems in Materials Science, Physics and Biology”, PNRR Italia Domani, funded
+by the European Union via the program NextGenerationEU, CUP B53D23009290006.
+MP acknowledges the financial support of PRIN 2022J4FYNJ “Variational methods for
+stationary and evolution problems with singularities and interfaces”, PNRR Italia Domani,
+fundedbytheEuropeanUnionviatheprogramNextGenerationEU,CUPB53D23009320006.
+Views and opinions expressed are however those of the authors only and do not necessarily
+reflect those of the European Union or the European Research Executive Agency. Neither
+the European Union nor the granting authority can be held responsible for them.
+1. The minimizing movements scheme
+We start by introducing the notion of periodic Lipschitz subgraphs on the torus.
+Let d ∈ N with d ≥ 2. We denote by Td−1 := Rd−1/Zd−1 the (d − 1)-dimensional flat
+torus. With a little abuse of notations, translations in Td−1×R are identified with vectors in
+Rd = Rd−1×R. Moreover, for every R > 0, we set Sd := Td−1×(−R,R).
+R
+Definition 1.1. Let E ⊂ Td−1×R. We say that E is a periodic L-Lipschitz subgraph (with
+L > 0) if there exists a L-Lipschitz continuous function g : Td−1 → R such that
+E = {(x′,x ) ∈ Td−1×R : x ≤ g(x′)}.
+d d
+In the following, given L > 0, we denote by C the class of periodic L-Lipschitz subgraphs.
+L
+Now, following the approach in [10], we introduce the notion of generalized perimeters for
+measurable subsets of Td−1×R.
+Definition 1.2. Let M be the class of measurable subsets of Td−1 ×R. We will say that a
+functional P : M → [0,+∞] is a generalized perimeter if it satisfies the following properties:
+(i) P(E) < +∞ for every E ∈ C ;
+L
+(ii) P(∅) = P(Td−1×R) = 0;
+(iii) P(E) = P(E′) if |E△E′| = 0;
+(iv) P is L1 -l.s.c.: if |(E △E)∩Sd(cid:1) | → 0 for every R > 0, then P(E) ≤ liminfP(E );
+loc n R n
+n→+∞
+(v) P is submodular: For any E, F ∈ M: P(E ∪F) + P(E ∩F) ≤ P(E) + P(F) ;
+(vi) P is translational invariant: P(E +τ) = P(E) for all E ∈ M, τ ∈ Rd.
+Remark 1.3. Given a generalized perimeter P in the sense of Definition 1.2, we can extend
+it to L1 (Td−1×R) enforcing the following generalized co-area formula:
+loc
+(cid:90) +∞
+(1.1) P(u) := P({u > s})ds for every u ∈ L1 (Td−1×R).
+loc
+−∞
+It can be shown that, under the assumptions above, P is a convex and lower semicontinuous
+(with respect to vanishing L1 perturbations having uniformly compact support) functional in
+L1 (Td−1×R) (see [8, Proposition 3.4] for a detailed proof in Rd).
+loc
+NowwedefinetheminimizingmovementschemeforthegeneralizedperimeterP,following
+the approach in [1] and [28] (see also [10]).
+
+[PAGE 5]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS5
+Let R > 0 be fixed; we set
+M := {E ∈ M : Td−1×(−∞,−R) ⊆ E ⊆ Td−1×(−∞,R)}.
+R
+From now on, we will always assume that any set E in M coincides with its Lebesgue
+R
+representative E˜ := {x ∈ E : x is a point of density one for E}.
+Let h > 0 be the time step of the approximation scheme. For any E, F ∈ M , we define
+R
+(cid:90)
+1
+(1.2) F (E,F) := P(F)+ dist(x,∂E)dx,
+h
+h
+E∆F
+where dist(·,∂E) denotes the standard distance function from the boundary of E.
+Moreover, for any E ∈ M , we define the signed distance from E as
+R
+sdist (x) := dist(x,E)−dist(x,Ec).
+E
+Notice that
+(cid:90) (cid:90) (cid:90)
+sdist (x)dx = dist(x,∂E)dx− dist(x,∂E)dx for any E,F ∈ M ;
+E R
+F∩Sd F∆E E∩Sd
+R R
+as a consequence, the class of minimizers of F (E,·) in M coincides with that of the func-
+h R
+tional F(cid:101)h (E,·) (in M
+R
+) defined, for every F ∈ M
+R
+, as
+(cid:90)
+1
+(1.3) F(cid:101)h (E,F) := P(F)+ sdist
+E
+(x)dx.
+h
+F∩Sd
+R
+Noticethatthevolumetermin(1.3)satisfiesthesubmodularityinequality(withrespecttoF)
+with an equality; as a consequence, using the submodularity (v) of P, for every F,F′ ∈ M
+R
+we have
+(1.4) F(cid:101)h (E,F ∪F′)+F(cid:101)h (E,F ∩F′) ≤ F(cid:101)h (E,F)+F(cid:101)h (E,F′).
+In the remainder of this section, we prove that, given h > 0, for any given set E ∈ M the
+R
+problem
+(1.5) min F(cid:101)h (E,F)
+F∈MR
+admits at least a solution in M . To this end we preliminarily show that “periodic hyper-
+R
+spaces” minimize P in M .
+R
+Proposition 1.4. For every λ ∈ (−R,R), the sets H := Td−1 ×(−∞,λ) minimize P in
+λ
+M .
+R
+Proof. First, we show that there exists a minimizer of P in M . Since, by Remark 1.3, the
+R
+functional P extended to L1 (Td−1×R) is convex and lower semicontinuous, there exists a
+loc
+solution u¯ to the minimization problem
+(1.6) min P(u).
+u∈L∞(Td−1×R;[0,1])
+u=1inTd−1×(−∞,−R)
+u=0inTd−1×(R,+∞)
+Since
+(cid:90) 1
+P(u¯) = P({u¯ > s})ds,
+0
+one can easily deduce that, for almost every s ∈ (0,1), the set {u¯ > s} is a minimizer of P
+in M .
+R
+
+[PAGE 6]
+6 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+Now we notice that, given E ∈ M , for every translation τ ∈ Rd, the sets E∪(E+τ) and
+R
+E ∩(E +τ) belong, up to a translation, to M ; moreover, by the submodularity (v) and by
+R
+the translational invariance (vi) of P, we have
+P(E ∪(E +τ))+P(E ∩(E +τ)) ≤ 2P(E).
+Hence, if E is a minimizer of P in M , it holds
+R
+(1.7) P(E ∩(E +τ)) = P(E ∪(E +τ)) = P(E).
+Let E be a minimizer of P in M R and let {τ n } n∈N be a dense sequence in Td−1 ×{0}. We
+set E := E and E := E ∪(E +τ ), for every n ∈ N. Then, by an induction argument
+0 n n−1 n−1 n
+using (1.7), we have that P(E n ) = P(E). By construction, the sequence {E n } n∈N converges
+(in L1 ) to the set E := (cid:83) E .
+loc ∞ n∈N n
+We conclude by noticing that on the one hand, by the lower semicontinuity (iv) of P,
+P(E ) ≤ P(E),
+∞
+on the other hand, by construction, E = H where λ := inf{λ : H ⊃ E}. By the
+∞ λmin min λ
+translational invariance (vi) of P, we deduce that all the sets H (for λ ∈ (−R,R)) minimize
+λ
+P in M . □
+R
+In what follows, we will adapt what was done in [10] for bounded sets.
+Lemma 1.5. Let E ∈ M be a set with P(E) < +∞. For every h > 0, there exist a
+R
+minimal T−[E] and a maximal T+[E] (with respect to inclusion) solution to (1.5). Moreover,
+h h
+T±[E] ∈ M where R := inf{r > 0 : E ∈ M }.
+h Rmin min r
+Proof. Since, by Remark 1.3, the functional P extended to L1 (Td−1 × R) is convex and
+loc
+lower semicontinuous, there exists a solution u¯ to the minimization problem
+(cid:90)
+1
+(1.8) min P(u)+ u(x)sdist (x)dx.
+E
+u∈L∞(Td−1×R;[0,1]) h Sd
+R
+u=1inTd−1×(−∞,−R)
+u=0inTd−1×(R,+∞)
+By the layer cake formula,
+(cid:32) (cid:33)
+1 (cid:90) (cid:90) 1 1 (cid:90)
+P(u¯)+ u¯(x)sdist (x)dx = P({u¯ > s})+ sdist (x)dx ds,
+E E
+h h
+Sd 0 Sd∩{u¯>s}
+R R
+whence, one can easily deduce that, for almost every s ∈ (0,1), the set Fs := {u¯ > s} is a
+minimizer for (1.3).
+Weonlyshowtheexistenceofaminimalsolution, sincetheexistenceofamaximalsolution
+can be proven analogously.
+Let us define
+m := inf{|F ∩Sd
+R
+| : F ∈ M
+R
+and F minimizes F(cid:101)h (E,·)}
+and consider a minimizing sequence {F
+n
+} n∈N, in the sense that F
+n
+is a solution to (1.3) (for
+every n ∈ N) and
+|F ∩Sd| → m.
+n R
+ForeveryN ∈ NwesetF(N) := (cid:84)N n=1 F n . Then,by(1.4),{F(N)} N∈N isadecreasingsequence
+(with respect to the inclusion) of solutions to (1.5), satisfying |F(N)∩Sd| → m, as N → ∞.
+R
+Then, setting F(∞) := (cid:84)+∞ F , we have that F(N) converges (in L1 ) to F(∞); by lower
+n=1 n loc
+
+[PAGE 7]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS7
+semicontinuity (iv) of P and by the continuity of the dissipation with respect to the strong
+L1 convergence in Sd, we obtain that F(∞) is a minimal solution.
+R
+Finally, we prove the last sentence of the statement.
+To this end, we first claim that, if H ⊂ E for some λ ∈ (−R,R) and
+λ
+(1.9) dist(∂E,∂H ) =: δ > 0,
+λ 0
+then, any minimizer F to (1.5) satisfies
+(1.10) |H \F| = 0,
+λ
+that is, H ⊂ F.
+λ
+In order to prove (1.10), we first observe that, by (1.9),
+(1.11) sdist ≤ sdist −δ < sdist .
+E H 0 H
+λ λ
+By definition of F, we have
+(cid:90) (cid:90)
+1 1
+(1.12) P(F)+ sdist dx ≤ P(F ∪H )+ sdist dx
+E λ E
+h h
+F∩Sd (F∪H )∩Sd
+R λ R
+and, by Proposition 1.4, we get
+(cid:90) (cid:90)
+1 1
+(1.13) P(H )+ sdist dx ≤ P(F ∩H )+ sdist dx.
+λ h H λ λ h H λ
+H ∩Sd (F∩H )∩Sd
+λ R λ R
+By summing (1.12) and (1.13), and using the submodularity (v) of P, we obtain
+(cid:90) (cid:90)
+sdist dx ≤ sdist dx,
+H E
+λ
+H \F H \F
+λ λ
+which, in view of (1.11), is satisfied if and only if (1.10) holds true. Using an approximation
+argument one can prove that the claim holds true also without assuming (1.9). Analogously
+one can show that H ⊃ F whenever H ⊃ E. Therefore, if E ∈ M for some r > 0, then
+λ λ r
+every minimizer F for (1.5) satisfies F ∈ M . Passing to the infimum with respect to r, we
+r
+get that T±E ∈ M . □
+h Rmin
+Given two sets E,E′ ∈ M , we write that E ⊂⊂ E′ if sdist > sdist .
+R E E′
+Lemma 1.6. Let E,E′ ∈ M . If E ⊂⊂ E′, then T+[E] ⊂⊂ T−[E′]; if E ⊆ E′, then,
+R h h
+T±[E] ⊆ T±[E′].
+h h
+Proof. Assume first that E ⊂⊂ E′ and let E(cid:98) ∈ M
+R
+be such that E ⊂⊂ E(cid:98) ⊂⊂ E′; then
+(1.14) sdist (x) > sdist (x) for every x ∈ Sd.
+E E(cid:98) R
+Comparing F(cid:101)h (E,T
+h
++[E]) with F(cid:101)h (E,T
+h
++[E]∩T
+h
+−[E(cid:98)]) and F(cid:101)h (E(cid:98),T
+h
+−[E(cid:98)]) with F(cid:101)h (E,T
+h
++[E]∪
+T−[E(cid:98)]), and using the submodularity (v) of P, we get
+h
+(cid:90) (cid:90)
+sdist (x)dx ≤ sdist (x)dx.
+(T+[E]\T−[E(cid:98)])∩Sd
+E
+(T+[E]\T−[E(cid:98)])∩Sd
+E(cid:98)
+h h R h h R
+Hence, from (1.14), it follows that T+[E] ⊂ T−[E(cid:98)].
+h h
+To conclude the proof we use a perturbation argument. For every ε > 0, we denote by
+F the minimal solution of (1.5) with sdist replaced by sdist + ε. This perturbation is
+ε E E
+equivalent to replacing E with its ε-shrunken version; hence, we have F are decreasing in ε,
+ε
+F ⊆ T−E′ and F → F = (cid:83) F in L1 (Rd). By lower semicontinuity (iv) of P, it follows
+ε h ε 0 ε ε loc
+
+[PAGE 8]
+8 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+that F is a solution, and thus T−E ⊆ F ⊆ T−E′. One can prove the same inclusion for
+0 h 0 h
+T+E ⊆ T+E′. □
+h h
+Remark 1.7. As an immediate consequence of minimality, we get the following result. Let
+E ∈ M be a set such that P(E ) < +∞ and let T±[E] be the minimizers given in Lemma
+R 0 h
+1.5. Then, T±[E] satisfy the discrete dissipation inequality
+h
+(cid:90)
+1
+(1.15) P(T±[E])+ dist(x,∂E)dx ≤ P(E).
+h h E∆T±[E]
+h
+Proposition 1.8. Let E ∈ C ∩M . Then, T−[E] = T+[E] =: T [E] and T [E] ∈ C .
+L R h h h h L
+Proof. We notice that a set F is in C if and only if
+L
+(1.16) F +τ ⊆ F for every τ = (τ′,−L|τ′|) ∈ Rd.
+Let T−[E] be the minimal solution to (1.5). Given τ ∈ Rd as in (1.16), by translational
+h
+invariance(vi),by(thesecondpartof)Lemma1.6and,usingthatE ∈ C (sothatE+τ ⊆ E),
+L
+we conclude that
+T−[E]+τ = T−[E +τ] ⊆ T−[E].
+h h h
+By the arbitrariness of τ as in (1.16), we deduce that T−[E] ∈ C . Analogously, one can
+h L
+prove that T+[E] ∈ C .
+h L
+Since E ∈ C , we have that E ⊂⊂ E +εe for every ε > 0, so that by (the first part of)
+L d
+Lemma 1.6 and by translational invariance (vi), we obtain
+T−[E] ⊆ T+[E] ⊆ T−[E +εe ] = T−[E]+εe ,
+h h h d h d
+whence, sending ε → 0, we deduce T+[E] = T−[E]. □
+h h
+Remark 1.9. We notice that for every E ∈ C , there exists R = R(L) > 0 such that
+L
+E ∈ M . In this respect, the assumption E ∈ C ∩M is a bit redundant.
+R L R
+Definition 1.10. Let E ∈ C be a set such that P(E ) < +∞ and h > 0.
+0 L 0
+(h)
+We iteratively define the sequence of sets {E
+kh
+} k∈N by setting
+(h) (h) (h)
+(1.17) E := E and E := T E for k ≥ 1.
+0 0 kh h (k−1)h
+We furthermore define
+(h) (h)
+E := E for any t ∈ [kh,(k+1)h),
+t kh
+(h)
+and call {E } an approximate flat solution to the generalized curvature flow, associated
+t t≥0
+to the perimeter P, with initial datum E and time step equal to h.
+0
+(h)
+Remark1.11. IfE ∈ M ∩C ,byLemma1.5andbyProposition1.8,wegetE ∈ M ∩C
+0 R L t R L
+for every t ≥ 0.
+As an immediate consequence of the dissipation inequality (1.15), we have for every t ≥ h
+(cid:90)
+1
+(1.18) P(E (h) )+ dist(x,∂E (h) )dx ≤ P(E (h) )
+t h E(h)∆E(h) t−h t−h
+t t−h
+
+[PAGE 9]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS9
+and, by induction,
+(1.19) P(E (h) ) ≤ P(E ) ∀t > 0
+t 0
+1 (cid:90) T (cid:90)
+(1.20) dist (x)dxdt ≤ P(E ) ∀T > h.
+h h E(h)∆E(h) E t ( − h) h 0
+t t−h
+Definition 1.12. Let E ∈ C , for every ρ > 0 we define the ρ–neighborhood of ∂E as
+L
+(1.21) fat (∂E) := {x ∈ Td−1×R : dist(x,∂E) ≤ ρ}.
+ρ
+Proposition 1.13 (H¨older continuity in time). Let E ∈ C with P(E ) < +∞, 0 < h < 1
+0 L 0
+and {E } be an approximate flat flow with initial datum E . Then it holds
+t t≥0 0
+|E (h) ∆E(h)| ≤ Cmax{h1/2,|t−s|1/2} for every s,t ≥ 0,
+t s
+for some constant C depending on L and E .
+0
+Proof. For every i ∈ N and ρ > 0, we define
+(1.22) Gh := (cid:0) E (h) \E (h)(cid:1) ∩fat (∂E (h) ) and Fh := (cid:0) E (h) \E (h)(cid:1) \fat (∂E (h) )
+i (i+1)h ih ρ ih i (i+1)h ih ρ ih
+and we notice that
+(1.23) E (h) \E (h) = Gh∪Fh.
+(i+1)h ih i i
+Since Gh ⊆ fat (∂E (h) ), from Proposition 1.8 we get
+i ρ ih
+(1.24) |Gh| ≤ C ρ.
+i L
+Moreover, from the dissipation inequality in (1.15) we have
+(cid:90)
+1 ρ
+P(E (h) )−P(E (h) ) ≥ dist(x,∂E (h) )dx ≥ |Fh|,
+ih (i+1)h h ih h i
+Fh
+i
+that is
+h (cid:104) (cid:105)
+(1.25) |Fh| ≤ P(E (h) )−P(E (h) ) .
+i ρ ih (i+1)h
+By (4.13), (1.25) and (1.24),
+h (cid:104) (cid:105)
+(1.26) |E (h) \E (h) | ≤ P(E (h) )−P(E (h) ) +C ρ,
+(i+1)h ih ρ ih (i+1)h L
+and analogously one can show
+h (cid:104) (cid:105)
+(1.27) |E (h) \(E (h) | ≤ P(E (h) )−P(E (h) ) +C ρ.
+ih (i+1)h ρ ih (i+1)h L
+Without loss of generality, we take s = ih with i ∈ N∪{0} and t = (i+k)h, with k ∈ N, that
+(h) (h) (h) (h)
+is E = E and E = E , respectively. Hence, by (1.26) and (1.27), we get
+t ih s (i+k)h
+k−1
+|E (h) ∆E(h)| ≤ (cid:88) |E (h) ∆E (h) |
+t s (i+l)h (i+l+1)h
+l=0
+(1.28) ≤2 h (cid:104) P(E (h) )−P(E (h) ) (cid:105) +2C kρ
+ρ ih (i+k)h L
+h
+≤2 P(E )+2C kρ.
+0 L
+ρ
+
+[PAGE 10]
+10 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+(cid:113)
+By choosing ρ = h, we conclude
+k
+|E
+t
+(h) ∆E
+s
+(h)| ≤ C
+L,E0
+max{h 1 2,|t−s|1/2}.
+□
+2. Existence of flat solutions
+We are in a position to establish the existence of a Ho¨der continuous flat flow, obtained as
+a limit of the discrete minimizing movements as the time step h vanishes.
+Theorem 2.1 (Flatflows). Let E 0 ∈ M R ∩C L with P(E 0 ) < +∞ and let {h n } n∈N ⊂ (0,+∞)
+beamonotonicallyvanishingsequence. Moreover, foranyh , let{E
+(hn)
+[E ]} = {E
+(hn)
+}
+n t 0 t≥0 t t≥0
+be the approximate flat solution to the generalized curvature flow, associated to the perimeter
+P, with initial datum E 0 . Then, there exist a subsequence {h n k } k∈N =: {h k } k∈N and a family
+{E0[E ,{h } ]} = {E0} ⊂ C with E0 = E such that, for all t ≥ 0
+t 0 k k t≥0 t t≥0 L 0 0
+(2.1) |E (h k ) ∆E0| → 0,
+t t
+and, for every t,s ≥ 0,
+(2.2) |E0∆E0| ≤ C|t−s|1/2.
+t s
+Finally, the flat flow {E0} satisfies the so called semi-group property: for every t¯,∆t ≥ 0
+t t≥0
+it holds
+(2.3) E0 [E0[E ,{h } ],{h } ] = E0 [E ,{h } ].
+∆t t¯ 0 k k k k t¯+∆t 0 k k
+As a consequence, P(E0) is monotonically non-increasing (with respect to t), i.e.,
+t
+(2.4) P(E0) ≤ P(E0) for every 0 ≤ t ≤ t′.
+t′ t
+Proof. Let t ∈ Q+ be fixed. By Remark 1.11 we can apply Ascoli-Arzel´a Theorem to deduce
+that there exist a subsequence {ht } of {h } and a set E0 such that
+n k n n t
+k
+(ht )
+(2.5) lim |E nk ∆E0| = 0.
+t t
+k→∞
+Byastandarddiagonalargument,(2.5)holdstrueforanyt ∈ Q+ withasubsequence{h } =
+n
+k
+{h } independent of t. Moreover, let s,t ∈ Q+; using the triangular inequality, (2.5), and the
+k
+H¨older continuity in Proposition 1.13, we get
+(cid:16) (cid:17)
+|E0∆E0| ≤ limsup |E (h k ) ∆E0|+|E (h k ) ∆E(h k )|+|E(h k )∆E0| ≤ C|t−s|1/2.
+s t t t t s s s
+k→∞
+By completeness of L1, we can extend by continuity the maps t (cid:55)→ E0∩Sd and hence (adding
+t R
+(Td−1×(−∞,−R))) the maps t (cid:55)→ E0, from Q+ to R+. By construction, E0 ∈ C for every
+t t L
+t ≥ 0 and satisfy the H¨older continuity property (2.2).
+Moreover, for every t ≥ 0 and for every tˆ∈ Q+, by triangular inequality and Proposition
+1.13, we have
+|E (h k ) ∆E0| ≤|E (h k ) ∆E (h k ) |+|E (h k ) ∆E0|+|E0∆E0|
+t t t tˆ tˆ tˆ tˆ t
+≤C|t−tˆ|1/2+|E (h k ) ∆E0|+|E0∆E0|,
+tˆ tˆ tˆ t
+whence, using (2.5) and sending tˆ→ t, we get (2.1).
+
+[PAGE 11]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS11
+Now we prove that for every t¯,∆t ≥ 0 property (2.3) holds true. Let ε > 0. By (2.1) and
+Proposition 1.8, there exists k ∈ N such that
+ε
+E (h k ) −εe ⊆ E0[E ,{h } ] = E0 ⊆ E (h k ) +εe for k ≥ k ,
+t¯ d t¯ 0 k k t¯ t¯ d ε
+whence, using Lemma 1.6 and translational invariance (vi), we deduce
+(2.6) E (h k ) −εe ⊆ E (h k ) [E0] ⊆ E (h k ) +εe for k ≥ k .
+t¯+∆t d ∆t t¯ t¯+∆t d ε
+Furthermore, by the first part of the statement, we have that there exists a subsequence
+{h kj } j∈N =: {h j } j∈N, depending on E t¯ 0 = E t¯ 0[E 0 ,{h k } k ], such that
+|E (hj) [E0]∆E0 [E0,{h } ]| → 0 as j → +∞,
+∆t t¯ ∆t t¯ j j
+so that, using again Proposition (1.8), for j large enough,
+(2.7) E (hj) [E0]−εe ⊆ E0 [E0,{h } ] ⊆ E (hj) [E0]+εe
+∆t t¯ d ∆t t¯ j j ∆t t¯ d
+By combining (2.6) with (2.7), we deduce that for j large enough
+E (hj) −2εe ⊆ E0 [E0,{h } ] ⊆ E (hj) +2εe ,
+t¯+∆t d ∆t t¯ j j t¯+∆t d
+which, sending j → +∞ and using again (2.1) with t = t¯+∆t, yields that
+E0 [E ,{h } ]−2εe ⊆ E0 [E0[E ,{h } ],{h } ] ⊆ E0 [E ,{h } ]+2εe ,
+t¯+∆t 0 k k d ∆t t¯ 0 k k j j t¯+∆t 0 k k d
+so that, by the arbitrariness of ε
+(2.8) E0 [E0[E ,{h } ],{h } ] = E0 [E ,{h } ].
+∆t t¯ 0 k k j j t¯+∆t 0 k k
+Now,sincetheright-handsideoftheidentityin(2.8)isindependentofthesubsequence{h } ,
+j j
+we have that also the left-hand side should be, whence we deduce that (2.3) holds true.
+Finally, let 0 ≤ t ≤ t′. By (2.3) (applied with t¯= t and ∆t = t′ −t), using the lower-
+semicontinuity property (iv) of P and inequality (1.19) applied with E = E0[E ,{h } ], we
+0 t 0 k k
+have
+P(E0) =P(E0[E ,{h } ]) = P(E0 [E0[E ,{h } ],{h } ]))
+t′ t′ 0 k k t′−t t 0 k k k k
+≤ liminfP(E (h k ) [E0[E ,{h } ],{h } ])
+t′−t t 0 k k k k
+k→∞
+≤P(E0[E ,{h } ]) = P(E0),
+t 0 k k t
+which proves (2.4). □
+3. Examples of generalized perimeters
+In this section we list some examples of generalized perimeters fitting the assumptions (i)
+- (vi). The first example is given by the standard De Giorgi perimeter, together with its
+anisotropic, possibly crystalline, variants. Next, we focus on non-local perimeters.
+Fractional perimeters. Another relevant class is given by fractional type perimeters
+[3]. For the sake of completeness, we introduce a quite general class of nonlocal perimeters
+governed by convolution kernels, and check that, under suitable assumptions, they also fit in
+our theory.
+Let ∥·∥ : Td−1×R → [0,+∞) be the “periodic norm” defined by
+♯
+(3.1) ∥ξ∥ := (cid:0) |ξ |2+ min |ξ′+z′| (cid:1)1 2.
+♯ d
+z′∈Zd−1
+
+[PAGE 12]
+12 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+Let K : Td−1×R → [0,+∞) be a measurable function satisfying
+γ
+(3.2) K(ξ) ≤ for |ξ | ≥ 1
+|ξ |p d
+d
+and
+γ
+(3.3) K(ξ) ≤ for |ξ | < 1.
+∥ξ∥d+s d
+♯
+Here, p > 2, 0 < s < 1, and γ > 0.
+For every E ,E ∈ M we set
+1 2
+(cid:90) (cid:90)
+(3.4) G (E ,E ) := dx K(x−y)dy,
+K 1 2
+E1 E2
+and we define the non-local perimeter governed by K as
+(3.5) P (E) := G (E,Ec) for every E ∈ M.
+K K
+Here, Ec = (Td−1×R)\E.
+Remark 3.1. Let 0 < s < 1. Let ψ ∈ L∞(Td−1 × R;[0,+∞)) be a zero-homogeneous
+function. Then, the kernel Kψ defined by
+1
+(3.6) Kψ(ξ) := ψ(ξ) for every ξ ∈ Td−1×R
+∥ξ∥d+s
+♯
+satisfies (3.2) and (3.3).
+Notice that, for ψ ≡ 1, the non-local perimeter (3.5) governed by K1 represents a natural
+counterpart of the “standard” fractional perimeter [3] for subsets of Td−1 × R, where the
+euclidean distance in the interaction kernel
+1
+(3.7) Js(ξ) := ,
+|ξ|d+s
+is replaced by the geodesic one.
+Proposition 3.2. Let K : Td−1×R → [0,+∞) be a measurable function satisfying (3.2) and
+(3.3). Then, the non-local perimeter P defined by (3.5) satisfies properties (i)-(vi).
+K
+Proof. One can easily check that properties (i)-(vi) are satisfied. Here we prove only (v). To
+this end, let E,F ∈ M. Then
+P (E ∪F)+P (E ∩F) =G (E,Ec∩Fc)+G (Ec∩F,Ec∩Fc)
+K K K K
++G (E ∩F,Fc)+G (E ∩F,F ∩Ec)
+K K
+≤G (E,Ec∩Fc)+G (E,F ∩Ec)
+K K
++G (Ec∩F,Fc)+G (E ∩F,Fc)
+K K
+=G (E,Ec)+G (F,Fc) = P (E)+P (F).
+K K K K
+□
+Now we introduce another possible extension to the periodic setting of the notion of frac-
+tional perimeter, accounting for the interaction of a set with the periodic copies of its com-
+plementary set in Td−1×R.
+
+[PAGE 13]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS13
+To this end, for any given set E ∈ M we denote by E its “periodic” extension, i.e.,
+R ♯
+E := (cid:83) (E +(z′,0)); we define Ps : M → (−∞,+∞] as
+♯ z′∈Zd−1 ♯ R
+(cid:90) (cid:90)
+(3.8) P
+♯
+s(E) := dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy,
+Td−1×R Rd ♯
+where Js is the kernel in (3.7), and H− and H+ are respectively the lower and upper halfs-
+paces, that is
+H− := {x = (x′,x ) ∈ Rd : x < 0} and H+ := {x = (x′,x ) ∈ Rd : x > 0}.
+d d d d
+We first observe that the perimerer Ps in (3.8) is well-defined.
+♯
+Indeed, by definition, we have
+Ps(E)
+♯
+(cid:90) (cid:90)
+= dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy
+Sd Rd−1×(−R,R) ♯
+R
+(cid:90) (cid:90)
+(3.9) + dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy
+Sd Rd\(Rd−1×(−R,R)) ♯
+R
+(cid:90) (cid:90)
++ dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy.
+(Td−1×R)\Sd Rd−1×(−R,R) ♯
+R
+Now, since
+(cid:90) (cid:90)
+dx χ (x)χ (y)Js(x−y)dy
+H− H+
+Sd Rd−1×(−R,R)
+R
+(cid:90) (cid:90)
++ dx Js(x−y)dy
+Sd Rd\(Rd−1×(−R,R))
+R
+(cid:90) (cid:90)
++ dx Js(x−y)dy ≤ C(R),
+(Td−1×R)\Sd Rd−1×(−R,R)
+R
+for some constant C(R) > 0, by (3.9), we get the well-posedness of the definition in (3.8).
+Remark 3.3. Notice that, for any E ∈ M , Ps(E) can be rewritten as
+R
+(cid:90) (cid:90)
+P
+♯
+s(E) = dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy
+Sd Rd−1×(−R,R) ♯
+R
+(cid:90)
+(cid:0) (cid:1)
+(3.10) + dx χ E (x)−χ H− (x)
+Sd
+R
+(cid:90)
+(cid:0) χ (y )−χ (y ) (cid:1) Js(x−y)dy.
+(R,+∞) d (−∞,−R) d
+Rd
+To this end, we first notice that since χ Ec(y) = χ
+H+
+(y) = 0 in Td−1 × (−∞,−R) and
+♯
+χ Ec(y) = χ
+H+
+(y) = 1 in Td−1×(R,+∞),
+♯
+(cid:90) (cid:90)
+dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy
+Sd Rd\(Rd−1×(−R,R)) ♯
+(3.11) R
+(cid:90) (cid:90)
+= dx (cid:0) χ (x)−χ (x) (cid:1) Js(x−y)dy.
+E H−
+Sd Rd−1×(R,+∞)
+R
+
+[PAGE 14]
+14 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+Moreover, usingagainthatχ (x) = χ (x) = 0inTd−1×(R,+∞)andχ (x) = χ (x) = 1
+E H− E H−
+in Td−1×(−∞,−R), we get
+(cid:90) (cid:90)
+dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy
+(Td−1×R)\Sd Rd−1×(−R,R) ♯
+R
+(cid:90) (cid:90)
+= dx (cid:0) χ Ec(y)−χ
+H+
+(y) (cid:1) Js(x−y)dy
+Td−1×(−∞,−R) Rd−1×(−R,R) ♯
+(cid:90) (cid:90)
+= − (cid:88) dx (cid:0) χ (y)−χ (y) (cid:1) Js(x−y)dy
+(3.12) E ♯ H−
+z′∈Zd−1
+Td−1×(−∞,−R) (z′+Td−1)×(−R,R)
+(cid:90) (cid:90)
+= − (cid:88) dξ (cid:0) χ (η)−χ (η) (cid:1) Js(ξ−η)dη
+E
+♯
+H−
+z′∈Zd−1
+(−z′+Td−1)×(−∞,−R) Td−1×(−R,R)
+(cid:90) (cid:90)
+= − dy (cid:0) χ (x)−χ (x) (cid:1) Js(x−y)dx,
+E H−
+Rd−1×(−∞,−R) Sd
+R
+where we have used the change of variable ξ = x−(z′,0) and η = y −(z′,0) in the second
+equality and the change of variable y = ξ and x = η in the last one. Therefore, by (3.9),
+(3.11) and (3.12), we obtain
+(cid:90) (cid:90)
+P
+♯
+s(E) = dx (cid:0) χ
+E
+(x)χ Ec(y)−χ
+H−
+(x)χ
+H+
+(y) (cid:1) Js(x−y)dy
+Sd Rd−1×(−R,R) ♯
+R
+(cid:90) (cid:90)
++ dx (cid:0) χ (x)−χ (x) (cid:1) Js(x−y)dy
+E H−
+Sd Rd−1×(R,+∞)
+R
+(cid:90) (cid:90)
+− dx (cid:0) χ (x)−χ (x) (cid:1) Js(x−y)dy,
+E H−
+Sd Rd−1×(−∞,−R)
+R
+whence (3.10) easily follows.
+Let us now consider sets which are not contained in any M , for R > 0. In these respects,
+R
+for every E ∈ M we define (with a little abuse of notation) Ps : M → (−∞,+∞] as
+♯
+(cid:26) (cid:27)
+(3.13) P ♯ s(E) := inf l k i → m + in ∞ fP ♯ s(E k ) : R k > 0, {E k } k∈N ⊆ M R k , χ E k → χ E inL1 loc .
+It is easy to prove that the perimeter defined in (3.13) agrees with the definition in (3.8) for
+sets in M . Moreover, by arguing as above, one can show that Ps is a generalized perimeter
+R ♯
+in sense of Definition 1.2.
+Riesz-type perimeters. Inadditiontothefractionalperimeter,ourresultsalsonaturally
+apply to Riesz-type perimeters. In order to define them, we first introduce some notation.
+For every R ,R ∈ R∪{±∞} with R < R , we set
+1 2 1 2
+Sd := Td−1×(R ,R ).
+R1,R2 1 2
+As a consequence, Sd = Sd .
+R −R,R
+For every E ⊆ Td−1×R with |E| > 0, we set
+(3.14) ρ := inf{ρ ∈ R : E ⊆ Sd }.
+E −∞,ρ
+
+[PAGE 15]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS15
+Let 0 < α < d−1 and R ,R ∈ R∪{±∞} with R < R . For every E ∈ M we define
+1 2 1 2
+(cid:90)(cid:90) (cid:90)(cid:90)
+dxdy dxdy
+(3.15) Pα (E) := − .
+R1,R2
+Sd R1,R2 ×Sd R1,R2
+∥x−y∥d
+♯
+−α
+(E∩Sd R1,R2 )×(E∩Sd R1,R2 )
+∥x−y∥d
+♯
+−α
+For every E,F ∈ M we set
+(cid:90)(cid:90)
+dxdy
+(3.16) Jα(E,F) := .
+∥x−y∥d−α
+E×F ♯
+Using this notation, we have
+Pα (E) = Jα(Sd ,Sd )−Jα(E ∩Sd ,E ∩Sd )
+R1,R2 R1,R2 R1,R2 R1,R2 R1,R2
+and, equivalently,
+(3.17) Pα (E) = 2Jα(E ∩Sd ,Ec∩Sd )+Jα(Ec∩Sd ,Ec∩Sd )
+R1,R2 R1,R2 R1,R2 R1,R2 R1,R2
+Definition 3.4. Let 0 < α < d−1. We define the α–Riesz perimeter Pα : M → [0,+∞] as
+follows:
+(1) Pα(∅) := 0;
+(2) Pα(E) := lim Pα (E), if ρ < +∞;
+R→+∞ −R,ρE E
+(3) Pα(E) := lim Pα (E), if ρ = +∞.
+R→+∞ −R,R E
+Remark 3.5. Fromexpression(3.17),iteasilyfollowsthattheperimeterPα ismonoton-
+R1,R2
+ically decreasing with respect to R and monotonically increasing with respect to R . Hence,
+1 2
+the definitions of Pα in (2) and (3) are well-posed.
+Remark3.6. Wenoticethat,ifρ < +∞,thenforeveryR > |ρ |andforeveryr ∈ [ρ ,+∞]
+E E E
+Jα(E ∩Sd ,E ∩Sd ) = Jα(E ∩Sd ,E ∩Sd ).
+−R,ρE −R,ρE −R,r −R,r
+For every E ∈ C , we denote by f the L-Lipschitz continuous function such that
+L E
+(3.18) E = {(x′,x ) ∈ Td−1×R : x ≤ f (x′)}
+d d E
+and we set i := min f .
+E Td−1 E
+Proposition 3.7. For every 0 < α < d−1, the perimeter Pα satisfies property (i).
+Proof. Let E ∈ C . Fix R > 0 such that −R < i . Recalling (3.17), we have
+L E
+Pα (E) =2Jα(E ∩Sd ,Ec∩Sd )+Jα(Ec∩Sd ,Ec∩Sd )
+−R,ρE −R,ρE −R,ρE −R,ρE −R,ρE
+=2Jα(E ∩Sd ,Ec∩Sd )+2Jα(E ∩Sd ,Ec∩Sd )
+−R,iE−1 −R,ρE iE−1,ρE −R,ρE
+(3.19) +Jα(Ec∩Sd ,Ec∩Sd )
+−R,ρE −R,ρE
+=2Jα(E ∩Sd ,Ec∩Sd )+2Jα(E ∩Sd ,Ec∩Sd )
+−R,iE−1 iE,ρE iE−1,ρE iE,ρE
++Jα(Ec∩Sd ,Ec∩Sd ).
+iE,ρE iE,ρE
+Now we notice that the last two terms in the righthand side of (3.19) are finite since the
+kernel 1 is locally integrable for 0 < α < d−1. Hence we need to estimate only the first
+∥·∥d−α
+♯
+
+[PAGE 16]
+16 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+interaction in the righthand side of (3.19) for which we find
+(cid:90) (cid:90)
+dxdy
+Jα(E ∩Sd ,Ec∩Sd ) =
+−R,iE iE,ρE
+E∩Sd
+−R,iE−1
+Ec∩Sd
+iE,ρE
+∥x−y∥d
+♯
+−α
+(cid:90) (cid:90) (cid:90) iE−1 (cid:90) ρE dy
+≤ dx′ dy′ dx d ,
+d |x −y |d−α
+Td−1 Td−1 −R iE d d
+whichisuniformlybounded(withrespecttoR)for0 < α < d−1. Theproofisconcluded. □
+Proposition3.8. Forevery0 < α < d−1, theperimeterPα satisfiesthelower-semicontinuity
+property (iv).
+Proof. Let {E n } n∈N ⊂ M and let E ∈ M be such that for every R > 0
+(3.20) |(E △E)∩Sd| → 0 as n → +∞.
+n R
+For the sake of clarity, we analyze all possible cases separately.
+Case a: ρ ,ρ < +∞.
+En E
+Let r < ρ ; by definition of ρ we have |{(x′,x ) ∈ E : x > r}| > 0. Then, by (3.20)
+E E d d
+there exists n > 0 such that |{(x′,x ) ∈ E ∩E : x > r}| > 0 for every n > n. Hence,
+d n d
+ρ > r for every n > n and by the arbitrariness of r it holds
+En
+(3.21) liminfρ ≥ ρ .
+n→∞
+En E
+Thus, using (3.21) and Fatou Lemma in the first integral in (3.15) (with R replaced by ρ
+2 En
+and R replaced by −R) and the Dominated Convergence Theorem in the second integral in
+1
+(3.15), taking into account Remark 3.6, for every R > −ρ we get
+E
+Pα (E) =Jα(Sd ,Sd )−Jα(E ∩Sd ,E ∩Sd )
+−R,ρE −R,ρE −R,ρE −R,+∞ −R,+∞
+(cid:104) (cid:105)
+≤ liminf Jα(Sd ,Sd )−Jα(E ∩Sd ,E ∩Sd )
+n→+∞
+−R,ρEn −R,ρEn n −R,+∞ n −R,+∞
+≤ liminfPα (E ),
+n→+∞
+−R,ρEn n
+hence, using also the monotonicity property in Remark 3.5, we get
+Pα(E) = lim Pα (E)
+R→+∞
+−R,ρE
+≤ limsupliminfPα (E )
+(3.22)
+R→+∞ n→+∞
+−R,ρEn n
+≤ limsupliminfPα(E ) = liminfPα(E ).
+n n
+R→+∞ n→+∞ n→+∞
+Case b: ρ ,ρ = +∞.
+En E
+By the Dominated Convergence Theorem in (3), for every R > 0 we get
+Pα (E) = lim Pα (E ).
+−R,R −R,R n
+n→+∞
+Letting R → +∞, we conclude arguing as in (3.22).
+Case c: ρ = +∞ and ρ < +∞.
+En E
+By (3.20), using the Dominated Convergence Theorem, for every R > |ρ | we have
+E
+Pα (E) = lim Pα (E ) ≤ liminfPα (E ) ≤ liminfPα(E ),
+−R,ρE
+n→+∞
+−R,ρE n
+n→+∞
+−R,R n
+n→+∞
+n
+
+[PAGE 17]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS17
+where in the last inequality we have used the monotonicity property in Remark 3.5. Sending
+R → +∞, we have
+Pα(E) ≤ liminfPα(E ).
+n
+n→+∞
+Case d: ρ < +∞ for every n ∈ N and ρ = +∞.
+En E
+By arguing as in Case a, we have that
+(3.23) ρ → +∞ (as n → +∞).
+En
+Fix R > 0; by the Dominated Convergence Theorem, using (3.23) and the monotonicity
+property in Remark 3.5, we have
+(3.24) Pα (E) = lim Pα (E ) ≤ liminfPα (E ) ≤ liminfPα(E ).
+−R,R
+n→+∞
+−R,R n
+n→+∞
+−R,ρEn n
+n→+∞
+n
+By sending R → +∞ in (3.24), we get the claim also in this case.
+The proof is concluded. □
+Proposition 3.9. For every 0 < α < d−1, the perimeter Pα satisfies the submodularity
+property (v).
+Proof. Let E,F ∈ M. For every R ,R ∈ R∪{±∞} with R < R , we set
+1 2 1 2
+U := (E \F)∩Sd , V := (F \E)∩Sd , W := E ∩F ∩Sd ,
+R1,R2 R1,R2 R1,R2
+so that
+E ∩Sd = U∪˙W, F ∩Sd = V∪˙W, (E ∪F)∩Sd = U∪˙V∪˙W.
+R1,R2 R1,R2 R1,R2
+Hence, recalling the definition of Jα in (3.16), we have
+Jα((E ∪F)∩Sd ,(E ∪F)∩Sd )
+(3.25)
+R1,R2 R1,R2
+=Jα(U,U)+Jα(V,V)+Jα(W,W)+2Jα(U,V)+2Jα(U,W)+2Jα(V,W),
+(3.26) Jα(E ∩F ∩Sd ,E ∩F ∩Sd ) = Jα(W,W),
+R1,R2 R1,R2
+(3.27) Jα(E ∩Sd ,E ∩Sd ) = Jα(U,U)+Jα(W,W)+2Jα(U,W),
+R1,R2 R1,R2
+(3.28) Jα(F ∩Sd ,F ∩Sd ) = Jα(V,V)+Jα(W,W)+2Jα(V,W).
+R1,R2 R1,R2
+Since Jα(U,V) ≥ 0, by (3.25)-(3.28), we have immediately that
+Jα((E ∪F)∩Sd ,(E ∪F)∩Sd )+Jα(E ∩F ∩Sd ,E ∩F ∩Sd )
+R1,R2 R1,R2 R1,R2 R1,R2
+(3.29) =Jα(E ∩Sd ,E ∩Sd )+Jα(F ∩Sd ,F ∩Sd )+Jα(U,V)
+R1,R2 R1,R2 R1,R2 R1,R2
+≥Jα(E ∩Sd ,E ∩Sd )+Jα(F ∩Sd ,F ∩Sd ).
+R1,R2 R1,R2 R1,R2 R1,R2
+We distinguish three cases according with the values ρ and ρ .
+E∪F E∩F
+Case a: ρ = +∞.
+E∩F
+In such a case ρ = ρ = ρ = +∞. Let R > 0. By (3.15) and (3.29) we have
+E F E∪F
+Pα (E ∪F)+Pα (E ∩F)
+−R,R −R,R
+=Jα(Sd,Sd)+Jα(Sd,Sd)
+R R R R
+−Jα((E ∪F)∩Sd ,(E ∪F)∩Sd )−Jα(E ∩F ∩Sd ,E ∩F ∩Sd )
+R1,R2 R1,R2 R1,R2 R1,R2
+≤Pα (E)+Pα (F),
+−R,R −R,R
+
+[PAGE 18]
+18 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+whence, letting R → +∞, we obtain
+(3.30) Pα(E ∪F)+Pα(E ∩F) ≤ Pα(E)+Pα(F).
+Case b: ρ < +∞.
+E∪F
+In such a case, ρ and ρ are both finite; we can assume without loss of generality that
+E F
+ρ ≤ ρ , so that ρ = ρ and ρ ≤ ρ . Let R > |ρ |. Hence, by Remark 3.5, (3.15)
+E F E∪F F E∩F E F
+and (3.29), we get
+Pα (E ∪F)+Pα (E ∩F) ≤Pα (E ∪F)+Pα (E ∩F)
+−R,ρE∪F −R,ρE∩F −R,ρF −R,ρE
+=Jα(Sd ,Sd )+Jα(Sd ,Sd )
+−R,ρF −R,ρF −R,ρE −R,ρE
+−Jα((E ∪F)∩Sd ,(E ∪F)∩Sd )
+−R,ρF −R,ρF
+−Jα(E ∩F ∩Sd ,E ∩F ∩Sd )
+−R,ρE −R,ρE
+≤Pα (E)+Pα (F),
+−R,ρE −R,ρF
+whence, sending R → +∞, (3.30) follows also in this case.
+Case c: ρ = +∞ and ρ < +∞.
+E∪F E∩F
+We can assume without loss of generality that ρ ≤ ρ so that ρ = +∞.
+E F F
+Now, if ρ = +∞, then, using Remark 3.5, (3.15) and (3.29), for every R > |ρ | we
+E E∩F
+have
+Pα (E ∪F)+Pα (E ∩F) ≤Pα (E ∪F)+Pα (E ∩F)
+−R,R −R,ρE∩F −R,R −R,R
+=Jα(Sd,Sd)+Jα(Sd,Sd)
+R R R R
+−Jα((E ∪F)∩Sd,(E ∪F)∩Sd)
+R R
+−Jα(E ∩F ∩Sd,E ∩F ∩Sd)
+R R
+≤Pα (E)+Pα (F);
+−R,R −R,R
+by sending R → +∞, we obtain (3.30).
+If ρ < +∞, then ρ ≤ ρ , so that using Remark 3.5, (3.15), Remark 3.6 and (3.29),
+E E∩F E
+for every R > |ρ | we have
+E
+Pα (E ∪F)+Pα (E ∩F)
+−R,R −R,ρE∩F
+≤Pα (E ∪F)+Pα (E ∩F)
+−R,R −R,ρE
+=Jα(Sd,Sd)+Jα(Sd ,Sd )
+R R −R,ρE −R,ρE
+−Jα((E ∪F)∩Sd,(E ∪F)∩Sd)−Jα(E ∩F ∩Sd ,E ∩F ∩Sd )
+R R −R,ρE −R,ρE
+=Jα(Sd,Sd)+Jα(Sd ,Sd )
+R R −R,ρE −R,ρE
+−Jα((E ∪F)∩Sd,(E ∪F)∩Sd)−Jα(E ∩F ∩Sd,E ∩F ∩Sd)
+R R R R
+≤Jα(Sd,Sd)+Jα(Sd ,Sd )−Jα(F ∩Sd,F ∩Sd)−Jα(E ∩Sd,E ∩Sd)
+R R −R,ρE −R,ρE R R R R
+=Jα(Sd,Sd)+Jα(Sd ,Sd )−Jα(F ∩Sd,F ∩Sd)−Jα(E ∩Sd ,E ∩Sd )
+R R −R,ρE −R,ρE R R −R,ρE −R,ρE
+=Pα (E)+Pα (F);
+−R,ρE −R,R
+by sending R → +∞, we obtain (3.30) also in this case.
+This concludes the proof of the whole proposition. □
+
+[PAGE 19]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS19
+Proposition 3.10. For every 0 < α < d−1, the perimeter Pα satisfies the translational
+invariance property (vi).
+Proof. Let E ∈ M and τ ∈ Rd.
+Case a: ρ = +∞.
+E
+Let R > 0. Since (E +τ)∩Sd = E ∩Sd , using Remark (3.5), we deduce that
+R −R−τ ,R−τ
+d d
+Pα (E +τ) = Pα (E), so that
+−R,R −R−τ ,R−τ
+d d
+Pα (E) ≤ Pα (E +τ) ≤ Pα (E).
+−R+|τ |,R−|τ | −R,R −R−|τ |,R+|τ |
+d d d d
+By sending R → +∞, we get
+(3.31) Pα(E +τ) = Pα(E).
+Case b: ρ < +∞.
+E
+By the very definition of ρ in (3.14) we have ρ = ρ +τ . Hence, by arguing as in
+E E+τ E d
+Case a, we have that Pα (E +τ) = Pα (E) (for every R > |ρ +τ |), whence,
+−R,ρE+τ −R−τ
+d
+,ρE E d
+sending R → +∞ we obtain (3.31) also in this case. □
+Proposition 3.11. For every 0 < α < d − 1, the perimeter Pα in Definition 3.4 is a
+generalized perimeter in the sense of Definition 1.2.
+Proof. Properties (i), (iv), (v) and (vi) follow from Propositions 3.7, 3.8, 3.9 and 3.10, re-
+spectively. Property (iii) is trivially satisfied. Finally, (ii) is an immediate consequence of (1)
+and of the fact that Td−1 ×R is a set of type (3) satisfying Pα (Td−1 ×R) = 0 for every
+−R,R
+R > 0. □
+The 0-fractional perimeter. Here, we show how our results apply also to a suitable
+variant of the 0-fractional perimeter, introduced in [18] (see also [12]) for sets with finite
+measure. To this end, we set
+D := {(x,y) ∈ Rd×Rd : |x−y| < 1} and D := {(x,y) ∈ Rd×Rd : |x−y| > 1}.
+< >
+and, for every E,F ∈ M we define
+(cid:90)(cid:90) (cid:90)(cid:90)
+1 1
+G0(E,F) := dydx and J0(E,F) := dydx.
+∥x−y∥d ∥x−y∥d
+(E×F)∩D< ♯ (E×F)∩D> ♯
+Moreover, for every 0 < R < R , and for every E ∈ M, we define:
+1 2
+Q0 (E) := J0(Sd ,Sd )−J0(E ∩Sd ,E ∩Sd ).
+R1,R2 R1,R2 R1,R2 R1,R2 R1,R2
+As in Remark 3.5, the functional Q0 is monotonically non-increasing with respect to R
+R1,R2 1
+and monotonically non-decreasing with respect to R .
+2
+We recall the definition of ρ in (3.14).
+E
+Definition 3.12. The 0-perimeter P0 : M → [0,+∞] is defined as follows:
+(1) P0(∅) = 0;
+(2) P0(E) := G0(E,Ec)+lim Q0 (E) if ρ < +∞;
+R→+∞ −R,ρE E
+(3) P0(E) := G0(E,Ec)+lim Q0 (E) if ρ = +∞.
+R→+∞ −R,R E
+Proposition 3.13. The 0-fractional perimeter in Definition 3.12 is a generalized perimeter
+in the sense of Definition 1.2.
+
+[PAGE 20]
+20 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+Proof. By applying Proposition 3.2 with K(·) := χB1 (·) we have that G0(·,·c) is a generalized
+∥·∥d
+perimeter. Furthermore, by arguing verbatim as in the proof of Proposition 3.11 (and hence
+as in the proofs of Propositions 3.7-3.10), replacing the kernel 1 with
+χ
+B1
+c(·)
+, we have that
+∥·∥d−α ∥·∥d
+♯ ♯
+also the other term in the definition of P0 defines a generalized perimeter. Since the sum of
+generalized perimeters is still a generalized perimeter we get the claim. □
+The Minkowski pre-content. Letusconcludethissectionbyintroducingalastexample.
+Given ρ > 0, for every set E ∈ M we define the Minkowski pre-content of E as
+(cid:90)
+1
+(3.32) E (E) := osc χ dx,
+ρ 2ρ Bρ(x) E
+Td−1×R
+where, for every measurable function u and for every measurable set A, osc u := esssup u−
+A A
+essinf u denotes the essential oscillation u over A.
+A
+Ashighlightedin[11](seealso[10]), theperimeterdefinedin(3.32)isageneralized perime-
+ter in sense of Definition 1.2.
+4. Convergence to the halfspace
+Given a set E ∈ C , for every 0 < ε < 1 we define E := {(x′,x ) ∈ Td−1 ×R : x ≤
+L ε d d
+(1−ε)f (x′)}, where f is the L-Lipschitz continuous function in (3.18). We assume that:
+E E
+(H) For every δ > 0, there exists 0 < ε < 1 such that, if
+0
+(4.1) osc f ≥ δ,
+Td−1 E
+then
+(4.2) P(E)−P(E ) ≥ C(δ,L)ε for every ε ≤ ε ,
+ε 0
+for some constant C(δ,L) > 0.
+Proposition 4.1. Let P be a generalized perimeter in the sense of Definition 1.2 satisfying
+property (H). Let E ∈ M ∩ C with P(E ) < +∞, and E0 the flat flow associated to
+0 R L 0 t
+P with initial datum E . Then, f uniformly converges - as t → +∞ - to some constant
+0 E0
+t
+λ ∈ [−R,R].
+Proof. Let δ > 0 be fixed and let ε be the constant provided by assumption (H). We prelim-
+0
+inarily observe that, for every h > 0, for every 0 < ε < 1 and for every E ∈ M ∩C
+R L
+1 (cid:90) ε2
+(4.3) dist(x,∂E)dx ≤ C(L) .
+h h
+E∆Eε
+C(δ,L)
+Let h ≤ ε and let ε = min{ ,1}h, where C(δ,L) and C(L) are the constants in (4.2)
+0 2C(L)
+and (4.3), respectively. By assumption (H) and by (4.3) we get that for every k ∈ N such
+that osc f ≥ δ it holds
+Td−1 E(h)
+kh
+(cid:34) (cid:35)
+(cid:90)
+1
+(4.4) P(E (h) )− P((E (h) ) )+ dist(x,∂E (h) )dx ≥ C′(δ,L)h,
+kh kh ε h E
+k
+(h
+h
+)∆(E
+k
+(h
+h
+))ε kh
+
+[PAGE 21]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS21
+(h)
+which, by the minimality of E , implies
+(k+1)h
+(cid:34) (cid:35)
+(cid:90)
+1
+(4.5) P(E (h) )− P(E (h) )+ dist(x,∂E (h) )dx ≥ C′(δ,L)h.
+kh (k+1)h h E(h)∆E(h) kh
+kh (k+1)h
+As a consequence, for every k ∈ N such that osc f ≥ δ we have
+Td−1 E(h)
+kh
+(4.6) P(E (h) )−P(E (h) ) ≥ C′(δ,L)h.
+kh (k+1)h
+Let N ∈ N be such that
+δ
+(4.7) osc f ≥ δ for every k = 0,1,...,N .
+Td−1 E(h) δ
+kh
+Then, by (4.6),
+N
+P(E (h) )−P(E (h) ) =
+(cid:88)δ
+P(E (h) )−P(E (h) ) ≥ C′(δ,L)N h
+0 N δ h kh (k+1)h δ
+k=0
+that is, hN ≤ C(δ,L,P(E )). Let Nmax ∈ N be the maximal N for which (4.7) holds.
+δ 0 δ δ
+Clearly, osc f ≤ δ and, by Lemma 1.5, osc f ≤ δ for every k ≥ Nmax+1.
+Td−1 E ( ( N h) max+1)h Td−1 E k (h h ) δ
+δ
+Therefore,osc f ≤ δ foreveryt ≥ C(δ,L,P(E ))andhence,takingthelimitash → 0,
+Td−1 E(h) 0
+t
+the same holds true for the flat flow E0. It follows that
+t
+(4.8) osc f → 0 as t → +∞.
+Td−1 E0
+t
+Let ξ ∈ Td−1 be fixed. Then, there exists a sequence {t n } n∈N with t n → +∞, such that
+f (ξ) → c (for some c ∈ [−R,R]) as n → +∞ and, by (4.8),
+E0
+tn
+(4.9) f → c uniformly in Td−1.
+E0
+tn
+Now, by Lemma 1.5, sending h → 0, we have that osc f ≤ osc f for every t ≥ t′,
+Td−1 E0 Td−1 E0
+t t′
+which, together with (4.9), implies that f → c - as t → +∞ - uniformly in Td−1.
+E0
+t □
+The remaining part of this section is devoted to exhibit examples of generalized perimeters
+satisfying assumption (H).
+Proposition 4.2. The Euclidean perimeter PEu satisfies assumption (H).
+Proof. Let E ∈ C satisfy (4.1). Then, for every 0 < ε < 1
+L
+(cid:90) (cid:90)
+(cid:112) (cid:112)
+PEu(E)−PEu(E ) = 1+|∇f |2dx′− 1+(1−ε)2|∇f |2dx′
+ε E E
+Td−1 Td−1
+(cid:90) (1+|∇f |2)−(1+(1−ε)2|∇f |2)
+= E E dx′
+(cid:112) (cid:112)
+Td−1 1+|∇f E |2+ 1+(1−ε)2|∇f E |2
+(cid:90) ε(2−ε)|∇f |2
+= E dx′
+(cid:112) (cid:112)
+Td−1 1+|∇f E |2+ 1+(1−ε)2|∇f E |2
+(cid:90)
+ε
+≥ √ |∇f |2dx′ ≥ C(L,δ)ε,
+E
+2 1+L2 Td−1
+where the last inequality follows by (4.1). □
+
+[PAGE 22]
+22 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+Proposition 4.3. The fractional perimeter P defined in (3.5) satisfies assumption (H)
+K
+for every kernel K : Td−1 ×R → [0,+∞) satisfying (3.2), (3.3) and such that K(x′,x ) =
+d
+K(−x′,x ) = K(x′,−x ).
+d d
+Proof. LetE ∈ C satisfy (4.1). Wecanassumewithoutlossofgeneralitythatf > 0. Then,
+L E
+by a change of variable,
+P (E)−P (E )
+K K ε
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) +∞
+= dx′ dy′ dx K(x−y)dy
+d d
+Td−1 Td−1 −∞ fE(y′)
+(cid:90) (cid:90) (cid:90) (1−ε)fE(x′) (cid:90) +∞
+− dx′ dy′ dx K(x−y)dy
+d d
+Td−1 Td−1 −∞ (1−ε)fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) +∞
+= dx′ dy′ dx K(x−y)dy
+d d
+(4.10) Td−1 Td−1 (1−ε)fE(x′) fE(y′)
+(cid:90) (cid:90) (cid:90) (1−ε)fE(x′) (cid:90) fE(y′)
+− dx′ dy′ dx K(x−y)dy
+d d
+Td−1 Td−1 −∞ (1−ε)fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) +∞
+= dx′ dy′ dx K(x−y)dy
+d d
+Td−1 Td−1 (1−ε)fE(x′) fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) (1−ε)fE(y′)
+− dx′ dy′ dx K(x−y)dy .
+d d
+Td−1 Td−1 (1−ε)fE(x′) −∞
+By using the change of variable
+(4.11) xˆ = −x +(2−ε)f (x′), yˆ = −y +(2−ε)f (x′),
+d d E d d E
+from (4.10), we get
+P (E)−P (E )
+K K ε
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) +∞
+= dx′ dy′ dx K(x−y)dy
+d d
+Td−1 Td−1 (1−ε)fE(x′) fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′)
+− dx′ dy′ dxˆ
+d
+Td−1 Td−1 (1−ε)fE(x′)
+(4.12) (cid:90) +∞
+K(x′−y′,xˆ −yˆ )dyˆ
+d d d
+fE(y′)+(2−ε)(fE(x′)−fE(y′))
+(cid:90)(cid:90) (cid:90) fE(x′) (cid:90) fE(y′)+(2−ε)(fE(x′)−fE(y′))
+= dx′dy′ dx K(x−y)dy
+d d
+A> (1−ε)fE(x′) fE(y′)
+(cid:90)(cid:90) (cid:90) fE(x′) (cid:90) fE(y′)
+− dx′dy′ dx K(x−y)dy ,
+d d
+A< (1−ε)fE(x′) fE(y′)−(2−ε)(fE(y′)−fE(x′))
+where we have set
+A> :={(x′,y′) ∈ Td−1×Td−1 : f (x′) > f (y′)}
+E E
+(4.13)
+A< :={(x′,y′) ∈ Td−1×Td−1 : f (x′) < f (y′)}.
+E E
+
+[PAGE 23]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS23
+For every ε > 0 we set D(ε) := P (E)−P (E ). In order to prove the claim, it is enough
+K K ε
+to show that
+(4.14) D′(0) ≥ C(δ,L),
+for some positive constant C(δ,L). Now we prove (4.14). By the very definition of D, in view
+of (4.12), we have
+(cid:90)(cid:90) (cid:90) 2fE(x′)−fE(y′)
+D′(0) = dx′dy′f (x′) K(x′−y′,f (x′)−y )dy
+E E d d
+A> fE(y′)
+(cid:90)(cid:90) (cid:90) fE(y′)
+− dx′dy′f (x′) K(x′−y′,f (x′)−y )dy
+E E d d
+A< 2fE(x′)−fE(y′)
+(cid:90)(cid:90) (cid:90) 2fE(x′)−fE(y′)
+= dx′dy′f (x′) K(x′−y′,f (x′)−y )dy
+E E d d
+A> fE(y′)
+(cid:90)(cid:90) (cid:90) fE(y′)
+− dx′dy′f (y′) K(x′−y′,f (x′)−y )dy
+E E d d
+(4.15)
+A< 2fE(x′)−fE(y′)
+(cid:90)(cid:90) (cid:90) fE(y′)
++ dx′dy′(f (y′)−f (x′)) K(x′−y′,f (x′)−y )dy
+E E E d d
+A< 2fE(x′)−fE(y′)
+(cid:90)(cid:90) (cid:16)(cid:90) 2fE(x′)−fE(y′)
+= dx′dy′f (x′) K(x′−y′,f (x′)−y )dy
+E E d d
+A> fE(y′)
+(cid:90) fE(x′) (cid:17)
+− K(x′−y′,f (y′)−y )dy
+E d d
+2fE(y′)−fE(x′)
+(cid:90)(cid:90) (cid:90) fE(y′)
++ dx′dy′(f (y′)−f (x′)) K(x′−y′,f (x′)−y )dy .
+E E E d d
+A< 2fE(x′)−fE(y′)
+Notice that for every (x′,y′) ∈ A>
+(cid:90) 2fE(x′)−fE(y′)
+K(x′−y′,f (x′)−y )dy
+E d d
+fE(y′)
+(cid:90) fE(x′)
+(4.16) − K(x′−y′,f (y′)−y )dy
+E d d
+2fE(y′)−fE(x′)
+(cid:90) fE(x′)−fE(y′) (cid:90) fE(x′)−fE(y′)
+= K(x′−y′,η)dη− K(x′−y′,η)dη = 0,
+fE(y′)−fE(x′) fE(y′)−fE(x′)
+where we have used the change of variable η = y − f (x′) in the first integral and η =
+d E
+y −f (y′) in the second one. Now, setting
+d E
+(cid:110) δ(cid:111)
+(4.17) A< := (x′,y′) ∈ A< : f (y′)−f (x′) > ,
+δ E E 2
+since f is L-Lipschitz continuous and in view of (4.1), we have that
+E
+(4.18) |A<| > C(δ,L),
+δ
+
+[PAGE 24]
+24 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+for some positive constant C(δ,L). Therefore, by (4.15) and (4.16), using the change of
+variable η = y −f (x′), we deduce
+d E
+(cid:90)(cid:90) (cid:90) fE(y′)
+D′(0) = dx′dy′(f (y′)−f (x′)) K(x′−y′,f (x′)−y )dy
+E E E d d
+A< 2fE(x′)−fE(y′)
+δ
+(cid:90)(cid:90) (cid:90) fE(y′)
+≥ dx′dy K(x′−y′,f (x′)−y )dy
+E d d
+2
+A<
+δ
+2fE(x′)−fE(y′)
+δ
+(cid:90)(cid:90) (cid:90) fE(y′)−fE(x′)
+= dx′dy K(x′−y′,η)dη
+2
+A<
+δ
+fE(x′)−fE(y′)
+(cid:90)(cid:90) (cid:90) δ
+≥ δ dx′dy 2 K(x′−y′,η)dη ≥ C(δ,L),
+2
+A< −δ
+δ 2
+where the last inequality follows by (4.18). This concludes the proof. □
+Proposition 4.4. For every 0 < s < 1 the fractional perimeter Ps defined in (3.8) satisfies
+♯
+assumption (H).
+Proof. Let E ∈ C ∩M . Then, taking into account (3.10), we have
+L R
+Ps(E)−Ps(E )
+♯ ♯ ε
+(cid:90) (cid:90)
+=
+Sd
+dx
+Rd−1×(−R,R)
+(cid:0) χ E (x)χ E
+♯
+c(y)−χ Eε (x)χ E
+ε
+c
+,♯
+(y) (cid:1) Js(x−y)dy
+R
+(cid:90)
+(4.19) (cid:0) (cid:1)
++ dx χ (x)−χ (x)
+E Eε
+Sd
+R
+(cid:90)
+(cid:0) χ (y )−χ (y ) (cid:1) Js(x−y)dy.
+(R,+∞) d (−∞,−R) d
+Rd
+Assuming without loss of generality that f > 0, we have
+E
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) R
+Ps(E)−Ps(E ) = dx′ dy′ dx Js(x−y)dy
+♯ ♯ ε d d
+Td−1 Rd−1 −R fE(y′)
+(cid:90) (cid:90) (cid:90) (1−ε)fE(x′) (cid:90) R
+− dx′ dy′ dx Js(x−y)dy
+d d
+(4.20)
+Td−1 Rd−1 −R (1−ε)fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′)
++ dx′ dy′ dx
+d
+Td−1 Rd−1 (1−ε)fE(x′)
+(cid:90)
+(cid:0) χ (y )−χ (y ) (cid:1) Js(x−y)dy,
+(R,+∞) d (−∞,−R) d
+Rd
+
+[PAGE 25]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS25
+so that
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) R
+Ps(E)−Ps(E ) = dx′ dy′ dx Js(x−y)dy
+♯ ♯ ε d d
+Td−1 Rd−1 (1−ε)fE(x′) fE(y′)
+(cid:90) (cid:90) (cid:90) (1−ε)fE(x′) (cid:90) fE(y′)
+− dx′ dy′ dx Js(x−y)dy
+d d
+(4.21)
+Td−1 Rd−1 −R (1−ε)fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′)
++ dx′ dy′ dx
+d
+Td−1 Rd−1 (1−ε)fE(x′)
+(cid:90)
+(cid:0) χ (y )−χ (y ) (cid:1) Js(x−y)dy .
+(R,+∞) d (−∞,−R) d d
+R
+Notice that, by periodicity,
+(cid:90) (cid:90) (cid:90) (1−ε)fE(x′) (cid:90) fE(y′)
+dx′ dy′ dx Js(x−y)dy
+d d
+Td−1 Rd−1 −R (1−ε)fE(y′)
+(cid:90) (cid:90) (cid:90) (1−ε)fE(x′) (cid:90) fE(y′)
+(4.22) = dx′ dy′ dx Js(x−y)dy
+d d
+Rd−1 Td−1 −R (1−ε)fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) (1−ε)fE(y′)
+= dx′ dy′ dx Js(x−y)dy ,
+d d
+Td−1 Rd−1 (1−ε)fE(x′) −R
+where in the last equality we have interchanged (x′,x ) with (y′,y ). By combining (4.21)
+d d
+with (4.22), we obtain
+Ps(E)−Ps(E )
+♯ ♯ ε
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) +∞
+= dx′ dy′ dx Js(x−y)dy
+d d
+(4.23) Td−1 Rd−1 (1−ε)fE(x′) fE(y′)
+(cid:90) (cid:90) (cid:90) fE(x′) (cid:90) (1−ε)fE(y′)
+− dx′ dy′ dx Js(x−y)dy ,
+d d
+Td−1 Rd−1 (1−ε)fE(x′) −∞
+Notice that the righthand side of (4.23) coincides with the righthand side of (4.10), up to
+replacing Td−1 with Rd−1 in the integrals in y′ and K with Js; therefore, by arguing verbatim
+as in the proof of Proposition 4.3, we get the claim. □
+Proposition 4.5. For every 0 < α < d−1, the Riesz-type perimeter Pα in Definition 3.4
+satisfies assumption (H).
+Proof. Let E ∈ CL. Then, ρ < +∞. Therefore
+E
+Pα(E) = lim Pα (E).
+R→+∞
+−R,ρE
+We prove that, if (4.1) holds true, then for ε small enough
+(4.24) Pα (E)−Pα (E ) ≥ C(δ,L)ε,
+−R,ρE −R,ρEε ε
+for every R > |ρ | and for some constant C(δ,L) independent of R. We can assume, without
+E
+loss of generality, that f > 0, and hence ρ > 0. By the very definition of ρ in (3.14), we
+E E E
+
+[PAGE 26]
+26 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+get ρ = (1−ε)ρ . Hence,
+Eε E
+Pα (E)−Pα (E )
+−R,ρE −R,ρEε ε
+(cid:90)(cid:90) (cid:90)(cid:90)
+dxdy dxdy
+= −
+Sd
+−R,ρE
+×Sd
+−R,ρE
+∥x−y∥d
+♯
+−α
+Sd
+−R,(1−ε)ρE
+×Sd
+−R,(1−ε)ρE
+∥x−y∥d
+♯
+−α
+(cid:18)(cid:90)(cid:90) (cid:90)(cid:90) (cid:19)
+dxdy dxdy
+− − .
+(E∩Sd −R,ρE )×(E∩Sd −R,ρE )
+∥x−y∥d
+♯
+−α
+(E∩Sd −R,(1−ε)ρE )×(E∩Sd −R,(1−ε)ρE )
+∥x−y∥d
+♯
+−α
+By straightforward computations, we obtain
+Pα (E)−Pα (E )
+−R,ρE −R,ρEε ε
+(cid:90) (cid:90) (cid:18)(cid:90) ρE (cid:90) ρE dy
+= dx′ dy′ dx d
+Td−1 Td−1 −R
+d
+−R
+∥x−y∥d
+♯
+−α
+(cid:90) (1−ε)ρE (cid:90) (1−ε)ρE dy (cid:19)
+d
+− dx
+d ∥x−y∥d−α
+−R −R ♯
+(cid:90) (cid:90) (cid:18)(cid:90) fE(x′) (cid:90) fE(y′)
+dy
+− dx′ dy′ dx d
+Td−1 Td−1 −R
+d
+−R
+∥x−y∥d
+♯
+−α
+(cid:90) (1−ε)fE(x′) (cid:90) (1−ε)fE(y′)
+dy
+(cid:19)
+d
+− dx
+d ∥x−y∥d−α
+−R −R ♯
+(cid:90) (cid:90) (cid:18)(cid:90) ρE (cid:90) (1−ε)ρE dy
+=2 dx′ dy′ dx d
+Td−1 Td−1 (1−ε)ρE
+d
+−R
+∥x−y∥d
+♯
+−α
+(cid:90) fE(x′) (cid:90) (1−ε)fE(y′)
+dy
+(cid:19)
+d
+− dx
+(1−ε)fE(x′)
+d
+−R
+∥x−y∥d
+♯
+−α
+(cid:90) (cid:90) (cid:18)(cid:90) fE(x′) (cid:90) fE(y′)
+dy
+− dx′ dy′ dx d
+Td−1 Td−1 (1−ε)fE(x′)
+d
+(1−ε)fE(y′)
+∥x−y∥d
+♯
+−α
+(cid:90) ρE (cid:90) ρE dy (cid:19)
+d
+− dx .
+d ∥x−y∥d−α
+(1−ε)ρE (1−ε)ρE ♯
+For every 0 < ε < 1, we set D(ε) := Pα (E)−Pα (E ). Then, to conclude the proof
+−R,ρE −R,ρEε ε
+it is enough to show that
+(4.25) D′(0) ≥ C(δ,L),
+for some positive constant C(δ,L). By the very definition of D, setting Jα(·) := ∥·∥−d+α, we
+♯ ♯
+have
+(cid:90) (cid:90) (cid:90) ρE
+D′(0) =2 dx′ dy′ρ Jα(x′−y′,ρ −y )dy
+E ♯ E d d
+Td−1 Td−1 −R
+(cid:90) (cid:90) (cid:90) fE(y′)
+−2 dx′ dy′f (x′) Jα(x′−y′,f (x′)−y )dy ,
+E ♯ E d d
+Td−1 Td−1 −R
+
+[PAGE 27]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS27
+so that
+D′(0) (cid:90) (cid:90) (cid:90) ρE
+= dx′ dy′ρ Jα(x′−y′,ρ −t)dt
+2 E ♯ E
+Td−1 Td−1 −R
+(cid:90) (cid:90) (cid:90) fE(x′)
+− dx′ dy′f (x′) Jα(x′−y′,f (x′)−t)dt
+E ♯ E
+Td−1 Td−1 −R
+(4.26)
+(cid:90) (cid:90) (cid:18)(cid:90) fE(y′)
+− dx′ dy′f (x′) Jα(x′−y′,f (x′)−t)dt
+E ♯ E
+Td−1 Td−1 −R
+(cid:90) fE(x′) (cid:19)
+− Jα(x′−y′,f (x′)−t)dt .
+♯ E
+−R
+Now, recalling the definitions of A> and A< in (4.13), we have
+(cid:90) (cid:90) (cid:18)(cid:90) fE(y′)
+dx′ dy′f (x′) Jα(x′−y′,f (x′)−t)dt
+E ♯ E
+Td−1 Td−1 −R
+(cid:90) fE(x′) (cid:19)
+− Jα(x′−y′,f (x′)−t)dt
+♯ E
+−R
+(cid:90)(cid:90) (cid:90) fE(y′)
+= dx′dy′f (x′) Jα(x′−y′,t−f (x′))dt
+E ♯ E
+A< fE(x′)
+(cid:90)(cid:90) (cid:90) fE(x′)
+(4.27) − dx′dy′f (x′) Jα(x′−y′,f (x′)−t)dt
+E ♯ E
+A> fE(y′)
+(cid:90)(cid:90) (cid:90) fE(y′)
+= dx′dy′f (x′) Jα(x′−y′,t−f (x′))dt
+E ♯ E
+A< fE(x′)
+(cid:90)(cid:90) (cid:90) fE(y′)
+− dx′dy′f (y′) Jα(x′−y′,f (y′)−t)dt
+E ♯ E
+A< fE(x′)
+(cid:90)(cid:90) (cid:90) fE(y′)−fE(x′)
+= dx′dy′(f (x′)−f (y′)) Jα(x′−y′,η)dη,
+E E ♯
+A< 0
+where we have used that for every (x′,y′) ∈ A<
+(cid:90) fE(y′) (cid:90) fE(y′)−fE(x′)
+Jα(x′−y′,t−f (x′))dt = Jα(x′−y′,η)dη
+♯ E ♯
+fE(x′) 0
+(cid:90) fE(y′) (cid:90) fE(y′)−fE(x′)
+Jα(x′−y′,f (y′)−t)dt = Jα(x′−y′,η)dη,
+♯ E ♯
+fE(x′) 0
+in view of the change of variable η = t−f (x′) in the first integral and η = f (y′)−t in
+E E
+the second one. Then, by arguing as in the end of the proof of Proposition 4.3, if (4.1) holds
+true, then the set A< defined in (4.17) satisfies (4.18), so that, using (4.27), we deduce
+δ
+(cid:90) (cid:90) (cid:18)(cid:90) fE(y′)
+− dx′ dy′f (x′) Jα(x′−y′,f (x′)−t)dt
+E ♯ E
+Td−1 Td−1 −R
+(4.28) (cid:90) fE(x′) (cid:19)
+− Jα(x′−y′,f (x′)−t)dt
+♯ E
+−R
+≥C(δ,L),
+
+[PAGE 28]
+28 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+for some C(δ,L) > 0.
+Now, for every x′ ∈ Td−1, we define the function A : R → [0,+∞) as
+x′
+(cid:90)
+A (s) := Jα(x′−y′,s)dy′
+x′ ♯
+Td−1
+and the function Φ : [0,+∞) → [0,+∞) as
+x′
+(cid:90) u (cid:90) R+u
+(4.29) Φ (u) := u A (u−t)dt = u A (ξ)dξ,
+x′ x′ x′
+−R 0
+where, the second equality follows by the change of variable ξ = u−t. Notice that
+(cid:90) R+u
+Φ′ (u) = A (ξ)dξ+uA (R+u) > 0 for every u > 0.
+x′ x′ x′
+0
+As a consequence, using that ρ = max f , we get
+E Td−1 E
+(cid:90) (cid:90) (cid:90) ρE
+dx′ dy′ρ Jα(x′−y′,ρ −t)dt
+E ♯ E
+Td−1 Td−1 −R
+(cid:90) (cid:90) (cid:90) fE(x′)
+(4.30) − dx′ dy′f (x′) Jα(x′−y′,f (x′)−t)dt
+E ♯ E
+Td−1 Td−1 −R
+(cid:90) (cid:16) (cid:17)
+= dx′ Φ (ρ )−Φ (f (x′)) > 0.
+x′ E x′ E
+Td−1
+By (4.26), (4.28) and (4.30), we get (4.25). □
+Proposition 4.6. The 0-fractional perimeter in Definition 3.12 satisfies assumption (H).
+Proof. LetE ∈ CL. Then, ρ < +∞. Assumethat(4.1)holdstrue, thenbyarguingverbatim
+E
+as in the proof of Proposition 4.5, we get that there exists a constant C(δ,L) > 0 such that
+(4.31) Q0 (E)−Q0 (E ) ≥ C(δ,L)ε,
+−R,ρE −R,ρEε ε
+for every R > |ρ | and for ε small enough. Moreover, by applying Proposition 4.3 with
+E
+K(·) =
+χB1 (·)
+, we have that for ε small enough
+∥·∥d
+♯
+(4.32) G0(E,Ec)−G0(E ,Ec) ≥ C(δ,L)ε.
+ε ε
+By (4.31) and (4.32) we deduce the claim. □
+Proposition 4.7. For every ρ > 0, the Minkowski pre-content defined in (3.32) satisfies
+assumption (H).
+Proof. Recalling (1.21), for every E ∈ CL and for every ρ > 0 we set
+fat+(∂E) :={(x′,x ) ∈ fat (∂E) : x > f (x′)}
+ρ d ρ d E
+(4.33)
+fat−(∂E) :={(x′,x ) ∈ fat (∂E) : x < f (x′)}.
+ρ d ρ d E
+By construction, there exist two functions F+ and F− such that
+E,ρ E,ρ
+(4.34) ∂fat±(∂E)\∂E = {(x′,F± (x′)) : x′ ∈ Td−1}.
+ρ E,ρ
+Moreover, we notice that for E ∈ CL
+(cid:90)
+1
+(4.35) E (E) = (F+ (x′)−F− (x′))dx′.
+ρ 2ρ E,ρ E,ρ
+Td−1
+
+[PAGE 29]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS29
+Let E ∈ CL be fixed. For every x′ ∈ Td−1 let ξ+ [x′] ∈ Td−1 be such that
+ε,ρ
+|(x′,F+ (x′))−(ξ+ [x′],f (ξ+ [x′]))| = ρ,
+Eε,ρ ε,ρ Eε ε,ρ
+and let ϑ (x′) be the (smallest) angle formed by the vertical line passing through the point
+Eε,ρ
+(x′,F+ (x′))withthesegmenthavingextremepointsat(x′,F+ (x′))and(ξ+ [x′],f (ξ+ [x′])).
+Eε,ρ Eε,ρ ε,ρ Eε ε,ρ
+By geometric observations,
+(4.36) (1−ε)(f (ξ+ [x′])−f (x′)) = f (ξ+ [x′])−f (x′) ≥ ρ (cid:0) 1−cos(ϑ (x′)) (cid:1) .
+E ε,ρ E Eε ε,ρ Eε Eε,ρ
+By construction, the point P := (x′,F+(x′) + εf (ξ+ [x′])) has distance equal to ρ from
+ε ε,ρ E ε,ρ
+(ξ+ [x′],f (ξ+ [x′])) and hence dist(P ,E) ≤ ρ. Therefore, for ε small enough, we deduce
+ε,ρ E ε,ρ ε
+(4.37) F+ (x′) ≥ F+ (x′)+εf (ξ+ [x′]) ≥ F+ (x′)+εf (x′)+ε ρ(cid:0) 1−cos(ϑ (x′)) (cid:1) ,
+E,ρ Eε,ρ E ε,ρ Eε,ρ E 2 Eε,ρ
+where the last inequality is a consequence of (4.36). By (4.37), we thus deduce that
+(4.38) F+ (x′)−f (x′) ≥ F+ (x′)−(1−ε)f (x′)+ε ρ(cid:0) 1−cos(ϑ (x′)) (cid:1) .
+E,ρ E Eε,ρ E 2 Eε,ρ
+Now, by construction, F+ is L-Lipschitz continuous; moreover, if F+ is differentiable at
+Eε,ρ Eε,ρ
+x′, then
+(4.39) |∇F+ (x′)| ≤ sin(ϑ (x′)).
+Eε,ρ Eε,ρ
+By (4.38) and (4.39), for a.e. x′ ∈ Td−1
+ρ
+(4.40) F+ (x′)−f (x′) ≥ F+ (x′)−(1−ε)f (x′)+ε |∇F+ (x′)|2.
+E,ρ E Eε,ρ E 4 Eε,ρ
+We claim that if (4.1) holds, then for ε small enough
+(4.41) ∥∇F+ ∥2 ≥ C(δ),
+Eε,ρ L2(Td−1)
+forsomepositiveconstantC(δ). Indeed,assumebycontradictionthatthereexistsavanishing
+sequence {εn} n∈N and a sequence {En} n∈N ∈ CL satisfying (4.1) and such that
+∥∇F+ ∥ → 0 as n → +∞.
+E
+ε
+n n,ρ L2(Td−1)
+Then, since the functions F+ are L-Lipschitz continuous, we get that F+ uniformly
+E
+ε
+n n,ρ E
+ε
+n n,ρ
+converge to some constant c as n → +∞; as a consequence, F+ → c uniformly in Td−1 thus
+En,ρ
+contradicting (4.1). By (4.40) and (4.41) we thus obtain
+(cid:90) (cid:90)
+ρ
+(4.42) (F+ (x′)−f (x′))dx′− (F+ (x′)−f (x′))dx′ ≥ ε C(δ);
+Td−1
+E,ρ E
+Td−1
+Eε,ρ Eε 4
+analogously,
+(cid:90) (cid:90)
+ρ
+(4.43) (f (x′)−F− (x′))dx′− (f (x′)−F− (x′))dx′ ≥ ε C(δ).
+Td−1
+E E,ρ
+Td−1
+Eε Eε,ρ 4
+In view of (4.35), by (4.42) and (4.43), we obtain (4.2). □
+
+[PAGE 30]
+30 L.DELUCA,A.DIANA,ANDM.PONSIGLIONE
+References
+[1] F. Almgren, J.E. Taylor, L.-H. Wang: Curvature-driven flows: a variational approach. SIAM J. Control
+Optim. 31 (1993), 387–438.
+[2] X. Cabr´e: Calibrations and null-Lagrangians for nonlocal perimeters and an application to the viscosity
+theory. Ann. Mat. Pura Appl. 199 (2020), 1979–1995.
+[3] L.Caffarelli,J.-M.Roquejoffre,O.Savin: Nonlocalminimalsurfaces.Comm.PureAppl.Math.63(2010),
+1111–1144.
+[4] L. Caffarelli, P. Souganidis: Convergence of Nonlocal Threshold Dynamics Approximations to Front
+Propagation. Arch. Rational Mech. Anal. 195 (2010), 1–23.
+[5] A. Cesaroni, L. De Luca, M. Novaga, M. Ponsiglione: Stability results for nonlocal geometric evolutions
+and limit cases for fractional mean curvature flows. Comm. Partial Differ. Equ. 46 (2021), 1344–1371.
+[6] A. Cesaroni, M. Novaga: Fractional mean curvature flow of Lipschitz graphs. Manuscripta Mathematica
+170 (2023), 427–451.
+[7] A. Chambolle: An algorithm for mean curvature motion. Interfaces Free Bound. 6 (2004), 195-218.
+[8] A. Chambolle, A. Giacomini, L. Lussardi: Continuous limits of discrete perimeters. M2AN Math. Model.
+Numer. Anal. 44(2) (2010), 207–230.
+[9] A. Chambolle, M. Morini, M. Novaga, and M. Ponsiglione: Existence anduniqueness for anisotropic and
+crystalline mean curvature flows. J. Amer. Math. Soc., 32 (2019), 779–824.
+[10] A. Chambolle, M. Morini, M. Ponsiglione: Nonlocal Curvature Flows. Arch. Rational Mech. Anal. 218
+(2015), 1265–1329.
+[11] A. Chambolle, M. Morini, M. Ponsiglione: A nonlocal mean curvature flow and its semi-implicit time-
+discrete approximation. SIAM J. Math. Anal. 44(6) (2012), 4048–4077.
+[12] H. Chen, T. Weth: The Dirichlet Problem for the Logarithmic Laplacian. Comm. Partial Differential
+Equations 44 (2019), 1100–1139.
+[13] E.Cinti,J.Serra,E.Valdinoci: QuantitativeflatnessresultsandBV-estimatesforstablenonlocalminimal
+surfaces. J. Differ. Geom. 112 (2019), 447–504.
+[14] F. Da Lio, N. Forcadel, R. Monneau: Convergence of a non-local eikonal equation to anisotropic mean
+curvature motion. Application to dislocation dynamics. J. Eur. Math. Soc. 10 (2008), 1061–1104.
+[15] L. De Luca, A. Kubin, M. Ponsiglione: The core-radius approach to supercritical fractional perimeters,
+curvatures and geometric flows. Nonlinear Anal. 214 (2022), art. n. 112585.
+[16] D. De Gennaro, A. Diana, A. Kubin, A. Kubin: Stability of the surface diffusion flow and volume-
+preserving mean curvature flow in the flat torus. Math. Ann. 390 (2024), 4429–4461.
+[17] D. De Gennaro, A. Kubin, A. Kubin: Asymptotic of the discrete volume preserving fractional mean
+curvature flow via a nonlocal quantitative Alexandrov theorem. Nonlinear Anal. 228 (2023), art. n.
+113200.
+[18] L. De Luca, M. Novaga, M. Ponsiglione: The 0-fractional perimeter between fractional perimeters and
+Riesz potentials. Ann. Sci. Norm. Super. Pisa Cl. Sci. XXII (2021), 1559–1596.
+[19] K. Ecker and G. Huisken: Mean curvature evolution of entire graphs. Ann. of Math. (2) 130 (1989),
+453–471.
+[20] J. Escher, G. Simonett: The volume preserving mean curvature flow near spheres. Proc. Amer. Math.
+Soc. 126 (1998), 2789–2796.
+[21] L.C. Evans, J. Spruck: Motion of level sets by mean curvature I. J. Differ. Geom. 33 (1991), no. 3,
+635–681.
+[22] Y. Giga, N. Poˇzar: Motion by crystalline-like mean curvature: A survey. Bull. Math. Sci. 12 (2022), art.
+n. 2230004.
+[23] G. Huisken: Flow by mean curvature of convex surfaces into spheres. J. Differential Geom. 20 (1984),
+237–266.
+[24] G. Huisken: The volume preserving mean curvature flow. J. Reine Angew. Math. 382 (1987), 35–48.
+[25] C. Imbert: Level set approach for fractional mean curvature flows. Interfaces Free Bound. 11 (2009), no.
+1, 153–176.
+[26] V.Julin, M.Morini,F.Oronzio, E.N.Spadaro: AsharpquantitativeAlexandrovinequalityandapplica-
+tions to volume preserving geometric flows in 3D. ArXiv:2406.17691
+[27] V.Julin,M.Morini,M.Ponsiglione,E.N.Spadaro: Theasymptoticsofthearea-preservingmeancurvature
+and the Mullins-Sekerka flow in two dimensions. Math. Ann. 387 (2023), 1969–1999.
+
+[PAGE 31]
+FLAT FLOWS OF PERIODIC LIPSCHITZ SUBGRAPHS FOR GENERALIZED NONLOCAL PERIMETERS31
+[28] S. Luckhaus, T. Sturzenhecker: Implicit time discretization for the mean curvature flow equation. Calc.
+Var. Partial Differ. Equ. 3 (1995), 253–271.
+[29] V.Pagliari: Halfspacesminimisenonlocalperimeter: aproofviacalibrations.Ann. Mat. Pura Appl.199
+(2020), 1685–1696.
+[30] D. Slepˇcev: Approximation schemes for propagation of fronts with nonlocal velocities and Neumann
+boundary conditions. Nonlinear Anal. 52 (2003), 79–115.
+[31] A.Visintin.Nonconvexfunctionalsrelatedtomultiphasesystems.SIAM J. Math. Anal.21(1990),1281–
+1304.
+[32] M. T. Wang. Long-time existence and convergence of graphic mean curvature flow in arbitrary codimen-
+sion. Invent. Math. 148 (2002) 525–543.
+(LuciaDeLuca)IstitutoperleApplicazionidelCalcolo“M.Picone”IAC-CNR,ViadeiTaurini
+19, I-00185 Roma, Italy
+Email address, L. De Luca: lucia.deluca@cnr.it
+(Antonia Diana) Dipartimento di Matematica “Guido Castelnuovo”, Sapienza Universita` di
+Roma, Piazzale Aldo Moro 2, I-00185 Roma, Italy
+Email address, A. Diana: antonia.diana@uniroma1.it
+(Marcello Ponsiglione) Dipartimento di Matematica “Guido Castelnuovo”, Sapienza Universita`
+di Roma, Piazzale Aldo Moro 2, I-00185 Roma, Italy
+Email address, M. Ponsiglione: ponsigli@mat.uniroma1.it

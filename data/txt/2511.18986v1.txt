@@ -1,0 +1,1851 @@
+[PAGE 1]
+PHYSICAL MEASURES FOR ASYMPTOTICALLY SECTIONAL
+EXPANDING FLOWS IN HIGHER CO-DIMENSIONS
+VITOR ARAUJO AND LUCIANA SALGADO
+Abstract. We obtain sufficient conditions for the existence of physical/SRB measures
+for asymptotically sectionally hyperbolic attracting sets with any finite co-dimension,
+extending the co-dimension two case.
+Weprovideexamplesofsuchattractors,eitherwithnon-sectionalhyperbolicequilibria,
+or with sectional-hyperbolic equilibria of mixed type, i.e., with a Lorenz-like singularity
+together with a Rovella-like singularity in a transitive set. These are higher-dimensional
+versions of contracting Lorenz-like attractors (also known as Rovella-like attractors) to
+which we apply our criteria to obtain a physical/SRB measure with full ergodic basin.
+We also adapt the previous examples to obtain higher co-dimensional non-uniformly
+sectional expanding attractors; and also asymptotical p-sectional hyperbolic attractors
+which are not non-uniformly (p−1)-expanding, for any finite p>2.
+Contents
+1. Introduction 2
+1.1. Statements of the results 3
+1.2. Non-uniform sectional expansion 6
+1.3. Existence of physical/SRB measures 6
+1.4. Physical measures for higher co-dimensional weak ASH attracting sets 8
+1.5. New examples of attractors 8
+1.6. Comments and conjectures 10
+1.7. Acknowledgments 10
+2. Proof of existence of a physical/SRB measure 10
+3. Construction of ASH attractors 12
+3.1. ASH attractor, with non sectionally hyperbolic equilibria 12
+3.2. ASH attractor with mixed sectionally hyperbolic equilibria 16
+Date: November 25, 2025.
+2010 Mathematics Subject Classification. Primary: 37D45. Secondary: 37D30, 37D25, 37D35.
+Key words and phrases. physical/SRB measure, positive sectional Lyapunov exponent, asymptotically
+p-sectional expanding flow.
+V.A. was partially supported by CNPq-Brazil (grant 304047/2023-6). L.S. was partially sup-
+ported by FAPERJ-Funda¸c˜ao Carlos Chagas Filho de Amparo `a Pesquisa do Estado do Rio de
+Janeiro Projects APQ1-E-26/211.690/2021 SEI-260003/015270/2021 and JCNE-E-26/200.271/2023 SEI-
+260003/000640/2023,byCoordena¸c˜aodeAperfei¸coamentodePessoaldeN´ıvelSuperiorCAPES–Finance
+Code001andPROEXT-PGprojectDynamicWomen-Dinˆamicas,CNPq-Brazil(grantProjetoUniversal
+404943/2023-3).
+1
+5202
+voN
+42
+]SD.htam[
+1v68981.1152:viXra
+
+[PAGE 2]
+2 VITOR ARAUJO AND LUCIANA SALGADO
+3.3. Higher co-dimensional ASH attractor 18
+4. Construction of non-uniformly sectional expanding attractors 19
+4.1. Higher co-dimensional NU2SE with non-sectional hyperbolic equilibria 19
+4.2. Higher co-dimensional NU2SE with mixed sectional-hyperbolic equilibria 24
+5. Example of p-sectional expansion without asymptotic (p−1)-sectional-expansion 25
+5.1. Asymptotic 3-sectional expansion 25
+5.2. Absense of asymptotical (2-)sectional expansion 25
+5.3. Higher co-dimensional versions 28
+References 28
+1. Introduction
+The theory of uniformly hyperbolic systems, since its inception with the seminal work
+of Smale, Anosov, and Sinai, has provided a robust framework for understanding complex
+dynamical behavior, including the existence of physical (or SRB) measures for hyperbolic
+attractors [1, 32, 10]. However, many important dynamical systems arising in applications
+— such as the Lorenz attractor — are not uniformly hyperbolic, yet exhibit rich and
+persistent chaotic dynamics; see e.g. [5].
+Labarca and Pacifico [15] introduced the singular horseshoe, a variation the geometric
+Lorenz attractor conceived to disprove Palis-Smale’s stability conjecture for flows on man-
+ifolds with boundary. Later, Rovella [29] introduced another variation of geometric Lorenz
+attractor, replacing the singularity by one with a central contracting condition. These
+models are known as contracting Lorenz models or simply Rovella attractors, and their
+singularities known as “Rovella-like”.
+A fundamental breakthrough was achieved by Morales-Pacifico-Pujals [22] with the con-
+cept of singular hyperbolicity, which captures a weaker form of hyperbolicity compatible
+with the presence of equilibria. This allows, for instance, a rigorous description of the
+Lorenz attractor [23, 33]. In its original form, singular hyperbolicity requires a domi-
+nated splitting T M = Es⊕Ec into a uniformly contracting subbundle Es and a volume-
+Λ
+expanding central subbundle Ec. A strengthening of this notion, sectional hyperbolicity,
+demands that every 2-plane inside Ec is expanded in area, which guarantees the exis-
+tence of physical/SRB measures for the attracting sets [20, 6, 17, 2], which encompass the
+multidimensional Lorenz attractor [9].
+A physical measure is an invariant probability measure for which time averages exist
+and coincide with the space average, for a set of initial conditions with positive Lebesgue
+measure, i.e. in the weak∗ topology of convergence of probability measures we have
+(cid:26) 1 (cid:90) T (cid:27)
+B(µ) := z ∈ M : lim δ dt = µ with Leb(B(µ)) > 0.
+T↗∞ T
+ϕt(z)
+0
+This set is the basin of the measure. Sinai, Ruelle and Bowen introduced this notion about
+fifty years ago, and proved that, for uniformly hyperbolic (Axiom A) diffeomorphisms and
+
+[PAGE 3]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 3
+flows, time averages exist for Lebesgue almost every point and coincide with one of finitely
+many physical measures; see [10, 31].
+Recent developments have extended these ideas in several directions. One of the coau-
+thors [30] introduced the concept of p-sectional hyperbolicity, where the central bundle is
+required to be p-sectionally expanding — that is, the p-dimensional volume is uniformly
+expanded along the central direction.
+The study of asymptotically sectional-hyperbolic sets, introduced by Morales and San
+Martin [21], recently advanced by San Martin and Vivas [18, 19], extended the theory en-
+compassing systems where hyperbolicity holds asymptotically outside the stable manifolds
+ofsingularities, includingattractorswithRovella-likesingularitiesinanythree-dimensional
+manifold, and the singular-horseshoe
+One of the coauthors with Castro, Pacifico and Pinheiro [3] proposed a multidimensional
+analogue of the Rovella attractor, featuring singularities with multidimensional expand-
+ing directions and physical measures supported on non-uniformly expanding attractors.
+More recently, together with Sousa [8], we established conditions for the existence of phys-
+ical/SRB measures in partially hyperbolic attracting sets with non-uniform sectional ex-
+pansion, and for asymptotically sectional hyperbolic attracting sets with two-dimensional
+central direction — the “co-dimension two” case, unifying known examples like Lorenz and
+Rovella attractors.
+Nevertheless, most existing results focus on low codimensions or require strong non-
+uniformity conditions. A natural and important question is whether these results can be
+extended to attractors with any finite co-dimension (that is, any finite central dimension)
+and more diverse singularity types, including not sectionally hyperbolic singularities; or
+exhibit mixed-type singularities, i.e., coexisting Lorenz-like and Rovella-like singularities.
+In this work, we obtain sufficient conditions for the existence of physical/SRB measures
+for asymptotic sectionally hyperbolic attracting sets with any finite co-dimension, thus
+generalizing the known results for codimension two, allowing us to handle attracting sets
+with slow recurrence to equilibria and weak asymptotic sectional expansion.
+We construct new examples of higher co-dimensional attractors that are asymptotically
+sectionally hyperbolic and either contain non-sectionally hyperbolic equilibria; or combine
+Lorenz-like and Rovella-like singularities in the same transitive set; to which we apply our
+existence result for physical/SRB measures with full ergodic basins.
+Moreover, we adapt these constructions to produce: attractors with non-uniformly sec-
+tionally expanding central direction in higher co-dimension; and asymptotic p-sectional
+hyperbolic attractors that are bot non-uniformly (p − 1)-expanding along the central di-
+rection, for any given dimension p > 2.
+These examples show that a theory of p-sectional hyperbolicity and asymptotic sectional
+hyperbolicity is not only natural but essential for describing dynamics beyond the low-
+codimension regime, and that physical measures are present even among mixed singularity
+configurations.
+1.1. Statements of the results. LetM beacompactconnectedmanifoldwithdimension
+dimM = m, endowed with a Riemannian metric, induced distance d and volume form Leb.
+
+[PAGE 4]
+4 VITOR ARAUJO AND LUCIANA SALGADO
+Let Xr(M), r ≥ 1, be the set of Cr vector fields on M endowed with the Cr topology and
+denote by ϕ the flow generated by G ∈ Xr(M).
+t
+1.1.1. Preliminary definitions. We say that σ ∈ M with G(σ) = 0 is an equilibrium or
+singularity. In what follows we denote by Sing(G) the family of all such points. We say
+that an equilibrium σ ∈ Sing(G) is hyperbolic if all the eigenvalues of DG(σ) have non-zero
+real part.
+An invariant set Λ for the flow ϕ , generated by the vector field G, is a subset of
+t
+M which satisfies ϕ (Λ) = Λ for all t ∈ R. A point p ∈ M is periodic for the flow
+t
+ϕ generated by G if G(p) ̸= 0 and there exists τ > 0 so that ϕ (p) = p; its orbit
+t τ
+O (p) = ϕ (p) = ϕ (p) = {ϕ p : t ∈ [0,τ]} is a periodic orbit, an invariant simple closed
+G R [0,τ] t
+curve for the flow. An invariant set is nontrivial if it is not a finite collection of periodic
+orbits and equilibria.
+Given a compact invariant set Λ for G ∈ Xr(M), we say that Λ is isolated if there
+(cid:84)
+exists an open set U ⊃ Λ such that Λ = Closureϕ (U). If U can be chosen so that
+t∈R t
+Closureϕ (U) ⊂ U for all t > 0, then we say that Λ is an attracting set and U a trapping
+t
+region (or isolating neighborhood) for Λ = Λ (U) = ∩ Closureϕ (U).
+G t>0 t
+An attractor is a transitive attracting set, that is, an attracting set Λ with a point z ∈ Λ
+(cid:110) (cid:111)
+so that its ω-limit ω(z) := y ∈ M : ∃t ↗ ∞ s.t. ϕ z −−−→ y coincides with Λ.
+n tn
+n→∞
+1.1.2. Partial hyperbolic attracting sets for vector fields. Let Λ be a compact invariant
+set for G ∈ Xr(M). We say that Λ is partially hyperbolic if the tangent bundle over
+Λ can be written as a continuous Dϕ -invariant Whitney sum T M = Es ⊕ Ecu, where
+t Λ
+d = dim(Es) ≥ 1 and d = dim(Ecu) ≥ 2 for x ∈ Λ, and there exists a constant λ > 0
+s x cu x
+such that for all x ∈ Λ, t ≥ 0, we have
+• domination of the splitting: ∥Dϕ |Es∥·∥Dϕ |Ecu ∥ ≤ e−λt;
+t x −t ϕtx
+• uniform contraction along Es: ∥Dϕ |Es∥ ≤ e−λt;
+t x
+for some choice of the Riemannian metric on the manifold, see e.g. [14]. Changing the
+metric does not change the rate λ but might introduce the multiplication by a constant.
+Then Es is the stable bundle and Ecu the center-unstable bundle.
+Remark 1.1 (domination and partial hyperbolicity for vector fields). In the vector field
+setting, a dominated splitting is automatically partially hyperbolic whenever the flow di-
+rection is contained in the central-unstable bundle X ∈ Ecu. In fact, this inclusion is
+equivalent to partial hyperbolicity; see e.g. [7, Lemma 3.2]. Since the flow direction is in-
+variant, partial hyperbolicity is the natural setting to consider when studying invariant sets
+(which are not composed only of equilibria) for flows with a dominated splitting.
+A partially hyperbolic attracting set is a partially hyperbolic set that is also an attracting
+set.
+1.1.3. Singular/sectional-hyperbolicity. The center-unstable bundle Ecu is volume expand-
+ing if there exists K,θ > 0 such that |det(Dϕ |Ecu)| ≥ Keθt for all x ∈ Λ, t ≥ 0.
+t x
+
+[PAGE 5]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 5
+We say that a compact nontrivial invariant set Λ is a singular hyperbolic set if all equilib-
+riainΛarehyperbolic,andΛispartiallyhyperbolicwithvolumeexpandingcenter-unstable
+bundle. A singular hyperbolic set which is also an attracting set is called a singular hyper-
+bolic attracting set.
+For any given 2 ≤ p ≤ d := dimEcu, we say that Ecu is p-sectionally expanding if
+cu
+there are positive constants K,θ such that for every x ∈ Λ and every p-dimensional linear
+subspace L ⊂ Ecu one has |det(Dϕ |L )| ≥ Keθt for all t ≥ 0.
+x x t x
+A p-sectional-hyperbolic (attracting) set is a partially hyperbolic (attracting) set whose
+central subbundle is p-sectionally expanding.
+The case p = 2 is simply denoted sectionally expanding and sectional-hyperbolicity re-
+spectively, in what follows.
+1.1.4. Asymptotical sectional-hyperbolicity. A compact invariant partially hyperbolic set Λ
+of a vector field G whose equilibria are hyperbolic, is asymptotically sectional-hyperbolic
+(ASH) if the center-unstable subbundle is eventually asymptotically sectional expanding
+outside the stable manifold of the equilibria. That is, there exists c > 0 so that the
+∗
+asymptotically expanding condition (ASE) holds
+1
+limsup log|det(Dϕ | )| ≥ c (1)
+T
+T Fx ∗
+T↗∞
+for every x ∈ Λ\∪{Ws : σ ∈ Sing (G)} and each 2-dimensional linear subspace F of Ecu,
+σ Λ x x
+where we write Sing (G) = Sing(G) ∩ Λ and Ws = {x ∈ M : lim ϕ x = σ} is the
+Λ σ t→+∞ t
+stable manifold of the hyperbolic equilibrium σ. It is well-known that Ws is a immersed
+σ
+submanifold of M; see e.g. [27]. This implies that all transverse directions to the vector
+field along the center-unstable subbundle have positive Lyapunov exponent; that is, if
+v ∈ Ecu \(R·G), then χ(x,v) := limsup log∥Dϕ (x)v∥1/t ≥ c > 0; see [8, Theorem
+x t→+∞ t ∗
+1.6].
+Lemma 1.2 (Hyperbolic Lemma). Every compact invariant subset Γ without equilibria
+contained in a asymptotically sectional-hyperbolic set is uniformly hyperbolic.
+Proof. See e.g. [23, Proposition 1.8] for sectional-hyperbolic sets; and [19, Theorem 2.2] for
+the asymptotically sectional-hyperbolic case. □
+We say that an invariant compact subset Γ is (uniformly) hyperbolic if Γ is partially
+hyperbolicandthecentral-unstablebundleadmitsacontinuoussplittingEcu = (R·G)⊕Eu,
+with R · G the one-dimensional invariant flow direction and Eu a uniformly expanding
+subbundle. That is, we get the following dominated splitting T M = Es ⊕ (R · G) ⊕ Eu
+Γ
+into three-subbundles; see e.g. [13].
+1.1.5. Asymptotical p-sectional hyperbolicity. Analogously, wesaythatacompactinvariant
+partially hyperbolic set Λ of a vector field G whose equilibria are hyperbolic, is asymptot-
+ically p sectional-hyperbolic (pASH) if the center-unstable subbundle is eventually asymp-
+totically p-sectional expanding outside the stable manifold of the equilibria: that is there
+exists c > 0 so that (1) holds for every x ∈ Λ\∪{Ws : σ ∈ Sing (G)} and replacing F
+∗ σ Λ x
+by any p-dimensional linear subspace of Ecu.
+x
+
+[PAGE 6]
+6 VITOR ARAUJO AND LUCIANA SALGADO
+Here it is implicitly assumed that 2 ≤ p ≤ d is fixed.
+cu
+1.2. Non-uniform sectional expansion. LetusfixG ∈ X2(M)endowedwithapartially
+hyperbolic attracting set Λ = Λ (U) with a trapping region U. Then we can take a
+G
+continuous extension T M = E(cid:102)s⊕E(cid:103)cu of T M = Es⊕Ecu and for small a > 0 find center
+U Λ
+unstable and stable cones
+Ccu(x) = {v = vs +vc : vs ∈ E(cid:102)s ,vc ∈ E(cid:103)cu ,x ∈ U,∥vs∥ ≤ a∥vc∥}, and (2)
+a x x
+Cs(x) = {v = vs +vc : vs ∈ E(cid:102)s ,vc ∈ E(cid:103)cu ,x ∈ U,∥vc∥ ≤ a∥vs∥},
+a x x
+which are invariant in the following sense
+Dϕ (x)·Ccu(x) ⊂ Ccu(ϕ (x)) and Dϕ ·Cs(x) ⊃ Cs(ϕ (x)), (3)
+t a a t −t a a −t
+forallx ∈ Λandt > 0sothatϕ (x) ∈ U forall0 < s ≤ t; seee.g.[4]. Wecanassumethat
+−s
+E(cid:103)cu ⊂ Ccu(x) still contains the flow direction G(x) for each x ∈ U; see [8, Section 1.2]. We
+x a
+can also assume, without loss of generality according to [4], that the continuous extension
+of the stable direction Es of the splitting is still Dϕ -invariant and E(cid:102)s ⊂ Cs(x),x ∈ U. In
+t x a
+what follows, we keep the notation T M = Es⊕Ecu and write Ncu = Ecu∩G(x)⊥,x ∈ U.
+U x x
+We write f := ϕ for the time-1 diffeomorphism induced by the flow. We say that the
+1
+attracting set Λ is
+weak non-uniform 2-sectionally expanding (wNU2SE): if there exists c > 0 so
+0
+that
+(cid:26) (cid:27)
+1 (cid:88)n−1 (cid:13) (cid:13)
+Ω = x ∈ U : liminf log(cid:13)∧2 (Df | Ecu )−1 (cid:13) ≤ −c 0 and Leb(Ω) > 0. (4)
+n↗∞ n i=0 fix
+This is enough to ensure existence a physical/SRB measure under a slow recurrence con-
+dition, as explained in what follows.
+1.3. Existence of physical/SRB measures. We can ensure existence of an ergodic
+physical/SRB measure if the partially hyperbolic splitting is of codimension 2.
+Theorem 1.3. [8, Theorem E] Let a partially hyperbolic attracting set Λ = Λ (U) for a
+G
+vector field G ∈ X2(M) be given, with d = dimEcu = 2. Then Λ satisfies the following
+cu
+weak asymptotical sectional expanding (wASE) condition on a positive volume subset
+(cid:18)(cid:26) (cid:27)(cid:19)
+1
+Leb x ∈ U : liminf log|det(Dϕ | )| > 0 > 0 (5)
+T Ecu
+T↗∞ T x
+if, and only if, there exists a physical/SRB ergodic hyperbolic measure µ. If Λ is transitive,
+then µ is unique and Leb(Ω\B(µ)) = 0.
+Reciprocally, without restriction on d , the existence of an invariant ergodic hyperbolic
+cu
+physical/SRB measure implies that (wNU2SE) holds on a positive volume subset of U.
+Hence, to obtain a physical measure, it is enough to obtain a sequence of times with
+asymptotic sectional expansion, along the trajectories on a positive volume subset.
+
+[PAGE 7]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 7
+Remark 1.4 (wNU2SE implies wASE). From [8, Theorem 1.6] we have that a trajectory
+not converging to any singularity and satisfying condition wNU2SE, also satisfies wASE.
+Thus, we can replace (5) by (6) keeping the conclusion of Theorem 1.3.
+WecanalsoshowtheexistenceofaphysicalprobabilitymeasureforweakASHattracting
+sets.
+Theorem 1.5 (Physical/SRB measure for weak ASH attracting sets). [8, Corollary G]
+Let a C2 vector field G on M and a trapping region U be given containing a partially
+hyperbolic attracting set Λ = Λ (U) with d = 2 so that every x ∈ Λ not converging to
+G cu
+any equilibrium satisfies the wASE condition (5).
+If Λ contains only saddle-type hyperbolic equilibria, then there exists a physical/SRB
+probability measure supported on Λ. If Λ is transitive, then Λ supports a unique physi-
+cal/SRB probability measure whose basin covers a neighborhood of Λ.
+To construct the physical/SRB measure in the presence of equilibria for a partially
+hyperbolic attracting set in higher codimensions (i.e. d > 2), the known proof requires
+cu
+control of the recurrence near the equilibria, together with a strong form of the condition
+wNU2SE.
+Let U ⊂ M be a forward invariant set of M for the flow of a C1 vector field G, where
+all equilibria are hyperbolic. We say that the attracting set Λ = Λ (U) is
+G
+non-uniform 2-sectionally expanding (NU2SE): if there exists c > 0 so that
+0
+(cid:26) (cid:27)
+1 (cid:88)n−1 (cid:13) (cid:13)
+Ω = x ∈ U : limsup log(cid:13)∧2 (Df | Ecu )−1 (cid:13) ≤ −c 0 and Leb(Ω) > 0. (6)
+n↗∞ n i=0 fix
+We say that G has
+slow recurrence (SR): if, onapositiveLebesguemeasuresubsetΩ ⊂ U, foreveryε > 0,
+we can find δ > 0 so that
+1 (cid:88)n−1 (cid:0) (cid:1)
+limsup −logd fi(x),Sing (G) < ε, x ∈ Ω; (7)
+n↗∞ n i=0 δ Λ
+where d (x,S) δ-truncated distance from x ∈ M to a subset S, that is
+δ
+
+d(x,S) if 0 < d(x,S) ≤ δ;
+
+(cid:0) (cid:1)
+d (x,S) = 1−δ d(x,S)+2δ −1 if δ < d(x,S) < 2δ;
+δ δ
+ 1 if d(x,S) ≥ 2δ.
+Theorem 1.6 (Physical/SRB measures for non-uniformly sectionally expanding flows).
+[8, Theorem B] Let G ∈ X2(M) be a vector field with a partially hyperbolic attracting set
+Λ = Λ (U) satisfying (SR) on Ω ⊂ U, with Leb(Ω) > 0. Then we have NU2SE on Ω
+G
+if, and only if, there are finitely many ergodic physical/SRB measures whose basins cover
+(cid:16) (cid:17)
+(cid:0) (cid:1)
+Leb-a.e. point of Ω: Leb Ω\ B(µ )∪···∪B(µ ) = 0.
+1 p
+Remark 1.7 (NU2SE implies ASE). According to [8, Theorem 1.6], each trajectory not
+converging to a singularity and satisfying condition (NU2SE), also satisfies (ASE).
+
+[PAGE 8]
+8 VITOR ARAUJO AND LUCIANA SALGADO
+1.4. Physical measures for higher co-dimensional weak ASH attracting sets.
+We obtain a necessary and sufficient condition for existence of a physical/SRB measure for
+wASH attracting sets with arbitrary codimension.
+Let U ⊂ M be a forward invariant set of M for the flow of a C1 vector field G, where
+all equilibria are hyperbolic. We say that G has
+weak slow recurrence (wSR): if, on the positive Lebesgue measure subset Ω ⊂ U, for
+every ε > 0, we can find r > 0 so that
+1 (cid:88)n−1
+limsup δ (B (Sing (G))) < ε, x ∈ Ω. (8)
+n↗∞ n i=0 fix r Λ
+Clearly the slow recurrence (SR) condition implies the weak slow recurrence (wSR)
+condition.
+Remark 1.8 (noatomsatequilibria). If x ∈ U satisfies (8), then any f-invariant probabil-
+(cid:16) (cid:17)
+itymeasureµobtainedasaweak∗ accumulationoftheempiricalmeasures 1 (cid:80)n−1δ
+n i=0 fix
+n≥1
+does not admit the elements of Sing (G) as atoms: µ(Sing (G)) = 0.
+Λ Λ
+Theorem A (Physical measure for higher co-dimensional weak ASH). Let a C2 vector
+field G on M and a trapping region U be given containing a partially hyperbolic attracting
+set Λ = Λ (U) so that every x ∈ Λ not converging to any equilibrium satisfies wNU2SE.
+G
+We assume that Λ contains only saddle-type hyperbolic equilibria.
+If either one of the next condition holds
+(A) |det(Df | )| ≥ 1 for all σ ∈ Sing (G); or
+E σ cu Λ
+(B) there exists a positive volume subset Ω ⊂ U so that x ∈ Ω satisfies (wSR);
+then there exists a physical/SRB measure supported on Λ.
+If, in addition, Λ is transitive, then Λ supports a unique physical/SRB probability mea-
+sure whose basin covers a neighborhood of Λ.
+Since a physical/SRB measure µ supported on Λ cannot have atoms by definition, then
+we deduce the following.
+Corollary B (existence of physical/SRB and weak slow recurrence). In the same setting
+of Theorem A, there exists a physical/SRB measure µ supported on Λ if, and only if, weak
+slow recurrence holds on a positive volume subset Ω ⊃ B(µ).
+1.5. New examples of attractors. We distinguish between the following types of hy-
+perbolic singularities for flows.
+1.5.1. Generalized Lorenz-like singularities. We say that a singularity σ belonging to a
+partially hyperbolic set is generalized Lorenz-like if DG | has a real eigenvalue λs and
+Ecu
+σ
+λu = inf{ℜ(λ) : λ ∈ sp(DG | ),ℜ(λ) ≥ 0} satisfies −λu < λs < 0 < λu.
+Ecu
+σ
+This is a natural condition for singularities contained in partially hyperbolic sets for
+flows, because of the following.
+
+[PAGE 9]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 9
+Proposition 1.9. [2, Proposition 2.1] Let Λ be a sectional hyperbolic attracting set and
+let σ ∈ Λ be an equilibrium. If there exists x ∈ Λ\{σ} so that σ ∈ ω(x)∪α(x), then σ is
+generalized Lorenz-like.
+We note that generalized Lorenz-like singularities are sectional-expanding by definition,
+since λs +λu > 0.
+1.5.2. GeneralizedRovella-likesingularities. InthecontractingLorenzattractor,alsoknown
+as Rovella attractor, the singularity is sectionally contracting; see [29]. We extend this
+property to a partially hyperbolic setting with any central-unstable dimension as follows.
+We say that a singularity σ belonging to a partially hyperbolic set is generalized Rovella-
+like if DG | has a real eigenvalue λs and λu = inf{ℜ(λ) : λ ∈ sp(DG | ),ℜ(λ) ≥ 0}
+Ecu Ecu
+σ σ
+satisfies λs < −λu < 0.
+Remark 1.10 (stableindex of the singularties). In both generalized Lorenz-like or Rovella-
+like cases, it is clear that the (stable) index of σ is dimEs = d +1.
+σ s
+1.5.3. Description of the examples. We adapt the construction of the multidimensional
+Lorenz attractor, first presented by Bonatti, Pumarin˜o and Viana in [9], to obtain the
+following examples:
+• in Subsection 3.1: an ASH attractor with d = 2 and non-sectional hyperbolic
+cu
+(“sectionally neutral”) equilibria type; and
+• in Subsection 3.2: we adapt the previous example to obtain an ASH attractor with
+equilibria of mixed type: both Lorenz-like (sectionally expanding) and Rovella-like
+(sectionally contracting) equilibria in a transitive set.
+• in Subsection 3.3: we extend the previous example to obtain ASH attractors with
+any given central-unstable dimension d > 2 and a pair of equilibria of either
+cu
+non-sectional-hyperbolic type, or mixed type.
+• in Subsection 4.1: we obtain a partially hyperbolic NU2SE attractor with three-
+dimensional center-unstable bundle d = 3 and hyperbolic equilibria which are
+cu
+non-sectional hyperbolic; and
+• in Subsection 4.2: we adapt the previous example so that the equilibria are again
+of mixed-type: generalized Lorenz-like and generalized Rovella-like.
+• in Section 5: we build partially hyperbolic attractors which are asymptotic p-
+sectional-hyperbolic and not non-uniformly (p − 1)-sectional expanding, for any
+p > 2.
+Remark 1.11 (strong ASH). The examples obtained in Section 3 satisfy the wNU2SE
+condition for all trajectories of the ambient manifold not converging to the singularities –
+which is a stronger form of wASE condition.
+Remark 1.12 (asymptotic p-sectional expansion). The examples obtained in Section 5
+satisfy the following for p > 2
+weak non-uniform p-sectional expansion (wNUpSE): there exists c > 0 so that
+0
+1 (cid:88)n−1 (cid:13) (cid:13)
+liminf log(cid:13)∧p (Df | Ecu )−1 (cid:13) ≤ −c 0 (9)
+n↗∞ n i=0 fix
+
+[PAGE 10]
+10 VITOR ARAUJO AND LUCIANA SALGADO
+for all points x in M whose trajectories do not converge to singularities.
+A similar proof to [8, Theorem 1.6] shows that the above wNUpSE condition implies
+asymptotic p-sectional hyperbolicity (pASH) as defined in Subsection 1.1.5.
+1.6. Comments and conjectures. Sets satisfying sectional-hyperbolicity or asymptotic
+sectional hyperbolicity also satisfy the Hyperbolic Lemma 1.2. This desirable property
+does not extend to p-sectional hyperbolic attractors, as the Shilnikov-Turaev wild attractor
+example [34] shows.
+As we note in Remarks 1.7 and 1.12, it is known that wNU2SE condition implies wASE
+for all trajectories not converging to a singularity, as well as the corresponding p-sectional
+version.
+Conjecture 1. A partially hyperbolic compact invariant set for a smooth flow satisfying
+the ASE condition (pASE) also satisfies the NU2SE (NUpSE) condition.
+Theorems 1.3 and 1.5, together with recent results from Burguet-Ovadia [26], show
+that the existence of physical/SRB measures should only depend on positive Lyapunov
+exponents and not on slow recurrence.
+Conjecture 2 (physical/SRB without slow recurrence). In Theorem 1.6 and Theorem A
+the slow recurrence conditions are superfluous.
+Naturally, we should study the existence of physical measures for p-sectional expanding
+partially hyperbolic attractors.
+Conjecture 3 (p-sectional expansion and physical measure). The attractors constructed
+in Section 5 admit a unique physical/SRB measure with a full volume ergodic basin.
+1.7. Acknowledgments. V.A. thanks the Mathematics and Statistics Institute of the
+Federal University of Bahia (Brazil) for its support of basic research and CNPq (Brazil —
+grant 304047/2023-6) for partial financial support. L.S. thanks the Mathematics Institute
+of Universidade Federal do Rio de Janeiro (Brazil) for its encouraging of mathematical
+research; and the Mathematics and Statistics Institute of the Federal University of Bahia
+(Brazil) for its hospitality, together with CAPES-Finance code 001, CNPq, FAPERJ -
+Aux´ılio B´asico `a Pesquisa (APQ1) Project E-26/211.690/2021; and FAPERJ - Jovem Ci-
+entista do Nosso Estado (JCNE) grant E-26/200.271/2023 for partial financial support;
+and also PROEXT-PG project Dynamic Women - Dinaˆmicas, CNPq-Brazil (grant Projeto
+Universal 404943/2023-3).
+2. Proof of existence of a physical/SRB measure
+Here we prove Theorem A. The proof relies on applying the following useful extension
+of Pesin’s Formula [28] obtained by Catsigeras-Cerminara-Enrich [11].
+Theorem 2.1 (Generalized Pesin’s Inequality [11]). For any C1 diffeomorphism f, if Λ
+is an invariant compact set with a dominated splitting T M = E ⊕F, then for Lebesgue
+Λ
+
+[PAGE 11]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 11
+almost every point x satisfying ω(x) ⊂ Λ, the entropy of any weak∗ limit measure µ of the
+sequence (cid:0) 1 (cid:80)n−1δ (cid:1) is bounded from below:
+n i=0 fi(x) n≥1
+(cid:90)
+h (f) ≥ log|det(Df | )|dµ. (10)
+µ F
+We used this in [8] for x satisfying the (wNU2SE) condition to find an ergodic hyperbolic
+physical/SRB measure as an ergodic component of a limit measure µ as above. It is well
+known from the work of Ledrappier-Young [16] that for C2 systems such measures are
+physical/SRB measures.
+(cid:13) (cid:13)
+In what follows we write Jcuf(w) := |det(Df |
+Ecu
+)| and ψcu(w) := log(cid:13)∧2(Df |
+Ecu
+)−1(cid:13).
+w w
+Proof of Theorem A. We start by using Theorem 2.1 to fix a full Leb-measure subset
+X ⊂ U and for x ∈ X we consider a weak∗ limit point µ of the sequence considered
+(cid:82)
+in Theorem 2.1. Then we have h (f) ≥ logJcuf dµ from (10).
+µ
+WewanttoobtainthereverseinequalitytoconcludePesin’sFormulah = µ(logJcuf) >
+µ
+0 and invoke Ledrappier-Young’s main result from [16] ensuring, since f is a C2 diffeomor-
+phism, that µ admits an ergodic component ν which is a physical/SRB measure, as needed.
+We consider the following two cases: either µ admits some atom — necessarily a periodic
+point of f — or µ is non-atomic.
+In the latter case, then µ(Sing (G)) = 0 and a µ-generic point z ∈ Λ cannot converge to
+Λ
+any singularity. Indeed, otherwise we would have for any continuous observable φ : M → R
+(cid:90)
+1 (cid:88)n−1
+µ(φ) = φdµ = lim φ(fiz)
+n→+∞ n i=0
+since z is Birkhoff-generic for µ, and µ(φ) = φ(σ) if z ∈ Ws(σ) for some singularity
+σ ∈ Sing (G). Because this holds for any continuous observable, we conclude µ = δ
+Λ σ
+contradicting the assumption that µ is non-atomic.
+Therefore, such Birkhoff-generic z must be in Λ∗ := Λ\∪{Ws : σ ∈ Sing (G)} and so,
+σ Λ
+by assumption, such z satisfies wNU2SE. In particular, using ψcu as observable together
+with Birkhoff Ergodic Theorem, we obtain µ(ψcu) ≤ −c .
+0
+This ensures, in particular, that all Lyapunov exponents along Ecu are either zero (along
+(cid:82)
+the flow direction G) or strictly positive. Hence, we get that µ(logJcuf) = Σ+dµ ≥ c
+0
+gives the averaged sum of central-unstable Lyapunov exponents, and we can apply Ruelle’s
+Inequality
+(cid:90)
+h (f) ≤ Σ+dµ = µ(logJcuf).
+µ
+We conclude that µ satisfies Pesin’s Formula as needed, and the existence of an ergodic
+component ν of µ which is a physical/SRB measure follows.
+We are left with the case where µ admits an atomic component. Let µ = α ·η +β ·ξ
+with α +β = 1,α ≥ 0,β > 0 be the decomposition of µ into a non-atomic component η
+and a purely atomic component ξ. We want to use our condition (A) or (B) to show that
+this case cannot occur.
+
+[PAGE 12]
+12 VITOR ARAUJO AND LUCIANA SALGADO
+Atomic components of invariant probability measures are at most denumerably many;
+suchcomponentsforacontinuoustransformationaresupportedonperiodicorbits. Periodic
+orbits of the time-1 map f of the flow of G are either equilibria σ (fixed points of the flow)
+or periodic orbits p of the flow with integer minimal period.
+If p ∈ suppξ has minimal period ℓ, then π := 1 (cid:80)ℓ−1δ is an ergodic component of ξ
+p ℓ i=0 fip
+and π (logJcuf) = 1 logJcufℓ(p) ≥ c > 0 since p ∈ Λ∗.
+p ℓ ∗
+Westartwithcondition(A).Thenforanyσ ∈ Sing (G)∩suppξ wehaveδ (logJcuf) > 0
+Λ σ
+and we cannot have β = 1, i.e., µ cannot be purely atomic. Indeed, in this case h (f) =
+µ
+0 ≥ µ(logJcuf) = ξ(logJcuf) and we can write
+(cid:16)(cid:88) (cid:88) (cid:17)
+ξ(logJcuf) = t δ + t π (logJcu) > 0, (11)
+σ
+σ σ
+i≥1
+i pi
+(cid:80) (cid:80)
+where t + t = 1 and t ,t ≥ 0. This contradicts the previous inequality.
+i≥1 i σ σ i σ
+This contradiction ensures that there exists a non-atomic component with positive mass:
+that is, α > 0. Since η = µ−ξ is also f-invariant, we can write
+h (f) = αh (f)+βh (f) = α·h (f)
+µ η ξ η
+≥ µ(logJcuf) = αη(logJcuf)+βξ(logJcuf) ≥ α·η(logJcuf).
+We have obtained an f-invariant non-atomic probability measure η satisfying h (f) ≥
+η
+η(logJcuf). We can now proceed with the same argument as before to obtain a physi-
+cal/SRB measure.
+We now replace condition (A) with condition (B). Then equilibria cannot be atoms of µ
+by Remark 1.8 However, from (11) other periodic points p are also excluded since p ∈ Λ∗.
+Therefore, we conclude that β = 0 in this case and we recover that µ is non-atomic.
+The rest of the argument follows and the proof of existence of a physical/SRB measure is
+complete.
+Finally, if Λ is transitive, then the ergodic basin B(µ) of µ covers a neighborhood of Λ,
+except perhaps a zero volume subset, as a consequence of the properties of cu-Gibbs states;
+see e.g. [8, Theorem 5.1]. □
+3. Construction of ASH attractors
+We consider a “solenoid” constructed over a uniformly expanding map g : T → T of the
+k-dimensional torus T, for some k ≥ 2. That is, let D be the unit disk on R2 and consider
+a smooth embedding F : N ⟲ of N = T×D into itself, which preserves and contracts the
+0
+foliation Fs = (cid:8) {z}×D : z ∈ T (cid:9) . We will write Es for the tangent bundle to the leaves
+of this foliation. The natural projection π : N → T on the first factor smoothly conjugates
+F to g: π ◦F = g ◦π — we can assume that π is the projection associated to a tubular
+0 0
+neighborhood of F (N × {0}). We assume also that F admits a fixed point p and that
+0 0
+λ−1 ≤ ∥(Dg)−1∥ ≤ λ−1 for some fixed λ > λ > 1.
+1 0 1 0
+3.1. ASH attractor, with non sectionally hyperbolic equilibria. We start with
+k = 1, that is, with the three-dimensional Smale solenoid map.
+
+[PAGE 13]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 13
+3.1.1. The suspension of the solenoid map. We further consider the constant vector field
+X := (0,1) on M = N × [0,1], which defines a transition map from Σ = N × {ε} to
+0 ε
+Σ = N ×{1−ε} for some fixed small ε > 0, which is the identity in the first coordinate
+1−ε
+when restricted to Σ . Next we modify this field on the cylinder C = U ×D×[0,1] around
+ε
+the periodic orbit of the point p = (z,0) ∈ N ×{0}, where U is a small neighborhood of z
+in T, in such a way as to create both two equilibria σ ,σ , with either k expanding and 3
+1 2
+contracting eigenvalues, or 1 expanding and k +2 contracting eigenvalues, as follows. We
+fix k = 1, so that T = S1 and U is an interval; and ignore the stable foliation along D in
+the next arguments.
+Figure 1. A sketch of the vector field Y with its Poincar´e map from Σ
+−2
+to Σ compared with the vector field X in the square [−2,2]×[−2,2].
+2
+WeconsiderthevectorfieldY ontherectangleC = [−3,3]×[−2,2]depictedinFigure1
+0 0
+(cid:0) (cid:1)
+obtained from the level curves of H(x,y) := x 1−(x2+y2)ξ (x)−2(1−ξ(x)) /10, where
+0
+ξ : R → [0,1] is a smooth bump function ξ : R → [0,1] so that ξ | ≡ 1, ξ | ≡ 0,
+0 0 [−2,2] 0 R\[−3,3]
+ξ (−x) = ξ (x) and ξ | is decreasing.
+0 0 0 R+
+The field Y is the Hamiltonian vector field Y := (H′,−H′) in the plane. This en-
+0 0 y x
+sures that Y is conservative restricted to C — recall that we are ignoring the uniformly
+0 0
+contracting directions Es tangent to the foliation Fs.
+We note that for x ≥ 3 we have Y = X. Moreover, for x ≤ 2 we can explicitly write
+(cid:18) xy 3x2 +y2 −1 (cid:19)
+Y (x,y) = − , .
+0
+5 10
+
+[PAGE 14]
+14 VITOR ARAUJO AND LUCIANA SALGADO
+3.1.2. Poincar´e transition map is the identity. The symmetry of the Hamiltonian ensures
+that the level curves of H with non-zero values are symmetric with respect to the trans-
+formation S : (x,y) (cid:55)→ (−x,y), i.e., S(H−1({ζ})) = H−1({−ζ}) for ζ ̸= 0 and these level
+curves are trajectories of the flow with positive speed in the y direction.
+Claim 3.1. The transition Poincar´e map from Σ = [−3,3]×{−2} to Σ = [−3,3]×{2}
+−2 2
+is the identity away from the point (0,−2)
+Remark 3.2 (time to cross). For 2 ≤ |x| ≤ 3 the flow on C has a vertical speed along the
+0
+positive direction of the y-axis of at least (22−1)/10 = 3/10. Hence, starting from (x,−2)
+the flow arrives at (x,2) after a time of t(x) ≤ 4·10/3 ≤ 16.
+3.1.3. Non-sectional hyperbolic equilibria. The eigenspace of one of the contracting (ex-
+panding) eigenvalues of the equilibria σ ,σ lies along the vertical direction (the direction
+1 2
+of X), the other two-dimensional contracting directions still lie on the direction of D (ig-
+nored in the pictures),andtheremainingexpanding/contractingeigenspacesaretransversal
+to the vertical X direction; see Figure 1. There are also a pair of fixed elliptic equilibria
+represented by ±ζ.
+√
+We have σ = (0,(−1)i),i = 1,2 and ζ = ( 3/3,0) so that
+i
+√
+(cid:20) (cid:21) (cid:20) (cid:21)
+(−1)i+1/5 0 0 − 3/15
+DY (σ ) = & DY (±ζ) = ± √ . (12)
+0 i 0 (−1)i/5 0 3/25 0
+This shows that σ are hyperbolic saddles which are not sectionally hyperbolic: neither
+i
+sectionally expanding, nor sectionaly contracting, since their traces vanish.
+3.1.4. Partial hyperbolic attractor. After rescaling, we assume that Y is defined in the
+0
+initial cylinder C, by setting the coordinates corresponding to the factor D equal to zero.
+We also assume that the standard inner product satisfies ⟨Y ,X⟩ > 0 on the Poincar´e
+0
+sections Σ ∪Σ corresponding to Σ ∪Σ ; and take a C∞ bump function ψ : [0,1] ⟲
+ε 1−ε −2 2
+so that ψ | ≡ 0 and ψ | ≡ 1. Then, we define the vector field
+[ε/2,1−ε/2] [0,ε/3]∪[1−ε/3,1]
+G (x,u) := ψ(u)·X +(1−ψ(u))·Y (x,u), (x,u) ∈ M (13)
+0 0 0
+which generates a smooth transition map L from Σ∗ = (N \{p})×{0} to Σ = N ×{1}.
+0 1
+Since the Poincar´e transition maps of both X and Y are the identity, then L = Id.
+Together with the identification (x,0) ∼ (F (x),1),x ∈ N we obtain a smooth paral-
+0
+lelizable manifold M = M / ∼ where G induces a C∞ vector field which we denote by
+0 0
+the same letter. We write (ϕ ) for the induced flow. We also have an attracting subset
+t t∈R
+Λ = ∩ ϕ (M) with M as topological basin of attraction.
+t≥0 t
+The Poincar´e first return map of this vector field P : Σ∗ → Σ coincides with F | .
+0 0 0 N\{p}
+In particular, Λ := ∩ Fn(N) has an open and dense subset of dense trajectories, and
+0 n∈Z+ 0
+0
+so the flow ϕ of G is transitive on Λ. Thus, Λ is an attractor.
+t
+Since Λ admits a DF -invariant hyperbolic splitting T N = Es ⊕Eu , and we may
+0 0 Λ0 Λ0 Λ0
+assume without loss of generality that the contracting rate along Es is stronger than the
+contracting eigenvalues of σ ,σ , then setting
+1 2
+Es := Dϕ (Es) & Ecu := Dϕ (Eu)⊕R·X, w ∈ Λ ,t ∈ [0,1);
+(w,t) t w (w,t) t w 0
+
+[PAGE 15]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 15
+we obtain a Dϕ -invariant and continuous splitting T M = Es ⊕ Ecu which is partially
+t Λ
+hyperbolic.
+3.1.5. Asymptotical sectional expansion. Since the area along any 2-plane of T(U ×[0,1])
+is preserved, we get ψcu(w) = log∥∧2 (Dϕ (w) | Ec)−1∥ = 0.
+1 w
+Hence, given w ∈ Σ∗ whose future trajectory visits C infinitely many times, there exist
+0
+sequences n < m < n of iterates so that n = 0 and, for j = n ,...,m −1, we have
+i i i+1 0 i i
+fjw = ϕj(w) ∈ C; and fjw ∈ M \C for j = m ,...,n −1. The previous argument shows
+1 i i
+that
+(cid:88)mi−1
+ψcu(fjw) = 0. (14)
+j=ni
+Since on M \ C the time-1 map on Σ∗ coincides with P, then for fi(w) ∈ M \ C we can
+0
+assume that fi(w) ∈ Σ∗ and obtain
+0
+(cid:88)ni−1
+ψcu(fjw) ≤ −(n −m )logλ . (15)
+i i 0
+j=mi
+Thus, we can write (grossly underestimating the number of iterates outside of C from 0 to
+n by i)
+i+1
+1 (cid:88)ni+1−1
+ψcu(fjw) ≤
+i−n
+i logλ .
+0
+n i+1 j=0 n i+1
+We note that close to the stable manifold Ws(σ ) of σ in C the time-1 map takes a
+1 1
+potentially unbounded amount of iterates to cross C from bottom to top. Moreover, given
+ε > 0 we can find δ > 0 so that any w ∈ Σ∗, which visits a small neighborhood B (p) away
+0 δ
+from p infinitely many times, satisfies i/n ≤ ε as i → ∞. Thus i−ni logλ < (1−ε )logλ
+i ni+1 0 0 0
+for all large enough i.
+This shows that the flow satisfies the (wNU2SE) condition for all trajectories which visit
+B (p)\{p} infinitely many times or just a finite number of times. All trajectories of w ∈ Λ
+δ
+which do not converge to σ (i.e. w ∈ Λ\Ws(σ )) as well as all points of the stable leaf
+1 1
+Ws(w) in M satisfy this.
+Since points w whose trajectories do not pass through the point p form a full Lebesgue
+measure subset, together with Remark 1.7, we have shown that the attractor Λ satisfies
+both (wNU2SE) and (wASE).
+Remark 3.3. Moreover, this also holds for all trajectories of the ambient space M which
+do not converge to the singularities.
+Hence, the flow admits a unique physical/SRB measure µ from Theorem 1.5 with full
+basin: Leb(M \B(µ)) = 0.
+Remark 3.4 (non-robustness). The properties of the flow Y are clearly not robust: the
+0
+perturbation Y(cid:98)(x,y) := (H′(x,y)−x/10,−H′(x,y)) has trajectories sketched in Figure 2.
+y x
+
+[PAGE 16]
+16 VITOR ARAUJO AND LUCIANA SALGADO
+Figure 2. Sketch of the flow of the vector field Y(cid:98) with some trajectories,
+showing that trajectories starting close to (0,−2) (that is, close to p in the
+original suspension flow) will fall into sinks.
+3.2. ASH attractor with mixed sectionally hyperbolic equilibria. We now mod-
+ify the previous example to get sectional-hyperbolic equilibria. We keep the following
+(cid:0) (cid:1)
+symmetry relations from Y (x,y) = Y1(x,y),Y2(x,y)
+0 0 0
+Y1(−x,y) = −Y1(x,y) = Y1(x,−y) & Y2(±x,±y) = Y2(x,y) (16)
+0 0 0 0 0
+by setting
+(cid:0) (cid:1)
+Y (x,y) := H′(x,y),−2·H′(x,y) .
+1 y x
+It is straightforward to check that
+• div(Y ) = −H′′ = y/5;
+1 yx
+• the y-axis {x = 0} is still invariant; and
+• the points σ ,σ and ±ζ are still equilibria;
+1 2
+• for the equlibria σ ,σ we obtain the same properties as in (12) with the second
+1 2
+row multiplied by 2.
+Thisprovidessectionalhyperbolicity: σ becomesasectionallycontracting(“Rovella-like”)
+1
+singularity along Ecu; while σ becomes a sectionally expanding (“Lorenz-like”) singularity
+σ1 2
+along Ecu.
+σ1
+Remark 3.5 (crossing time). Again, for 2 ≤ |x| ≤ 3 the flow Y on C has a vertical speed
+1 0
+along the positive direction of the y-axis of at least (22−1)/5 = 3/5. Hence, starting from
+(x,−2) the flow arrives at (x,2) after a time of t(x) ≤ 4·5/3 ≤ 8.
+3.2.1. Poincar´e transition map is the identity. This vector field also satisfies Claim 3.1
+since we have the following properties of the trajectories of Y .
+1
+(cid:0) (cid:1)
+Lemma 3.6 (symmetric solutions). For any ε > 0, the trajectories γ(t) of a
+(cid:0) (cid:1)
+t∈(−t0,t0)
+vector field Y with γ(t) = x(t),y(t) satisfying (16) are such that
+1
+
+[PAGE 17]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 17
+Figure 3. Sketch of the trajectories γ, γ and γ of Y if 0 < x < x .
+(cid:101) (cid:98) 1 0 1
+(a) γ(t) := −γ(t),t ∈ (−t ,t ) is a trajectory of −Y ; and
+(cid:101) 0 0 1
+(b) γ(t) := (x(t),−y(t)),t ∈ (−t ,t ) is also a trajectory of −Y .
+(cid:98) 0 0 1
+(cid:0) (cid:1) (cid:0) (cid:1)
+Proof. Just observe that since x′(t) = Y1 γ(t) and y′(t) = Y2 γ(t)
+1 1
+(cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1)
+γ′(t) = −γ′(t) = −Y γ(t) = −Y −γ(t) = −Y γ(t) ; and
+(cid:101) 1 1 1 (cid:101)
+(cid:16) (cid:17)
+(cid:0) (cid:1) (cid:0) (cid:1) (cid:0) (cid:1)
+γ′(t) = x′(t),−y′(t) = Y1 x(t),y(t) ,−Y2 x(t),y(t)
+(cid:98) 1 1
+(cid:16) (cid:17)
+(cid:0) (cid:1) (cid:0) (cid:1)
+= −Y1 x(t),−y(t) ,−Y2 x(t),−y(t) = −Y (γ(t));
+1 1 1 (cid:98)
+for each −t < t < t . □
+0 0
+To prove the claim, we note that from Lemma 3.6, for each trajectory γ(t) starting at
+(x ,−2) with x ̸= 0 and crossing C to a point (x ,2), there corresponds a trajectory γ(t)
+0 0 1 (cid:98)
+of −Y , which starts at (x ,2) and crosses to the points (x ,−2); see Figure 3.
+1 0 1
+We claim that x = x . Arguing by contradiction, if 0 < x < x , we have a pair of
+0 1 0 1
+trajectoriesofaflowstartingat(x ,−2)and(x ,−2); andcrossingtothepoints(x ,2)and
+0 1 1
+(x ,2). Since the order was exchanged, there must be an intersection of the trajectories.
+0
+This contradiction proves the claim.
+Property (a) from Lemma 3.6 ensures that the same argument holds for x < 0. Since
+0
+all trajectories starting at (x ,−2) with x ̸= 0 cross to (x ,2), we have proved Claim 3.1.
+0 0 0
+Claim 3.7 (heteroclinic connection). We have the heteroclinic connection Wu(σ ) =
+1
+Ws(σ ).
+2
+Indeed, since all points (x ,−2) with x ̸= 0 cross to a point (x ,2), then we keep the
+0 0 0
+heteroclinic connection — for otherwise, some trajectory in Wu(σ ) would cross to a point
+1
+(x ,2)forsomex ̸= 0(sincethey-axisisstillinvariant)andthiscontradictsthesymmetry
+1 1
+of solutions.
+3.2.2. Asymptotically sectional expansion. Considering the flow G obtained from Y as
+1 1
+in (13), the symmetry of the flow on C enables us to use similar arguments as in Subsec-
+tion 3.1.5: given w ∈ Σ∗ whose trajectory crosses C infinitely many times, we consider the
+0
+
+[PAGE 18]
+18 VITOR ARAUJO AND LUCIANA SALGADO
+sequence n < m < n of iterates bounding visits of the trajectory of w in C; and note
+i i i+1
+that the regions
+{w ∈ C : ψcu(w) = div(Y )(w) > 0} and {w ∈ C : ψcu(w) = div(Y )(w) < 0}
+(cid:98) (cid:98) 1 (cid:98) (cid:98) (cid:98) 1 (cid:98)
+are symmetric with the same size: they correspond to the upper half (y > 0) and lower half
+(y < 0) of the cylinder C . Both are traversed by each trajectory through C in a symmetric
+0
+way using the same number of iterates modulo a finite difference. Hence, we can write (14).
+We also keep (15). So (wNU2SE) and (wASH) follow. In addition, Remark 3.3 also holds.
+From Lemma 3.6 we have that the attracting set admits dense trajectories, and so we
+have an wASH attractor with an unique physical measure from Theorem 1.5.
+3.3. Higher co-dimensional ASH attractor. Now we restart with k = ℓ+1 the pre-
+vious suspension flow construction, for any fixed ℓ ≥ 1, and adapt the two-dimensional
+vector field Y by considering the vector field Y in the cylinder C = [−3,3]×Bℓ×[−2,2],
+1 2 1
+where ∥y∥ is the Euclidean norm; Bℓ = {y ∈ Rℓ : ∥y∥ ≤ 3} is the closed unit ball with
+2 2
+radius 3 centered at the origin, and Y is given by
+2
+Y (x,y,z) := (H′(x,z),ω ·ξ (∥y∥2)·y,−2H′(x,z)), (x,y,z) ∈ C (17)
+2 z 1 2 x 1
+for some fixed ω > 0. Here, ξ : R → [0,1] is a smooth bump function such that ξ | is
+1 1 R+
+decreasing; ξ (−t) = ξ (t) for all t ∈ R; ξ | ≡ 1 and ξ | ≡ 0.
+1 0 1 [−4,4] 1 R\[−9,9]
+Remark 3.8 (explicit solution and crossing time). We can explicitly solve for y with initial
+condition y ∈ Bℓ with ∥y∥ < 2: y(t) = y eωt for 0 ≤ t ≤ ω−1log(2/∥y ∥ ).
+0 2 0 0 2
+Since the x,z-components of Y coincide with the components of Y , the crossing time of
+2 1
+the flow from Σ to Σ is again at most 8 for 2 ≤ |x| ≤ 3.
+−2 2
+3.3.1. (Sectional-)Hyperbolicity of equilibria. It is easy to see that the equilibria are σ =
+√ i
+(0,0,(−1)i),i = 1,2 and ζ = ( 3/3,0,0); where ζ is non-hyperbolic, σ are both hyper-
+1,2
+bolic of saddle-type, with σ generalized Lorenz-like and σ generalized Rovella-like.
+2 1
+Moreover, we have for w = σ ,i = 1,2
+i
+ψcu(w) = (−1)i+1/5 and logJcuf(w) = ω +(−1)i+1/5. (18)
+3.3.2. Sectional hyperbolicity along C . We can write, using the product structure of C ,
+1 1
+for w ∈ C , w = (x,y,z) so that ϱ2 = x2 +∥y∥2 ≤ 4
+1 2
+ 
+−z/5 0 −x/5
+DY 2 (x,y,z) =  0 ω 0 ;
+6x/5 0 2z/5
+and so the subbundles E1 := R×0ℓ×R and E2 = 0×Rℓ×0 are Dϕ -invariant under the
+w w t
+flow ϕ of Y inside the subcylinder ϱ ≤ 4. While w and ϕ (w) are in this subcylinder,
+t 2 [0,t]
+for some t > 0, we have the following domination property
+(cid:0)
+∥Dϕ | E1∥ ≤ et < eωt = ∥ Dϕ | E2)−1∥;
+t w t w
+
+[PAGE 19]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 19
+as long as ω > 1. This ensures that the least expansion along any 2-subspace by Dϕ | Ec
+1 w
+at w = (x,y,z) ∈ C is achieved along the E1-subbundle, that is
+1 w
+(cid:13)
+(cid:13)∧2
+(cid:0)
+Dϕ | Ec
+(cid:1)−1(cid:13)
+(cid:13) =
+(cid:13)
+(cid:13)∧2
+(cid:0)
+Dϕ | E1
+(cid:1)−1(cid:13)
+(cid:13) =
+(cid:13)
+(cid:13)∧2
+(cid:0)
+Dϕ(cid:98) | Ec
+(cid:1)−1(cid:13)
+(cid:13);
+1 w 1 w 1 (x,z)
+where (ϕ(cid:98)) is the flow of the vector field Y from the previous subsection.
+t t∈R 1
+The symmetry of the trajectories in the (x,z) variables together with the above choice
+of ω, ensures that, for each trajectory crossing C , the portion of the trajectory covering
+1
+the region z < 0 contributes to the sum (14) by the same amount, but of opposite sign, as
+the portion of the same trajectory covering the region z > 0. Hence, we reobtain (14).
+3.3.3. Asymptotical sectional expansion. We observe that we do not necessarily have the
+Poincar´e map P coinciding with the original expanding map g, since now we do not have
+symmetry on the y variable, although the transition map from (x,y,−2) to (x,y¯,2) keeps
+the x-variable.
+By construction, the transition map expands the y-variable close to 0, but admits a
+contraction away from 0 due to the use of the bump function in the definition of Y .
+2
+Nevertheless, by Remark 3.8 the crossing time of the possible contracting region is at most
+2, the contraction rate is bounded; and we may assume the value of λ > 1 large enough
+0
+so that the transition map of the flow of the vector field G , obtained from Y by the same
+3 3
+procedure as (13), is still uniformly expanding. Therefore, we also keep (15) with λ(cid:98) > 1
+0
+in the place of λ .
+0
+Thus, the same argument from the previous Subsections 3.1.5 and 3.2.2 provides the
+wNU2SE property, and consequently wASH after Remark 1.7, on all trajectories not con-
+verging to a singularity, as in Remark 3.3.
+Thus, Λ becomes an wASH attractor with d = ℓ+2 for any fixed positive integer ℓ ≥ 1.
+cu
+Finally,wefrom(18)wehavecondition(A)ofTheoremA,andsowecanensureexistence
+and uniqueness of a physical/SRB measure for this flow.
+4. Construction of non-uniformly sectional expanding attractors
+We extend symmetrically the vector fields Y ,Y to three-dimensional versions first.
+0 1
+4.1. Higher co-dimensional NU2SE with non-sectional hyperbolic equilibria. We
+now assume that k = 2 and rotate the setup of Figure 1 around the vertical axis: we set
+for (ϱ,θ,z) ∈ [0,3]×[0,2π]×[−2,2]
+Y (ϱcosθ,ϱsinθ,z) := H′(ϱ,z)·(cosθ,sinθ,0)−H′(ϱ,z)·X;
+3 y x
+the corresponding symmetrized vector field from the plane hamiltonian vector field Y .
+0
+Remark 4.1 (consequences of symmetry). The symmetry ensures that Y also satisfies
+3
+Claim 3.1. Hence, the flow ϕ of G induces a transition map L from Σ∗ = (N\{p})×{0}
+t 3 0
+to Σ = N ×{1} which is the identity, as in Subsection 3.1.2.
+1
+Moreover, every vertical plane containing the z-axis, i.e, with equation ax+by = 0 for
+any pair (a,b) ̸= (0,0), is preserved by the flow along with its area.
+
+[PAGE 20]
+20 VITOR ARAUJO AND LUCIANA SALGADO
+4.1.1. Hyperbolic and non-sectional hyperbolic equilibria. We can write more explicitly for
+ϱ ≤ 2, since ϱ2 = x2 +y2
+ϱz (x,y,0) (cid:18) 3ϱ2 +z2 −1 (cid:19) (cid:18) xz yz 3x2 +3y2 +z2 −1 (cid:19)
+Y (x,y,z) = − · + 0,0, = − ,− ,
+3 (cid:112)
+5 x2 +y2 5 5 5 10
+and it is now easy to calculate
+ 
+−z/5 0 −x/5
+DY 3 (x,y,z) =  0 −z/5 −y/5 and div(Y 3 ) ≡ −z/5.
+3x/5 3y/5 z/5
+It iseasy to seethat equilibriaare given bythe pair σ = (0,0,(−1)i),i = 1,2, of hyperbolic
+i √
+saddles which are not sectionally hyperbolic; and ζ(α) := ( 3/3) · (cosα,sinα,0),α ∈
+[0,2π), a circle of elliptical fixed points.
+We attach Y to the suspension flow X as in (13) obtaining a (k +3)-dimensional flow
+3
+G (recall that here k = 2 and the stable direction is two-dimensional).
+3
+4.1.2. Asymptotic sectional expansion. From Remark 4.1 at any point w ∈ C there exists
+0
+a 2-plane whose area is preserved by Dϕ (w) = Df(w).
+t
+For a point w ∈ (U \ {p}) × {0} close to p, the time τ(w) needed to cross C can be
+estimated as τ(w) ≤ C·|logd(w,p)| for some constant C > 0, since p belongs to the stable
+manifold of the hyperbolic saddle equilibria σ . This ensures that τ is Leb-integrable.
+1
+The exterior product ∥ ∧2
+(cid:0)
+Dϕ | Ec
+(cid:1)−1
+∥ is bounded above by ∥Dϕ ∥2, and from the
+t w t
+Linear Variational Equation and the Gronwall’s Inequality ∥Dϕ (w )∥ ≤ et∥DY3∥, where
+t 0
+∥DY ∥ = sup ∥DG (w)∥ for any w ∈ C. Hence we get
+3 w∈C 3 0
+(cid:88)[τ(w)]
+∥DY ∥τ(w) ≥ ψcu(fi(w)). (19)
+3
+i=0
+Arguing as in Subsection 3.1.5, given w ∈ Σ∗ whose future trajectory visits C infinitely
+0
+many times, we consider the same sequences n < m < n of iterates marking the
+i i i+1
+crossings of C. From the above arguments, we keep (15) and use (19) to replace (14) by
+the following
+(cid:88)mi−1
+ψcu(fi(w)) ≤ ∥DY ∥·τ
+(cid:0)
+fniw
+(cid:1)
+. (20)
+3
+j=ni
+Now we can estimate
+(cid:88)ni+1−1
+ψcu(fi(w)) ≤ −logλ
+(cid:88)i
+(n −m )+∥DY ∥
+(cid:88)i
+(m −n )
+0 k+1 k 3 k k
+j=0 k=0 k=0
+= −logλ ·#{0 ≤ j < n : ϕj(w) ∈ Σ∗ \U}+∥DY ∥ (cid:88)i τ (cid:0) fn kw (cid:1) . (21)
+0 i+1 1 0 3
+k=0
+Since on M \C the time-1 map on Σ∗ coincides with P, then we can recount the iterates
+0
+of ϕj(w) through the iterates Pk(w): we set τ | ≡ 1 and ℓ(i) := i+ (cid:80)i (n −m )
+1 Σ∗ 0 \U k=0 k+1 k
+
+[PAGE 21]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 21
+the lap number, note that n = (cid:80)ℓ(i) τ(Pkw) and rewrite (21) as
+i+1 k=0
+−logλ ·#{0 ≤ k < ℓ(i) : Pk(w) ∈ Σ∗ \U}
+0 0
+(cid:88) (cid:0) (cid:1)
++∥DY ∥ {τ Pkw : 0 ≤ k < ℓ(i) : Pk(w) ∈ U}
+3
+(cid:88)ℓ(i) (cid:16) (cid:0) (cid:1) (cid:17)
+= −logλ 1 +∥DY ∥1 ·τ ◦Pj(w).
+0 Σ∗\U 3 U
+j=0 0
+Hence, for w ∈ (U \{p})×{0} we can write
+1
+ni
+(cid:88)
++1−1
+ψcu(fjw) ≤ − logλ 0 (cid:88)
+ℓ(i)
+(cid:0) 1 (cid:1) (Pkw)+ ∥DY 3 ∥ (cid:88)
+ℓ(i)
+(cid:0) τ1 (cid:1) (Pkw)
+Σ∗\U U
+n n 0 n
+i+1 i+1 i+1
+j=0 k=0 k=0
+ℓ(i) ℓ(i)
+= − ℓ(i)logλ 0 1 (cid:88)(cid:0) 1 (cid:1) (Pkw)+ ℓ(i)∥DY 3 ∥ 1 (cid:88)(cid:0) τ1 (cid:1) (Pkw), (22)
+Σ∗\U U
+n ℓ(i) 0 n ℓ(i)
+i+1 i+1
+k=0 k=0
+and by ergodicity of Leb with respect to P, since τ | ≡ 1 and
+Σ Σ∗\U
+0
+(cid:90)
+n 1 (cid:88)ℓ(i)
+i+1 = τ(Pkw) −−−−→ Leb(τ) = τ dLeb , Leb −a.e. w ∈ Σ∗; (23)
+ℓ(i) ℓ(i) k=0 i→+∞ Σ Σ 0
+we arrive at
+limsup
+1 (cid:88)ni+1−1
+ψcu(fjw) ≤ −
+log(λ
+0
+)
+(1−Leb (U))+
+∥DY
+3
+∥
+Leb (τ1 ).
+Σ Σ U
+i→∞ n i+1 j=0 Leb(τ) Leb(τ)
+(cid:82)
+Finally, since τ ∈ L1(Leb ) and U = B (p), we can make Leb (τ1 ) = τ dLeb as close
+Σ ε Σ U U Σ
+to zero as needed.
+Since trajectories eventually returning to a full Leb -measure subset of Σ∗ form a full
+Σ 0
+volume subset of the ambient manifold M, we can thus conclude NU2SE as long as U is
+small enough.
+4.1.3. Slow recurrence. To obtain a physical/SRB measure with full basin it is enough to
+obtain slow recurrence according to Theorem 1.6. We explore the invariance and ergodicity
+of Leb with respect to the Poincar´e first return map P, the integrability of the Poincar´e
+Σ
+first return time, together with the symmetry of the flow on the cylinder C.
+We use the equivalence between the SR condition (7) and its continuous version: on a
+positive volume subset of points, for every ε > 0, we can find r > 0 so that
+1 (cid:90) T
+(cid:0) (cid:1)
+limsup −logd ϕ (x),Sing (G) dt < ε; (24)
+T r t Λ
+T↗∞ 0
+see [8, Theorem C] for the proof of the stated equivalence.
+(cid:0) (cid:1)
+In what follows we write ∆ (x) := −logd ϕ (x),{σ ,σ } and consider trajectories
+r r t 1 2
+starting at a point x ∈ Σ∗ on a subset with full Leb -measure, and claim that we can find
+0 Σ
+a constant C > 0 such that for all small r > 0
+1 (cid:90) T (cid:90)
+(cid:0) (cid:1) (cid:0) (cid:1)
+limsup ∆ ϕ (x) dt ≤ C (log∥u∥ )2 −(logr)2 dλ (u); (25)
+r t 2 2
+T
+T↗∞ 0 ∥u∥2<r
+
+[PAGE 22]
+22 VITOR ARAUJO AND LUCIANA SALGADO
+where λ is the Lebesgue measure on R2. It is easy to see that the above expression tends
+2
+to zero when r → 0+, as we need.
+Reduction to plane dynamics. From Remark 4.1, each trajectory crossing C is contained in
+one vertical plane through the z-axis. We can assume, without loss of generality, that we
+are dealing with a flow like Y , whose trajectories are depicted in Figure 1, to estimate the
+0
+value of the integral in (24).
+Considering 0 < r ≪ 1, then trajectories outside of C do not contribute to the above
+integral — we consider only those entering C through a small neighborhood I = (−r,r)×
+0
+{−2} on Σ . We assume (without loss of generality) that from I to the ball B (σ )
+−2 0 r 1
+the flow is essentially tubular: starting at (x ,−2) we will arrive at B (σ ) with the first
+0 r 1
+coordinate still equal to x . Likewise, between B (σ ) and B (σ ) and from B (σ ) and
+0 r 1 r 2 r 2
+(x ,2) we assume that the flow is tubular.
+0
+From [25, Theorem 1.3] we can locally C1 linearize the flow around σ in the ball B (σ )
+1 r 1
+(reducing the value of r > 0 if needed): there exists a C1 diffeomorphism ζ : B (σ ) → R2
+r 1
+so that ζ(ϕ (w)) = eDtζ(w) for w ∈ B (σ ),t > 0 so that ϕ (w) ⊂ B (0) and D =
+t r 1 [0,t] r
+diag{1/5,−1/5}.
+Therefore, the distance d(ϕ (w),σ ) can be estimated by ∥etDζ(w)∥ in the Euclidean
+t 1 2
+norm, and so the integral in (24) for a trajectory starting at the boundary of B (σ ) can
+r 1
+be calculated, writing ζ(w) = (x ,r) with x ̸= 0
+0 0
+(cid:90) t 1 1 (cid:90) t 1 (cid:90) t
+− log∥etDζ(w)∥2dt = − log(e2s/5x2 +e−2s/5r2)ds ≤ − log(e2s/5x2)ds
+2 2 2 0 2 0
+0 0 0
+(cid:90) t
+= − (s/5+log|x |)ds = −t(t/10+log|x |).
+0 0
+0
+ThetrajectoryleavesB (σ )beforethetimet sothatet0/5|x | = r ⇐⇒ t = 5log(r/|x |).
+r 1 0 0 0 0
+Thus each trajectory crossing B (σ ) contributes to the integral in (24) by at most S =
+r 1
+(cid:0) (cid:1)
+−t (t /10+log|x |) = 5 (log|x |)2 −(logr)2 .
+0 0 0 2 0
+The second coordinate of ζ(ϕ (w)) at the exit from B (σ ) is e−t0/5r = x again. From
+t0 r 1 0
+B (σ )toB (σ )wecanlikewiseassumethattheflowistubular, andrepeatthecalculation
+r 1 r 2
+again when crossing B (σ ).
+r 2
+We thus obtain that at each crossing of C starting at (x ,−2) we arrive at (x ,2) after
+0 0
+a time τ(x ,−2) and
+0
+(cid:90) τ(x0,−2)
+(cid:0) (cid:1) (cid:0) (cid:1)
+∆ ϕ (w) dt ≤ C ·(2S) = 5C (log|x |)2 −(logr)2 (26)
+r t 0
+0
+for some constant C > 0.
+Back to the dynamics on M. We now consider a trajectory starting at Leb-generic point
+w ∈ Σ∗ and crossing C through I at times t < T < t so that Pknw = ϕ w ∈ I
+0 0 n n n+1 tn 0
+and T = t +τ(Pknw), where Pkiw are precisely those iterates which fall in I . At every
+n n 0
+visit to B (z) × 0 on N × {0} the expression |x | in the upper bound from (26) means
+r 0
+
+[PAGE 23]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 23
+d(Pknw,z). We can estimate as follows
+(cid:90) Tn
+(cid:0) (cid:1) (cid:88)n
+(cid:90) Ti
+(cid:0) (cid:1)
+∆ ϕ (w) dt = ∆ ϕ (w) dt
+r s r s
+i=1
+0 ti
+≤ 5C
+(cid:88)kn (cid:0)
+(logd(Piw,z))2 −(logr)2
+(cid:1)
+·1 (Piw).
+i=1
+Br(z)
+Thus, we can estimate the average as
+1 (cid:90) Tn ∆ (cid:0) ϕ (w) (cid:1) dt ≤ 5C ·k n · 1 (cid:88) kn (cid:0) (logd(Piw,z))2 −(logr)2 (cid:1) ·1 (Piw);
+T
+r s
+T k
+Br(z)
+n 0 n n
+i=1
+but we also have T = (cid:80)kn τ(Piw) (recall the definition of τ as the Poincar´e time associ-
+n i=0
+ated to the Poincar´e first return map) so that we can use the P-invariance and ergodicity
+of Leb to get
+Σ
+1 (cid:90) Tn
+(cid:0) (cid:1)
+5C (cid:90)
+(cid:0) (cid:1)
+limsup ∆ ϕ (w) dt ≤ (logd(w,z))2 −(logr)2 dLeb (w)
+r s Σ
+T Leb (τ)
+n→∞ n 0 Σ Br(z)
+(cid:90)
+5C
+(cid:0) (cid:1)
+= (log∥u∥ )2 −(logr)2 dλ (u),
+2 2
+Leb (τ)
+Σ u∈Br(0)⊂R2
+where λ is the Lebesgue area measure on the Euclidean plane.
+2
+Given any strictly increasing and unbounded positive real sequence (s ) , we have
+m m≥1
+the following two cases
+T < s < t : we get the bound
+nm m nm+1
+1 (cid:90) sm
+∆
+(cid:0)
+ϕ (w)
+(cid:1)
+dt =
+(cid:18) T
+nm
+(cid:19)
+·
+1 (cid:90) Tnm
+∆
+(cid:0)
+ϕ (w)
+(cid:1)
+dt ≤
+1 (cid:90) Tnm
+∆
+(cid:0)
+ϕ (w)
+(cid:1)
+dt;
+r t r t r t
+s s T T
+m 0 m nm 0 nm 0
+t ≤ s < T : we get the bound
+nm n nm
+1 (cid:90) sm
+∆
+(cid:0)
+ϕ (w)
+(cid:1)
+dt ≤
+(cid:18) T
+nm
+(cid:19)
+·
+1 (cid:90) Tnm
+∆
+(cid:0)
+ϕ (w)
+(cid:1)
+dt.
+r t r t
+s s T
+m 0 m nm 0
+Since T = t +τ(Pkmw) > s ≥ t then
+n n m m
+T t +τ(Pkmw) τ(Pkmw) τ(Pkmw)/k
+nm
+≤
+nm
+= 1+ = 1+
+m
+. (27)
+s t t 1 (cid:80)km−1τ(Piw)
+m nm nm
+km i=0
+For Leb -a.e. w, from P-invariance and ergodicity we have
+Σ
+1 k (cid:88)m−1 τ(Pkmw)
+τ(Piw) → Leb (τ) and → 0;
+Σ
+k k
+m m
+i=0
+so that (27) tends to 1 for large m. Altogether, this shows that
+1 (cid:90) sm
+(cid:0) (cid:1)
+1 (cid:90) Tn
+(cid:0) (cid:1)
+limsup ∆ ϕ (w) dt = limsup ∆ ϕ (w) dt;
+r t r s
+s T
+n→∞ m 0 n→∞ n 0
+completing the proof of (25).
+
+[PAGE 24]
+24 VITOR ARAUJO AND LUCIANA SALGADO
+4.2. Higher co-dimensional NU2SE with mixed sectional-hyperbolic equilibria.
+We repeat the construction starting with the vector field Y from Subsection 3.2, that is,
+2
+we consider
+Y (ϱcosθ,ϱsinθ,z) := H′(ϱ,z)·(cosθ,sinθ,0)−2·H′(ϱ,z)·X.
+4 y x
+We note that the action of the flow ϕ of Y on 2-planes is given by the additive compound
+t 4
+∧[2]DY : i.e. given that Dϕ (w) is the solution of the Linear Variational Equation on R3
+4 t
+Z′ = DY (ϕ (w))·Z, Z = I : R3 → R3;
+4 t 0 3
+then ∧2Dϕ (w) is the solution of
+t
+Z′ = ∧[2]DY (ϕ (w))·Z, Z = I : R3 → R3;
+4 t 0 3
+and we can use the following
+   
+a a a a +a a −a
+11 12 13 11 22 23 13
+A = a 21 a 22 a 23 =⇒ ∧[2]A =  a 32 a 11 +a 33 a 12 
+a a a −a a a +a
+31 32 33 31 21 22 33
+(see e.g. [24] or [12, 35] for short introductions, where ∧[2]A is written A[2]) so that for
+ϱ ≤ 2 we get div(Y ) ≡ 0 and
+4
+   
+−z/5 0 −x/5 −2z/5 −y/5 x/5
+DY 4 (x,y,z) =  0 −z/5 −y/5 & ∧[2] DY 4 (x,y,z) =  6y/5 z/5 0 .
+6x/5 6y/5 2z/5 −6x/5 0 z/5
+Therefore, the hyperbolic equilibra σ became sectional-hyperbolic
+1,2
+   
+−1/5 0 0 −2/5 0 0
+DY 4 (0,0,±1) = ± 0 −1/5 0  & ∧[2] DY 4 (0,0,±1) = ± 0 1/5 0 ;
+0 0 2/5 0 0 1/5
+with σ generalized Rovella-like and σ generalized Lorenz-like.
+1 2
+4.2.1. Asymptotical sectional-expansion. From the arguments of Subsection 3.2.1, since Y
+4
+is based on a symmetrization of Y , we recover Claim 3.1 so that the Poincar´e transition
+2
+map on Σ∗ is again the identity.
+0
+The upper bound from (19) is kept with ∥DY ∥ = sup ∥DG (w)∥ in the place of
+4 w∈C 4
+∥DY ∥; and so the same argument from Subsection 4.1.2 shows that the flow of G —
+3 4
+obtained from X by attaching Y as in (13) — satisfies NU2SE as long as U is small
+4
+enough.
+4.2.2. Slow recurrence to equilibria. The same argument of 4.1.3 applies here, with similar
+upper bound, to conclude the SR condition on a full volume subset of M. Again, from
+Theorem 1.6 we conclude that there exists a unique physical/SRB measure whose basin
+covers Leb-a.e. point of the ambient space.
+
+[PAGE 25]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 25
+5. Example of p-sectional expansion without asymptotic
+(p−1)-sectional-expansion
+We repeat the construction on Subsections 4.1 and 4.2 ensuring that trajectories spend
+a large enough time in the cylinder C. For this we attach either Y to the original laminar
+i
+flow as
+G(cid:99)(w,u) := ψ(u)·X +(1−ψ(u))ζ(u)·Y (w,u), (w,u) ∈ M , i = 3,4; (28)
+i i 0
+where ψ is the same as in (13), and ζ : R → [1−ζ ,1] is a C∞ function so that
+0
+ζ | ≡ 1 and ζ | ≡ 1−ζ
+(−∞,ε]∪[1−ε,+∞) [2ε,1−2ε] 0
+for some fixed 0 ≤ ζ < 1, reducing the speed of the vector field inside the cylinder.
+0
+As in the previous examples, the Poincar´e first return map of this vector field P : Σ∗ →
+0
+Σ coincides with F | .
+0 0 N\{p}
+5.1. Asymptotic 3-sectional expansion. Thesamesymmetryandfrequencyarguments
+from Subsection 3.2.2 shows that the vector field G(cid:99) obtained from Y following the attach-
+i i
+ing procedure (28) is 3-sectionally expanding, since div(Y ) corresponds to the rate of
+i
+change of volume along the 3-dimensional fiber Ec, for i = 3,4.
+Since the argument is valid for all trajectories in the attractor not converging to equi-
+libria, we obtain an asymptotic 3-sectional hyperbolic attractor.
+5.2. Absense of asymptotical (2-)sectional expansion.
+5.2.1. With non-sectional hyperbolic equilibria. For Y we can calculate for ϱ ≤ 2, and
+3
+assuming ζ = 0 for simplicity
+0
+ 
+−2z/5 −y/5 x/5
+∧[2]DY 3 (x,y,z) =  3y/5 0 0 . (29)
+−3x/5 0 0
+This operator has eigenvalues
+(cid:112) (cid:112)
+λ = (−z − z2 −3ϱ2)/5; λ = (−z + z2 −3ϱ2)/5 and λ = 0; (30)
+2 1 0
+and respective eigenvectors
+v = (ϱ2,5yλ ,−5xλ ); v = (ϱ2,5yλ ,−5xλ ) and v = (0,y,x). (31)
+2 1 1 1 2 2 0
+From the expressions (29), (30) and (31), we have the following cases for Y (recall that
+3
+ϱ2 = x2 +y2).
+For z > 0: if z2 ≥ 3ϱ2 we have λ ≤ −z/5 ≤ λ < 0; otherwise we get λ = λ ¯ ∈ C \ R
+2 1 2 1
+with ℜ(λ ) = ℜ(λ ) = −z/5 < 0.
+2 1
+Thus, at the region z > 0,ϱ ≤ 2 of C, there always is a 2-plane which is contracted by Dϕ
+t
+at a rate ≤ −z/5. Hence we can estimate
+∂ (cid:12) z
+σ(x,y,z) := log∥∧2
+(cid:0)
+Dϕ | Ec
+(cid:1)−1
+∥(cid:12) ≥ , z > 0. (32)
+∂t t (x,y,z) (cid:12) 5
+t=0
+
+[PAGE 26]
+26 VITOR ARAUJO AND LUCIANA SALGADO
+For z ≤ 0: from the preservation of area along the plane orthogonal do v , we obtain
+0
+σ(x,y,z) ≥ 0, z ≤ 0. (33)
+5.2.2. With mixed type sectional-hyperbolic equilibria. For Y , from Subsection 4.2, we cal-
+4
+culate the eigenvalues of ∧[2]DY (x,y,z) as follows
+4
+(cid:112) (cid:112)
+λ = (−z − 9z2 −24ϱ2)/10; λ = (−z + 9z2 −24ϱ2)/10 and λ = z/5;
+2 1 0
+with the respective eigenvectors
+v = (2ϱ2,y(10λ −2z),x(3z −10λ ); v = (2ϱ2,y(10λ −2z),x(2z −10λ ))
+2 1 1 1 2 2
+and v = (0,y,x). Analogously, we split in two cases.
+0
+For z > 0: if z2 ≥ (8/3)ϱ2 we have λ ≤ −z/10 < λ < 2z; otherwise we get λ = λ ¯ ∈
+2 1 2 1
+C\R with ℜ(λ ) = ℜ(λ ) = −z/10 < 0.
+2 1
+Thus, at the region z > 0,ϱ ≤ 2 of C, there always is a 2-plane which is contracted by Dϕ
+t
+at a rate ≤ −z/10. Hence we can estimate
+∂ z
+ς(x,y,z) := ψcu(x,y,z)| ≥ , z > 0. (34)
+∂t t=0 10
+For z ≤ 0: since λ = z/5, we again have a contracted 2-plane at a rate z/5; thus
+0
+z
+ς(x,y,z) ≥ − , z ≤ 0. (35)
+5
+5.2.3. Lower bound for sectional-expansion. Finally, from (32), (33), (34) and (35) we have
+log∥∧2
+(cid:0)
+Dϕ | Ec
+(cid:1)−1
+∥ ≥
+(cid:82)t
+ς(ϕ (w))ds and so for the vector field Z equal to either Y or
+t w 0 s 3
+Y we can write
+4
+∥DZ∥τ(w) ≥
+(cid:88)[τ(w)]
+ψcu(fiw) ≥ log∥∧2
+(cid:0)
+Dϕ | Ec
+(cid:1)−1
+∥
+τ(w) w
+i=0
+(cid:90) [τ(w)] (cid:90) [τ(w)] π (ϕ (w))
+3 s
+≥ ς(ϕ (w))ds ≥ ds = a(w)τ(w); (36)
+s
+5
+0 [τ(w)/2]
+where a(w) > 0 and π is the projection on the third coodinate in C ; and we have used
+3 0
+the symmetry of the flow inside the cylinder (so that ς(ϕ (w)) > 0 ⇐⇒ s > τ(w)/2 for
+s
+Y and we use a loose lower bound for Y ).
+3 4
+We can use (36) to replace (14) by the following
+∥DZ∥·τ
+(cid:0)
+fniw
+(cid:1)
+≥
+(cid:88)mi−1
+ψcu(fjw) ≥ a
+(cid:0)
+fniw
+(cid:1)
+·τ
+(cid:0)
+fniw
+(cid:1)
+. (37)
+j=ni
+We can also replace (15) by
+(cid:88)ni−1
+ψcu(fjw) ≥ −(n −m )logλ . (38)
+i i 1
+j=mi
+
+[PAGE 27]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 27
+5.2.4. Slowing the flow on C. Choosing 0 < ζ < 1 in the definition of Z, we change the
+0
+bound (36) on the rate of sectional expansion/contraction as follows.
+Since f : [τ(w)/2,τ(w)] → [0,2],t (cid:55)→ π (ϕ (w))/5 is smooth, bijective and strictly
+3 t
+monotonous, we can use its inverse h : [0,2] → [τ(w)/2,τ(w)] to change variables
+(cid:90) h(2) (cid:90) 2 (cid:90) 2 sds (cid:90) 2 ds
+f = (f ◦h)·h′ = = ;
+f′(h(s)) ∥Y (ϕ (w))∥
+h(0) 0 0 0 ℓ h(s)
+where we used that
+1 1
+f′(t) = Dπ (ϕ (w))·∂ (ϕ (w)) = π (ϕ (w))·∥Y (ϕ (w))∥ = f(t)·∥Y (ϕ (w))∥.
+3 t t t 3 t ℓ t ℓ t
+5 5
+Hence, the value of a(w), obtained for ζ = 0, is multiplied by (1−ζ )−1 when we pass to
+0 0
+some 0 < ζ < 1.
+0
+Thus, in (37), increasing the value of ζ ∈ (0,1) not only increases the value of τ(w) —
+0
+due to reduced speed of the flow on C — but introduces the factor (1−ζ )−1 in the lower
+0
+bound.
+5.2.5. Using the integrability of τ and ergodicity of P. Given w ∈ Σ∗ close to p whose
+0
+future trajectory visits C infinitely many times, there exist sequences n < m < n of
+i i i+1
+iterates so that n = 0 and, for j = n ,...,m −1, we have ϕj(w) ∈ C; and ϕj(w) ∈ M \C
+0 i i 1 1
+for j = m ,...,n −1.
+i i
+We can now estimate using the previous lower bounds, similarly to Subsection 4.1.2, for
+any q = 0,...,n −m −1 the sum
+(cid:80)mi+qψcu(fjw)
+is bounded from below by
+i+1 i j=0
+−logλ ·#{0 ≤ j < m +q : ϕj(w) ∈ Σ∗ \U}+ (cid:88)i a (cid:0) ϕn kw (cid:1) τ (cid:0) ϕn kw (cid:1)
+1 i 1 0 1 1
+k=0
+(cid:88)ℓ(i,q)(cid:16)
+(cid:0) (cid:1)
+(cid:17)
+= −logλ 1 +a·1 ·τ ◦Pj(w). (39)
+1 Σ∗\U U
+j=0 0
+where ℓ(i,q) = i+
+(cid:80)i−1(n
+−m )+q.
+k=0 k+1 k
+From the previous estimates (32), (33), (34) and (35), we can use 0 as a lower bound
+for the summands corresponding to the iterates j = n ,...,m −1, so that (39) with
+i+1 i+1
+q = n −m −1 still bounds
+(cid:80)ni+1+qψcu(fjw)
+from below, for q = 0,...,m −n −1.
+i+1 i j=0 i+1 i+1
+Thus, for any increasing integer sequence ω ↗ ∞, for each n ≥ 1 there exists i = i so
+n n
+that m ≤ ω < m and we can estimate
+i i i+1
+1
+ω (cid:88)n−1
+ψcu(fjw) ≥
+(cid:18)
+n i+1
+(cid:19)
+· 1
+ni
+(cid:88)
++1−1
+log∥∧2 (cid:0) Dϕ | Ec (cid:1)−1 ∥, (40)
+ω ω n 1 ϕjw
+n n i+1 1
+j=0 j=0
+since the difference between the two sums are the negative summands −logλ if ω <
+1 n
+n − 1; or non-negative summands otherwise. As for the quotient, either n > ω or
+i+1 i+1 n
+for Leb -a.e. w
+Σ
+(cid:32) (cid:33)−1
+n n τ(Pℓ(i)+1w)/ℓ(i)
+i+1 i+1
+≥ = 1+ −−−−→ 1,
+ω n n i+1 +τ(Pℓ(i)+1w) 1 (cid:80)ℓ(i) τ(Pkw) n→+∞
+ℓ(i) k=0
+
+[PAGE 28]
+28 VITOR ARAUJO AND LUCIANA SALGADO
+since we have 1τ ◦Pj → 0,Leb -a.e. together with (23).
+j Σ
+Therefore, it is enough to consider limits of the right hand side average in (40), which
+from (39) is bounded from below by
+ 
+ℓ(i) ℓ(i)
+lim − ℓ(i)logλ 1 1 (cid:88)(cid:0) 1
+Σ∗\U
+(cid:1) (Pkw)+ ℓ(i) 1 (cid:88)(cid:0) a·τ ·1
+U
+(cid:1) (Pkw)
+i→+∞ n i+1 ℓ(i) 0 n i+1 ℓ(i)
+k=0 k=0
+(cid:18) (cid:90) (cid:19)
+1
+= −logλ (1−Leb (U))+ a·τ dLeb ,
+1 Σ Σ
+η
+U
+where ℓ(i) = ℓ(i,n −m −1) (as in (22)) and we have used again (23).
+i+1 i
+Finally, from Subsection 5.2.4, we can choose 0 < ζ < 1 so that the last expression
+0
+between parenthesis becomes
+(cid:90)
+1
+−logλ (1−Leb (U))+ a·τ dLeb > 0
+1 Σ Σ
+1−ζ
+0 U
+This shows that the flow of Z does not satisfy NU2SE, as claimed.
+5.3. Higher co-dimensional versions. We can extend the previous construction to
+higher co-dimensions similarly to Subsection 3.3. We restart with consider k = ℓ + 2
+for any given fixed ℓ ≥ 1, and extend the vector fields Y ,i = 3,4 as follows
+i
+Y(cid:98)(ϱcosθ,ϱsinθ,w,z) := H′(ϱ,z)·(cosθ,sinθ,0,0)−H′(ϱ,z)·X;
+3 y x
+for ϱ ∈ [−3,3]×Bℓ×[−2,2], where Bℓ is the closed unit ball with radius 3 centered at the
+origin, similar to (17); and analogously
+Y(cid:98)(ϱcosθ,ϱsinθ,w,z) := H′(ϱ,z)·(cosθ,sinθ,0,0)−2·H′(ϱ,z)·X.
+4 y x
+It is easy to see that div(Y(cid:98)) = div(Y ) and
+i i
+∥∧k−1
+(cid:0)
+ϕ(cid:98)
+t
+|
+Ecu
+(cid:1)−1
+∥ = ∥∧k−2
+(cid:0)
+ϕ(cid:98)
+t
+|
+Ecu
+(cid:1)−1
+∥ = ··· = ∥∧2
+(cid:0)
+ϕ
+t
+|
+Ecu
+(cid:1)−1
+∥;
+w w w
+where ϕ(cid:98) is the flow of Y(cid:98),i = 3,4, and ϕ is the flow of Y ,i = 3,4.
+t i t i
+We can proceed with the same argument as in the previous subsections to obtain an
+attractor Λ on the manifold M with dimension k +2 = ℓ+3 and asymptotic k-sectional
+hyperbolic,togetherwithabsence of non-uniform p-sectional-expansion forall2 ≤ p ≤ k−1,
+on a full volume subset of the ambient manifold.
+References
+[1] D. V. Anosov and J. G. Sina˘ı. Certain smooth ergodic systems. Uspehi Mat. Nauk, 22(5 (137)):107–
+172, 1967. 1
+[2] V. Araujo. Finitely many physical measures for sectional-hyperbolic attracting sets and statistical
+stability. Ergodic Theory and Dynamical Systems, 41(9):2706–2733, 2021. 1, 1.9
+[3] V. Araujo, A. Castro, M. J. Pacifico, and V. Pinheiro. Multidimensional Rovella-like attractors. J.
+Differential Equations, 251(11):3163–3201, 2011. 1
+[4] V.AraujoandI.Melbourne.Existenceandsmoothnessofthestablefoliationforsectionalhyperbolic
+attractors. Bulletin of the London Mathematical Society, 49(2):351–367, 2017. 1.2
+
+[PAGE 29]
+PHYSICAL MEASURES FOR HIGH CO-DIMENSIONAL ASH 29
+[5] V. Araujo and M. J. Pacifico. Three-dimensional flows, volume 53 of Results in Mathematics and
+Related Areas. 3rd Series. A Series of Modern Surveys in Mathematics. Springer, Heidelberg, 2010. 1
+[6] V. Araujo, M. J. Pacifico, E. R. Pujals, and M. Viana. Singular-hyperbolic attractors are chaotic.
+Transactions of the A.M.S., 361(5):2431–2485, 2009. 1
+[7] V. Araujo and L. Salgado. Infinitesimal Lyapunov functions for singular flows. Mathematische
+Zeitschrift, 275(3-4):863–897, 2013. 1.1
+[8] V. Arau´jo, L. Salgado, and S. Sousa. Physical measures for mostly sectionally expanding flows. Pro-
+ceedings of the Edinburgh Mathematical Society, page 1–60, Nov. 2025. 1, 1.1.4, 1.2, 1.3, 1.4, 1.5, 1.6,
+1.7, 1.12, 2, 2, 4.1.3
+[9] C. Bonatti, A. Pumarin˜o, and M. Viana. Lorenz attractors with arbitrary expanding dimension. C.
+R. Acad. Sci. Paris S´er. I Math., 325(8):883–888, 1997. 1, 1.5.3
+[10] R. Bowen and D. Ruelle. The ergodic theory of Axiom A flows. Inventiones Mathematicae,
+29(3):181–202, Oct. 1975. 1
+[11] E.Catsigeras, M.Cerminara, andH.Enrich.ThePesinentropyformulaforC1 diffeomorphismswith
+dominated splitting. Ergodic Theory Dynam. Systems, 35(3):737–761, 2015. 2, 2.1
+[12] M. Fiedler. Additive compound matrices and an inequality for eigenvalues of symmetric stochastic
+matrices. Czechoslovak Mathematical Journal, 24(3):392–402, 1974. 4.2
+[13] T. Fisher and B. Hasselblatt. Hyperbolic Flows. European Mathematical Society Publishing House,
+Zuerich, Switzerland, 2019. 1.1.4
+[14] N. Gourmelon. Adapted metrics for dominated splittings. Ergodic Theory Dynam. Systems,
+27(6):1839–1849, 2007. 1.1.2
+[15] R. Labarca and M. J. Pacifico. Stability of singular horseshoes. Topology, 25:337–352, 1986. 1
+[16] F. Ledrappier and L.-S. Young. The metric entropy of diffeomorphisms: Part I: Characterization of
+measuressatisfyingPesin’sEntropyFormula.TheAnnalsofMathematics,122(3):509–539,Nov.1985.
+2
+[17] R.LeplaideurandD.Yang.SRBmeasureforhigherdimensionalsingularpartiallyhyperbolicattrac-
+tors. Annales de l’Institut Fourier, 67(2):2703–2717, 2017. 1
+[18] B. S. Martin and K. Vivas. Asymptotically sectional-hyperbolic attractors. Discrete and Continuous
+Dynamical Systems - A, 39(7):4057–4071, 2019. 1
+[19] B.S.Mart´ınandK.Vivas.TheRovellaattractorisasymptoticallysectional-hyperbolic.NonLinearity,
+33(6):3036–3049, may 2020. 1, 1.1.4
+[20] R. Metzger and C. Morales. Sectional-hyperbolic systems. Ergodic Theory and Dynamical System,
+28:1587–1597, 2008. 1
+[21] C. A. Morales and B. S. Martin. Contracting singular horseshoe. Nonlinearity, 30(11):4208–4219, oct
+2017. 1
+[22] C.A.Morales,M.J.Pacifico,andE.R.Pujals.Singularhyperbolicsystems.Proc. Amer. Math. Soc.,
+127(11):3393–3401, 1999. 1
+[23] C.A.Morales,M.J.Pacifico,andE.R.Pujals.Robusttransitivesingularsetsfor3-flowsarepartially
+hyperbolic attractors or repellers. Ann. of Math. (2), 160(2):375–432, 2004. 1, 1.1.4
+[24] J. S. Muldowney. Compound matrices and ordinary differential equations. Rocky Mountain Journal
+of Mathematics, 20(4):857–872, Dec. 1990. 4.2
+[25] S. Newhouse. On a differentiable linearization theorem of Philip Hartman. In K. A., Y. Pesin, and
+F. Hertz, editors, Modern Theory of Dynamical Systems: A Tribute to Dmitry Victorovich Anosov,
+volume 692 of Contemporary Mathematics, pages 209–262. Americam Mathematical Society, New
+York, 2017. 4.1.3
+[26] S. B. Ovadia and D. Burguet. Generalized u-gibbs measures for c∞ diffeomorphisms. Preprint arXiv,
+2506.18238, 2025. 1.6
+[27] J. Palis and W. de Melo. Geometric Theory of Dynamical Systems. Springer Verlag, 1982. 1.1.4
+[28] Y. B. Pesin. Characteristic Lyapunov exponents and Smooth Ergodic Theory. Russian Mathematical
+Surveys, 32(4):55–114, Aug. 1977. 2
+
+[PAGE 30]
+30 VITOR ARAUJO AND LUCIANA SALGADO
+[29] A. Rovella. The dynamics of perturbations of the contracting Lorenz attractor. Bull. Braz. Math.
+Soc., 24(2):233–259, 1993. 1, 1.5.2
+[30] L. Salgado. Singular hyperbolicity and sectional Lyapunov exponents of various orders. Proceedings
+of the American Mathematical Society, 147(2):735–749, 2019. 1
+[31] Y.G.Sinai.Gibbsmeasuresinergodictheory.RussianMathematicalSurveys,27(4):21–69,Aug.1972.
+1
+[32] S. Smale. Differentiable dynamical systems. Bull. Am. Math. Soc., 73:747–817, 1967. 1
+[33] W. Tucker. The Lorenz attractor exists. C. R. Acad. Sci. Paris, 328, S´erie I:1197–1202, 1999. 1
+[34] D. V. Turaev and L. P. Shil’nikov. An example of a wild strange attractor. Mat. Sb., 189(2):137–160,
+1998. 1.6
+[35] Y.ZhangandB.Zheng.Thestabilitycriteriawithcompoundmatrices.AbstractandAppliedAnalysis,
+2013:1–5, 2013. 4.2
+(V.A.) Instituto de Matema´tica e Estat´ıstica, Universidade Federal da Bahia, Av. Mil-
+ton Santos s/n, 40170-110 Salvador, Brazil.
+Email address: vitor.araujo.im.ufba@gmail.com, vitor.d.araujo@ufba.br
+URL: https:///sites.google.com/view/vitor-araujo-ime-ufba
+(L.S.)Universidade Federal do Rio de Janeiro, Instituto de Matema´tica, Avenida Athos
+da Silveira Ramos 149 Cidade Universita´ria, P.O. Box 68530, 21941-909 Rio de Janeiro-RJ-
+Brazil
+Email address: lsalgado@im.ufjr.br, lucianasalgado@ufrj.br
+URL: http://www.im.ufrj.br/~lsalgado

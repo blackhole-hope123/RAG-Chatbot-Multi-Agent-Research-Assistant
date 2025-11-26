@@ -1,0 +1,355 @@
+[PAGE 1]
+On perturbations of the DN map of a disk causing
+changes of surface topology
+∗†‡§
+D.V. Korikov
+November 25, 2025
+Abstract
+We establish the degeneration of the Schottky double of a genus 1 Riemann surface
+with boundary as its DN map tends to the DN map of the unit disk.
+Let (M,g) be a smooth orientable surface with boundary T (the unit circle) and the
+smooth metric g. Introduce the DN map of (M,g) by Λ : f (cid:55)→ ∂ uf, where uf is a harmonic
+ν
+extension of f ∈ C∞(T;C) into (M,g) and ν denotes the unit outvard normal on T = ∂M.
+As is well-known [9], the DN map Λ determines (M,g) up to a conformal diffeomorphism
+that does not move the points of Γ.
+It has recently been proved that the conformal class of a surface depends continuously
+(with respect to a Teichmu¨ller metric) on its DN map provided that the surface topology is
+fixed[2,7]. Atthesametime, thesurfacetopologyitselfisunstableundersmallperturbations
+of the DN map [6]. An example is a disk M with a small handle glued in: as the handle size
+tends to 0, the DN map of M tends (in the space B := B(H1(T;C);L (T;C))) to the DN
+2
+map |∂ | (φ = argz) of the (unperturbed) disk D := {z ∈ C | |z| ≤ 1}.
+φ
+Based on the above example, one can suppose that in general case the topological defects
+(say, extra handles) of the perturbed surface are separated from its near-boundary part by
+short closed geodesics as Λ becomes close to |∂ | (thereby the surface genus “observed from
+φ
+the boundary” is effectively lowered). However, any curve on M can be inflated, without
+change of its DN map, by multiplying the metric by a conformal factor. Thus, the above
+hypotesis makes sense only for some canonical representative of the conformal class of metrics
+on M. It is natural to chose, as such representative, the metric of constant curvature −1
+such that the boundary ∂M = T is geodesic in this metric.
+Such metric is constructed as follows. Recall that a conformal class of metrics and a
+choice of orientation on M determine a complex structure on it (a biholomorphic sub-atlas
+of the smooth atlas on M such that ⋆dz = −idz holds in any holomorphic coordinates z,
+where ⋆ is the Hodge star operator associated with the metric and the orientation on M).
+∗PDMI RAS
+†ITMO University
+‡e-mail: thecakeisalie@list.ru, ORCID:0000-0002-3212-5874
+§This work was supported by the Ministry of Science and Higher Education of the Russian Federation
+(agreement075-15-2025-344dated29/04/2025forSaintPetersburgLeonhardEulerInternationalMathemat-
+ical Institute at PDMI RAS).
+1
+5202
+voN
+22
+]hp-htam[
+1v97181.1152:viXra
+
+[PAGE 2]
+IntroducetheSchottkydoubleX ofM obtainedbygluingtwocopiesM×{±}ofM (endowed
+with opposite orientations) along their boundaries. Then X is a Riemann surface without
+boundary endowed with the anti-holomorphic involution τ : (x,±) (cid:55)→ (x,∓) (x ∈ M) and
+M can be embedded smoothly into X by identifying it with one of its copy M × {+}. If
+gen(M) > 0, then X admits a unique conformal metric h = ρ|dz|2 of the Gaussian curvature
+−1 (a hyperbolic metric); thus, the involution τ is an isometry on (X,h). Since the boundary
+∂M (embedded into X) coincides with the set of fixed points of the isometric map τ, ∂M
+becomes a geodesic curve on (X,h) after suitable smooth reparametrization.
+Denote by l (M) the length of the shortest closed geodesic curve on (M,h). In this note,
+1
+we prove the following statement.
+Proposition 0.1. Let gen(M) = 1. Then l (X) → 0 as Λ → |∂ | in B.
+1 φ
+Proof. 1) Introduce the Hilbert transform
+H = −Λ−1∂
+φ
+of M. Recall that any DN map Λ is an order one pseudo-differental operator coinciding
+|∂ | up to a smoothing operator [10]. In addition, it is unbounded self-adjoint operator
+φ
+in L (T;C). Then H is a bounded operator in L (T;C) and iH is a bounded self-adjoint
+2 2
+operator on the space H1/2(T;C)/C endowed with the inner product
+(·,·) := (Λ1/2·,Λ1/2·) .
+Λ L2(T;C)
+The spectrum of H is described in Lemma 2.1, [8], see also Lemma 1, [1]. The essential
+spectrum of H consists of two eigenvalues −i, +i of infinite multiplicity; the corresponding
+eigenspaces consist of the boundary traces of holomorphic/anti-holomorphic functions on M,
+respectively. The discrete spectrum spectrum of H consists of zero (KerH = C) and two
+simple eigenvalues ±iµ (µ ∈ (0,1)). Let (iµ,η) and (−iµ,η) be the eigenpairs of H, where
+k
+η, η are normalized with respect to the inner product (·,·) ; since H2 + I is a smoothing
+Λ
+operator, we have η ∈ C∞(T;C). The convergence Λ → |∂ | in B implies
+φ
+H → H in B(L (T;C);L (T;C)),
+0 2 2
+where
+H := −|∂ |−1∂
+0 φ φ
+is the Hilbert transform of D (the spectrum of H is {0,i,−i}). Hence one has λ → ±i and
+±1
+µ → 1.
+2) Introduce the space D = {υ ∈ Ω1(M;R) | dυ = 0, δυ = 0 in M, υ(∂ ) = 0 on ∂M}
+φ
+of harmonic differentials on M normal to ∂M. There is the following connection between
+elements of D and the space H0 (X;K) := {w ∈ H0(X;K) | τ∗w = w} of symmetric
+sym
+Abelian differentials on the double X (see Lemma 2.2, [8]): υ is an element of D if and only
+if w := (i−⋆)υ can be extended to the Abelian differential on X by the symmetry τ∗w =
+w. Since H0(X;K) = H0 (X;K) + iH0 (X;K), we have dim D = dim H0 (X;K) =
+sym sym R R sym
+dim H0(X;K) = gen(X) = 2.
+C
+Let f ∈ C∞(T;C). Then the Hodge orthogonal decomposition
+⋆duf = duh −⋆υ (1)
+2
+
+[PAGE 3]
+is valid, where h ∈ C∞(T;C) and υ ∈ D. Restricting the last equality to the boundary, one
+obtains
+Λf = ∂ h−υ(ν), −∂ f = Λh.
+φ φ
+Integrating these equations, one arrives at
+h = Hf, υ(ν) = −[∂ Λ−1∂ +Λ]f = −Λ(H2 +I)f. (2)
+φ φ
+Since Ran(H2 +I) = {c η +c η +c | c ∈ C}, one can assume that
+1 2 3 1,2,3
+f = cη +cη, (3)
+where c ∈ C. Since dim D = RanΛ(H2 +I) = 2, each boundary trace υ(ν) of υ ∈ D admit
+R
+representation (2), (3).
+Let ⋆duf′ = duh′ − ⋆υ′ be another Hodge decomposition, where f′ = c′η + c′η, h′ ∈
+C∞(T;C), and υ′ ∈ D. In view of (1), one has
+(f,f′) = (Λf,f′) = (duf,duf′) = (⋆duf,⋆duf′) =
+Λ L2(T;C) L2(M,T∗M) L2(M,T∗M)
+= (duh,duh′) +(⋆υ,⋆υ′) = (h,h′) +(ν,ν′) =
+L2(M,T∗M) L2(M,T∗M) Λ L2(M,T∗M)
+= (Hf,Hf′) +(ν,ν′) = −(H2f,f′) +(ν,ν′)
+Λ L2(M,T∗M) Λ L2(M,T∗M)
+and
+(⋆υ,υ′) = (duh −⋆duf,ν′) = (duh,υ′) −0 =
+L2(M,T∗M) L2(M,T∗M) L2(M,T∗M)
+(cid:90) (cid:90) (cid:90)
+= duh ∧⋆υ′ = [d⋆ν′ = 0] = d(uh ∧⋆υ′) = h⋆υ′ =
+M M ∂M
+= (h,υ′(ν)) = (−Hf,−Λ(H2 +I)f′) = (Hf,(H2 +I)f′) .
+L2(T;C) L2(T;C) Λ
+Thus, the inner products between elements of D, ⋆D on M are expressed in terms of their
+boundary data as
+(ν,ν′) = ((H2 +I)f,f′) = 2(1−µ2)ℜ(cc′),
+L2(M,T∗M) Λ
+(4)
+(⋆ν,ν′) = (Hf,(H2 +I)f′) = 2(µ2 −1)µℑ(cc′).
+L2(M,T∗M) Λ
+Next, let us choose the canonical homology basis on the double X as follows
+a ,a := τ ◦a ,b ,b := −τ ◦b , (5)
++ − + + − +
+where the curves representing the cycles a ,b belong to M ⊂ X. We introduce the dual
++ +
+basis υ ,υ in D obeying the conditions
+a b
+(cid:90)
+υ = δ , (q,e = a,b)
+e qe
+q+
+and represent their boundary data as
+(cid:2) (cid:3)
+υ (ν) := −Λ(H2 +I) c η +c η (• = a,b).
+• • •
+3
+
+[PAGE 4]
+Introduce the auxiliary period matrix B with entries
+(cid:90)
+B = ⋆υ (q,e = a,b).
+qe e
+q+
+Then the Riemann bilinear relations
+(cid:90) (cid:90) (cid:90) (cid:90) (cid:90)
+ζ ∧η = ζ η − ζ η
+M a+ b+ b+ a+
+(where ζ or η is normal to ∂M) and formulas (4) imply
+1 = (⋆υ ,υ ) = 2µ(µ2 −1)ℑ(c c ),
+a b L2(M,T∗M) a b
+B = −B = (υ ,υ ) = 2(1−µ2)ℜ(c c ),
+bb aa a b L2(M,T∗M) a b
+(6)
+B = −∥υ ∥2 = −2(1−µ2)|c |2,
+ab b L2(M,T∗M) b
+B = ∥υ ∥2 = 2(1−µ2)|c |2.
+ba a L2(M,T∗M) a
+In particular, one has
+detB = µ−2.
+3) Since homology basis (5) is symmetric with respect to the involution τ, the dual basis
+in H0(X;K) is of the form (ω,ω† := τ∗ω), where
+(cid:90)
+ω = δ . (7)
+±′,+
+a ±′
+Let us represent ω in the form
+ω = e w +e w ,
+a a b b
+where e ,e ∈ C and the Abelian differentials w (• = a,b) are obtained by the extension of
+a b •
+(i−⋆)υ by symmetry τ∗w = w. From (6), (5) and the obvious equality
+•
+(cid:90) (cid:90)
+ω† = ω,
+l◦τ l
+it follows that
+(cid:90) (cid:90) (cid:90) (cid:90)
+ω = −B ±i, ω = ∓B , ω = −B , ω = ∓B +i. (8)
+a aa a ba b ab b bb
+a± b± a± b±
+The coefficients
+1 iB −1
+11
+e = , e = (9)
+a b
+2i 2B
+12
+are founded from (7) and (8). The b-period matrix
+(cid:32) (cid:82) ω (cid:82) ω (cid:33) (cid:18) γ +iδ iβ (cid:19)
+B = (cid:82) b+ (cid:82) b− =
+ω† ω† iβ −γ +iδ
+b+ b−
+4
+
+[PAGE 5]
+of X (equipped with homology basis (5)) is founded from (9) and (8),
+(cid:32) (cid:33)
+(µ2 +1)i 1 µ2−1 B (cid:18) 1 0 (cid:19)
+B = − µ2+1 + bb . (10)
+2µ2B µ2−1 1 µ2B 0 −1
+ab µ2+1 ab
+If the homology basis on X is not specified, then the b-period matrix B of X is determined up
+tothemodularactionofthegroupSp(4;Z). IfthehomologybasisonX isconstrainedonlyby
+symmetry condition (5), then B is determined up to the modular action of a certain subgroup
+G ⊂ Sp(4;Z) described in §5, [5] (see also [12]). In Theorem 5.2, [5], the fundamental
+2,1
+domain of G in the Siegel upper half-space H is described1; this domain is given by
+2,1 2
+γ ∈ [0,1/2], δ2 ≥ 1−γ2 +β2(≥ 3/4), δ2 > β2. (11)
+Thus, one can always chose symmetric basis (5) is such a way that B belongs to set (11).
+Then the numbers B and B /B are bounded as Λ → |∂ |.
+ab bb ab φ
+4) Recall that any genus 2 Riemann surface X is hyperelliptic, i.e., it is biholomoprhic to
+a surface in C2 given by the equation
+y2 = P(x) = x(x−1)(x−λ)(x−µ)(x−ν), (12)
+where P has no multiple roots. The values of λ,µ,ν are related to the theta constants
+e := ϑ (cid:2) ⃗a (cid:3) (0|B) = (cid:88) exp (cid:16) πi(⃗n+⃗a)tB(⃗n+⃗a)+2πi(⃗n+⃗a)t⃗ b (cid:17) (a ,b = 0, 1 )
+2a1,2a2,2b1,2b2 ⃗b i j 2
+⃗n∈Z2
+(13)
+of X via the formulas [4, 13]:
+(cid:16)e e (cid:17)2 (cid:16)e e (cid:17)2 (cid:16)e e (cid:17)2
+0000 0010 0010 1100 0000 1100
+λ = , µ = , ν = .
+e e e e e e
+0011 0001 0001 1111 0011 1111
+Now we assume that the surfaces, their DN-maps etc., depend on the parameter r ∈ N and
+Λ → |∂ | as r → ∞. Then there are the following two cases.
+r φ
+i) The set {B } is bounded as Λ → |∂ |. By passing to a sub-sequence, one can assume
+r r φ
+that B → B as r → ∞. Then formulas (10) and the convergence µ → 1 imply that
+r ∞
+B = diag(B ,B ) is diagonal. Note that
+∞ 1 2
+ϑ (cid:2) ⃗a (cid:3) (0|diag(B ,B )) = ϑ[a1](0|B )θ[a2](0|B )
+⃗b 1 2 b1 1 b2 2
+and θ[a ;b ](0|B ) = 0 if and only if a = b = 1/2. Due to these facts, one has
+1 1 1 1 1
+µ,ν → ∞ as B → B . So, the (hyperelliptic) surface X degenerates as r → +∞.
+∞ r
+1The symmetric homology basis
+a ,a′ :=−τ ◦a ,b ,b′ :=τ ◦b
++ − + + − +
+usedin[5]slightlydiffersfromoursbutfundamentaldomainremainsthesame. Indeed,theb-periodmatrices
+B and B′ corresponding to these homology bases, differ only by the sign change for the off-diagonal entries
+β (cid:55)→−β. Thus B belong to domain (11) if and only if so does B′.
+5
+
+[PAGE 6]
+ii) By passing to a sub-sequence, one can assume that (ℑB)−1 → 0 as r → +∞. Then
+(13) implies that e → δ δ whence λ → 1.
+2a1,2a2,2b1,2b2 a1,0 a2,0
+It is worth noting that the asymptotics of the b-period matrix for families of degenerat-
+ing surfaces were described in Corollaries 3.2 and 3.8, [15]; it has been shown that case i)
+corresponds to the pinching of the surface along a homologically trivial cycle while case ii)
+corresponds to the pinching along a homologically nontrivial one.
+Since in both cases the surface X (represented by curve (12)) degenerates, the set {[X ]}
+r r r
+of conformal classes of X cannot be contained in any compact set of the moduli space M .
+r 2
+5) If l (X) → 0 does not hold, then there is the sub-sequence {X } such that l (X ) ≥
+1 r r 1 r
+ϵ > 0 for some ϵ. Due to the Mumford compactness theorem [11], any set K = {[X] ∈
+ϵ
+M | l (X) ≥ ϵ} (ϵ > 0) is compact M . However, since Λ → |∂ | as r → ∞, the above
+2 1 2 r φ
+reasoning shows that {X } cannot be contained in any K . This contradiction completes
+r r ϵ
+the proof of the convergence l (X) → 0 as Λ → |∂ |.
+1 φ
+Figure 1: Different types of degeneration of (X,h).
+To exemplify the statement of Proposition 0.1, let us consider the case in which a small
+closed geodesic curve is the boundary ∂M ⊂ X itself (see fig. 1, a)), i.e. l(∂M) → 0, where
+l(·) denotes the hyperbolic length of the curve on X. According to the collar lemma (see
+Lemma 13.6, [3] and the proof of Corollary 4.4, [14]), there is the metric neighborhood
+{x ∈ X | dist (x,∂M) ≤ L}
+h
+biholomorphic to an annulus {z ∈ C | log|z| ∈ (−r,r)}, where
+(cid:16) 1 (cid:17) π2
+L := sinh−1 ∼ −log(l(∂M)), r = .
+sinh(l(∂M)/2) l(∂M)
+6
+
+[PAGE 7]
+Then M is biholomorphic to a surface obtained by removing the set
+|z| ≤ e−r = e−π2/l(∂M)
+from the unit disk D and then attaching a surface with a handle to the boundary |z| = e−r.
+The surface families degenerating in this way were constructed in [6].
+References
+[1] M.I. Belishev. The Calderon problem for two-dimensional manifolds by the BC-method.
+SIAM Journal of Mathematical Analysis, 35(1), 172–182 (2003). https://doi.org/10.
+1137/S0036141002413919
+[2] M.I. Belishev, D.V. Korikov. Stability of Determination of Riemann Surface from its
+Dirichlet-to-Neumann Map in Terms of Teichmu¨ller Distance. SIAM Journal on Math-
+ematical Analysis, 55(6), 7426–7448 (2023).
+[3] B.Farb, D.Margalit.Aprimeronmappingclassgroups.PrincetonMathematicalSeries,
+vol. 49, Princeton University Press, Princeton, NJ (2012).
+[4] P. Gaudry. Fast genus 2 arithmetic based on Theta functions. J. Math. Crypt. 1(3),
+243–265 (2007). https://doi.org/10.1515/JMC.2007.012
+[5] P. Giavedoni. Period Matrices of Real Riemann Surfaces and Fundamental Domains.
+SIGMA 9(062) 25 p. (2013). https://doi.org/10.3842/SIGMA.2013.062
+[6] D.V.Korikov.OnthetopologyofsurfaceswithacommonboundaryandcloseDN-maps.
+Zapiski Nauchnykh Seminarov POMI, 506, 57–66 (2021).
+[7] D.V. Korikov. Stability Estimates in Determination of Non-orientable Surface from Its
+Dirichlet-to-Neumann Map. Complex Anal. Oper. Theory 18, 29 (2024). https://doi.
+org/10.1007/s11785-023-01475-0
+[8] D.V. Korikov. Determination of period matrix of double of surface with boundary via
+its DN map. Canadian Journal of Mathematics, 24 p. (2025). http://dx.doi.org/10.
+4153/S0008414X25000264
+[9] M. Lassas, G. Uhlmann. On determining a Riemannian manifold from the Dirichlet-to-
+Neumann map. Ann. Scient. Ec. Norm. Sup., 34(5), 771–787 (2001).
+[10] Lee, J.M., Uhlmann, G.: Determining anisotropic real-analytic conductivities by bound-
+ary measurements. Comm. Pure Appl. Math., 42, 1097–1112 (1989).
+[11] D. Mumford. A Remark on Mahler’s Compactness Theorem. Proceedings of the Ameri-
+can Mathematical Society, 28(1), 289–294 (1971). https://doi.org/10.2307/2037802
+[12] R. Silhol. Real algebraic surfaces, Lecture Notes in Mathematics, Vol. 1392, Springer-
+Verlag, Berlin, 1989
+7
+
+[PAGE 8]
+[13] P. van Wamelen. Equations for the Jacobian of a hyperelliptic curve. Transactions of
+the AMS, 350, 3083–3106 (1998).
+[14] Y. Wang, Y. Xue. The Brownian loop measure on Riemann surfaces and applications
+to length spectra. Communications on Pure and Applied Mathematics, vol. 78, no 11
+(2025). https://doi.org/10.1002/cpa.70003
+[15] J. Fay. Theta Functions on Riemann Surfaces. Lecture Notes in Mathematics, 352,
+Springer Berlin, Heidelberg, 138 p.(1973). https://doi.org/10.1007/BFb0060090
+Keywords: electric impedance tomography, DN maps, surface degeneration.
+MSC: Primary: 35R30, 46J20; Secondary: 46J15, 30F15.
+8

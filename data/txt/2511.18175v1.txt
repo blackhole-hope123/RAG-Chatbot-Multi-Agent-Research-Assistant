@@ -1,0 +1,1961 @@
+[PAGE 1]
+Fredholm operators on abelian phase spaces
+Robert Fulsche and Raffael Hagger
+Abstract
+We study compactness and the Fredholm property for linear operators on coorbit
+spaces over locally compact abelian phase spaces. In contrast to previous works, we
+do not impose any countability assumptions on the underlying groups. Our results are
+achieved by merging tools from the theory of band-dominated operators with methods of
+quantum harmonic analysis, thereby achieving new results in both areas.
+AMS subject classification: Primary: 47B90; Secondary: 47A53, 47L80, 22D10,
+43A70, 47L10, 47B07
+Keywords: Fredholm, abelian phase spaces, locally compact abelian groups, compact-
+ness, quantum harmonic analysis, band-dominated operators
+1 Introduction
+Operator theory on function spaces over topological groups is a topic of everlasting interest
+as it reveals connections between the analytical, geometrical and algebraical properties of the
+underlying structures. Some of the first operators to study are the compact operators. As a
+rule of thumb, a compact operator vanishes at the boundary of the domain in a sense that
+can be made precise with the help of limit operators. The converse is only true if one assumes
+the membership in an appropriate algebra as well as some geometric properties of the domain
+close to the boundary. The next step is to study Fredholm operators, that is, those operators
+thatareinvertiblemodulocompactoperators. TheexpectedresultisthatFredholmoperators
+are invertible at the boundary, in analogy to what happens for compact operators. This is
+true most of the time, but usually turns out to be much harder to prove.
+Let us briefly recall a few results in this direction. The most classical example is the ℓp-
+sequencespaceoverZ. Inthiscaseeveryoperatorcanbedepictedasaninfinitematrixandone
+can show quite easily that an operator is compact if and only if it is band-dominated (that is,
+canbeapproximatedbybandmatrices)anditsdiagonalsvanishatinfinity. Thecorresponding
+characterization of Fredholm operators reads as follows: A band-dominated operator on ℓp(Z)
+isFredholmifandonlyifitallofitslimitoperatorsareinvertible. Again,theselimitoperators
+areawaytodescribehowanoperatorbehavesatinfinity. Thelatterresulthasbeenshownby
+LindnerandSeidel[21]onlyin2014, hintingatthefactthatthisproblemismuchharderthan
+the compactness result. Only three years later, this characterization of Fredholm operators
+wasgeneralizedtodiscretemetricspaceswithcertainpropertiesinvolvingthegrowthtowards
+its boundary, revealing the geometric nature of the result [28]. More recently, the theory of
+limitoperatorshasalsobeenexpandedinaslightlydifferentdirection,forexampletoBergman
+[14, 15] and Fock spaces [10]. Again, the algebra of band-dominated operators appears quite
+1
+5202
+voN
+22
+]AF.htam[
+1v57181.1152:viXra
+
+[PAGE 2]
+naturally in the form of the Toeplitz algebra [16]. As the latest development in this area, it
+was demonstrated in [18] that this toolkit can be used in a rather general setting of metric
+measure spaces, generalizing most of the previously known results.
+Onecouldthinkthatthiswouldbetheendofthestory. Inmanysituations,alsoforlocally
+compact abelian groups, the tools from [18] apply to obtain characterizations of compactness
+and Fredholm properties for linear operators on function spaces over the underlying group.
+Nevertheless, there is a major flaw in the picture here: The method in [18] assumes the
+compactness of certain projections. If the underlying space is not discrete, this restricts the
+applicability to “nice” subspaces such as the Bergman and Fock spaces mentioned above. It
+does, however, not characterize the compact operators on L2(R), for instance. Moreover, [18]
+assumesthattheunderlyingspaceisproperlymetrizable,rulingoutanylcagroupwhichisnot
+second countable. For example, something like the real numbers with the discrete topology
+cannot be considered.
+For lca groups our recent paper [12] gave some hints at a solution to these problems.
+As a result, a characterization of compact operators that resembles the one for sequence
+spaces was obtained there. In this paper we now focus on the Fredholm property. The key
+is to identify the right algebra to apply the methods from band-dominated operator theory.
+It turns out that this algebra appears very naturally in the context of quantum harmonic
+analysis. Therefore, this paper is not just a technical extension of [18] to the case of non-
+second countable lca groups. Instead, we combine the methods of band-dominated operators
+discussed in [18] with tools from quantum harmonic analysis, which themselves have been
+proven to be very useful in operator theory in the last few years; see [4, 7, 9, 11, 13, 19, 22]
+just to name a few recent publications.
+Let us now turn to the scope of the present work. Our setting is that of an abelian phase
+space, by which we mean a locally compact abelian group Ξ endowed with a multiplier m
+that induces a certain symplectic self-duality of the group Ξ with its Pontryagin dual Ξ(cid:98). This
+setup is described more precisely in the main body of the text. The leading example of such a
+phase space is the situation where G is an lca group, Ξ = G×G(cid:98) and m((x,ξ),(y,η)) = ξ(y).
+However, it has been shown that there are indeed other more exotic examples of groups that
+fall into this framework [25]. Within this setting of an abelian phase space, the results of
+Baggett and Kleppner [1] (extending the classical Stone-von Neumann theorem) show that
+there exists a unique irreducible projective representation of Ξ with multiplier m. The spaces
+we consider are then exactly the p-Coorbit spaces of this representation. For simplicity, we
+restrict ourselves to the reflexive situation 1 < p < ∞ in this paper. In the standard setting
+Ξ = G×G(cid:98), these Coorbit spaces precisely agree with the modulation spaces Mp(G).
+A key object in our studies is the algebra Cp, consisting of bounded operators A on the
+1
+coorbit space for which the map Ξ ∋ x (cid:55)→ U AU−1 is continuous with respect to the operator
+x x
+norm topology. With this terminology we can now vaguely spell out our main results. A
+rigorous formulation of this will of course be given later in the paper.
+“Theorem”. Let (Ξ,m) be an abelian phase space.
+(1) Let A be a bounded operator on the p-coorbit space of Ξ. A is compact if and only if it
+is contained in Cp and the map Ξ ∋ x (cid:55)→ U AU−1 vanishes at infinity.
+1 x x
+(2) Let A ∈ Cp. A is Fredholm if and only if the map Ξ ∋ x (cid:55)→ U AU−1 is invertible at
+1 x x
+infinity.
+2
+
+[PAGE 3]
+The paper is structured as follows: In Section 2 we recall some basic notation, i.e., the
+details on the locally compact abelian group Ξ and the multiplier m, together with the re-
+spective notions on the Coorbit spaces. Section 3 will explain the notion of limit operators,
+yielding a rigorous notion of the behavior of the map Ξ ∋ x (cid:55)→ U AU−1 at infinity. In Sec-
+x x
+tion 4 we introduce and discuss the notion of band-dominated operators, which continuous
+into Section 5, where the operator norm localization property of band-dominated operators
+is discussed. Finally, in Section 6, we merge the tools from band-dominated operator theory
+with the methods from quantum harmonic analysis to obtain our results on the Fredholm
+property.
+2 Coorbit spaces
+The general setup of the present work is that of coorbit spaces over abelian phase spaces.
+The theory of coorbit spaces was initially developed in the 1980s by H. G. Feichtinger and
+K.Gr¨ochenig,cf.[5,6]; seealso[2]foradetaileddiscussioninthecontextofprojectiveunitary
+representations. For this paper, we will use the notation and conventions introduced in [12,
+Section 2] and add a few simple results in this section. Let us first recall the basic setting,
+which is identical to the setting presented in Assumptions 1 and 2 of [12, Section 2].
+Assumption 1. We assume that (Ξ,m) is an abelian phase space, i.e., Ξ is a locally compact
+abelian (lca) group with identity e and m: Ξ×Ξ → S1 is a separately continuous 2-cocycle
+on Ξ that satisfies
+m(xy,z)m(x,y) = m(x,yz)m(y,z)
+for x,y,z ∈ Ξ, Moreover, we assume that x (cid:55)→ σ(x,·) := m(x,·)/m(·,x) is a topological group
+isomorphism from Ξ to Ξ(cid:98), m(x,y) = m(x−1,y−1) for all x,y ∈ Ξ and m(e,e) = 1.
+Note that the latter assumption implies m(e,x) = 1 for all x ∈ Ξ. Let (H,(U ) ) be
+x x∈Ξ
+the unique (up to unitary equivalence) irreducible projective unitary representation with m
+as a cocycle, which means that we have
+U U = m(x,y)U
+x y xy
+for x,y ∈ Ξ. The assumption m(x,y) = m(x−1,y−1) for x,y ∈ Ξ ensures that there exists a
+unitary operator R ∈ U(H) satisfying RU = U R. R can be chosen to be self-adjoint (cf.
+x x−1
+[9, Section 2]). We also note that U∗ = m(x,x−1)U for all x ∈ Ξ.
+x x−1
+Assumption 2. We assume that (U ) is integrable. That is, the set
+x x∈Ξ
+H := {f ∈ H : x (cid:55)→ ⟨f,U f⟩ ∈ L1(Ξ)}
+1 x
+is assumed to be nontrivial.
+The set H turns out to be a dense subspace of H. Fix φ ∈ H with ∥φ ∥ = 1. For
+1 0 1 0 H
+f ∈ H and x ∈ Ξ we will write
+W (f)(x) := ⟨f,U φ ⟩
+φ0 x 0
+3
+
+[PAGE 4]
+for the Wavelet transform of f with window φ . It is well known that W : H → L2(Ξ) is
+0 φ0
+an isometry that can be extended to the coorbit spaces Co (U), p ∈ [1,∞], which are then
+p
+endowed with the norm
+∥f∥ := ∥W (f)∥ .
+p,φ0 φ0 Lp(Ξ)
+We will abbreviate Wp := W (Co (U)) ⊆ Lp(Ξ) and recall that this is a closed subspace of
+φ0 φ0 p
+Lp(Ξ)consistingofboundedcontinuousfunctions. TheorthogonalprojectionP := W W∗
+φ0 φ0 φ0
+onto W2 is given by the twisted convolution
+φ0
+P f = f ∗′W (φ ),
+φ0 φ0 0
+where
+(cid:90)
+(f ∗′g)(x) = f(y)g(y−1x)m(y,y−1x)dy.
+Ξ
+Lemma 2.1. There exists an H ∈ L1(Ξ) such that the integral kernel k(x,y) of P satisfies
+φ0
+|k(x,y)| ≤ H(y−1x)
+for all x,y ∈ Ξ. In particular, P acts as a continuous projection from Lp(Ξ) to Wp for
+φ0 φ0
+every p ∈ [1,∞].
+Proof. As the integral kernel of P is given by
+φ0
+k(x,y) = W φ (y−1x)m(y,y−1x)
+φ0 0
+and W φ ∈ L1(Ξ), the first part of the lemma is clear and the second part follows from
+φ0 0
+Young’s inequality.
+Define
+m(x,x−1)
+V f(y) := f(x−1y)
+x m(x−1,y)
+forfunctionsf: Ξ → C, x,y ∈ Ξ. TheWavelettransformintertwinesbetweenV andU , that
+x x
+is, W U = V W for all x ∈ Ξ. We note that (V ) is a projective unitary representation
+φ0 x x φ0 x x∈Ξ
+on L2(Ξ) that is continuous in the strong operator topology and satisfies V V = m(x,y)V
+x y xy
+for all x,y ∈ Ξ. Moreover, V : Lp(Ξ) → Lp(Ξ) is a surjective isometry for every p ∈ [1,∞]
+x
+and
+V−1 = m(x,x−1)V .
+x x−1
+Corollary 2.2. For g ∈ Wp and x ∈ Ξ we have the reproducing formula
+φ0
+g(x) = ⟨g,W U φ ⟩ = ⟨g,V W φ ⟩.
+φ0 x 0 x φ0 0
+Next, we show that P commutes with the representation (V ) .
+φ0 x x∈Ξ
+Lemma 2.3. For x ∈ Ξ we have V P = P V . Moreover, V M = M V for all
+x φ0 φ0 x x f f(x−1·) x
+f ∈ L∞(Ξ).
+4
+
+[PAGE 5]
+Proof. For p = 2 we have P = W W∗ and hence
+φ0 φ0 φ0
+V P = V W W∗ = W U W∗ = W W∗ V .
+x φ0 x φ0 φ0 φ0 x φ0 φ0 φ0 x
+For 1 ≤ p < ∞ the equality now follows by density. For p = ∞ the statement follows by
+duality.
+The second statement is immediate:
+m(z,z−1)
+V M g(x) = f(z−1x)g(z−1x) = M V g(x).
+z f m(z−1,x) f(z−1·) z
+We define Toeplitz operators on Wp as follows: Given a symbol f ∈ L∞(Ξ), the operator
+φ0
+T acts on Wp as T (g) := P (fg). On the other hand, we can also write a Toeplitz
+f,φ0 φ0 f,φ0 φ0
+operator T as a convolution of the symbol f with a rank one operator. Recall that the
+f,φ0
+convolution between a nuclear operator A: Wp → Wp and f ∈ L1(Ξ) is defined by the
+φ0 φ0
+Bochner integral
+(cid:90)
+f ∗A := A∗f := f(x)α (A)dx,
+x
+Ξ
+where α (A) := V AV−1. This can be extended to the case where f ∈ L∞(Ξ) and A ∈
+x x x
+W1 ⊗ˆ W1 , at least when 1 < p < ∞, which we assume in the following. Further, for
+A φ ∈ 0 N π (W φ0p ) (the nuclear operators on Wp ) and B ∈ L(Wp ) (with 1 < p < ∞) we can
+φ0 φ0 φ0
+define
+A∗B(x) = tr(Aα β (B)), x ∈ Ξ.
+x −
+Here, tr denotes the nuclear trace and we also use the notation β (B) = RBR (with R being
+−
+the parity operator). When A is nuclear and B is bounded, then A∗B is a bounded and
+continuous function on Ξ. When both A and B are contained in W1 ⊗ˆ W1 , then A ∗ B
+φ0 π φ0
+yields a function in L1(Ξ). For details we refer to [9, Section 7].
+Lemma 2.4. For f ∈ L∞(Ξ) and p ∈ (1,∞) we have T = (W φ ⊗W φ )∗f.
+f,φ0 φ0 0 φ0 0
+Proof. Let g ∈ Wp . Then, using the cocycle identity
+φ0
+m(y,y−1x)m(y−1,x) = m(e,x)m(y,y−1) = m(y,y−1),
+we obtain
+T (g)(x) = P (fg)(x)
+f,φ0 φ0
+= (cid:0) (fg)∗′W φ (cid:1) (x)
+φ0 0
+(cid:90)
+= f(y)g(y)W φ (y−1x)m(y,y−1x) dy
+φ0 0
+Ξ
+(cid:90) m(y−1,x)
+= f(y)g(y) ⟨U φ ,U φ ⟩m(y,y−1x) dy
+m(y,y−1) y 0 x 0
+Ξ
+(cid:90)
+= f(y)g(y)⟨U φ ,U φ ⟩ dy
+y 0 x 0
+Ξ
+(cid:90)
+= f(y)g(y)W (U φ )(x) dy.
+φ0 y 0
+Ξ
+5
+
+[PAGE 6]
+On the other hand (in an appropriate weak sense),
+(cid:90)
+(f ∗(W φ ⊗W φ ))(g) = f(y)⟨g,V W φ ⟩V W φ dy
+φ0 0 φ0 0 y φ0 0 y φ0 0
+Ξ
+(cid:90)
+= f(y)g(y)V W φ dy
+y φ0 0
+Ξ
+by Corollary 2.2. Since the Wavelet transform intertwines V and U , equality follows.
+y y
+We will also make use of the following facts.
+Lemma 2.5. Let K ⊆ Ξ be compact and p ∈ (1,∞). Then, P M : Wp → Wp and
+φ0 1K φ0 φ0
+(I −P )M : Wp → Lp(Ξ) are compact.
+φ0 1K φ0
+Proof. Note that P M = T = (W φ ⊗W φ )∗1 . Since W φ ⊗W φ acts as
+φ0 1K 1K,φ0 φ0 0 φ0 0 K φ0 0 φ0 0
+a nuclear operator on Wp and 1 ∈ L1(Ξ), this convolution even yields a nuclear operator
+φ0 K
+on Wp ; cf. [9, Section 7].
+φ0
+For p = 2 the compactness of (I −P )M can be seen as follows. Define the Hankel
+φ0 1K
+operator
+H := (I −P )M : W2 → L2(Ξ).
+1K,φ0 φ0 1K φ0
+It follows
+H∗ H = T −T2
+1K,φ0 1K,φ0 1K,φ0 1K,φ0
+and since T is compact, H is compact as well.
+1K,φ0 1K,φ0
+We are rather certain that one can prove the compactness of H directly by consid-
+1K,φ0
+ering it as an integral operator on Lp(Ξ) and employing results on the pq-norm of the kernel
+(see, e.g., [30, Theorem 41.6]). However, such theorems are usually formulated for separable
+measure spaces. Since we do not want to spend a significant part of the paper on discussions
+about such theorems for non-separable measure spaces, we mention that the compactness of
+H in case p = 2 implies that H : Wp → Lp(Ξ) is compact for each 1 < p < ∞ by
+1K,φ0 1K,φ0 φ0
+results on the complex interpolation of compact operators, see [3, 24], for instance.
+Corollary 2.6. Let K ⊆ Ξ be compact and p ∈ (1,∞). Then both P M : Lp(Ξ) → Lp(Ξ)
+φ0 1K
+and M P : Lp(Ξ) → Lp(Ξ) are compact.
+1K φ0
+Proof. By the previous lemma, we obtain that M : Wp → Lp(Ξ) is compact, hence also
+1K φ0
+M P . The compactness of P M follows by taking adjoints.
+1K φ0 φ0 1K
+3 Properties of limit operators
+We recall the concept of limit operators and give some of its properties. The facts presented
+here are straightforward generalizations of the Hilbert space case presented in [13, Section
+3.1]. Nevertheless, for the reader’s convenience, we decided to add some details on this.
+Throughout this section, we will assume that p ∈ (1,∞).
+Let N(Wp ) denote the ideal of nuclear operators in L(Wp ). The strong continuity of
+φ0 φ0
+x (cid:55)→ V implies the norm continuity of
+x
+x (cid:55)→ α (A) := V AV−1
+x x x
+6
+
+[PAGE 7]
+for any finite rank operator A and therefore, by approximation, for every A ∈ N(Wp ). As
+φ0
+Wp isreflexive, thedualofN(Wp )canbeidentifiedwithL(Wp )throughtraceduality: For
+φ0 φ0 φ0
+A ∈ L(Wp ), the corresponding functional is given by φ (N) = tr(NA), and every bounded
+φ0 A
+linear functional on N(Wp ) is of this form.
+φ0
+Given A ∈ L(Wp ) and N ∈ N(Wp ), the map
+φ0 φ0
+Ξ ∋ x (cid:55)→ f (x) := tr(Nα (A))
+N,A x
+is a bounded uniformly continuous function on Ξ. Hence, it extends to a continuous function
+on σΞ := M(BUC(Ξ)), which we again denote by f . Here, M(BUC(Ξ)) denotes the
+N,A
+maximal ideal space of the bounded uniformly continuous functions on Ξ, which we consider
+as a compactification of Ξ by identifying points in Ξ with the corresponding point evaluation
+functionals. In addition, we will write ∂Ξ := σΞ\Ξ for the boundary of Ξ in this compact-
+ification. Then, for each x ∈ ∂Ξ, we still have |f (x)| ≤ ∥N∥ ∥A∥ . Clearly, for fixed
+N,A N op
+x ∈ σΞ, f (x) is linear in N, and therefore acts as a bounded linear functional on N(Wp ).
+N,A φ0
+Therefore, there exists a unique α (A) ∈ L(Wp ) such that for all N ∈ N(Wp ) the equaility
+x φ0 φ0
+f (x) = tr(Nα (A)) holds. In summary, we get the following lemma.
+N,A x
+Lemma 3.1. Let A ∈ L(Wp ). Then, the map Ξ ∋ x (cid:55)→ α (A) uniquely extends to a
+φ0 x
+weak∗-continuous map from σΞ to L(Wp ).
+φ0
+The operators α (A), x ∈ ∂Ξ, are called limit operators of A. Here are two important
+x
+properties of limit operators:
+Lemma 3.2. Let A,B ∈ L(Wp ) and x ∈ σΞ.
+φ0
+(i) For λ,µ ∈ C we have α (λA+µB) = λα (A)+µα (B).
+x x x
+(ii) The inequality ∥α (A)∥ ≤ ∥A∥ holds.
+x op op
+Proof. Both properties follow from the properties of the function f described above.
+N,A
+In the following, we will frequently work with operators from the Banach algebra
+Cp(φ ) := {A ∈ L(Wp ) : ∥A−α (A)∥ → 0 as x → e}.
+1 0 φ0 x op
+If A ∈ Cp(φ ), the map x (cid:55)→ α (A) extends to a strongly continuous map on σΞ. To see this,
+1 0 x
+we briefly need to discuss the classical analogue of limit operators, namely limit functions.
+For any function f: Ξ → C and x ∈ Ξ define
+α (f): Ξ → C, α (f)(y) := f(x−1y).
+x x
+By a similar argument to that for the duality N(Wp )′ ∼ = L(Wp ) described above, the
+φ0 φ0
+following holds:
+Lemma 3.3 ([13, Section 2.1]). Let f ∈ L∞(Ξ). Then, the map
+Ξ ∋ x (cid:55)→ α (f) ∈ L∞(Ξ)
+x
+uniquely extends to a weak∗-continuous map from σΞ to L∞(Ξ). The functions α (f), x ∈ ∂Ξ,
+x
+are called limit functions and satisfy
+α (λf +µg) = λα (f)+µα (g), ∥α (f)∥ ≤ ∥f∥ , for f,g ∈ L∞(Ξ),x ∈ ∂Ξ,λ,µ ∈ C.
+x x x x ∞ ∞
+7
+
+[PAGE 8]
+For f ∈ BUC(Ξ), the theorem of Arzel´a-Ascoli implies that the map σΞ ∋ x (cid:55)→ α (f) is
+x
+continuous with respect to the compact-open topology; cf. [13, Proposition 2.8]. With this
+fact available, we now return to limit operators.
+We first mention that Co (U) has the bounded approximation property (BAP) for every
+p
+1 < p < ∞. Indeed, as already mentioned earlier, Co (U) is isometrically equivalent to Wp ,
+p φ0
+and Wp is a closed subspace of Lp(Ξ). Since each Lp(Ξ) has the bounded approximation
+φ0
+property and P is a bounded projection from Lp(Ξ) onto Wp , it follows that Wp has the
+φ0 φ0 φ0
+bounded approximation property, hence so does Co (U). This implies, in particular, that the
+p
+class of nuclear operators on Co (U) can be written as a projective tensor product:
+p
+1 1
+N(Co
+p
+(U)) ∼ = Co
+p
+(U)⊗(cid:98)π Co
+p
+(U)′ ∼ = Co
+p
+(U)⊗(cid:98)π Co
+q
+(U), where + = 1.
+p q
+Since Co
+1
+(U) is dense in both Co
+p
+(U) and Co
+q
+(U), we see that Co
+1
+(U)⊗(cid:98)π Co
+1
+(U) is dense
+in N(Co (U)). We write N = W1 ⊗ˆ W1 . By what was just mentioned, N is densely
+contained p in N(Wp ) for each 0 1 < p φ < 0 ∞ π : W φ0 e have the following important fact: 0
+φ0
+Proposition 3.4. For each 1 < p < ∞ it is N ∗BUC(Ξ) = Cp(φ ).
+0 1 0
+Proof. By basic properties of convolutions, we see that N ∗ BUC(Ξ) ⊆ Cp(φ ), as well as
+0 1 0
+N ∗Cp(φ ) ⊆ BUC(Ξ). The latter of course also yields N ∗N ∗Cp(φ ) ⊆ Cp(φ ). Since
+0 1 0 0 0 1 0 1 0
+N ∗N ⊆ L1(Ξ) densely, we see that (using that Cp(φ ) is an essential L1 module) N ∗N ∗
+0 0 1 0 0 0
+Cp(φ ) is indeed dense in Cp(φ ). But
+1 0 1 0
+N ∗N ∗Cp(φ ) ⊆ N ∗BUC(Ξ),
+0 0 1 0 0
+showing that N ∗BUC(Ξ) is also dense in Cp(φ ).
+0 1 0
+In particular, span{(φ⊗ψ)∗f : φ,ψ ∈ W1 , f ∈ BUC(Ξ)} is a dense subspace of Cp(φ ).
+φ0 1 0
+Having this fact at hand, one can prove the following exactly as in [13, Proposition 3.5].
+Proposition 3.5. Let A ∈ Cp(φ ). Then, the map σΞ ∋ x (cid:55)→ α (A) is continuous in strong
+1 0 x
+operator topology.
+Note that, similarly to the equality in Proposition 3.4, one can prove:
+Proposition 3.6. For each 1 < p < ∞ it is N ∗C (Ξ) = K(Wp ).
+0 0 φ0
+Indeed, both Propositions 3.4 and 3.6 are particular instances of the correspondence theo-
+rem,whichwasdescribedfirstin[29]andwaslateradaptedtop-Fockspaces(whichessentially
+are the same as Wp for a certain representation of Ξ = R2n and a Gaussian window function)
+φ0
+in [7, 8] as well as to arbitrary abelian phase spaces (in the Hilbert space setting) in [13]. It
+is no surprise that this result also for Wp on an arbitrary abelian phase space. But since we
+φ0
+will make no use of this here, we defer from formulating the general correspondence theory.
+As a consequence of Proposition 3.6 we get the compactness characterization of operators
+on Wp in terms of limit operators. We note that this is a generalization of [12, Theorem
+φ0
+3.11]. Theproofisnotverydifferentfromtheoneinthesettingof[12]. Butsinceweommitted
+the proof there, we decided to add the short proof here.
+Theorem 3.7. Let A ∈ L(Wp ). Then, we have A ∈ K(Wp ) if and only if A ∈ Cp(φ ) and
+φ0 φ0 1 0
+α (A) = 0 for each x ∈ ∂Ξ.
+x
+8
+
+[PAGE 9]
+Proof. Let A ∈ K(Wp ). Since α (f) = 0 for each f ∈ C (Ξ), which is readily verified,
+φ0 x 0
+Proposition 3.6 implies A ∈ Cp(φ ) and α (A) = 0 for each x ∈ ∂Ξ.
+1 0 x
+On the other hand, let A ∈ Cp(φ ) such that α (A) = 0 for each x ∈ ∂Ξ. Then, N ∗A ∈
+1 0 x
+BUC(Ξ) for each N ∈ N and α (N ∗A) = N ∗α (A) = 0 for each x ∈ ∂Ξ. This is well-
+0 x x
+known to be equivalent to N ∗A ∈ C (Ξ) for each N ∈ N . Hence, for each M ∈ N , we
+0 0 0
+have M ∗N ∗A ∈ K(Wp ). Since {M ∗N : M,N ∈ N } is dense in L1(Ξ), which contains a
+φ0 0
+bounded approximate identity, it is straightforward to show that A can be approximated in
+operator norm by operators of the form M ∗N ∗A. This yields A ∈ K(Wp ).
+φ0
+Remark 3.8.
+(a) Since V → 0 weakly as x → ∂Ξ, one can also see directly that α (A) = 0 for every
+x x
+A ∈ K(Wp )andx ∈ ∂Ξ. AnalternativeproofofTheorem3.7withoutusingProposition
+φ0
+3.6 can then be obtained via Theorem 5.3 below.
+(b) Since W : Co (U) → Wp is an isometry by definition, all results in this section also
+φ0 p φ0
+translate to limit operators on Co (U). To make this precise, define
+p
+α (A) := U AU−1
+x x x
+for A ∈ L(Co (U)) and x ∈ Ξ. Proposition 3.5 then ensures that if A ∈ Cp :=
+p 1
+W−1Cp(φ )W , then
+φ0 1 0 φ0
+x (cid:55)→ α (A)
+x
+extends to a strongly continuous map on σΞ. Moreover, Theorem 3.7 shows that A ∈
+L(Co (U)) is compact if only if A ∈ Cp and α (A) = 0 for each x ∈ ∂Ξ.
+p 1 x
+4 Band-dominated operators
+In this section we provide the definition and some basic properties of band-dominated op-
+erators in our metric-free setting. We also show that for every A ∈ Cp(φ ) the operator
+1 0
+AP : Lp(Ξ) → Lp(Ξ) is band-dominated. This will allow us to to apply techniques from the
+φ0
+theory of band-dominated operators to our operators A ∈ Cp(φ ).
+1 0
+Definition 4.1. Let Ξ be an abelian phase space as before and K ⊆ Ξ compact. An operator
+A ∈ L(Lp(Ξ)) is called a band operator of band-width at most K if for all Y ⊆ Ξ we have
+M1 AM1 = 0.
+Ξ\YK Y
+The set of all band operators of band-width at most K will be denoted by BOp (Ξ). The
+K
+union (cid:83) BO (Ξ) is denoted by BOp(Ξ) and called the set of band operators. The
+K
+K⊆Ξcompact
+closure of BO(Ξ) with respect to the norm topology is denoted by BDOp(Ξ) and its elements
+are called band-dominated operators.
+Remark 4.2.
+(a) Definition 4.1 is essentially a metric-free version of [18, Definition 3.2]. That is, if we
+additionally assume that Ξ is second countable, then it is properly metrizable (in the
+sense that every closed ball is compact) and our definition of band operators becomes
+9
+
+[PAGE 10]
+equivalent to the usual definition (e.g. [18, Definition 3.2] or [26, Definition 2.1.5]). The
+compact set K can be chosen as a ball of a certain radius centred at e and the smallest
+possible radius is then the band width of A in the sense of [18, Definition 3.2]. For
+instance, if Ξ = Z and A ∈ BO (Z), this means that only the diagonals k ∈ K in the
+K
+matrix representation of A can be non-zero, where k = 0 represents the main diagonal
+and so on.
+(b) The sets of band operators of different band-width are partially ordered by inclusion.
+That is, if A is of band-width at most K and K ⊆ K′, then is is also of band-width
+at most K′. It is therefore clear that in the definition of BO(Ξ) it suffices to take the
+union over those compact sets K ⊆ Ξ that contain e and satisfy K = K−1. This will be
+useful for a few arguments.
+(c) Band-dominated operators can of course be defined without the Heisenberg multiplier
+m and the corresponding representation (U ) . That is, an abelian phase space is
+x x∈Ξ
+not necessary to do this and some of the results such as Proposition 4.3 below remain
+valid. However, as we want to combine the operator theoretic techniques with quantum
+harmonic analysis, we continue with Assumptions 1 and 2 from Section 2. This also
+means that Ξ cannot be discrete unless Ξ is finite. Similarly, if Ξ is compact, then it is
+finite and therefore no interesting results are to be expected in that case.
+BDOp(Ξ) has some nice algebraic properties, which we will summarize in the next propo-
+sition.
+Proposition 4.3. BOp(Ξ) is an algebra and BDOp(Ξ) is a Banach algebra. Moreover,
+(BDOp(Ξ))∗ = BDOq(Ξ) for 1 + 1 = 1, In particular, BDO2(Ξ) is a C∗-algebra.
+p q
+By (BDOp(Ξ))∗ = BDOq(Ξ) we mean that A∗ ∈ BDOq(Ξ) for any A ∈ BDOp(Ξ). We
+thereby identify Lq(Ξ) with Lp(Ξ)∗ via
+(cid:18) (cid:90) (cid:19)
+g (cid:55)→ f (cid:55)→ fgdλ .
+Ξ
+Proof. As bandoperators are partially ordered by inclusion, it isclear that they form a vector
+space. Now let K ,K ⊆ Ξ be compact and A ∈ BOp (Ξ) for j = 1,2. For Y ⊆ G and
+1 2 j Kj
+f ∈ Lp(Ξ) with suppf ⊆ Y we get supp(A f) ∈ YK and thus supp(A A f) ∈ YK K .
+1 1 2 1 1 2
+It follows that A A ∈ BOp (Ξ). Therefore BOp(Ξ) is an algebra. Taking the closure
+2 1 K1K2
+thus yields a Banach algebra. Finally, assume 1 + 1 = 1, let K ⊆ Ξ be compact and let
+p q
+A ∈ BOp (Ξ). Note that (cid:0) Ξ\(YK−1) (cid:1) K ⊆ Ξ\Y for every Y ⊆ Ξ. Using the duality between
+K
+Lp(Ξ) and Lq(Ξ), we thus obtain
+0 = ⟨Af,g⟩ = ⟨f,A∗g⟩
+for f ∈ Lp(Ξ), g ∈ Lq(Ξ) with suppf ⊆ Ξ \ (YK−1) and suppg ∈ Y. In particular,
+supp(A∗g) ⊆ YK−1. Therefore A∗ ∈ BO (Ξ). This implies (BDOp(Ξ))∗ = BDOq(Ξ),
+K−1
+which also shows that BDO2(G) is a C∗-algebra.
+BDOp(Ξ) is also stable under taking limit operators. In fact, this is even true for each
+BO (Ξ).
+K
+10
+
+[PAGE 11]
+Lemma 4.4. Let K ⊆ Ξ be compact and A ∈ BO (Ξ). Then α (A) ∈ BO (Ξ) for all
+K x K
+x ∈ σΞ.
+Proof. For x ∈ Ξ this follows directly from
+α
+x
+(M1
+Ξ\YK
+AM1
+Y
+) = M1
+Ξ\xYK
+α
+x
+(A)M1
+xY
+(see Lemma 2.3). For x ∈ ∂Ξ the same follows by taking limits.
+We will need the following crucial result to merge the methods of band-dominated opera-
+tors and quantum harmonic analysis.
+Theorem 4.5. The following inclusion holds:
+(cid:110) (cid:111)
+C 1 p(φ 0 ) ⊆ P φ0 BDOp(Ξ)P φ0 := P φ0 B| Wφ p
+0
+: B ∈ BDOp(Ξ) .
+Note that this means that for every A ∈ Cp(φ ) the operator AP : Lp(Ξ) → Lp(Ξ) is
+1 0 φ0
+band-dominated since P is band-dominated as well by Corollary 4.8 below.
+φ0
+Remark 4.6. We conjecture that equality holds in Theorem 4.5 just like it does for the Fock
+space; see [16, Theorem 4.2]. The main obstacle are explicit estimates on the kernel of P
+φ0
+that are not available in the generality of the present paper.
+Proving Theorem 4.5 will require several steps.
+Lemma 4.7. Let A ∈ L(Lp(Ξ)) be an integral operator with integral kernel k = k(x,y).
+If there exists H ∈ L1(Ξ) such that |k(x,y)| ≤ H(xy−1) for almost every x,y ∈ Ξ, then
+A ∈ BDOp(Ξ).
+Proof. Let ε > 0 and K ⊆ Ξ compact such that ∥H1 ∥ < ε. Then, Young’s inequality
+Kc L1
+implies
+∥A−A ∥ ≤ ∥H1 ∥ < ε,
+K op Kc L1
+where A is the integral operator with kernel k(x,y)·1 (xy−1). As A ∈ BOp (Ξ) follows
+K K K K
+easily by definition, the result follows.
+Combining this with Lemma 2.1, we have the following immediate consequence.
+Corollary 4.8. For each p we have P ∈ BDOp(Ξ).
+φ0
+For certain integral operators it is easy to see that they are contained in BOp(Ξ). Ap-
+proximating by such operators will be the main step in the proof of Theorem 4.5.
+Lemma 4.9. Let φ,ψ ∈ C (Ξ) and f ∈ L∞(Ξ). Then the operator A with integral kernel
+c
+(cid:90) m(t−1,y)
+k(x,y) = f(t) φ(xt−1)ψ(yt−1) dt
+m(t−1,x)
+Ξ
+is contained in BOp(Ξ).
+11
+
+[PAGE 12]
+Proof. Without loss of generality, we may assume that supp(φ) and supp(ψ) are both con-
+tained in the same compact set K ⊆ Ξ. It follows
+(cid:90)
+|k(x,y)| ≤ ∥f∥ |φ(xt−1)||ψ(yt−1)| dt
+∞
+Ξ
+(cid:90)
+= ∥f∥ |φ(xy−1t)||ψ(t)| dt
+∞
+K
+For xy−1 ̸∈ KK−1, the expression on the right-hand side equals zero. For xy−1 ∈ KK−1, the
+expressionontheright-handsideisboundedby∥f∥ ∥φ∥ ∥ψ∥ ,hence|k(x,y)| ≤ H(xy−1),
+∞ L2 L2
+where H(z) = 0 for z ̸∈ KK−1 and otherwise ∥f∥ ∥φ∥ ∥ψ∥ , which is a function in L1(Ξ).
+∞ L2 L2
+In particular, A ∈ BDOp(Ξ) by Lemma 4.7.
+Now we are ready to prove Theorem 4.5.
+Proof of Theorem 4.5. By Proposition 3.4, it suffices to prove that
+(φ⊗ψ)∗f ∈ P BDOp(Ξ)P
+φ0 φ0
+for φ,ψ ∈ W (Co (U)), f ∈ BUC(Ξ). Since W (Co (U)) = P L1(Ξ), we may assume that
+φ0 1 φ0 1 φ0
+φ = P φ and ψ = P ψ for some φ ,ψ ∈ C (Ξ). For a ∈ W (Co (U)) we have
+φ0 1 φ0 1 1 1 c φ0 p
+(cid:90)
+(cid:0) (cid:1)
+(P φ ⊗P ψ )∗f a = f(z)V P φ ⟨a,V P ψ ⟩ dz
+φ0 1 φ0 1 z φ0 1 z φ0 1
+Ξ
+(cid:90)
+= P f(z)(V φ )⊗(V ψ ) dzP a
+φ0 z 1 z 1 φ0
+Ξ
+by Lemma 2.3. Now, as an element of L(Lp(Ξ)) the integral
+(cid:90)
+f(z)(V φ )⊗(V ψ ) dz
+z 1 z 1
+Ξ
+can be expressed for h ∈ Lp(Ξ) as:
+(cid:18)(cid:90) (cid:19) (cid:90)
+f(z)(V φ )⊗(V ψ ) dz h (x) = f(z)V φ ⟨h,V ψ ⟩ dz
+z 1 z 1 z 1 z 1
+Ξ Ξ
+(cid:90) (cid:90) m(z−1,y)
+= h(y) f(z)φ (xz−1)ψ (yz−1) dz dy.
+m(z−1,x) 1 1
+Ξ Ξ
+By Lemma 4.9, this operator is in BOp(Ξ), which finishes the proof.
+5 Operator norm localization for band-dominated
+operators
+The main purpose of this section is to show that the essential norm of an operator T ∈ Cp(φ )
+1 0
+is equivalent to sup ∥α (T)∥.
+x
+x∈∂Ξ
+For T ∈ L(Lp(Ξ)) and Y ⊆ Ξ we define the localized operator norm as
+(cid:110) (cid:111)
+|||T||| := sup ∥Tf∥ : ∥f∥ = 1,suppf ⊆ xY for some x ∈ Ξ .
+Y p p
+Clearly, we always have |||T||| ≤ ∥T∥ and |||T||| = ∥T∥, but the next proposition shows that
+Y Ξ
+a compact set Y ⊆ Ξ can be chosen in such a way that |||T||| gets arbitrarily close to ∥T∥.
+Y
+12
+
+[PAGE 13]
+Proposition 5.1. Every abelian phase space Ξ has the operator norm localization property.
+That is, for all K ⊆ Ξ compact and c ∈ (0,1) there is a compact subset Y ⊆ Ξ such that
+for all T ∈ BOp (Ξ) we have |||T||| ≥ c∥T∥. Moreover, we may assume that this Y satisfies
+K Y
+Y = Y−1 and e ∈ Y.
+Theproofissimilarto[17,Proposition3.4]. Themainingredientisthefactthatlcagroups
+are amenable (see e.g. [23, Proposition 0.15]). We also note that this result is not surprising
+in view of [12, Theorem A.2], which shows that lca groups satisfy property A’ introduced in
+[18], which is very much related to the operator norm localization property (see [18] and [27]).
+Proof. WithoutlossofgeneralitywemayassumethatK = K−1 ande ∈ K. AsΞisamenable,
+[23,Theorem4.13]showsthatforeveryε > 0thereisacompactsubsetY ⊆ Ξwithλ(Y ) > 0
+0 0
+such that
+λ(Y K2∆Y )
+0 0
+< ε. (5.1)
+λ(Y )
+0
+Here, ∆ denotes the symmetric difference of two sets. For every f ∈ Lp(Ξ) and K ⊆ G
+0
+compact we have
+(cid:90) (cid:90) (cid:90)
+∥1 f∥p dx = 1 (y)|f(y)|p dydx
+xK0 p xK0
+Ξ Ξ Ξ
+(cid:90) (cid:90)
+= 1 (x)|f(y)|p dydx.
+yK−1
+Ξ Ξ 0
+As the integrand is supported on a σ-finite subset, Tonelli’s theorem is applicable and we get
+(cid:90)
+∥1 f∥p dx = λ(yK−1)∥f∥p = λ(K )∥f∥p. (5.2)
+xK0 p 0 p 0 p
+Ξ
+Applying this to Tf and K := Y K, we get
+0 0
+λ(Y
+0
+K)p 1 ∥Tf∥
+p
+= (cid:18)(cid:90) ∥1
+xY0K
+Tf∥p
+p
+dx (cid:19) p 1 = (cid:13) (cid:13)
+(cid:13)
+∥1
+·Y0K
+Tf∥
+p
+(cid:13) (cid:13)
+(cid:13)
+.
+Ξ p
+The triangular equality thus yields
+λ(Y
+0
+K)p 1 ∥Tf∥
+p
+≤ (cid:18)(cid:90)
+Ξ
+(cid:13) (cid:13)
+(cid:13)
+[M1
+xY0K
+,T]f (cid:13) (cid:13)
+(cid:13)
+p
+p
+dx (cid:19) p 1 + (cid:18)(cid:90)
+Ξ
+∥T(1
+xY0K
+f)∥p
+p
+dx (cid:19) p 1 . (5.3)
+For T ∈ BOp (Ξ) and Y ⊆ Ξ we now have
+K 1
+M1 T −TM1 = M1 TM1 −TM1
+Y1K Y1K Y1K Y1K2 Y1K
+= M1 TM1 −M1 TM1 +M1 TM1 −TM1
+Y1K Y1K2 Y1K Y1 Y1K Y1 Y1K
+= M1 T(M1 −M1 )−TM1 (M1 −M1 )
+Y1K Y1K2 Y1 Y1K Y1K2 Y1
+= (M1 T −TM1 )M1 .
+Y1K Y1K Y1K2\Y1
+Applying this to Y := xY , we get the estimate
+1 0
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13) (cid:13) [M1 xY0K ,T]f(cid:13) (cid:13) p = (cid:13) (cid:13) [M1 xY0K ,T]M1 x(Y0K2\Y0) f(cid:13) (cid:13) p ≤ 2∥T∥ (cid:13) (cid:13) 1 x(Y0K2\Y0) f (cid:13) (cid:13) p .
+13
+
+[PAGE 14]
+Therefore, applying (5.2) again, the first term in (5.3) can be estimated as
+(cid:18)(cid:90)
+Ξ
+(cid:13) (cid:13)
+(cid:13)
+[M1
+xY0K
+,T]f (cid:13) (cid:13)
+(cid:13)
+p
+p
+dx (cid:19) p 1 ≤ 2∥T∥λ(Y
+0
+K2\Y
+0
+)p 1 ∥f∥
+p
+.
+For δ ∈ (0,1) choose f ∈ Lp(Ξ) such that ∥f∥ = 1 and (1−δ)∥T∥ ≤ ∥Tf∥ . It follows
+p p
+(cid:18)(cid:90) (cid:19)1
+(1−δ)∥T∥λ(Y
+0
+K)p 1 ≤ 2∥T∥λ(Y
+0
+K2\Y
+0
+)p 1 + ∥T(1
+xY0K
+f)∥p
+p
+dx p
+Ξ
+or equivalently
+(cid:32)
+1−δ−2
+λ(Y
+0
+K2\Y
+0
+)p
+1(cid:33)p
+λ(Y K)∥T∥p ≤
+(cid:90)
+∥T(1 f)∥p dx.
+1 0 xY0K p
+λ(Y
+0
+K)p Ξ
+(cid:124) (cid:123)(cid:122) (cid:125)
+=:cp
+Now we apply (5.2) again and since ∥f∥ = 1, we obtain
+p
+(cid:90) (cid:90)
+cp∥T∥p ∥1 f∥p dx ≤ ∥T(1 f)∥p dx.
+xY0K p xY0K p
+Ξ Ξ
+In particular, there must be some x ∈ Ξ with 1 f ̸= 0 such that
+xY0K
+∥T(1 f)∥p ≥ cp∥T∥p∥1 f∥p. (5.4)
+xY0K p xY0K p
+By (5.1) we further know that
+λ(Y K2\Y ) λ(Y K2∆Y )
+0 0 0 0
+≤ < ε.
+λ(Y K) λ(Y )
+0 0
+Choose Y := Y K. Then supp(1 f) ⊆ xY and since δ and ε can be chosen arbitrarily
+0 xY0K
+small, (5.4) implies the proposition.
+That we may choose Y such that Y = Y−1 and e ∈ Y is clear by definition of |||·||| .
+Y
+Itwhatfollows,wewillneedthatwecanapproximateoperatornormssomewhatuniformly
+by the localized versions. This will then be applied to the family of limit operators, which
+satisfy the assumption in this corollary by Lemma 4.4.
+Corollary 5.2. Let ε > 0 and assume that (T ) ∈ BDOp(Ξ) is a bounded family of band-
+j j∈J
+dominated operators. Further assume that there exists a compact subset K ⊆ Ξ and operators
+B ∈ BOp (Ξ) such that sup∥T −B ∥ ≤ ε. Then there is a compact subset Y ⊆ Ξ such that
+j K j j 3
+j∈J
+for every j ∈ J we have |||T ||| ≥ ∥T ∥−ε. As in Proposition 5.1, Y can be chosen such that
+j Y j
+Y = Y−1 and e ∈ Y.
+Proof. Set C := sup∥B ∥. By Proposition 5.1, we can find a compact subset Y ⊆ Ξ such that
+j
+j∈J
+for every j ∈ J the inequality |||B ||| ≥ (1− ε )∥B ∥ is satisfied. It follows
+j Y 3C j
+|||T ||| ≥ |||B ||| − ε ≥ (1− ε)∥B ∥− ε ≥ ∥B ∥− 2ε ≥ ∥T ∥−ε
+j Y j Y 3 C j 3 j 3 j
+for every j ∈ J.
+14
+
+[PAGE 15]
+The following is our main result of this section. For p = 2 this follows by a simple C∗-
+argument; see [13, Lemma 3.9]. For p ̸= 2 the conclusion is not so easy, but essentially follows
+the lines of [18, Theorem 4.23]. Note that this also provides an alternative proof of Theorem
+3.7 (cf. Remark 3.8(a)).
+Theorem 5.3. Let Ξ be an abelian phase space. For T ∈ Cp(φ ) we have
+1 0
+sup ∥α x (T)∥ ≤ (cid:13) (cid:13)T +K(W φ p 0 ) (cid:13) (cid:13) ≤ ∥P φ0 ∥ sup ∥α x (T)∥.
+x∈∂Ξ x∈∂Ξ
+Proof. Asα (A) = 0forallA ∈ K(Wp )byTheorem3.7(seealsoRemark3.8(a))andx ∈ ∂Ξ,
+x φ0
+we get
+∥T +A∥ ≥ ∥α (T +A)∥ = ∥α (T)+α (A)∥ = ∥α (T)∥
+x x x x
+by Lemma 3.2. This implies ∥T +K(Wp )∥ ≥ sup ∥α (T)∥.
+φ0 x
+x∈∂Ξ
+Let ε > 0 and assume that
+(cid:13) (cid:13)T +K(W φ p 0 ) (cid:13) (cid:13) > ∥P φ0 ∥ sup ∥α x (T)∥+ε.
+x∈∂Ξ
+Now note that
+(cid:13) (cid:13)T +K(Wp ) (cid:13) (cid:13) = inf sup ∥(T +A)f∥
+φ0
+A∈K(Wφ p
+0
+)f∈Wφ p
+0
+∥f∥ ≤1
+p
+= inf sup ∥(TP +A)f∥
+A∈K(Lp(Ξ),Wφ p
+0
+)f∈Wφ p
+0
+φ0
+∥f∥ ≤1
+p
+≤ inf sup ∥(TP +A)f∥
+A∈K(Lp(Ξ),Wφ p
+0
+)f∈Lp(Ξ)
+φ0
+∥f∥ ≤1
+p
+= inf ∥TP +A∥,
+A∈K(Lp(Ξ),Wφ p
+0
+)
+φ0
+hence
+A∈K(L
+i
+p
+n
+(Ξ
+f
+),Wφ p
+0
+)
+∥TP
+φ0
++A∥ > ∥P
+φ0
+∥
+x
+s
+∈
+u
+∂
+p
+Ξ
+∥α
+x
+(T)∥+ε. As TP
+φ0
+M1
+L
+∈ K(Lp(Ξ),W
+φ
+p
+0
+)
+for each compact subset L ⊆ Ξ by Corollary 2.6, we arrive at
+(cid:13) (cid:13)
+(cid:13)
+(cid:13)
+TP
+φ0
+M1
+Ξ\L
+(cid:13)
+(cid:13)
+= ∥TP
+φ0
+−TP
+φ0
+M1
+L
+∥ > ∥P
+φ0
+∥ sup ∥α
+x
+(T)∥+ε.
+x∈∂G
+By Theorem 4.5, there is a band operator B ∈ BOp (Ξ) such that ∥TP −B∥ ≤ ε. It follows
+(cid:13) (cid:13)
+K φ0 6
+that (cid:13)
+(cid:13)
+TP
+φ0
+M1
+Ξ\L
+−BM1
+Ξ\L
+(cid:13)
+(cid:13)
+≤
+6
+ε for all L ⊆ Ξ. Moreover, BM1
+Ξ\L
+∈ BOp
+K
+(Ξ) for all L ⊆ Ξ
+by Proposition 4.3. Corollary 5.2 now implies that there is a compact subset Y ⊆ Ξ with
+e ∈ Y such that for all L ⊆ Ξ the inequality
+(cid:12)(cid:12)(cid:12) (cid:12)(cid:12)(cid:12) ε
+(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+TP
+φ0
+M1
+Ξ\L
+(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+(cid:12)
+(cid:12) Y
+> ∥P
+φ0
+∥
+x
+s
+∈
+u
+∂
+p
+Ξ
+∥α
+x
+(T)∥+
+2
+is satisfied. In particular, for each compact L ⊆ Ξ we find a g ∈ G such that
+L
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13) (cid:13) (cid:13) (cid:13) ε
+(cid:13) (cid:13) TP φ0 M1 g L −1Y (cid:13) (cid:13) ≥ (cid:13) (cid:13) TP φ0 M1 Ξ\L M1 g L −1Y (cid:13) (cid:13) > ∥P φ0 ∥ x s ∈ u ∂ p Ξ ∥α x (T)∥+ 2 . (5.5)
+15
+
+[PAGE 16]
+Consider the net (g ) indexed over all compact sets L ⊆ Ξ (partially ordered by inclusion).
+L
+As σΞ is compact, (g ) has a convergent subnet converging to some x ∈ σΞ. But x cannot
+L 0 0
+be contained in Ξ because (5.5) requires
+(Ξ\L)∩g−1Y ̸= ∅,
+L
+which implies g (Ξ\L)∩Y ̸= ∅ for every compact L ⊆ Ξ. It follows x ∈ ∂Ξ. Taking the
+L 0
+limit g → x in (5.5) and using that α (T) → α (T) strongly (Proposition 3.5) as well as
+L 0 gL x
+the facts that P
+φ0
+M1
+Y
+is compact (Corollary 2.6) and V
+g
+−
+L
+1M1
+H
+V
+gL
+= M1
+g−1H
+(Lemma 2.3)
+L
+now yields
+∥α
+x0
+(T)P
+φ0
+M1
+Y
+∥ =
+gL
+li
+→
+m
+x0
+∥α
+gL
+(T)P
+φ0
+M1
+Y
+∥
+(cid:13) (cid:13)
+(cid:13) (cid:13)
+= gL li → m x0 (cid:13) (cid:13) TP φ0 M1 g
+L
+−1Y (cid:13) (cid:13)
+ε
+≥ ∥P ∥ sup ∥α (T)∥+ ,
+φ0 x
+2
+x0∈∂Ξ
+which is obviously a contradiction.
+In case ∥P ∥ = 1 we can even show that the supremum is attained.
+φ0
+Theorem 5.4. Let Ξ be an abelian phase space, T ∈ Cp(φ ) and assume that ∥P ∥ = 1
+1 0 φ0
+(e.g., p = 2). Then
+(cid:13) (cid:13)T +K(W φ p 0 ) (cid:13) (cid:13) = x m ∈ a ∂ x Ξ ∥α x (T)∥.
+Proof. In view of Theorem 5.3 it is clear that we only need to show that the supremum is a
+maximum. Let (x n ) n∈N be a sequence in ∂Ξ such that
+lim ∥α (T)∥ = sup ∥α (T)∥. (5.6)
+n→∞
+xn
+x∈∂Ξ
+x
+Now note that {α
+x
+(T)P
+φ0
+M1
+L
+: x ∈ σΞ,L ⊆ Ξ Borel} is a suitable family of band-dominated
+operators in the sense of Corollary 5.2. Indeed, for every ε > 0 we may choose an operator
+B ∈ BOp (Ξ) such that ∥TP −B∥ ≤ ε. This implies
+K φ0 3
+ε
+∥α
+x
+(T)P
+φ0
+M1
+L
+−α
+x
+(B)M1
+L
+∥ ≤ ∥α
+x
+(T)P
+φ0
+−α
+x
+(B)∥ ≤ ∥TP
+φ0
+−B∥ ≤
+3
+for all x ∈ σΞ, L ⊆ Ξ. Moreover, α
+x
+(B)M1
+L
+∈ BOp
+K
+(Ξ) for all x ∈ σΞ, L ⊆ Ξ by Proposition
+4.3 and Lemma 4.4. Corollary 5.2 thus guarantees the existence of a compact set Y ⊆ Ξ with
+Y = Y−1 and e ∈ Y and such that for every x ∈ σΞ and every L ⊆ Ξ the inequality
+|||α
+x
+(T)P
+φ0
+M1
+L
+|||
+Y
+≥ ∥α
+x
+(T)P
+φ0
+M1
+L
+∥−ε (5.7)
+holds. Applying this to ε := 2−k, k ∈ N , we obtain a sequence of compact subsets Y ⊆ Ξ
+0 k
+with Y = Y−1 and e ∈ Y such that (5.7) holds. Additionally, we may assume, by increasing
+k k k
+k
+the size of the sets if necessary, that (cid:81) Y2 ⊆ Y for all k ∈ N . For each k ∈ N we may
+l k+1 0 0
+l=0
+choose f˜ ∈ Lp(Ξ) with ∥f˜ ∥ ≤ 1, suppf˜ ⊆ ξ Y for some ξ ∈ Ξ such that
+k,0 k,0 k,0 k,0 k k,0
+(cid:13) (cid:13)
+(cid:13)α (T)P f˜ (cid:13) ≥ ∥α (T)P ∥−2−k. (5.8)
+(cid:13) x k φ0 k,0(cid:13) x k φ0
+16
+
+[PAGE 17]
+Let f := V f˜ . Then suppf ⊆ Y and
+k,0 ξ−1 k,0 k,0 k
+k,0
+(cid:13) (cid:13)
+(cid:13)α (cid:0) α (T) (cid:1) P f (cid:13) ≥ ∥α (T)P ∥−2−k.
+(cid:13) ξ−1 x k φ0 k,0(cid:13) x k φ0
+k,0
+Let z := ξ−1x . For j = 1,...,k we recursively choose the following:
+k,0 k,0 k
+(i) f˜ ∈ Lp(Ξ) with ∥f˜ ∥ ≤ 1 and suppf˜ ⊆ (ξ Y )∩Y for some ξ ∈ Ξ such
+k,j k,j k,j k,j k−j k−j+1 k,j
+that
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+α
+z k,j−1
+(T)P
+φ0
+M1
+Yk−j+1
+f˜
+k,j
+(cid:13)
+(cid:13)
+≥ (cid:13)
+(cid:13)
+α
+z k,j−1
+(T)P
+φ0
+M1
+Yk−j+1
+(cid:13)
+(cid:13)
+−2−(k−j), (5.9)
+(ii) f := V f˜ , implying suppf ⊆ Y ,
+k,j ξ−1 k,j k,j k−j
+k,j
+(iii) z := ξ−1z .
+k,j k,j k,j−1
+This shows
+(cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+α
+z k,j
+(T)P
+φ0
+M1
+Yk−j
+(cid:13)
+(cid:13)
+≥ (cid:13)
+(cid:13)
+α
+z k,j
+(T)P
+φ0
+M1
+Yk−j
+f
+k,j
+(cid:13)
+(cid:13)
+= (cid:13)
+(cid:13)
+α
+z k,j−1
+(T)P
+φ0
+M1
+ξk,jYk−j
+f˜
+k,j
+(cid:13)
+(cid:13)
+(cid:13) (cid:13) (cid:13) (cid:13)
+= (cid:13)
+(cid:13)
+α
+z k,j−1
+(T)P
+φ0
+M1
+Yk−j+1
+f˜
+k,j
+(cid:13)
+(cid:13)
+≥ (cid:13)
+(cid:13)
+α
+z k,j−1
+(T)P
+φ0
+M1
+Yk−j+1
+(cid:13)
+(cid:13)
+−2−(k−j).
+In particular,
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+α
+z k,k−j
+(T)P
+φ0
+M1
+Yj
+(cid:13)
+(cid:13)
+≥ (cid:13)
+(cid:13)
+α
+z k,k−j−1
+(T)P
+φ0
+M1
+Yj+1
+(cid:13)
+(cid:13)
+−2−j.
+Iterating this estimate and applying (5.8), we get
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+α
+z k,k−j
+(T)P
+φ0
+M1
+Yj
+(cid:13)
+(cid:13)
+≥ (cid:13)
+(cid:13)
+α
+z k,0
+(T)P
+φ0
+M1
+Yk
+(cid:13)
+(cid:13)
+−2−j −...−2−k−1
+≥ (cid:13) (cid:13)α
+z
+k,0
+(T)P
+φ0
+(cid:13) (cid:13)−2−j −...−2−k−1−2−k
+≥ ∥α (T)P ∥−2−j+1
+x
+k
+φ0
+for j < k. Now consider w := z for k ∈ N. Note that
+k k,k
+   
+k k
+(cid:89) (cid:89)
+z k,k−j =  ξ k,lz k,k =  ξ k,lw k .
+l=k−j+1 l=k−j+1
+By (5.9), we necessarily have ξ−1 ∈ Y Y , which implies that
+k,j k−j k−j+1
+   
+k k (cid:32)j−1 (cid:33)
+(cid:89) (cid:89) (cid:89)
+ ξ k − ,l 1 Y j ⊆  Y k−l Y k−l+1Y j = Y l Y l+1 Y j ⊆ Y j+1 .
+l=k−j+1 l=k−j+1 l=0
+It follows
+(cid:13) (cid:13) (cid:13) (cid:13)
+(cid:13)
+(cid:13)
+α
+w k
+(T)P
+φ0
+M1
+Yj+1
+(cid:13)
+(cid:13)
+≥ (cid:13)
+(cid:13)
+α
+z k,k−j
+(T)P
+φ0
+M1
+Yj
+(cid:13)
+(cid:13)
+≥ ∥α
+x k
+(T)P
+φ0
+∥−2−j+1. (5.10)
+As ∂Ξ is compact, (w k ) k∈N has a subnet (w kγ ) that converges to some w ∈ ∂Ξ. Combining
+(5.10) with (5.6) and using ∥P
+φ0
+∥ = 1 as well as the fact that P
+φ0
+M1
+Yj+1
+is compact, we get
+(cid:13) (cid:13) (cid:13) (cid:13) (cid:13) (cid:13)
+∥α
+w
+(T)∥ ≥ (cid:13)
+(cid:13)
+α
+w
+(T)P
+φ0
+M1
+Yj+1
+(cid:13)
+(cid:13)
+= li
+γ
+m(cid:13)
+(cid:13)
+α
+w kγ
+(T)P
+φ0
+M1
+Yj+1
+(cid:13)
+(cid:13)
+≥ li
+γ
+m(cid:13)
+(cid:13)
+α
+x kγ
+(T)P
+φ0
+(cid:13)
+(cid:13)
+−2−j+1
+17
+
+[PAGE 18]
+= sup ∥α (T)∥−2−j+1.
+x
+x∈∂Ξ
+As this is true for every j ∈ N, it follows that
+∥α (T)∥ = sup ∥α (T)∥.
+w x
+x∈∂Ξ
+6 Fredholm theory
+In this section we combine the quantum harmonic analysis tools from [13] with the BDO-
+techniques from [18] to obtain a Fredholm criterion for operators on Co (U) or Wp , respec-
+p φ0
+tively. For the quantum harmonic analysis part it seems convenient to work with
+Cp = {A ∈ L(Co (U)) : ∥α (A)−A∥ → 0 as x → 0}
+1 p x op
+(cf. Remark 3.8(b)). Note that Cp ∼ = Cp(φ ) for each 0 ̸= φ ∈ H as Banach algebras, with
+1 1 0 1 1
+equivalent norms. We recall from Theorem 5.3 that
+∼
+∥A+K(Co (U))∥ = sup ∥α (A)∥.
+p x
+x∈∂Ξ
+As demonstrated in [13] (the arguments presented there did not depend on the Hilbert
+space structure, which was assumed throughout that paper), for each A ∈ Cp one can extend
+1
+the map
+Ξ ∋ x (cid:55)→ α (A) ∈ Cp,
+x 1
+which is continuous with respect to the operator norm, to a map
+σΞ ∋ x (cid:55)→ α (A) ∈ Cp,
+x 1
+which is continuous in the strong operator topology. We now make the following definition:
+Definition 6.1. A compatible family of limit operators is a map ω : ∂Ξ → Cp satisfying the
+1
+following properties:
+(1) ω is continuous with respect to the weak∗ topology on Cp ⊆ L(Co (U)) ∼ = N(Co (U))∗.
+1 p p
+(2) For every x ∈ ∂Ξ and z ∈ Ξ we have α (ω(x)) = ω(ς (x)). Here, ς (x) denotes the
+z z−1 z−1
+multiplicative linear functional on BUC(Ξ) defined by ς (x)(f) = x(α (f)).
+z−1 z−1
+(3) The map ω is bounded, that is, sup ∥ω(x)∥ < ∞.
+op
+x∈∂Ξ
+(4) The family {ω(x) : x ∈ ∂Ξ} is uniformly equicontinuous. Here, uniform equicontinuity
+ofafamilyofoperatorsF meansthatforeachε > 0thereexistsacompactneighborhood
+K ⊆ Ξ of the identity e ∈ Ξ such that for each z ∈ K and each A ∈ F we have
+∥A−α (A)∥ < ε.
+z
+Of course, the definition is directly taken from [13, Definition 3.6], with the sole difference
+that we also work outside of the Hilbert space setting. The set of all compatible families of
+limit operators will be denoted limCp. The following is the main result about compatible
+1
+families of limit operators:
+18
+
+[PAGE 19]
+Theorem 6.2.
+(1) Let B ∈ Cp. Then ω(x) := α (B) defines a compatible family of limit operators.
+1 x
+(2) If ω is a compatible family of limit operators, there is a B ∈ Cp such that ω(x) = α (B)
+1 x
+for all x ∈ ∂Ξ. B is unique modulo K(Co (U)).
+p
+(3) Upon endowing limCp with pointwise addition, multiplication and the norm
+1
+∥ω∥ := sup ∥ω(x)∥ ,
+op
+x∈∂Ξ
+it turns into a unital Banach algebra.
+(4) The map Cp ∋ B (cid:55)→ [ω(x) = α (B)] ∈ limCp is a surjective homomorphism of Banach
+1 x 1
+algebras. Its kernel is K(Co (U)) and the quotient map Cp/K(Co (U)) → limCp is, up
+p 1 p 1
+to an equivalence of norms, an isomorphism of Banach algebras.
+The proof of the theorem is essentially the same as in [13, Theorem 3.7]. Indeed, the
+only used argument depending on the Hilbert space structure is the fact that ∥A + K∥ =
+sup ∥α (A)∥, which for p = 2 follows from a C∗-algebra argument. Here, we have Theorem
+x
+x∈∂Ξ
+5.3 as a substitute, which is sufficient to now follow the same proof.
+We have the following consequence of Theorem 6.2:
+Corollary 6.3. Let A ∈ Cp. Then, A is Fredholm if and only if α (A) is invertible for each
+1 x
+x ∈ ∂Ξ and sup ∥α (A)−1∥ < ∞.
+x
+x∈∂Ξ
+Proof. The proof can be concluded as in the Fock space case, cf. [8, Theorem 6.15]. For
+completeness, we repeat the argument. If A is Fredholm, the statement follows from the
+fact that the Fredholm regularizer of an operator in Cp is again contained in Cp. Since the
+1 1
+shifts α leave K(Co (U)) invariant, we can also consider the shifts on the Calkin algebra
+x p
+L(Co (U))/K(Co (U)). Now note that K(Co (U)) ⊆ Cp. As a consequence, Cp/K(Co (U))
+p p p 1 1 p
+can be considered as the subalgebra of the Calkin algebra on which the shifts act uniformly
+continuous, that is,
+Cp/K(Co (U)) = {A+K(Co (U)) ∈ L(Co (U))/K(Co (U)) :
+1 p p p p
+z (cid:55)→ α (A+K(Co (U))) is cont. w.r.t.∥·∥ }.
+z p L/K
+Therefore, a standard Neumann series argument shows that Fredholm regularizers of A ∈ Cp,
+1
+which correspond to inverses in the Calkin algebra, are again contained in Cp.
+1
+On the other hand, if A ∈ Cp is such that sup ∥α (A)−1∥ < ∞, then ω(x) := α (A)−1
+1 x x
+x∈∂Ξ
+defines a compatible family of limit operators: Weak∗ continuity of the function follows from
+thesecondresolventidentity. (2)followsfromthefactthatα commuteswithtakinginverses.
+z
+(3) is clear and the uniform equicontinuity follows from a standard Neumann series argument.
+Hence, by Theorem 6.2(4), there exists some B ∈ Cp such that α (B) = α (A)−1 for each
+1 x x
+x ∈ ∂Ξ. It follows α (AB − I) = 0 for each x ∈ ∂Ξ, which shows AB − I ∈ K(Co (U)).
+x p
+Similarly, BA−I ∈ K(Co (U)).
+p
+19
+
+[PAGE 20]
+It now remains to remove the condition on the uniform boundedness of the inverses of
+the limit operators, that is, to extend the above corollary to the following main result about
+Fredholmness:
+Theorem 6.4. Let 1 < p < ∞ and A ∈ Cp. Then A is Fredholm if and only if α (A) is
+1 x
+invertible for every x ∈ ∂Ξ.
+To prove this result, we switch our point of view to Cp(φ ), which acts on Wp ⊆ Lp(Ξ).
+1 0 φ0
+For T ∈ L(Lp(Ξ)) and Y ⊆ Ξ we define the lower norm
+(cid:110) (cid:111)
+ν(T) := inf ∥Tf∥ : ∥f∥ = 1
+p p
+and the localized lower norm as
+(cid:110) (cid:111)
+ν (T) := inf ∥Tf∥ : ∥f∥ = 1,suppf ⊆ ξY for some ξ ∈ Ξ .
+Y p p
+We will also need a restricted version, which for convenience we will denote by
+(cid:110) (cid:111)
+ν (T| ) := inf ∥Tf∥ : ∥f∥ = 1,suppf ⊆ ξY ∩L for some ξ ∈ Ξ
+Y L p p
+for a Borel subset L ⊆ Ξ. Clearly, we always have ν (T) ≥ ν(T) and ν (T| ) ≥ ν (T).
+Y Y L Y
+Similarly as for the operator norm, a compact set Y ⊆ Ξ can be chosen in such a way that
+ν (T| ) gets arbitrarily close to ν(T| ).
+Y L L
+Proposition 6.5. Every abelian phase space Ξ has the lower norm localization property. That
+is, for all K ⊆ Ξ compact, C ≥ 0 and ε > 0 there is a compact subset Y ⊆ Ξ such that for
+all T ∈ BOp (Ξ) with ∥T∥ ≤ C and all Borel subsets L ⊆ Ξ we have ν (T| ) ≤ ν(T| )+ε.
+K Y L L
+Moreover, we may assume that this Y satisfies Y = Y−1 and e ∈ Y.
+Note that compared to Proposition 5.1, where a similar result is proven for the operator
+norm, the approximation error is an additive constant instead of a multiplicative one. This
+happens essentially because unlike for the operator norm, the lower norm can be zero without
+the operator itself being zero. Nevertheless, the proof is still pretty much the same as for the
+operator norm.
+Proof. As in the proof of Proposition 5.1, for every ε > 0 there is a compact subset Y ⊆ Ξ
+0
+such that
+λ(Y K2∆Y )
+0 0
+< ε. (6.1)
+λ(Y )
+0
+Let L ⊆ Ξ be a Borel set and f ∈ Lp(Ξ) with suppf ⊆ L. Using (5.2), we obtain
+λ(Y
+0
+K)p 1 ∥Tf∥
+p
+= (cid:18)(cid:90) ∥1
+xY0K
+Tf∥p
+p
+dx (cid:19) p 1 = (cid:13) (cid:13)
+(cid:13)
+∥1
+·Y0K
+Tf∥
+p
+(cid:13) (cid:13)
+(cid:13)
+.
+Ξ p
+But now we apply the reverse triangular equality to get
+λ(Y
+0
+K)p 1 ∥Tf∥
+p
+≥ (cid:18)(cid:90)
+Ξ
+∥T(1
+xY0K
+f)∥p
+p
+dx (cid:19) p 1 − (cid:18)(cid:90)
+Ξ
+(cid:13) (cid:13)
+(cid:13)
+[M1
+xY0K
+,T]f (cid:13) (cid:13)
+(cid:13)
+p
+p
+dx (cid:19) p 1 .
+20
+
+[PAGE 21]
+The second term may again be estimated as
+(cid:18)(cid:90)
+Ξ
+(cid:13) (cid:13)
+(cid:13)
+[M1
+xY0K
+,T]f (cid:13) (cid:13)
+(cid:13)
+p
+p
+dx (cid:19) p 1 ≤ 2∥T∥λ(Y
+0
+K2\Y
+0
+)p 1 ∥f∥
+p
+.
+For δ > 0 choose f ∈ Lp(Ξ) with suppf ⊆ L such that ∥f∥ = 1 and ν(T| )+δ ≥ ∥Tf∥ . It
+p L p
+follows
+(cid:18)(cid:90) (cid:19)1
+(ν(T|
+L
+)+δ)λ(Y
+0
+K)p 1 ≥ ∥T(1
+xY0K
+f)∥p
+p
+dx p −2∥T∥λ(Y
+0
+K2\Y
+0
+)p 1
+Ξ
+or equivalently
+(cid:32)
+ν(T| )+δ+2∥T∥
+λ(Y
+0
+K2\Y
+0
+)p 1 (cid:33)p
+λ(Y K) ≥
+(cid:90)
+∥T(1 f)∥p dx.
+L 1 0 xY0K p
+λ(Y
+0
+K)p Ξ
+(cid:124) (cid:123)(cid:122) (cid:125)
+=:ε′
+Now we apply (5.2) again and since ∥f∥ = 1, we obtain
+p
+(cid:90) (cid:90)
+(ν(T| )+ε′)p ∥1 f∥p dx ≥ ∥T(1 f)∥p dx.
+L xY0K p xY0K p
+Ξ Ξ
+In particular, there must be some x ∈ Ξ such that 1 f ̸= 0 and
+xY0K
+(ν(T| )+ε′)p∥1 f∥p ≥ ∥T(1 f)∥p. (6.2)
+L xY0K p xY0K p
+By (6.1) we further know that
+λ(Y K2\Y ) λ(Y K2∆Y )
+0 0 0 0
+≤ < ε.
+λ(Y K) λ(Y )
+0 0
+Now choose Y := Y K, which implies supp(1 f) ⊆ xY ∩L. As δ and ε can be chosen
+0 xY0K
+arbitrarily small, (6.2) implies the proposition.
+That we may choose Y such that Y = Y−1 and e ∈ Y is clear by definition of ν .
+Y
+As for the norm in Corollary 5.2, we will need a certain uniformity in the approximation
+of the lower norm.
+Corollary 6.6. Let ε > 0 and assume that (T ) ∈ BDOp(Ξ) is a bounded family of band-
+j j∈J
+dominated operators. Further assume that there exists a compact subset K ⊆ Ξ and operators
+B ∈ BOp (Ξ) such that sup∥T −B ∥ ≤ ε. Then there is a compact subset Y ⊆ Ξ such
+j K j j 3
+j∈J
+that for every j ∈ J and every Borel subset L ⊆ Ξ we have ν (T | ) ≤ ν(T | )+ε. As in
+Y j L j L
+Proposition 5.1, Y can be chosen such that Y = Y−1 and e ∈ Y.
+Proof. By Proposition 6.5, we can find a compact subset Y ⊆ Ξ such that for every j ∈ J
+and every Borel subset L ⊆ Ξ the inequality ν (B | ) ≤ ν(B | )+ ε is satisfied. Moreover,
+Y j L j L 3
+it is easy to see that
+|ν (T | )−ν (B | )| ≤ ∥T −B ∥ ≤ ε
+Y j L Y j L j j 3
+(see e.g. [20, Lemma 2.38]). It follows
+ν (T | ) ≤ ν (B | )+ ε ≤ ν(B | )+ 2ε ≤ ν(T | )+ε
+Y j L Y j L 3 j L 3 j L
+for every j ∈ J.
+21
+
+[PAGE 22]
+For T ∈ Cp(φ ) we define its extension to Lp(Ξ) by Tˆ := TP + (I − P ). As P
+1 0 φ0 φ0 φ0
+commutes with V by Lemma 2.3, we have α (Tˆ) = α (T)P +(I −P ) for all x ∈ σΞ.
+x x x φ0 φ0
+Lemma 6.7. Let T ∈ Cp(φ ). Then there is an x ∈ ∂Ξ such that
+1 0
+(cid:110) (cid:111)
+ν(α (Tˆ)) = inf ν(α (Tˆ)) : z ∈ ∂Ξ .
+x z
+The proof is quite similar to the proof of Theorem 5.4, but the addition of I − P is
+φ0
+needed because otherwise the lower norm just vanishes.
+Proof. Let (x n ) n∈N be a sequence in ∂Ξ such that
+lim ν(α (Tˆ)) = inf ν(α (Tˆ)). (6.3)
+n→∞
+xn
+x∈∂Ξ
+x
+By Lemma 4.4 and Corollary 6.6, there is a compact set Y ⊆ Ξ with e ∈ Y and Y = Y−1
+such that
+ν (α (Tˆ)| ) ≤ ν(α (Tˆ)| )+ε. (6.4)
+Y x L x L
+for all x ∈ Ξ and all Borel sets L ⊆ Ξ. Applying this to ε := 2−k, k ∈ N , we obtain a
+0
+sequence of compact subsets Y ⊆ Ξ with Y = Y−1 and e ∈ Y such that (6.4) holds. As in
+k k k k
+k
+the proof of Theorem 5.4, we may assume that (cid:81) Y2 ⊆ Y for all k ∈ N . For each k ∈ N
+l k+1 0 0
+l=0
+we may choose f˜ ∈ Lp(Ξ) with ∥f˜ ∥ ≤ 1, suppf˜ ⊆ ξ Y for some ξ ∈ Ξ such that
+k,0 k,0 k,0 k,0 k k,0
+(cid:13) (cid:13)
+(cid:13)α (Tˆ)f˜ (cid:13) ≤ ν(α (Tˆ))+2−k. (6.5)
+(cid:13) x k k,0(cid:13) x k
+Let f := V f˜ . Then suppf ⊆ Y and
+k,0 ξ−1 k,0 k,0 k
+k,0
+(cid:13) (cid:13)
+(cid:13)α (cid:0) α (Tˆ) (cid:1) f (cid:13) ≤ ν(α (Tˆ))+2−k.
+(cid:13) ξ−1 x k k,0(cid:13) x k
+k,0
+Let z := ξ−1x . For j = 1,...,k we recursively choose the following:
+k,0 k,0 k
+(i) f˜ ∈ Lp(Ξ) with ∥f˜ ∥ ≤ 1 and suppf˜ ⊆ (ξ Y )∩Y for some ξ ∈ Ξ such
+k,j k,j k,j k,j k−j k−j+1 k,j
+that
+(cid:13) (cid:13)
+(cid:13)α (Tˆ)f˜ (cid:13) ≤ ν(α (Tˆ)| )+2−(k−j), (6.6)
+(cid:13) z k,j−1 k,j(cid:13) z k,j−1 Y k−j+1
+(ii) f := V f˜ , implying suppf ⊆ Y ,
+k,j ξ−1 k,j k,j k−j
+k,j
+(iii) z := ξ−1z .
+k,j k,j k,j−1
+This shows
+(cid:13) (cid:13) (cid:13) (cid:13)
+ν(α (Tˆ)| ) ≤ (cid:13)α (Tˆ)f (cid:13) = (cid:13)α (Tˆ)f˜ (cid:13) ≤ ν(α (Tˆ)| )+2−(k−j).
+z k,j Y k−j (cid:13) z k,j k,j(cid:13) (cid:13) z k,j−1 k,j(cid:13) z k,j−1 Y k−j+1
+In particular,
+ν(α (Tˆ)| ) ≤ ν(α (Tˆ)| )+2−j.
+z k,k−j Yj z k,k−j−1 Yj+1
+22
+
+[PAGE 23]
+Iterating this estimate and applying (6.5), we get
+ν(α (Tˆ)| ) ≤ ν(α (Tˆ)| )+2−j +...+2−k−1
+z k,k−j Yj z k,0 Y k
+≤ ν(α (Tˆ))+2−j +...+2−k−1+2−k
+z
+k,0
+≤ ν(α (Tˆ))+2−j+1
+x
+k
+for j < k. Now consider w := z for k ∈ N. As in the proof of Theorem 5.4, it follows
+k k,k
+ν(α (Tˆ)| ) ≤ ν(α (Tˆ)| ) ≤ ν(α (Tˆ))+2−j+1. (6.7)
+w k Yj+1 z k,k−j Yj x k
+As ∂Ξ is compact, (w k ) k∈N has a subnet (w kγ ) that converges to some w ∈ ∂Ξ. As P φ0 M1 Yj+1
+is compact by Corollary 2.6, we get that α
+w kγ
+(T)P
+φ0
+M1
+Yj+1
+→ α
+w
+(T)P
+φ0
+M1
+Yj+1
+in operator
+norm. This clearly implies ν(α (Tˆ)| ) → ν(α (Tˆ)| ) (see e.g. [20, Lemma 2.38]).
+w kγ Yj+1 w Yj+1
+Combining this observation with (6.3) and (6.7), we get
+ν(α (Tˆ)) ≤ ν(α (Tˆ)| ) = limν(α (Tˆ)| ) ≤ limν(α (Tˆ))+2−j+1
+w w Yj+1 γ w kγ Yj+1 γ x kγ
+= sup ν(α (Tˆ))+2−j+1.
+x
+x∈∂Ξ
+As this is true for every j ∈ N, it follows that
+ν(α (T)) = inf ν(α (T)).
+w x
+x∈∂Ξ
+Our main result now follows by combining the above preparations.
+Proof of Theorem 6.4. In view of Corollary 6.3, it suffices to prove that if α (T) is invertible
+x
+foreach x ∈ ∂Ξ, then sup ∥α x (T)−1∥ < ∞. Now notethatν(T) = (cid:13) (cid:13)T−1 (cid:13) (cid:13) −1 ifT isinvertible.
+x∈∂Ξ
+Moreover,ifT isinvertible,thensoisTˆ. Soassumingthatα (T)isinvertibleforeachx ∈ ∂Ξ,
+x
+we get that ν(α (Tˆ)) > 0 for every x ∈ ∂Ξ. Lemma 6.7 thus implies that inf ν(α (Tˆ)) > 0
+x x
+x∈∂Ξ
+and hence sup ∥α (Tˆ)−1∥ < ∞. As
+x
+x∈∂Ξ
+α (Tˆ)−1 = α (T)−1P +(I −P ),
+x x 0 0
+this also shows sup ∥α (T)−1∥ < ∞.
+x
+x∈∂Ξ
+References
+[1] L. Baggett and A. Kleppner. Multiplier Representations of Abelian Groups. J. Funct.
+Anal., 14:299–324, 1973.
+[2] O. Christensen. Atomic decomposition via projective group representations. Rocky Mt.
+J. Math., 26(4):1289–1312, 1996.
+[3] M. Cwikel. Real and complex interpolation and extrapolation of compact operators.
+Duke Math. J., 65:333–343, 1992.
+23
+
+[PAGE 24]
+[4] V. Dewage. Toeplitz algebra of bounded symmetric domains: A quantum harmonic
+analysis approach via localization. J. Funct. Anal., 290(2):111211, 2026.
+[5] H. G. Feichtinger and K. Gr¨ochenig. Banach spaces related to integrable group repre-
+sentations and their atomic decompositions. I. J. Funct. Anal., 86(2):307–340, 1989.
+[6] H. G. Feichtinger and K. Gr¨ochenig. Banach spaces related to integrable group represen-
+tations and their atomic decompositions. II. Monatsh. Math., 108(2-3):129–148, 1989.
+[7] R. Fulsche. Correspondence theory on p-Fock spaces with applications to Toeplitz alge-
+bras. J. Funct. Anal., 279:108661, 2020.
+[8] R. Fulsche. Toeplitz operators on non-reflexive Fock spaces. Rev. Math. Iberoam.,
+40:1115–1148, 2024.
+[9] R.FulscheandN.Galke. Quantumharmonicanalysisonlocallycompactabeliangroups.
+J. Fourier Anal. Appl., 31(1):58, 2025. Id/No 13.
+[10] R.FulscheandR.Hagger.FredholmnessofToeplitzoperatorsontheFockspace.Complex
+Anal. Oper. Theory, 13(2):375–403, 2019.
+[11] R. Fulsche and R. Hagger. Quantum Harmonic Analysis for Polyanalytic Fock Spaces.
+J. Fourier Anal. Appl., 30(6):1–42, 2024.
+[12] R. Fulsche and R. Hagger. Band-dominated and Fourier-band-dominated operators on
+locally compact abelian groups. Preprint, arXiv:2504.17442 [math.FA] (2025), 2025.
+[13] R. Fulsche, F. Luef, and R. F. Werner. Wiener’s Tauberian theorem in classical and
+quantum harmonic analysis. J. Funct. Anal., 290:111265, 2026.
+[14] R. Hagger. The essential spectrum of Toeplitz operators on the unit ball. Integral
+Equations Oper. Theory, 89(4):519–556, 2017.
+[15] R. Hagger. Limit operators, compactness and essential spectra on bounded symmetric
+domains. J. Math. Anal. Appl., 470(1):470–499, 2019.
+[16] R. Hagger. Essential Commutants and Characterizations of the Toeplitz Algebra. J.
+Operator Theory, 86:125–143, 2021.
+[17] R. Hagger, M. Lindner, and M. Seidel. Essential pseudospectra and essential norms of
+band-dominated operators. J. Math. Anal. Appl., 437(1):255–291, 2016.
+[18] R. Hagger and C. Seifert. Limit operators techniques on general metric measure spaces
+of bounded geometry. J. Math. Anal. Appl., 489:124180, 2020.
+[19] S. Halvdansson. Quantum harmonic analysis on locally compact groups. J. Funct. Anal.,
+285:110096, 2023.
+[20] M. Lindner. Infinite Matrices and Their Finite Sections. Birkh¨auser Verlag, Basel,
+Boston, Berlin, 2006.
+24
+
+[PAGE 25]
+[21] M. Lindner and M. Seidel. An affirmative answer to a core issue on limit operators. J.
+Funct. Anal., 267:901–917, 2014.
+[22] F. Luef and E. Skrettingland. A Wiener tauberian theorem for operators and functions.
+J. Funct. Anal., 280:108883, 2021.
+[23] A. L. T. Paterson. Amenability, volume 29 of Math. Surveys Monogr. American Mathe-
+matical Society, Providence, RI, 1988.
+[24] A. Persson. Compact linear mappings between interpolation spaces. Ark. Mat., 5:215–
+219, 1964 - 1965.
+[25] A.Prasad,I.Shapiro,andM.K.Vemuri. Locallycompactabeliangroupswithsymplectic
+self-duality. Adv. Math., 225(5):2429–2454, 2010.
+[26] V. S. Rabinoch, S. Roch, and B. Silbermann. Limit Operators and Their Applications in
+Operator Theory, volume 150 of Oper. Theory Adv. Appl. Birkh¨auser, 2004.
+[27] H. Sako. Property A and the operator norm localization property for discrete metric
+spaces. J. Reine Angew. Math., 690:207–216, 2014.
+[28] J. Sˇpakula and R. Willett. A metric approach to limit operators. Trans. Am. Math. Soc.,
+369:263–308, 2017.
+[29] R. Werner. Quantum Harmonic Analysis on Phase Space. J. Math. Phys., 25:1404–1411,
+1984.
+[30] A. C. Zaanen. Introduction to Operator Theory in Riesz Spaces. Springer, 1997.
+Robert Fulsche Raffael Hagger
+(cid:0) fulsche@math.uni-hannover.de (cid:0) hagger@math.uni-kiel.de
+Institut fu¨r Analysis Mathematisches Seminar
+Leibniz Universit¨at Hannover Christian-Albrechts-Universit¨at zu Kiel
+Welfengarten 1 Heinrich-Hecht-Platz 6
+30167 Hannover 24118 Kiel
+GERMANY GERMANY
+25

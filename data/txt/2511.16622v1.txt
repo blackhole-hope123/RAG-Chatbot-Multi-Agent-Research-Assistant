@@ -1,0 +1,1891 @@
+[PAGE 1]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC
+STRUCTURES IN GALOIS THEORY
+JURGEN MEZINAJ
+Department of Mathematics and Statistics,
+Oakland University,
+Rochester, MI, 48309
+Abstract. WedevelopacomputationalframeworkforclassifyingGaloisgroups
+ofirreducibledegree-7polynomialsoverQ,combiningexplicitresolventmeth-
+ods with machine learning techniques. A database of over one million nor-
+malized projective septics is constructed, each annotated with algebraic in-
+variants J0,...,J4 derived from binary transvections. For each polynomial,
+wecomputeresolventfactorizationstodetermineitsGaloisgroupamongthe
+seven transitive subgroups of S7 identified by Foulkes. Using this dataset,
+wetrainaneurosymbolicclassifierthatintegratesinvariant-theoreticfeatures
+with supervised learning, yielding improved accuracy in detecting rare solv-
+able groups compared to coefficient-based models. The resulting database
+provides a reproducible resource for constructive Galois theory and supports
+empiricalinvestigationsintogroupdistributionunderheightconstraints. The
+methodologyextendstohigher-degreecasesandillustratestheutilityofhybrid
+symbolic-numerictechniquesincomputationalalgebra.
+1. Introduction
+Galoistheoryprovidesafoundationalframeworkforunderstandingthesolvabil-
+ity of polynomial equations in terms of field extensions and their automorphism
+groups. Originating in the early 19th century, the theory explains why radical
+solutions exist for quadratic, cubic, and quartic equations, but not in general for
+quinticsorhigherdegrees,duetothenon-solvabilityofthesymmetricgroupS for
+n
+n≥5.
+Subsequent developments by Lagrange, Jordan, Klein, and others introduced
+computational tools such as resolvent polynomials to study the structure of Galois
+groups. These tools have become central to both theoretical investigations and
+practical applications in number theory and algebraic geometry. A longstanding
+open problem in the area, the Inverse Galois Problem, asks whether every finite
+group arises as the Galois group of a field extension over Q. While the problem
+remainsunresolvedingeneral,progresshasbeenmadeforseveralclasses,including
+abelian and many solvable groups. The problem is closely related to Hilbert’s 12th
+2020 Mathematics Subject Classification. Primary 12F10, 68T05; Secondary 11R32, 13A50,
+20B35,68W30.
+Key words and phrases. Galois theory, resolvent polynomials, invariant theory, transitive
+groups, computational algebra, machine learning in mathematics, inverse Galois problem, neu-
+rosymbolicmethods,algebraicinvariants,arithmeticstatistics.
+1
+5202
+voN
+02
+]CA.htam[
+1v22661.1152:viXra
+
+[PAGE 2]
+2FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+problem, which seeks explicit descriptions of abelian extensions via transcendental
+methods. Although certain abelian cases have been addressed through class field
+theory and complex multiplication, non-abelian generalizations are still not well
+understood.
+This work investigates the Galois groups of irreducible septic polynomials over
+Q, integrating classical algebraic techniques with modern computational tools. In
+particular, we construct a large-scale database of over 1.18 million irreducible sep-
+tics (filtered by height h ≤ 4), enriched with algebraic invariants derived from
+transvections of binary forms. Each polynomial is analyzed through explicit resol-
+ventconstructionstoidentifyitsGaloisgroupamongtheseventransitivesubgroups
+of S : S , A , PSL(3,2), C ⋊C , C ⋊C , D , and C .
+7 7 7 7 6 7 3 7 7
+Our method combines symbolic invariant computations [10] with supervised
+learning via neurosymbolic networks [12], trained to classify Galois groups using
+bothrawcoefficientsandinvariant-basedfeatures. Theuseofprojectivenormaliza-
+tion and height bounds follows the approach of [11], enabling scalable enumeration
+while ensuring algebraic diversity. Inspired by connections to monodromy groups
+of superelliptic curves and their Igusa invariants [13], we explore how invariant-
+theoreticfeaturescorrespondtorootsymmetriesandimpactclassificationaccuracy.
+Experimentalresultsindicatethatsymbolicinvariantsenhancetheidentification
+of rare Galois groups (e.g., solvable groups such as C ⋊C ), particularly when
+7 6
+applied to datasets where the dominant class S is removed. The inclusion of
+7
+invariants significantly improves classification performance in imbalanced settings.
+Thesefindingssupporttheviabilityofhybridsymbolic-MLpipelinesforautomating
+group identification in computational Galois theory.
+Thisstudybuildsonandextendspreviousworkininvariant-basedarithmeticsta-
+tistics [10], hybrid symbolic/ML models [12], and moduli space enumeration [11].
+By explicitly constructing resolvent polynomials tailored for distinguishing sub-
+groups of S , following techniques from [13], we enable large-scale validation of
+7
+classical methods and uncover empirical patterns in Galois group distributions.
+Recent research has demonstrated the potential of machine learning in number-
+theoreticcontexts,includinggradedneuralarchitectures[14],rationalfunctionclas-
+sification [1], and cryptographic moduli spaces [11]. Our contribution fits within
+thisbroaderdirection,applyingcomputationaltechniquestotheexplicitrealization
+of Galois groups and the analysis of their statistical properties.
+The structure of the paper is as follows. Section 2 introduces background on
+Galoisextensionsandinvariants. Section3reviewsresolventpolynomialsandtheir
+factorization for septics. Section 5 describes the construction and augmentation of
+the septic polynomial database. Section 7 presents machine learning classification
+results. Section 6 discusses the realization of cyclic and solvable groups through
+constructivemethods. Finally,Section9outlinesconclusionsandfuturedirections.
+The overarching aim is to facilitate scalable and interpretable approaches to
+classifyingGaloisgroups,withpotentialapplicationsinarithmeticstatistics,inverse
+Galois realizations, and computational algebra.
+2. Preliminaries on Galois theory and septics polynomials
+Let F be a perfect field with characteristic char(F) = 0. Consider a polynomial
+f(x)∈F[x]. We say that f(x) is irreducible over F if it cannot be expressed as the
+product of two non-constant polynomials with coefficients in F; that is, if there do
+
+[PAGE 3]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY3
+not exist non-constant polynomials g(x),h(x) ∈ F[x] such that f(x) = g(x)h(x).
+Foranypolynomialf(x)∈F[x],thereexistsanextensionfieldK ofFcontainingat
+least one root α of f(x), and the smallest such extension E in which f(x) factors
+f
+completely into linear factors is called its splitting field over F.
+2.1. Galois groups of irreducible polynomials. A polynomial f(x) ∈ F[x] of
+degree n is separable if it has n distinct roots in its splitting field, or equivalently,
+if it factors as f(x) = (x−α )···(x−α ) with distinct α in E . An extension
+1 n i f
+E of F is a separable extension if every element of E is a root of some separable
+polynomial in F[x]. Given a finite field extension K/F, we say that K is Galois
+over F, or that K/F is a Galois extension, if
+|Aut(K/F)|=[K :F],
+where Aut(K/F) denotes the group of automorphisms of K fixing F, and [K :F] is
+the degree of the extension. In this case, Aut(K/F) is called the Galois group of
+K/F, denoted Gal(K/F).
+AfieldextensionE/F iscallednormal ifeveryirreduciblepolynomialinF[x]with
+a root in E splits completely over E. A finite extension E/F is called a Galois
+extension if it is both normal and separable.
+Theorem 2.1 (Fundamental Theorem of Galois Theory). Let E/F be a finite
+Galois extension with Galois group G=Gal(E/F). Then:
+(1) There is a bijection between the set of intermediate fields F ⊆K ⊆E and
+the set of subgroups H ≤G, given by K (cid:55)→Gal(E/K) and H (cid:55)→EH.
+(2) For any intermediate field K, we have
+[E :K]=|Gal(E/K)|, [K :F]=[G:Gal(E/K)].
+(3) TheextensionK/F isnormalifandonlyifGal(E/K)isanormalsubgroup
+of G. In this case,
+Gal(K/F)∼ =G/Gal(E/K).
+Proof. The proof follows from the properties of fixed fields and the fact that for a
+Galois extension, the Galois group acts faithfully. The bijection is anti-inclusion:
+larger subgroups fix smaller fields. The degree relations come from Lagrange’s
+theorem in the group. Normality of the subgroup corresponds to normality of the
+extension via the quotient group isomorphism. For a full proof, see [13, Chapter
+1]. □
+Let L/F be a finite field extension. For θ ∈ L, the norm and trace of θ over F
+are defined as
+(cid:89) (cid:88)
+N (θ)= σ(θ), T (θ)= σ(θ),
+L/F L/F
+σ∈Gal(L/F) σ∈Gal(L/F)
+when L/F is Galois. A Galois extension L/F is called cyclic if its Galois group
+Gal(L/F) is a cyclic group.
+Theorem 2.2. Let F be a field containing a primitive n-th root of unity. Assume
+char(F)=p with (n,p)=1. Then the following are equivalent:
+(1) L/F is a cyclic extension of degree d|n.
+(2) L=F(θ) where θ satisfies θd =a∈F.
+(3) L is the splitting field of xd−a over F, for some a∈F.
+
+[PAGE 4]
+4FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+Proof. The equivalence is from Kummer theory: the cyclic extension is generated
+byad-throot,andthesplittingfieldoftheKummerequationxd−a=0hasGalois
+group cyclic of order d when the base field contains the d-th roots of unity. For
+details, see [13, Chapter 1]. □
+Let n∈Z . The n-th cyclotomic extension of F is the splitting field of xn−1
+>0
+over F, denoted F(ζ ), where ζ is a primitive n-th root of unity. Now, consider
+n n
+an irreducible and separable polynomial f(x) ∈ F[x] of degree n, factoring in its
+splitting field E as
+f
+f(x)=(x−α )···(x−α ),
+1 n
+where α ,...,α are distinct roots. Since E is both normal (as it is a splitting
+1 n f
+field) and separable over F, it is a Galois extension. The Galois group of the
+polynomial, GalF(f)=Gal(E
+f
+/F), consistsofautomorphismspermutingtheroots
+α
+1
+,...,α
+n
+. For any distinct roots α
+i
+and α
+j
+, there exists σ ∈ GalF(f) such that
+σ(α
+i
+) = α
+j
+, implying that GalF(f) acts transitively on the roots. Thus, GalF(f)
+embeds naturally into the symmetric group S , the group of all permutations on
+n
+{1,2,...,n}, with this embedding defined uniquely up to conjugacy due to the
+arbitrary ordering of the roots.
+2.2. Septic polynomials. Let f(x) ∈ Q[x] be a monic irreducible septic polyno-
+mial given by
+(2.1) f(x)=x7+a x6+···+a
+6 0
+with roots α ,...,α in its splitting field E over Q. The Galois group G =
+1 7 f
+Gal(E /Q) is a transitive subgroup of S (up to conjugacy). Using GAP, we can
+f 7
+compute all transitive subgroups of S for a given n.
+n
+For our case degree 7, these are seven transitive subgroups of S :
+7
+Table 1. Transitive Subgroups of S and Their Orders
+7
+Subgroup Order
+1 C 7
+7
+2 D 14
+7
+3 C ⋊C 21
+7 3
+4 C ⋊C 42
+7 6
+5 L(3,2) 168
+6 A 2520
+7
+7 S 5040
+7
+The relationships among these transitive subgroups form the following lattice
+(Figure 1), with key inclusion chains as follows:
+C ⊂D ⊂C ⋊C
+7 7 7 3
+C ⊂C ⋊C ⊂L(3,2)⊂A ,
+7 7 3 7
+C ⋊C ⊂C ⋊C
+7 3 7 6
+
+[PAGE 5]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY5
+Figure 1. The lattice of subgroups of S
+7
+2.3. Invariants of septics. TheactionofGalF(f)ontherootssuggestsanatural
+connectiontoinvarianttheory, whereweseekpolynomialsintherootsthatremain
+unchangedunderthisgroupaction. Findingthegeneratorsoftheringofinvariants
+R is a classical problem tackled by many XIX-century mathematicians. Such
+d
+invariants are generated in terms of transvections or root differences. For binary
+forms f,g ∈ V , the r-th transvection (f,g) is defined as a differential operator
+d r
+applied to the forms as detailed in [3].
+Fordegree7,ageneratingsetofR isgivenbyξ =[ξ ,ξ ,ξ ,ξ ,ξ ]withweights
+7 0 1 2 3 4
+w=(4,8,12,12,20. We define them as follows. Let
+c =(f,f) , c =(f,f) , c =(f,c ) , c =(c ,c ) , c =(c ,c )
+1 6 2 4 4 1 2 5 2 2 4 7 4 4 4
+and
+ξ =(c ,c ) , ξ =(c ,c ) , ξ =((c ,c ) ,c ) ,
+0 1 1 2 1 7 1 2 2 5 5 2 5 4
+ξ =((c ,c ) ,c3) , ξ =([(c ,c ) ]2,(c ,c ) )
+3 4 4 2 1 6 4 2 5 4 5 5 2 4
+These invariants form a basis for R , capturing the SL (Q)-invariant properties of
+7 2
+binary septic forms. They are used as features in our neurosymbolic network to
+classify Galois groups.
+A fundamental invariant for a monic septic polynomial f(x) ∈ Q[x] with roots
+α ,...,α in its splitting field E is the discriminant, defined as
+1 7 f
+(cid:89)
+∆ = (α −α )2.
+f i j
+1≤i<j≤7
+Equivalently, it can be computed via the resultant:
+∆ =(−1)21Res(f,f′)=−Res(f,f′),
+f
+where f′(x) is the formal derivative of f. The resultant is the determinant of the
+13 × 13 Sylvester matrix constructed from the coefficients of f and f′, making
+∆ symbolically computable for degree 7. Moreover, ∆ ̸= 0 if and only if f has
+f f
+distinct roots, and ∆ >0 if and only if the Galois group is contained in A
+f 7
+
+[PAGE 6]
+6FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+3. Resolvents
+To aid in computing Gal(f), we introduce the resolvent polynomial for a degree
+n polynomial and then apply the results for n=7.
+Given a function F(x ,...,x ) ∈ K[x ,...,x ], often a polynomial symmetric
+1 n 1 n
+under some subgroup of S , we define the resolvent polynomial associated with a
+n
+polynomial f, a subgroup G⊆S , and F as follows:
+n
+(cid:0) (cid:1)
+Definition 3.1. The resolvent polynomial Res f,F (x) is given by
+G
+(cid:0) (cid:1) (cid:89)
+Res f,F (x)= (x−θ ),
+G σ
+σ∈G/H
+whereθ =F(r ,...,r ),therootsr ,...,r (sometimesdenotedα ,...,α )
+σ σ(1) σ(n) 1 n 1 n
+are those of f(x) in its splitting field, and
+H ={τ ∈G|F(r ,...,r )=F(r ,...,r )}
+τ(1) τ(n) 1 n
+is the stabilizer of F under the action of G. The product is taken over coset
+representatives of G/H, ensuring each distinct value θ appears exactly once, and
+σ
+the degree of the resolvent is k =|G|/|H|, the index of H in G.
+Therootsθ formtheorbitofθ =F(r ,...,r )underG,withtheirdistinctness
+σ e 1 n
+depending on the symmetry of F. For example, if F = x and G = S , then
+1 n
+(cid:0) (cid:1)
+H = S (fixing the first index), k = n, and Res f,x = f(x); if F is fully
+n−1
+(cid:0)
+Sn(cid:1) 1
+symmetric, H =G and k =1. Tocompute Res f,F (x) symbolically, we express
+G
+it as
+Res (cid:0) f,F (cid:1) (x)=xk−e xk−1+e xk−2−···+(−1)ke ,
+G 1 2 k
+where e are the elementary symmetric polynomials in the k distinct θ . Since the
+j σ
+roots r are typically not known explicitly, we rely on the elementary symmetric
+i
+sums of f(x)=xn+a xn−1+···+a x+a :
+n−1 1 0
+s =r +···+r =−a ,
+1 1 n n−1
+(cid:88)
+s = r r =a ,
+2 i j n−2
+i<j
+.
+.
+.
+s =r ···r =(−1)na
+n 1 n 0
+and compute the power sums p = (cid:80) θm in terms of the s , using Newton’s
+m σ∈G/H σ i
+identities to derive the e . Newton’s identities are recursive relations that allow
+j
+computation of the elementary symmetric polynomials from power sums or vice
+versa. Specifically, the identities are given by
+p −e p +e p −···+(−1)k−1e p +(−1)kke =0
+k 1 k−1 2 k−2 k−1 1 k
+for k = 1,...,n, solving for e sequentially. This construction, rooted in compu-
+k
+tational algebraic number theory (e.g., [2]), facilitates tasks such as determining
+Galois groups or factoring polynomials over extensions. Once the transitive sub-
+groups of S are classified, identifying which corresponds to Gal(f) becomes the
+n
+next step, detailed in the following sections.
+Theorem3.2. Letm=[G:H]=deg(R (F,f)). Then, ifR (F,f)issquarefree,
+G G
+its Galois group (as a subgroup of S ) is equal to ϕ(Gal(f)), where ϕ is the natural
+m
+group homomorphism from G to S given by the natural left action of G on G/H.
+m
+
+[PAGE 7]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY7
+Inparticular,thelistofdegreesoftheirreduciblefactorsofR (F,f)inZ[x]isthe
+G
+sameasthelistofthelengthsoftheorbitsoftheactionofϕ(Gal(f))on{1,...,m}.
+For example, R (F,f) has a root in Z if and only if Gal(f) is conjugate under G
+G
+to a subgroup of H. For the proof, see [So1].
+Consider a generic irreducible polynomial
+n
+(cid:89)
+(3.1) f(x)= (x−x )=xn+a xn−1+···+a ∈Q[x]
+i n−1 0
+i=1
+where its roots x ,...,x are considered variables. Then S acts on Q[x ,...,x ]
+1 n n 1 n
+by permuting the variables.
+S ×Q[x ,...,x ]→Q[x ,...,x ]
+n 1 n 1 n
+(3.2)
+(τ,F(x ,...,x ))→F(τ(x ),...,τ(x )=:Fτ
+1 n 1 n
+ForanyG⊆S apolynomialF(x ,...,x )iscalledsymmetric under GifF =Fτ
+n 1 n
+for all τ ∈G. Let H denote the stabilizer of F in G
+H ={τ ∈G|F =Fτ}.
+(cid:0) (cid:1)
+Theresolvent polynomial of f(x) with respect to F ,denotedbyRes f,F ,
+G
+is defined as
+Res (cid:0) f,F (cid:1) = (cid:89) (x−Fσ(x ,...,x )).
+G 1 n
+σ∈G/H
+The product is over coset representatives of G/H, and the degree of the resolvent
+is k =|G|/|H|. The resolvent’s factorization over Q reveals information about the
+Galois group Gal(f), as its irreducible factors correspond to the orbits of Gal(f)
+acting on G/H.
+Theorem 3.3. The factorization of Res (cid:0) f,F (cid:1) over Q into irreducible factors has
+G
+degrees equal to the orbit lengths under the left action of Gal(f) on the right cosets
+G/H. The number of factors is the number of double cosets Gal(f)\G/H.
+Let us now go through the steps of how one would compute the resolvent when
+given G, F and a generic irreducible polynomial f(x) given in Let H be the stabi-
+lizer of F. Then ≤G. Denote by k =|G|/|H| the index of H in G.
+3.0.1. Express Roots Symbolically. : The roots θ = F(x ,...,x ) are func-
+σ σ(1) σ(n)
+tions of the roots x . Use Vieta’s formulas for the elementary symmetric sums of
+i
+f(x):
+s =x +···+x =−a ,
+1 1 n n−1
+(cid:88)
+s = x x =a ,
+2 i j n−2
+i<j
+.
+.
+.
+s =x ···x =(−1)na .
+n 1 n 0
+
+[PAGE 8]
+8FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+3.0.2. Compute Power Sums. : Define the power sums
+(cid:88) (cid:88)
+p = θm = [F(x ,...,x )]m.
+m σ σ(1) σ(n)
+σ∈G/H σ
+ExpandF(x ,...,x )m,sumovercosetrepresentatives,andexpresstheresult
+σ(1) σ(n)
+intermsofs ,...,s usingsymmetricpolynomialidentities. Forexample, ifF isa
+1 n
+linear form, p can be expressed using binomial expansions and symmetric sums;
+m
+for higher-degree F, use multivariate generating functions or character-theoretic
+projections to compute the sums efficiently.
+3.0.3. Apply Newton’s Identities. : Relate p to e via Newton’s identities:
+m j
+e =p ,
+1 1
+1
+e = (e p −p ),
+2 2 1 1 2
+1
+e = (e p −e p +p ),
+3 3 2 1 1 2 3
+.
+.
+.
+(cid:32)j−1 (cid:33)
+1 (cid:88)
+e = (−1)i−1e p +(−1)j−1p .
+j j j−i i j
+i=1
+Solve recursively to obtain e ,...,e . This recursion is stable for symbolic compu-
+1 k
+tation, allowing exact rational coefficients when starting from rational a .
+i
+3.0.4. Construct the Resolvent. : Form the polynomial using the computed e .
+j
+With e ,e ,...,e computed, the resolvent is
+1 2 k
+Res (cid:0) f,F (cid:1) =xk−e xk−1+e xk−2−···+(−1)ke .
+G 1 2 k
+This polynomial has degree k, and its coefficients are fully symbolic in the coef-
+ficients of f(x). Symbolic computation is exact but computationally intensive for
+high-degree resolvents, especially for septic polynomials with large k. For instance,
+the120-icresolventforsepticshascoefficientsofenormousdegreeinthea , requir-
+i
+ing computer algebra systems like Sage or Magma for practical evaluation.
+4. Resolvents of septics
+Considertheirreduciblepolynomialf ∈Q[x]in(2.1). Letitsrootsα ,α ,...,α
+1 2 7
+lie in its splitting field. The goal in Galois theory is to determine the Galois group
+Gal(f) ⊆ S , as this group provides information about the solvability of the poly-
+7
+nomial and the structure of its splitting field. To achieve this characterization,
+we rely on the construction and factorization of resolvent polynomials, which are
+specialized polynomials whose roots are certain algebraic expressions involving the
+original roots α .
+i
+Resolvent polynomials are formed by considering subgroups H ⊆ S and func-
+7
+tionsF(α ,...,α )invariantunderthesubgroupH. Theresolventassociatedwith
+1 7
+H is then constructed by taking the product of conjugates of this invariant under
+the cosets of H in S :
+7
+(cid:89)
+R (x)= (x−Fσ),
+H
+σ∈S7/H
+
+[PAGE 9]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY9
+where Fσ denotes the action of permutation σ on F. The degree of R (x) is given
+H
+bytheindex[S :H],whichguidesustowardsadeeperunderstandingoftheGalois
+7
+group structure by analyzing its factorization pattern over the rational field.
+The simplest resolvent polynomial for septic equations, known as the quadratic
+resolvent, employs the discriminant ∆ = (cid:81) (α −α )2. This invariant reflects
+i<j i j
+whetherpermutationsintheGaloisgroupareevenorodd. Thequadraticresolvent
+is then expressed as:
+R (x)=x2−∆.
+1
+ItsfactorizationpatterndirectlyteststheinclusionofGal(f)withinthealternating
+groupA . Explicitly, ifthequadraticresolventsplitsintolinearfactorsoverQ, the
+7
+GaloisgroupmustbeasubgroupofA . Conversely,irreducibilityofR (x)indicates
+7 1
+the presence of odd permutations, confirming that Gal(f) is exactly S .
+7
+To distinguish more intricate subgroups, we examine the 30-ic resolvent con-
+structed from an invariant associated with the subgroup PSL(3,2)∼ =L(3,2). This
+invariant is explicitly given by the polynomial expression:
+F =α α α +α α α +α α α +α α α +α α α +α α α +α α α ,
+2 3 1 4 4 2 5 5 3 6 6 4 7 7 5 1 1 6 2 2 7 3
+which remains fixed under the action of PSL(3,2). The 30-ic resolvent polynomial
+is then:
+(cid:89)
+R (x)= (x−Fσ).
+2 2
+σ∈S7/PSL(3,2)
+ThisresolventdiscriminatesthesimplesubgroupL(3,2)byfactorization: complete
+irreducibility corresponds to the full symmetric group, whereas certain prescribed
+factorizations such as degrees 1,7,8,14 uniquely signal Gal(f)⊆L(3,2).
+For deeper subgroup identification, particularly for the metacyclic group F =
+42
+C ⋊C , the 120-ic resolvent plays an essential role. Defined through a carefully
+7 6
+chosen invariant polynomial:
+F =α α (α +α )+α α (α +α )+α α (α +α )
+3 3 1 4 7 2 5 4 3 5 6 3 7
++α α (α +α )+α α (α +α )+α α (α +α )+α α (α +α ),
+4 6 7 3 5 1 7 6 1 2 6 4 2 7 3 6
+the resulting 120-ic resolvent is constructed as:
+(cid:89)
+R (x)= (x−Fσ).
+3 3
+σ∈S7/F42
+The explicit factorization patterns of this polynomial over Q, such as degrees
+1,7,14,21,42, conclusively determine whether Gal(f) ⊆ F . Membership in this
+42
+subgroup is particularly significant, as it implies solvability by radicals, connecting
+resolvent computations directly to classical algebraic solvability criteria.
+Additionally, resolvent polynomials formed by summation over distinct subsets
+of roots provide another effective method of subgroup detection. For instance, the
+35-ic resolvent polynomial defined by summation of triplets of roots:
+(cid:89)
+R(x)= (x−(α +α +α )),
+i j k
+1≤i<j<k≤7
+with stabilizer subgroup S ×S , offers precise patterns of factorization that dis-
+3 4
+tinctlycorrespondtosubgroupssuchasthedihedralgroupD ,theFrobeniusgroup
+7
+F , and others, greatly enriching the classification framework.
+21
+ResolventpolynomialsprovideasystematicwaytodetermineGbystudyingthe
+factorization patterns over Q of auxiliary polynomials constructed from the roots
+
+[PAGE 10]
+1F0ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+α . These methods trace back to Lagrange and Jordan and were refined for septic
+i
+polynomials by Foulkes. For a subgroup H ≤S and a polynomial F(x ,...,x )∈
+7 1 7
+Q[x ,...,x ] with stabilizer Stab (F)=H, the associated resolvent is
+1 7 S7
+R (f)(y)= (cid:89) (cid:0) y−F(α ,...,α ) (cid:1) ∈Q[y],
+F τ(1) τ(7)
+τ∈H\S7
+a monic polynomial of degree [S : H] = 5040/|H|. The irreducible factor degrees
+7
+of R (f)(y) correspond to orbit lengths under the left action of G on the right
+F
+cosets H\S , and the number of irreducible factors equals the number of double
+7
+cosets G\S /H [13].
+7
+(i) If G=S , then R (f)(y) is irreducible.
+7 F
+(ii) If G ≤ Hσ for some conjugate Hσ of H, then R (f)(y) splits completely
+F
+into linear factors over Q.
+(iii) For a maximal proper subgroup H < G′ ≤ S with G ≤ G′, if R (f)(y)
+7 F
+has a rational root, then G≤H; otherwise G=G′.
+Foulkes constructed three key resolvents for septics: a quadratic resolvent for
+A , a degree-30 resolvent for PSL(3,2), and a degree-120 resolvent for F . Their
+7 42
+factorizations distinguish all transitive subgroups of S .
+7
+4.1. The Quadratic Resolvent. This resolvent detects whether G⊆A :
+7
+(i) Let H =A , and let ∆= (cid:81) (α −α )2 be the discriminant of f.
+7 √ i<j i j
+(ii) Define F = ∆, which changes sign under odd permutations.
+1
+The corresponding resolvent is
+√ √
+R (x)=(x− ∆)(x+ ∆)=x2−∆,
+1
+of degree [S :A ]=2. Thus:
+7 7
+√
+(i) If G⊆A , then ∆∈Q and R (x) splits into linear factors.
+7 1
+(ii) If G=S , then R (x) is irreducible.
+7 1
+The discriminant ∆ is computed as Res(f,f′) [13].
+4.2. The 30-ic Resolvent for PSL(3,2). This resolvent tests for inclusion in
+PSL(3,2), a maximal subgroup of S :
+7
+(i) Let H =PSL(3,2), and define
+F =α α α +α α α +α α α +α α α +α α α +α α α +α α α ,
+2 3 1 4 4 2 5 5 3 6 6 4 7 7 5 1 1 6 2 2 7 3
+which is invariant under H.
+Then
+(cid:89)
+R (x)= (x−Fσ),
+2 2
+σ∈S7/PSL(3,2)
+of degree [S :PSL(3,2)]=30. Its factorization encodes:
+7
+(i) G=S : R (x) irreducible;
+7 2
+(ii) G=A : R (x) factors as 15,15;
+7 2
+(iii) G=PSL(3,2): factors 1,7,8,14.
+
+[PAGE 11]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY11
+4.3. The 120-ic Resolvent for C ⋊C . This resolvent targets the metacyclic
+7 6
+group C ⋊C :
+7 6
+(i) Let H =F , and define
+42
+F = α α (α +α )+α α (α +α )+α α (α +α )
+3 3 1 4 7 2 5 4 3 5 6 3 7
++α α (α +α )+α α (α +α )+α α (α +α )+α α (α +α ),
+4 6 7 3 5 1 7 6 1 2 6 4 2 7 3 6
+which is invariant under H.
+The resolvent is
+(cid:89)
+R (x)= (x−Fσ),
+3 3
+σ∈S7/C7 ⋊C6
+of degree [S :C ⋊C ]=120. If G⊆C ⋊C , then f is solvable by radicals, and
+7 7 6 7 6
+the factor degrees include 1,7,14,21,21,42.
+Berwick’s invariant cubic z3−ϕ′z2+Az−∆=0 (where ϕ′ involves square-root
+differences) refines this classification under field extensions [12].
+Table 2. Degrees of Irreducible Factors of Resolvents for Septic
+Galois Groups
+Galois Group R (x) (Quadratic) R (x) (30-ic) R (x) (120-ic)
+1 2 3
+S 2 30 120
+7
+A 1,1 15,15 120
+7
+PSL(3,2) 1,1 1,7,8,14 8,56,56
+C ⋊C 2 2,14,14 1,7,14,21,21,42
+7 6
+C ⋊C 1,1 1,7,7,7,7 1,7,7,7,7,21,21,21,21
+7 3
+D 2 2,14,14 1, 7×7,5×14
+7
+C 1,1 1,7,7,7,7 1, 17×7
+7
+4.4. Numerical Computation. Forhigh-degreeresolventsorcomplexG,numer-
+ical methods are more practical, as described by Cohen [2]. This approach approx-
+imates the roots of f(x), computes θ , and constructs the resolvent by rounding
+σ
+coefficients to integers, leveraging that Res (cid:0) f,F (cid:1) ∈Z[x] when f(x)∈Z[x] and F
+G
+has integer coefficients. The algorithm is:
+4.4.1. Approximate Roots. : Compute the roots x ,...,x ∈ C of f(x) to high
+1 n
+precision (e.g., 50–100 decimal places) using a root-finding algorithm like Newton-
+Raphson or Laguerre’s method. Newton-Raphson iterates
+x =x −f(x )/f′(x ),
+k+1 k k k
+converging quadratically for simple roots, while Laguerre’s method is more robust
+for polynomials, using cubic convergence via
+(cid:112)
+x =x −nf(x )/(f′(x )± (n−1)2f′(x )2−n(n−1)f(x )f′′(x )).
+k+1 k k k k k k
+4.4.2. Evaluate Resolvent Roots. : For each σ ∈G/H, compute
+θ =F(x ,...,x ).
+σ σ(1) σ(n)
+The set {θ } has k distinct values, assuming no accidental coincidences in the
+σ
+approximations.
+
+[PAGE 12]
+1F2ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+4.4.3. Compute Coefficients. : Form the resolvent
+Res (cid:0) f,F (cid:1) = (cid:89) (x−θ )=xk−e xk−1+···+(−1)ke .
+G σ 1 k
+σ∈G/H
+Calculatee usingpowersumsp = (cid:80) θm andNewton’sidentities,asinthesym-
+j m σ σ
+bolic method. Power sums are computed by summing the high-precision complex
+numbers, and Newton’s recursion is applied numerically.
+4.4.4. Round Coefficients. : Round each e to the nearest integer, ensuring accu-
+j
+racy with high-precision root approximations. To avoid errors, use interval arith-
+meticorincreasedprecision(e.g.,200digits)toconfirmtheintegervaluesliewithin
+error bounds less than 0.5.
+4.4.5. Verify. : Check the polynomial by evaluating at points (e.g., x = 0,1) or
+recomputing its roots, comparing to the θ , or factoring the rounded polynomial
+σ
+symbolically and checking consistency with group-theoretic expectations.
+Numerical methods are efficient but require careful precision management to
+avoid rounding errors [2]. For example, in septic cases, approximating roots to 100
+digits ensures resolvent coefficients are correctly rounded for degrees up to 120, as
+the condition number of the companion matrix is bounded for polynomials with
+bounded heights [11].
+TheGaloisgroupGal(f)isdetermineduniquelybythefactorizationpatternsof
+the resolvents T(x)=x2−∆, Ψ(x)=R (x), and Φ(x)=R (x).
+2 3
+Theorem 4.1. The Galois group Gal(f) is uniquely determined by the degrees of
+the irreducible factors of T(x), Ψ(x), and Φ(x) as listed in Table 2. Specifically:
+(1) S if T(x) and Ψ(x) are both irreducible.
+7
+(2) A if T(x) factors as 1,1 and Ψ(x) as 15,15.
+7
+(3) PSL(3,2) if T(x) has 1,1 and Ψ(x) has 1,7,8,14.
+(4) C ⋊C ifT(x)isirreducible,Ψ(x)has2,14,14,andΦ(x)has1,7,14,21,21,42.
+7 6
+(5) C ⋊C ifT(x)has1,1,Ψ(x)has1,7,7,7,7,andΦ(x)has1,7,7,7,7,21,21,21,21.
+7 3
+(6) C if T(x) has 1,1, Ψ(x) has 1,7,7,7,7, and Φ(x) has 1,17×7.
+7
+(7) D if T(x) is irreducible, Ψ(x) has 2,14,14, and Φ(x) has 1,7×7,5×14.
+7
+Proof. TherootsofeachresolventformorbitsunderG⊆S actingoncosetsS /H.
+7 7
+The stabilizers (A , PSL(3,2), C ⋊C ) ensure distinct factorization patterns, as
+7 7 6
+shown in [10,11]. A linear factor indicates G lies in a conjugate of the stabilizer
+subgroup. □
+These factorization patterns are later used as features in the machine learning
+classification of septic Galois groups.
+4.5. A 35-ic Resolvent via Triplet Sums. SoicherandMcKay[15]constructed
+a linear resolvent using 3-set sums of roots. Fix F =α +α +α ; its stabilizer is
+1 2 3
+H =S ×S (|H|=144), giving
+3 4
+(cid:89) (cid:0) (cid:1)
+R(x)= x−(α +α +α ) ,
+i j k
+1≤i<j<k≤7
+of degree [S : H] = 35 =
+(cid:0)7(cid:1)
+. A Tschirnhausen transformation ensures distinct
+7 3
+roots if needed.
+
+[PAGE 13]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY13
+To compute R(x), use power sums p = (cid:80) (α +α +α )m in terms of
+m i<j<k i j k
+elementary symmetric polynomials s = (−1)ra (s = −a , etc.) via Newton
+r 7−r 1 6
+identities:
+k
+(cid:88)
+e =p , ke = (−1)i−1e p , R(x)=x35−e x34+···+(−1)35e .
+1 1 k k−i i 1 35
+i=1
+Explicitly,
+p =15s =−15a ,
+1 1 6
+p =15(s2−2s )+10s =15a2−20a ,
+2 1 2 2 6 5
+p =−15a3+89a ,
+3 6 4
+.
+.
+.
+p =−35a5+··· ,
+35 0
+where higher p follow from symbolic symmetric expansions. These can be com-
+m
+puted symbolically or numerically for factorization.
+Table 3. Orbit-LengthPartitionsof3-SetsunderTransitiveSub-
+groups of S
+7
+G Orbit Lengths
+C 75
+7
+D 73,14
+7
+C ⋊C 72,21
+7 3
+C ⋊C 21
+7 6
+PSL(3,2) 7,28
+A 35
+7
+S 35
+7
+The 35-ic resolvent R(x) can determine G via factorization degrees, with aux-
+iliary discriminant tests for ambiguous cases [11]. For coefficients of the degree
+35 resolvent see Section A. As far as we are aware, this is the first time that this
+resolvent has been computed.
+Theorem 4.2. Let f ∈ Q[x] be monic, irreducible, and of degree 7. Then the
+degrees of the irreducible factors of the 35-ic resolvent R(x) determine Gal(f) as
+follows:
+(1) 7,7,7,7,7: G=C .
+7
+(2) 7,7,7,14: G=D .
+7
+(3) 7,7,21: G=C ⋊C .
+7 3
+(4) Single factor of degree 21:
+√
+(i) If g (x) (degree 42, with roots b ± d, where d = disc(f)/□) is re-
+d k
+ducible, then G=PSL(3,2);
+(ii) Otherwise G=F .
+42
+(5) Irreducible (35): if disc(f) is a square, G=A ; otherwise G=S .
+7 7
+Proof. The factor degrees correspond to orbit sizes of 3-sets under G [12]. The
+partitions 75, 73 ·14, and 72 ·21 uniquely identify C , D , and F , respectively.
+7 7 21
+Forpartition21,reducibilityofg (x)distinguishesPSL(3,2)(stabilizerinA )from
+d 7
+
+[PAGE 14]
+1F4ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+F . For 35, the discriminant criterion distinguishes A from S . Tschirnhausen
+42 7 7
+transformations preserve G. □
+Thissingle-resolventmethodiscomputationallylighterthanthetriple-resolvent
+approach and complements it in probabilistic classification studies [11].
+5. Database of the irreducible septics
+In this section, our objective is to build a database of irreducible polynomials
+f ∈ Q[x] of degree degf = n. The data is organized in a Python dictionary.
+Eachpolynomialf(x)= (cid:80)n a xi isrepresentedbyitscorrespondingbinaryform
+i=0 i
+f(x,y)= (cid:80)n a xiyn−i. In this way, each polynomial is identified with a point in
+i=0 i
+the projective space Pn, represented by the integer coordinates
+p=[a :···:a ]∈Pn,
+n 0
+where gcd(a ,...,a )=1.
+0 n
+Since f(x) is irreducible over Q and has degree n, we must have a ̸= 0 and
+n
+a ̸=0. Moreover, its discriminant ∆ is nonzero.
+0 f
+Next, we generate a dataset of these polynomials with a bounded height h. Let
+denote by Pn the set of points corresponding to these polynomials, i.e.,
+h
+Pn :={p=[a :···:a ]∈Pn |a a ̸=0,∆ ̸=0}.
+h n 0 0 n f
+To guarantee that each entry in the database is unique, we index the Python dic-
+tionary by the tuple (a ,...,a ). This approach ensures that polynomials are not
+0 n
+recorded more than once in the Python dictionary.
+For fixed h and n, the cardinality of Pn is bounded by
+h
+|Pn|≤4h2(2h+1)n−2.
+h
+To make the bound precise, we record the following counting formula for primitive
+projective points of exact height h.
+Lemma5.1(RationalPointsinProjectiveSpace). Letn≥1andh≥1beintegers.
+Let P (h) denote the number of primitive integer points x = (x ,x ,...,x ) ∈
+n 0 1 n
+Zn+1, modulo sign, with max |x |=h and gcd(x ,x ,...,x )=1. Then
+i i 0 1 n
+(2h+1)n+1−(2h−1)n+1 (cid:88) (cid:18) h (cid:19)
+P (h)= − P
+n 2 n d
+d|h
+d≥2
+where the sum runs over all integers d≥2 dividing h.
+For the case of degree d ≥ 7 and a given height h, one can construct these sets
+using SageMath as illustrated below:
+PP = ProjectiveSpace(d, QQ)
+rational_points = PP.rational_points(h)
+After generating the points, the data is normalized by clearing denominators so
+that all coordinates become integers. We then retain only those polynomials that
+are irreducible over Q. For each point p∈Pn, we compute the following:
+(a ,...,a ):[H(f),[ξ ,...,ξ ,∆ ], sig,Gal (f)].
+0 n 0 n f Q
+Here, H(f) denotes the height of f(x), [ξ ,...,ξ ] are the generators of the ring of
+0 n
+invariants for binary forms of degree n, the discriminant ∆ , sig is the signature,
+f
+and Gal (f) indicates the GAP identifier of the Galois group.
+Q
+
+[PAGE 15]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY15
+Table 4. Counts by height: rational vs. irreducible
+Height h Rational Irreducible
+1 3,280 916
+2 94,376 46,552
+3 863,144 538,170
+4 4,420,040 3,103,800
+Table 5. Number of points in P7(Q) by height
+Height h Points with height ≤h Points with exact height h
+1 3,280 3,280
+2 192,032 188,752
+3 2,875,840 2,683,808
+4 21,324,768 18,448,928
+5 106,977,568 85,652,800
+6 404,787,648 297,810,080
+7 1,278,364,320 873,576,672
+8 3,466,156,768 2,187,792,448
+9 8,467,372,480 5,001,215,712
+10 18,801,175,808 10,333,803,328
+5.1. Irreducible Septics. Wecreateadatabaseofallrationalpointsp∈P7 with
+projective height h≤4 such that
+f(x)=a x7+a x6+a x5+a x4+a x3+a x2+a x+a
+7 6 5 4 3 2 1 0
+isirreducibleoverQ. Afternormalizingtheleadingcoefficientto1,thispolynomial
+has the form (2.1). The Galois group of an irreducible septic is one of the seven
+transitive subgroups of S , as classified by Foulkes [4]: S , A , PSL(3,2), C ⋊C ,
+7 7 7 7 6
+C ⋊C , D , or C . Table 6 shows the counts of polynomials with each Galois
+7 3 7 7
+group for height h≤4.
+Table 6. Counts for Groups with Height ≤4
+Galois Group Count
+S 584,324
+7
+A 138
+7
+PSL(3,2) 136
+D 18
+7
+C ⋊C 4
+7 6
+C ⋊C 0
+7 3
+C 0
+7
+The absence of C ⋊C and C polynomials at height ≤4 may be due to their
+7 3 7
+rarityatlowheights,assuggestedbyFoulkes[4]. Forinstance,C polynomialsoften
+7
+arise from cyclotomic fields, as shown in Table 7, and typically appear at higher
+heights. To validate our database, we can apply Foulkes’ resolvent method [4] to
+computethefactorizationofthe30-icand120-icresolventsforsampledpolynomials,
+confirming their Galois groups against our computed GAP identifiers.
+
+[PAGE 16]
+1F6ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+5.2. Cyclic septic C polynomials. Height-bounded scans show that the cyclic
+7
+case C is rare at small height. In our search by projective height, the first poly-
+7
+nomial with Gal(f)∼ =C appears at height h=28:
+7
+f(x)=x7+x6−12x5−7x4+28x3+14x2−9x+1.
+ThismatchestheobservedscarcityofC atlowheight(seeTable4andthediscus-
+7
+sion there). Cyclotomic constructions of cyclic septic fields using Gaussian periods
+usually produce polynomials with larger coefficients than typical low-height exam-
+ples.
+6. Constructive Galois Theory
+We investigate the realization of finite groups as Galois groups of extensions of
+Q, employing geometric and arithmetic techniques involving branched coverings of
+the projective line and Hurwitz spaces. This section builds on foundational results
+from Serre [9] and Völklein [17], with a focus on the inverse Galois problem.
+6.1. Coverings of P1. A covering ϕ : X → P1 is a finite morphism of degree n
+from a smooth projective curve X, defined over a field K (typically K = C or
+Q), to the projective line P1. If the cover is Galois, there exists a finite group G
+such that X is a G-torsor over P1, with P1 ∼ = X/G. Here, G acts as the group
+of deck transformations, permuting the n preimages of a generic point t ∈ P1(K).
+The cover is ramified at a finite set S = {p ,...,p } ⊂ P1, and for each p , the
+1 r i
+inertia group at a ramification point above p is cyclic, generated by an element
+i
+g ∈ G whose order equals the ramification index. Serre [9, Chapter 4] establishes
+i
+that such a Galois cover corresponds to a finite Galois extension L/K(t), where
+L=K(X) is the function field of X and Gal(L/K(t))=G.
+6.2. Monodromy and Braid Action. The monodromy of a Galois cover ϕ :
+X → P1 with branch points {p ,...,p } is encoded by a tuple (g ,...,g ) ∈ Gr,
+1 r 1 r
+where g generates the inertia group above p . This tuple satisfies:
+i i
+(1) g ···g =1,
+1 r
+(2) ⟨g ,...,g ⟩=G.
+1 r
+Such a tuple is a Nielsen tuple, and the set of all tuples with g ∈ C (for
+i i
+conjugacy classes C=(C ,...,C )) forms the Nielsen class Ni(G,C), defined by
+1 r
+Völklein [17, Chapter 2, Section 2.2] as:
+Ni(G,C)={(g ,...,g )∈C ×···×C |g ···g =1, ⟨g ,...,g ⟩=G}/Inn(G),
+1 r 1 r 1 r 1 r
+where Inn(G) denotes conjugation by elements of G.
+The braid group B , with generators σ ,...,σ and relations:
+r 1 r−1
+(i) σ σ σ =σ σ σ for 1≤i≤r−2,
+i i+1 i i+1 i i+1
+(ii) σ σ =σ σ for |i−j|≥2,
+i j j i
+acts on Ni(G,C). The action of σ on a tuple (g ,...,g ) is:
+i 1 r
+σ ·(g ,...,g )=(g ,...,g ,g g g−1,g ,g ,...,g ).
+i 1 r 1 i−1 i i+1 i i i+2 r
+This operation, corresponding to a simple transposition of branch points p and
+i
+p in the fundamental group π (P1 \ {p ,...,p }), preserves G and C. Serre
+i+1 1 1 r
+[9, Chapter 5, Section 5.1] leverages this action to classify covers with identical
+Galois groups under deformation of branch points.
+
+[PAGE 17]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY17
+6.3. Hurwitz Spaces of Covers with Fixed Ramification Structure. The
+Hurwitz space H(G,C) is a moduli space parametrizing isomorphism classes of
+degree-n Galois covers ϕ : X → P1 over K with Galois group G and ramification
+typeC. Völklein[17,Chapter3,Section3.1]constructsH(G,C)asacomplexvari-
+ety,withpointsinbijectivecorrespondencewithNi(G,C). Itsdimensionisr−3for
+r ≥3, accounting for the choice of r branch points modulo the action of PGL (K),
+2
+which has dimension 3. A key result is the irreducibility theorem: H(G,C) is irre-
+ducibleifthebraidgroupB actstransitivelyonNi(G,C)[17,Theorem3.2]. Serre
+r
+[9, Chapter 6, Section 6.2] shows that H(G,C) admits a model over Q, enabling
+arithmetic investigations of Galois realizations.
+6.4. Realizing Covers with Galois Group over C(t). The Riemann Existence
+Theorem provides a cornerstone for constructing covers over C(t). As stated by
+Serre [9, Chapter 4, Section 4.2], for any finite group G, ramification type C, and
+tuple (g ,...,g )∈Ni(G,C), there exists a Galois cover ϕ:X →P1 over C with:
+1 r
+(i) Branch points {p ,...,p }⊂P1(C),
+1 r
+(ii) Monodromy tuple (g ,...,g ),
+1 r
+(iii) Galois group G.
+The extension C(X)/C(t) is Galois with Gal(C(X)/C(t)) = G, and the cover’s
+structure is uniquely determined by the monodromy up to isomorphism and braid
+group action. This theorem, rooted in the topological classification of covers via
+π (P1\{p ,...,p })→G, ensures that every finite group is realizable over C(t).
+1 1 r
+6.5. Rational Points on Hurwitz Spaces and Realizing Covers over Q(t).
+A rational point on H(G,C), when defined over Q, corresponds to a Galois cover
+ϕ : X → P1 over Q(t) with Galois group G and ramification type C. Such a cover
+arises from an irreducible polynomial f(x,t) ∈ Q(t)[x] of degree n, with branch
+points in P1(Q), satisfying Gal(Q(X)/Q(t))=G. Völklein [17, Chapter 4, Section
+4.1] identifies the existence of such points as critical to the inverse Galois problem
+over Q(t). However, the arithmetic geometry of H(G,C) imposes constraints: the
+action of Gal(Q/Q) on its components may obstruct rationality. Serre [9, Chap-
+ter 6, Section 6.3] analyzes these obstructions, noting that descent to Q requires
+compatibility with the Galois action on Ni(G,C).
+6.6. Hilbert’sIrreducibilityTheoremandRealizingCoversoverQ. Hilbert’s
+Irreducibility Theorem bridges covers over Q(t) to number fields. For an irre-
+ducible polynomial f(x,t) ∈ Q(t)[x] defining a Galois extension Q(X)/Q(t) with
+Gal(Q(X)/Q(t)) = G, the theorem asserts that for most t ∈ Q, the specialized
+0
+polynomialf(x,t )∈Q[x]remainsirreduciblewithGal(f(x,t )/Q)=G. Formally,
+0 0
+Serre [9, Chapter 3, Section 3.1] states:
+(i) Let f(x,t)∈Q[t][x] be irreducible over Q(t) with Galois group G.
+(ii) The set {t ∈ Q | f(x,t ) is reducible or Gal(f(x,t )/Q) ̸= G} is a thin
+0 0 0
+setinQ, i.e., containedintheimageofafiniteunionofpropersubvarieties
+under rational maps.
+This result, applied by Völklein [17, Chapter 5, Section 5.2], enables the con-
+struction of number fields with prescribed Galois groups by specializing rational
+points on P1(Q).
+
+[PAGE 18]
+1F8ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+6.7. Constructing Polynomials with Galois Group C . We now turn to the
+7
+problem of realizing the cyclic group C of order 7 as a Galois group over Q,
+7
+constructing explicit septic polynomials via the framework of constructive Galois
+theory. Our approach marries geometric insights from branched coverings and
+Hurwitz spaces with an algebraic construction using cyclotomic fields, culminating
+in the polynomials listed in Table 7.
+6.7.1. GeometricConstructionviaBranchedCoverings. Consideradegree-7Galois
+cover ϕ : X → P1 with Galois group C . We define its ramification structure by
+7
+selectingatypeC=(C ,C ,C ,C ), whereeachC isaconjugacyclassinC . Let
+1 2 3 4 i 7
+σ be a generator of C , represented as a 7-cycle. The non-trivial conjugacy classes
+7
+of C are {σk} for k = 1,2,3,4,5,6, each with cycle type (7), plus the trivial
+7
+class {1}. We choose C = (⟨σ⟩,⟨σ2⟩,⟨σ4⟩,⟨σ3⟩), corresponding to cycle types (7),
+(7), (7), and (3,3,1), respectively—the last indicating ramification indices 3 at two
+points and 1 at a third.
+TodeterminethegenusgofthecurveX,weapplytheRiemann-Hurwitzformula:
+(cid:88)
+2g−2=n·(−2)+ (e −1),
+i
+where n = 7 is the degree, and e are the ramification indices over the branch
+i
+points. For our ramification type:
+(i) Three points with e =e =e =7, contributing 3·(7−1)=18,
+1 2 3
+(ii) Onepointwithcycletype(3,3,1),contributing(3−1)+(3−1)+(1−1)=4.
+Thus:
+2g−2=7·(−2)+(6+6+6+4)=−14+22=8 =⇒ g =5.
+Hence, X is a genus-5 curve.
+The Riemann Existence Theorem guarantees the existence of such a cover over
+C. Define a monodromy tuple (σ,σ2,σ4,σ3)∈Ni(C ,C), where Ni(C ,C) denotes
+7 7
+the Nielsen class of tuples generating C with classes in C. Compute the product:
+7
+σ·σ2·σ4·σ3 =σ1+2+4+3 =σ10 =σ3,
+since σ7 = 1. To satisfy the condition that the product equals the identity, we
+adjust via the braid group action, e.g., to (σ,σ2,σ4,σ−7), yielding:
+σ·σ2·σ4·σ−7 =σ1+2+4−7 =σ0 =1,
+while still generating C .
+7
+The Hurwitz space H(C ,C) parametrizes these covers up to isomorphism. A
+7
+rational point on H(C ,C), defined over Q, corresponds to a cover ϕ : X → P1
+7
+over Q(t) with Galois group C , represented by an irreducible septic polynomial
+7
+f(x,t)∈Q(t)[x].
+6.7.2. Algebraic Construction via Cyclotomic Fields. To construct explicit exam-
+ples, we turn to cyclotomic fields, which naturally produce polynomials with cyclic
+Galois groups. The method proceeds as follows:
+(1) Select a prime p ≡ 1 (mod 7): This ensures 7 divides p−1. Examples
+include p=29,43,71.
+(2) Form the cyclotomic field: Q(ζ ), where ζ is a primitive p-th root of
+p p
+unity,hasdegreep−1overQ,withGaloisgroupGal(Q(ζ )/Q)∼ =(Z/pZ)×,
+p
+cyclic of order p−1.
+
+[PAGE 19]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY19
+(3) Identify the degree-7 subfield: Since 7 divides p − 1, there exists a
+unique subfield L ⊂ Q(ζ ) of degree 7, fixed by the subgroup of order
+p
+(p−1)/7.
+(4) Computetheminimalpolynomial: Theminimalpolynomialofaprim-
+itive element of L is an irreducible septic polynomial over Q with Galois
+group C .
+7
+Thisalgebraicconstructionalignswiththegeometricframework: thefieldexten-
+sion L/Q corresponds to a cover ϕ:X →P1 with ramification type C, represented
+by a rational point on H(C ,C).
+7
+Example 6.1 (p = 29). Take p = 29, where p−1 = 28 and 28/7 = 4. The field
+Q(ζ )hasdegree28,withacyclicGaloisgroupoforder28. Thesubgroupoforder
+29
+4 fixes a subfield L of degree 7. The minimal polynomial of a primitive element of
+L is:
+f(x)=x7+x6−12x5−7x4+28x3+14x2−9x+1,
+withheight28,listedinTable7. ItsGaloisgroupisC ,verifiedbyFoulkes’resolvent
+7
+method (Table 2), showing factorizations T(x)→(1,1), Ψ(ψ)→(1,7,7,7,7), and
+Φ(ϕ)→(1,17×7).
+6.7.3. Specialization and Hilbert’s Irreducibility. Specializing the cover ϕ:X →P1
+over Q(t) at a rational point t ∈ Q yields a polynomial f(x,t ) ∈ Q[x]. Hilbert’s
+0 0
+Irreducibility Theorem ensures that, for most t , f(x,t ) remains irreducible with
+0 0
+Galois group C . The polynomial for p = 29 above is such a specialization, as are
+7
+the others in Table 7, which catalog septic polynomials derived from cyclotomic
+subfields for various p.
+This synthesis of geometric and algebraic methods not only realizes C over
+7
+Q but also exemplifies the power of constructive Galois theory, bridging abstract
+covers to tangible polynomials.
+6.8. Septic extensions with Galois group C ⋊C . We construct infinite fam-
+7 3
+ilies of monic septics over Q whose Galois group is C ⋊C . A search by projective
+7 3
+height found the smallest example at height h=16:
+f (x)=x7−8x5−2x4+16x3+6x2−6x−2.
+min
+The pattern visible here suggests a systematic approach using Chebyshev polyno-
+mials of the first kind, defined by the recurrence
+T (x)=1, T (x)=x, T (x)=2xT (x)−T (x).
+0 1 n+1 n n−1
+Explicit computation gives
+T (x)=2x2−1,
+2
+T (x)=4x3−3x,
+3
+T (x)=8x4−8x2+1,
+4
+T (x)=16x5−20x3+5x,
+5
+T (x)=32x6−48x4+18x2−1,
+6
+T (x)=64x7−112x5+56x3−7x.
+7
+Let S =u2+7v2. The scaled polynomial
+√
+S7/2T (cid:0) x/ S (cid:1) =64x7−112Sx5+56S2x3−7S3x
+7
+
+[PAGE 20]
+2F0ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+Table 7. Irreducible degree-7 polynomials with Galois group C .
+7
+Coefficients Height p Galois
+(1,1,−12,−7,28,14,−9,1) 28 29 C
+7
+(1,1,−18,−35,38,104,7,−49) 104 43 C
+7
+(1,1,−30,3,254,−246,−245,137) 254 71 C
+7
+(1,1,−48,37,312,−12,−49,−1) 312 113 C
+7
+(1,1,−54,−31,558,−32,−1713,1121) 1713 127 C
+7
+(1,1,−84,−217,1348,3988,−1433,−1163) 3988 197 C
+7
+(1,1,−90,69,1306,124,−5249,−4663) 5249 211 C
+7
+(1,1,−102,−195,1850,978,−8933,5183) 8933 239 C
+7
+(1,1,−120,−711,−784,1956,2863,−343) 2863 281 C
+7
+(1,1,−144,399,2416,−10808,10831,−1237) 10831 337 C
+7
+(1,1,−162,−201,7822,12322,−107717,−193369) 193369 379 C
+7
+(1,1,−180,−103,6180,11596,−25209,−49213) 49213 421 C
+7
+(1,1,−192,275,3952,4136,−81,−863) 4136 449 C
+7
+(1,1,−198,−907,4302,20582,−18973,−56911) 56911 463 C
+7
+(1,1,−210,1423,−1410,−8538,9203,19427) 19427 491 C
+7
+(1,1,−234,335,13254,−42874,−55309,71879) 71879 547 C
+7
+(1,1,−264,−151,13288,18556,−69425,34621) 69425 617 C
+7
+(1,1,−270,116,19848,−31904,−375552,720896) 720896 631 C
+7
+(1,1,−282,1345,5370,−30042,−14893,115169) 115169 659 C
+7
+(1,1,−288,316,23504,−53056,−541952,1722368) 1722368 673 C
+7
+(1,1,−300,1631,5140,−23794,−59049,−18773) 59049 701 C
+7
+(1,1,−318,−1031,26070,125148,−420841,−2302639) 2302639 743 C
+7
+(1,1,−324,−1483,20876,129744,36999,−54027) 129744 757 C
+7
+(1,1,−354,979,30030,−111552,−715705,2921075) 2921075 827 C
+7
+(1,1,−378,−973,13106,−9624,−64665,91125) 91125 883 C
+7
+(1,1,−390,−223,18058,30856,−116657,−225929) 225929 911 C
+7
+(1,1,−408,992,48064,−204560,−1603520,8290816) 8290816 953 C
+7
+(1,1,−414,−4381,−10434,32702,167651,182573) 182573 967 C
+7
+hasintegercoefficientsinS becausetheexponentsofS are(7−j)/2forj =1,3,5,7,
+allnonnegativeintegers. Addingaconstantterm−uS3producesthetwo-parameter
+family
+G (x;u,v)=64x7−112Sx5+56S2x3−(7S3+uS3), S =u2+7v2.
+7
+For (u,v)=(1,1) we obtain S =8 and
+G (x;1,1)=64x7−896x5+3584x3−3584x−512.
+7
+Lemma 6.2 (Integral scaling). For any indeterminate S (or nonzero element of
+√
+a characteristic-zero field), S7/2T (x/ S) belongs to Q[S][x] and has degree 7 with
+7
+leading coefficient 64.
+Proof. OnlyoddpowersappearinT (x). Eachtermc xj contributesc S(7−j)/2xj;
+7 j j
+the exponent (7−j)/2 is a nonnegative integer, and c =64. □
+7
+Theorem 6.3. Define
+G (x;u,v)= (cid:0) u2+7v2(cid:1)7/2 T (cid:0) x/ (cid:112) u2+7v2 (cid:1) −u(u2+7v2)3.
+7 7
+
+[PAGE 21]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY21
+(1) Over Q(u,v) the Galois group of G is C ⋊C .
+7 7 3
+(2) For coprime integers (r,s) with 7 ∤ rs, all but a thin set of specialisations
+G (x;r,s)∈Q[x] are irreducible with the same Galois group C ⋊C .
+7 7 3
+Hencethereareinfinitelymanynon-isomorphicdegree-7fieldsoverQwhoseGalois
+closures have group C ⋊C .
+7 3
+Proof. Lemma6.2confirmsthatG isagenuinesepticoverthefunctionfield. The
+7
+genericGaloisgroupC ⋊C isthep=7instanceoftheChebyshevconstructionin
+7 3
+Bruen–Jensen–Yui polyciteBruenJensenYui86. Their effective Hilbert irreducibil-
+ity theorem guarantees that integer specialisations with 7 ∤ rs, outside a thin set,
+preserve irreducibility and the Galois group. Distinct discriminants arising from
+infinitely many such (r,s) yield non-isomorphic fields. □
+Our computation pipeline discovered 24,374 septics with Galois group C ⋊C .
+7 3
+Togetherwiththe84septicsthatwehave, thecollectionnowcontains24,458poly-
+nomials with Galois group C ⋊C .
+7 3
+7. Machine Learning Approaches for Classifying Galois Groups of
+Irreducible Degree-7 Polynomials
+Inthissection,wedescribethemachinelearningstrategyweusedtoclassifythe
+Galois groups of irreducible degree-7 polynomials over Q. Our method spans the
+fullpipeline, fromassemblingthedatasettosettingupbaselineclassifiersandthen
+improving them by incorporating algebraic invariants. We begin with an overview
+of how we constructed the dataset, followed by details on our initial models, one
+that tackles all groups at once and another that sets aside the dominant S cases
+7
+and conclude with a refined version that draws on key features rooted in Galois
+theory.
+To carry out these experiments, we required a large set of irreducible monic
+degree-7 polynomials over Q, each tagged with its corresponding Galois group.
+We put this together by combining entries from the LMFDB [5] with some extra
+polynomials that we generated ourselves. Pulling data from the LMFDB for all
+degree-7 number fields gave us 1,163,875 entries in total, where each one provides
+theminimalpolynomial,discriminant,Galoisgroupintransitivenotation,andclass
+group. The breakdown of groups in this LMFDB pull is summarized in Table 8.
+Table 8. Galois groups in the LMFDB degree-7 data.
+Group Count
+S 1,062,232
+7
+A 56,887
+7
+PSL(3,2) 40,861
+C ⋊C 1,547
+7 6
+D 2,135
+7
+C ⋊C 84
+7 3
+C 129
+7
+Integrating the locally computed polynomials as detailed in §5, §6.7,§6.8 in-
+creased the total to 1,686,353 unique entries. The updated distribution for this
+combined dataset appears in Table 9.
+
+[PAGE 22]
+2F2ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+Table 9. Galois groups in the full dataset.
+Group Count
+S 1,559,957
+7
+A 56,997
+7
+PSL(3,2) 40,977
+C ⋊C 24,457
+7 3
+D 2,163
+7
+C ⋊C 1,550
+7 6
+C 252
+7
+This final dataset, named AIMS-7, is available at [6]. It includes representa-
+tives from every transitive subgroup of S and serves as the foundation for all our
+7
+training, validation, and testing.
+7.1. All-Groups Baseline Model. To establish a baseline for classifying Galois
+groups based solely on polynomial coefficients, we first trained a model on the
+full AIMS-7 dataset. This allowed us to assess the information contained in the
+raw coefficients regarding the seven transitive subgroups listed in Table 9: S , A ,
+7 7
+PSL(3,2), C ⋊C , D , C ⋊C , and C .
+7 3 7 7 6 7
+We employed a histogram-based gradient boosting classifier, chosen for its effi-
+ciency with large datasets and numerical features. The hyper parameters included
+a learning rate of 0.08, a maximum of 500 iterations with early stopping after 20
+unchanged iterations, and L2 regularization of 10−4. To address the severe class
+imbalance,whereS accountsformorethan92%oftheentries,weassignedsample
+7
+weights proportional to (median count/class count(c))0.5, thereby emphasizing the
+underrepresented groups without excessive bias.
+Thefeaturesconsistedonlyofthecoefficients,expandedintocolumnsa through
+0
+a , with no additional preprocessing. We performed a stratified 60/40 train-test
+7
+split, resulting in 1,011,811 polynomials for training and 674,542 for testing, while
+maintaining the original class proportions. On the training set, 5-fold stratified
+cross-validation yielded balanced accuracies ranging from 0.7357 to 0.7625, with a
+meanof0.7526±0.0095. Theseoutcomesindicatethatthecoefficientsaloneconvey
+substantial details about the Galois groups.
+After retraining on the full training set, evaluation on the test set gave a bal-
+anced accuracy of 0.7726 and an overall accuracy of 0.9479. As expected given the
+imbalance, performance was strong for S with precision 0.9934 and recall 0.9653.
+7
+And for C ⋊C the precision is 0.9982 and the recall is 0.9952. Here, precision
+7 3
+measures the proportion of correct positive predictions among all positive predic-
+tions for a class, like how accurate the model is when it predicts that group, while
+recall indicates the proportion of actual instances of that class that were correctly
+identifiedsohowwellthemodelfindsalltruecases. However,distinguishingA and
+7
+PSL(3,2)provedchallenging: A achievedprecision0.5314andrecall0.8270,while
+7
+PSL(3,2) had precision 0.4344 and recall 0.4552, with frequent misclassifications
+betweenthemandtowardS . Forthesmallergroups,theweightingimprovedrecall
+7
+atthecostofprecisionforinstance, C reachedrecall0.8911withprecision0.6250,
+7
+C ⋊C recall 0.6306 with precision 0.2787, and D recall 0.6439 with precision
+7 6 7
+0.1307.
+
+[PAGE 23]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY23
+In summary, this coefficients-only baseline demonstrates that basic polynomial
+data provides meaningful classification power. Yet the predominance of S en-
+7
+courages over prediction of that group, limiting accuracy for the rarer cases. To
+improve on this, we subsequently restricted attention to the non-S polynomials
+7
+and incorporated algebraic invariants.
+7.2. Non-S Model with Algebraic Features. For a better separate the rarer
+7
+Galois groups, we limited our work to the 126,396 polynomials from the AIMS-
+7 dataset without S as the Galois group. This subset includes A , PSL(3,2),
+7 7
+C ⋊C , D , C ⋊C , and C . It directly handles the big S imbalance shown in
+7 3 7 7 6 7 7
+Table 9—over 92% of the full set. Now we can focus on the fine algebraic details
+that help tell these groups apart. Class sizes still differ in this subset. We kept
+using sample weights: w(c) ∝ (median count/class count)0.5. This helps highlight
+small groups like C .
+7
+We used the same histogram-based gradient boosting classifier as before. Set-
+tings stayed the same: learning rate 0.08, up to 500 iterations, early stop after 20
+unchanged ones, and L2 regularization of 10−4. It suits large, uneven datasets and
+simple number inputs well.
+Features included the coefficients a through a . We added more: the discrim-
+0 7
+inant’s sign and its stabilized log of the absolute value. Plus, five j-invariants j
+0
+through j . We applied a signed log (1+|x|) to each extra feature. This controls
+4 10
+large or small values but keeps signs.
+We split the data 60/40, stratified by class. That gave 75,837 training samples
+and 50,559 for testing. This size works for reliable checks, even on small classes.
+On the training data, 5-fold stratified cross-validation averaged a balanced ac-
+curacy of 0.8410±0.0132. Balanced accuracy means the average recall over all
+classes. Itgivesafairscorewithunevengroups. Thisbeatsthebaselineandshows
+the algebraic features add real value.
+We retrained on the full training set. The test set got a balanced accuracy of
+0.8525. SeeTable10fordetailspergroup. Heretheprecisionistheshareofcorrect
+predictions for a group, how accurate when it picks that one. Recall is the share of
+true cases it finds how many real ones it catches. F1-score balances them as their
+harmonic mean. Scores are top-notch for C ⋊C . They’re solid for cyclic and
+7 3
+dihedral groups. But A and PSL(3,2) still overlap some.
+7
+Table 10. Classification Report for the Non-S Model on the Test Set
+7
+Galois Group Precision Recall F1-Score
+A 0.7729 0.8850 0.8252
+7
+PSL(3,2) 0.7969 0.6374 0.7083
+C ⋊C 0.9995 0.9970 0.9983
+7 3
+D 0.8274 0.8925 0.8587
+7
+C ⋊C 0.8802 0.7823 0.8284
+7 6
+C 0.9394 0.9208 0.9300
+7
+Macro Avg 0.8694 0.8525 0.8581
+Weighted Avg 0.8271 0.8254 0.8216
+
+[PAGE 24]
+2F4ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+Table 11 is the confusion matrix. It counts true labels against predicted ones.
+It shows main problems: 2,616 true A called PSL(3,2), and 5,923 the other way.
+7
+Outside this pair, errors are rare. This points to the model’s skill at splitting off
+cyclic and dihedral groups. Those have tighter structures.
+Table 11. Confusion Matrix for the Non-S Model on the Test
+7
+Set (Rows: True, Columns: Predicted)
+A PSL(3,2) C ⋊C D C ⋊C C
+7 7 3 7 7 6 7
+A 20,178 2,616 0 5 0 0
+7
+PSL(3,2) 5,923 10,447 1 19 1 0
+C ⋊C 3 21 9,754 3 0 2
+7 3
+D 2 20 2 772 65 4
+7
+C ⋊C 2 2 0 131 485 0
+7 6
+C 0 3 2 3 0 93
+7
+Forcompleteness, wealsorepeatedthesamepipelinewithalternativetrain–test
+splits of 50/50 and 80/20. In classical machine learning practice, an 80/20 split is
+often the default choice, since it gives the model as much training data as possible
+while still keeping a separate test set. In our case, all three splits produced very
+similar test balanced accuracies, in a narrow range around 0.85–0.87, with a slight
+gain when more data was allocated to training. We chose to report detailed results
+forthe60/40split,whichstillfollowsthisintuitionthatmostofthedataisusedfor
+learning, but it leaves a particularly large and stratified test set. The full training
+and evaluation pipeline is available in our public repository [7].
+8. Symbolic Neural Networks for Galois Group Classification
+Ourmachinelearningexperimentspointedtoasmallsetoffeatures,thepolyno-
+mial coefficients, aspects of the discriminant, and certain algebraic invariants, that
+prove especially useful in identifying Galois groups. Building on that observation,
+we now explore the idea of a symbolic neural network, which brings these features
+front and center in the model’s design. Traditional neural networks deliver good
+results,yettheycanfeelopaquewhenitcomestohowtheyincorporatemathemat-
+ical knowledge. A symbolic network, on the other hand, pairs learning from data
+with explicit symbolic computations, offering greater clarity while drawing directly
+on what we know from the field.
+These kinds of networks, often termed neuro-symbolic systems, aim to merge
+statistical patterns with logical structures. In disciplines like algebra and number
+theory, where symmetries and invariants are key, this combination makes a lot of
+sense. ClassifyingGaloisgroupsisn’tjustamatterofcrunchingnumbers;itinvolves
+recognizing the underlying symmetries in the roots. By hardwiring calculations for
+things like discriminants and resolvents, the network creates representations that
+tie back to core theory.
+Focusing on our irreducible monic septics over the rationals, the boosting model
+outcomes highlight the discriminant’s sign, which is vital for even-permutation
+groupswhensquare, itsscaledlogarithm, andmodifiedj toj invariantsasessen-
+0 4
+tialforsortingoutconfusions,likethosebetweenA andPSL(3,2),oramongcyclic
+7
+
+[PAGE 25]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY25
+and dihedral types. This shaped how we structured things: begin with pulling in-
+variants algebraically from the coefficients, such as handling the discriminant and
+its features, then apply scaling via signed logs to keep numbers manageable. From
+there, layers mix in the raw data, perhaps using attention to pick out what’s most
+relevant for group differences.
+Putting it together, the input comes as the coefficient vector (a ,...,a ,1) for
+0 6
+the monic form, including that leading one for an even eight entries. The network
+flows like this:
+1. Symbolic Preprocessing Layer: Extracts core invariants through fixed
+formulas, the discriminant and j to j as septic-specific resolvents. Out
+0 4
+comesavectoroftheseuntreatedvalues,groundingthemodelinquantities
+unchanged by root reordering.
+2. Feature Transformation Layer: To cope with vast value ranges, each x
+gets mapped to sgn(x)·log (1+|x|), keeping signs for important qualities
+10
+like square discriminants and taming sizes for reliable training.
+3. Concatenation Layer: Blends the initial coefficients with these adjusted
+invariants into a 15-entry vector (eight coefficients, two discriminant parts,
+five tuned j ). This setup allows balancing straightforward polynomial
+i
+traits against theory-derived ones.
+4. Dense Neural Layers: Two connected layers with 128 nodes, then 64,
+with ReLU each time, tease out complex nonlinear links, leaning on the
+symbolic base to spot what sets groups apart.
+5. AttentionLayer: Aself-attentionsetupdynamicallyemphasizesfeatures,
+sayliftingthediscriminantforparitytestsorspecificj forsubgroupclues,
+i
+honing in on the essentials.
+6. Output Layer: Softmax across six nodes yields probabilities for non-S
+7
+groups: A , PSL(3,2), C ⋊ C , D , C ⋊ C , and C . We train with
+7 7 3 7 7 6 7
+weighted cross-entropy to level the playing field for scarcer groups, in line
+with past methods.
+Training sticks to our earlier approach of stratified splits and balancing, but
+the symbolic elements open doors for insight perhaps tracing attention flows to see
+which invariants sway decisions in tricky spots like A against PSL(3,2).
+7
+Inessence,thisframeworkextendsourboostingworkwhileboostingreadability,
+applied to the AIMS-7 data, it could offer rough symbolic shortcuts for classifica-
+tions,possiblypromptingfreshideasintheory. It’sstillinearlystages,butlayering
+on features like Frobenius cycles modulo primes might make it a go-to helper for
+algebraic studies. Further out, the approach could reach into higher degrees, using
+symbolic anchors to navigate denser Galois landscapes.
+9. Extending to Higher-Degree Polynomials
+The work presented here centers on irreducible monic polynomials of degree 7
+over Q, a range where the transitive subgroups of S are fully cataloged, Galois
+7
+groups can be computed reliably, and invariants such as j ,...,j are available in
+0 4
+explicit form. This setting allows us to build and test the symbolic neural network
+inSection8withsomeconfidence,usingcomputeralgebratocheckeverylabeland
+every invariant.
+PushingtohigherdegreesrevealsclearlimitsonboththeGaloisandtheinvariant
+side. For Galois computations, methods [2] have no theoretical degree cap and are
+
+[PAGE 26]
+2F6ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+implementedinsystemssuchasPARI/GP,andSageMath[16]. However,PARI/GP
+and SageMath which uses PARI/GP by default, that support this computation for
+polynomials up to degree 11 . It will require the galdata package for degrees 8–11,
+which is included in SageMath. For degrees higher than 11, SageMath does not
+haveabuilt-inopen-sourcemethodtoreliablyidentifythetransitivegroupwithout
+externalsoftwarelikeMagma. Attemptsheremayfailduetocomputationallimits,
+such as memory or time constraints when trying to compute the Galois closure
+explicitly. In practice, the running time and memory usage increase rapidly with
+the degree and with the size of the discriminant. Computing Gal(f/Q) for large
+random polynomials of degree n ≥ 10 is already costly, and scaling up to build
+datasets on the scale of AIMS-7 in degrees 12 or 15 would require substantial
+resources. Beyond that, routine checks on large families of random polynomials
+become impractical.
+Invarianttheoryfacessimilarissues. Forbinaryforms,explicitminimalgenerat-
+ing sets for the invariant rings are known in degrees up to 10; see Curri [3] and the
+references therein for a unified account of the cases 3 ≤ d ≤ 10. For larger d one
+still has Hilbert’s finiteness theorem, but no comparably concrete list of generators
+is available. In that regime the clean flow
+coefficients −→ explicit invariants −→ symbolic network
+breaks down.
+These constraints, however, suggest a direction rather than an endpoint. De-
+gree7servesasacontrolledprovingground,guidingextensionstodegrees8through
+10, where invariants are still accessible and Galois algorithms remain viable. One
+can imagine training tailored networks on carefully chosen families in these de-
+grees and tracking which combinations of coefficients and low-degree invariants are
+actually used in the classification.
+For higher degrees, where labelled data are sparse and full invariant rings are
+not known explicitly, the role of the network changes from classifier to exploratory
+tool. By examining the weights on coefficient patterns or on approximate invari-
+ants, one may be able to pick out expressions that consistently separate groups in
+examplesandthereforedeserveatheoreticalexplanation. Theaimisnottoreplace
+Galois group algorithms, but to supplement them with heuristic guidance. With
+combinations of coefficients that behave like resolvents for certain subgroups and
+that might eventually be understood in purely algebraic terms.
+In short, septics are not the end of the story, they are a launchpad. Degree 7
+is one of the last places where both the Galois side and the invariant side are still
+explicit enough that one can attach a clear algebraic meaning to each layer of a
+symbolic network. Extending even modestly beyond this range could help connect
+heavy computational tools with broader classification results, and turn the present
+limitations into questions for future work.
+9.1. Statistical analysis of the non-S database. In this subsection we keep
+7
+the same non-S database and notation as above. All plots are functions of the
+7
+logarithmic height h(f)=log (H(f)+1) and log |∆(f)|.
+10 10
+9.1.1. Distribution of Galois groups. The overall class frequencies are shown in
+Figure 2. One immediately sees that the simple groups A and PSL(3,2) occupy
+7
+most of the disk, while the smaller groups C , C ⋊C , C ⋊C and D contribute
+7 7 3 7 6 7
+
+[PAGE 27]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY27
+Figure 2. Relative frequencies of the six non-S Galois groups.
+7
+only thin slices. Thus, even after removing the S -part, the dataset is strongly
+7
+biased toward the two “generic” simple groups.
+9.1.2. Log-height distributions by group. The empirical distributions of h(f) for
+each Galois group are given in Figure 3. The six coloured histograms show that
+the groups live on very different horizontal ranges. The distributions for A and
+7
+PSL(3,2) are narrow and concentrated between roughly h≈1 and h≈3, whereas
+the distributions for C and C ⋊C are shifted far to the right and have long tails
+7 7 3
+extending beyond h≈10.
+The same phenomenon is visible in the boxplots of Figure 4. Here the vertical
+displacement of the boxes encodes the differences between groups: the median log-
+height for C ⋊C lies high above that of A , and the interquartile ranges do not
+7 3 7
+overlap. In particular, the order of the medians is
+C ⋊C ≫ C > D ≈C ⋊C > PSL(3,2)≳A .
+7 3 7 7 7 6 7
+Figure 5 summarises this information in a single bar plot: the mean log-height
+E[h(f)|G] decreases steadily as we move from C ⋊C and C to A .
+7 3 7 7
+9.1.3. Log-height versus group complexity. To place the six groups on a single hor-
+izontal scale we use the complexity index c(G)∈{1,...,6} defined earlier, ordered
+from C up to A . Figure 6 shows the point cloud
+7 7
+(c(G(f)), h(f))
+forallpolynomialsinthedatabase. Eachverticalcolumncorrespondstoonegroup.
+Thetallestcolumnsoccuratc(G)=1and2(forC andC ⋊C ),andthecolumns
+7 7 3
+get visibly shorter as one moves towards c(G)=5 and 6 (for PSL(3,2) and A ).
+7
+The mean behaviour is extracted in Figure 7, where we plot the average log-
+height at each complexity level. The curve starts high at c = 1,2, drops sharply
+at c = 3, and then decreases slowly up to c = 6. Thus, in our data, greater group
+
+[PAGE 28]
+2F8ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+Figure 3. Empirical distributions of the log-height h(f) for each
+non-S Galois group.
+7
+Figure 4. Boxplotsofh(f)byGaloisgroup. Eachgroupoccupies
+its own characteristic height range.
+complexity is associated with smaller defining height, which is the opposite of the
+naive expectation that “more complicated groups should require more complicated
+polynomials.”
+9.1.4. Discriminant statistics and correlation with height. The histogram in Fig-
+ure8showsthedistributionoflog |∆(f)|forthenon-S database. Mostmasslies
+10 7
+
+[PAGE 29]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY29
+Figure 5. Mean log-height E[h(f)|G] for each non-S Galois group.
+7
+Figure 6. Scatter plot of h(f) versus the complexity index c(G).
+Each vertical strip corresponds to one Galois group.
+between10and20,withavisibletailofpolynomialswhosediscriminantmagnitude
+is several orders of magnitude larger.
+Finally, Figure 9 plots the pairs
+(cid:0) (cid:1)
+h(f), log |∆(f)|
+10
+and colours each point by its Galois group. The cloud has a clear diagonal shape:
+large heights tend to come with large discriminants. The colour structure matches
+what we observed before: the C and C ⋊C points populate the region with
+7 7 3
+both large height and large discriminant, whereas the A and PSL(3,2) points are
+7
+concentrated near the lower-left corner.
+All statistical plots and clustering analyses in this section were produced with
+our public implementation [8].
+
+[PAGE 30]
+3F0ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+Figure 7. Mean log-height as a function of c(G). The decreasing
+curve shows that higher group complexity is realised by smaller
+heights in this database.
+Figure 8. Histogram of log |∆(f)| for the non-S database.
+10 7
+10. Concluding Remarks
+This work introduces a scalable computational framework for the classification
+of Galois groups associated to irreducible degree-7 polynomials over Q. By com-
+bining classical tools such as resolvent factorizations and invariant theory with
+modern data-driven methods, we construct a reproducible dataset of over one mil-
+lion septics and demonstrate that algebraic invariants derived from transvections
+can significantly improve classification performance, particularly for rare solvable
+groups.
+The resulting neurosymbolic model illustrates the effectiveness of hybrid ap-
+proaches that integrate symbolic algebraic features with supervised learning, of-
+fering improved interpretability over purely black-box classifiers. The empirical
+
+[PAGE 31]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY31
+Figure 9. Joint plot of h(f) versus log |∆(f)|, coloured by Ga-
+10
+lois group. Larger heights tend to be accompanied by larger dis-
+criminants.
+analysis highlights both the utility and limitations of current methods, especially
+under class imbalance induced by the natural distribution of Galois groups under
+height constraints.
+Several avenues for further research emerge from this study. First, the meth-
+ods developed here can be extended to polynomials of higher degrees, where the
+classification problem becomes substantially more complex and current resolvent
+constructions may require further refinement or approximation. Second, the struc-
+tureanddistributionofGaloisgroupsinfamiliesdefinedbydifferentheightorshape
+conditionsremainsanopenareaofempiricalinvestigation. Third,thecombination
+ofthisframeworkwitharithmeticgeometryparticularlythestudyofmodulispaces
+and Hurwitz covers may enable more systematic realizations of specific groups as
+Galois groups over Q.
+From a computational perspective, future work may explore the integration of
+unsupervised learning techniques, the generation of synthetic rare group exam-
+ples, and the refinement of invariant-based feature engineering. The database con-
+structedinthispaperprovidesafoundationforsuchextensionsandmayalsoserve
+as a benchmark for future work on the Inverse Galois Problem in both theoretical
+and experimental contexts.
+References
+[1] E. Badr, E. Shaska, and T. Shaska, Rational functions on the projective line from a com-
+putational viewpoint, Journal of Symbolic Computation (2025), available at 2503.10835.
+https://arxiv.org/abs/2503.10835.
+[2] HenriCohen,A course in computational algebraic number theory,GraduateTextsinMath-
+ematics,vol.138,Springer-Verlag,Berlin,1993.
+[3] Elira Curri, On the semistability of binary forms over number fields (2021), available at
+2111.04853.https://arxiv.org/abs/2111.04853.
+[4] H.O.FOULKES,Theresolventsofanequationoftheseventhdegree,TheQuarterlyJournal
+ofMathematicsos-2(193101),no.1,9–19,availableathttps://academic.oup.com/qjmath/
+article-pdf/os-2/1/9/4460892/os-2-1-9.pdf.https://doi.org/10.1093/qmath/os-2.1.9.
+
+[PAGE 32]
+3F2ROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY
+[5] The LMFDB Collaboration, The L-functions and modular forms database (2025).
+https://www.lmfdb.org/NumberField/?degree=7.
+[6] JMezinaj,Aims-7dataset(2025)./Users/jurimezini/Library/CloudStorage/Dropbox/Sage_Galois7/AIMS-
+7.csv.
+[7] , Machine-learning-galois-7-2025 repository, GitHub repository (2025).
+https://github.com/YuriMezini/Machine-Learning-Galois-7-2025.
+[8] , Statistical-analysis-galois-deg-7 repository, GitHub repository (2025).
+https://github.com/YuriMezini/Statistical-Analysis-Galois-Deg-7-.
+[9] Jean-Pierre Serre, Topics in galois theory, 2nd ed., A K Peters/CRC Press, Wellesley, MA,
+2007.
+[10] E.ShaskaandT.Shaska,Polynomials, galois groups, and database-driven arithmetic,Con-
+temporaryMathematics(2026).https://arxiv.org/html/2501.12978v1.
+[11] EliraShaskaandTanushShaska,Machinelearningformodulispaceofgenustwocurvesand
+an application to isogeny-based cryptography, J. Algebraic Combin. 61 (2025), no. 2, Paper
+No.23,35.https://doi.org/10.1007/s10801-025-01393-8. MR4870337
+[12] Elira Shaska and Tony Shaska, Galois groups of polynomials and neurosymbolic networks
+(2025),availableat2501.12978.https://arxiv.org/abs/2501.12978.
+[13] T.Shaska,From hyperelliptic to superelliptic curves.Inprogress.
+[14] ,Gradedneuralnetworks,InternationalJournalofDataScienceintheMathematical
+Sciences(2025),availableat2502.17751.https://arxiv.org/abs/2502.17751.
+[15] Leonard Soicher and John McKay, Computing galois groups over
+the rationals, Journal of Number Theory 20 (1985), no. 3, 273–281.
+https://www.sciencedirect.com/science/article/pii/0022314X85900228.
+[16] TheSageDevelopers,SageMath,thesagemathematicssoftwaresystem(version10.x)(2025).
+https://www.sagemath.org.
+[17] Helmut Völklein, Groups as galois groups: An introduction, Cambridge University Press,
+Cambridge,1996.
+
+[PAGE 33]
+FROM POLYNOMIALS TO DATABASES: ARITHMETIC STRUCTURES IN GALOIS THEORY33
+Appendix A. Coefficients of the degree 35 resolvent
+e1=−15a6,
+e2=105a2 6+10a5,
+e3==−455a3 6+150a6a5+ 8
+3
+9 a4,
+e4=1365a4 6−980a2 6a5− 8
+3
+0 a2 5− 59
+3
+6 a6a4+ 5
+3
+6 a3,
+e5=−4095a5 6+3675a3 6a5+200a2 6a4−900a6a2 5−56a5a4− 29
+5
+72 a6a3+ 35
+5
+6 a2,
+e6=12285a6 6−14175a4 6a5−910a3 6a4+5775a2 6a2 5+672a6a5a4+80a3 5+1660a2 6a3
+1068
+−672a5a3−252a6a2+ a1,
+5
+e7==−36855a7 6+49665a5 6a5+3185a4 6a4−28350a3 6a2 5−1820a2 6a5a4−700a6a3
+5
+−6146a3 6a3+2352a6a5a3+756a2 5a4+756a2 6a2−1512a5a2−504a6a1+252a0,
+e8=110565a8 6−171990a6 6a5−11102a5 6a4+127575a4 6a2 5+6370a3 6a5a4+4550a2 6a3
+5
++22386a4 6a3−8190a2 6a5a3−2520a6a2 5a4−336a2 5a3−2646a3 6a2+6048a6a5a2
++672a5a4a3+1008a2 6a1−2016a5a1−672a6a0+336a4,
+e9=−331695a9 6+589680a7 6a5+38857a6 6a4−552825a5 6a2 5−22295a4 6a5a4−22750a3 6a3
+5
+−83265a5 6a3+28665a3 6a5a3+8820a2 6a2 5a4+1176a3 5a4+9261a4 6a2−21168a2 6a5a2
+−2352a6a2 5a3−2352a2 5a2−3528a3 6a1+7056a6a5a1+2352a2 6a0−1176a5a0−1176a4a3,
+e10=995085a1
+6
+0−1986210a8 6a5−136059a7 6a4+2284590a6 6a2 5+77945a5 6a5a4+108745a4 6a3
+5
++299691a6 6a3−100275a4 6a5a3−30870a3 6a2 5a4−4116a2 6a3 5a3−32487a5 6a2+74172a3 6a5a2
++8232a2 6a2 5a3+8232a6a3 5a2+12348a4 6a1−24696a2 6a5a1−8232a3 6a0+4116a6a5a0+4116a4a2,
+e11=−2985255a1 6 1+6552150a9 6a5+476721a8 6a4−9088350a7 6a2 5−272657a6 6a5a4
+−503685a5 6a3 5−1049565a7 6a3+351232a5 6a5a3+108045a4 6a2 5a4+14406a3 6a3 5a4
++113695a6 6a2−259602a4 6a5a2−28824a3 6a2 5a3−28824a2 6a3 5a2−43236a5 6a1
++86472a3 6a5a1+28824a4 6a0−14412a2 6a5a0−14412a4a1,
+e12=8955765a1 6 2−21290850a1 6 0a5−1670523a9 6a4+34959450a8 6a2 5+954799a7 6a5a4
++2277735a6 6a3 5+3673455a8 6a3−1228292a6 6a5a3−378162a5 6a2 5a4−50421a4 6a3 5a4
+−398432a7 6a2+909107a5 6a5a2+100884a4 6a2 5a3+100884a3 6a3 5a2+151326a6 6a1
+−302652a4 6a5a1−100884a5 6a0+50442a3 6a5a0+50442a4a0,
+e13=−26867295a1 6 3+68068350a1 6 1a5+5851833a1 6 0a4−131135850a9 6a2 5−3345797a8 6a5a4
+−10110195a7 6a3 5−12857025a9 6a3+4299992a7 6a5a3+1323567a6 6a2 5a4+176475a5 6a3 5a4
++1394512a8 6a2−3183877a6 6a5a2−353094a5 6a2 5a3−353094a4 6a3 5a2−529641a7 6a1
++1059282a5 6a5a1+353094a6 6a0−176547a4 6a5a0−176547a3a0,
+e14=80601885a1 6 4−214693950a1 6 2a5−20481423a1 6 1a4+485099250a1 6 0a2 5+11709787a9 6a5a4
++44244225a8 6a3 5+44999575a1 6 0a3−15049972a8 6a5a3−4632782a7 6a2 5a4−617703a6 6a3 5a4
+−4880792a9 6a2+11143567a7 6a5a2+1235829a6 6a2 5a3+1235829a5 6a3 5a2+1853743a8 6a1
+−3707486a6 6a5a1−1235829a7 6a0+617914a5 6a5a0+617914a2a0
+e15=−241805655a1
+6
+5+671458650a1
+6
+3a5+71694981a1
+6
+2a4−1771058250a1
+6
+1a2 5−40984277a1
+6
+0a5a4
+−190672575a9 6a3 5−157498512a1 6 1a3+52674932a9 6a5a3+16204837a8 6a2 5a4+2160636a7 6a3 5a4
++17082772a1 6 0a2−39002537a8 6a5a2−4325406a7 6a2 5a3−4325406a6 6a3 5a2−6488109a9 6a1
++12976218a7 6a5a1+4325406a8 6a0−2162703a6 6a5a0−2162703a1a0,
+e16=725416965a1
+6
+6−2076145350a1
+6
+4a5−250882923a1
+6
+3a4+6393959250a1
+6
+2a2 5+143394719a1
+6
+1a5a4
++814614675a1 6 0a3 5+550745292a1 6 2a3−184062332a1 6 0a5a3−56716807a9 6a2 5a4−7562241a8 6a3 5a4
+−59789752a1
+6
+1a2+136508867a9 6a5a2+15138921a8 6a2 5a3+15138921a7 6a3 5a2+22708381a1
+6
+0a1
+−45416762a8 6a5a1−15138921a9 6a0+7569459a7 6a5a0+7569459a2 0,

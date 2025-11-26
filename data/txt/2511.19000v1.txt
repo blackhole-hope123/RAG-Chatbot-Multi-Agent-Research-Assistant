@@ -1,0 +1,2232 @@
+[PAGE 1]
+Uniform decay of function norms
+ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Abstract. Weintroduceandstudytwonewrelationsbetweenfunctionspaces
+overmeasurespacesofinfinitemeasure,motivatedbythequestionofestab-
+lishingcompactness. Thefirstrelationcapturestheuniformdecayoffunction
+(quasi-)norms“atinfinity”. Itappearedimplicitlyinthefirstauthor’srecent
+workonthecompactnessofSobolevembeddingsofradiallysymmetricfunctions
+on Rn. The second is a suitably localized version of the relation of almost-
+compactembeddings,whichhasbeensuccessfullyusedtostudycompactness
+infunctionspacesovermeasurespacesoffinitemeasure,butbecomesofnouse
+inthecaseofinfinitemeasure. Ourframeworkisthatofquasi-Banachfunction
+spaces,whichneednotbenormableorrearrangementinvariant. Thislevelof
+generalityleadsustointroducethenotionofextremalfundamentalfunctions
+associatedwitha(quasi-)Banachfunctionspace. Weprovideseveralconcrete
+examplesandestablishanabstractcompactnessprincipleinvolvingthenew
+relations. Finally,wedemonstrateapossibleapplicationofthisprincipleto
+embeddingsofinhomogeneousSobolevspacesonRn.
+1. Introduction
+This paper is devoted to studying two new relations between function spaces,
+motivated by the notorious problem of establishing compactness in function spaces
+over measure spaces of infinite measure. Before introducing these relations, we first
+explain their origin.
+Let T: A → Y be a bounded (linear) operator from a normed space A to a
+Banach function space Y over a nonatomic σ-finite measure space (R,µ). An often
+applicable general approach to establishing compactness of T can be divided into
+two independent steps. The first is to show that T maps every bounded sequence
+in A to a sequence in Y that contains a subsequence converging pointwise µ-a.e.
+This requires a close interplay between the structure of T and that of A, and
+typically must be addressed on a case-by-case basis. In particular, this step cannot
+be formulated purely in terms of function spaces without knowledge of the operator
+T itself. The second step is to show that T maps bounded sets in A to sets with
+uniformly absolutely continuous norm in Y. Recall that M ⊆ Y has uniformly
+absolutely continuous norm if
+lim sup ∥fχ ∥ =0
+n→∞f∈M
+En Y
+2020 Mathematics Subject Classification. 46E30,46E35.
+Key words and phrases. compactness,infinitemeasure,quasi-Banachfunctionspaces,almost-
+compactembeddings,rearrangement-invariantspaces,fundamentalfunctions.
+Thisresearchwaspartlysupportedbygrantno.23-04720SoftheCzechScienceFoundation
+andbyDanubeRegionGrantno.8X25005(SOFTA)oftheCzechMinistryofEducation,Youth
+andSports.
+1
+5202
+voN
+42
+]AF.htam[
+1v00091.1152:viXra
+
+[PAGE 2]
+2 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+for every sequence {E }∞ ⊆R of µ-measurable sets such that χ →0 pointwise
+n n=1 En
+µ-a.e. Assuming that both steps can be carried out, the compactness of T follows
+(see, e.g., [2, page 31] or [19]). To show that T maps bounded sets in A to sets with
+uniformly absolutely continuous norm in Y, one can often proceed as follows. One
+finds a Banach function space Z such that T: A → Z is bounded and such that
+every bounded set in Z has uniformly absolutely continuous norm in Y. We denote
+*
+this property by Z,→Y. Once this is verified, the conclusion follows easily. For
+example, when 0<µ(R)<∞,
+Lp(R,µ),→ * Lq(R,µ) if and only if p>q.
+*
+Note that Z,→Y is a relation between two function spaces that does not involve
+the operator T at all. This approach, which implicitly or explicitly uses the
+*
+relation ,→, has been successfully used to establish (and in some cases characterize)
+the compactness of various Sobolev (trace) embeddings and integral operators
+*
+(see [3, 4, 6, 8, 11, 19, 21, 25, 28]). The general theory of the relation ,→, called
+almost-compact embeddings, between two Banach function spaces was studied in [27]
+(cf. [7]).
+*
+Although the relation ,→ has proved to be very useful in questions involving
+compactness, thereisanimportantcatchintheapproachdescribedinthepreceding
+paragraph. TheissueisthatthereisnopairofBanachfunctionspacesZ andY such
+*
+that Z,→Y when µ(R)=∞ (see [27, Theorem 4.5]), which renders the approach
+futile when the underlying measure space has infinite measure. This is consistent
+withthegeneralfactthatcompactnessismuchmoredelicateinfunctionspacesover
+measure spaces of infinite measure. One of the obstacles absent when µ(R)<∞
+is that “mass can escape to infinity”—in more mathematical terms, pointwise a.e.
+convergence no longer implies convergence in measure. This phenomenon is the root
+*
+of why the relation ,→ ceases to be useful when µ(R)=∞ (see [27, Theorem 3.1]).
+An important example of a situation where we usually have compactness at our
+disposal when µ(R) < ∞, but lose it when µ(R) = ∞, is provided by Sobolev
+embeddings. For instance, the Sobolev embedding
+(1.1) Wm,p(Ω),→Lq(Ω),
+where1≤p<n/mandΩ⊆Rn isasufficientlyregularboundeddomain,iscompact
+if (and only if) q < np/(n−mp). However, the corresponding embedding on the
+whole space,
+(1.2) Wm,p(Rn),→Lq(Rn),
+is never compact. Nevertheless, compactness arguments remain useful, but they
+require more subtle analysis and additional considerations (see [15, 16, 17]). For
+example, it is known (see [14, 29]) that the restricted Sobolev embedding
+(1.3) Wm,p(Rn),→Lq(Rn),
+R
+whereWm,p(Rn)denotesthesubspaceofradiallysymmetricfunctionsinWm,p(Rn),
+R
+is compact if (and only if) p < q < np/(n−mp). From the point of view of the
+procedure described in the preceding paragraph, the key difference between (1.1)
+*
+and (1.2) (or (1.3)) lies in the application of the relation ,→ at the end of the
+
+[PAGE 3]
+Uniform decay of function norms 3
+second step. A bounded sequence in Wm,p, regardless of whether the underlying
+domain has finite or infinite measure, always contains a subsequence converging
+pointwisea.e. ThisfollowsfromtheclassicalRellich-Kondrachovtheorem. Asforthe
+space Z used in the second step, one may in both cases take Z =Lnp/(n−mp)—even
+better, one can replace the Lebesgue space Lnp/(n−mp) with the smaller Lorentz
+space Lnp/(n−mp),p—but Lnp/(n−mp)(Ω),→ * Lq(Ω) holds for q <np/(n−mp) only
+when the measure of Ω is finite. It is worth noting that replacing the Lebesgue
+space Lnp/(n−mp) with the strictly smaller Lorentz space Lnp/(n−mp),p, or even with
+Lp ∩Lnp/(n−mp),p, does not remedy the situation. Furthermore, the presence of
+compactness in (1.3) and its absence in the unrestricted Sobolev embedding (1.2)
+*
+indicate that one cannot hope to replace the relation ,→ with a single relation that
+wouldserveasimilarroleforfunctionspacesovermeasurespacesofinfinitemeasure.
+The compactness of Sobolev embeddings on Rn restricted to radially symmetric
+functions, in the general setting of rearrangement-invariant Banach function spaces,
+was recently studied and characterized in [20]. The characterization obtained there
+implicitly involves two new relations between function spaces, which we denote
+* *
+by ,→ and ,→. The aim of this paper is to provide the first systematic study
+loc ∞
+of these relations. Moreover, we investigate them in the general framework of
+quasi-Banach function spaces (see Section 2 for precise definitions), which need not
+be normable in general. Furthermore, the fact that we do not limit ourselves to
+rearrangement-invariant spaces leads us to introduce a new concept of extremal
+fundamental functions of (quasi-)Banach function spaces (see Section 3). While the
+classical concept of the fundamental function of a rearrangement-invariant space
+is well known and widely used, the corresponding notion of extremal fundamental
+functions, agreeing with the classical one in the rearrangement-invariant setting,
+does not appear in the existing literature and seems to be new, to the best of our
+knowledge.
+* *
+The relation ,→ is a localized version of the relation ,→ studied in [27]. Its
+loc
+definition is:
+Definition 1.1. Let X and Y be quasi-Banach function spaces over (R,µ). We
+*
+write X,→Y if
+loc
+lim sup sup ∥fχ ∥ =0.
+E Y
+a→0+∥f∥X≤1 E⊆R
+µ(E)≤a
+* *
+When µ(R)<∞, the relation ,→ coincides with ,→ (see [27, Lemma 5.1]), but
+loc
+the situation changes dramatically when µ(R)=∞. For example,
+Lp(R,µ),→ * Lq(R,µ) never holds when µ(R)=∞,
+but
+Lp(R,µ),→ * Lq(R,µ) holds if and only if p>q.
+loc
+* *
+The key difference between ,→ and ,→ can be seen by comparing their characteri-
+loc
+zations in terms of convergence of functions [27, Theorem 3.1] and Theorem 4.6,
+
+[PAGE 4]
+4 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+*
+respectively. Whereas the characterization of ,→ involves pointwise a.e. convergence
+of functions (equivalently, it may be reformulated by means of local convergence
+*
+in measure), our characterization of ,→ involves convergence of the measure of
+loc
+supports.
+*
+From now on, we assume that µ(R)=∞. The relation ,→ is defined as follows.
+∞
+Definition 1.2. Let X and Y be quasi-Banach function spaces over (R,µ). We
+*
+write X,→Y if
+∞
+lim sup inf ∥fχ ∥ =0.
+R\E Y
+a→∞∥f∥X≤1
+µ
+E
+(E
+⊆
+)
+R
+≤a
+*
+The study of the relation ,→ is the main focus of this paper, as it is entirely new,
+∞
+to the best of our knowledge. For instance, to give the reader some intuition,
+Lp(R,µ),→ * Lq(R,µ) holds if and only if p<q.
+∞
+* *
+The relations ,→ and ,→ are investigated in Section 4. In Section 5, we restrict our
+∞ loc
+attention to rearrangement-invariant Banach function spaces and study the relation
+*
+,→ in connection with the so-called endpoint spaces, which play an important role
+∞
+in the theory of rearrangement-invariant spaces. Section 6 contains several concrete
+*
+examples and applications. In particular, we characterize there the validity of ,→ for
+∞
+pairs of Lorentz spaces and pairs of Orlicz spaces. In addition, we prove a general
+compactness principle (see Theorem 4.7), which may be viewed as an abstract
+variant of Lion’s compactness lemma [16, Lemma I.1], illustrating how the relations
+* *
+,→ and ,→ together provide a tool for establishing compactness. Finally, we apply
+loc ∞
+the general compactness principle to (inhomogeneous) Sobolev spaces on Rn to
+demonstrate a concrete application (see Theorem 6.7).
+2. Preliminaries
+The theory of (rearrangement-invariant) Banach function spaces used in this
+paper follows [2]. As noted in [18], many results can still be proved under milder
+assumptions. Nonetheless, we follow [2] to avoid unnecessary complications in
+* *
+establishing the fundamental theory of the new relation ,→, as well as of ,→,
+∞ loc
+introduced here. While the classical theory of (rearrangement-invariant) Banach
+function spaces is well developed, the corresponding theory for (rearrangement-
+invariant) quasi-Banach function spaces is comparatively less explored. Recent
+works [22, 23] extended key results from [2] to the quasi-normable setting, and we
+follow their approach here.
+Throughout the paper (R,µ) denotes a σ-finite, nonatomic measure space with
+µ(R)=∞, unless stated otherwise. We denote by M(R,µ) the set of µ-measurable
+functions on R and by M+(R,µ) its subset consisting of those functions that are
+nonnegative µ-a.e. We also denote by M (R,µ) the set of functions from M(R,µ)
+0
+that are finite µ-a.e.
+
+[PAGE 5]
+Uniform decay of function norms 5
+A functional ∥·∥ : M+(R,µ)→[0,∞] is called a quasi-Banach function norm
+X
+if, for all f, g, and {f }∞ in M+(R,µ) the following properties hold:
+j j=1
+(P1) ∥f∥ =0 if and only if f =0 µ-a.e.; ∥λf∥ =λ∥f∥ for every λ≥0; there
+X X X
+is a constant C ∈[1,∞), independent of f and g, such that
+X
+(cid:0) (cid:1)
+(2.1) ∥f +g∥ ≤C ∥f∥ +∥g∥ ;
+X X X X
+(P2) f ≤g µ-a.e. implies ∥f∥ ≤∥g∥ ;
+X X
+(P3) f ↗f µ-a.e. implies ∥f ∥ ↗∥f∥ ;
+j j X X
+(P4) ∥χ ∥ <∞ for every E ⊆R with µ(E)<∞.
+E X
+Given a quasi-Banach function norm ∥·∥ , we extend it to all functions from
+X
+M(R,µ) by setting
+∥f∥ =∥|f|∥ , f ∈M(R,µ).
+X X
+Then ∥·∥ is a quasi-norm on the linear set
+X
+X ={f ∈M(R,µ):∥f∥ <∞},
+X
+and X endowed with ∥·∥ is a quasi-Banach space, which we call a quasi-Banach
+X
+function space. We will often write q-BFS for short. In what follows, we assume
+that C is the least constant for which (2.1) holds. Therefore, ∥·∥ is a norm on
+X X
+X if and only if C =1. Every q-BFS X satisfies
+X
+{f ∈M (R,µ): f is a simple function}⊆X ⊆M (R,µ),
+0 0
+and the second inclusion is continuous when the space M (R,µ) is equipped with
+0
+the (metrizable) topology of local convergence in measure. A simple function is a
+(finite) linear combination of characteristic functions of µ-measurable sets of finite
+measure.
+Wesaythataquasi-Banachfunctionnorm∥·∥ : M+(R,µ)→[0,∞]isaBanach
+X
+function norm if (2.1) holds with C =1 and, in addition, it satisfies
+X
+(P5) for every set E ⊆R with µ(E)<∞, there exists a finite constant C >0
+E,X
+such that
+Z
+fdµ≤C ∥f∥ for every f ∈M+(R,µ).
+E,X X
+E
+In particular, ∥·∥ is a norm on X, and the resulting Banach space X is called a
+X
+Banach function space. WewilloftenwriteBFS forshort. Notethataquasi-Banach
+function norm need not satisfy (P5), whereas (P5) is part of the definition of a
+Banach function norm.
+With any quasi-Banach function norm ∥·∥ , we associate another functional,
+X
+∥·∥ , defined by
+X′
+Z
+(2.2) ∥g∥ = sup |f(x)||g(x)|dµ(x), g ∈M(R,µ).
+X′
+∥f∥X≤1 R
+An immediate consequence of the definition of ∥·∥ is the Hölder-type inequality
+X′
+Z
+(2.3) |f(x)||g(x)|dµ(x)≤∥f∥ ∥g∥ for all f,g ∈M(R,µ).
+X X′
+R
+When∥·∥ doesnotsatisfyproperty(P5),thereexistsasetE ⊆Rwith0<µ(E)<
+X
+∞ such that ∥χ ∥ =∞. Consequently, ∥·∥ does not have property (P4). In
+E X′ X′
+fact, it may happen that ∥g∥ = ∞ for every g ∈ M+\{0}. For example, this
+X′
+occurs for the Lebesgue space X = Lp with p ∈ (0,1) or the Lorentz space L1,q
+with q ∈ (1,∞] (see Section 6 for more information on Lorentz spaces). On the
+
+[PAGE 6]
+6 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+other hand, when a quasi-Banach function norm ∥·∥ satisfies property (P5), the
+X
+functional ∥·∥ is a Banach function norm, and the resulting Banach function
+X′
+space X′ is called the associate space of X. In turn, the second associate space
+X′′ =(X′)′ is also a Banach function space, and we always have
+(2.4) ∥f∥ ≤∥f∥ for every f ∈M(R,µ).
+X′′ X
+When ∥·∥ is a Banach function norm, (2.4) becomes an equality. In other words,
+X
+if X is a BFS, then
+(2.5) X′′ =X with equal norms.
+An important subclass of (quasi-)Banach function spaces is formed by the
+rearrangement-invariant ones. If (R,µ) and (S,ν) are two (possibly different) mea-
+surespaces,wesaythatfunctionsf ∈M(R,µ)andg ∈M(S,ν)areequimeasurable
+if
+(cid:0) (cid:1) (cid:0) (cid:1)
+µ {x∈R:|f(x)|>λ} =ν {x∈S :|g(x)|>λ} for all λ>0.
+We say that a quasi-Banach function norm ∥·∥ is rearrangement invariant if it
+X
+satisfies
+(P6) ∥f∥ =∥g∥ whenever f,g ∈M+(R,µ) are equimeasurable.
+X X
+The resulting (quasi-)Banach function space is called a rearrangement-invariant
+(quasi-)Banach function space. We will often write r.i. q-BFS or r.i. BFS for short.
+Notethat,toverifythatanr.i.q-BFSisar.i.BFS,itsufficestocheckthat∥·∥ is
+X
+anorm,thatis,(2.1)holdswithC =1. ThefactthatX alsosatisfiesproperty(P5)
+X
+then follows (see, e.g., [12, Chapter 2, Theorem 4.1] or [22, Proposition 2.22]).
+If X is an r.i. q-BFS that satisfies property (P5), then its associate space is an
+r.i. BFS. In particular, the associate space of an r.i. BFS is also an r.i. BFS.
+Textbook examples of r.i. BFSs include Lebesgue spaces Lp with p ∈ [1,∞],
+Orlicz spaces, and Lorentz spaces Lp,q for suitable values of p,q ∈ [1,∞] (see
+Section 6 for more information). The Lorentz spaces L1,q with q ∈ (0,1) are
+examples of rearrangement-invariant (non-normable) quasi-Banach function spaces
+that satisfy property (P5). In contrast, the Lebesgue spaces Lp with p∈(0,1) and
+the Lorentz spaces L1,q with q ∈(1,∞] are rearrangement-invariant (non-normable)
+quasi-Banach function spaces that do not satisfy property (P5). Variable exponent
+Lebesgue spaces Lp(·) and suitable weighted Lebesgue spaces provide examples of
+(quasi-)Banach function spaces that are not rearrangement invariant (see, e.g., [5]
+or Remark 3.3).
+The nonincreasing rearrangement f∗: [0,∞)→[0,∞] of a function f ∈M(R,µ)
+is defined by
+f∗(t)=inf (cid:8) λ≥0: µ({x∈R:|f(x)|>λ})≤t (cid:9) , t∈[0,∞).
+The function f∗ is nonincreasing, right-continuous, and equimeasurable with f.
+The maximal nonincreasing rearrangement f∗∗: (0,∞) → [0,∞] of a function
+f ∈M(R,µ) is defined by
+1Z t
+f∗∗(t)= f∗(s)ds, t∈(0,∞).
+t
+0
+Thefunctionf∗∗ isnonincreasingandcontinuous. Unlikef∗,itneednotbeequimea-
+surable with f. We always have f∗ ≤ f∗∗ and f∗(0) = f∗∗(0 ) = ∥f∥ .
++ L∞(R,µ)
+
+[PAGE 7]
+Uniform decay of function norms 7
+Moreover, f∗∗ admits the representation
+1 Z
+f∗∗(t)= sup |f|dµ, t∈(0,∞).
+t
+E⊆R E
+µ(E)=t
+For every r.i. q-BFS X over (R,µ), there exists a unique r.i. q-BFS X over the
+interval (0,∞) endowed with the one-dimensional Lebesgue measure such that
+∥f∥ =∥f∗∥ for every f ∈M(R,µ).
+X X
+The space X is called the representation space of X. Moreover, C =1 if and only
+X
+if C =1, and X satisfies property (P5) if and only if X does. In particular, the
+X
+representation space of an r.i. BFS is an r.i. BFS. In the setting of r.i. BFSs, this is
+a classical result (see, e.g., [2, Chapter 2, Theorem 4.10]). Recently, it was extended
+to the more general setting of r.i. q-BFSs in [22, Section 3]. When R=(0,∞) and
+µ is the Lebesgue measure, X coincides with its representation space, with equal
+norms.
+An important function associated with each r.i. q-BFS X is its fundamental
+function φ : [0,∞)→[0,∞), defined by
+X
+φ (t)=∥χ ∥ , t∈[0,∞),
+X E X
+where E ⊆R is any µ-measurable set with µ(E)=t. The rearrangement invariance
+of X ensures that φ is well defined, and it can be readily verified that φ =φ .
+X X X
+Furthermore, the elementary pointwise estimate
+∥f∥
+(2.6) f∗(t)≤ X for all t∈(0,∞) and f ∈M(R,µ)
+φ (t)
+X
+is often useful (cf. [9]).
+The fundamental function of an r.i. BFS is a quasiconcave function. A function
+φ: [0,∞)→[0,∞) is called quasiconcave if it is nondecreasing, vanishes only at 0,
+and the function (0,∞)∋t7→φ(t)/t is nonincreasing.
+3. Extremal fundamental functions
+A general (quasi-)Banach function space does not possess a single, well-defined
+fundamental function, because the norm of characteristic functions of sets with
+prescribed measure may vary. Nevertheless, one can still define two extremal funda-
+mental functions serving as a certain substitute. Even when X is not rearrangement
+invariant, these extremal fundamental functions, introduced below, retain some
+usefulinformationaboutthespace,aswewillseelater. Tothebestofourknowledge,
+this notion does not appear in the existing literature.
+Definition3.1. LetXbeaquasi-Banachfunctionspace. Thefunctionφmin: [0,∞)→
+X
+[0,∞) defined by
+φmin(t)= inf ∥χ ∥ , t∈[0,∞),
+X E X
+µ(E)=t
+is called the minimal fundamental function of X. The function φmax: [0,∞) →
+X
+[0,∞) defined by
+φmax(t)= sup ∥χ ∥ , t∈[0,∞),
+X E X
+µ(E)=t
+
+[PAGE 8]
+8 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+iscalledthemaximalfundamentalfunctionofX. Finally,wesaythatX isadmissible
+if the minimal fundamental function vanishes only at the origin, that is,
+φmin(t)>0 for every t∈(0,∞).
+X
+The functions φmin and φmax are nondecreasing, finite, and vanishing at the
+X X
+origin. Moreover,weclearlyalwayshaveφmin ≤φmax. Theirfinitenessisimmediate
+when X is rearrangement invariant, since in this case
+φmin(t)=φmax(t)=φ (t)<∞ for every t∈[0,∞)
+X X X
+by property (P4). Furthermore, every r.i. q-BFS X is admissible, since φmin(t)=
+X
+φmax(t) = φ (t) > 0 for every t ∈ (0,∞). For general (quasi-)Banach function
+X X
+spaces that are not rearrangement invariant, the finiteness of extremal fundamental
+functions is less obvious. Nevertheless, it still holds. For Banach function spaces,
+the finiteness of φmax (and therefore also of φmin) follows from [27, Lemma 4.4],
+X X
+and the argument there can be adapted to the quasi-Banach setting. Moreover, [27,
+Lemma 4.4] also implies that every Banach function space is admissible. Finally,
+since every BFS is admissible, we observe that every q-BFS satisfying property (P5)
+is also admissible.
+Proposition 3.2. Every q-BFS that satisfies property (P5) is admissible.
+Proof. We need to show that
+inf ∥χ ∥ =φmin(t)>0 for every t∈(0,∞).
+E X X
+µ(E)=t
+Since X satisfies property (P5), its associate space X′ is a BFS. Hence, since BFSs
+are admissible, using (2.4), we obtain
+φmin(t)≥φmin(t)>0 for every t∈(0,∞). □
+X X′′
+Remark 3.3. When X is a q-BFS that does not satisfy property (P5), it may
+happen that
+φmin(t)=0 for every t∈(0,∞).
+X
+For example, let X =L1(0,∞) be the weighted Lebesgue space corresponding to
+w
+the function norm
+Z ∞
+∥f∥ = f(t)min{1,t−2}dt, f ∈M+(0,∞).
+X
+0
+Itcanbereadilyverifiedthatthefunctional∥·∥ satisfiesallpropertiesofaBanach
+X
+function norm except for property (P5). In particular, X is a q-BFS. However, for
+every n∈N and t∈(0,∞), we have
+1 1
+φmin(t)≤∥χ ∥ = − →0 as n→∞.
+X (n,n+t) X n n+t
+Thus φmin(t)=0 for every t∈(0,∞). On the other hand, there exist q-BFSs that
+X
+do not satisfy property (P5) but are admissible nonetheless, since every r.i. q-BFS is
+admissible. For concrete examples, consider the Lorentz spaces L1,q with q ∈(1,∞]
+or the Lebesgue spaces Lp with p∈(0,1).
+The fundamental functions of an r.i. BFS X and its associate space X′ satisfy
+(3.1) φ (t)φ (t)=t for every t∈[0,∞),
+X X′
+a relation that plays an important role in the theory of rearrangement-invariant
+Banach function spaces. The next proposition provides a substitute for this identity
+
+[PAGE 9]
+Uniform decay of function norms 9
+in the setting of general (quasi-)Banach function spaces. In order to ensure that X′
+is nontrivial, we assume that X satisfies property (P5). Before stating the result,
+we introduce an auxiliary notion. For each E ⊆ R such that 0 < µ(E) < ∞, we
+define the averaging operator A : L1 (R,µ)→(L1∩L∞)(R,µ) by
+E loc
+(cid:16) 1 Z (cid:17)
+A f = fdµ χ , f ∈L1 (R,µ).
+E µ(E) E loc
+E
+Now, let X be a q-BFS that satisfies property (P5). By the Hölder inequality (2.3)
+and the nontriviality of X′, each A is bounded on X. We say that the family of
+E
+simple averaging operators {A } is uniformly bounded on X if
+E E
+sup sup ∥A f∥ <∞.
+E X
+E⊆R ∥f∥X≤1
+0<µ(E)<∞
+Itfollowsfromtheuniformboundednessprinciplethatthefamilyofsimpleaveraging
+operators {A } is uniformly bounded on X if and only if
+E E
+sup ∥A f∥ <∞ for every f ∈X with ∥f∥ ≤1.
+E X X
+E⊆R
+0<µ(E)<∞
+Proposition 3.4. Let X be a q-BFS that satisfies property (P5).
+(i) We have
+(3.2) t≤min (cid:8) φmin(t)φmax(t),φmax(t)φmin(t) (cid:9) for every t∈(0,∞).
+X X′ X X′
+(ii) Assume that the family of simple averaging operators {A } is uniformly
+E E
+bounded on X. Then there exists a constant C >0 such that
+(3.3) max (cid:8) φmin(t)φmax(t),φmax(t)φmin(t) (cid:9) ≤Ct for every t∈(0,∞).
+X X′ X X′
+Proof. Since X satisfies property (P5), both X and X′ are admissible by Proposi-
+tion 3.2 and the fact that X′ is a BFS. The inequality (3.2) follows directly from
+the Hölder inequality (2.3). Indeed, fixing t∈(0,∞) and E ⊆R with µ(E)=t, we
+obtain
+Z
+t= χ dµ≤∥χ ∥ ∥χ ∥ ≤min{∥χ ∥ φmax(t),φmax(t)∥χ ∥ },
+E E X E X′ E X X′ X E X′
+R
+and taking the infimum over all such E yields (3.2). For (3.3), assume that the
+familyofsimpleaveragingoperators{A } isuniformlyboundedonX. Thusthere
+E E
+exists C >0 such that
+C = sup sup ∥A f∥ <∞.
+E X
+E⊆R ∥f∥X≤1
+0<µ(E)<∞
+Fix t>0 and E ⊆R with µ(E)=t. Using (2.2), we have
+Z t (cid:16)1Z (cid:17)
+∥χ ∥ = sup |f|dµ= sup |f|dµ φmin(t)
+E X′ φmin(t) t X
+∥f∥X≤1 E X ∥f∥X≤1 E
+t (cid:16)1Z (cid:17) t
+≤ sup |f|dµ ∥χ ∥ = sup ∥A (|f|)∥
+φmin(t) t E X φmin(t) E X
+X ∥f∥X≤1 E X ∥f∥X≤1
+t
+≤C .
+φmin(t)
+X
+It follows that
+φmin(t)φmax(t)≤Ct for every t∈(0,∞).
+X X′
+
+[PAGE 10]
+10 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Finally, fix an arbitrary ε>0 and choose E ⊆R with µ(E)=t such that
+φmax(t)≤(1+ε)∥χ ∥ .
+X E X
+Using a similar argument, one obtains
+t
+φmin(t)≤∥χ ∥ ≤(1+ε)C .
+X′ E X′ φmax(t)
+X
+It follows that
+φmax(t)φmin(t)≤Ct for every t∈(0,∞),
+X X′
+which completes the proof. □
+Remark 3.5. The identity (3.1) together with the Hölder inequality (2.3) imme-
+diately implies that the family of simple averaging operators {A } is uniformly
+E E
+bounded on every r.i. BFS X with constant 1 (cf. [2, Chapter 2, Theorem 4.8]).
+Therefore, Proposition 3.4 recovers the identity (3.1).
+When X is rearrangement invariant, its extremal fundamental functions coincide
+with the classical fundamental function, that is, φmin = φmax = φ , and (3.3)
+X X X
+reads as
+(3.4) φ (t)φ (t)≤Ct for every t∈(0,∞).
+X X′
+When (3.4) holds, the Hölder inequality (2.3) together with the fact that φmin =
+X
+φmax = φ implies that the family of simple averaging operators is uniformly
+X X
+bounded on X. By combining this observation with Proposition 3.4, we obtain
+the following characterization of the validity of (3.4). Interestingly, a different
+characterization was recently obtained in [22, Corollary 4.22].
+Corollary 3.6. Let X be an r.i. q-BFS satisfying property (P5). Then there exists
+a constant C >0 such that
+t≤φ (t)φ (t)≤Ct for every t∈(0,∞)
+X X′
+if and only if the family of simple averaging operators {A } is uniformly bounded
+E E
+on X.
+Remark 3.7. When X is an r.i. q-BFS satisfying property (P5), a sufficient
+condition for the uniform boundedness of the family of simple averaging operators
+is the boundedness of the mapping f 7→f∗∗ on the representation space X. This
+conditionisnotnecessary,sincethefamilyofsimpleaveragingoperatorsisuniformly
+bounded on every r.i. BFS—for example, on L1.
+Furthermore, there exist r.i. q-BFSs satisfying property (P5) which are not
+normable and on which the family of simple averaging operators is uniformly
+bounded, while f 7→ f∗∗ is not bounded. A simple example is the Lorentz space
+X =L1,q with q ∈(0,1). Then φ (t)=c t, t∈(0,∞), X′ =L∞, up to equivalent
+X q
+norms, and one can readily verify, using Corollary 3.6, that the family of simple
+averaging operators is uniformly bounded on X.
+4. Uniform decay of functions
+*
+In this section, we study some fundamental properties of the relations ,→ and
+loc
+* * *
+,→. We start with a useful necessary condition for the validity of X,→Y or X,→Y,
+∞ loc ∞
+involving the extremal fundamental functions.
+
+[PAGE 11]
+Uniform decay of function norms 11
+Proposition 4.1. Let X and Y be q-BFSs, with X being admissible.
+*
+(i) If X,→Y, then
+∞
+φmin(a)
+(4.1) lim Y =0.
+a→∞φmin(2a)
+X
+In particular, we necessarily have lim φmin(a)=∞.
+a→∞ X
+*
+(ii) If X,→Y, then
+loc
+φmax(a)
+(4.2) lim Y =0.
+a→0+ φm
+X
+ax(a)
+In particular, we necessarily have lim φmax(a)=0.
+a→0+ Y
+Proof. We start by proving (4.1). Suppose that there exist ε >0 and a sequence
+0
+{a }∞ ⊆(0,∞) such that lim a =∞ and
+k k=1 k→∞ k
+φmin(a )
+(4.3) Y k ≥ε for every k ∈N.
+φmin(2a ) 0
+X k
+For each k ∈N, choose a set F ⊆R with µ(F )=2a such that
+k k k
+φmin(2a )≤∥χ ∥ ≤2φmin(2a ).
+X k Fk X X k
+Define
+χ
+f = Fk , k ∈N.
+k 2φmin(2a )
+X k
+Clearly, each satisfies ∥f ∥ ≤ 1. For every k ∈ N, note that µ(F \E) ≥ a for
+k X k k
+every E ⊆R with µ(E)≤a . Hence,
+k
+∥χ ∥ φmin(a )
+sup inf ∥fχ ∥ ≥ inf Fk\E Y ≥ Y k
+∥f∥X≤1µ(E)≤ak R\E Y µ(E)≤ak 2φm X in(2a k ) 2φm X in(2a k )
+for every k ∈N. Combining this with (4.3), we conclude that X,→ * Y cannot hold.
+∞
+Wenowturnourattentionto(4.2),whoseproofissimilartothatof (4.1). Suppose
+that there exist ε >0 and a sequence {a }∞ ⊆(0,∞) such that lim a =0
+0 k k=1 k→∞ k
+and
+φmax(a )
+(4.4) Y k ≥ε for every k ∈N.
+φmax(a ) 0
+X k
+For each k ∈N, choose E ⊆R with µ(E )=a such that ∥χ ∥ ≥φmax(a )/2.
+k k k Ek Y Y k
+Define
+χ
+f = Ek , k ∈N.
+k φmax(a )
+X k
+Clearly, we have ∥f ∥ ≤1 for every k ∈N. Then
+k X
+∥χ ∥ φmax(a )
+sup sup ∥fχ ∥ ≥ sup ∥f χ ∥ ≥ Ek Y ≥ Y k
+E Y k E Y φmax(a ) 2φmax(a )
+∥f∥X≤1µ(E)≤ak µ(E)≤ak X k X k
+for every k ∈N. Combining this with (4.4), we see that X,→ * Y does not hold. □
+loc
+
+[PAGE 12]
+12 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Remark 4.2. WhenX isrearrangementinvariant,wehaveφmin =φmax =φ and
+X X X
+φ (2a)≤2C φ (a)foreverya∈(0,∞),sinceanysetofmeasure2acanbewritten
+X X X
+as a disjoint union of two sets of measure a. Hence, in the rearrangement-invariant
+case, φmin(2a) in (4.1) can be replaced by φ (a).
+X X
+Furthermore, it can be readily verified that X need not be admissible for (4.2) to
+*
+hold. In particular, (4.2) implies that there is no q-BFS X such that X,→X.
+loc
+Finally, when X is admissible, a slight modification of the argument in the proof
+of (4.2) shows that the same conclusion holds with both maximal fundamental
+functions replaced by the respective minimal fundamental functions.
+* *
+Wenowcharacterizebothrelations,→and,→intermsofconvergenceoffunctions.
+loc ∞
+Not only are these characterizations useful from applications’ point of view, but
+*
+they also reveal the essence of these relations. We start with ,→.
+∞
+Theorem 4.3. Let X and Y be q-BFSs, with X being admissible. The following
+two statements are equivalent.
+*
+(i) X,→Y.
+∞
+(ii) We have lim φmin(t)=∞ and for every bounded sequence {f }∞ ⊆X
+t→∞ X n n=1
+in X such that lim ∥f ∥ =0, we have lim ∥f ∥ =0.
+n→∞ n L∞(R,µ) n→∞ n Y
+Proof. AssumefirstthatX,→ * Y. ByProposition4.1,wehavelim φmin(t)=∞.
+t→∞ X
+∞
+Let {f }∞ ⊆X be a bounded sequence in X such that lim ∥f ∥ =0.
+n n=1 n→∞ n L∞(R,µ)
+We need to show that lim ∥f ∥ = 0. Without loss of generality, we may
+n→∞ n Y
+assume that ∥f ∥ ≤1 for every n∈N. Let ε>0. Since X,→ * Y and ∥f ∥ ≤1
+n X n X
+∞
+for each n∈N, there exists a >0 and sets E ⊆R such that µ(E )≤a and
+0 n n 0
+∥f χ ∥ ≤ε for every n∈N.
+n R\En Y
+Hence,
+∥f ∥ ≤C (cid:0) ∥f χ ∥ +∥f χ ∥ (cid:1) ≤C ∥f ∥ φmax(a )+C ε
+n Y Y n En Y n R\En Y Y n L∞(R,µ) Y 0 Y
+for every n∈N. Since lim ∥f ∥ =0, it follows that lim ∥f ∥ =0.
+n→∞ n L∞(R,µ) n→∞ n Y
+*
+Assumenowthat(ii)holds. WewillshowthatX,→Y bycontradiction. Suppose
+∞
+thatX,→ * Y doesnothold. Thenthereexistε >0,asequence{f }∞ ⊆M(R,µ)
+0 n n=1
+∞
+with ∥f ∥ ≤1 for all n∈N, and an increasing sequence {a }∞ ⊆(0,∞) with
+n X n n=1
+lim a =∞ such that
+n→∞ n
+(4.5) inf ∥f χ ∥ ≥ε for every n∈N.
+n R\E Y 0
+µ(E)≤an
+Passing to a subsequence if necessary, we may additionally assume that
+(4.6) φmin(a )>φmin(a ) for every n∈N,
+X n+1 X n
+using the fact that lim φmin(t)=∞. For each n∈N, n≥2, define
+t→∞ X
+n 1 o
+E = x∈R:|f (x)|> .
+n n φmin(a )
+X n−1
+
+[PAGE 13]
+Uniform decay of function norms 13
+We claim that
+(4.7) µ(E )≤a for every n∈N, n≥2.
+n n
+Indeed, if µ(E )>a for some n∈N, n≥2, then
+n n
+∥χ ∥ φmin(a )
+1≥∥f ∥ ≥∥f χ ∥ ≥ En X ≥ X n >1,
+n X n En X φmin(a ) φmin(a )
+X n−1 X n−1
+which would be a contradiction; the last inequality follows from (4.6). Define
+g =f χ , n∈N, n≥2.
+n n R\En
+We have
+∥g ∥ ≤∥f ∥ ≤1 for every n∈N, n≥2,
+n X n X
+and
+1
+lim ∥g ∥ ≤ lim =0.
+n→∞ n L∞(R,µ) n→∞φm X in(a n−1 )
+Consequently, the validity of (ii) implies that
+(4.8) lim ∥g ∥ =0.
+n Y
+n→∞
+However, by (4.7) and (4.5), we also have
+(4.9) ∥g ∥ =∥f χ ∥ ≥ inf ∥f χ ∥ ≥ε
+n Y n R\En Y
+µ(E)≤an
+n R\E Y 0
+for all n ∈ N, n ≥ 2. Hence, in view of (4.8) and (4.9), we have reached a
+contradiction. □
+Remark 4.4. Note that the assumption lim φmin(t)=∞ in Theorem 4.3(ii)
+t→∞ X
+is essential and cannot be omitted. For example, consider X = Y = L∞. Then
+every (bounded) sequence {f }∞ ⊆X such that lim ∥f ∥ =0 clearly
+n n=1 n→∞ n L∞(R,µ)
+*
+satisfies lim ∥f ∥ = 0, but X,→Y does not hold (see Proposition 4.1(i) or
+n→∞ n Y
+∞
+*
+Proposition 4.5). This is in contrast to the characterization of ,→ by means of
+loc
+*
+convergence of functions (see Theorem 4.6 below), or of ,→ for that matter (see [27,
+Theorem 3.1]), which does not entail any such condition.
+*
+Proposition 4.5. There is no admissible q-BFS X such that X,→X.
+∞
+Proof. Suppose that X,→ * X. By Proposition 4.1(i), we have lim φmin(t)=∞.
+t→∞ X
+∞
+It follows that there exists a sequence of sets {E }∞ ⊆R such that
+n n=1
+lim µ(E )=∞
+n
+n→∞
+and
+φmin(µ(E ))≤∥χ ∥ ≤2φmin(µ(E )) for every n∈N.
+X n En X X n
+Now, consider the sequence of functions {f }∞ defined by
+n n=1
+χ
+f = En , n∈N.
+n 2φmin(µ(E ))
+X n
+Then
+sup∥f ∥ ≤1 and lim ∥f ∥ =0,
+n X n L∞(R,µ)
+n∈N n→∞
+
+[PAGE 14]
+14 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+while
+1
+inf ∥f ∥ ≥ .
+n∈N n X 2
+This contradicts Theorem 4.3, which completes the proof. □
+*
+We now prove a characterization of ,→ by means of convergence of function. Its
+loc
+*
+comparison with the respective characterization of the relation ,→ proved in [27,
+Theorem 3.1] reveals the key difference between them, which is the root of why it
+* *
+never holds X,→Y when µ(R)=∞, whereas the relation ,→ is still useful.
+loc
+Theorem4.6. LetX andY beq-BFSs. Thefollowingtwostatementsareequivalent.
+*
+(i) We have X,→Y.
+loc
+(ii) Foreveryboundedsequence{f }∞ ⊆X inX suchthatlim µ(suppf )=
+n n=1 n→∞ n
+0, we have lim ∥f ∥ =0.
+n→∞ n Y
+Proof. First, assume that X,→ * Y. Let {R }∞ ⊆ R be such that S∞ R = R
+n n=1 n=1 n
+loc
+and 0<µ(R )<∞ for every n∈N. Set
+n
+∞
+g = X χ Rn .
+2nCnφmax(R )
+n=1 Y Y n
+It is easy to see that g >0 µ-a.e. on R and
+(4.10) ∥g∥ ≤1.
+Y
+Nowlet{f }∞ ⊆X beaboundedsequenceinX suchthatlim µ(suppf )=0.
+n n=1 n→∞ n
+Without loss of generality, we may assume that ∥f ∥ ≤ 1 for every n ∈ N. Fix
+n X
+ε>0 and set
+E ={x∈R:|f (x)|>εg(x)}, n∈N.
+n n
+Then
+(4.11) µ(E )≤µ(suppf )→0 as n→∞.
+n n
+Using (4.10), we obtain
+(cid:0) (cid:1)
+∥f ∥ ≤C ∥f χ ∥ +∥f χ ∥ ≤C sup sup ∥fχ ∥ +C ε
+n Y Y n En Y n R\En Y Y E Y Y
+∥f∥X≤1µ(E)≤µ(En)
+for every n ∈ N. Since the double supremum on the right-hand side goes to 0 as
+*
+n→∞ by X,→Y and (4.11), we conclude that
+loc
+lim ∥f ∥ =0.
+n Y
+n→∞
+*
+Second,assumethat(ii)holdsandsupposethatX,→Y doesnot. Thenthereexist
+loc
+ε >0 and sequences {f }∞ ⊆M(R,µ) with ∥f ∥ ≤1 and {E }∞ ⊆(R,µ)
+0 n n=1 n X n n=1
+such that
+(4.12) ∥f χ ∥ ≥ε for every n∈N
+n En Y 0
+and
+lim µ(E )=0.
+n
+n→∞
+
+[PAGE 15]
+Uniform decay of function norms 15
+Set
+g =f χ , n∈N.
+n n En
+Then ∥g ∥ ≤1 for all n∈N and lim µ(suppg )=0. Hence, by (ii),
+n X n→∞ n
+lim ∥f χ ∥ = lim ∥g ∥ =0.
+n→∞
+n En Y
+n→∞
+n Y
+This, however, contradicts (4.12), completing the proof. □
+We now provide a general compactness principle, which shows how the relations
+* *
+,→ and ,→ can be used together for obtaining compactness (see Theorem 6.7 and
+loc ∞
+Remark 6.8 for its application to inhomogeneous Sobolev spaces on Rn).
+Theorem 4.7. Let X,Y and Z be q-BFSs, with X being admissible. Assume that
+X,→ * Z and Y ,→ * Z. Let {u }∞ ⊆ M(R,µ) be a sequence of functions that is
+n n=1
+∞ loc
+bounded in both X and Y, and satisfies
+(4.13) lim µ({x∈R:|u (x)|>ε})=0 for every ε>0.
+n
+n→∞
+Then
+(4.14) lim ∥u ∥ =0.
+n Z
+n→∞
+Proof. Clearly,wemayassumewithoutlossofgeneralitythatmax{∥u ∥ ,∥u ∥ }≤
+n X n Y
+1foralln∈N. Letε>0. SinceX,→ * Z, thereexistsa>0suchthatforeachn∈N
+∞
+we can find a set E ⊆R with µ(E )≤a satisfying
+n n
+(4.15) ∥u χ ∥ ≤ε for every n∈N.
+n R\En Z
+Next, choose κ>0 small enough so that
+(4.16) κφmax(a)≤ε,
+Z
+and define
+F ={x∈E :|u (x)|>κ} for every n∈N.
+n n n
+Using (4.15) and (4.16), we obtain
+(cid:0) (cid:1)
+∥u χ ∥ ≤C ∥u χ ∥ +∥u χ ∥
+n R\Fn Z Z n R\En Z n En\Fn Z
+(4.17) ≤C (cid:0) ε+κφmax(µ(E )) (cid:1) ≤2C ε
+Z Z n Z
+for every n∈N. Since Y ,→ * Z, there exists δ >0 such that
+loc
+(4.18) sup ∥u χ ∥ ≤ε for every n∈N.
+n F Z
+µ(F)≤δ
+Now, for any λ>0, note that
+1 1
+φmin(µ({x∈R:|u (x)|>λ}))≤ ∥u ∥ ≤ for every n∈N.
+X n λ n X λ
+It follows that
+(cid:16)1(cid:17)
+(4.19) µ({x∈R:|u (x)|>λ})≤F for every n∈N,
+n λ
+where F: [0,∞)→[0,∞] is the right-continuous generalized inverse function to the
+nondecreasing function φmin, that is,
+X
+(4.20) F(t)=sup{s≥0:φmin(s)≤t}, t∈[0,∞).
+X
+
+[PAGE 16]
+16 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Observethatt≤F(φmin(t))foreveryt∈[0,∞). Furthermore,sinceX isadmissible,
+X
+we have 0<φmin(t)<∞ for every t∈(0,∞), and therefore
+X
+(4.21) lim F(t)=0.
+t→0+
+Hence, in view of (4.19) and (4.21), there exists λ>0 sufficiently large so that
+(4.22) µ(G )≤δ for every n∈N,
+n
+where
+G ={x∈F :|u (x)|>λ}, n∈N.
+n n n
+Combining (4.17), (4.18), and (4.22), we obtain
+(cid:16) (cid:17)
+∥u ∥ ≤C2 ∥u χ ∥ +∥u χ ∥ +∥u χ ∥
+n Z Z n R\Fn Z n Fn\Gn Z n Gn Z
+(cid:16) (cid:17)
+(4.23) ≤C2 2C ε+ε+∥u χ ∥
+Z Z n Fn\Gn Z
+for every n∈N.
+Finally, since
+F \G ⊆{x∈R:κ<|u (x)|≤λ} for every n∈N,
+n n n
+we have
+(4.24) ∥u χ ∥ ≤λφmax(µ(F \G )) for every n∈N.
+n Fn\Gn Z Z n n
+*
+ByProposition4.1(ii)andRemark4.2,weknowthattheassumptionY ,→Z implies
+loc
+lim φmax(a)=0. Since both λ>0 and κ>0 are fixed, it follows from (4.24)
+a→0+ Z
+and (4.13) that
+lim ∥u χ ∥ =0.
+n→∞
+n Fn\Gn Z
+At last, combining this with (4.23), we obtain (4.14). □
+* *
+When both X and Y are rearrangement invariant, the relations ,→ and ,→
+loc ∞
+have straightforward characterizations by means of nonincreasing functions and
+representation spaces on the interval (0,∞).
+Theorem 4.8. Let X and Y be r.i. q-BFSs.
+*
+(i) X,→Y holds if and only if
+∞
+(4.25) lim sup ∥f∗χ ∥ =0.
+a→∞∥f∥ ≤1 (a,∞) Y
+X
+*
+(ii) X,→Y holds if and only if
+loc
+(4.26) lim sup ∥f∗χ ∥ =0.
+a→0+∥f∥ ≤1 (0,a) Y
+X
+*
+Proof. We start with the first equivalence. First, assume that X,→Y holds. Let
+∞
+f ∈ M(0,∞) with ∥f∥ ≤ 1. Then there exists f˜∈ M(R,µ) such that f˜∗ = f∗
+X
+(see [2, Chapter 2, Corollary 7.8]). Let {s }∞ ⊆ M+(R,µ) be a sequence of
+n n=1
+nonnegative simple functions satisfying s ↗|f˜| µ-a.e. as n→∞. Consequently,
+n
+we also have s∗ ↗f˜∗ =f∗ as n→∞. Moreover, it is straightforward to verify that
+n
+(s∗χ )∗ ≤(s χ )∗ for all n∈N and E ⊆R with µ(E)≤a.
+n (a,∞) n R\E
+
+[PAGE 17]
+Uniform decay of function norms 17
+Hence,
+∥s∗χ ∥ =∥(s∗χ )∗∥ ≤ inf ∥(s χ )∗∥
+n (a,∞) Y n (a,∞) Y n R\E Y
+µ(E)≤a
+(4.27) = inf ∥s χ ∥ ≤ inf ∥f˜χ ∥
+n R\E Y R\E Y
+µ(E)≤a µ(E)≤a
+for every n∈N. Since s∗ ↗f∗ as n→∞ and
+n
+∥f˜∥ =∥f˜∗∥ =∥f∗∥ =∥f∥ ≤1,
+X X X X
+*
+(4.27), together with X,→Y, yields (4.25).
+∞
+For the converse implication, assume that (4.25) holds. Let f ∈M(R,µ) be such
+that ∥f∥ ≤ 1, and let a > 0. We now distinguish two cases. First, assume that
+X
+f∗(a)=0 and set
+F ={x∈R:|f(x)|>0}.
+Then µ(F)≤a, and so
+(4.28) inf ∥fχ ∥ ≤∥fχ ∥ =0=∥f∗χ ∥ .
+R\E Y R\F Y (a,∞) Y
+µ(E)≤a
+Second, assume that f∗(a)>0 and define
+F ={x∈R:|f(x)|>f∗(a)} and F ={x∈R:|f(x)|=f∗(a)}.
+1 2
+We have
+(4.29) µ(F )=|{t>0:f∗(t)>f∗(a)}|=inf{t>0:f∗(t)=f∗(a)}≤a
+1
+and
+µ(F )=µ({x∈R:|f(x)|≥f∗(a)})−µ(F )
+2 1
+(cid:16)n 1o(cid:17)
+= lim µ x∈R:|f(x)|>f∗(a)− −µ(F )
+n→∞ n 1
+(cid:12)n 1o(cid:12)
+= lim (cid:12) t>0:f∗(t)>f∗(a)− (cid:12)−µ(F )
+n→∞ (cid:12) n (cid:12) 1
+=|{t>0:f∗(t)≥f∗(a)}|−µ(F )
+1
+(4.30) =sup{t>0:f∗(t)=f∗(a)}−inf{t>0:f∗(t)=f∗(a)},
+(cid:16)n o(cid:17)
+whereweusedthefactthatµ x∈R:|f(x)|>f∗(a)−1 <∞forallsufficiently
+n
+large n∈N. Indeed, first, for each a>0, we observe that
+φ (a) 1
+Y = ∥χ χ ∥ ≤ sup ∥f∗χ ∥ ,
+φ (2a) φ (2a) (0,2a) (a,∞) Y (a,∞) Y
+X X ∥f∥ ≤1
+X
+whence it follows that lim φ (t)=∞ thanks to (4.25). Therefore, if for some
+t→∞ X
+(cid:16)n o(cid:17)
+n∈N with f∗(a)− 1 >0 we had µ x∈R:|f(x)|>f∗(a)− 1 =∞, then
+n n
+(cid:16) 1(cid:17)
+1≥∥f∥ ≥ f∗(a)− ∥χ ∥ =∞,
+X n {x∈R:|f(x)|>f∗(a)− n 1} X
+which would be a contradiction. From (4.29) and (4.30) we have a−µ(F )≤µ(F ).
+1 2
+Therefore, we can find a set F ⊆F such that
+3 2
+µ(F )=a−µ(F ).
+3 1
+Setting
+F =F ∪F ,
+1 3
+
+[PAGE 18]
+18 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+we obtain
+µ(F)=µ(F )+µ(F )=a.
+1 3
+Moreover, observe that the functions fχ and f∗χ are equimeasurable.
+R\F (a,∞)
+Hence,
+(4.31) inf ∥fχ ∥ ≤∥fχ ∥ =∥f∗χ ∥ .
+R\E Y R\F Y (a,∞) Y
+µ(E)≤a
+Combining (4.28), (4.31), and using ∥f∥ =∥f∗∥ ≤1, we conclude
+X X
+sup inf ∥fχ ∥ ≤ sup ∥h∗χ ∥ .
+R\E Y (a,∞) Y
+∥f∥X≤1µ(E)≤a ∥h∥
+X
+≤1
+*
+Therefore, the validity of (4.25) implies X,→Y, which completes the proof of the
+∞
+first equivalence.
+*
+We now turn our attention to the second equivalence. First, assume that X,→Y.
+loc
+Let f ∈M(0,∞) be such that ∥f∥ ≤1, and let a>0. Then there is a function
+X
+g ∈M(R,µ) such that
+(4.32) g∗ =f∗χ .
+(0,a)
+Note that
+(4.33) ∥g∥ =∥g∗∥ =∥f∗χ ∥ ≤1.
+X X (0,a) X
+Furthermore, since µ({x ∈ R : g(x) ̸= 0}) = |{t > 0 : g∗(t) ̸= 0}|, we have
+µ({x∈R:g(x)̸=0})≤a. Therefore, setting
+E ={x∈R:g(x)̸=0},
+we see that
+(4.34) µ(E)≤a and g =gχ .
+E
+Hence, using (4.32), (4.34), and (4.33), we obtain
+∥f∗χ ∥ =∥g∗∥ =∥g∥ =∥gχ ∥ ≤ sup sup ∥hχ ∥ ,
+(0,a) Y Y Y E Y F Y
+∥h∥X≤1µ(F)≤a
+from which the validity of (4.26) follows. Finally, we prove the converse implication,
+which concludes the proof. Assume that (4.26) holds. Let f ∈M(R,µ) and E ⊆R
+be such that ∥f∥ ≤1 and µ(E)≤a. Note that
+X
+(fχ )∗ =(fχ )∗χ .
+E E (0,a)
+Using this together with the fact that ∥(fχ )∗∥ ≤∥f∥ ≤1, we obtain
+E X X
+∥fχ ∥ =∥(fχ )∗∥ =∥(fχ )∗χ ∥ ≤ sup ∥h∗χ ∥ .
+E Y E Y E (0,a) Y (0,a) Y
+∥h∥ ≤1
+X
+It follows that (4.26) implies the validity of X,→ * Y, as desired. □
+loc
+By combining Theorem 4.8 with (2.6), we obtain simple yet often useful sufficient
+* *
+conditions for the validity of X,→Y and X,→Y when X and Y are r.i. q-BFSs.
+∞ loc
+
+[PAGE 19]
+Uniform decay of function norms 19
+Corollary 4.9. Let X and Y be r.i. q-BFSs. If
+(cid:13) 1 (cid:13)
+lim (cid:13) χ (cid:13) =0,
+a→∞
+(cid:13)φ
+X
+(a,∞)(cid:13)
+Y
+*
+then X,→Y. Similarly, if
+∞
+(cid:13) 1 (cid:13)
+lim (cid:13) χ (cid:13) =0,
+a→0+
+(cid:13)φ
+X
+(0,a)(cid:13)
+Y
+*
+then X,→Y.
+loc
+*
+WhenX andY areBFSs,itiswellknownthatforthe“non-localized”relation,→,
+the fact that X,→ * Y implies Y′,→ * X′ (see, e.g., [24, Theorem 7.11.3]). Moreover, it
+can be readily checked that the proof carries over verbatim to the setting of q-BFSs
+satisfying property (P5). In fact, by a straightforward modification of the argument,
+* *
+one can show that the same holds for our “localized” relation ,→; that is, X,→Y
+loc loc
+implies Y′,→ * X′ for q-BFSs X and Y satisfying property (P5). The proof of this
+loc
+factisrathersimplebecauseboththedefinitionoftheassociatenorm (2.2)andthat
+*
+of the relation ,→ involve suprema whose order can be easily exchanged. However,
+loc
+*
+the situation becomes more complicated for the relation ,→ because its definition
+∞
+involves a combination of a supremum and an infimum. Nevertheless, we have the
+following result.
+Proposition 4.10. Let X and Y be q-BFSs satisfying property (P5). Assume that
+lim φmin(a)=∞. Then X,→ * Y implies Y′,→ * X′.
+a→∞ Y′
+∞ ∞
+Proof. First, note that X′ and Y′ are BFSs, since X and Y satisfy property (P5).
+*
+Assume that X,→Y. Let ε>0. Choose a >0 sufficiently large so that
+1
+∞
+ε
+(4.35) sup inf ∥fχ ∥ ≤ .
+∥f∥X≤1µ(E)≤a1 R\E Y 2
+Let F denote the right-continuous generalized inverse of the function φmin (re-
+Y′
+call (4.20)). Since lim φmin(a) = ∞, we have F(t) < ∞ for every t > 0.
+a→∞ Y′
+Define
+(cid:16)φmax(a )(cid:17)
+(4.36) a=F X′ 1 <∞.
+ε
+For g ∈M(R,µ), denote by E the set
+g
+n ε o
+(4.37) E = x∈R:|g(x)|> .
+g φmax(a )
+X′ 1
+Arguing as in (4.19), we obtain
+(cid:16)φmax(a )(cid:17)
+(4.38) µ(E )≤F X′ 1 =a for every g ∈M(R,µ) with ∥g∥ ≤1.
+g ε Y′
+
+[PAGE 20]
+20 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Now, let g ∈M(R,µ) be such that ∥g∥ ≤1. Then
+Y′
+sup inf ∥gχ ∥ ≤ sup ∥gχ ∥
+∥g∥ Y′≤1µ(E)≤a
+R\E X′
+∥g∥ Y′≤1
+R\Eg X′
+Z
+(4.39) = sup |f(x)||g(x)|χ (x)dµ(x)
+R\Eg
+∥g∥ Y′≤1 R
+∥f∥X≤1
+using (4.38) and (2.2). By (4.35), for every f ∈ M(R,µ) with ∥f∥ ≤ 1, there
+X
+exists a set G such that
+f
+(4.40) µ(G )≤a
+f 1
+and
+(4.41) ∥fχ ∥ ≤ε.
+R\Gf Y
+Now, for all ∥g∥ ≤1 and ∥f∥ ≤1, we have
+Y′ X
+Z Z
+|f(x)||g(x)|χ (x)dµ(x)= |f(x)||g(x)|χ (x)χ (x)dµ(x)
+R\Eg R\Eg R\Gf
+R R
+Z
++ |f(x)||g(x)|χ (x)χ (x)dµ(x)
+R\Eg Gf
+R
+≤∥fχ ∥ ∥g∥ +∥f∥ ∥gχ χ ∥
+R\Gf Y Y′ X R\Eg Gf X′
+(4.42) ≤ε+∥gχ χ ∥
+R\Eg Gf X′
+by the Hölder inequality (2.3) and (4.41). Furthermore, using (4.37) and (4.40), we
+obtain
+ε
+(4.43) ∥gχ χ ∥ ≤ φmax(a )=ε.
+R\Eg Gf X′ φmax(a ) X′ 1
+X′ 1
+Hence, combining (4.39), (4.42), and (4.43), we conclude
+sup inf ∥gχ ∥ ≤2ε,
+R\E X′
+∥g∥ Y′≤1µ(E)≤a
+from which Y′,→ * X′ follows. □
+∞
+Corollary 4.11. Let X and Y be q-BFSs satisfying property (P5). Assume that the
+family of simple averaging operators {A } is uniformly bounded on X and that Y
+E E
+is rearrangement invariant. Then X,→ * Y implies Y′,→ * X′.
+∞ ∞
+Proof. In view of Proposition 4.10, it suffices to show that lim φmin(a) =
+a→∞ Y′
+lim φ (a)=∞. To this end, note that
+a→∞ Y′
+φ (a)
+(4.44) lim Y =0
+a→∞φmin(2a)
+X
+by Proposition 4.1(i). Using Proposition 3.4, we have
+a
+φmin(2a)≤C for every a∈(0,∞),
+X′ φmax(2a)
+X
+where C >0 is a constant independent of a, and
+a
+φ (a)≥ for every a∈(0,∞).
+Y′
+φ (a)
+Y
+
+[PAGE 21]
+Uniform decay of function norms 21
+Hence,
+φmin(2a) φ (a) φ (a)
+X′ ≤C Y ≤C Y for every a∈(0,∞).
+φ (a) φmax(2a) φmin(2a)
+Y′ X X
+Consequently,
+φmin(2a)
+lim X′ =0,
+a→∞ φ Y′ (a)
+by (4.44). It follows that lim φ (a)=∞, which completes the proof. □
+a→∞ Y′
+Remark 4.12. If both X and Y are r.i. BFSs, then X,→ * Y if and only if Y′,→ * X′.
+∞ ∞
+This follows from (2.5), Corollary 4.11, and Remark 3.5.
+The space L∞ plays a special role in the theory of (rearrangement-invariant)
+(quasi-)Banach function spaces because its properties are often in a sense extremal
+andexceptional. Weconcludethissectionwithatheoremcharacterizingthevalidity
+of X,→ * L∞, but first we need an auxiliary definition.
+∞
+Definition 4.13. Let X and Y be q-BFSs. We write X,→Y if there exists
+∞
+a ∈(0,∞) such that
+0
+sup inf ∥fχ ∥ <∞.
+R\E Y
+∥f∥X≤1µ(E)≤a0
+*
+Remark 4.14. Clearly,ifX,→Y,thenX,→Y. Theconverseimplication,however,
+∞ ∞
+is false(recall Proposition 4.5). Furthermore, by a suitablemodificationof the proof
+of Proposition 4.8(i), it is not difficult to see that X,→Y if and only if
+∞
+sup ∥f∗χ ∥ <∞ for some/any a >0,
+(a0,∞) Y 0
+∥f∥ ≤1
+X
+provided that X and Y are rearrangement invariant. Finally, by suitably modifying
+the proof of Proposition 4.10 (essentially, by replacing ε in (4.36) with a sufficiently
+large constant M >0 so that the function F at the considered point is finite), one
+can show that
+(4.45) X,→Y implies Y′,→X′
+∞ ∞
+for all q-BFSs X and Y satisfying property (P5), whether lim φmin(t)=∞ or
+t→∞ Y′
+not.
+Theorem 4.15. Let X be an admissible q-BFS. The following two statements are
+equivalent.
+(i) X,→ * L∞(R,µ).
+∞
+(ii) lim φmin(t)=∞.
+t→∞ X
+Furthermore, either implies
+(iii) L∞(R,µ),→X does not hold,
+∞
+which in turn implies
+(iv) lim φmax(t)=∞.
+t→∞ X
+
+[PAGE 22]
+22 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Finally, if X is rearrangement invariant, all four statements are equivalent to each
+other, with (ii) and (iv) reading as
+lim φ (t)=∞.
+X
+t→∞
+Proof. The equivalence of (i) and (ii) follows from Proposition 4.1 and Theorem 4.3.
+Assume that (iii) does not hold, that is, there exists a ∈(0,∞) such that
+0
+(4.46) sup inf ∥fχ ∥ ≤ sup inf ∥fχ ∥ <∞
+R\E X R\E X
+∥f∥L∞(R,µ)≤1µ(E)≤a ∥f∥L∞(R,µ)≤1µ(E)≤a0
+for every a∈[a ,∞). Fix such an a∈[a ,∞) and choose F ⊆R with µ(F)=2a.
+0 0
+Then, for every µ(E)≤a, we have φmin(a)≤∥χ ∥ =∥χ χ ∥ . Hence,
+X F\E X F R\E X
+φmin(a)≤ inf ∥χ χ ∥ ≤ sup inf ∥fχ ∥ .
+X F R\E X R\E X
+µ(E)≤a ∥f∥L∞(R,µ)≤1µ(E)≤a
+Combiningthiswith(4.46),andrecallingthata∈[a ,∞)wasarbitrary,weconclude
+0
+that lim φmin(t)<∞. In other words, (ii) does not hold.
+t→∞ X
+Finally, we show that (iii) implies (iv). Suppose that (iv) fails, which means that
+we have lim φmax(t)<∞. Consequently,
+t→∞ X
+∥χ ∥ <∞.
+R X
+Hence,
+sup inf ∥fχ ∥ ≤∥χ ∥ <∞.
+R\E X R X
+∥f∥L∞(R,µ)≤1µ(E)≤1
+It follows that L∞(R,µ),→X holds. In other words, (iii) does not hold. □
+∞
+Remark 4.16. NotethatweneverhaveL∞(R,µ),→ * X inviewofProposition4.1(i).
+∞
+5. Uniform decay and endpoint spaces
+There always exist the smallest and largest rearrangement-invariant Banach
+function spaces, the so-called endpoint spaces, having a prescribed fundamental
+function. These spaces play an important role in the theory of r.i. BFSs (see, e.g.,
+*
+[2, 12]). This section is devoted to the study of the relation ,→ in connection with
+∞
+the endpoint spaces. Although their theory can be extended, to some extent, to
+the setting of r.i. q-BFSs (see [22, Section 4]), we restrict our attention to BFSs for
+*
+simplicity’s sake. Furthemore, we also study only the relation ,→ because similar
+∞
+*
+results for the relation ,→ can be easily deduced from those contained in [27] for the
+loc
+*
+non-localized relation ,→.
+Given a quasiconcave function φ: [0,∞) → [0,∞), the Marcinkiewicz space
+M (R,µ) is defined via the rearrangement-invariant Banach function norm
+φ
+∥f∥ = sup f∗∗(t)φ(t), f ∈M+(R,µ).
+Mφ(R,µ)
+t∈(0,∞)
+The fundamental function of M (R,µ) satisfies φ = φ. For example, consider
+φ Mφ
+φ(t) = t1/p, t ∈ (0,∞), for p ∈ [1,∞]. When p ∈ (1,∞], M is the Lorentz space
+φ
+Lp,∞, up to equivalence of norms (see Section 6 for more information on Lorentz
+spaces). When p=1, M coincides with L1.
+φ
+
+[PAGE 23]
+Uniform decay of function norms 23
+Every r.i. BFS X satisfies the endpoint embedding
+(5.1) X ,→M (R,µ),
+φX
+where ,→ denotes a continuous embedding—that is, for (quasi-)normed spaces A
+and B, we write A ,→ B if A ⊆ B and there exists a constant C > 0 such that
+∥x∥ ≤C∥x∥ for every x∈A. The embedding (5.1) holds with C =1.
+B A
+Every r.i. BFS X can be equivalently renormed by another rearrangement-
+invariant Banach function norm so that its new fundamental function is concave.
+Moreover, this can be done in such a way that the new fundamental function
+coincides with the least concave majorant of the original fundamental function. The
+least concave majorant φ˜: [0,∞)→[0,∞) of a quasiconcave function φ satisfies
+1
+(5.2) φ˜≤φ≤φ˜.
+2
+Therefore, we may assume, without loss of generality, that the fundamental function
+of an r.i. BFS is concave whenever convenient.
+Assuming φ: [0,∞) → [0,∞) is concave and nontrivial, the Lorentz endpoint
+space Λ (R,µ) is defined by means of the rearrangement-invariant Banach function
+φ
+norm
+Z ∞ Z ∞
+∥f∥ = f∗(t)dφ(t)=∥f∥ φ(0 )+ f∗(t)φ′(t)dt
+Λφ(R,µ) L∞(R,µ) +
+0 0
+for any f ∈ M+(R,µ). We have φ = φ. For example, consider once more
+Λφ
+φ(t) = t1/p, t ∈ (0,∞), for p ∈ [1,∞]. When p ∈ [1,∞), Λ is the Lorentz space
+φ
+Lp,1, up to a constant multiple of the norm. When p=∞, Λ coincides with L∞.
+φ
+Every r.i. BFS X satisfies the endpoint embedding
+Λ (R,µ),→X,
+φ˜X
+where φ˜ is the least concave majorant of φ . Furthermore,
+X X
+(5.3) (Λ )′(R,µ)=M (R,µ),
+φ ψ˜
+whereψ˜denotestheleastconcavemajorantofthefunctionψ(t)=t/φ(t),t∈(0,∞).
+Theorem 5.1. Let X be an r.i. BFS. Assume that
+t
+(5.4) lim =∞.
+t→∞φ
+X
+(t)
+Let φ: [0,∞) → [0,∞) be a nontrivial concave function. Denote by ψ the least
+concave majorant of the function t7→t/φ(t). Then the following three statements
+are equivalent.
+*
+(i) M (R,µ),→X;
+φ
+∞
+(ii) lim ∥f∗χ ∥ =0 for every f ∈M (0,∞);
+a→∞ (a,∞) X φ
+(iii) lim ∥ψ′χ ∥ =0.
+a→∞ (a,∞) X
+Proof. The fact that (i) implies (ii) follows from Theorem 4.8. We now prove that
+(ii) implies (iii). It suffices to show that ψ′ ∈M (0,∞). Using (5.2) together with
+φ
+
+[PAGE 24]
+24 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+the nonnegativity and concavity of ψ, we obtain
+φ(t)Z t φ(t)
+∥ψ′∥ = sup ψ′(s)ds≤ sup ψ(t)
+Mφ(0,∞) t t
+t∈(0,∞) 0 t∈(0,∞)
+φ(t) 2t
+(5.5) ≤ sup <∞.
+t φ(t)
+t∈(0,∞)
+Finally,weprovethat(iii)implies(i). By(5.3)andRemark4.12,thestatement(i)
+is valid if and only if
+(5.6) X′,→ * Λ (R,µ).
+ψ
+∞
+Moreover, by (3.1), the condition (5.4) is equivalent to
+lim φ (t)=∞.
+X′
+t→∞
+Thus, in view of Theorem 4.3, to establish (5.6) it is sufficient to show that
+(5.7) lim ∥f ∥ =0
+n→∞
+n Λψ(R,µ)
+for every sequence {f }∞ ⊆X′ such that
+n n=1
+(5.8) ∥f ∥ ≤1 for every n∈N and lim ∥f ∥ =0.
+n X′ n L∞(R,µ)
+n→∞
+Let {f }∞ ⊆X′ satisfy (5.8). Fix a>0. Then
+n n=1
+Z ∞
+f∗(t)ψ′(t)dt≤∥f ∥ ∥ψ′χ ∥ ≤∥ψ′χ ∥ for every n∈N
+n n X′ (a,∞) X (a,∞) X
+a
+by the Hölder inequality (2.3) and (5.8). Therefore,
+Z a Z ∞
+∥f ∥ =∥f ∥ ψ(0 )+ f∗(t)ψ′(t)dt+ f∗(t)ψ′(t)dt
+n Λψ(R,µ) n L∞(R,µ) + n n
+0 a
+Z a
+≤∥f ∥ ψ(0 )+∥f ∥ ψ′(t)dt+∥ψ′χ ∥
+n L∞(R,µ) + n L∞(R,µ) (a,∞) X
+0
+=∥f ∥ ψ(a)+∥ψ′χ ∥
+n L∞(R,µ) (a,∞) X
+for every n∈N. Using (iii) together with (5.8), we obtain (5.7), which concludes
+the proof. □
+Remark 5.2. The assumption (5.4) is natural and not restrictive. Indeed, if it is
+*
+not satisfied, Z,→X does not hold for any r.i. BFS Z. To see this, note that
+∞
+φ (t) 1 φ (t)
+X ≥ X for every t≥1
+φ (t) φ (1) t
+Z Z
+thanks to the fact that the function t 7→ t/φ (t) is nondecreasing on (0,∞).
+Z
+*
+Consequently,if (5.4)isviolated,thenZ,→X cannotholdbyProposition4.1(recall
+∞
+also Remark 4.2).
+Theorem 5.3. Let φ,ψ: [0,∞)→[0,∞) be nontrivial concave functions. Then
+*
+(5.9) Λ (R,µ),→Λ (R,µ)
+φ ψ
+∞
+
+[PAGE 25]
+Uniform decay of function norms 25
+if and only if
+ψ(t)
+(5.10) lim =0.
+t→∞ φ(t)
+Proof. In view of Proposition 4.1 (recall also Remark 4.2), it suffices to show that
+(5.10) implies (5.9). Assume that (5.10) holds. Let s∈M+(0,∞) be a nontrivial
+simple function. Then its nonincreasing rearrangement can be written as
+N
+X
+s∗ = γ χ
+j [0,bj)
+j=1
+for some N ∈N, with γ >0 and 0<b <b <···<b <∞. We have
+j 1 2 N
+P P
+∥s∗χ (a,∞) ∥ Λψ(0,∞)
+=
+∥ bj>a γ j χ [0,bj−a) ∥ Λψ(0,∞)
+=
+bj>a γ j ψ(b j −a)
+∥s∥ Λφ(0,∞) ∥ PN j=1 γ j χ [0,bj) ∥ Λφ(0,∞) PN j=1 γ j φ(b j )
+P P
+(5.11) ≤
+bj>a γ j ψ(b j )
+≤
+bj>a γ j φ(b j )
+sup
+ψ(t)
+≤sup
+ψ(t)
+.
+PN j=1 γ j φ(b j ) PN j=1 γ j φ(b j ) t>a φ(t) t>a φ(t)
+Let f ∈ M(0,∞) and fix a > 0. There exists a sequence {s }∞ ⊆ M+(0,∞)
+n n=1
+of nonnegative simple functions such that s ↗ |f| a.e. In particular, we have
+n
+s∗χ ↗f∗χ . Using (5.11), we obtain
+n (a,∞) (a,∞)
+∥f∗χ ∥ ∥s∗χ ∥ ψ(t)
+(5.12) (a,∞) Λψ(0,∞) = lim n (a,∞) Λψ(0,∞) ≤sup .
+∥f∥ Λφ(0,∞) n→∞ ∥s n ∥ Λφ(0,∞) t>a φ(t)
+Hence,
+lim sup ∥f∗χ ∥ =0,
+a→∞∥f∥Λφ(0,∞)≤1
+(a,∞) Λψ(0,∞)
+by (5.10) and (5.12). Therefore, (5.9) follows from Theorem 4.8. □
+Theorem 5.4. Let φ,ψ: [0,∞)→[0,∞) be nontrivial concave functions. Then
+*
+(5.13) M (R,µ),→Λ (R,µ)
+φ ψ
+∞
+if and only if
+ψ(t)
+(5.14) M (R,µ),→Λ (R,µ) and lim =0.
+φ ∞ ψ t→∞ φ(t)
+Proof. By Remark 4.14 and Proposition 4.1, we see that (5.13) implies (5.14).
+Assume that (5.14) holds. Note that, using (5.14), we have
+t φ(t) t
+lim = lim =∞.
+t→∞ψ(t) t→∞ψ(t)φ(t)
+Let η be the least concave majorant of t 7→ t/φ(t). By Theorem 5.1, (5.13) will
+follow once we show that
+(5.15) lim ∥η′χ ∥ =0.
+a→∞
+(a,∞) Λψ(0,∞)
+To this end, the monotonicity and concavity of η imply that
+η(t)−η(s) η(t)
+0≤η′(t)= lim ≤ for a.e. t∈(0,∞).
+s→t t−s t
+
+[PAGE 26]
+26 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+Hence,
+η(t)
+(5.16) (η′)∗(t)≤ for every t∈(0,∞).
+t
+Using η′ ∈M (0,∞),→Λ (0,∞) (see (5.5)) together with Remark 4.14, we obtain
+φ ψ
+∞
+Z ∞ Z ∞
+(cid:0) η′χ (cid:1)∗ (t)ψ′(t)dt= η′(t+1)ψ′(t)dt<∞.
+(1,∞)
+0 0
+Therefore,
+Z ∞
+(5.17) lim η′(t+1)ψ′(t)dt=0
+a→∞
+a
+by the dominated convergence theorem. Now, using the monotonicity of η′, (5.16),
+and (5.2), for every a≥1, we obtain
+Z a Z ∞
+∥η′χ ∥ =(η′) ∗ (a)ψ(0 )+ η′(t+a)ψ′(t)dt+ η′(t+a)ψ′(t)dt
+(a,∞) Λψ(0,∞) +
+0 a
+Z a Z ∞
+≤(η′) ∗ (a)ψ(0 )+(η′) ∗ (a) ψ′(t)dt+ η′(t+1)ψ′(t)dt
++
+0 a
+Z ∞
+=(η′) ∗ (a)ψ(a)+ η′(t+1)ψ′(t)dt
+a
+η(a) Z ∞
+≤ ψ(a)+ η′(t+1)ψ′(t)dt
+a
+a
+ψ(a) Z ∞
+≤2 + η′(t+1)ψ′(t)dt.
+φ(a)
+a
+Hence, combining this with (5.14) and (5.17), we see that (5.15) holds, from which
+(5.13) follows. □
+Corollary 5.5. Let X and Y be r.i. BFSs of type Λ or M (not necessarily of the
+same type). Assume that their fundamental functions are concave. Then
+*
+(5.18) X,→Y
+∞
+if and only if
+φ (t)
+(5.19) X,→Y and lim Y =0.
+∞ t→∞φ X (t)
+Proof. The fact that (5.18) implies (5.19) follows from Proposition 4.1 and Re-
+mark 4.14. For the converse implication, we consider four cases. First, assume
+that both X and Y are of type Λ. Then the converse implication follows from
+Theorem 5.3. Second, assume that X =Λ and Y =M . This case also follows
+φX φY
+from Theorem 5.3 combined with the embedding Λ (R,µ) ,→ M (R,µ) = Y.
+φY φY
+Third, assume that X =M and Y =Λ . Then the converse implication follows
+φX φY
+from Theorem 5.4. Finally, assume that X and Y are of type M. By Remark 4.12
+and (5.3), (5.18) is equivalent to
+*
+(5.20) Λ (R,µ),→Λ (R,µ),
+φ˜ ψ˜
+∞
+
+[PAGE 27]
+Uniform decay of function norms 27
+whereφ˜andψ˜arethenondecreasingconcavemajorantsofthefunctionst7→t/φ (t)
+Y
+and t7→t/φ (t), respectively. Since
+X
+ψ˜(t) φ (t)
+limsup ≤2limsup Y
+φ˜(t) φ (t)
+t→∞ t→∞ X
+by (5.2), (5.19) implies (5.20) by Theorem 5.3. Consequently, (5.18) holds. □
+When φ is the identity function on [0,∞), both Λ and M coincide with L1.
+φ φ
+We conclude this section with this special, important case.
+Proposition 5.6. Let X be an r.i. BFS. Then the following three statements are
+equivalent.
+(i) L1(R,µ),→ * X;
+∞
+(ii) X,→L1(R,µ) does not hold;
+∞
+(iii) lim t =∞.
+t→∞ φX(t)
+Proof. By (4.45), (2.5), and Theorem 4.15, the statement (ii) is equivalent to
+X′,→ * L∞(R,µ)
+∞
+and to
+lim φ (t)=∞.
+X′
+t→∞
+These, in turn, are equivalent to statements (i) and (iii) by Remark 4.12 and (3.1),
+respectively. □
+6. Examples
+6.1. Lebesgue and Lorentz spaces. In this subsection, we characterize the
+validity of
+(6.1) Lp1,q1(R,µ),→ * Lp2,q2(R,µ)
+∞
+between two Lorentz spaces, which also covers the case of Lebesgue spaces (see (6.4)
+below).
+TherearrangementinvarianceoftheusualLebesgue(quasi-)norm∥·∥ ,p∈
+Lp(R,µ)
+(0,∞], follows from the layer cake formula (see, e.g., [2, Chapter 2, Proposition 1.8]
+or [13, Theorem 1.13]). More precisely, we have
+(6.2) ∥f∥ =∥f∗∥ for every f ∈M(R,µ).
+Lp(R,µ) Lp(0,∞)
+The fundamental function of the Lebesgue space Lp satisfies φ (t)=t1/p for every
+Lp
+t∈(0,∞). Moreover, (Lp)′(R,µ)=Lp′(R,µ) for p∈[1,∞] and (Lp)′(R,µ)={0}
+for p∈(0,1).
+Lorentz spaces Lp,q(R,µ) are an important generalization of Lebesgue spaces.
+For p,q ∈(0,∞], we define the functional ∥·∥ as
+Lp,q(R,µ)
+∥f∥ Lp,q(R,µ) =∥tp 1− q 1 f∗(t)∥ Lq(0,∞) , f ∈M+(R,µ).
+Whenp=∞andq ∈(0,∞),wehave∥f∥ =∞forallf ∈M(R,µ)\{0}. In
+Lp,q(R,µ)
+allremainingcases(thatis,p<∞orp=q =∞),thefunctional∥·∥ defines
+Lp,q(R,µ)
+
+[PAGE 28]
+28 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+(at least) a rearrangement-invariant quasi-Banach function norm. The fundamental
+function of the resulting Lorentz space Lp,q(R,µ) satisfies
+1
+(6.3) φ
+Lp,q
+(t)=c
+p,q
+tp for every t∈[0,∞),
+where c =(q/p)1/q, which is to be interpreted as 1 when q =∞. Note that
+p,q
+(6.4) Lp,p(R,µ)=Lp(R,µ) with equal norms,
+which follows directly from (6.2). Furthermore, we have
+(6.5) Lp,q1(R,µ),→Lp,q2(R,µ) whenever q ≤q .
+1 2
+When 1≤q ≤p<∞ or p=q =∞, the functional ∥·∥ is a rearrangement-
+Lp,q(R,µ)
+invariant Banach function norm. If 1<p<q ≤∞, then ∥·∥ itself is not
+Lp,q(R,µ)
+a rearrangement-invariant Banach function norm—it fails to be subadditive—but
+it is equivalent to one (see [2, Chapter 4, Section 4] or [10]). More precisely, for
+p∈(1,∞) and q ∈[1,∞], the functional
+∥f∥ =∥f∗∗∥ , f ∈M+(R,µ),
+L(p,q)(R,µ) Lp,q(0,∞)
+defines a rearrangement-invariant Banach function norm, and there exist positive
+constants C and C such that
+1 2
+C ∥f∥ ≤∥f∥ ≤C ∥f∥ for every f ∈M+(R,µ).
+1 L(p,q)(R,µ) Lp,q(R,µ) 2 L(p,q)(R,µ)
+In view of this equivalence, we may (and do) regard the functional ∥·∥ as a
+Lp,q(R,µ)
+rearrangement-invariant Banach function norm if (in fact, only if)
+(6.6) p∈(1,∞) and q ∈[1,∞] or p=q =1 or p=q =∞.
+When (6.6) holds, the associate space satisfies (Lp,q)′(R,µ) = Lp′,q′(R,µ) with
+equivalent norms. When q ∈(0,1) and p∈[1,∞), the Lorentz space Lp,q(R,µ) is
+a non-normable r.i. q-BFS that satisfies property (P5), and its associate space is
+(Lp,q)′(R,µ)=Lp′,∞(R,µ), up to equivalence of norms. Finally, if either p∈(0,1)
+andq ∈(0,∞],orp=1andq ∈(1,∞],thenLp,q(R,µ)isanon-normabler.i.q-BFS
+that does not satisfy property (P5), and in this case (Lp,q)′(R,µ)={0}.
+Proposition 6.1. Let p ,p ,q ,q ∈ (0,∞] be such that either p < ∞ or p =
+1 2 1 2 j j
+q =∞ for j =1,2. Then (6.1) holds if and only if p <p .
+j 1 2
+Proof. Using Proposition 4.1 and (6.3), we see that if (6.1) holds, then necessarily
+p <p . Therefore, it suffices to prove that (6.1) holds when p <p . We consider
+1 2 1 2
+two cases. First, assume p <p <∞. In view of (6.5), it is sufficient to show that
+1 2
+(6.7) Lp1,∞(R,µ),→ * Lp2,r(R,µ),
+∞
+where r =min{q ,1}. To this end, note that
+2
+∥f∗χ ∥r ≤∥f∗(a)χ +f∗χ ∥r
+(a,∞) Lp2,r(R,µ) (0,a) (a,∞) Lp2,r(R,µ)
+Z a Z ∞
+(6.8) = tp r 2 −1f∗(a)rdt+ tp r 2 −1f∗(t)rdt
+0 a
+for all f ∈M(R,µ) and a>0. Using (2.6) and (6.3), we have
+Z a Z a
+tp r 2 −1f∗(a)rdt≤cr p1,∞ a− p r 1∥f∥r Lp1,∞(R,µ) tp r 2 −1dt
+0 0
+p
+=cr
+p1,∞ r
+2ap r
+2
+−
+p
+r 1∥f∥r
+Lp1,∞(R,µ)
+
+[PAGE 29]
+Uniform decay of function norms 29
+for all f ∈M(R,µ) and a>0. It follows that
+Z a
+(6.9) lim sup tp r 2 −1f∗(a)rdt=0.
+a→∞∥f∥ Lp1,∞(R,µ) ≤1 0
+Furthermore,
+Z ∞ (cid:16) (cid:17)rZ ∞
+tp r 2 −1f∗(t)rdt≤ sup tp 1 1f∗(t) tp r 2 − p r 1 −1dt
+a t∈(0,∞) a
+= r(p p 1 − p 2 p ) arp p 1 1 − p p 2 2 ∥f∥r Lp1,∞(R,µ)
+2 1
+for all f ∈M(R,µ) and a>0. Consequently, we have
+Z ∞
+(6.10) lim sup tp r 2 −1f∗(t)rdt=0.
+a→∞∥f∥ Lp1,∞(R,µ) ≤1 a
+Hence, combining (6.9) and (6.10) with (6.8), we obtain
+lim sup ∥f∗χ ∥ =0,
+(a,∞) Lp2,r(R,µ)
+a→∞∥f∥ Lp1,∞(R,µ) ≤1
+from which (6.7) follows using Theorem 4.8.
+Finally, when p <∞ and p =q =∞, we have
+1 2 2
+lim sup ∥f∗χ ∥ = lim sup f∗(a)
+(a,∞) L∞(R,µ)
+a→∞∥f∥ Lp1,q1(R,µ) ≤1 a→∞∥f∥ Lp1,q1(R,µ) ≤1
+≤c p1,q1a l
+→
+im
+∞
+a− p 1 1 =0
+by (2.6) and (6.3). □
+Remark 6.2. The validity of (6.1) when p < p can also be derived from
+1 2
+Corollary 4.9. This alternative approach requires essentially the same computa-
+tions. Furthermore, similar computations show that Lp1,q1(R,µ),→ * Lp2,q2(R,µ)
+loc
+if and only if p > p —exactly as expected in view of the known fact that
+1 2
+Lp1,q1(R,µ),→ * Lp2,q2(R,µ) if and only if p
+1
+>p
+2
+provided that µ(R)<∞.
+6.2. Orlicz spaces. In this subsection, we completely characterize the validity of
+(6.11) LB(R,µ),→ * LA(R,µ),
+∞
+where LA(R,µ) and LB(R,µ) are Orlicz spaces (see, e.g., [24, 26]).
+A function A: [0,∞]→[0,∞] is called a Young function if it is left-continuous
+and convex on [0,∞), satisfies A(0)=0, and is not identically constant on (0,∞).
+Given a Young function A, the functional ∥·∥ defined by
+LA(R,µ)
+(cid:26) Z (cid:18) f(x) (cid:19) (cid:27)
+∥f∥ =inf λ>0: A dµ(x)≤1 , f ∈M+(R,µ),
+LA(R,µ) λ
+R
+is a rearrangement-invariant Banach function norm. Moreover,
+Z Z ∞
+(6.12) A(|f(x)|)dµ(x)= A(f∗(t))dt for every f ∈M(R,µ).
+R 0
+The resulting r.i. BFS is called an Orlicz space. For example, if p ∈ [1,∞), then
+∥·∥ =∥·∥ forA(t)=tp,t≥0. Furthermore,∥·∥ =∥·∥
+Lp(R,µ) LA(R,µ) L∞(R,µ) LA(R,µ)
+for the Young function A(t)=∞·χ (t), t≥0.
+(1,∞]
+
+[PAGE 30]
+30 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+For a Young function A, we have
+1
+(6.13) φ (t)= for every t∈[0,∞),
+LA A−1(1)
+t
+where
+A−1(t)=sup{s≥0:A(s)≤t}, t∈[0,∞],
+is the generalized right-continuous inverse of A. The function A−1 is nondecreasing,
+continuous on [0,∞), and satisfies A−1(0)=t and A−1(∞)=∞, where
+0
+t =sup{t≥0:A(t)=0}∈[0,∞).
+0
+Furthermore, for every f ∈M(R,µ),
+Z
+(6.14) ∥f∥ ≤1 if and only if A(|f(x)|)dµ(x)≤1.
+LA(R,µ)
+R
+Before characterizing the validity of (6.11), we need to introduce a relation
+between Young functions.
+Definition 6.3. Let A and B be Young functions. We say that B essentially
+dominates A near zero, and write A≪ B, if B(t)>0 for every t>0, and
+0
+A(λt)
+lim =0 for every λ>0.
+t→0+ B(t)
+Remark 6.4. Let B be a Young function. Using (6.13) and the fact that B−1(0)=
+t , it is straightforward to verify that
+0
+(6.15) B(t)>0 for every t>0 if and only if lim φ (t)=∞.
+LB
+t→∞
+Proposition 6.5. Let A and B be Young functions. Then
+LB(R,µ),→ * LA(R,µ) if and only if A≪ B.
+0
+∞
+Proof. Assume that A ≪ B holds. In particular, B(t) > 0 for every t > 0. Let
+0
+ε>0 be given. For λ=1/ε, the definition of A≪ B yields δ >0 such that
+0
+(cid:18) (cid:19)
+t
+(6.16) A ≤B(t) for every t∈[0,δ).
+ε
+Furthermore, by (2.6) and (6.15), there exists a>0 such that
+1
+sup f∗(t)≤ sup f∗(a)≤ <δ for every t≥a.
+φ (a)
+∥f∥ LB(0,∞) ≤1 ∥f∥ LB(0,∞) ≤1 LB
+Consequently, using (6.16), (6.12), and (6.14), we obtain
+Z ∞ (cid:18)f∗(t)χ (t)(cid:19) Z ∞ Z ∞
+A (a,∞) dt≤ B(f∗(t))dt≤ B(f∗(t))dt
+ε
+0 a 0
+Z ∞
+= B(|f(t)|)dt≤1
+0
+for every f ∈M(0,∞) such that ∥f∥ ≤1. Hence,
+LB(0,∞)
+sup ∥f∗χ ∥ ≤ε.
+(a,∞) LA(0,∞)
+∥f∥ LB(0,∞) ≤1
+Since ε>0 was arbitrary, Theorem 4.8 implies that LB(R,µ),→ * LA(R,µ).
+∞
+
+[PAGE 31]
+Uniform decay of function norms 31
+Now, assume that LB(R,µ),→ * LA(R,µ) holds. By Proposition 4.1(i) and (6.15),
+∞
+we have lim φ (t)=∞ and B(t)>0 for every t>0. Suppose that
+t→∞ LB
+A(λt)
+limsup >0 for some λ>0.
+B(t)
+t→0+
+Since A≪ B if and only if A≪ cB for any c>0, we may assume without loss of
+0 0
+generality that
+A(λt)
+limsup >1.
+B(t)
+t→0+
+Then we can find a sequence {t }∞ ⊆(0,∞) with lim t =0 such that
+n n=1 n→∞ n
+(6.17) ∞>A(λt )>B(t )>0 for every n∈N.
+n n
+We will reach a contradiction with the second statement in Theorem 4.3. For each
+n ∈ N, set a = 1/B(t ) and choose a set E ⊆ R with 0 < µ(E ) = a < ∞.
+n n n n n
+Define
+f =t χ for every n∈N.
+n n En
+Then
+Z
+B(f )dµ=a B(t )=1 for every n∈N.
+n n n
+R
+Hence,
+∥f ∥ ≤1 for every n∈N.
+n LB(R,µ)
+Moreover, since t →0 , we have
+n +
+lim ∥f ∥ =0.
+n L∞(R,µ)
+n→∞
+However, using (6.17), we also have
+Z Z
+A(λf )dµ> B(t )dt=1 for every n∈N.
+n n
+R En
+It follows that ∥f ∥ > 1 >0 for every N. Hence,
+n LA(R,µ) λ
+limsup∥f ∥ >0,
+n LA(R,µ)
+n→∞
+which contradicts the second statement in Theorem 4.3. Therefore, A≪ B holds
+0
+as desired. □
+Remark 6.6. When µ(R) < ∞, it is known (see, e.g., [24, Chapter 4]) that
+LB(R,µ),→ * LA(R,µ) if and only if A(t)<∞ for every t∈(0,∞) and
+A(λt)
+lim =0 for every λ>0.
+t→∞ B(t)
+It is not difficult to verify that the same condition characterizes the validity of
+LB(R,µ),→ * LA(R,µ) when µ(R)=∞.
+loc
+
+[PAGE 32]
+32 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+6.3. InhomogeneousSobolevspacesandcompactness. Inthisfinalsubsection,
+wedemonstratehowthegeneralcompactnessprincipleinTheorem4.7canbeapplied
+to convergence of functions in (inhomogeneous) Sobolev spaces on the whole space
+Rn, n≥2. We do not aim to provide a comprehensive treatment of this problem
+here. Instead,werestrictourselvestoaratherconcrete,nonlimitingsituation,which
+illustrates a possible use of Theorem 4.7 without requiring additional technical
+computations.
+Let A be a Young function and let either p∈(1,n) and q ∈[1,∞] or p=q =1.
+Denote by W1(LA,Lp,q)(Rn) the (inhomogeneous) Sobolev space
+W1(LA,Lp,q)(Rn)={u:u is weakly differentiable,u∈LA(Rn),|∇u|∈Lp,q(Rn)}
+endowed with the norm
+∥u∥ W1(LA,Lp,q)(Rn) =∥u∥ LA(Rn) +∥|∇u|∥ Lp,q(Rn) , u∈W1(LA,Lp,q)(Rn).
+By [1, Theorems 3.11 and 4.3], we have the embedding
+(6.18) ∥u∥ ,→ (cid:0) LA∩Ln n − p p ,q(cid:1) (Rn),
+W1(LA,Lp,q)(Rn) loc
+where
+L l n o n − c p p ,q (Rn)={f ∈M(Rn):∥f∗χ (0,1) ∥ Ln n − p p,q(0,∞) <∞}
+is a local version of the Lorentz space Ln n − p p ,q(Rn). Since 1< np <∞, Ln n − p p ,q (Rn)
+n−p loc
+is an r.i. BFS when q ∈[1, np ], and is equivalent to one when q ∈( np ,∞]. It is
+n−p n−p
+not difficult to verify that a function f ∈M(Rn) belongs to Ln n − p p ,q (Rn) if and only
+loc
+if fχ E ∈Ln n − p p ,q(Rn) for every E ⊆Rn with finite measure.
+Theorem 6.7. Let A be a Young function, and let either p∈(1,n) and q ∈[1,∞]
+or p=q =1. Let {u }∞ ⊆W1(LA,Lp,q)(Rn) be a bounded sequence such that
+n n=1
+(6.19) lim |{x∈Rn :|u (x)|>ε}|=0 for every ε>0.
+n
+n→∞
+If B is a Young function such that B ≪ A and simultaneously either
+0
+np
+tn−p h np i
+(6.20) lim =∞ when q ∈ 1,
+t→∞ B(t) n−p
+or
+! q
+Z ∞ B(t) q−n n − p p dt (cid:16) np i
+(6.21) <∞ when q ∈ ,∞ ,
+1 tn n − p p t n−p
+then
+(6.22) lim ∥u ∥ =0.
+n LB(Rn)
+n→∞
+When q =∞, the exponent q in (6.21) is to interpreted as 1.
+q− np
+n−p
+Proof. It follows from (6.18) that the sequence {u }∞ is bounded in both LA(Rn)
+n n=1
+and Ln n − p p ,q (Rn). By Proposition 6.5, LA(Rn),→ * LB(Rn), as B ≪ A. Furthermore,
+loc ∞ 0
+it follows from [21, Theorem 1.2] that Ln n − p p ,q (Rn),→ * LB(Rn) when either (6.20) or
+loc
+loc
+(6.21)issatisfied. Therefore,usingTheorem4.7withX =LA(Rn),Y =Ln n − p p ,q (Rn),
+loc
+and Z =LB(Rn), we obtain (6.22). □
+
+[PAGE 33]
+Uniform decay of function norms 33
+Remark 6.8. Theorem 6.7 is a special case of a more general principle. Let X and
+Y berearrangement-invariantBanachfunctionspacesoverRn andletW1(X,Y)(Rn)
+be the (inhomogeneous) Sobolev space defined as W1(LA,Lp,q)(Rn) but with LA
+and Lp,q replaced by X and Y, respectively. By [1, Theorem 4.3],
+W1(X,Y)(Rn),→(Y ∩X)(Rn),
+opt
+where Y is the rearrangement-invariant Banach function space over Rn whose
+opt
+associate function norm satisfies
+∥g∥
+Yopt′
+=∥tn 1(gχ
+(0,1)
+)∗∗(t)χ
+(0,1)
+(t)∥
+Y′
+, g ∈M+(0,∞).
+Let {u }∞ ⊆W1(X,Y)(Rn) be a bounded sequence satisfying (6.19). It follows
+n n=1
+from Theorem 4.7 that
+lim ∥u ∥ =0
+n Z
+n→∞
+* *
+for every quasi-Banach function space Z such that Y ,→Z and X,→Z.
+opt
+loc ∞
+References
+[1] A. Alberico, A. Cianchi, L. Pick, and L. Slavíková. Sharp Sobolev type
+embeddings on the entire Euclidean space. Commun. Pure Appl. Anal., 17(5):
+2011–2037, 2018. doi: 10.3934/cpaa.2018096.
+[2] C. Bennett and R. Sharpley. Interpolation of operators, volume 129 of Pure
+and Applied Mathematics. Academic Press, Inc., Boston, MA, 1988.
+[3] P. Cavaliere and Z. Mihula. Compactness for Sobolev-type trace operators.
+Nonlinear Anal., 183:42–69, 2019. doi: 10.1016/j.na.2019.01.013.
+[4] P. Cavaliere and Z. Mihula. Compactness of Sobolev-type embeddings with
+measures. Commun. Contemp. Math., 24(9):PaperNo.2150036, 41pages, 2022.
+doi: 10.1142/S021919972150036X.
+[5] L. Diening, P. Harjulehto, P. Hästö, and M. Růžička. Lebesgue and Sobolev
+spaces with variable exponents, volume 2017 of Lecture Notes in Mathematics.
+Springer, Heidelberg, 2011. doi: 10.1007/978-3-642-18363-8.
+[6] D. E. Edmunds, A. Gogatishvili, and A. Nekvinda. Almost compact and
+compact embeddings of variable exponent spaces. Studia Math., 268(2):187–
+211, 2023. doi: 10.4064/sm211206-24-2.
+[7] P. Fernández-Martínez, A. Manzano, and E. Pustylnik. Absolutely continuous
+embeddings of rearrangement-invariant spaces. Mediterr. J. Math., 7(4):539–
+552, 2010. doi: 10.1007/s00009-010-0039-y.
+[8] M. Franců. Higher-order compact embeddings of function spaces on Carnot-
+Carathéodory spaces. Banach J. Math. Anal., 12(4):970–994, 2018. doi: 10.
+1215/17358787-2018-0003.
+[9] D. Haroske. Envelopes and sharp embeddings of function spaces, volume 437 of
+Chapman & Hall/CRC Research Notes in Mathematics. Chapman&Hall/CRC,
+Boca Raton, FL, 2007.
+[10] R.A. Hunt. On L(p, q) spaces. Enseign. Math. (2), 12:249–276, 1966.
+[11] R. Kerman and L. Pick. Compactness of Sobolev imbeddings involving
+rearrangement-invariant norms. Studia Math., 186(2):127–160, 2008. doi:
+10.4064/sm186-2-2.
+
+[PAGE 34]
+34 ZDENĚKMIHULAANDMAXIMILIÁNPÁNDY
+[12] S.G.Kre˘ın,Yu.¯I.Petun¯ın,andE.M.Semënov. Interpolation of linear operators,
+volume54ofTranslationsofMathematicalMonographs.AmericanMathematical
+Society, Providence, R.I., 1982. Translated from the Russian by J. Szűcs.
+[13] E.H.LiebandM.Loss. Analysis,volume14ofGraduateStudiesinMathematics.
+American Mathematical Society, Providence, RI, second edition, 2001. doi:
+10.1090/gsm/014.
+[14] P.-L. Lions. Symétrie et compacité dans les espaces de Sobolev. J. Functional
+Analysis, 49(3):315–334, 1982. doi: 10.1016/0022-1236(82)90072-6.
+[15] P.-L. Lions. The concentration-compactness principle in the calculus of varia-
+tions. The locally compact case. I. Ann. Inst. H. Poincaré Anal. Non Linéaire,
+1(2):109–145, 1984.
+[16] P.-L. Lions. The concentration-compactness principle in the calculus of varia-
+tions. The locally compact case. II. Ann. Inst. H. Poincaré Anal. Non Linéaire,
+1(4):223–283, 1984.
+[17] P.-L. Lions. The concentration-compactness principle in the calculus of vari-
+ations. The limit case. I. Rev. Mat. Iberoamericana, 1(1):145–201, 1985. doi:
+10.4171/RMI/6.
+[18] E. Lorist and Z. Nieraeth. Banach function spaces done right. Indag. Math.
+(N.S.), 35(2):247–268, 2024. doi: 10.1016/j.indag.2023.11.004.
+[19] W. A. J. Luxemburg and A. C. Zaanen. Compactness of integral operators
+in Banach function spaces. Math. Ann., 149:150–180, 1963. doi: 10.1007/
+BF01349240.
+[20] Z. Mihula. Compact Sobolev embeddings of radially symmetric functions.
+Preprint. arXiv:2503.05922 [math.FA].
+[21] V. Musil, L. Pick, and J. Takáč. Almost compact embeddings between Orlicz
+and Lorentz spaces. J. Funct. Anal., 288(11):Paper No. 110859, 20 pages, 2025.
+doi: 10.1016/j.jfa.2025.110859.
+[22] A. Musilová, A. Nekvinda, D. Peša, and H. Turčinová. On the properties of
+rearrangement-invariant quasi-Banach function spaces. Nonlinear Anal., 260:
+Paper No. 113854, 30 pages, 2025. doi: 10.1016/j.na.2025.113854.
+[23] A. Nekvinda and D. Peša. On the properties of quasi-Banach function
+spaces. J. Geom. Anal., 34(8):Paper No. 231, 29 pages, 2024. doi: 10.1007/
+s12220-024-01673-y.
+[24] L.Pick,A.Kufner,O.John,andS.Fučík. Function spaces. Volume 1,volume1
+of De Gruyter Series in Nonlinear Analysis and Applications. Berlin: de
+Gruyter, 2nd edition, 2013. doi: 10.1515/9783110250428.
+[25] E. Pustylnik. On compactness of Sobolev embeddings in rearrangement-
+invariant spaces. Forum Math., 18(5):839–852, 2006. doi: 10.1515/FORUM.
+2006.042.
+[26] M.M. Rao and Z.D. Ren. Theory of Orlicz spaces, volume 146 of Monographs
+and Textbooks in Pure and Applied Mathematics. Marcel Dekker, Inc., New
+York, 1991.
+[27] L. Slavíková. Almost-compact embeddings. Math. Nachr., 285(11-12):1500–
+1516, 2012. doi: 10.1002/mana.201100286.
+[28] L. Slavíková. Compactness of higher-order Sobolev embeddings. Publ. Mat., 59
+(2):373–448, 2015. doi: 10.5565/PUBLMAT_59215_06.
+[29] W.A. Strauss. Existence of solitary waves in higher dimensions. Comm. Math.
+Phys., 55(2):149–162, 1977.
+
+[PAGE 35]
+Uniform decay of function norms 35
+ZdeněkMihula,CzechTechnicalUniversityinPrague,FacultyofElectricalEngi-
+neering, Department of Mathematics, Technická 2, 166 27 Praha 6, Czech Republic
+Email address: mihulzde@fel.cvut.cz
+URL:0000-0001-6962-7635
+Maximilián Pándy, Department of Mathematical Analysis, Faculty of Mathemat-
+ics and Physics, Charles University, Sokolovská 83, 186 75 Praha 8, Czech Republic;
+School of Computation, Information and Technology, Technical University of Munich,
+Arcisstrasse 21, 80333 Munich, Germany
+Email address: maxpandy123@gmail.com

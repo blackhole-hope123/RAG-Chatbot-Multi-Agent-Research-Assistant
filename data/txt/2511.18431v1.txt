@@ -1,0 +1,1307 @@
+[PAGE 1]
+HILBERT PROPERTIES OF VARIETIES
+ARNOFEHMANDARIYANJAVANPEYKAR
+Abstract. ThisisasurveyofresultsontheHilbertpropertyofalgebraicvarieties,andvariantsofit.
+StartingfromHilbert’sirreducibilitytheorem,variousHilbertpropertiesoffieldsandvarietieshavebeen
+introduced, studied and applied. This survey aims to give an overview of the various notions and to
+documentthestateoftheartoftheresearchonthistopic. Onthewaywealsocollectseveralimportant
+open problems.
+Where to find what. Section 1 introduces and tells the history of the central notions of this survey:
+Hilbert’s irreducibility theorem, Hilbertian fields, the Hilbert property, and the weak Hilbert property.
+The remaining two subsections discuss Hilbert properties for integral (instead of rational) points, and
+specialvarietiesinthesenseofCampana. Section2collectsgeneralresultsonthepreservationofvarious
+Hilbertpropertiesunderforexamplebasechange,morphismsandproducts. Theremainingsectionseach
+discuss one class of concrete varieties, usually over number fields, finitely generated fields or Hilbertian
+fields: curvesinSection3,algebraicgroupsinSection4,surfacesinSection5,andsomeclassesofhigher-
+dimensional varieties in Section 6 – closed subvarieties of abelian varieties, Fano varieties, varieties with
+nef tangent bundle, Kummer varieties, and symmetric products.
+Notation. Let K be a field. We denote by K an algebraic closure of K. A K-variety or a variety over
+K is an integral separated scheme of finite type over K. If X is a K-variety and L/K a field extension,
+we denote by X =X× Spec(L) the base change of X to L. If X and Y are K-varieties, X ∼Y
+L Spec(K)
+denotes that X and Y are birationally equivalent.
+Disclaimer. DuetothevastamountofresultsrelatingtoHilbert’sirreducibilitytheoreminthecontext
+ofalgebraicvarieties,wearenotabletocoverallofthem. Rather,wetrytostructureandcomparesome
+of the important results, while still aiming to at least mention every paper that is directly related to the
+Hilbert property of varieties in the sense of Serre, or generalizations thereof. As most of the theorems
+we state are a summary of the work of many people, we do not attribute theorems by names (with very
+few exceptions, like Hilbert’s irreducibility theorem) but rather try to explain the various contributions
+in the “proof” following the theorem. So apart from precise references, these proofs also contain some
+historical information, and in some cases hints to stronger and/or more general statements.
+Acknowledgements. The authors are grateful to Finn Bartsch, Lior Bary-Soroker, Pietro Corvaja,
+Pierre D`ebes, Julian Demeio, Davide Lombardo, Dan Loughran, Cedric Luger, Sebastian Petersen, Sam
+Streeter,andUmbertoZannierfortheexchangeofmanyideasrelevanttothissurvey. Theyareindebted
+to Jean-Louis Colliot-Th´el`ene, Sebastian Petersen, Sam Streeter and Umberto Zannier for numerous
+helpful remarks and corrections on a preliminary version.
+1. Hilbert irreducibility
+1.1. Hilbert’s theorem. Hilbert’s irreducibility theorem is the following result proven in [Hil92, The-
+orem I]:
+Theorem 1.1. For every irreducible f ∈ Q[t,x]\Q[t] there exist infinitely many τ ∈ Q with f(τ,x)
+irreducible in Q[x].
+Remark 1.2. In fact, Hilbert obtained infinitely many τ ∈ Z with f(τ,x) irreducible. He also deduced
+several generalizations: over number fields instead of Q, for several polynomials instead of one f, for
+polynomialsinseveralvariablest ,...,t insteadoft,andinseveralvariablesx ,...,x insteadofx. We
+1 n 1 m
+willstatesomeofthesevariantsexplicitlylateron(seeinparticularTheorem1.10andProposition1.11).
+Example 1.3. If g ∈ Z[t] is such that g(τ) is a perfect square for all sufficiently large τ ∈ Z, then g is
+itself a square of another polynomial: Otherwise one could apply Theorem 1.1 in the version for τ ∈ Z
+(Remark 1.2) to f(t,x)=x2−g(t).
+1
+5202
+voN
+32
+]GA.htam[
+1v13481.1152:viXra
+
+[PAGE 2]
+Hilbert’s motivation came from Galois theory: Using the version of his theorem for several variables
+t ,...,t instead of t, he deduces the following corollary [Hil92, Theorem IV] and example:
+1 n
+Corollary 1.4. Let F = Q(t ,...,t ) be the rational function field in n variables over Q. For every
+1 n
+f ∈ F[x] with Galois group G := Gal(f/F), there exists τ ∈ Qn such that f(τ,x) ∈ Q[x] is defined and
+Gal(f(τ,x)/Q)∼ =G.
+Example 1.5. Let f = (cid:81)n (x−t )=xn+ (cid:80)n (−1)is xn−i where s is the i-th elementary symmetric
+i=1 i i=1 i i
+polynomial in t ,...,t . Then f ∈ Q(s ,...,s )[x] has splitting field Q(t ,...,t ) and Galois group
+1 n 1 n 1 n
+(over F = Q(s ,...,s )) the symmetric group S . Indeed, F is precisely the fixed field of the action
+1 n n
+of S on Q(t ,...,t ) by permuting the t . It follows also that s ,...,s are algebraically independent,
+n 1 n i 1 n
+and so we can apply Corollary 1.4 to f to obtain polynomials over Q with Galois group S .
+n
+In geometric terms, this argument of Hilbert exploits that the quotient variety An/S is again a
+Q n
+rational variety (i.e., birationally equivalent to An), in fact An/S ∼ = An, so that the Galois cover
+Q Q n Q
+An →An/S can be specialized to a Galois extension of Q with the same Galois group. (We will return
+Q Q n
+to this geometric interpretation in Section 1.3.) In what became known as the Noether program, Emmy
+Noether[Noe18]startedtheinvestigationofwhetherAn/GisrationalforallfinitegroupsG≤S ,which
+Q n
+if true would give a strategy to solve the inverse Galois problem: Every finite group G would be the
+Galois group of a Galois extension of Q. However, counterexamples found by Swan [Swa69] and Lenstra
+[Len74]showthatAn/Gisnon-rationalalreadyforthecyclicgroupsG=Z/47ZrespectivelyG=Z/8Z.
+Q
+(See the references in [Len74] for more on the history of this problem.)
+Remark 1.6. Apart from Galois theory, Hilbert’s theorem has found numerous applications in number
+theory and diophantine geometry. For example, N´eron [N´er54] used it to specialize abelian varieties
+from Q(t ,...,t ) to Q, which was used to construct elliptic curves over Q of high rank, see e.g. [Ser97,
+1 n
+Chapter 11]. See also [Sil83] for a strengthening in the case n = 1, and [Col20, LS22, CS22] for recent
+advances.
+Another example application is the question asked by H. Friedman whether there exists a polynomial
+f(x,y) ∈ Q[x,y] such that the associated map f˜: Q × Q → Q is injective. Although this question
+remains currently unsolved, [Poo10, Theorem 1.1] uses Hilbert’s irreducibility theorem to prove that
+such a polynomial exists if the set of rational points of a certain specific irreducible hypersurface in P3
+Q
+is not Zariski-dense, and [Bre25] gives a proof, conditional on a weak version of Lang’s conjecture (see
+Conjecture 1.42 below), of a higher-dimensional generalization of Hilbert’s irreducibility theorem first
+explored systematically in [CZ18, Section 3.8.1] (there called a ‘Hilbert property for fibrations’), which
+would imply that f˜is never bijective.
+Remark 1.7. Hilbert’s proof of Theorem 1.1 works with Puiseux series expansions (in t) of the roots
+of f(x). See also [VGR18] for a modern account of Hilbert’s approach and the combinatorics involved.
+Hilbert’sproofwassimplifiedbyD¨orge[D¨or27],seeforexample[V¨ol96]foramodernexposition. Anon-
+standard proof was given by Roquette [Roq75] following an approach to Hilbertian fields (see Section
+1.2) of Gilmore and Robinson. Most other proofs use reductions modulo different prime numbers, like
+Fried’s proof [Fri74] that uses the Riemann hypothesis for curves, or the one that follows from Theorem
+1.22 below that uses the Lang–Weil estimates.
+Several strengthenings exist: For example, [Sch65] obtains a whole arithmetic progression a+bZ of τ
+for which f(τ,x) is irreducible, and also Fried’s proof mentioned above gives this. Quantitative versions
+of Theorem 1.1 give estimates for the number of τ in Z or Q such that f(τ,x) is irreducible, like [Coh81,
+Theorem 2.5] that uses the large sieve inequality, phrased in [Ser08, Theorem 3.4.4] in terms of thin sets
+(cf. Section 1.3). For more recent developments see for example [Zyw10], and see [Zan98] for a version
+uniform across number fields. Effective versions, starting with [D`eb96, SZ95], give upper bounds on the
+smallest τ ∈N with f(τ,x) irreducible, see [PS24, CD+23] for recent results.
+1.2. Hilbertian fields. Lang [Lan62] coined the term Hilbertian for fields K over which the statement
+of Hilbert’s irreducibility theorem holds:
+Definition 1.8. AfieldK isHilbertianifforeveryirreduciblef ∈K[t,x],separableandofpositivedegree
+in x, there exist infinitely many τ ∈K with f(τ,x)∈K[x] irreducible.
+Example 1.9. Finite fields and algebraicallyclosedfields are trivially notHilbertian. The same holds for
+K = R (take e.g. f = x2 −t2 −1) and K = Q (cf. [FJ08, Example 15.5.5]). In fact, no local field is
+p
+Hilbertian.
+2
+
+[PAGE 3]
+Theorem 1.10. The field K is Hilbertian in each of the following cases:
+(1) K is a number field.
+(2) K is finitely generated and transcendental over some field k.
+Proof. (1) was in fact already proven by Hilbert [Hil92]. (2) is a Bertini-type argument, see e.g. [FJ08,
+Theorem 13.4.2]. □
+Inparticular,allglobalfieldsandmoregenerallyallinfinitefieldsthatarefinitelygenerated(i.e.finitely
+generated over their prime field) are Hilbertian. Many more fields are known to be Hilbertian, in
+particularvariousfieldsofpowerseries,likeFrac(C[[x,y]])andFrac(Z[[t]]),cf.[Wei82,FP13]. InSection2.1
+we will discuss results regarding when an algebraic extension of a Hilbertian field is again Hilbertian.
+Definition 1.8 is equivalent to several variants of it:
+Proposition 1.11. For a field K, the following are equivalent:
+(1) K is Hilbertian.
+(2) For every r,n ∈ N and every f ,...,f ∈ K[t ,...,t ,x] that are irreducible in K(t)[x] and
+1 r 1 n
+separable in x, and for every 0 ̸= g ∈ K[t] there exists τ ∈ Kn with g(τ) ̸= 0 such that
+f (τ,x),...,f (τ,x)∈K[x] are irreducible.
+1 r
+(3) For every r,n ∈ N and every absolutely irreducible f ,...,f ∈ K[t ,...,t ,x] that are monic,
+1 r 1 n
+separable and of degree at least 2 in x there exists τ ∈Kn such that each f (τ,x) has no zero in
+i
+K.
+(4) For every absolutely irreducible f ∈ K[t,x] that is separable and of positive degree in x, there
+exist infinitely many τ ∈K with f(τ,x)∈K[x] irreducible.
+Proof. (1)⇒(2) is [FJ08, Prop. 13.2.2], (2)⇒(3) is [FJ08, Lemma 12.1.6], (3)⇒(1) is [FJ08, Lemma
+13.1.2], (1)⇒(4) is trivial and (4)⇒(1) is [Bar08, Theorem 1.1]. □
+Remark 1.12. HilbertianfieldsplayanimportantroleinGaloistheory,modeltheoryandfieldarithmetic.
+Forexample,itisconjecturedthatovereveryHilbertianfieldK,theinverseGaloisproblemhasapositive
+answer,and,moregenerally,thateveryso-calledfinitesplitembeddingproblemissolvable[DD99]. This
+wasprovenin[Pop96]inthecasethatK islarge,i.e.everysmoothK-curveX satisfies|X(K)|∈{0,∞}.
+IfafieldK ispseudo-algebraically closed(alsocalledPAC),i.e.everygeometricallyintegralK-varietyX
+satisfies X(K) ̸= ∅, a celebrated theorem of Fried-V¨olklein and Roquette states that K is Hilbertian if
+and only if the absolute Galois group of K is ω-free [Jar11, Theorem 5.10.3]. This allows a satisfactory
+description of the first-order theory of Hilbertian PAC fields and makes them an object of intense study
+in model theory, see e.g. [Cha02].
+Remark 1.13. Extensive sources on Hilbertian fields are [Lan83, Chapter 9], [FJ08, Chapters 12-16],
+[MM18, Chapter IV], and [V¨ol96, Chapter 1]. For K of positive characteristic, there are also variants
+of Definition 1.8 in the literature that are not equivalent to it. Our definition (more precisely Propo-
+sition 1.11(2)) is the one used in [FJ08] from the second edition onwards and is the one commonly
+used nowadays. There are also many actual strengthenings and weakenings in the literature, and we
+mention only some of them: fully Hilbertian fields [BP13], g-Hilbertian fields [FJ08, Chapter 13.6], RG-
+Hilbertian fields and R-Hilbertian fields [DH99], real Hilbertian fields [FHV94], and Θ-Hilbertian fields
+[FH20]. There are also the notions of Hilbertian rings [FJ08, Chapter 13.4] and integrally Hilbertian
+rings [BD25].
+1.3. The Hilbert property. MotivatedbythefailureoftheNoetherprogram,Colliot-Th´el`ene,Sansuc
+and Serre [CS87, Ser08] investigated whether it might be possible to specialize the cover An →An/G to
+Q Q
+aGaloisextensionofQwithGaloisgroupGevenifAn/Gisnotrational. Thisledthemtothefollowing
+Q
+definition. Here, X is a K-variety (i.e. an integral separated scheme of finite type over K), and a cover
+is a finite surjective generically ´etale morphism of K-varieties.
+Definition 1.14. A subset Σ ⊆ X(K) is thin (in X) if there are n ∈ N and for each i ∈ {1,...,n} a
+K-variety Y and a cover π : Y →X with deg(π )>1 such that Σ\
+(cid:83)n
+π (Y (K)) is not Zariski-dense
+i i i i i=1 i i
+in X. The variety X has the Hilbert property (“X has HP”) if X(K) is not thin in X.
+Example 1.15. Bydefinition,ifX(K)isnotZariski-denseinX,thenX doesnothaveHP.Soforexample,
+by Faltings’s theorem, no curve X of genus g >1 over a number field K has HP.
+X
+Example 1.16. An elliptic curve E over Q does not have HP: By Mordell’s theorem, 2E(Q) has finite
+index in E(Q). Thus if P ,...,P ∈ E(Q) is a system of coset representatives of 2E(Q), then E(Q) =
+1 r
+3
+
+[PAGE 4]
+(cid:83)r π (E(Q)), where π : E → E is the cover of degree 4 given by P (cid:55)→ 2P +P . The same argument
+i=1 i i i
+works for any nonzero abelian variety A over a finitely generated field K of characteristic zero, as A(K)
+is finitely generated by the theorems of Mordell–Weil and Lang–N´eron, cf. [Ser08, Exercise 4 on p. 20].
+Remark 1.17. Bydefinition, HPisabirationalproperty, soifX isbirationallyequivalenttoaK-variety
+X′ (written X ∼ X′), then X has HP if and only if X′ does. In Definition 1.14 one can replace the
+finite surjective generically ´etale morphisms π: Y → X by generically finite generically ´etale dominant
+i
+rational maps π : Y (cid:57)(cid:57)(cid:75) X without changing the class of thin sets. Similarly, one could demand that
+i i
+the Y are geometrically integral, since otherwise π (Y (K)) is not Zariski-dense in X.
+i i i
+Example 1.18. An has HP if and only if K is Hilbertian, as follows essentially from Proposition 1.11(3)
+K
+and Remark 1.17. For example, if K is finitely generated and infinite, then every K-variety X that is
+rational (i.e. X ∼An for some n) has HP (Theorem 1.10 and Remark 1.17).
+K
+Example 1.19. If K is Hilbertian and PAC (cf. Remark 1.12), then every K-variety has HP (cf. [BFP25,
+√
+Prop. 5.1]). An example of such a field is Qtr( −1), where Qtr is the field of totally real algebraic
+numbers, which itself is neither Hilbertian nor PAC, cf. [BFP25, Prop. 5.6].
+The connection to the Noether program is given by the following observation, which is the geometric
+version of the equivalence of (2) and (3) in Proposition 1.11:
+Proposition 1.20. A K-variety X has HP if and only if for every K-variety Y and every Galois cover
+π: Y →X there exists a Zariski-dense set of x∈X(K) such that the fiber π−1(x) is integral.
+Proof. For⇒,ifπ: Y →X isaGaloiscoverwithGaloisgroupG,π−1(x)isintegralforeveryx∈X(K)
+over which π is unramified and which does not lie in the image of (Y/H)(K) for the finitely many
+proper subgroups H of G, cf. [Ser08, Prop. 3.3.1]. For ⇐, if π : Y → X are covers with deg(π ) > 1,
+i i i
+let Y be the normalization of X in the Galois closure of the compositum of the function fields K(Y )
+i
+(embedded in an algebraic closure of K(X)). Then every x∈X(K) with π−1(x) integral does not lie in
+(cid:83)n π (Y (K)). □
+i=1 i i
+So if X =An/G has HP, then there exists x∈X(K) for which π−1(x) is integral, where π: An →X
+Q Q
+is as above, and then π−1(x) = Spec(L) for a Galois extension L/K with Gal(L/K) ∼ = G, similar to
+Corollary1.4. ThisraisedthequestionswhetherallunirationalvarietiesoverQ(i.e.allX whichadmita
+dominantrationalmapAn (cid:57)(cid:57)(cid:75)X forsomen)haveHP,andwhichvarietiesovernumberfieldsingeneral
+Q
+haveHP.Regardingthefirstquestion, conjecturallyallunirationalvarietiesovernumberfieldshaveHP:
+Definition 1.21. A variety X over a number field K satisfies weak weak approximation (“X satisfies
+WWA”) if there is a finite set S of places of K such that for every finite set S of places of K with
+0 1
+(cid:81)
+S ∩S = ∅, the image of the diagonal embedding X(K) → X(K ) is dense, where K denotes
+1 0 v∈S1 v v
+the completion of K at v.
+Forexample,An satisfiesWWA(infactwithS =∅)bytheusualArtin–Whaplesweakapproximation
+K 0
+theorem [Lan02, Theorem XII.1.2], and therefore so does every smooth rational K-variety, cf. [Ser08,
+Lemma 3.5.5].
+Theorem 1.22. If a variety X over a number field K satisfies WWA, then X has HP.
+Proof. Thisis[Ser08,Theorem3.5.7],whereitisdeducedfromtheLang–Weilestimatesandisattributed
+to [Eke90] and a letter of Colliot-Th´el`ene to Ekedahl from 19871. This letter is also the reference given
+for the following conjecture. □
+Conjecture 1.23. Every smooth unirational variety over a number field satisfies WWA, so in particular
+it has HP.
+Regarding the second question, Corvaja and Zannier observed an important necessary condition, and
+they raised the question whether this might possibly be the only one:
+Theorem 1.24. Let X be a normal projective variety over a finitely generated field K. If X has HP,
+then X is simply connected in the sense that every ´etale cover Y →X is trivial.
+K K
+Proof. InthecasewhereK isanumberfield,thisis[CZ17,Theorem1.4],whichprovesandusesavariant
+of the Chevalley–Weil theorem for number fields. The same proof goes through for finitely generated K
+by using the corresponding generalization of the Chevalley–Weil theorem in [CD+22, Theorem 3.8]; see
+[Lug22, Theorem 3.2]. □
+1mistakenlydated1988in[Ser08]
+4
+
+[PAGE 5]
+Question 1.25 ([CZ17,Question-Conjecture1]). Does every smooth projective variety X over a number
+field K with X simply connected and X(K) Zariski-dense in X have HP?
+K
+Remark 1.26. As evidence that the answer to Question 1.25 might be positive, Corvaja and Zannier
+draw conclusions about Kummer varieties [CZ17, p. 589] which they then prove in the case of Kummer
+surfaces[CZ17,Appendix],alsocf.Section5.2. However,theyalsogiveanexample[CZ17,Theorem1.5]
+that shows that the smoothness assumption is necessary, and they suggest that it might be necessary to
+allow for a finite extension of the field K for the answer to be positive.
+Theorem 1.24 gives another explanation for why abelian varieties over number fields do not have HP
+(Example 1.16).
+Remark 1.27. The Hilbert property and thin sets are discussed in the textbooks [Ser08, Chapter 3],
+[Ser97, Chapter 9], and [FJ08, Chapter 13.5]. The first definition of HP in [CS87, p. 189] (there called
+“Hilbert type”) was phrased in terms of specializations of polynomials, [Ser08] introduces the notion of
+thinsets,whilethedefinitionwegivehereisadjustedforpositivecharacteristic(cf.Remark1.13). Some
+results on HP predate its formulation as a property, like [Man86, Theorem 46.1], whose first Russian
+edition appeared in 1972.
+Remark 1.28. Conjecture 1.23 is proven in several cases. Generalizations and strengthenings of Conjec-
+ture 1.23 exist: For example for the bigger class of rationally connected varieties, and with a concrete
+finite set S in Definition 1.21, coming from the Brauer–Manin obstruction [Col03]. The latter strength-
+0
+eningwasprovenforexampleovernumberfieldsforX =SL /GwithG≤SL (K)asupersolvablefinite
+n n
+group [HW20, Th´eor`eme B], which allows to draw Galois theoretic conclusions for these groups beyond
+the inverse Galois problem, e.g. so-called Grunwald problems [HW20, Corollaire p. 777].
+1.4. The weak Hilbert property. Their observation (Theorem 1.24) motivated Corvaja and Zannier
+to introduce the following weakening of the Hilbert property in [CZ17, Section 2.2]. In the following, let
+K alwaysbeafieldofcharacteristiczeroandX anormalK-variety. Acoverisramifiedifitisnot´etale.
+Definition 1.29. AsubsetΣ⊆X(K)isstrongly thin (in X) iftherearen∈Nandforeachi∈{1,...,n}
+anormalK-varietyY andaramifiedcoverπ : Y →X suchthatΣ\
+(cid:83)n
+π (Y (K))isnotZariski-dense
+i i i i=1 i i
+in X. The variety X has the weak Hilbert property (“X has WHP”) if X(K) is not strongly thin in X.
+Trivially,ifX hasHP,thenX hasWHP,andifX issimplyconnected(inthesenseofTheorem1.24),
+K
+then the converse holds. Again, if X(K) is not Zariski-dense in X, then X does not have WHP.
+Example 1.30. If K is a number field and X =E is an elliptic curve of positive rank, then E has WHP:
+If π : Y → E is a ramified cover, then Y has genus at least 2 by the Riemann–Hurwitz formula, and
+i i i
+thereforeY (K)isfinitebyFaltings’stheorem. Infact,thisargumentshowsthatnoinfiniteΣ⊆X(K)is
+i
+stronglythin. SeealsoSection3wherewediscusscurvesinmoredetail,andSection4forgeneralizations
+to abelian varieties.
+We have the following analogue of Remark 1.17:
+Proposition 1.31. If X and X′ are smooth proper geometrically connected K-varieties with X ∼ X′,
+then X has WHP if and only if X′ does.
+Proof. This is [CD+22, Prop. 3.1]. □
+Remark 1.32. While it is not known whether the “proper” can be dropped from Proposition 1.31, an
+examplein[CZ17]overK =Q(cf.Remark1.26)showsthat“smooth”cannotbeweakenedto“normal”,
+cf. [BJL24, Remark 7.11].
+If A1 has WHP, then it has HP, and so K is Hilbertian (cf. Example 1.18). In fact, varieties with
+K
+WHP exist only over Hilbertian fields:
+Proposition 1.33. The following are equivalent:
+(1) K is Hilbertian.
+(2) Every rational K-variety has HP.
+(3) Some normal K-variety of positive dimension has WHP.
+Proof. See [BFP25, Proposition 5.5]. The weaker statement with HP instead of WHP appears already
+in [Ser08, p. 20, Exercise 1]. □
+5
+
+[PAGE 6]
+In fact, unramified covers were the only serious obstruction to the Hilbert property that Corvaja and
+Zannier saw:
+Question 1.34 ([CZ17,Question-Conjecture2]). Does every smooth projective variety X over a number
+field K with X(K) Zariski-dense in X have WHP?
+Remark 1.35. Infact,[CZ17]askthequestionwithX onlyrequiredtobenormal,butthentheansweris
+negative,asRemark1.32shows. AsevidencethattheanswertoQuestion1.34mightbepositive,Corvaja
+and Zannier mention the case of curves (where it holds, see Example 1.30 and Section 3), conjectures of
+Vojta, and Manin’s conjecture in the case of Fano varieties. Like with Question 1.25, they suggest that
+the answer might be positive only after allowing a finite extension of the base field. We discuss this in
+more detail in Section 1.6.
+Remark 1.36. The weak Hilbert property was first defined in [CZ17], but at least special cases occurred
+implicitly already in [FZ07, Cor07, Zan10]. The term “strongly thin” was introduced later in [BFP25,
+Lug24a]. CorvajaandZannier[CZ17,p.582]maketheclaimthatWHP“wouldadmitinprinciplemuch
+the same applications as the HP”, whose validity has yet to be explored.
+1.5. Integral Hilbert properties. There are several variants of HP and WHP in the literature, both
+explicit and implicit, that refer to integral rather than rational points. We will mention such results
+only occasionally, and the reader interested mainly in HP and WHP may safely skip this subsection. To
+talk about integral points, we need to work with models of our varieties over Z or whatever the ring of
+“integers” of K should be:
+Let R be an integral domain with fraction field K and let X be a quasi-projective variety over K. A
+modelforX overRisaquasi-projectiveflatintegralR-schemeX togetherwithanisomorphismX ∼ =X
+K
+over K. We will usually omit the isomorphism from our notation. If X is a model for X over R, then
+X(R) is naturally a subset of X(K).
+Example 1.37. Assume X = Spec(K[x ,...,x ]/(f ,...,f )) ⊆ An is the zero locus of a finite col-
+1 n 1 r K
+lection of polynomials f ,...,f ∈ R[x ,...,x ] with (f ,...,f ) prime in R[x ,...,x ]. Then X =
+1 r 1 n 1 r 1 n
+Spec(R[x ,...,x ]/(f ,...,f )) is a model for X over R.
+1 n 1 r
+IfK isanumberfieldandS afinitesetoffiniteplacesofK,wedenotebyO theringofS-integers
+K,S
+of K. In this setting, if X is a variety over K and X is a fixed model of X over O , [Coc19] defines X
+K,S
+to have the (weak) S-integral Hilbert property (IHP/WIHP) if X(O ) is not (strongly) thin in X. A
+K,S
+moregeneraldefinitioncanbefoundin[Lug22],whichwouldinthissituationsaythatX hasthe(weak)
+Hilbert property over O .
+K,S
+Remark 1.38. If R is a regular noetherian integral domain with fraction field K and X is a model for X
+overR,[Lug22]definesX tohavetheHilbertpropertyoverRifthesetofnear-R-integralpointsonX is
+notthininX(K),whereaK-pointP ∈X(K)isnear-R-integral(asdefinedbyVojta[Voj15,§4])ifthere
+is an open subset U ⊆ Spec(R) with complement of codimension at least two and a morphism U → X
+extending P. However, if dimR = 1 (e.g., R = O for K a number field), then every near-R-integral
+K,S
+point is an R-point, and we will not discuss results on near-integral points in this survey.
+Example 1.39. Let X = A1 and X′ = A1 \ {0}, with models X = Spec(Z[t]) respectively X′ =
+Q Q
+Spec(Z[t,t−1]) over Z. By Hilbert’s irreducibility theorem (Remark 1.2), X(Z) is not thin in X, but
+X′(Z) = {1,−1} is thin in X′ (equivalently, in X). Similarly, if K is a number field and S a finite set
+of finite places of K, then X′(O )=O× is thin in X′ and strongly thin in X , by Dirichlet’s unit
+K,S K,S K K
+theorem (cf. the argument in Example 1.16). For example, every element of O× =Z[1]× ⊆Q× is in
+Q,{2} 2
+the image of X′(Q) under one of the four ramified covers X → X given by z (cid:55)→ z2, z (cid:55)→ −z2, z (cid:55)→ 2z2,
+and z (cid:55)→−2z2. However, X′(O ) is not always strongly thin in X′ :
+K,S K
+Proposition 1.40. Let K be a number field and let S be a finite set of finite places of K. If O× is
+K,S
+infinite, then O× is not strongly thin in A1 \{0}.
+K,S K
+Proof. This is similar to the proof of Example 1.30: If π: C → A1 \{0} is a ramified cover with C a
+K
+smooth curve, let C be a smooth projective curve containing C of genus g , and let π: C →P1 be the
+C K
+uniqueextensionofπ. ApplyingtheRiemann–Hurwitzformulatoπ,weseethat2g −2+#(C \C )>
+C K K
+0, so Siegel’s theorem(more precisely Mahler’s generalizationthereof, cf. [CZ02, Theorem 1]), gives that
+any model of C over O has only finitely many O -points. This shows that if O× is infinite, then
+K,S K,S K,S
+itisnotstronglythin. Infact,O× containsaninfinitecyclicsubgroupΓ,andalreadyΓisnotstrongly
+K,S
+thininA1 \{0}by[Zan10,Theorem4](cf.Theorem4.6below),whichdoesnotuseSiegel’stheorem. □
+K
+6
+
+[PAGE 7]
+1.6. Potential density2 of rational points. Let K be a field of characteristic zero and X a normal
+and geometrically integral K-variety. A positive answer to Question 1.34 would mean that if K is a
+number field, X is smooth and projective, and X(K) is Zariski-dense in X, then X has WHP, but
+Corvaja and Zannier considered the possibility (cf. Remark 1.35) that this might hold only potentially,
+in the following sense:
+Definition 1.41. The K-variety X has potential HP, respectively potential WHP, if X has HP, respec-
+L
+tively WHP, for some finite field extension L/K.
+So in the case where K is a number field, a positive answer to this weaker version of Question 1.34
+would offer a precise prediction when X should have potential WHP, namely if and only if X(L) is
+Zariski-dense in X for some finite extension L/K. We now discuss for which X the latter condition is
+expected to be satisfied. Results and conjectures in this subsection will only be used to motivate some
+questions and results later on.
+Recall that a projective variety X over K is of general type if there is a resolution of singularities
+Y → X such that the canonical divisor K is big. Equivalently, X is of maximal Kodaira dimension
+Y
+κ(X) = dim(X). Lang’s conjecture [Lan86, Conjecture 5.7] predicts that varieties of general type over
+number fields have few rational points, and therefore do not have HP:
+Conjecture 1.42. A projective variety X over a number field K is of general type if and only if there
+is a proper closed subset ∆⊊X such that X(L)\∆ is finite for every finite field extension L/K.
+K
+In[Cam04,Definition2.1](seealso[Cam11,Definition8.1]or[BJL24,Definition1.2])Campanaintro-
+duced the class of special varieties and he conjectured that the arithmetic properties of special varieties
+are opposite to those conjectured by Lang for varieties of general type; see [Cam11, Conjecture 13.23].
+Combinedwiththeexpectedpositiveanswertotheweakenedversion(seeRemark1.35)ofQuestion1.34,
+extended to finitely generated fields, this gives:
+Conjecture 1.43. If K is finitely generated and X smooth projective, the following are equivalent.
+(1) X has potential WHP.
+(2) There is a finite field extension L/K such that X(L) is Zariski-dense in X.
+(3) X is special.
+We will not make use of the precise definition, but for completeness we include a definition for pro-
+jective varieties: If X is projective over a field K of characteristic zero, it is special if and only if there
+is a proper birational surjective morphism Y → X with Y a smooth projective variety over K with
+no Bogomolov sheaves, where a line bundle L on Y is a Bogomolov sheaf (for Y) if there is an integer
+1 ≤ p ≤ dimY such that there is a nonzero morphism L → ΛpΩ1 and the Iitaka dimension κ(L) of L,
+Y
+which is always at most p [Bog78, §12, Theorem 4], is equal to p. This notion is independent of the base
+field: X is special if and only if X is special, where L/K is any field extension [BJ25+].
+L
+Example 1.44. Examples of special varieties include algebraic groups [Bar25, Lemma 2.11], smooth
+projective (geometrically) rationally connected varieties (e.g., Fano varieties, cf. Section 6.2) [Cam04,
+Corollary 2.28], varieties with Kodaira dimension zero (e.g., hyperk¨ahler varieties and Calabi–Yau vari-
+eties)[Cam04,Theorem5.1]. Inparticular,curvesofgenusatmostonearespecial,butalsoK3surfaces,
+Enriques surfaces, and abelian varieties are special (as they have Kodaira dimension zero). Finally,
+smooth hypersurfaces of degree at most n+1 in Pn are either Fano varieties or have Kodaira dimension
+zero, and are thus special.
+Campana established several properties of his class of special varieties. We record some of his results
+here.
+Proposition 1.45. Let X and Y be projective geometrically integral K-varieties.
+(1) If X is special and Y is birationally equivalent to X, then Y is special.
+(2) If X →Y is a surjective morphism and X is special, then Y is special.
+(3) If X →Y is an ´etale cover, then X is special if and only if Y is special.
+(4) If X and Y are special, then X×Y is special.
+Proof. For (1), choose proper birational surjective morphisms Z → X and Z → Y with Z a projective
+variety. ThenX isspecialifandonlyifZ isspecialifandonlyifY isspecialby[BJL24,Lemma2.8(2)].
+For (2) and (3) see [BJL24, Lemma 2.8(1,3)]. Finally, (4) is well-known and follows from the more
+general [Bar25, Lemma 2.10]. □
+2ordenseness,emphasizingthatthisisnotmeantinaquantitativesense
+7
+
+[PAGE 8]
+By Conjecture 1.43, the property “X has potential WHP” should behave similarly to the property
+“X is special” over finitely generated fields of characteristic zero. In particular, they should have the
+same formal properties (e.g., being closed under products), and we record in Section 2 what is known in
+this direction. We also expect that some of these properties persist over (arbitrary!) Hilbertian fields,
+and therefore ask the following question about special varieties over Hilbertian fields.
+Question1.46. DoeseverysmoothprojectivespecialvarietyX overaHilbertianfieldK ofcharacteristic
+zero have potential WHP?
+2. Preservation theorems
+In this section we discuss the preservation of Hilbert properties under various algebraic and geometric
+constructions. We always let K be a field of characteristic zero.
+2.1. Base change. Already Hilbert observed that his theorem for Q implies the same statement over
+arbitrary number fields. In fact, any finite extension of a Hilbertian field is again Hilbertian. Similarly,
+HP and WHP are preserved under finite field extensions. We now give some examples of what is known
+regarding infinite extensions (which includes references for the case of finite extensions). Let X be a
+normal K-variety and let L/K be a field extension.
+Theorem 2.1. If K is Hilbertian, then so is its extension L, whenever one of the following conditions
+holds:
+(1) L/K is finitely generated.
+(2) L/K issmall, i.e.L/K isalgebraicandforeveryn∈Nthereareonlyfinitelymanyintermediate
+fields K ⊆F ⊆L with [F :K]≤n.
+(3) There are Galois extensions M /K and M /K such that L⊆M M , L̸⊆M , L̸⊆M .
+1 2 1 2 1 2
+(4) There are m∈N and fields K =K ⊆···⊆K with L⊆K such that for each i, K /K is
+0 m m i i−1
+Galois with Galois group either abelian or a (possibly infinite) product of finite simple groups.
+(5) L/K is algebraic and there is n ∈ N and for each prime number ℓ a Galois representation (i.e.
+a continuous homomorphism) ρ :Gal(K/K)→GL (Q ) such that L is fixed by (cid:84) ker(ρ ).
+ℓ n ℓ ℓ ℓ
+Proof. (1) is classical, see e.g. [FJ08, Propositions 12.3.3 and 13.2.1]. (2) is written down in the special
+casewhereL/K isGaloisin[FJ08,Proposition16.11.1];itappliesinparticularwhenGal(L/K)isfinitely
+generated as a profinite group; the general statement is a special case of Theorem 2.2(2) below. (3) is
+[Har99, Theorem 4.1]; it applies in particular when L is a proper finite extension of a Galois extension
+of K, which is [Wei82, Satz 9.7]. (4) is [BFW16, Theorem 1.1]; the special case where L/K is abelian
+is in [Kuy70], and the special case where L/K is Galois with Galois group a product of finite simple
+groupsfollowsfrom(3)andisalsocontainedin[Kuy70]. (5)buildson(4)andis[BFW16,Theorem1.2];
+taking the Galois representation on the ℓ-adic Tate module it immediately applies to the case when L is
+contained in the division field K(A ) of an abelian variety A/K, cf. [BFW16, Theorem 1.3]; this case
+tor
+was posed as a question in [Jar10], and partial solutions were given in [Jar10, FJP12, Tho13]. □
+Theorem 2.2. If X has HP, respectively WHP, then so does the base change X , whenever one of the
+L
+following conditions holds:
+(1) L/K is finitely generated.
+(2) L/K is small (cf. Theorem 2.1(2)).
+Proof. (1) is [BFP25, Corollary 3.3] and (2) is [BFP25, Corollary 4.3]. The special case (of both (1)
+and (2)) where L/K is finite is [Ser08, Corollary 3.2.2] for HP and [CD+22, Proposition 3.15] for WHP
+(assuming X is smooth and proper). □
+Question 2.3. If X has HP, respectively WHP, over K, and L is as in (3)-(5) of Theorem 2.1, does it
+follow that X has HP, respectively WHP?
+L
+For partial results concerning WHP analogues of (4) and (5) of Theorem 2.1 for abelian varieties see
+Section 4.
+Remark 2.4. TheresultsofTheorem2.2havestrongerandmorepreciseformulationsintermsofthinand
+stronglythinsets,see[BFP25]. Similarly,severaloftheresultsonTheorem2.1havestrongerformulations
+in terms of so-called Hilbert sets, as defined in [FJ08, Section 12.1]. The connection between these two
+notions is that a subset of An(K) is thin if and only if its complement contains a Hilbert set.
+8
+
+[PAGE 9]
+Contrary to these positive results, X never has HP or WHP in the case L = K and dim(X) > 0
+L
+(Proposition 1.33), so some condition on L/K as in Theorem 2.1 is necessary. Also, if L/K is a finite
+extension and L is Hilbertian, then it is not necessarily the case that K is Hilbertian, cf. Example 1.19.
+In particular, P1 does not have HP in this case, whereas P1 does.
+K L
+2.2. Going down morphisms. Under certain conditions on a morphism, HP and WHP transfer from
+the source to the target.
+Theorem 2.5. Let f: X →Y be a morphism of normal K-varieties.
+(1) If X has HP and f is dominant and has geometrically irreducible generic fiber, then Y has HP.
+(2) If X has WHP and f is smooth, surjective, and has geometrically irreducible generic fiber, then
+Y has WHP.
+(3) If X has WHP and f is smooth and proper, then Y has WHP.
+Proof. (1) is [CS87, Proposition 7.13], (2) and (3) follow from parts (a) respectively (b) of [BFP25,
+Lemma 5.3], phrased for strongly thin sets. In the case where X and Y are smooth and proper, (2) and
+(3) follow from [CD+22, Theorem 3.7]. □
+Remark 2.6. AsinRemark2.4,therearemorepreciseversionsofTheorem2.5forthinandstronglythin
+sets in the literature, see [BFP25, Remark 5.4]. Related to Theorem 2.5(3), Conjecture 1.43 predicts
+that if K is finitely generated, X →Y is a surjective morphism of smooth projective K-varieties and X
+has potential WHP, then Y has potential WHP. A variety Y for which there exists f as in (1) with X
+rational is called Hilbert-unirational in [DSW24], following a suggestion by Colliot-Th´el`ene.
+As a particular case of “going down” a morphism, HP passes to quotient varieties in some situations.
+We will see more results on quotient varieties in Section 4.
+Theorem 2.7. Let X be a geometrically integral K-variety and G a finite group acting generically freely
+on X. Assume there exists a linearly disjoint family of Galois extensions (L i ) i∈N of K such that for
+each i∈N there exists an isomorphism α ∈Hom(Gal(L /K),G) such that the twist of X by α has HP.
+i i i
+Then the quotient variety X/G has HP.
+Proof. This is [Dem20, Theorem 3.1], except that condition (ii) there is replaced by the equivalent
+condition of linear disjointness, cf. [Dem20, Remark 3.4]. □
+For example, using Shafarevich’s theorem, it follows that An/G has HP for every linear action of a
+Q
+finite solvable group G on An [Dem20, Corollary 3.5]3.
+Q
+2.3. Going up morphisms. In the other direction, potential WHP transfers also from the target to
+source in some cases:
+Theorem 2.8. Let K be finitely generated and let f: X → Y be an ´etale cover of smooth proper
+geometrically integral K-varieties. If Y has potential WHP, then so does X.
+Proof. This follows from [CD+22, Theorem 3.16], which uses a Chevalley–Weil theorem over finitely
+generated fields [CD+22, Theorem 3.8]. □
+Remark 2.9. In Theorem 2.8, one can drop neither “´etale” nor “potential”. For the latter see the
+following Example 2.10, which shows that WHP does not transfer from the target to the source, even
+if the cover is ´etale. For the former take any smooth projective curve X over Q of genus g > 1 and
+X
+f: X → P1 a nonconstant rational function on X; then P1 has HP (in particular potential WHP) but
+Q Q
+X does not have potential WHP, see Theorem 3.2 below. In particular, HP does not transfer from the
+target to the source. However, Theorem 2.8 with “WHP” replaced by “HP” still holds, since the ´etale
+cover f is necessarily trivial in this case by Theorem 1.24.
+Example 2.10. If Y = E is an elliptic curve over Q with nontrivial 2-torsion and X is a homogeneous
+spaceforE,thenthereexistsan´etalecoverX →E [Sil09,PropositionX.4.9]. However,ifE haspositive
+Mordell–Weil rank but X(Q) = ∅, then E has WHP (Example 1.30) but X does not (although it has
+potential WHP by Example 1.30, in agreement with Theorem 2.8). A concrete example for such E and
+X can be found in [Sil09, Example X.4.10].
+It is unclear whether the hypothesis that K is finitely generated in Theorem 2.8 is necessary:
+3The proof of [Dem20, Corollary 3.5] uses [Dem20, Proposition 1.2], which misses the assumption that the field is
+Hilbertian,butthisassumptionisanywaysatisfiedinthesituationof[Dem20,Corollary3.5].
+9
+
+[PAGE 10]
+Question 2.11. Let K be Hilbertian and let f: X →Y be an´etale cover of smooth proper geometrically
+integral K-varieties. Does X have potential WHP whenever Y has potential WHP?
+2.4. Product and fibration theorems. Serre asked in [Ser08, p. 20] whether the product of two
+varieties with HP again has HP. This led to a number of results on products:
+Theorem 2.12. Let X and Y be normal K-varieties.
+(1) If X and Y have HP, then so does X×Y.
+(2) Assume that K is finitely generated and X and Y are proper over K. If X and Y have WHP,
+then so does X×Y.
+Proof. (1) was first published in [BFP14]; an unpublished manuscript of van den Dries from the 1990’s
+proves this using nonstandard methods; yet another proof was given in [BFP25, Corollary 3.5]; for K
+a number field, (1) also follows from [HW16, Lemma 8.12]. (2) follows from [Lug24a, Theorem 1.4],
+generalizing the special case of smooth proper varieties in [CD+22, Theorem 1.9]. □
+Note that the converse holds: If X ×Y has HP or WHP, then so do both X and Y. If X and Y
+are smooth or X ×Y has HP, this follows from Theorem 2.5 applied to the projections X ×Y → X
+and X ×Y →Y. To see that it holds in general note that every ramified cover X′ →X gives rise to a
+ramified cover X′×Y →X×Y.
+It is not known whether the assumption that K is finitely generated in Theorem 2.12(2) can be
+dropped.
+Question 2.13. Let K be Hilbertian and let X and Y be normal K-varieties. Does X ×Y have WHP
+if and only if both X and Y have WHP?
+Most product theorems for HP and WHP in the literature are deduced from fibration theorems, like
+the following:
+Theorem 2.14. Let f: X → S be a dominant morphism of normal K-varieties and Γ ⊆ X(K). Let
+Σ⊆S(K) be such that for every s∈Σ, the fiber X =f−1(s) is integral and Γ∩X is not thin in X .
+s s s
+(1) If Σ is not thin in S, then Γ is not thin in X.
+(2) If Σ is not strongly thin in S, then Γ is not strongly thin in X.
+In particular, if there is a dense open subset U ⊆ S such that for every s ∈ U(K) the fiber X has HP,
+s
+then HP or WHP for S imply HP respectively WHP for X.
+Proof. (1) is [Lug22, Theorem 1.7], improving on a fibration result for HP [BFP14, Theorem 1.1]. (2)
+is [Lug24b, Theorem 2], building on [Jav22, Theorem 1.3]. The “in particular” part follows by setting
+Σ=U(K) and Γ=X(K). □
+Theorem 2.15. Let f: X → S be a dominant morphism of normal K-varieties, and assume that the
+generic fiber Z of f is integral.
+(1) If S has HP and Z has HP, then X has HP.
+(2) If S has HP, f is smooth and proper, and Z has WHP, then X has WHP.
+Proof. (1) is [BFP25, Proposition 3.4], and (2) is [Pet25, Theorem 1.6]. □
+Question 2.16. Does Theorem 2.14(2) hold if we add the assumption that X is normal but Γ∩X is
+s s
+only assumed “not strongly thin” instead of “not thin” (for every s ∈ Σ)? Does Theorem 2.15(2) still
+hold if S is only assumed to have WHP?
+Note that a positive answer to any of these two questions would also imply a positive answer to
+Question 2.13, by applying it to the projection X×Y →Y (in the case of the second question this uses
+Theorem 2.2(1) and requires X to be smooth).
+3. Curves
+WesummarizewhatisknownregardingHPandWHPforcurves. LetK alwaysbeafieldofcharacteristic
+zero. By a curve X over K we mean a smooth projective geometrically integral variety over K of
+dimension one. As usual, the genus of X is g = dim H1(X,O ). For general K, only statements
+X K X
+about curves of genus zero can be made:
+Proposition 3.1. Let K be Hilbertian and let X be a curve over K of genus g =0. The following are
+X
+equivalent:
+10
+
+[PAGE 11]
+(1) X has HP.
+(2) X is rational, i.e. X ∼ =P1 .
+K
+(3) X(K)̸=∅.
+Proof. The equivalence (2)⇔(3) holds over every K, (2)⇒(1) holds because K is Hilbertian (Propo-
+sition 1.33), and (1)⇒(3) holds by definition. □
+However, the case where K is finitely generated is completely understood:
+Theorem 3.2. Let K be finitely generated and let X be a curve over K.
+(1) X has HP if and only if X is rational.
+(2) X has WHP if and only if X is rational, or g ≤1 and X(K) is Zariski-dense in X.
+X
+(3) X has potential HP if and only if g =0.
+X
+(4) X has potential WHP if and only if g ≤1.
+X
+Proof. SinceK isHilbertian(Theorem1.10),thecaseg =0ishandledbyProposition3.1. ByFaltings’s
+X
+theorem [Fal84], if g > 1, then X(L) is finite for every finite field extension L/K. In particular, if
+X
+g >1, then X does not even have potential WHP. So assume now that g =1. Then X does not have
+X X
+HP (cf. Example 1.16), but if X(K) is Zariski-dense in X, then X has WHP, since every ramified cover
+of X is a curve of genus > 1 (cf. Example 1.30 and [CZ17, §2.1]). For a proof not involving Faltings’s
+theoremsee[Zan10,Theorem2]. Finally,therealwaysisafiniteextensionL/K withX(L)Zariski-dense
+[FJ74]. □
+Remark 3.3. As mentioned already in Example 1.30, the proof using Faltings’s theorem in the case
+g = 1 shows in fact more: Every infinite subset of X(K) is not strongly thin in X. In the notation
+X
+of Theorem 3.2, the previous proof shows that a not necessarily projective curve X ⊆ X has HP,
+0
+respectively WHP, if and only if X does.
+Remark 3.4. Let K be Hilbertian and X a curve over K. To see that the statement of Theorem 3.2
+does not hold in this generality, recall that if K is also PAC, all such X have HP (Example 1.19), so the
+implication ⇒ in (1)-(4) does not hold. The following Example 3.5 shows that also the implication ⇐
+in (2) does not hold. However, Proposition 3.1 implies that ⇐ in (1) and (3) still hold, and a positive
+answer to Question 1.46 would imply that also ⇐ in (4) holds in general.
+Example 3.5. Let E be an elliptic curve over C, K = C(t) and X = E . Then K is Hilbertian
+K
+(Theorem1.10),X(K)isZariski-denseinX,butX doesnothaveWHP:AseveryrationalmapP1 (cid:57)(cid:57)(cid:75)X
+K
+is constant, we have that X(K) = E(C). If π: Y → E is any ramified cover, then so is π : Y → X,
+K K
+and π (Y (K))⊇π(Y(C))=E(C)=X(K), so X(K) is strongly thin in X.
+K K
+For elliptic curves, some positive results have been obtained over other Hilbertian fields like Qab, see
+Theorem 4.5 below.
+4. Algebraic groups
+We now turn to algebraic groups and discuss what is known regarding the (strong) thinness of certain
+subsets of rational points. Let again K be a field of characteristic zero. An algebraic group over K is
+a group scheme of finite type over K. Every algebraic group is smooth and quasi-projective over K.
+We again first collect what is known regarding HP and WHP over Hilbertian fields and over finitely
+generated fields.
+Theorem 4.1. Let K be Hilbertian and G a connected linear algebraic group over K. Then G has HP.
+Proof. Thisis[BFP14,Theorem4.2],buildingonthecaseofreductiveGin[CS87,Cor.7.15];inthecase
+where K is a number field, [San81, Cor. 3.5(ii)] proves that G even has WWA (cf. Theorem 1.22). □
+Theorem 4.2. Let K be finitely generated and let G be a connected algebraic group over K.
+(1) G has HP if and only if G is linear.
+(2) G has WHP if and only if G(K) is Zariski-dense in G.
+(3) G has potential WHP.
+Proof. There is a connected linear algebraic normal subgroup H ⊆G such that A=G/H is an abelian
+variety (see [Con02, Thm. 1.1]). Since the morphism G → G/H is dominant with geometrically ir-
+reducible generic fibre, we see that (1) follows from Theorem 4.1 and Theorem 2.5(1) combined with
+Example 1.16, see [BFP14, Corollary 4.7] for the case where K is a number field.
+11
+
+[PAGE 12]
+Next, (2) follows from [Lug24a, Theorem 1.6], which builds on [Liu22], and on [CD+22], which in
+particularprovesthespecialcasewhereGisanabelianvariety; thisspecialcasewasposedasaquestion
+in [CZ17], and partial results had been obtained in [Zan10] and [Jav21].
+Finally,(3)followsfrom(2): H(K)isZariski-denseinH (asfollowse.g.from(1))andA(L)isZariski-
+dense in A for some finite extension L/K [FJ74], so since A(L) is finitely generated by the theorems of
+Mordell–Weil and Lang–N´eron, there is a finite extension L′/L such that the image of G(L′) in A(L′)
+contains A(L), and then G(L′) is Zariski-dense in G. □
+Remark 4.3. Since connected algebraic groups are special (Example 1.44), Theorem 4.2(3) confirms a
+case of Conjecture 1.43. A positive answer to Question 1.46 would imply that (3) holds for arbitrary
+Hilbertian K, which in the case where G is an abelian variety was confirmed for function fields K in
+[Jav25,TheoremA].However,Example3.5showsthatalreadyinthecaseofellipticcurves,(2)doesnot
+hold even for function fields K.
+In some cases, HP for linear algebraic groups carries over to homogeneous spaces for these groups:
+Theorem 4.4. Let G be a connected linear algebraic group over K, and H ≤G an algebraic subgroup.
+(1) The quotient variety G/H has HP in each of the following cases:
+(a) K is Hilbertian and H is connected.
+(b) K is a number field, G is simply connected, and H is abelian.
+(2) Moreover, G/H has WHP whenever K is Hilbertian.
+Proof. (1a) is [BFP14, Corollary 4.6], see also [Bor15, Proposition 1.1]. (1b) is [Bor15, Theorem 1.2];
+in fact, §4 of that paper contains a second proof, which shows that G/H has WWA. For (2), note that
+if H◦ denotes the connected component of the identity of H, then G/H◦ has HP by (1a), in particular
+WHP, and since G/H◦ →G/H is an ´etale cover, Theorem 2.5(3) implies that also G/H has WHP; the
+case where K is finitely generated is also proven in [Liu22, Theorem 1.8]. □
+Finally, as already alluded to in Section 3, the weak Hilbert property for abelian varieties is in some
+cases preserved under base change in extensions beyond those of Theorem 2.2:
+Theorem 4.5. Let K be a number field and A an abelian variety over K.
+(1) If L=Kab, then A has WHP in each of the following cases:
+L
+(a) dim(A)=1
+(b) A is geometrically simple and A(L) has infinite rank (i.e. dimQ(A(L)⊗Z Q)=∞).
+(c) The Frey–Jarden conjecture holds: Every abelian variety over Qab has infinite rank.
+(2) If L=K(B ) for an abelian variety B over K, then A has WHP in the following cases:
+tor L
+(a) K =Q and dim(A)=1
+(b) A is geometrically simple and A(KQab) has infinite rank.
+(c) The Frey–Jarden conjecture holds.
+Proof. (1c)is[BFP23,Corollary1.5],(1b)followsfrom[BFP23,Theorem1.4],and(1a)followsfrom(1b)
+ande.g.[Pet06,Theorem1.1];alloftheseusethestrongerresultsfrom[CD+22],seeTheorem4.6below.
+(2b) is [GP24, Theorem 5.1], which uses [BFP23] and [BFP25]; basically the same proof also shows (2c);
+(2a) follows from (2b) and was first proven in [BFP23, Theorem 1.7]. □
+The results up to here all said that if G is an algebraic group over a field K, then under certain
+assumptions on K and G, G(K) is not thin or not strongly thin. We now discuss results for subsets of
+G(K).
+Theorem 4.6. Let K be finitely generated, let G be a connected algebraic group over K, and let Γ ≤
+G(K) be a Zariski-dense finitely generated subgroup. For i=1,...,r let π : Y →G be a cover that does
+i i
+not dominate a nontrivial ´etale cover of G. Assume that
+(1) G is linear, or
+(2) G is an abelian variety.
+Then there exists a coset Ω of a finite index subgroup of Γ such that the fiber π−1(x) is irreducible for
+i
+each i=1,...,r and each x∈Ω. In particular, Γ is not strongly thin in G.
+Proof. (1)is[Liu22, Theorem1.3], and(2)is[CD+22, Theorem1.4]. ForcyclicΓandK anumberfield,
+(1) in the case G = (G )r and (2) in the case G = Er for an elliptic curve E was proven in [Zan10],
+m
+which for G=(G )r built on results from [DZ07] over Qab.
+m
+12
+
+[PAGE 13]
+The “in particular” part in case (1) is [Liu22, Corollary 1.4], with the special case G = (G )r and
+m
+Γ cyclic already in [Zan10, Theorem 4]. For case (2), see [CD+22, Proposition 4.17] and [CD+22,
+Theorem 1.3]. □
+For subsets of integral points (see Section 1.5), the following question arises:
+Question 4.7. Let K be a number field, S a finite set of finite places of K, and G a connected group
+scheme over O of finite type. Is G(O ) strongly thin in G if and only if it is not Zariski-dense?
+K,S K,S K
+Note that Theorem 4.6 gives a positive answer to Question 4.7 whenever G is linear (or an abelian
+K
+variety, but in that case G(O ) = G(K)). The current best result towards a general answer is the
+K,S
+following:
+Theorem 4.8. Let G be a connected algebraic group over a number field K with G(K) dense. Then
+there is a finite set of finite places S of K and a model G for G over O such that G(O ) is not
+K,S K,S
+strongly thin in G.
+Proof. This is [Lug24a, Theorem 1.6], using [Liu22] (which itself builds on [Cor07]) and [CD+22]. □
+Remark 4.9. In the case where G is linear, [Lug24c, Theorem 1.3] proves that the statement of Theo-
+rem4.8stillholdswithGreplacedbythecomplementofaclosedsubsetofcodimensionatleasttwo,after
+a finite extension of the base field K. As the complement of a closed subset of codimension at least two
+in a smooth special variety is still special [BJL24, Theorem G], this is in line with the quasi-projective
+extensionofConjecture1.43(cf.[BJL24,Conjecture1.12]),whichpredictsinparticularthatiftheratio-
+nal points on a smooth projective variety are not thin (resp. not strongly thin), then the integral points
+on any open subset with complement of codimension at least two are also not thin (resp. not strongly
+thin), after possibly extending the base field and choosing an appropriate model. This would follow in
+certain cases from a positive answer to Wittenberg’s question on varieties with strong approximation
+[Wit18, Question 2.11]. Similarly, the fact that potential density of integral points of a smooth variety
+should be inherited by open subsets with complement of codimension at least two is also predicted by
+Hassett–Tschinkel’s puncturing problems [HT01, Problem 2.11 and Problem 2.14].
+Motivated by the case of elliptic curves over number fields (Remark 1.30), in the situation of Theo-
+rem 4.6(2), even smaller subsets should be not strongly thin:
+Question 4.10. Let A be an abelian variety over a number field K. Is every Zariski-dense subset of
+A(K) not strongly thin in A?
+Proposition 4.11. Lang’s conjecture (Conjecture 1.42) implies a positive answer to Question 4.10
+Proof. Itsufficestoshowthatπ(Z(K))isnotZariski-denseinAforanyramifiedcoverπ: Z →A(withZ
+normal). By [Kaw81, Theorem 26 and Theorem 27], replacing K by a finite field extension if necessary,
+there is an ´etale cover Z′ → Z and a surjective morphism Z′ → X, where X is a normal projective
+variety with κ(X) = dim(X) = κ(Z) > 0. In particular, X is positive-dimensional and of general type.
+Conjecture1.42impliesthatX(L)isnotZariski-denseinX foreveryfiniteextensionL/K, henceZ′(L)
+is not Zariski-dense in Z′. By the Chevalley–Weil theorem [CD+22, Theorem 3.8], it follows that Z(K)
+is not Zariski-dense in Z, hence π(Z(K)) is not Zariski-dense in A. □
+5. Surfaces
+Let K be a field of characteristic zero and X a surface over K, by which we always mean a smooth
+projective geometrically integral variety over K of dimension two. We discuss what is known regarding
+HP and WHP for X depending on the Kodaira dimension κ(X) ∈ {−∞,0,1,2}. We recall that the
+Kodaira dimension is invariant under birational equivalence and base change [Poo17, Proposition 9.1.2]
+and X is birationally equivalent to a minimal surface [B˘ad01, Theorem 6.3], to which the Enriques–
+K
+Kodaira classification applies, cf. [B˘ad01, Bea96, Lie13].
+5.1. Surfaces with κ(X)=−∞. ByatheoremofEnriques[B˘ad01,Theorem13.2],κ(X)=−∞ifand
+only if X is birationally ruled, i.e. X ∼P1 ×C for a (smooth projective) curve C.
+K K K
+The irregularity q(X) = dim H1(X,O ) of X is a birational invariant [B˘ad01, Remark 6.4] and
+K X
+invariant under base change, so if X ∼P1 ×C, then q(X)=g [Har77, Corollary V.2.5].
+K K C
+We start with the most simple observation regarding q(X)=0:
+Proposition 5.1. If K is Hilbertian, κ(X)=−∞ and q(X)=0, then X has potential HP.
+13
+
+[PAGE 14]
+Proof. Since X ∼P1 ×P1 is rational, there exists L/K finite with X rational, and L is Hilbertian,
+K K K L
+so X has HP (Proposition 1.33). □
+L
+Similarlyeasy,thequestionwhetherX hasHPorWHPiswell-understoodifalreadyX isbirationally
+ruled (and not only X ):
+K
+Proposition 5.2. Let K be finitely generated and let X be a surface that is birationally ruled over K.
+(1) X has HP if and only if q(X)=0 and X(K) is Zariski-dense in X.
+(2) X has WHP if and only if q(X)≤1 and X(K) is Zariski-dense in X.
+(3) X has potential HP if and only if q(X)=0.
+(4) X has potential WHP if and only if q(X)≤1.
+Proof. Since HP and WHP are birational invariants (of smooth projective varieties, see Remark 1.17
+and Proposition 1.31), we can assume that X =P1 ×C for a curve C over K of genus g =q(X). By
+K C
+Theorem 2.14 and Theorem 2.5 applied to the projection X → C, X has HP or WHP if and only if C
+has. Moreover, X(K) is Zariski-dense in X if and only if C(K) is Zariski-dense in C. Therefore, all
+claims follow from Theorem 3.2 for the curve C. □
+Corollary 5.3. Let K be finitely generated and let X be a surface over K with κ(X) = −∞. Then X
+has potential WHP if and only if q(X)≤1.
+Proof. There is a finite extension L/K such that X is birationally ruled over L, and X has potential
+L
+WHP if and only if X does, so the claim follows from Proposition 5.2(4). □
+L
+If X is birationally ruled, but X itself is not, then (3) and (4) of Proposition 5.2 still hold, as do ⇒
+K
+in (1) and (2), and we now discuss what can be said regarding ⇐ in (1) and (2).
+Proposition 5.4. Let K be finitely generated and X a surface over K with κ(X)=−∞ and q(X)=1.
+If X(K) is Zariski-dense in X, then X has WHP.
+Proof. The Albanese variety E of X (cf. [B˘ad01, Definition 5.2, Theorem 5.3]) is an elliptic curve, since
+dim(E) = q(X) = 1, and so the Albanese map f: X → E (induced by the choice of a base point in
+g h
+X(K)) is surjective. If X → C → E is the Stein factorization of f, then C is again an elliptic curve,
+as follows from g ≥ g and q(X) ≥ g , and so C = E and h = id by the universal property of the
+C E C E
+Albanesevariety. Inparticular,f =g hasgeometricallyconnectedfibers. Bygenericsmoothness,almost
+allfibersoff arealsosmooth. Sosince(adenseopensubsetof)X iscoveredbyrationalcurves,which
+K
+are contracted by the Albanese map, almost all fibers of f are (smooth projective) curves of genus zero.
+As X(K) is Zariski-dense in X, the set Σ of s∈E(K) such that X (K)̸=∅ is infinite and therefore not
+s
+stronglythininE (seeRemark3.3). SinceX ∼ =P1 hasHPforeverys∈Σ(Proposition3.1), itfollows
+s K
+from Theorem 2.14(2) that X has WHP. □
+If κ(X)=−∞ and q(X)=0, then X is rational and so X ∼X′ where
+K
+(1) X′ admits a conic fibration, i.e. a surjective morphism f: X′ →C with both C and the generic
+fiber of f a (smooth projective) curve of genus zero, or
+(2) X′ is a del Pezzo surface of degree d ∈ {1,...,9}, i.e. the anticanonical divisor −K is ample
+X′
+and its self-intersection K2 equals d,
+X′
+cf. [Isk80, Corollary on p. 27].
+Theorem 5.5. Let K be Hilbertian and X a del Pezzo surface over K of degree d with X(K) Zariski-
+dense in X. Then X has HP in each of the following cases:
+(1) d∈{2,...,9}
+(2) d=1 and X admits a conic fibration.
+Proof. (1) is [Str21, Theorem 1.4(a)] for d ≥ 4, [DSW24, Corollary 3.7] for d = 3 (as every del Pezzo
+surfaceofdegree3isasmoothcubichypersurface[Kol96,Ch.III,Thm.3.5]),and[DSW24,Theorem1.3]
+for d=2; if K is a number field, then even WWA for X is known in case d=4 [SS91] (see also [DS23,
+Corollary 1.6]), d=3 [SD01] and d=2 [DSW24, Theorem 1.1]. (2) is [Str21, Theorem 1.4(c)]. □
+Remark 5.6. AsitisbelievedthateverysurfaceX overanumberfieldK withX rationalandX(K)̸=∅
+K
+is unirational (see [Col23, Problem 5.1(b)]), Conjecture 1.23 suggests that such X should satisfy WWA
+andthereforehaveHP.However, thecasewhereX isadelPezzosurfaceofdegreed=1withoutaconic
+fibration, as well as the case where X admits a conic fibration but is not a del Pezzo surface, is open,
+but in the first case, [DSW25, Theorem 1.5] proves the conjecture for an infinite family.
+14
+
+[PAGE 15]
+5.2. Surfaces with κ(X) = 0. By the Enriques–Kodaira classification, if κ(X) = 0, then X ∼ X′
+K
+with a surface X′ over K that falls into one of the following three cases :
+(1) X′ is a K3 surface (i.e., X′ is simply connected and K =0∈Cl(X′)).
+X′
+(2) X′ is an Enriques surface (i.e., there is a finite ´etale cover Y → X′ of degree two with Y a K3
+surface over K).
+(3) There is a finite ´etale cover Y →X′ with Y an abelian surface over K.
+We briefly explain how to deduce this from [B˘ad01, Section 10] in the notation used there: By [B˘ad01,
+Section10.1,Theorem10.2],ifX′isminimalandκ(X′)=0,then(K2)=0,p ≤1andb ∈{2,6,10,22}.
+g 2
+If b = 22, then X′ falls under case (1) [B˘ad01, Theorem 10.3]; if b = 10, then X′ falls under case (2)
+2 2
+[B˘ad01, Section 10.10, Proposition 10.14]; if b = 6, then X′ is an abelian surface and thus falls under
+2
+case (3) [B˘ad01, Theorem 10.19]; and if b =2, then X′ is a hyperelliptic surface [B˘ad01, Section 10.20]
+2
+and thus also falls under case (3) [B˘ad01, Theorem 10.25].
+Theorem 5.7. Let K be finitely generated and κ(X) = 0. Then X has potential WHP in cases (2)
+and (3).
+Proof. In case (2) this is [GM23, Theorem A], which proves the stronger statement that in this case
+X has WHP whenever X(K) is Zariski-dense and Pic(X) = Pic(X ). In case (3), it follows from
+K
+Theorem 2.5(3) and Theorem 4.2(3). □
+A surface X over K is an elliptic surface if there is a curve C over K and a surjective morphism
+X →C whose generic fibre is a curve of genus one; we refer to X →C as an elliptic fibration.
+Theorem 5.8. Let K be a number field and κ(X) = 0. In case (1), if X admits two distinct elliptic
+fibrations, then X has potential HP.
+Proof. This is [GM24, Theorem 1.1]. Prior to that, in [Dem21, Prop. 4.4], potential HP was proven for
+Kummer surfaces associated to a product of two elliptic curves, generalizing the example of the Fermat
+quartic x4+y4 =z4+w4 in P3 which was shown to have HP over Q in [CZ17, Theorem 1.6] using two
+Q
+distinct elliptic fibrations; this approach of using multiple elliptic fibrations was already used in [Man86,
+Theorem46.1]andformalizedin[Dem21,Theorem1.1]. InthemoregeneralcaseoffinitelygeneratedK,
+[GM23, Theorem B] proves the claim if X has Picard rank at most 9, as well as in some other cases. □
+Remark 5.9. Since all smooth projective varieties with Kodaira dimension zero are special (Exam-
+ple 1.44), Conjecture 1.43 predicts that if K is finitely generated and κ(X) = 0, then X has potential
+WHP, and in case (1) in fact potential HP, as K3 surfaces over C are simply connected.
+Remark 5.10. Another class of K3 surfaces (case (1)) is treated in [GH22, Theorem 1.3], and we refer to
+Section 6.4 for a higher dimensional generalization. We summarize the open problems on the arithmetic
+of a K3 surface X over a number field K that are relevant questions regarding potential HP.
+(1) Does there exist a finite field extension L/K such that X(L) is Zariski-dense in X? This is not
+known if X has (geometric) Picard rank one.
+(2) Suppose that X admits an elliptic fibration or has infinitely many automorphisms. Then, does
+X have potential WHP? (In this case it is known that there is a finite field extension L/K such
+that X(L) is Zariski-dense in X [BT00, HT00].)
+(3) Does X satisfy WWA whenever X(K)̸=∅ (see [SZ08, p. 484])?
+Remark 5.11. LetK beanumberfield, letC beasmoothplanecubicinP2 andletX =P2 \C. Using
+K K
+conic fibrations on X, [Coc19, Theorem 1.14] shows that there is a finite field extension L/K, a finite
+set of finite places S of L, and a model X for X over O such that X(O ) is not strongly thin in
+L L,S L,S
+X (i.e., X has WIHP, cf. Section 1.5). We note that this (non-projective) special surface is an example
+L
+of a “log-K3 surface”. In a similar vein, if D is a curve of degree at most three in P2 , then [Coc19,
+K
+Theorem 5.2] shows that WIHP holds for the (special) surface P2 \D. More results on such surfaces
+K
+are proven in [Coc24, Theorem 1.6], and extensions to “Campana-points” (or “semi-integral points”) on
+orbifold special surfaces are obtained in [NS24].
+5.3. Surfaces with κ(X)=1. If X has Kodaira dimension one, then the canonical divisor K defines
+X
+anellipticfibrationf: X →C whereC isacurveofgenusq(X);see[Lie13,Theorem6.3]. Asintheproof
+ofProposition5.2,onecanshowthatifK isfinitelygeneratedandX haspotentialWHP,thenq(X)≤1.
+For every closed point c of C, the fibre X is divisor on X, and so we may write X =
+(cid:80)rc
+a F , where
+c c i=1 i i
+15
+
+[PAGE 16]
+the F are the distinct irreducible components of X , and we define m :=gcd(a ,...,a ). The elliptic
+i c c 1 rc
+fibration X →C has general type orbifold base if
+(cid:88) (cid:16) 1 (cid:17)
+2g −2+ 1− >0.
+C m
+c
+c∈C closed
+Moreover, a surface X of Kodaira dimension one is special if and only if its elliptic fibration does not
+haveageneraltypeorbifoldbase[Cam04, Lemma3.34]. Therefore, Conjecture1.43predictsthatifK is
+finitely generated, then X has potential WHP if and only if its elliptic fibration does not have a general
+type orbifold base. We prove the forward direction of this:
+Proposition 5.12. Assume that K is finitely generated, κ(X) = 1 and the canonical elliptic fibration
+f: X →C hasgeneral typeorbifoldbase. Then X(L) isnot Zariski-dense inX for anyfinitelygenerated
+field extension L/K. In particular, X does not have potential WHP.
+Proof. Since f has general type orbifold base, it follows from the theory of elliptic fibrations [Cam04,
+Lemma 3.34] that there is a finite field extension L/K, a curve D of genus at least two over L, an ´etale
+cover X′ → X from a surface X′ over L with κ(X′) = 1 and q(X′) ≥ 2, and an elliptic fibration
+L
+X′ → D. Since D has genus at least two, it follows from Faltings’s theorem [Fal84] that X′(M) is not
+denseforanyfinitelygeneratedfieldextensionM/L. Therefore,bytheChevalley–Weiltheorem[CD+22,
+Theorem 3.8], it follows that also X(M) is not Zariski-dense in X for such M. □
+5.4. Surfaces with κ(X)=2. Finally, if the Kodaira dimension of X is two (hence maximal), then X
+is of general type (by definition). In particular, Lang’s conjecture (Conjecture 1.42) implies that if K is
+a number field, then X does not have potential WHP.
+6. Some higher-dimensional varieties
+Weconcludethissurveywithsomeresultsonvarietiesofarbitrarydimension(excludingalgebraicgroups,
+whicharediscussedinSection4). Asbefore,letK alwaysbeafieldofcharacteristiczeroandX avariety
+over K.
+6.1. Closed subvarieties of abelian varieties. Work of Faltings [Fal94] impliesthe following charac-
+terization of subvarieties of abelian varieties with potential WHP.
+Theorem 6.1. Assume that K is finitely generated, let A be an abelian variety over K and let X ⊆A be
+a closed subvariety which is geometrically integral. Then the normalization X′ of X has potential WHP
+if and only if X is the translate of an abelian subvariety of A .
+K K
+Proof. If X is the translate of an abelian subvariety of A, then X = X′ has potential WHP by Theo-
+rem 4.2. Conversely, assume that X′ has WHP for a finite extension L of K. Then X(L) is dense in X
+L
+and therefore X is the translate of an abelian subvariety of A by the special case of the Mordell–Lang
+L L
+conjecture proved in [Fal94]. □
+Remark 6.2. If X as in Theorem 6.1 has positive dimension, then it does not have potential HP. Indeed,
+otherwise by Theorem 6.1 there exists a finite extension L/K such that X has HP and can be endowed
+L
+with the structure of an abelian variety, contradicting Example 1.16.
+6.2. Fano varieties. A smooth projective geometrically integral K-variety X is a Fano variety if the
+anticanonical divisor −K is ample. A Fano variety X is special (as it is geometrically rationally
+X
+connected, cf.Example1.44), andX issimplyconnected[Deb01, Corollary4.29]. Thus, ifK isfinitely
+K
+generated, then Conjecture 1.43 predicts that X has potential HP. This is currently not known, unless
+dimX ≤ 2 (in which case X is geometrically rational, cf. Section 5.1), and for the special case of del
+Pezzo varieties of degree at least three (see [Str21, Definition 4.1] for the definition used here):
+Theorem 6.3. Let X be a smooth del Pezzo variety over K of degree d≥3 and dimension n≥2 with
+X(K)̸=∅. Then X has HP in each of the following cases:
+(1) K is Hilbertian and d≥4.
+(2) K is Hilbertian, d=3, and there exists a line on X (under its anticanonical embedding).
+(3) K is a number field and d=3.
+Proof. (1) is [Str21, Theorem 1.5(a)]. (2) is [Str21, Theorem 1.5(b)]. (3) is [Dem21, Theorem 3.1], as
+X is a smooth cubic hypersurface in this case. Indeed, the fundamental class A is very ample and
+X
+dim|A |=d+n−2=n+1 [KP23, Proposition 2.2(i,iv)], hence the embedding X →Pn+1 associated
+X
+16
+
+[PAGE 17]
+to|A |realizesX asasmoothhypersurfaceofdegreeAn =d=3. Thespecialcasen=2wasobtained
+X X
+by a similar argument in [Man86, Theorem 46.1], as Colliot-Th´el`ene pointed out to us, and also follows
+from [SD01], cf. Theorem 5.5. □
+6.3. Smooth projective varieties with nef tangent bundle. Let K be finitely generated and X
+smooth and projective. Specialness is a “positivity” condition on the tangent bundle T of X. For
+X
+example, if T is ample, trivial, or nef, then X is special. In the two extreme cases that T is trivial or
+X X
+ample, the situation is well-understood:
+(1) If T is ample, then X has potential HP. Indeed, by Mori’s celebrated proof of Hartshorne’s
+X
+conjecture [Mor79], we have that X is isomorphic to Pn, so that it follows from Theorem 1.10
+K K
+that X has potential HP.
+(2) If T is trivial, then X has the structure of an abelian variety. In particular, X has potential
+X K
+WHP by Theorem 4.2.
+IfT isnef,thenthegeometryofX isnotfullyunderstoodyet,but[DPS94]showsthattheAlbanese
+X
+map X →Alb(X) is smooth proper surjective and its fibres are Fano varieties with nef tangent bundle.
+Theorem6.4. AssumethatFanovarietieswithneftangentbundlearehomogeneousspaces(theCampana–
+Peternell conjecture [CP91, p. 170]). If K is a number field and X is a smooth projective variety over
+K with T nef, then X has potential WHP.
+X
+Proof. This is [Jav22, Theorem 1.8], which uses Theorem 2.14(2) and Theorem 4.6(2). □
+6.4. Kummer varieties. If A is an abelian variety, then the Kummer variety Kum(A) associated to
+A is the quotient of A by the natural involution on A (given by multiplication with −1). Such varieties
+are special (Example 1.44 and Proposition 1.45(2)) and simply connected, and should therefore have
+potential HP if K is finitely generated, according to Conjecture 1.43. In this direction we have the
+following result:
+Theorem 6.5. If K is finitely generated, H is a (smooth projective) K-curve which admits a degree two
+morphism to P1 , and Alb1(H) denotes the Albanese torsor of H, then Kum(Alb1(H)) has HP.
+K
+Proof. This is [GH22, Theorem 1.5]. □
+6.5. Symmetric products. LetX besmoothandprojective. SimilartoAn/GinSection1.1,then-th
+K
+symmetric power of X is the quotient variety Symn(X)=Xn/S , which is a normal projective variety
+n
+of dimension n·dim(X).
+Example 6.6. If X is rational over K of positive dimension and has HP, then K is Hilbertian (Proposi-
+tion 1.33) and Symn(X) is rational [Mat68], and thus Symn(X) has HP.
+Theorem 6.7. Let K be finitely generated, C a curve of genus g ≥2 over K, and n∈N.
+C
+(1) Symn(C) has potential WHP if and only if n≥g .
+C
+(2) Symn(C×P1 ) has potential WHP for every n≥g .
+K C
+Proof. (1) is [BJL24, Lemma 6.3]. (2) is [BJL24, Theorem B], whose proof uses Theorem 2.14, Theo-
+rem 4.4 and (1). □
+Remark 6.8. Note that Symn(C×P1 ) for n≥g is special, see [CCR22, Theorem 14], so Theorem 6.7
+K C
+confirmed a case of Conjecture 1.43. In general, Conjecture 1.43 suggests that if K is finitely generated
+and X has potential WHP, then by Proposition 1.45 also any resolution of singularities of Symn(X)
+has potential WHP. This, however, is weaker than the statement that Symn(X) itself has potential
+WHP. Moreover, it does not apply to X = C or X = C ×P1 as in Theorem 6.7, cf. Theorem 3.2 and
+K
+Proposition 5.2.
+References
+[B˘ad01] L.Ba˘descu.Algebraic Surfaces.Universitext.Springer,2001
+[Bar25] F.Bartsch.Newexamplesofgeometricallyspecialvarieties: K3surfaces,Enriquessurfaces,andalgebraicgroups.
+arXiv:2502.09400[math.AG]
+[BJL24] F. Bartsch, A. Javanpeykar and A. Levin. Symmetric products and puncturing Campana-special varieties.
+arXiv:2412.14931[math.AG]
+[BJ25+] F.BartschandA.Javanpeykar.Zariski-countableopennessofCampanaspecialvarieties.Preprint.
+[Bar08] L.Bary-Soroker.OnthecharacterizationofHilbertianfields.Int. Math. Res. Not. IMRN2008,rnn089,2008.
+[Bea96] A.Beauville.ComplexAlgebraicSurfaces.LondonMathematicalSocietyStudentTexts,34.CambridgeUniver-
+sityPress,1996.
+17
+
+[PAGE 18]
+[BFP14] L.Bary-Soroker,A.FehmandS.Petersen.OnvarietiesofHilberttype.Ann.Inst.Fourier(Grenoble)64(5):1893–
+1901,2014.
+[BFP23] L.Bary-Soroker,A.FehmandS.Petersen.Ramifiedcoversofabelianvarietiesovertorsionfields.J.reineangew.
+Math.805:185–211,2023.
+[BFP25] L.Bary-Soroker,A.FehmandS.Petersen.Hilbertpropertiesunderbasechangeinsmallextensions.Toappear
+inAnn. Sc. Norm. Super. Pisa Cl. Sci.,2025.arXiv:2312.16219[math.NT]
+[BFW16] L. Bary-Soroker, A. Fehm and G. Wiese. Hilbertian fields and Galois representations. J. reine angew. Math.
+712:123–139,2016.
+[BP13] L.Bary-SorokerandE.Paran.FullyHilbertianfields.Israel J. Math.194:507–538,2013.
+[BD25] A.BehajainaandP.D`ebes.IntegrallyHilbertianringsandthepolynomialSchinzelhypothesis.arXiv:2502.09959
+[math.NT],2025.
+[Bog78] F. Bogomolov. Holomorphic tensors and vector bundles on projective manifolds. Izv. Akad. Nauk SSSR Ser.
+Mat.42(6):1227–1287,1978.
+[BT00] F.BogomolovandY.Tschinkel.DensityofrationalpointsonellipticK3surfaces.AsianJ.Math.4(2):351–368,
+2000.
+[Bor15] M.Borovoi.HomogeneousspacesofHilberttype.Int. J. Number Theory11(2):397–405,2015.
+[Bre25] G.Bresciani.AhigherdimensionalHilbertirreducibilitytheorem.Amer. J. Math.147(3):779–794,2025.
+[CCR22] B.Cadorel,F.CampanaandE.Rousseau.Hyperbolicityandspecialnessofsymmetricpowers.J. Ec. polytech.
+Math.9:381-430,2022.
+[Cam04] F. Campana. Orbifolds, special varieties and classification theory. Ann. Inst. Fourier (Grenoble) vol. 54, p.
+499-630,2004.
+[Cam11] F. Campana. Orbifoldes g´eom´etriques sp´eciales et classification bim´eromorphe des vari´et´es ka¨hl´eriennes com-
+pactes.J. Inst. Math. Jussieu10(4):809–934,2011.
+[CP91] F.CampanaandT.Peternell.Projectivemanifoldswhosetangentbundlesarenumericallyeffective.Math.Ann.
+289(1):169-187,1991.
+[Cha02] Z. Chatzidakis. Properties of forking in ω-free pseudo-algebraically closed fields. J. Symb. Log. 67(3):957–996,
+2002.
+[CD+23] R.Cluckers,P.D`ebes,Y.I.Hendel,K.H.NguyenandF.Vermeulen.Improvementsondimensiongrowthresults
+andeffectiveHilbert’sirreducibilitytheorem.ToappearinForum Math. Sigma.arXiv:2311.16871[math.NT]
+[Coc19] S.Coccia.TheHilbertpropertyforintegralpointsofaffinesmoothcubicsurfaces.J.NumberTheory200:353–379,
+2019.
+[Coc24] S. Coccia. An Hilbert Irreducibility Theorem for integral points on del Pezzo surfaces. Int. Math. Res. Not.
+IMRN2024(6):5005–5049,2024.
+[Coh81] S.D.Cohen.TheDistributionofGaloisGroupsandHilbert’sIrreducibilityTheorem.Proc.LondonMath.Soc.
+s3-43(2):193–384,1981.
+[Col03] J.-L.Colliot-Th´el`ene.Pointsrationnelssurlesfibrations.In: Bo¨r¨oczky, Koll´ar, Szamuely(eds), Higher Dimen-
+sional Varieties and Rational Points.BolyaiSocietyMathematicalStudies,vol12.Springer,2003.
+[Col20] J.-L.Colliot-Th´el`ene.Pointg´en´eriqueetsautdurangdugroupedeMordell–Weil.ActaArith.196:93–108,2020.
+[Col23] J.-L. Colliot-Th´el`ene. Une liste de probl`emes. In: Morel, Teissier (eds.), Mathematics Going Forward. Lecture
+NotesinMathematics,vol2313.Springer,2023.
+[CS87] J.-L.Colliot-Th´el`eneandJ.-J.Sansuc.Principalhomogeneousspacesunderflasquetori: applications.J.Algebra
+106:148–205,1987.
+[Con02] B. Conrad. A modern proof of Chevalley’s theorem on algebraic groups. J. Ramanujan Math. Soc. 17(1):1–18,
+2002.
+[Cor07] P. Corvaja. Rational fixed points for linear group actions. Ann. Sc. Norm. Super. Pisa Cl. Sci. (5) 6:561–597,
+2007.
+[CD+22] P.Corvaja,J.L.Demeio,A.Javanpeykar,D.LombardoandU.Zannier.Onthedistributionofrationalpoints
+onramifiedcoversofabelianvarieties.Compos. Math.158(11):2109–2155,2022.
+[CZ02] P.CorvajaandU.Zannier.Asubspacetheoremapproachtointegralpointsoncurves.C. R. Acad. Sci. Paris,
+Ser. I334:267–271,2002.
+[CZ17] P.CorvajaandU.Zannier.OntheHilbertpropertyandthefundamentalgroupofalgebraicvarieties.Math. Z.
+286:579–602,2017.
+[CZ18] P. Corvaja and U. Zannier. Applications of Diophantine Approximation to Integral Points and Transcendence.
+CambridgeUniversityPress,2018.
+[CS22] R. D. Costa and C. Salgado. Large rank jumps on elliptic surfaces and the Hilbert property. arXiv:2205.07801
+[math.NT]
+[Deb01] O.Debarre.Higher-dimensional algebraic geometry.Universitext.Springer,2001.
+[D`eb96] P.D`ebes.Hilbertsubsetsands-integralpoints.Manuscripta Math89:107–137,1996.
+[DD99] P.D`ebesandB.Deschamps.TheinverseGaloisproblemoverlargefields.InL.SchnepsandP.Lochak,editors,
+Geometric Galois Action / 2, London Math. Soc. Lecture Note Series, volume 243, pages 119–138. Cambridge
+UniversityPress,1999.
+[DH99] P.D`ebesandD.Haran.Almosthilbertianfields.Acta Arith.88(3):269–287,1999.
+[DPS94] J.-P. Demailly, T. Peternell and M. Schneider. Compact complex manifolds with numerically effective tangent
+bundles.J. Algebraic Geom.,3(2):295-345,1994.
+[Dem20] J.L.Demeio.Non-rationalvarietieswiththeHilbertproperty.Int. J. Number Theory16(4):803–822,2020.
+[Dem21] J. L. Demeio. Elliptic fibrations and the Hilbert property. Int. Math. Res. Not. IMRN 2021(13):10260–10277,
+2021.
+18
+
+[PAGE 19]
+[DS23] J.DemeioandS.Streeter.WeakapproximationfordelPezzosurfacesoflowdegree.Int.Math.Res.Not.IMRN
+2023(13):11549–11576,2023.
+[DSW24] J. Demeio, S. Streeter and R. Winter. Weak weak approximation and the Hilbert property for degree-two del
+Pezzosurfaces.Proc. London Math. Soc.(3)2024;128:e12601.
+[DSW25] J.Demeio,S.StreeterandR.Winter.Hilbertpropertyforlow-genusfamiliesanddegree-onedelPezzosurfaces.
+arXiv:2510.13967[math.AG]
+[D¨or27] K.D¨orge.EinfacherBeweisdesHilbertschenIrreduzibilita¨tssatzes.Math. Ann.96:176–182,1927.
+[DZ07] R. Dvornicich and U. Zannier. Cyclotomic Diophantine problems (Hilbert irreducibility and invariant sets for
+polynomialmaps).Duke Math. J.139(3):527–554,2007.
+[Eke90] T.Ekedahl.AneffectiveversionofHilbert’sirreducibilitytheorem.In: C.Goldstein(eds.),S´eminairedeTh´eorie
+des Nombres, Paris 1988–1989,pages241–249.Birk¨auser1990.
+[Fal84] G.Faltings.ComplementstoMordell.Aspects Math., E6Rationalpoints(Bonn,1983/1984),203–227,1984.
+[Fal94] G. Faltings. The general case of S. Lang’s conjecture. In: Barsotti Symposium in Algebraic Geometry (Abano
+Terme, 1991),volume15ofPerspect.Math.,pages175-182.AcademicPress,SanDiego,CA,1994.
+[FJP12] A.Fehm,M.JardenandS.Petersen.Kuykianfields.Forum Math.24:1013–1022,2012.
+[FP13] A.FehmandE.Paran.KleinapproximationandHilbertianfields.J. reine angew. Math.676:213–225,2013.
+[FZ07] A. Ferretti and U. Zannier. Equations in the Hadamard ring of rational functions. Annali Scuola Normale
+Superiore Cl. Sci. (5)6(3):457–475,2007.
+[FJ74] G. Frey and M. Jarden. Approximation theory and the rank of abelian varieties over large algebraic fields.
+Proc. London Math. Soc.s3-28:112–128,1974.
+[Fri74] M.Fried.OnHilbert’sirreducibilitytheorem.J. Number Theory6(3):211–231,1974.
+[FH20] S.FriedandD.Haran.Θ-Hilbertianity.J. Algebra555:36–51,2020.
+[FHV94] M. D. Fried, D. Haran and H. V¨olklein. Real Hilbertianity and the field of totally real numbers. In: Childress,
+Jones(eds.),ArithmeticGeometry,Contemp. Math.174,pp.1–34,1994.
+[FJ08] M.D.FriedandM.Jarden.Field Arithmetic.ThirdEdition.Springer,2008.
+[GP24] W.GajdaandS.Petersen.Finitenesspropertiesoftorsionfieldsofabelianvarieties.arXiv:2401.05805[math.NT]
+[GH22] D. Gvirtz-Chen and Z. Huang. Rational curves and the Hilbert Property on Jacobian Kummer varieties. To
+appearinAlgebra Number Theory.arXiv:2205.04364[math.NT]
+[GM23] D.Gvirtz-ChenandG.Mezzedimi.AHilbertirreducibilitytheoremforEnriquessurfaces.Trans. Amer. Math.
+Soc.376(6):3867–3890,2023.
+[GM24] D.Gvirtz-ChenandG.Mezzedimi.Non-thinrationalpointsforellipticK3surfaces.arXiv:2404.06844[math.AG]
+[Har99] D.Haran.Hilbertianfieldsunderseparablealgebraicextensions.Invent. Math.137(1):113–126,1999.
+[Har77] R.Hartshorne.AlgebraicGeometry.Springer,1977.
+[HW16] Y. Harpaz and O. Wittenberg. On the fibration method for zero-cycles and rational points. Ann. of Math. (2)
+183(1):229–295,2016.
+[HW20] Y. Harpaz and O. Wittenberg. Z´ero-cycles sur les espaces homog`enes et probl`eme de Galois inverse. J. Amer.
+Math. Soc.33(3):775–805,2020.
+[HT00] B.HassettandY.Tschinkel.Abelianfibrationsandrationalpointsonsymmetricproducts.Internat. J. Math.
+11(9):1163-1176,2000.
+[HT01] B. Hassett and Y. Tschinkel. Density of integral points on algebraic varieties. In: Rational points on algebraic
+varieties,volume199ofProgr.Math.,pages169-197.Birkh¨auser,2001.
+[Hil92] D.Hilbert.UeberdieIrreducibilit¨atganzerrationalerFunctionenmitganzzahligenCoefficienten.J.reineangew.
+Math.110:104–129,1892.
+[Isk80] V.A.Iskovskih.Minimalmodelsofrationalsurfacesoverarbitraryfields.Math. USSR Izv.14(1),1980.
+[Jar10] M.Jarden.Diamondsintorsionofabelianvarieties.J. Inst. Math. Jussieu9(3):477–480,2010.
+[Jar11] M.Jarden.Algebraic patching.Springer,2011.
+[Jav21] A.Javanpeykar.Rationalpointsandramifiedcoversofproductsoftwoellipticcurves.Acta Arith.198(3):275–
+287,2021.
+[Jav22] A.Javanpeykar.Hilbertirreducibilityforvarietieswithaneftangentbundle.arXiv:2204.12828[math.AG]
+[Jav25] A. Javanpeykar. Hilbert irreducibility for abelian varieties over function fields of characteristic zero.
+arXiv:2507.21468[math.AG]
+[Kaw81] Y.Kawamata.Characterizationofabelianvarieties.Compos. Math.43(2):253-276,1981.
+[Kol96] J.Koll´ar.Rational curves on algebraic varieties.Springer,1996.
+[Kuy70] W.Kuyk.Extensionsdecorpshilbertiens.J. Algebra14:112–124,1970.
+[KP23] A. G. Kuznetsov and Y. G. Prokhorov. On higher-dimensional del Pezzo varieties. Izv. Ross. Akad. Nauk Ser.
+Mat.87(3):75–148,2023;reprintedinIzv.Math.87(3):488–561,2023.
+[Lan62] S.Lang.Diophantine Geometry.JohnWileyandSons,1962.
+[Lan83] S.Lang.Fundamentals of diophantine geometry.Springer,1983.
+[Lan86] S.Lang.HyperbolicandDiophantineanalysis.Bull. Amer. Math. Soc.14(2):159-205,1986.
+[Lan02] S.Lang.Algebra.Thirdedition.Springer,2002.
+[Len74] H.W.Lenstra,Jr.Rationalfunctionsinvariantunderafiniteabeliangroup.Invent. Math.25:299–325,1974.
+[Lie13] C. Liedtke. Algebraic surfaces in positive characteristic. In: Bogomolov, Hassett, Tschinkel (eds), Birational
+Geometry, Rational Curves, and Arithmetic.Springer,2013.
+[Liu22] F.Liu.OnHilbert’sirreducibilitytheoremforlinearalgebraicgroups.Ann. Sc. Norm. Super. Pisa Cl. Sci. (5)
+23:1054–1089,2022.
+[LS22] D. Loughran and C. Salgado. Rank jumps on elliptic surfaces and the Hilbert property. Ann. Inst. Fourier
+(Grenoble)72(2):617–638,2022.
+[Lug22] C.Luger.TheHilbertpropertyforarithmeticschemes.Acta Arith.206(2):115–126,2022.
+19
+
+[PAGE 20]
+[Lug24a] C.Luger.Productsofvarietieswithmanyintegralpoints.arXiv:2401.05203[math.AG]
+[Lug24b] C.Luger.AmixedfibrationtheoremforHilbertirreducibilityonnon-propervarieties.ToappearinArch.Math.
+(Basel).arXiv:2410.13741[math.AG]
+[Lug24c] C. Luger. Hilbert irreducibility for integral points on punctured linear algebraic groups. arXiv:2410.13403
+[math.AG]
+[Man86] Yu. I. Manin. Cubic Forms. Algebra, Geometry, Arithmetic. North-Holland Mathematical Library. Second edi-
+tion.Elsevier,1986.
+[MM18] G.MalleandB.H.Matzat.Inverse Galois Theory.Secondedition.Springer,2018.
+[Mat68] A.Mattuck.Thefieldofmultisymmetricfunctions.Proc. Amer. Math. Soc.19:764–765,1968.
+[Mor79] S.Mori.Projectivemanifoldswithampletangentbundles.Ann. of Math.110:593–606,1979.
+[NS24] M. Nakahara and S. Streeter. Weak approximation and the Hilbert property for Campana points. Michigan
+Math. J.74(2):227–252,2024.
+[N´er54] A. N´eron. Propri´et´es arithm´etiques de certaines familles de courbes alg´ebriques. Proc. Int. Cong. Amsterdam
+1954,vol.III,139–154.
+[Noe18] E.Noether.GleichungenmitvorgeschriebenerGruppe.Math. Ann.78:221–229,1918.
+[PS24] M.ParedesandR.Sasyk.EffectiveHilbert’sirreducibilitytheoremforglobalfields.IsraelJ.Math.261:851–877,
+2024.
+[Pet06] S.Petersen.OnaQuestionofFreyandJardenabouttherankofabelianvarieties.J.NumberTheory120(2):287–
+302,2006.
+[Pet25] S.Petersen.FibrationtheoremsforvarietieswiththeweakHilbertproperty.arXiv:2510.24479[math.AG],2025.
+[Poo17] B.Poonen.RationalPointsonVarieties.AmericanMathematicalSociety,2017.
+[Poo10] B.Poonen.Multivariablepolynomialinjectionsonrationalnumbers.Acta Arith.145(2):123–127,2010.
+[Pop96] F.Pop.Embeddingproblemsoverlargefields.Ann. of Math.144(1):1–34,1996.
+[Roq75] P. Roquette. Nonstandard aspects of Hilbert’s irreducibility theorem. In: Saracino, Weispfenning (eds): Model
+TheoryandAlgebra.LectureNotesinMathematics,vol498.Springer,1975.
+[SS91] P. Salberger and A. N. Skorobogatov. Weak approximation for surfaces defined by two quadratic forms. Duke
+Math. J.63(2):517–536,1991.
+[San81] J.-J. Sansuc. Groupe de Brauer et arithm´etique des groupes alg´ebriques lin´eaires sur un corps de nombres. J.
+reine angew. Math.327:12–80,1981.
+[Sch65] A.Schinzel.OnHilbert’sIrreducibilityTheorem.Annales Polonici Mathematici16:333–340,1965.
+[SZ95] A.SchinzelandU.Zannier.TheleastadmissiblevalueoftheparameterinHilbert’sIrreducibilityTheorem.Acta
+Arith.69(3):293–302,1995.
+[Ser08] J.-P.Serre.Topics in Galois theory.Secondedition.Springer,2008.
+[Ser97] J.-P.Serre.Lectures on the Mordell–Weil theorem.Thirdedition.Vieweg,1997.
+[Sil83] J. H. Silverman. Heights and the specialization map for families of abelian varieties. J. reine angew. Math.
+342:197–211,1983.
+[Sil09] J.H.Silverman.The Arithmetic of Elliptic Curves.2ndedition,Springer,2009.
+[SZ08] A.N.SkorobogatovandY.Zarhin.AfinitenesstheoremfortheBrauergroupofabelianvarietiesandK3surfaces.
+J. Algebraic Geom.17:481–502,2008.
+[Str21] S.Streeter.HilbertpropertyfordoubleconicbundlesanddelPezzovarieties.Math.ResearchLetters28(1):271–
+283,2021.
+[Swa69] R.G.Swan.InvariantrationalfunctionsandaproblemofSteenrod.Invent. Math.7:148–158,1969.
+[SD01] P.Swinnerton-Dyer.WeakapproximationandR-equivalenceoncubicsurfaces.InPeyre, E.andTschinkel, Y.,
+editors,Rational Points on Algebraic Varieties,pages357–404.Birkha¨userBasel.
+[Tho13] C.Thornhill.AbelianvarietiesandGaloisextensionsofHilbertianfields.J. Inst. Math. Jussieu12(2):237–247,
+2013.
+[VGR18] M.B.Villarino,W.GasarchandK.W.Regan.Hilbert’sproofofhisirreducibilitytheorem.Amer.Math.Monthly
+125(6):513–530,2018.
+[Voj15] P. Vojta. A Lang exceptional set for integral points. In: Ochiai, Mabuchi, Maeda, Noguchi, Weinstein (eds)
+Geometry and Analysis on Manifolds.ProgressinMathematics,vol308.Birkh¨auser,2015.
+[V¨ol96] H.V¨olklein.Groups as Galois groups. An Introduction.CambridgeUniversityPress,1996.
+[Wei82] R.Weissauer.DerHilbertscheIrreduzibilita¨tssatz.J. reine angew. Math.334:203–220,1982.
+[Wit18] O.Wittenberg.Rationalpointsandzero-cyclesonrationallyconnectedvarietiesovernumberfields.In: Algebraic
+geometry: Salt Lake City 2015, volume 97.2 of Proc. Sympos. Pure Math., pages 597-635. Amer. Math. Soc.,
+Providence,RI,2018.
+[Zan98] U. Zannier. On the number of times a root of f(n,x)=0 generates a field containing a given number field. J.
+Number Theory72(1):1–12,1998.
+[Zan10] U.Zannier.Hilbertirreducibilityabovealgebraicgroups.Duke Math. J.153(2):397–425,2010.
+[Zyw10] D.Zywina.Hilbert’sirreducibilitytheoremandthelargersieve.arXiv:1011.6465[math.NT],2010.
+20

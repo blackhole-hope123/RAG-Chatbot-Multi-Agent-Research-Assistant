@@ -1,0 +1,1822 @@
+[PAGE 1]
+The Boundary Dehn Twist on a Punctured Connected Sum of
+Two K3 Surfaces is Nontrivial in the Smooth Mapping Class
+Group
+Scotty Tilton
+November 24, 2025
+Abstract
+WeprovethattheboundaryDehntwistonK3#K3\B4isnontrivialinthesmoothmapping
+class group, providing another example of an exotic diffeomorphism on a simply-connected
+spin four-manifold. We do so by finding an algebraic criterion which must be satisfied if the
+two maps are smoothly isotopic. The main tools involved are the Pin(2)-equivariant families
+Bauer-Furutainvariant, equivarianttopologicalK-theory, andtheAtiyah-Hirzebruchspectral
+sequencetoshowthisalgebraiccriterioncannotbesatisfied,andthisestablishestheresult. As
+acorollary,wefindanysmoothbundleK3#K3(cid:44)→E↓S2 hasw (TvE)=0,soE isspin.
+2
+1 Introduction
+Given a (smooth) manifold X, one can try to understand its (smooth) mapping class group. The
+continuousmappingclassgroupis
+MCGtop(X):=π (Homeo(X),id)orMCG top (X,∂X):=π (Homeo (X,∂X),id)
+0 ∂ 0 ∂
+andsmoothlyitis
+MCGsmth(X):=π (Diff(X),id)orMCGsmth(X,∂X):=π (Diff (X,∂X),id).
+0 ∂ 0 ∂
+Here,Homeo andDiff denotethosehomeomorphismsanddiffeomorphismswhicharetheiden-
+∂ ∂
+tityinaneighborhoodoftheboundary. ThetopologyonHomeo(X)isthecompactopentopology,
+andthetopologyofDiff(X)istheC ∞ topology.
+Therelationshipsbetweendifferentmappingclassgroupscanchangeasthedimensionofthe
+manifoldchanges. Forexample,indimensions1-3,thehomeomorphism,diffeomorphismgroup,
+and the piecewise linear group are equivalent. This begins to change in dimension 4, with some
+topological manifolds, such as Freedman’s E -manifold, not admitting a smooth structure at all.
+8
+TheKirby-SiebenmaninvariantisanobstructiontoliftingatopologicalstructuretoaPLstructure
+in dimension ≥ 5. An overarching goal is to understand these groups and their relationships
+between one another. Our focus in this paper is on understanding a specific difference between
+the continuous and smooth mapping class groups of the simply-connected spin four-manifold
+K3#K3\B4.
+A key ingredient is Quinn’s theorem and some analogues which provide a relatively easy cri-
+terion to check whether a homeomorphism is continuously isotopic to the identity. Let X be a
+closed, simply-connected four-manifold. The theorem states: If ϕ :X →X is a homeomorphism
+1
+5202
+voN
+02
+]TA.htam[
+1v40861.1152:viXra
+
+[PAGE 2]
+which induces the identity on homology, then ϕ is in the identity component of Homeo(X) [33].
+Orson-Powell [32, Thm. E] and Krannich-Kupers [21, Lem. 2] generalized this result to simply-
+connectedmanifoldswithboundary. TheboundaryDehntwistδ,describedinSection2.1,issuch
+ahomeomorphism.
+Now, if some diffeomorphism h is topologically isotopic to the identity, can we determine
+whetheritissmoothlyisotopictotheidentity? Ifitisnot,wecallthediffeomorphismhanexotic
+diffeomorphism. Another way to express those exotic diffeomorphisms is to determine whether
+[h]isanontrivialelementin
+(cid:32) (cid:33)
+ker MCGsmth(X)→MCGtop(X) .
+The first known example of an exotic diffeomorphism was found by Ruberman in [35] using
+Donaldson-type invariants. Since then, several authors have discovered other exotic diffeomor-
+phisms, such as the boundary Dehn twist on K3\B4 by [5, 22], the boundary Dehn twist on
+S2×S2#K3\B4 [28],andtheboundaryDehntwistonsomeirreduciblefour-manifoldsin[6]. Re-
+cently,someauthorsfoundexoticdiffeomorphismswhichsurvivedmultiplestabilizationsin[17].
+Other authors studying phenomena in this realm include, but are not limited to, [16], [19], and
+[20].
+OnecangeneralizetheboundaryDehntwist,andthesegeneralizationsarethestudyofmany
+other authors. One common theme among these results and research directions is using invari-
+ants derived from the Seiberg-Witten map, namely the (equivariant) Bauer-Furuta invariant and
+familiesversionsofit.
+Remark 1.1. Something to note is that for non-spin four-manifolds, the boundary Dehn twist is
+trivial,i.e.,notexotic[32,Cor. A.5]. Thisiswhywefocusonspinmanifolds,sincethesemanifolds
+couldhaveexoticboundaryDehntwists.
+1.1 MainTheoremandOutlineofProof
+Our main tool is the families version of the Pin(2)-equivariant Bauer-Furuta invariant which re-
+quires tools from equivariant stable homotopy theory. This paper records the following result in
+smoothtopology.
+Theorem1.2. TheboundaryDehntwistisanexoticdiffeomorphismofK3#K3\B4.
+This is proved by contradiction. Using the generalized theorem of Quinn, we know that δ,id
+are topologically isotopic. Suppose there is in fact a smooth isotopy between the identity and
+the boundary Dehn twist. If this were true, we show the families Bauer-Furuta invariant for the
+product family with the product spin structure is equal to the invariant for the product family
+withthetwistedspinstructure. Withthishypotheticalfact,weareabletodefineaSeiberg-Witten-
+likemapbetweenHilbertbundlesoverS2byusingthestablehomotopybetweenthefamilyBauer-
+Furutainvariantsofthetwospinfamiliesovertheproductspinstructure. Wethenobservecofiber
+sequences of the spaces involved and our hypothetical Bauer-Furuta-type map, and we apply
+C -equivariant K-theory. This enforces an algebraic requirement which would be satisfied by
+2
+such a bundle and bundle maps. We then show such an algebraic condition cannot be satisfied
+by explicitly calculating the K -groups of the spaces involved. Therefore, such a bundle map
+C
+2
+cannotexist,andhenceourhypotheticalisotopycannotexist,provingtheDehntwistisexotic. A
+corollaryofthisresultisthefollowing.
+Corollary1.3. AsmoothfiberbundleK3#K3(cid:44)→E↓S2 musthavew (TvE)=0. Equivalently,forany
+2
+smoothfiberbundleX (cid:44)→E↓S2,thetotalspaceE isspin.
+2
+
+[PAGE 3]
+1.2 FutureDirections
+Since there has been study of K3 in [5, 22], K3#S2×S2 in [28], and now K3#K3 in this paper,
+the next natural simply-connected, spin four-manifold to study is the elliptic surface E(4), dif-
+feomorphicto K3#K3#S2×S2 bythe propertieslaidout by[14, Prop. 3.1.11]combined withthe
+classification of simply-connected four-manifolds by [11]. A construction of the elliptic mani-
+folds can be found in [14, §3.1,§7.3]. Note that K3 is diffeomorphic to E(2), and the even elliptic
+surfacesE(2n)areallspin,wheretheoddellipticsurfacesarenot.
+The main theorem of this paper and former results leads us to ask: is the Dehn twist isotopic
+totheidentityafterasinglestabilizationonapuncturedK3#K3?Isitexoticonotherevenelliptic
+surfaces? Lin’s result was the first instance of an exotic diffeomorphism surviving a single stabi-
+lization,andtherecentresultofKang-Park-Taniguchi[17]showedthatanexoticdiffeomorphism
+cansurvivetwostabilizations.
+The key difference between E(4) and these other examples is in their intersection form. If we
+choose to follow the K-theoretic route, there is a good indication that we will have to work with
+KO-theory in some cases. A table is provided with certain spin four-manifolds, their intersection
+forms,thePin(2)-equivariantstablehomotopygroupcorrespondingtotheBauer-Furutainvariant,
+andwhetherK-theoryorKO-theorywouldmakemoresense.
+ThisisbecauseS2nR(cid:101) (cid:27)SnC(cid:101)
+isacom-
+plexrepresentationsphere,whereasS(2n+1)R(cid:101)
+isnot. Inotherwords,therepresentationsinvolved,
+when viewed as complex Pin(2)-representations, work well in K-theory, whereas representations
+whichmustbewitnessedasrealPin(2)-representationsalignthemselvesbetterwithKO-theoretic
+methods.
+Manifold IntersectionForm HomotopyGroup “K”-theory
+(cid:16) (cid:17)
+K3 2E ⊕3 0 1 π Pin(2) (S3R(cid:101)) KO
+8 1 0 H
+(cid:16) (cid:17)
+K3#S2×S2 2E ⊕4 0 1 π Pin(2) (S4R(cid:101)) K
+8 1 0 H
+(cid:16) (cid:17)
+K3#K3 4E ⊕6 0 1 π Pin(2) (S6R(cid:101)) K
+8 1 0 2H
+(cid:16) (cid:17)
+K3#K3#S2×S2 4E ⊕7 0 1 π Pin(2) (S7R(cid:101)) KO
+8 1 0 2H
+An interesting avenue would be to apply the methods of this paper to some of the prior results
+findalternativemethodsofproofandperhapsageneralization.
+Morequestionsabouttheseexoticphenomenainclude:
+• Howmanystabilizationsareenoughtoremoveexotica?
+• Whatisthestructureofπ (Diff(X))fordifferentkandX? Someauthorshavebeenexploring
+k
+thisavenue,suchasin[4].
+• What information can we determine about π (Diff(X))? For k = 0, the abelianization is
+k
+congruent to H (BDiff(X)), and it has been found that for some manifolds, this group is
+1
+infiniteranksuchasin[3,18].
+1.3 OutlineofPaper
+Thepaperisorganizedasfollows.
+In §2, we discuss the important background material and topological spaces involved in the
+proof. This section is more general than the later sections. Specifically, we discuss Dehn twists,
+the Seiberg-Witten map, the Bauer-Furuta invariant, the families Bauer-Furuta invariant, their
+3
+
+[PAGE 4]
+equivariance,andfinally,wecoversomeimportantconstructionsusedinthepaperandimportant
+actionsofPin(2)onsomebasicspaces.
+In§3,webringinthespacesthatarethefocusofthepaper,somefactsaboutthesespaces,and
+statethekeyhypothesisneededintheproofbycontradiction.
+In , we explicitly describe the family Bauer-Furuta invariants for two mapping tori. We then
+construct a map between bundles over S2, and break down the spaces involved into cofiber se-
+quences and a commuting diagram. After applying K-theory to the diagram, we inherit an alge-
+braic criterion to check. This section ends with a desuspension result, allowing us to work with
+simplerspacesinourcalculations. WeproceedtocalculatetheK-theoryofkeyspacesinvolvedin
+thecommutativediagram.
+In§5weprovethemainresultbyfindingacontradictionbasedonourinitialfaultyhypothesis,
+statedattheendof§3. WealsofindaresultonthesecondStiefel-Whitneyclassoffamiliesofspin
+four-manifoldsoverS2.
+1.4 Notation
+• H=C⊕Cj.
+• R(cid:101) isRwiththePin(2)-actiongeneratedbyeiθ (cid:55)→idandj (cid:55)→−id.
+• C(cid:101) isCwiththePin(2)-actiongeneratedbyeiθ (cid:55)→idandj (cid:55)→−id.
+• C(cid:103)Pn denotesCPn withtheleftactionofC givenby
+2
+[α :β :···α :β ](cid:55)→[−β :α ···−β :α ].
+0 0 n n 0 0 n n
+• ForGagroupandY aleft(orright)G-space,wedenotethequotientontheleft(orright)by
+G\Y (orY
+/G
+).
+• We may abuse notation and write R(cid:101) and C(cid:101) as the signed C
+2
+-representations, σR and σC, as
+well.
+• WeletR(G)andRO(G)denotethecomplexandrealrepresentationrings, respectively, ofG
+representations.
+• IfV isavectorspace,S(V):={v∈V |∥v∥=1}.
+• SV denotestheone-pointcompactificationofV.
+• ForabasedspaceY,wewriteΣVY :=SV ∧Y.
+• ForavectorspaceV,weuseV
+⊕n
+todenoteiterateddirectsumntimesandsimilarnotation
+for⊗,∧,etcetera.
+• nV :=V
+⊕n.
+• WedenotethetrivialvectorbundleoverabaseBwithfiberV asV :=V ×B.
+• If Y is a topological space which is not a vector space, S(Y) denotes the unreduced suspen-
+sionofY.
+• Y denotesY ⊔{∗}asabasedspacewithbasepoint∗.
++
+4
+
+[PAGE 5]
+• WhenY isaCW-complex,Y(k) denotesthek-skeletonofY.
+• IfX isasimply-connectedsmoothfour-manifold,X ◦ :=X\B4.
+◦ ◦ ◦
+• δ denotestheboundaryDehntwistonX ,unlessthespaceX isclearfromcontext.
+X
+• TheCliffordalgebraCl(n)isthequotientofthetensoralgebraT(Rn):= (cid:76)∞ (Rn) ⊗k bythe
+k=0
+two-sidedidealgeneratedbyv⊗v+∥v∥2 forv∈Rn.
+• Cl(n)denotesthecomplexifiedCliffordalgebraCl(n)⊗ R C.
+• πs :=colim π (Sk),then-thstablehomotopygroupofspheres.
+n k n+k
+• Let U be a complete Grothendieck universe of G-representations. We denote stable homo-
+topyclassesofmapsbetweenbasedG-spacesY,Z as{X,Y}G :=colim[ΣVY,ΣVZ]G.
+V⊂U
+fin.dim.
+(cid:110) (cid:111)G
+• For a representation spheres SV, we will write πG(Y) := SV,Y , the G-equivariant stable
+V
+homotopygroupofY.
+1.5 Acknowledgements
+I would like to acknowledge my coadvisors, Zhouli Xu (UCLA) and Jianfeng Lin (Tsinghua Uni-
+versity), for their patience and assistance with the background theory and the opportunities for
+collaborationtheyintroducedmeto. IamindebtedtoDanIsaksen,whoseeCHTgraduatestudent
+fellowshipallowedmethetimeandresourcestolearnandresearchsuccessfully. Iamgratefulto
+theUniversityofCalifornia, SanDiegoformytimeasaPh.D.studentin“America’sFinestCity.”
+Iamextremelygratefultomyfriends,family,andpartner,Martha,fortheirpatienceandsupport
+throughouttheyears. ThisprojectwaspartiallysupportedbyNSFGrant2135884.
+2 Background
+2.1 DehnTwists
+Givenanorientedn-manifoldM
+andanembeddedSn−1(cid:44)→M,wecandefineaDehntwistasfol-
+lows. Pickaloopγ ∈π (SO(n),id)andtrivializeaclosedtubularneighborhoodoftheembedded
+1
+Sn−1,
+D(νSn−1)(cid:27)[0,1]×Sn−1.
+Ifweapplythemap
+δ :
+I×Sn−1 I×Sn−1
+γ
+(t,x) (t,γ(ρ(t))·x)
+toD(ν(Sn−1))andtheidentityelsewhereonM,thisisageneralversionofaboundaryDehntwist.
+Hereρ(t):I →I isamonotonicallyincreasingsmoothfunctionwhichis0inaneighborhoodof0
+and 1 in a neighborhood of 1. This construction matches many of the usual definitions we have
+forDehntwists. Inthispaper,wefocusondimensionn=4.
+5
+
+[PAGE 6]
+Remark 2.1. There are several other Dehn twists. An example comes from an embedding of S1
+into a manifold of codimension greater than one. Take a knot, S1 (cid:44)→ S3 for example, and then,
+since the tubular neighborhood is S1×D2, we use the S1 coordinate to rotate the D2 coordinate
+byanelementofSO(2).
+AnotherexampleistheDehn-SeideltwistonT ∗ S2,whichhasa180 ◦ twistonthezerosection
+andistheidentityfarawayfromthezerosection.
+Thelastexamplewementionisadifferentsortwhichcomesfrommanifoldswithboundaries
+thathaveanaturalS1-action,suchasafour-manifoldwhoseboundaryisaMilnorfibration.
+To be explicit, in this paper, the Dehn twist along the boundary of a four-manifold (X,∂X)
+with ∂X (cid:27) S3, is the diffeomorphism δ: X → X which is the identity near the boundary and on
+theinteriorofthemanifold,andinacollarneighborhood,N,ismodeledon
+δ ′ : S3×I S3×I
+((z,w),t) ((e2πiρ(t)z,w),t)
+whereρ(t): I →I isamonotonicallyincreasingsmoothfunctionwhichis0inaneighborhoodof
+0and1inaneighborhoodof1. AcartoonschematicfortheDehntwistcanbefoundinfigure2.1.
+X ∂X
+N
+Figure1: Cartoonfor(X,∂X)withcollarneighborhoodN. ThesupportoftheDehntwistcontains
+aredlinegivinganindicationofwherethediffeomorphismisnottheidentity.
+Remark2.2. OnemayaskwhytheboundaryDehntwistisshowingupinMCGsmth(X,∂X). This
+∂
+isbasedonsomehomotopycalculationsofembeddingsofsubmanifoldsintoX.
+LetΣ(cid:44)→Xbeasmoothembeddingofasubmanifold. ThereisafibrationDiff(X)→Emb(νΣ,X)
+between diffeomorphisms on X to embeddings of the normal bundle of Σ into X with homotopy
+fiberDiff (X\νΣ).
+∂
+One example is when we take Σ to be a point and we take X to be a simply-connected, spin
+four-manifold. For any embedding of ∗ (cid:44)→ X, we find Emb(ν∗,X) ≃ Fr(X) and π (Fr(X),θ) (cid:27) Z/2
+1
+forsomechosenbasepointθ intheframebundleofX.
+Fromthehomotopyfibrationsequence,weobtainalongexactsequenceinhomotopygroups
+···→π (Diff(X),id)→π (Fr(X),θ)→π (Diff (X\B4),id)→···.
+1 1 0 ∂
+Theimageofthenontrivialloop1∈π (Fr(X),θ)istheboundaryDehntwistonX\B4. Thisiswhere
+1
+the boundary Dehn twist arises in the mapping class group. Its relationship to our problem can
+bereadaboutin[22,§2]and[5].
+6
+
+[PAGE 7]
+2.2 Seiberg-WittentofamilyBauer-Furuta
+2.2.1 Seiberg-WittenMap
+We collect several results and observations from Morgan’s book [31, Ch 2,3], though we would
+alsoliketopointoutthegreatexpositioninFushida-Hardy’scoursenotesfromManolescu’sfour-
+manifoldcourseatStanford[13,Ch3,4].
+Let (X,s) be a simply-connected spin four-manifold with spinc structure s obtained from the
+spin structure on X and a spin-invariant metric g. Since Spinc(n)=Spin(n)× {±1}U(1), we replace
+allthefibersofthespinstructurewithSpinc(4)togetthespinc structure,s,onX.
+Let S := s× Spin(4) C4. It is worth noting that Cl(4) is isomorphic to Mat 4×4 (C) as C-algebras.
+Identifying Spin(4) as the subgroup Spin(4)× {±1} {±1} ⊂ Spinc(4), leads to an action of Spin(4) on
+C4. ThisactionyieldsanirreduciblecomplexrepresentationwhichextendstoCl(4). Set
+ωC:=−e
+1
+e
+2
+e
+3
+e
+4
+∈Spinc(4).
+Observe that ωC ∈ Spinc(4) and ω
+C
+2 = 1. This means that the action of ωC on Cl(4) has positive
+±
+andnegativeeigenspaces. LetS denotethesubbundlesofS definedbythepositiveandnegative
+actionofωC.
+Now, we can work to define the Seiberg-Witten map, first developed in [38, 39]. Let A be a
+1-formonX valuedinu(1)=iR. Let
+γ: TX →Hom(S+,S − )⊂End(S)
+denotetheinducedCliffordmultiplicationwhichworksasonewouldexpectfiberwise: atangent
+vector Clifford multiplies a positive spinor, transforming the spinor into a negative spinor. ∇ is
+A
+definedtobeaunitaryconnectionsuchthat,foranyv∈Γ(TX)ands∈Γ(S)
+∇ (γ(v)s)=γ(v)∇ (s)+γ(∇ v)s
+A A LC
+where ∇ is the Levi-Civita connection for (X,s,g). Let F = ∇ ◦∇ denote the curvature of
+LC A A A
+the spinc connection ∇ , and F+ denote the self-dual part of the curvature. Let (−) denote the
+A A 0
+tracelesspartofanoperator. Wetakethetracelesspart,since,onavectorbundleE,
+End(E)(cid:27)ε⊕End (E).
+0
+This is because the identity map on fibers defines a nowhere vanishing global section of End(E),
+allowingustopeeloffacopyofε. Let∂/ denotetheDiracoperator,twistedbyA,givenby
+A
+Γ(S)− ∇ −→A Γ(T ∗ X⊗S)−→ ∼ Γ(TX⊗S)−→ γ Γ(S).
+The Dirac operator can be thought of as a “square root of the Laplacian” which works for spin
+manifolds. Inthearbitrarycase,itmayhavesomeextracurvaturetermswhen“squared,”butthis
+difference is explained by the Lichnerowicz-Weitzenbo¨ck formula, discovered in [27], which can
+bereadaboutincoursenotes[13]andthebook[25].
+Letσ denoteasectionofthepositivespinorbundle. ThisgivesusenoughtowritetheSeiberg-
+Wittenmapdown:
+SW: Γ(S+)⊕Ω1(X;iR) Γ(S − )⊕Ω2(X;iR)
++
+(σ,A) (∂/ σ,F+−γ −1(σ ⊗σ ∗ ) ).
+A A 0
+7
+
+[PAGE 8]
+TheSeiberg-Wittenequationsarewhatwegetwhenwetrytofindthezerosofthismap,
+∂/ σ =0, F+=γ −1(σ ⊗σ ∗ ) .
+A A 0
+Before taking completions, this situation is analytically difficult. Therefore, we take the L2-
+k
+Sobolev completion of our source and the L2 -Sobolev completion of our target. This leads to
+k−1
+more manageable analysis and nice properties of the zeros of this new map S(cid:100)W between the
+Sobolevcompletions.
+In our situation, X is a spin manifold, soS(cid:100)W is Pin(2)-equivariant. We now set some notation
+forthesourceandtargetspaces. Let
+(cid:16) (cid:17) (cid:16) (cid:17)
+W+:= Γ(S+)⊕Ω1(X;iR) (cid:98) , W− := Γ(S − )⊕Ω2(X;iR) (cid:98)
+L2
+k
++ L2
+k−1
+ThesePin(2)-Hilbertspacescanbesplitas
+V+:=(Γ(S+))(cid:98) V− :=(Γ(S − ))(cid:98)
+L2
+k
+L2
+k−1
+(cid:16) (cid:17) (cid:16) (cid:17)
+U+:= Ω1(X;iR) (cid:98) U− := Ω2(X;iR) (cid:98) .
+L2
+k
++ L2
+k−1
+V± arequaternionicHilbertspaces,endowedwithanaturalactionbyPin(2)⊂Cl(2)(cid:27)Hthrough
+left and right multiplication.
+U±
+are real Hilbert spaces, with left and right Pin(2) actions given
+byeiθ·u=u andj·u=−u.
+The Seiberg-Witten map is a compact Fredholm operator. That is, S(cid:100)W can be decomposed as
+S(cid:100)W=ℓ+cwhereℓisFredholmandciscompact. Fredholmmeansℓhasfinite-dimensionalkernel
+andcokernel,andcompactmeanstheimageofanyboundedsubsetunderc isprecompact.
+2.2.2 Bauer-FurutaInvariant
+In their paper, [8] and, subsequently, [7], Bauer and Furuta use properties of this map, S(cid:100)W, to
+defineastablemapbetweenspheres. Weoutlinethisprocesshere.
+First,wesetacompletePin(2)-equivariantGrothendieckuniverseUwhichcontains,asasub-
+space,theconcretePin(2)-representation
+(cid:77) (cid:77) (cid:77)
+U′ := R⊕ R(cid:101)⊕ H.
+∞ ∞ ∞
+WedenotePin(2)-equivarianthomotopyclassesofmapsbetweenbased,leftPin(2)-spacesX,Y as
+[X,Y]Pin(2). Wedenotethestablehomotopyclassesofmapsbetweenbased,leftPin(2)-spacesX,Y
+as{X,Y}Pin(2). Weproducethisobjectasthecolimitoverfinite-dimensionalsubspacesofU,
+{X,Y}Pin(2):=colim[SV ∧X,SV ∧Y] Pin(2).
+V⊂U
+fin.dim.
+Inourcase,theincompleteuniverseU′ willsufficebecauseourPin(2)-CWcomplexeshaveisotropy
+groups Pin(2),S1, or e [28, pg. 5]. In the case where X = SU and Y = SW for some finite-
+dimensionalPin(2)-representationsU,W,weuseanyoftheequivalentnotationstodenotestable
+homotopyclassesofmaps,
+π Pin(2) (S0)=π Pin(2) (SW)=
+(cid:110)
+SU,SW
+(cid:111)Pin(2)
+.
+U−W U
+8
+
+[PAGE 9]
+With notation settled, we can begin to define the Bauer-Furuta invariant. Let W − ⊂ W− be a
+finite-dimensional subspace transverse to the image of ℓ. Set W+ := ℓ −1(W − ). Be sure to choose
+W
+−
+suchthatW
+−(cid:27)xH⊕yR(cid:101)
+forsomenaturalnumbersx,y. Withthesefinite-dimensionalvector
+spaces,wecandefinetheapproximatedSeiberg-Wittenmap,whichwedenote
+SW≈ ≡ℓ+proj c: W+→W − .
+2
+± ± ±
+WealsosetV tobethosesubspacesofW whicharequaternionicandU tobethosesubspaces
+isomorphictofinitelymanysummandsofR(cid:101).
+Now, by compactness of c and linearity of f, there exists R,ε > 0 such that S(cid:100)W
+−1
+(B (0)) ⊂
+ε
+B (0). One can even ensure that S(cid:100)W(∂B )⊂W −\B (0). With this in hand, we’re able to define
+R R+1 ε
+a map SW+ ≈: B
+R+1
+(0)/∂B
+R+1
+(0) → W − /W −\B
+ε
+(0). Recognizing the source and target as the one-
+pointcompactificationsofspheres,weseethemap
+SW+ ≈: SW+ →SW− .
+−
+Onecanshowthatthechoicesmadeearlier,suchasthesubspaceW andthelengthsR,ε,are
+independent of the Pin(2)-stable homotopy class of map realized by SW+ ≈. Therefore, the Bauer-
+Furutainvariantisawell-definedinvariant
+BF Pin(2)(X,s):=[SW+ ≈]∈π
+W
+Pin
++
+(2) (SW− ).
+ItisatheoremofFuruta[12,Theorem4.2],thatifasimply-connectedfour-manifoldhasintersec-
+(cid:16) (cid:17)
+tionform2pE ⊕q 0 1 ,then
+8 1 0
+BF
+Pin(2)(X,s)∈π Pin(2) (SqR(cid:101))
+pH
+andfitsintoadiagramofPin(2)-spaces
+S0
+a p H a q R(cid:101) ,
+SpH
+BFPin(2)(X,s)
+SqR(cid:101)
+where a p denotes the inclusion of 0,∞ into SpV. A map which satisfies the diagram property is
+V
+known as a Furuta-Mahowald class, and the study of these maps fruitfully led to major progress
+onMatsumoto’s11/8-conjecturein[15]asstatedin[12].
+2.2.3 FamiliesBauer-FurutaInvariant
+The Bauer-Furuta invariant also has a family version, defined by Szymik and Xu [40, 42]. In
+this paper, we focus on the specific context where our family is over S1. Here, we will define
+the construction we use, but note that the general situation can be found in the aforementioned
+resources.
+Let (X,s) be a simply-connected four-manifold with spin structure s. Let (E,s ) be a smooth
+E
+fiber bundle π :E →S1 with fiber X and s a spin structure on the vertical tangent bundle of E,
+E
+TvE:=ker(Dπ),whichrestrictstosoneachfiber.
+Ourexamplecomesfromadiffeomorphismf :X →X andtakingthemappingtorusoff,
+X×[0,1]
+T := .
+f (x,0)∼(f(x),1)
+9
+
+[PAGE 10]
+f induces a map df : Fr(X) → Fr(X), which again has two lifts d(cid:102)f,d(cid:102)f τ : s → s between the spin
+τ
+structure on X. d(cid:102)f is just the product lift and d(cid:102)f is the twisted lift. This allows us to create the
+familyspinstructures,(cid:101)s
+f
+,(cid:101)sτ
+f
+definedas
+s×[0,1] s×[0,1]
+(cid:101)s f :=T d(cid:102)f = (p,0)∼(d(cid:102)f(p),1) , (cid:101)sτ f :=T d(cid:102)f τ = (p,0)∼(d(cid:102)f τ (p),1) .
+τ
+WewilldefineHilbertbundlesassociatedtod(cid:102)f,andthed(cid:102)f caseissimilar. Let
+W(cid:101) ± :=
+W±×[0,1]
+.
+(w,0)∼(d(cid:102)f∗ (w),1)
+Example 2.3. We include the example of the identity diffeomorphism for concreteness and to
+comebacktolaterintheargument. Inthiscase
+s×[0,1] s×[0,1]
+(cid:101)s id :=T d(cid:103)id = (p,0)∼(p,1) , (cid:101)sτ id :=T d(cid:103)id τ = (p,0)∼(−1·p,1) .
+This also allows us to describe how the families Seiberg-Witten map should go for each. We first
+construct the associated Hilbert bundles for each spin structure. For the family spin structures
+(cid:101)s
+id
+,(cid:101)sτ
+id
+,weset
+W(cid:101) ± :=
+W±×[0,1]
+W(cid:101) ± :=
+W±×[0,1]
+(w,0)∼(w,1) τ (w,0)∼(d(cid:103)id τ ∗(w),1)
+U±⊕V±×[0,1] U±⊕V±×[0,1]
+= , = .
+(u,v,0)∼(u,v,1) (u,v,0)∼(u,−v,1)
+=U±⊕V± =U±⊕
+V±×[0,1]
+.
+(v,0)∼(−v,0)
+Withthisinhand,wecandefineacompatiblefamiliesSeiberg-Wittenmap,
+F (cid:91) SW:W(cid:101)+→W(cid:101) − ,
+(cid:91)
+which restricts to the Seiberg-Witten map on fibers. FSW=(cid:101)ℓ+(cid:101)c where(cid:101)ℓ is a fiberwise Fredholm
+mapand(cid:101)c isafiberwisecompactoperator. ByKuiper’stheorem[24],
+W(cid:101) −(cid:27)S1×W− .
+Applyingasimilarprocessastheoneweusedabove,chooseasubbundleS1×W −⊂S1×W− such
+thatS1×W − +(cid:101)ℓ(W(cid:101)+)=S1×W− . ThiscanbedonesinceS1 isacompactbaseandwecantrivialize
+along neighborhoods and take a large enough W − to cover all fibers. Set W(cid:102)+ := (cid:101)ℓ −1(W − ). Now,
+wecanchoosesub-diskbundlesD(W(cid:102)+),D(S1×W − ). SinceF (cid:91) SWsends0sectionsto0sectionsand
+∞-sectionsto∞-sections,wecanfurtherrestrictthistotheThomspaces
+F (cid:91) SW T ≈ h :Th(W(cid:102)+)→Th(S1×W − )=S + 1∧SW− →SW− .
+Thisinvariantisaparametrizedstablehomotopyinvariant,i.e.,itisinthestablehomotopygroup
+F (cid:91) SW Pin(2) (E,s )∈ (cid:110) Th(W(cid:102)+),SW−(cid:111)Pin(2) .
+E
+The main diffeomorphism in the arguments of this paper comes from the identity diffeomor-
+phism on K3#K3\B4. From arguments in [22, 28] we can canonically, up to homotopy, trivialize
+W(cid:102)+ asS1×W+,sothemapcanbefoundin
+F
+(cid:91)
+SW
+T
+≈
+h∈ (cid:110)
+S +
+1∧SW+ ,SW−(cid:111)Pin(2)
+.
+10
+
+[PAGE 11]
+2.2.4 UsefulRelationshipsinEquivariantHomotopy
+The (families) Bauer-Furuta invariant has multiple incarnations depending on the equivariance
+oftheSeiberg-Wittenmapyouarechoosingtoinvolve. Thesearerelatedthroughtheshortexact
+sequence
+{e}→S1→Pin(2)→C →{e}.
+2
+There are restriction maps which take the (families) Bauer-Furuta map between the different
+Pin(2),S1, and non-equivariant homotopy classes of maps. In general, for left-Pin(2) spaces X,Y,
+therearemapsbetweentheirdifferentequivariantstablehomotopyclassesofmaps,encapsulated
+bytherestrictionmaps
+Res
+Pin(2) ResS1
+{X,Y}Pin(2)−−−−−S−1−→{X,Y}S1 −−−−−{→e} {X,Y}{e}
+.
+2.2.5 PropertiesoftheBauer-Furutainvariant
+The Bauer-Furuta invariant is a refinement of the Seiberg-Witten invariant, as there is a homo-
+morphism,thecharacteristichomomorphism
+(cid:26) (cid:27)Pin(2)
+t: SaH+bR ,ScR(cid:101) →Z,
+which takes the Bauer-Furuta invariant of (X,s) to the Seiberg-Witten invariant, an integer. The
+explicit description of this was written in [8], and exposition with similar notation to this paper
+canbefoundin[28,36].
+In[23,§38.2],KronheimerandMrowkaprovideaformulaforSW(K3,s)whichequals1. Since
+thereisthecharacteristichomomorphismt,thismeansthat,fromFuruta’stheorem,
+(cid:26) (cid:27)Pin(2)
+BF {1} (K3,s)∈πs =Res Pin(2) S H ,S3R(cid:101)
+1 {1}
+isnonzero,meaningthatitmustbeη.
+There is a vanishing theorem for the Seiberg-Witten invariant, stating: if X = X #X with
+0 1
+b+(X ) > 0, then SW(X) = 0, found at [14, 2.4.6]. In a follow-up paper, [7], Bauer proves that if
+2 i
+Y = X #X with spin structure s (some compatible connected sum of the spin structures s ,s
+0 1 Y 0 1
+ofX ,X )then
+0 1
+BF Pin(2)(Y,s )=BF Pin(2)(X ,s )∧BF Pin(2)(X ,s ),
+Y 0 0 1 1
+thesmashproductofthetwomaps. Thisshowsusthat
+(cid:16) (cid:17)
+BF {1} (K3)#n,s =ηn.
+Note that πs = 0, so ηn is zero for n ≥ 4. Of course, we can tell all of these connected sums of
+4
+K3surfacesapartbyBettinumbercalculations, butthisshowsthattheBauer-Furutainvariantis
+separatingthesesurfacesfinerthanjusttheintegralSeiberg-Witteninvariant.
+Now,weshowtheequivariantBauer-Furutainvariantisafinersievethanthenon-equivariant
+version. Inherthesis[36,Cor. 4.4],SchmidtdoesfindthatforPin(2)-equivariantstableHopfmap
+η :S
+H→S3R(cid:101),
+Pin(2)
+any power of it, ηn , remains nontrivial in the RO(Pin(2)) graded stable homotopy groups
+Pin(2)
+π Pin(2) (S0)bypassingtogeometricfixedpointsunderthePin(2)action. Shealsofindsthat
+⋆
+BF
+Pin(2)(K3,s)=η
++(otherterms)
+Pin(2)
+11
+
+[PAGE 12]
+in [36, Thm. 7.1]. So, using Pin(2)-equivariant homotopy theory, the different connected sums of
+K3seachhaveinvariantswhicharedifferentelementsofthestableequivarianthomotopygroups.
+Still,Bettinumbersareabletodistinguishthese,ofcourse.
+To be clear, the Bauer-Furuta invariant is indeed a refinement on the Seiberg-Witten invari-
+ant. Fintushel and Stern show that there are infinitely many inequivalent smooth structures on
+a homotopy K3 in their paper [10, Cor. 1.4]. If one takes a connected sum of these K3 surfaces
+with the standard one, the Seiberg-Witten invariant vanishes. On the other hand, they can still
+bedistinguishedbythenon-equivariantBauer-Furutainvariantforvariousspinc structures. The
+Pin(2)-equivariant Bauer-Furuta invariant is also indeed a further refinement. For example, the
+boundary Dehn twist from the punctured K3#S2xS2 can be detected by Pin(2)-equivariant fami-
+liesBauer-Furutainvariant,butnotthenon-equivariant.
+2.3 Pin(2)-bundlesandActions
+In this section, we collect some useful actions of Pin(2) on some spaces, some related subgroups,
+andquotientsonavarietyofspaces. Pin(2)fitsintheshortexactsequence
+1→S1→Pin(2)→C →1. (1)
+2
+Pin(2) is also a subgroup of Sp(1) (cid:27) SU(2) (cid:27) S(H). The contractible space S ∞ ⊂ H⊕∞ is both a
+∞
+left and right Pin(2)-space by coordinatewise multiplication. Some quotients of S by several
+subgroupsarecollectedbelow
+S1\S ∞ =CP∞ isaBS1, Pin(2)\S ∞ = C \ C(cid:103)P ∞ isaBPin(2), Sp(1)\S ∞ =HP∞ isaBSp(1).
+2
+C
+actsonCP∞
+asthequotientoftheactionofPin(2)onS
+∞
+,specificallyby
+2
+[j]·[α :β :α :β :···]=[−β :α :−β :α :···].
+0 0 1 1 0 0 1 1
+ThemapS1(cid:44)→Sp(1)inducesamapBS1→BSp(1),witnessedasthemap
+∞
+C(cid:103)P HP∞
+[α :β :α :β :···] [α +β j:α +β j:···]
+0 0 1 1 0 0 1 1
+which has S2 as its fiber. This is because of the quotient of S3/S1 = S2 in the Hopf fibration
+S1 →S3 →S2. Furthermore, the inclusion Pin(2)(cid:44)→Sp(1) induces p :BPin(2)→HP∞ which has
+fiberRP2 sincethequotientisbyanadditionalC -actioncomingfromj. Notethat
+2
+p
+−1(HPn)=BPin(2)(4n+2)
+,
+the(4n+2)-skeletonofBPin(2),andisthetotalspaceofanRP2-bundleoverHPn.
+Remark2.4. LetF beatopologicalspacewithaleftPin(2)actionandarightS1-actionsuchthat
+foranyf ∈F,−1·f =f ·−1. Thenthereexistsamap
+c :S1×F F
+θ
+√ √
+(z,f) z·f · z.
+12
+
+[PAGE 13]
+√ √
+Letc denotethemapwheretheconjugationisflipped,i.e., z·f · z. Thoughthesquarerootof
+θ
+a complex number is not well-defined, this map is well-defined. Two square roots of a complex
+numberz differbyafactorof−1. Thismeansthat,byconstruction,
+√ √ √ √
+(− z)·f ·(− z)= z·f · z.
+WedefineanewspaceE viaaclutchingconstruction.
+F
+E F :=D2×F∪ S1×F D2×F
+wheretheattachingmapisgivenas
+S1×F S1×F
+(z,f) (z,c (z,f)).
+θ
+ThiscreatesanF-bundleoverS2. Notethatc isnotPin(2)-equivariant,but,ifwequotientbythe
+θ
+leftS1-action, S1\c
+θ
+isC
+2
+-equivariant. WhenF isarepresentationsphereSV,wewriteE
+V
+forE
+SV
+forbrevity.
+2.4 SomeComplexRepresentationTheory
+The main groups at play in our paper come from the short exact sequence in Equation (1). It is
+good to have in mind the complex representation rings associated to each of these and certain
+transfer and restriction maps between them. A collection of results we define in this section can
+befoundin[30],andthesefactscomefromthebooksandpapers[1,2,36,37]
+R(G)istheGrothendieckringofallcomplexrepresentationsofGwhereweallow⊖toworkas
+aninverseto⊕and⊗isourproduct. Forourpurposes,weneedtoknowthecomplexrepresenta-
+tionringsofthegroupsS1,Pin(2),C ,and{e}. Thefinalgroupinthislisthasaneasyrepresentation
+2
+ringofR({e})=Z.
+Animportantoperationinrepresentationringsistheλ operation,definedonarepresentation
+k
+V as
+∞
+(cid:88)
+λ (V)= knV ∧n. (2)
+k
+n=0
+Weparticularlycareaboutthecasek=−1,
+∞
+(cid:88)
+λ−1 (V)= (−1)nV ∧n. (3)
+n=0
+Thisisbecause,inequivariantBottperiodicity,theisomorphismofK-groups
+≃
+(cid:101)K (ΣVX) (cid:101)K (X)
+G G
+[E]−[F] λ−1 (V)([E]−[F]).
+Wecalltheλ−1 (V)theK-theoreticEulerclassoftherepresentationV. Thisλ−1 (V)issometimes
+written as a . If we have n direct sums of V, we can write a =an. Since we work in K-theory
+V nV V
+which deals with complex vector bundles, the K-theoretic Euler classes must work with complex
+vectorspaces. ThereareKO-theoreticEulerclassesaswellwhichworksimilarly.
+13
+
+[PAGE 14]
+Considertheinclusion0(cid:44)→V. Ifwetaketheone-pointcompactificationofV,viewingtheone
+pointas∞,andseparatelyweadd∞totheset{0},wecandefineamapi :S0(cid:44)→SV. InK -theory,
+G
+thisisthemap
+K
+(SV)−→i∗
+K (S0)
+G G
+whichinducesmultiplicationbyλ−1 (V)akaa
+V
+.
+This λ−1 map also commutes with restriction maps. We will write the representation rings
+basedonconcreterepresentationsasgeneratorsandthenwritetheringsusingtheλ−1 versionsof
+thegenerators. ThelatterwillbemoreconvenientforusintheK-theorycalculationsof§4.3.
+(S1) S1 has representations C with trivial S1 action, θ which is C with the usual multiplication,
+andθ whichisCwithconjugatemultiplication. Therepresentationringisthen
+Z[θ,θ]
+R(S1)(cid:27) .
+(θθ−1)
+Leta:=λ−1 (θ)=1−θ andb:=λ−1 (θ)=1−θ. Thisgivesanalternativepresentation,
+Z[a,b]
+R(S1)(cid:27) .
+(ab−a−b)
+(C ) C has representations C with trivial C action, and σ, the one-dimensional representation
+2 2 2
+withtheactionofmultiplyingby−1. Therepresentationringisthen
+Z[σ]
+R(C )(cid:27) .
+2 (σ2−1)
+Letw(cid:101):=λ−1 (σ)=1−σ. Thisgivesanalternativepresentation,
+R(C )(cid:27)
+Z[w(cid:101)]
+.
+2 (w(cid:101) 2−2w(cid:101))
+(Pin(2)) Pin(2)hasrepresentationsCwithtrivialleftPin(2)action,C(cid:101)withactiongivenbyeiθ·z=z
+andj·z=−z,andHwithleftactiongivenbyleftmultiplication. Therepresentationringis
+then
+Z[[C(cid:101)],[H]]
+R(Pin(2))(cid:27) .
+([C(cid:101)]2−1,[C(cid:101)][H]−[H])
+Letw:=λ−1 (C(cid:101))=1−C(cid:101) andz:=λ−1 (H)=2−H. Thisgivesanalternativepresentation,
+Z[w,z]
+R(Pin(2))(cid:27) .
+(w2−2w,zw−2w)
+Notethatinthispaperw,z correspondtotheK-theoreticEulerclassesa
+C(cid:101)
+,aH respectively.
+We include some words about these maps under the restriction homomorphism. Restricting
+to the trivial representation, each of the lower-case Roman-letter generators, a,b,z,w has virtual
+dimension 0. For the restriction of Pin(2) to S1, we explicitly write the image of the generators
+here:
+Pin(2) Pin(2)
+Res (w)=0, Res (z)=a+b.
+S1 S1
+Thisconcludestheprerequisitematerial. Wearenowpreparedtomoveontotheproblem.
+14
+
+[PAGE 15]
+3 Application
+3.1 SpacesandFacts
+Let X := K3#K3 and let X ◦ := (X\B4,∂X) where the 4-ball is removed away from the neck. Let
+◦ ◦
+s denote the unique spin structure on X. Let id denote the identity map on X , and let δ de-
+◦
+note the boundary Dehn twist on X . One can extend the Dehn twist to all of X by making the
+diffeomorphismtheidentityontheremovedfour-ball,andwecallthisδ.
+LetT ,T denotethemappingtorioftheidentitymapandtheDehntwist.
+id δ
+In both cases, H1(T ;Z/2) = Z/2, so both T ,T have two family spin structures. The con-
+f id δ
+struction of their family spin structures was laid out in §2.2.3 and for the identity specifically in
+Example2.3.
+′ ◦ ◦
+Since,inacollarneighborhoodN of∂X ,δ istheidentity,weknowthereisanidentification
+∼
+ψ:T δ | N′×S1 −→T id | N′×S1 ,
+whereinthesourceisasubsetofT
+δ
+andthetargetisasubsetofT
+id
+. ForN ′×S1 ⊂T
+id
+,welet(cid:101)n,(cid:101)nτ
+denote(cid:101)s| N′×S1 ,(cid:101)sτ| N′×S1 , respectively. We then denote the two spin families over T δ by s(cid:101) ′ and s(cid:101) ′τ
+whereweenforcethats(cid:101) ′ correspondstothebundlewheres(cid:101) ′| N′×S1 =ψ ∗ (cid:101)nands(cid:101) ′τ| N′×S1 =ψ ∗ (cid:101)nτ.
+Proposition3.1. Thereisamapϕ: T →T whichinducestheisomorphisms
+id δ
+(T
+id
+,(cid:101)s)(cid:27)(T
+δ
+,s(cid:101) ′τ )and(T
+id
+,(cid:101)sτ)(cid:27)(T
+δ
+,s(cid:101) ′ ).
+Proof. Let
+◦ X
+◦×[0,1]
+◦ X
+◦×[0,1]
+T = and T = ,
+id (x,0)∼(x,1) δ (x,0)∼(δ(x),1)
+andtakenoteofthefactthatN ′×S1 isasubspaceofbothofthese. letuscallN ′ =S3×[0,1]and
+N ′′ =S3×[1/2,1]. Define a monotonically increasing smooth function r :I →I such that r(t) is 0
+near0andis1fort≥ 1. Wedefineamap
+2
+ϕ N′ :T i ◦ d | N′×I/∼ T δ | N′×I/∼ .
+[((x,y),t,s)] [((eir(t)sx,y),t,s)]
+We can extend ϕ N′ to ϕ : T i ◦ d → T δ ◦ via the identity. Note that ϕ| s=0 is the identity, and ϕ| s=1 is
+(smoothlyhomotopicto)theDehntwist.
+Now, consider the fixed points of the map ϕ N′ given by [((0,1),1,s)]∈T
+i
+◦
+d
+and let z denote the
+triple ((0,1),1). When we apply ϕ(−,s)∗ to T
+z
+N ′′ for each s ∈I/∂I, we see that we get a nontrivial
+loopinπ
+1
+(SO(4)). Therefore,ϕ ∗ ((cid:101)nτ)=(cid:101)n,andextendingtothewholeofT
+id
+andT
+δ
+bytheidentity
+yieldsthestatedisomorphismintheproposition.
+Thisyieldsthefollowingcorollary,whosecontrapositivedetermineswhetherornotδ≃id.
+Corollary3.2. Ifδ
+◦≃idinDiff
+(X
+◦
+),then
+∂
+FBF Pin(2)(T
+id
+,(cid:101)s)=FBF Pin(2)(T
+id
+,(cid:101)sτ).
+15
+
+[PAGE 16]
+Proof. Supposethatδ ◦≃idinDiff
+∂
+(X ◦ ),then(T
+id
+,(cid:101)s)(cid:27)(T
+δ
+,s(cid:101) ′ )and(T
+id
+,(cid:101)sτ)(cid:27)(T
+δ
+,s(cid:101) ′τ ). Thisand3.1
+yieldisomorphisms
+(T
+id
+,(cid:101)s)(cid:27)(T
+δ
+,s(cid:101) ′τ )(cid:27)(T
+id
+,(cid:101)sτ).
+Thisimplies
+FBF Pin(2)(T
+id
+,(cid:101)s)=FBF Pin(2)(T
+id
+,(cid:101)sτ).
+TherestofthepaperusesthiscorollarytodeterminethattheboundaryDehntwistcannotbe
+isotopictoidonX.
+4 Calculations
+4.1 ExplicitDescriptionofthetwoFBFmapsonthemappingtorus
+LetFBF((cid:101)s),FBF((cid:101)sτ)denoteFBFPin(2)(T
+id
+,(cid:101)s),FBFPin(2)(T
+id
+,(cid:101)sτ),respectively. Since,byhypothesis[FBF((cid:101)s)]=
+[FBF((cid:101)sτ)]intheset
+(cid:110)
+S
++
+1∧S2H ,S6R(cid:101)
+(cid:111)Pin(2)
+,thismeans,forV alargeenoughPin(2)representationin
+ouruniverseU,thereisalwaysahomotopy
+H : S1∧S2H+V ∧I →S6R(cid:101)+V
+V + +
+whereH
+V
+|
+0
+=FBF((cid:101)s)
+V
+andH
+V
+|
+1
+=FBF((cid:101)sτ)
+V
+.
+First, let us calculate FBF((cid:101)s),FBF((cid:101)sτ) explicitly on the space level. Let W+ denote the source
+and let W− denote the target of the Seiberg-Witten map on (X,s). Let W ± ⊂ W± be subspaces
+whichsatisfytherequirementstodefinetheBauer-Furutamap. Recallthat
+W
+±(cid:27)U ±⊕V ±
+,
+with U ± isomorphic to a finite direct sum of the representation R(cid:101) and V ± isomorphic to a finite
+directsumoftherepresentationH.
+Foreachθ∈[0,π],definethebundlesoverS1 as
+W ± := W
+±×[0,1]
+(cid:27)U ±⊕ V
+±×[0,1]
+.
+θ (w,0)∼(eiθw,1) (v,0)∼(eiθv,1)
+Weputtheθ onthelefttodenoteleft-multiplication. SinceSW≈ isPin(2)-equivariantontheleft,
+wecaneasilydefinethemap
+SW: W+ W −
+θ θ θ
+[(w,t)] [(SW(w),t)].
+Consideralsothecollectionofbundlemaps
+± ±
+c : W W
+θ θ θ
+[(w,t)] [(e
+−iπtweiπt,t)].
+Let the inverses of these, where we multiply on the left by eiπt and on the right by e −iπt, be
+denoted c . These are bundle isomorphisms, but they are not quaternionic linear because of the
+θ
+left-multiplication,andhencenotPin(2)-equivariant.
+±
+Note that, given a choice W ,
+0
+SW can be used to define the stable homotopy class of FBF((cid:101)s)
+and
+π
+SWforthestablehomotopyclassofFBF((cid:101)sτ).
+Followingasimilarargumentto[22,Prop. 4.1],wegetthefollowinglemma.
+16
+
+[PAGE 17]
+Lemma 4.1. c ◦ SW◦c can also be used to define the Pin(2)-equivariant stable homotopy class
+0 0 0
+FBF((cid:101)sτ).
+By “can define,” we mean that taking fiberwise one point compactifications and stabilizing,
+wearriveatthecorrectstablehomotopyclass.
+(cid:91)
+± ±
+Proof. LetW := W . Wecandefineamapover[0,π]givenby
+θ
+θ∈[0,π]
+SW:W+ W −
+([(w,t)],θ) ([SW(w),t],θ).
+Thisshowsusthat SWishomotopicto SWlinearlybutnotquaternionic-linearly. Sinceweare
+0 π
+workingPin(2)-equivariantly,wewouldlikeaquaternionic-linearisomorphismbetweenthetwo.
+Wehavetheisomorphism
+± ± ±
+q : W W
+π 0
+[(w,t)] [(weiπt,t)].
+Since the multiplication is done on the right, and right multiplication commutes with left multi-
+± ±
+plication, we can see that q are quaternionic-linear isomorphisms. We denote the inverses of q
+byq
+±
+andthesearethemapsgivenbyrightmultiplicationofe
+−iπt.
+If we want to compare SW to SW, they must have same source and target. As long as
+0 π
+wechoosequaternionic-linearisomorphismsbetweenbundles,thespecificisomorphismwepick
+between W ± and W ± does not matter. This is because Sp(n) is 2-connected for all n ≥ 1. One
+0 π
+can prove this inductively looking at the long exact sequence in homotopy groups associated to
+thefibrationSp(n−1)→Sp(n)→S4n−1.
+Choosingtheisomorphismstobeq+ andq − ,wefindthatthecomposition
+q −◦ SW◦q+: W+−− q → + W+−−π− S − W → W −−− q → − W −
+π 0 π π 0
+allowsustowitnessFBF((cid:101)sτ)asthebundlemapq −◦
+π
+SW◦q+ withsourceandtarget
+0
+W ± instead
+±
+ofasthebundlemap SWwithsourceandtarget W .
+π π
+However,notice
+c ◦ SW◦c ≡q −◦ SW◦q+
+0 0 0 π
+elementwise. Therefore,thebundlemapc ◦ SW◦c canalsodefinethePin(2)-equivariantstable
+0 0 0
+homotopyclassFBF((cid:101)sτ).
+FromCorollary1.3,ifthetwodiffeomorphismsareisotopic,thenFBF((cid:101)s)≃FBF((cid:101)sτ).
+Corollary4.2. IfFBF((cid:101)s)isPin(2)-equivariantlystablyhomotopictoFBF((cid:101)sτ),then
+SW≃c ◦ SW◦c .
+0 0 0 0
+Inpursuitofacontradiction,weassumefortheremainderofthepaperthatFBF((cid:101)s)≃FBF((cid:101)sτ).
+17
+
+[PAGE 18]
+4.2 ANewHypotheticalBundleandSomeCofiberSequences
+WecancombineLemma4.2withRemark2.4todefine,foreachPin(2)-representationoftheform
+V =aH+2bR(cid:101),abundlemap
+FBF S2,V : E 2H+V →E 6R(cid:101)+V .
+We can ensure that the summands of R(cid:101) are an even number by the stability of the Bauer-Furuta
+map;wecanalwayssmashanothercopyofS R(cid:101)ifwehaveanoddnumber. Weuse(f)+todenotethe
+fiberwise one-point compactification of a vector bundle map f : E → F. The map is constructed
+likeso. First,noticethefollowingcommutativediagram,
+D2×S2H+V S1×S2H+V in 0 I×S1×S2H+V in 1 S1×S2H+V c D2×S2H+V
+id×SW+ ≈ ( 0 SW)+ id I ×H V (c◦ 0 SW◦c)+ id×SW+ ≈ . (4)
+D2×S6R(cid:101)+V S1×S6R(cid:101)+V in 0 I×S1×S6R(cid:101)+V in 1 S1×S6R(cid:101)+V c D2×S6R(cid:101)+V
+Taking the colimit of the top row yields the space E 2H+V , similar to the construction in Remark
+2.4. Takingthecolimitofthebottomrow,wegetE . SincethemapfromthetoprowtoE
+6R(cid:101)+V 6R(cid:101)+V
+iswelldefinedbytheuniversalpropertyofcolimits,wealsohaveamapE 2H+V →E 6R(cid:101)+V ,andthis
+isourmap
+FBF S2,V :E 2H+V →E 6R(cid:101)+V .
+Remark4.3. Noticethat,ifaH=0,thebundleE isisomorphictothetrivialbundle
+(2b+6)R(cid:101)
+S2×S(2b+6)R(cid:101).
+InthiscasewecanactuallyprojecttotheS(2b+6)R(cid:101)
+fiberviathemap
+proj FBF :E →S2×S(2b+6)R(cid:101) →S(2b+6)R(cid:101).
+2 S2,2bR(cid:101) 2H+2bR(cid:101)
+The clutching map is not Pin(2)-equivariant, but, after quotienting out by the left S1-action,
+weobtainaC -equivariantmap
+2
+S1\ FBF S2,V : S1\(E 2H+V )→ S1\(E 6R(cid:101)+V ).
+Since the Seiberg-Witten map sends both the zero section to the zero section and the infinity
+sectiontotheinfinitysection,wecansimplify,anddealwiththequotientbythesesections,
+S1\ FBF S2,V : S1\ {[ ( ∞ E ] 2 } H ×S + 2 V ) → S1\ {[ ( ∞ E ] 6 }× R(cid:101) S + 2 V ) . (5)
+{[0]}×S2 {[0]}×S2
+Werecognizethespacesinvolvedas
+S1\ {[ ( ∞ E ] 2 } H ×S + 2 V ) = (cid:18) E S(C(cid:103)P2a+3 ) (cid:19) ∧S2bR(cid:101), S1\ {[ ( ∞ E ] 6 }× R(cid:101) S + 2 V ) = (cid:18) E S(C(cid:103)P2a−1 ) (cid:19) ∧S(2b+6)R(cid:101). (6)
++ +
+{[0]}×S2 {[0]}×S2
+Herewesettheconventionthat,inthecasethata=0,C(cid:103)P
+−1
+=∗.
+18
+
+[PAGE 19]
+Wealsorecognizethatwehavethecofibersequences
+(E C(cid:103)P2(a±1)+1 ) + →S0→ E S { ( [ C(cid:103) ∞ P ] 2 }× (a S ±1 2 )+1 ) .
+{[0]}×S2
+SmashingthesesequenceswithS2bR(cid:101) andS(2b+6)R(cid:101)
+yieldsthecofibersequences
+(E ) ∧S2bR(cid:101) →S2bR(cid:101) →(E ) ∧S2bR(cid:101)
+C(cid:103)P2a+3 + S(C(cid:103)P2a+3
+)
++
+and
+(E C(cid:103)P2a−1 ) + ∧S(2b+6)R(cid:101) →S(2b+6)R(cid:101) →(E S(C(cid:103)P2a−1
+)
+) + ∧S(2b+6)R(cid:101).
+Combining (5) and (6) with the above cofiber sequences yields the C -equivariant commutative
+2
+diagram
+(E ) ∧S2bR(cid:101) p + S2bR(cid:101) i + (E ) ∧S2bR(cid:101)
+C(cid:103)P2a+3 + S(C(cid:103)P2a+3
+)
++
+S1\
+FBF
+S2,V
+(7)
+(E C(cid:103)P2a−1 ) +
+∧S(2b+6)R(cid:101) p− S(2b+6)R(cid:101) i−
+(E S(C(cid:103)P2a−1
+)
+) +
+∧S(2b+6)R(cid:101).
+4.3 EquivariantK-theory
+Therealrepresentation6R(cid:101)canbeidentifiedwiththecomplexrepresentation3C(cid:101),andtherealand
+complexrepresentationsofHcoincide. Therefore,wecanapplyC -equivariantreducedcomplex
+2
+K-theory to diagram (7) to get a long exact sequence in each row. In particular, with our map
+S1\(FBF
+S2,V
+),wegetthefollowingcommutativediagramwheretherowsareexact
+(cid:101)K ((E ) ∧SbC(cid:101)) p + ∗ (cid:101)K (SbC(cid:101)) i + ∗ (cid:101)K ((E ) ∧SbC(cid:101))
+C
+2
+C(cid:103)P2a+3 + C
+2
+C
+2
+S(C(cid:103)P2a+3
+)
++
+a3 C(cid:101) ( S1\ FBF S2,V )∗ (8)
+(cid:101)K C 2 ((E C(cid:103)P2a−1 ) +
+∧S(b+3)C(cid:101))
+p− ∗ (cid:101)K C 2
+(S(b+3)C(cid:101))
+i− ∗ (cid:101)K C 2 ((E S(C(cid:103)P2a−1 ) ) +
+∧S(b+3)C(cid:101)).
+Here,a3 istheK-theoreticEulerclassinducedbytheinclusionS0(cid:44)→S3C(cid:101) =S6R(cid:101). Byexactnessand
+C(cid:101)
+commutativity,weshouldgetthatp
++
+∗ a3
+C(cid:101)
+i− ∗ ≡0. Wewilleventuallyproceedbycalculatingsomeof
+the rings in this diagram. Note that we can apply the K -theoretic Euler class ab to each group
+C 2 C(cid:101)
+inthediagramtoremovethecopiesofSbC(cid:101).
+4.4 Desuspension
+Before we calculate those rings, we must note that this plan of action is dependent on the vector
+spaceV. Asaquickaside,weshowthatweonlyneedtolookatthespacelevel,i.e. whenaH=0,
+viaadesuspensionresult.
+Lemma4.4(DesuspensionLemma). LetV =aH+bR(cid:101). Let
+f,g
+∈MapG(S1∧S2H+bR(cid:101),S(6+b)R(cid:101))
++
+19
+
+[PAGE 20]
+suchthatf| =g| ,andsuppose
+S1∧SbR(cid:101) S1∧SbR(cid:101)
++ +
+id aH ∧f ≃id aH ∧g
+relativetoS1∧SbR(cid:101) inMapG(S1∧S2H+V,S6R(cid:101)+V). Thenf ≃g.
++ +
+The proof of this result uses the methods of [41, II.3] and is inspired by the result in [36,
+2.1]. Thekeyfactsusedarefromequivariantobstructiontheory. Theobstructiontoliftingamap
+f from the n-skeleton to the n+1 skeleton relative to the n−1 skeleton is cn+1(f) in the exact
+sequence[41,II.3.10]
+[X n+1 ,Y]→Image([X n ,Y]→[X n−1 ,Y])−c− n − + → 1 Hn G +1(X,A;π n Y).
+Thedifferencecochainbetweentwosuchliftsis
+bij.
+γ(f,g)∈Hn(X,A;π Y)←−→[X ,Y]G
+n n relA
+in[41,II.3.17].
+Proof. We define the spaces (X,A) :=
+(S1∧S2H+bR(cid:101),S1∧SbR(cid:101))
+and (X ,A ) :=
+(X∧SaH ,A∧SaH
+).
++ + V V
+ObservethatX isobtainedfromAbyattachingfreePin(2)-cellsofdimensionsuptoPin(2)×D8+b.
+Weset(X(cid:98),A(cid:98)):=(X,A)×(I,∂I)and(X(cid:98) ,A(cid:98) ):=(X ,A )×(I,∂I). Writtenalternatively,thisis
+V V V V
+(X(cid:98),A(cid:98)):=(X×I,(A×I)∪(X×∂I)), and (9)
+(X(cid:98) ,A(cid:98) ):=(X ×I,(A ×I)∪(X ×∂I)). (10)
+V V V V V
+WealsodefineY
+:=S(6+b)R(cid:101)
+andY
+:=S6R(cid:101)+aH+bR(cid:101).
+V
+The hypothesis gives us maps H(−1) :A(cid:98)→Y, H :X(cid:98) →Y , where H(−1) =f ⊔g on ∂I and is
+V V V
+the stated homotopy along A×I and H V is the stated homotopy between id aH ∧f and id aH ∧g.
+WewouldliketoextendH(−1)
+totheentiretyofX(cid:98)asthiswillproveourresult.
+WewillfirstneedalemmatotransportinformationbetweenH(k) andH .
+V
+Lemma4.5. Letk>0,n≤2Conn(Y)−1,andπ (Y)↷π (Y)trivially. Thenthereisahomomorphism
+1 n
+ϕk,n:Hk
+G
+(X(cid:98),A(cid:98);π
+n
+Y)−→ (cid:27) H k
+G
++|V| (X(cid:98)
+V
+,A(cid:98)
+V
+;π n+|V|Y
+V
+)
+whichisanisomorphismforn≤2Conn(Y)−2andasurjectionforn=2Conn(Y)−1.
+Fork≥0,Hk(X,A;G)isthecohomologygroupdefinedin[41,II.3].
+G
+Proof. Considerthesequenceofhomomorphisms
+Hk(X(cid:98),A(cid:98);π Y)(cid:27)(cid:101)Hk(X(cid:98)/A(cid:98);π Y)−−−
+(cid:27)
+−−→(cid:101)H
+k+|V|
+(X(cid:98)/A(cid:98)∧SV;π Y)
+G n G n G n
+Thom
+(cid:27)H k
+G
++|V| (X(cid:98)
+V
+,A(cid:98)
+V
+;π
+n
+Y)−F−r−e−u−→d. H k
+G
++|V| (X(cid:98)
+V
+,A(cid:98)
+V
+;π n+|V|Y
+V
+),
+where we combine the natural isomorphism Hk(X,A) (cid:27) (cid:101)Hk(X/A) with the equivariant Thom iso-
+morphism [9, 26] and the Freudenthal suspension theorem, which states π (Sn) (cid:27) π (Sn+m)
+k k+m
+whenk≤2n−2andisasurjectionwhenk=2n−1.
+20
+
+[PAGE 21]
+Usingthis,wewillproceedinductively. WeareabletoliftH(−1) fromthe(−1)-skeletontoH(0)
+on the 0-skeleton since the gluing maps are simply taking the disjoint union with free G-cells of
+dimension 0. We can also show that
+H(−1)∧id
+aH = H
+V
+(|aH|−1)
+. These two maps are equal to each
+otherwhenrestrictedtoA(cid:98)∪(X ×∂I).NoticeA(cid:98) isobtainedfromA(cid:98)∪(X ×∂I)byattachingfree
+V V V
+cells of up to dimension 1+b+4a. On the other hand, the target of these maps is Y , which is a
+V
+sphereofdimension6+4a+b. Sinceπ (S6+4a+b)=0foranyk<6+4a+b,thereisnoobstructionto
+k
+thehomotopybetweenthemapsH(−1)∧id
+aHandH
+V
+(|aH|−1)
+. Afterapplyingthehomotopyextension
+property,wemayhomotopeH V
+suchthatH(−1)∧id
+aH isactuallyequaltoH V
+(|aH|−1)
+.
+SupposewehaveliftedtoH(k) suchthatH(k)∧id aH =H
+V
+(k+|aH|)
+. WecanliftH(k) tothe(k+1)-
+skeleton if ck+1(H(k))=0∈Hk+1(X(cid:98),A(cid:98);π Y). By the existence of H , we know H
+(k+1+|V|)
+is a lift of
+k V V
+H (k+|V|) ,sock+1+|V| (H k+|V| )=0,meaningthereisaliftofH(k) byusingourisomorphism(ϕk+1,k) −1.
+V V
+(k+1)
+DenotethisliftbyH . See
+0
+d :=d(H
+0
+(k+1)∧id
+V
+,H
+V
+(k+1+|V|) )∈Hk+1+|V|
+(X(cid:98)
+V
+,A(cid:98)
+V
+;π k+1+|V|Y
+V
+).
+Setg :=(ϕk+1,k+1) −1(d)∈Hk+1(X(cid:98),A(cid:98);π Y). WechooseH (k+1) suchthatd(H (k+1) ,H (k+1) )=g. Then
+k+1 1 0 1
+H (k+1)∧id =H (k+1+|V|) ,andweletH(k+1) beH (k+1) .
+1 V V 1
+ThisinductionworkssolongasthehomomorphismfromFreudenthalissurjective. Sinceour
+homomorphisms are isomorphisms for k = 0,...,8+b and a surjection at k = 9+b, this is still
+well-defined,andwehavesuchlifts.
+Therefore,wehaveshownthereisamapH :(X(cid:98),A(cid:98))→Y exhibitingahomotopybetweenf and
+g.
+ThisallowsustoworkspecificallywithaH=0,sowecanworkontheK-theoryinthediagram
+p∗ i∗
+(cid:101)K ((E ) ) + (cid:101)K (S0) + (cid:101)K ((E ) )
+C
+2
+C(cid:103)P3 + C
+2
+C
+2
+S(C(cid:103)P3
+)
++
+a3
+C(cid:101) S1\
+FBF∗
+S2,0
+(cid:101)K
+(S3C(cid:101))
+(cid:101)K
+(S3C(cid:101))
+(cid:101)K
+(S3C(cid:101)).
+C 2 p− ∗ C 2 i− ∗ C 2
+4.5 K-theoryCalculations
+With that aside, we do calculations in K-theory. First, we record the K-theory of RPn. For a nice
+treatment, see the course notes by Randall-Williams [34, §5.5]. We record the groups from those
+notesonK-theorygroupsofRPn forthereader.
+K0(RP2n+1)=Z⊕Z/2n K1(RP2n+1)=Z
+K0(RP2n)=Z⊕Z/2n K1(RP2n)=0.
+Bytherelationshipsintheshortexactsequence0→S1 →Pin(2)→C →0,andpropertiesof
+2
+equivariantK-theory,collectedin[30,§2]inreferenceto[1,37],weobtainthefollowinglemma.
+Lemma4.6. (cid:101)K (S(nH) )(cid:27)R(Pin(2))/(zn)= Z[z,w] .
+Pin(2) + (zn,zw−2w,w2−2w)
+Consequently, this implies(cid:101)K
+(C(cid:103)P2n−1
+)(cid:27)(cid:101)K(BPin(2)
+(4n−2)
+)(cid:27)(cid:101)K (S(nH) ). As groups, this is of
+C 2 + + Pin(2) +
+typeZn⊕Z/2n andasZ-modules,allofthesegroupsincohomologicaldegree0areisomorphicto
+(cid:110) (cid:111)
+Z 1,z,...,zn−1 ⊕Z/2n{w}.
+21
+
+[PAGE 22]
+Inparticular,thetorsionsubgroupiscyclicoforder2n.
+Proof. Notice that S(∞H) is an EPin(2), and the quotient by Pin(2) is a BPin(2). By abusing no-
+tation, we will call S(∞H)/Pin(2) BPin(2). Then note that S(nH)/Pin(2) is the 4n−2 skeleton of
+BPin(2), which we denote BPin(2)(4n−2). Also note that from [30, Fact 2.3], K(BPin(2)(4n−2)) −→ ∼
+K (S(nH)).
+Pin(2)
+Thereisacofibersequence
+S0→SnH→ΣS(nH)
+.
++
+Applying(cid:101)K -theorytothis[30,2.9],wegetthelongexactsequence
+Pin(2)
+(cid:101)K0 (S0) (cid:101)K0 (SnH ) (cid:101)K0 (ΣS(nH) )
+Pin(2) Pin(2) Pin(2) +
+.
+(cid:101)K −1 (ΣS(nH) ) (cid:101)K −1 (SnH ) (cid:101)K −1 (S0)
+Pin(2) + Pin(2) Pin(2)
+Afterapplying[30,2.8,2.14]wegettheinformation
+R(Pin(2)) R(Pin(2)) (cid:101)K0 (ΣS(nH) )
+zn·(−) Pin(2) +
+.
+(cid:101)K −1 (ΣS(nH) ) 0 0
+Pin(2) +
+Since the map zn·(−) is injective and the map down on the left is surjective, and using [30, 2.8]
+onceagain,weget
+
+(cid:101)Ki (S(nH) )=
+(zw−2 Z
+w,
+[
+w
+z,
+2
+w
+−
+]
+2w,zn)
+i even,
+.
+Pin(2) + 0
+i odd
+Lookingjustatthegroupstructure,wegetthatthegroupstructureof
+K0(BPin(2)(4n−2))(cid:27)Zn⊕Z/2n.
+With this lemma in hand, we can work through the calculations for the main diagram (8).
+We wanted to calculate everything with C -equivariant K-theory, but we can also calculate after
+2
+takingthespace-levelquotientbytheC -actionontheleft. ThisyieldsbundlesE overS2.
+2 BPin(2)(6)
+We can also form the bundle EHP1 (cid:27)S2×HP1 since Sp(1) (and Sp(n), for that matter) is simply-
+connected. Now, there is a fiber bundle RP2 (cid:44)→ E
+BPin(2)(6)
+↓ EHP1 (cid:27) S2×HP1. Taking pullbacks
+alongS2×∗→−ℓ S2×HP1←−r ∗×HP1,wegetbundles
+RP2 ℓ ∗ E BPin(2)(6) :F S2 RP2 r ∗ E BPin(2)(6) BPin(2)(6)
+and
+S2 HP1.
+22
+
+[PAGE 23]
+Our goal is to calculate (cid:101)K((E ) ) and we will use the Atiyah-Hirzebruch spectral se-
+BPin(2)(6) +
+quencetodoso. Theformofthisspectralsequenceisgivenby
+E p,q =Hp(X;Kq(F))⇒Kp+q(E),
+2
+whereF →E↓X isaSerrefibration.
+(6)
+Calculating(cid:101)K((F ) ) and(cid:101)K(BPin(2) ) and importing the calculations from their spectral se-
+S2 + +
+quenceswillmakethiseasier.
+K(BPin(2)(6))iseasyfromLemma4.6,giving(cid:101)K(BPin(2) (6) )(cid:27)Z⊕Z/4.
++
+PuttingthiscalculationwiththespectralsequencebelowgivesusthefollowingE∞-pagewith
+′
+theextensiondenotedbyb .
+6 Z⊕Z/2 Z⊕Z/2
+5
+4
+Z⊕Z/2 Z⊕Z/2
+3
+2 Z⊕Z/2 Z⊕Z/2 (11)
+′′
+1 bb
+0 Z⊕Z/2 Z⊕Z/2
+−1
+−1 0 1 2 3 4 5 6
+AHSSfortheK-theoryofthetotalspaceinthefibrationRP2(cid:44)→BPin(2)(6)↓HP1.
+ThebundleRP2(cid:44)→F ↓S2 needsitsownwork.
+S2
+Lemma4.7. F isstablyequivalenttoS2∨RP4
+S2
+Proof. NotethatE ⊂E whenviewingCP1 asthesubspace
+C(cid:103)P1 C(cid:103)P3
+(cid:110) (cid:111)
+[α:β:γ :δ]∈CP3|γ,δ=0 .
+NoticethatE isanS2-bundleoverS2. Wealsoseethat,undertheclutchingmap
+C(cid:103)P1
+c
+:S1×C(cid:103)P1 S1×C(cid:103)P1
+θ ,
+(z,[a:b]) (z,[a:zb])
+for each z ∈S1, there are two fixed points on C(cid:103)P1 under the map, namely [1:0] and [0:1]. For
+therestofthepointsinC(cid:103)P1
+,theclutchingfunctionisthesameastheclutchingmapthatdefines
+thebundleO(1) overCP1. Sotogether,thisallowsustoseethatE isthespherebundleofthe
+R C(cid:103)P1
+realvectorbundleS(O(1) ⊕R)withaleftC -action.
+R 2
+WhenwetakethequotientoutbytheC
+2
+-action,wegetthebundleERP2 ,therealprojectiviza-
+tion of P(O(1)
+R
+⊕R). When we restrict on fibers to RP1, i.e. ERP1 ⊂ERP2 , we get a circle bundle
+overS2 whosedefiningclutchingmap,sincewequotientedbyC ,hasdegree2,meaningthatthe
+2
+first Euler class associated to this circle bundle is given by 2. The bundle over S2 with that class
+isTS2=RP3,soweknowthat
+C
+\E
+CP3
+containsRP3 asasub-skeleton.
+2
+23
+
+[PAGE 24]
+UsingtheLeray-Hirschtheorem,wegetZ/2-cohomologyofP(O(1) ⊕R)(aswellasanincom-
+R
+pletepictureoftheSteenrodmodulestructureofthecohomologyinRemark4.8). Grothendieck’s
+characterizationofStiefel-Whitneyclassestellsus
+(cid:68) (cid:69)
+H ∗ (P(O(1) ⊕R);Z/2):= H ∗ (S2;Z/2) 1,γ,γ2 = Z/2[s,γ] , (cid:12) |s| (cid:12) =2 . (12)
+R γ3=w +w γ+w γ2 γ3=sγ (cid:12) (cid:12)γ (cid:12) (cid:12)=1
+3 2 1
+We know that w (O(1) ⊕R) is 0 since R is trivial, and O(1) is orientable. We also know that
+1 R R
+w (O(1) ⊕R)=1 by the Whitney product and the fact that w (O(1) ) is the mod 2 reduction of
+2 R 2 R
+thefirstChernclassc (O(1) )=1. Lastly,w (O(1) ⊕R)=0sincethedimensionandtheWhitney
+1 R 3 R
+sumformulatellusthatw (O(1) )=w (R)=0.
+3 R 3
+Notice that there is a section S2 −→σ F , where we pick [0 : 0 : 1] ∈ RP2 for each fiber. This
+S2
+is possible since this is fixed under the clutching map c . Since there is a section, the projection
+θ
+map is a retract, which means F ≃Cof(σ)∨S2 stably [29, 2.4.21]. The cofiber of σ is homotopy
+S2
+equivalenttoTh(Taut(RP3))=RP4,meaningthatourspaceis,infact,stablyhomotopyequivalent
+toS2∨RP4.
+Remark 4.8. One could also check that the Steenrod module structure of this space is the same
+asRP4∨S2. Thisintuitioniswhatledtotheconclusionoftheargument,soweincludetheideas
+here.
+Thecohomologyringatequation(12)givesuspartialinformationabouttheSteenrodmodule
+structure,ofwhichapictureisgivenbelow.
+3 3 3 + 3 Sq2
+2 ⇒ 2 ⇐⇒ 2
+H ∗ (P(O(1)
+R
+⊕R(cid:101)))
+⇒ 2
+Sq2γ2=γ4
+1 Sq1 1 Sq1 1 Sq1 1 Sq1
+=sγ2
+0 0 0 0
+ERP1 partialERP2 changeofbasispartialERP2 FullERP2
+ThefinalpicturegivesusanideathatERP2 could,infact,beS2∨RP4.
+Since K-theory is a stable-homotopy invariant, (cid:101)K(RP4) = Z/4, and(cid:101)K(S2) = Z, we get the fol-
+lowingcorollary.
+
+Corollary4.9. (cid:101)Ki((F ) )(cid:27)(cid:101)Ki(S2)⊕(cid:101)Ki(RP4)=
+ Z⊕Z/4 i even
+S2 + 0
+i odd
+Putting this corollary together with the AHSS for F
+S2
+, we get the following E∞-page with the
+′
+extensiondenotedbya .
+6 Z⊕Z/2 Z⊕Z/2
+5
+4
+Z⊕Z/2 Z⊕Z/2
+3
+2 Z⊕Z/2 ′′ Z⊕Z/2 (13)
+aa
+1
+0 Z⊕Z/2 Z⊕Z/2
+−1
+−1 0 1 2 3 4
+24
+
+[PAGE 25]
+AHSSfortheK-theoryofthetotalspaceinthefibrationRP2(cid:44)→F ↓S2.
+S2
+WithallofthisweareabletocalculatetheK-theoryof(E ) .
+BPin(2)(6) +
+Lemma4.10. Thetorsionpartof(cid:101)K((E ) )isisomorphictoZ/8⊕Z/2.
+BPin(2)(6) +
+Proof. Consider the bundle RP2 (cid:44)→ E
+BPin(2)(6)
+↓ EHP1 (cid:27) S2×HP1. The isomorphism is because
+π (Sp(1))=0,meaningthatanyHP1-bundleoverS2 istrivial. WecancalculatetheK-theoryvia
+1
+the Atiyah-Hirzebruch spectral sequence. For degree reasons, the spectral sequence collapses at
+E
+2
+. WeshowtheE
+2
+=E∞ pagebelow.
+9
+8 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2
+7
+6 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2
+aa
+5
+4
+Z⊕Z/2 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2
+3
+2 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2 (14)
+1 bb
+0 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2 Z⊕Z/2
+−1
+−1 0 1 2 3 4 5 6 7
+Hx(S2×HP1;Ky(RP2))⇒K ∗ (E )
+(cid:32)(cid:32)(cid:32)(cid:32)(cid:32) (cid:32)(cid:32)(cid:32)(cid:32)(cid:32) BPin(2)(6)
+(cid:124) (cid:123)(cid:122) (cid:125)
+EHP
+FromtheinclusionsS2×∗→−ℓ S2×HP1and∗×HP1→−r S2×HP1,thereareinclusionsF (cid:44)→E
+S2 BPin(2)(6)
+andFHP1 (cid:44)→E
+BPin(2)(6)
+. Usingthespectralsequences(11)and(13),wecanimporttheinformation
+intothespectralsequence(14)
+ByfunctorialityoftheAtiyah-Hirzebruchspectralsequence,thisimpliesthetwoextensionsin
+thediagramlabeledasa,b. SincethisE
+2
+-pageisbothanH ∗ (F
+S2
+;K ∗ (RP2))-moduleandaH ∗ (FHP1 ;K ∗ (RP2))-
+module, we are able to import the extensions from the AHSS of F
+S2
+and FHP1 (cid:27)BPin(2)(6), which
+canbeseenbycomparingthedifferentstructuresofE tothesedifferentdecompositionsof
+BPin(2)(6)
+F
+S2
+and FHP1 . If we pick the element 1 in Z/2 at (6,0) in the E∞ page, and follow the extension,
+we see that in (4,2), the element is nonzero after multiplication by two. And in (0,6), that same
+elementisalsononzeroaftermultiplicationby2again. Tobeexplicit,passingfrom(6,0)through
+theextensionsto(0,6),weincludethestructureoftheextensionsinductively.
+Z⊕Z/2 ((0,6))
+Z2⊕Z/4 ((0,6)-(4,2))
+Z3⊕Z/4⊕Z/2 ((0,6)-(2,4))
+Z4⊕Z/8⊕Z/2. ((0,6)-(6,0))
+Therefore,theremustbeanelementoforder8,meaning
+K0(E )(cid:27)Z4⊕Z/8⊕Z/2.
+BPin(2)(6)
+25
+
+[PAGE 26]
+5 Proof of Main Theorem
+Withthisinplace,wecanproveourmaintheorem.
+Theorem. TheboundaryDehntwistisnotisotopictotheidentityinπ (Diff (X ◦ )).
+0 ∂
+Wereproducediagram(8)hereforthereaderwithV =0.
+p∗ i∗
+(cid:101)K ((E ) ) + (cid:101)K (S0) + (cid:101)K ((E ) )
+C
+2
+C(cid:103)P3 + C
+2
+C
+2
+S(C(cid:103)P3
+)
++
+a3
+C(cid:101) S1\
+FBF∗
+S2,0
+(cid:101)K
+(S3C(cid:101))
+(cid:101)K
+(S3C(cid:101))
+(cid:101)K
+(S3C(cid:101)).
+C 2 p− ∗ C 2 i− ∗ C 2
+Proof. Suppose FBF does exist, and we desuspend it to FBF via Lemma 4.4. Then the
+S2,V S2,0
+C
+2
+-equivariantdiagramabovesatisfiesp
++
+∗ a3
+C(cid:101)
+i− ∗ ≡0.
+Lemma4.10givestheK groupsasthedirectsumofZ-modules
+C
+2
+(cid:101)K ((E ) )=K(E )=Z4⊕Z/8⊕Z/2.
+C
+2
+C(cid:103)P3 + BPin(2)(6)
+Thecompositionofmaps
+C(cid:103)P1 (cid:44)→C(cid:103)P3 (cid:44)→E →∗
+C(cid:103)P3
+isidenticaltothemapC(cid:103)P1→∗.
+ApplyingK tothemapyields
+C
+2
+R(C )=K (∗)→K (C(cid:103)P1 )=K(RP2).
+2 C C
+2 2
+This map in K-theory is surjective since 1 is mapped to the trivial bundle over RP2 and σ is
+mapped to the complexification of the tautological bundle over RP2. The second claim can be
+seenfromthefactthat,inC -spaces,wetakethepullback
+2
+C(cid:103)P1×σ
+σ
+⌟
+.
+C(cid:103)P1 ∗
+letusviewC(cid:103)P1 asS2 withafreeleftC -action. IfwetakethequotientofS2×σ bytheC action,
+2 2
+thereisabundleisomorphism
+C
+\(S2×σ) γRP2 ⊗C
+2
+[(v,z)] v⊗z.
+Thisiswell-definedsince(v,z)and(−v,−z)arebothsenttov⊗z byusingthetensorproduct. We
+seeK(RP2)=Z⊕Z/2,wherethefirstsummandisgeneratedbythetrivialbundleandthesecond
+summandisgeneratedbythevirtualbundleγRP2 ⊗C−1.
+Therefore,themapinK -theoryissurjective. Puttingthisinthefullcomposition,wegetthe
+C
+2
+threediagramsbelowwhichallcontainthesameinformation.
+26
+
+[PAGE 27]
+K (C(cid:103)P1 ) K (C(cid:103)P3 ) K (E ) K (∗)
+C
+2
+C
+2
+C
+2
+C(cid:103)P3 C
+2
+K(RP2) K(BPin(2)(6)) K(E ) K(∗)⊗R(C )
+BPin(2)(6) 2
+Z⊕Z/2 Z2⊕Z/4 Z4⊕Z/8⊕Z/2 Z2
+The composition of maps K (∗) → K (E ) → K (C(cid:103)P1 ) is surjective on the group on the
+C
+2
+C
+2
+C(cid:103)P3 C
+2
+right,sowehopetounderstandthemap
+K (E )=K(E )→K(RP2)=K (C(cid:103)P1 ).
+C
+2
+C(cid:103)P3 BPin(2)(6) C
+2
+Note that the skeleton E can be filtered over the skeleta of S2 ×HP1. The cells of the
+BPin(2)(6)
+base are concentrated in degrees 0,2,4, and 6. We see that column one of the spectral sequence
+(14) corresponds to the filtration over the 0 skeleton, and is given by K(RP2). The map from
+K(E ) → K(RP2) can be found by inspection of the extensions in the spectral sequence. In
+BPin(2)(6)
+particular,thismeansthatthepreimageofγRP2 ⊗C−1inK(E
+BPin(2)(6)
+)mustbeanelementoforder
+8.
+Now, since a6 corresponds to the Euler class a3, the composition p ∗ a3 =p ∗ w3 =p ∗ 4w=4p ∗ w.
+R(cid:101) C(cid:101) C(cid:101)
+However, by the properties outlined in the above paragraph, this is nonzero in the K(E ),
+BPin(2)(6)
+whichcontradictsthefactitshouldbe0.
+SinceweonlyassumedthattheDehntwistandtheidentityweresmoothlyisotopicinDiff (X),
+∂
+ourassumptionmusthavebeenfaulty. Hence,thetwomapsarenotsmoothlyisotopic.
+Corollary. AsmoothfiberbundleK3#K3(cid:44)→E↓S2 musthavew (TvE)=0.
+2
+Theproofofthiscorollaryfollowstheproofof[22,Prop2.1]withK3replacedbyK3#K3.
+27
+
+[PAGE 28]
+References
+[1] M.Atiyah. K-theory. CRCPress,2018.
+[2] Michael F. Atiyah. Bott periodicity and the index of elliptic operators. Quarterly Journal of
+Mathematics,OxfordSeries,19:113–140,1968.
+[3] DaveAucklyandDanielRuberman. Familiesofdiffeomorphisms,embeddings,andpositive
+scalar curvature metrics via Seiberg-Witten theory, 2025. https://arxiv.org/abs/2501.
+11892.
+[4] David Baraglia. Non-trivial smooth families of K3 surfaces. Mathematische Annalen, 387(3-
+4):1719–1744,2023. Issuedate: December2023.
+[5] David Baraglia and Hokuto Konno. On the Bauer–Furuta and Seiberg–Witten invariants of
+familiesof4-manifolds. JournalofTopology,15(2):505–586,May2022.
+[6] David Baraglia and Hokuto Konno. Irreducible 4-manifolds can admit exotic diffeomor-
+phisms. https://arxiv.org/abs/2412.14398,2024.
+[7] Stefan Bauer. A stable cohomotopy refinement of Seiberg-Witten invariants: II. Inventiones
+mathematicae,155(1):21–40,2004.
+[8] Stefan Bauer and Mikio Furuta. A stable cohomotopy refinement of Seiberg–Witten invari-
+ants: I. InventionesMathematicae,155(1):1–19,2004.
+[9] Steven R. Costenoble and Stefan Waner. Equivariant Ordinary Homology and Cohomology,
+volume—ofLectureNotesinMathematics. Springer,Cham,1edition,2017.
+[10] RonaldFintushelandRonaldJ.Stern. Knots,links,and4-manifolds. InventionesMathemat-
+icae,134:363–400,1998.
+[11] MichaelHartleyFreedman. TheTopologyofFour-DimensionalManifolds. JournalofDiffer-
+entialGeometry,(17):357–453,1982.
+[12] Mikio Furuta. Monopole equation and the 11-conjecture. Mathematical Research Letters,
+8
+8(3):279–291,2001.
+[13] Shintaro Fushida-Hardy and Ciprian Manolescu. Math 283A Topics in Topology - 4 Mani-
+folds. Online,2020. https://stanford.edu/˜sfh/283A.pdf.
+[14] RobertE.GompfandAndra´sI.Stipsicz. 4-manifoldsandKirbycalculus. AMS,1999.
+[15] Michael Hopkins, Jianfeng Lin, Danny Shi, and Zhouli Xu. Intersection forms of spin 4-
+manifolds and the pin(2)-equivariant mahowald invariant. Communications of the American
+MathematicalSociety,2:22–132,022022.
+[16] SungkyungKang,JungHwanPark,andMasakiTaniguchi. ExoticDehntwistsandhomotopy
+coherentgroupactions. https://arxiv.org/abs/2409.11806,2024.
+[17] Sungkyung Kang, JungHwan Park, and Masaki Taniguchi. Exotic diffeomorphisms on a
+contractible4-manifoldsurvivingtwostabilizations. https://arxiv.org/abs/2510.12394,
+2025.
+28
+
+[PAGE 29]
+[18] HokutoKonno. Thehomologyofmodulispacesof4-manifoldsmaybeinfinitelygenerated.
+ForumofMathematics,Pi,12,2024.
+[19] Hokuto Konno, Jianfeng Lin, Anubhav Mukherjee, and Juan Mun˜oz-Echa´niz. The mon-
+odromy diffeomorphism of weighted singularities and Seiberg–Witten theory. https://
+arxiv.org/abs/2411.12202,2024.
+[20] HokutoKonno,AbhishekMallick,andMasakiTaniguchi.ExoticDehntwistson4-manifolds.
+https://arxiv.org/abs/2306.08607,2024.
+[21] Manuel Krannich and Alexander Kupers. On Torelli groups and Dehn twists of smooth 4-
+manifolds. https://arxiv.org/abs/2105.08904,2024.
+[22] P.B.KronheimerandT.S.Mrowka. TheDehntwistonasumoftwoK3surfaces. Mathemat-
+icalResearchLetters,27(6):1767–1783,2020.
+[23] PeterKronheimerandTomaszMrowka. MonopolesandThree-Manifolds. NewMathematical
+Monographs.CambridgeUniversityPress,2007.
+[24] Nicolaas H. Kuiper. The homotopy type of the unitary group of Hilbert space. Topology,
+3:19–30,1965.
+[25] H.BlaineLawsonandMarie-LouiseMichelsohn. SpinGeometry. PrincetonUniversityPress,
+1989.
+[26] L. Gaunce Lewis, J. Peter May, and Mark Steinberger. Equivariant Stable Homotopy Theory,
+volume 1213 of Lecture Notes in Mathematics. Springer Berlin, Heidelberg, 1 edition, 1986.
+Published: 01October1986(print),14November2006(ebook).
+[27] Andre´ Lichnerowicz. Spineurs harmoniques. Comptes Rendus Hebdomadaires des Se´ances de
+l’Acade´miedesSciences,257:7–9,1963.
+[28] Jianfeng Lin. Isotopy of the Dehn twist on K3#K3 after a single stabilization. Geometry &
+Topology,27(5):1987–2012,2023.
+[29] CaryMalkiewich. SpectraandStableHomotopyTheory(draftversion). BinghamtonUniversity
+/Author’shomepage,2025. Draftversion(first9chapters,Nov10,2025).
+[30] CiprianManolescu. Ontheintersectionformsofspinfour-manifoldswithboundary. Math-
+ematischeAnnalen,359(3–4):695–728,2014.
+[31] John W. Morgan. The Seiberg-Witten Equations and Applications to the Topology of Smooth
+Four-Manifolds. PrincetonUniversityPress,1996.
+[32] PatrickOrsonandMarkPowell.Mappingclassgroupsofsimplyconnected4-manifoldswith
+boundary. JournalofDifferentialGeometry,131(1):199–275,September2025.
+[33] FrankQuinn. Isotopyof4-manifolds. JournalofDifferentialGeometry,pages343–372,1986.
+[34] Oscar Randall-Williams. Characteristic Classes and K-theory. Web. https://www.dpmms.
+cam.ac.uk/˜or257/teaching/notes/Kthy_long.pdf.
+[35] DanielRuberman. Anobstructiontosmoothisotopyindimension4. MathematicalResearch
+Letters,5(6):743–758,1998.
+29
+
+[PAGE 30]
+[36] BirgitSchmidt. Spin4-manifoldsandPin(2)-equivarianthomotopytheory. https://d-nb.
+info/968719244/34,2003.
+[37] G.Segal. EquivariantK-theory. Inst.HautesE´tudesSci.Publ.Math.,34:129–151,1968.
+[38] N. Seiberg and E. Witten. Electric-magnetic duality, monopole condensation, and confine-
+mentinN=2supersymmetricYang-Millstheory. NuclearPhysicsB,426(1):19–52,September
+1994.
+[39] N.SeibergandE.Witten. Monopoles,dualityandchiralsymmetrybreakinginN=2super-
+symmetricQCD. NuclearPhysicsB,431(3):484–550,December1994.
+[40] Markus Szymik. Characteristic cohomotopy classes for families of 4-manifolds. https://
+arxiv.org/abs/2002.01738,2020.
+[41] TammotomDieck. TransformationGroups. DeGruyter,Berlin,NewYork,1987.
+[42] MingXu. TheBauer-FurutainvariantandacohomotopyrefinedRubermaninvariant,2004.
+30

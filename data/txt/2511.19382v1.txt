@@ -1,0 +1,412 @@
+[PAGE 1]
+The metric geometry of subspaces and convex cones of
+the Banach space revisited
+A. B. N´emeth
+Faculty of Mathematics and Computer Science
+Babes Bolyai University, Str. Kog˘alniceanu nr. 1-3
+RO-400084 Cluj-Napoca, Romania
+email: nemeth sandor@yahoo.com
+Abstract
+Using some earlier and recent results, it is proved, among other things, that in
+a uniformly convex and uniformly smooth real Banach space X, the following three
+assertions are equivalent:
+1.The metric projections onto the intersections of pairs of closed hyperplanes are
+linear; 2.The polars of the intersections of pairs of closed halfspaces are convex; 3.The
+space is an inner product space.
+Hence the linearity of the metric projections onto subspsces of X and the convexity
+of the polars of closed convex cones of X are equivalent, and booth are equivalent with
+the inner-product generatedness of the norm of X.
+1 Introduction
+ThereisanincreasinginterestinthemetricgeometryofsubspacesandconvexconesinBanach
+spaces. Notable contributions include recent papers [3], [7], [8], and [9].
+On a different note, a recent investigation into a very general notion of projection in
+Euclidean spaces [10] raises several convex geometric problems that seem to have their natural
+place in the geometry of Banach spaces [11].
+This note aims to revisit some earlier results in approximation theory in normed vector
+spaces [12] and, building on [11], provide a unified approach to the linearity of the metric
+projection onto subspaces of a Banach space and the convexity of the polars of closed convex
+cones in this space.
+1.1 The metric projections on closed convex sets
+The nonempty set C ⊆ X is called convex if
+u, v ∈ C =⇒ [u,v] ⊆ C, where [u,v] = {tu+(1−t)v : t ∈ [0,1] ⊆ R}.
+1
+5202
+voN
+42
+]AF.htam[
+1v28391.1152:viXra
+
+[PAGE 2]
+We will also use the notation for u,v ∈ X,u ̸= v, [u,v = {u+t(v −u), t ∈ R }.
++
+If A ⊆ X is a nonempty set,
+coA
+is he smallest convex set containing A and is called the convex hull of A.
+Denote by (X,∥.∥) an uniformly convex and uniformly smooth Banach space over the reals
+with its norm dual (X∗,∥.∥∗). Then for every nonempty closed convex set C ⊂ X the mapping
+P : X → C given by
+C
+P x = argmin{∥x−c∥ : c ∈ C}
+C
+is well defined and single valued. P is called the metric projection of X onto C.
+C
+1.2 Hyperplanes and halfspaces
+The set H ⊆ X is said a hyperplane with the normal a, a ∈ X∗,∥a∥ = 1 if
+H = {x ∈ X : ⟨a,x⟩ = 0}.
+A hyperplane defines two closed halfspaces defined by
+H = {x ∈ X : ⟨a,x⟩ ≥ 0}, H = {x ∈ X : ⟨a,x⟩ ≤ 0},
++ −
+and two open halfspaces defined by
+H+ = {x ∈ X : ⟨a,x⟩ > 0}, H− = {x ∈ X : ⟨a,x⟩ < 0}.
+The translate of the hyperplane H (halfspace H , H−, etc.), i. e. the sets H+u (H +
++ +
+u, H− +u, etc.) are also called hyperplane (halfspace). We also use the notations H (a) =
+−
+H (similarly for the hyperplane and the other halfspaces) to emphasise that the normal of
+−
+H is a.
+1.3 Cones and convex cones
+The nonempty set K ⊆ X is called a cone if λx ∈ K, for all x ∈ K and λ ∈ R .
++
+K is called convex cone if it a cone satisfying x+y ∈ K, for all x,y ∈ K.
+If K is a closed convex cone, then
+K◦ = {x ∈ X : P x = 0}
+K
+is called the polar of the cone K . .
+2
+
+[PAGE 3]
+1.4 The linearity of the metric projections on subspaces
+and the convexity of the polars of convex cones
+In the case of X = H, a Hilbert space, the metric projection onto every closed vector subspace
+in H is linear and the polar of each convex cone in H is also a closed convex cone. These
+properties of the metric projection are fundamental concepts in a vast theory with extensive
+applications (see, for example, the excellent monograph by E. Zarantonello [13]).
+The problem of the linearity of the metric projection onto closed subspaces of a Banach
+space is quite different. While the metric projection onto hyperplanes in a Banach space is
+linear, the linearity of the metric projection onto every closed linear subspace does not hold in
+general. This problem has been a significant concern since the middle of the last century, as
+illustrated in the monograph by I. Singer [12].
+Consideringtheexampleofthethreedimensionall spaceA.DomokosandM.M.Marsh[3]
+3
+have got unidimensional subspace admitting nonlinear metric projection.
+At a first glance it seems rather surprising the nonlinearity of metric prosection of some
+subspace of the three dimensional l space due to the well properties of this space and since
+3
+it is well known that the metric projection nonto hyperplanes (subspaces of defect one) in
+the general uniformly smooth and uniformly convex Banach space is linear. (See e.g. [12], [3]
+or [5].) (This explain for instance that the counterexample of Domokos and Marsh must be
+necessarily unidimensional subspace.)
+The methods proving the linearity of the metrfic projection on hyperplanes do not work
+for subspaces of defect greather as one.
+Recently, A. A. Khan, D. Kong, and J. Li [9] observed that for the same well-behaved
+three-dimensional Banach space the polar of some convex cone is not convex.
+As we will see next the coincidence of the above two negative results is not suprissing:
+they express the same phenomenon. Namely that the linearity of the metric projection on
+subspaces is equivalent with the convexity of the polars of convex cones.
+1.5 The origin of our method
+Let Rn be the Euclidean n-space.
+A far-reaching generalizationin Pf of the Euclidean metric projection of x ∈ Rn onto the
+K
+nonempty, closed convex cone K ⊂ Rn is the minimum point in K of the function f(x−.)
+where f is a non-negative, continuous, strictly quasiconvex function with f(0) = 0. It was
+shown by O. Ferreira and S. Z. N´emeth in [5] and [6] that a lot of the properties and problems
+concerningtheEuclideanmetricprojectionhavetheirnaturalplacesinthisverygeneralcontext
+too.
+In a similar vein A. B. N´emeth and S. Z. N´emeth in the recent paper [10] have observed
+that in this general case Pf and I − Pf are also mutually polar retraction on cones. The
+K K
+range of I −Pf is always a cone, but it is convex only with strong conditios on f. The range
+K
+of I − Pf is quit the polar K◦,f of the cone K. One of the principal achivements of [10] is
+K
+the characterization of the function f for which the polar K◦,f is convex.
+Using a convex geometric terminology the problem was settled by introducing the ad hoc
+3
+
+[PAGE 4]
+notionofthecoherentmeridian. ThedevelopedmethodhasasimpleBanachspaceformulation
+using the notion of the normalized duality mapping. This was done in [11].
+1.6 The normalized duality mapping
+The existence of a well-defined projection onto non-empty closed convex sets is an impportant
+property of reflexive Banach spaces. These are the spaces for which the bidual (X∗)∗ is linearly
+isomorphic to X.
+The uniqueness of the image of the projection characterizes strictly convex Banach spaces
+.
+Thus, to ensure the desirable properties of the metric projection, the ambient space for our
+subsequent considerations will be the uniformly concex uniformly smooth reflexive
+Banach space (X,∥.∥) with the duality pairing ⟨.⟩.
+Definition 1. In this space is well defined and basic notion the normalized duality map
+J : X → X∗ given by the relation
+⟨Jx,x⟩ = ∥Jx∥ ∥x∥ = ∥x∥2 = ∥Jx∥2 .
+X∗ X X X∗
+In our ambient space J is homeomorphism with the inverse J∗ = J−1. (See e.g. [4], [1], [3]
+, [2].)
+1.7 The main result
+The prezent note is in fact an appendix to our notes [10] and [11] showing among other things
+the following assertion:
+Theorem 1. In the uniformly convex and uniformly smooth reflexive Banach space X of
+dimension n ≥ 3 the following assertions are equivalent:
+(i) The metric projection on every nonempty linear and closed subspace of X is linear;
+(ii) The metric projection onto the intersection of pairs of closed hyperplanes is linear;
+(iii) J∗ : X∗ → X maps bidimensional subspaces of X∗ in bidimensional subspaces of X;
+(iv) The polars of the intersections of pairs of closed halfspaces are convex;
+(v) Each nonempty closed convex cone in X possesses a convex polar;
+(vi) X is an inner product space.
+Remark 1. The condition dimX ≥ 3 in the theorem is essential. If dimX ≤ 2 the
+assertion (vi) of the theorem does not hold.
+4
+
+[PAGE 5]
+2 Mutually polar retractions: definition
+and examples
+We suppose in this secrion that X is a real vector space of dimension ≥ 3.
+The mapping Q : X → X is called retraction if it is idempotent, that is, if Q2 = Q. Let
+0 be the zero mapping and I the identity mapping of X. They are retractions.
+Definition 2. The mappings P,R : X → X are called mutually polar retractions if
+(i) P and R are retractions,
+(ii) P +R = I,
+We will use the notations PX = P and RX = R.
+We will say that P and R are polars of each other. Also, the sets P and R are said
+mutually polar.
+Example 1. The mappings I and 0 are mutually polar retractions.
+Example 2. If Rn is the Euclidean n-space endowed wih the orhonormal system e1,...,en
+and the reference system it defines, then putting x = t e1 + ··· + t en, consider the
+1 n
+mappings
+Qx = |t |e1 +···+|t |en
+1 n
+and
+Px = t+e1 +···+t+en,
+1 n
+where t+ denotes the positive part of the real number t.
+Q and P are both retractions on the positive orthant Rn. I −P is retraction too, but
++
+I −Q is not.
+Example 3. If K ⊆ Rn is a closed convex cone and K◦ is the polar of K, then the metric
+projections P and P are mutually polar retractions. This is the consequence of the
+K K◦
+following decomposition theorem of Moreau (see [?], [13]).
+Theorem 2 (Moreau). Let K, L ⊂ Rn be two mutually polar closed convex cones. Then,
+the following statements are equivalent:
+(i) z = x+y, x ∈ K, y ∈ L and ⟨x,y⟩ = 0,
+(ii) x = P (z) and y = P (z).
+K L
+Example 4. If (X,K) is a Riesz space with the positive cone K then P and R defined by
+Px = x+ and Rx = −x− are mutually polar retractions. Here P = K and R = −K.
+Proposition 1. If P and R are mutually polar retractions, then
+(i) PR = RP = 0.
+5
+
+[PAGE 6]
+(ii) P ∩R = {0} and P +R = X,
+(iii) P0 = R0 = 0;
+(iv) Px−Rx = 0 if and only if x = 0.
+Proof.
+(i) From Definition 2, it follows that PR = (P +R)R−R2 = R−R2 = 0. Hence, by
+swapping P and R, we also have RP = 0.
+(ii) Let any z ∈ P ∩R. Hence, there exists x,y ∈ X such that z = Px = Ry, which, by
+using the previous item, implies z = Px = P2x = PRy = 0. The second equality is
+trivial.
+(iii) Suppose that P0 = x Then
+x = P0 = P20 = Px, ⇒ x = Px+Rx = x+Rx, ⇒ Rx = 0,
+⇒ Rx = R2x = R0, ⇒ x = Px+Rx = P0+R0 = 0.
+(iv) The equality P0−R0 = 0 is from item (iii). Suppose that Px−Rx = 0. Hence, by
+using the first equality of item (ii), we obtain Px = Rx ∈ P ∩R = {0}. Hence, the
+second equality of item (ii) yields x = Px+Rx = 0.
+The followig result of general character from the linear algepra can be verified directly:
+Lemma 1. If M and N are vector subspaces of X with the properties
+(i) M+N = X and
+(ii) M∩N = {0}
+then
+(iii) for every x ∈ X there exist a unique element Mx ∈ M and a unique element
+Nx ∈ N such that
+x = Mx+Nx
+and
+(iv) the mappings M and N defined this way are linear operators.
+If Q is a retraceion wuth Q a cone , then Q will be called cone retract.
+Proposition 2. If P and R are mutually polar retractions, then
+(i) They are together cone retracts, and they are together linear;
+6
+
+[PAGE 7]
+(ii) P and R are linear if and only if P and R are vevtor spaces;
+Proof.
+(i) From Definition P = I −R and since I is liear the assertions follow.
+(ii) If P and R are linear then their range P and R are vector spaces.
+Suppose that P and R are vector spaces. Then from the condition of polarity of P
+and R in item (ii) of Proposition 1 via Lemma 1 it follows that P and R are linear.
+3 Projection on the nonempty closed convex cone
+Theorem 3. If K ⊂ X is a nonempty, closed convex cone in the uniformly convex
+and uniformly smooth Banach space X of dimension ≥ 3, then we have for the metric
+projection P = P that
+K
+P and R = I −P (1)
+are mutually polar retractions and hence also K◦ = RX.
+Proof. The sum of P and R is obviously the identity mapping.
+We have only to show that R is idempotent.
+Since K is closed under the addition, Px+v ∈ K for any v ∈ K and since
+Px = argmin{∥x−u∥ : u ∈ K},
+we have
+∥x−Px∥ ≤ ∥x−Px−v∥
+and since the projection is unique, it follows that
+argmin{∥x−Px−v∥ : v ∈ K} = 0.
+Hence,
+P(x−Px) = argmin{∥(x−Px)−u∥ : u ∈ K} = argmin{∥x−Px−u∥ : u ∈ K} = 0, ∀x
+according to the above consideration. Thus
+PR = P(I −P) = 0. (2)
+From (2) we have
+R2 = (I −P)(I −P) = I −P −P(I −P) = I −P = R.
+7
+
+[PAGE 8]
+4 The polar of the hyperplane and of the hypercone
+Let (X,∥.∥) uniformly convex and uniformly smooth reflexive Banach space of dimension ≥ 3,
+(X∗,∥.∥∗) its norm dual and with ⟨.⟩ the associated duality mapping . In this space every
+nonempty closed convex set is the intersection of closed halfspaces ( [12], [1], [4]).
+Denote S and respectively S∗ the unit spheres in these spaces, that is:
+S = {x ∈ X : ∥x∥ = 1} and S∗ = {x∗ ∈ X∗ : ∥x∗∥∗ = 1}.
+The cone K ⊂ X is called a hypercone if K ̸= X and there is no convex cone except X
+containing it properly. Since the cloasure of a convex cone is always a closed convex cone, it
+follows that the hypercone must be closed. Since K is the intersection of closed halfspaces, it
+follows that there exists a ∈ S∗ such that
+K = H (a), a ∈ S∗,
+−
+that is a hypercone is in fact a closed halfspace whose supporting hyperplane contains 0.
+Proposition 3. If
+H(a) = {x ∈ X : ⟨a,x⟩ = 0}
+is a hyperplane in X, it can be written using J in the form
+H(a) = {x ∈ X : ⟨J(y),x⟩ = 0}
+for some y ∈ S. Thus any hypercone H (a) can be written in the form H (Jx) with some
+− −
+uniqe x ∈ S and
+H (Jx)◦ = cone{x} = {tx : t ≥ 0} = [0,x,
+−
+that is the polar of a hypercone is a closed halfline issuing from 0.
+We have similarly
+H (J(x))◦ = [0,−x.
++
+Since
+H(J(x)) = H (J(x))∩H (J(x)),
+− +
+it follows that H(J(x))◦ = H J(x)◦ ∪H J(x)◦ = [0,x∪[0,−x = span{x}.
+− +
+This means that the polar of the hyperplane is a stright line= a one dimensional vector
+space.
+Proof. Since ∥a∥∗ = 1, from the reflexivity and strict convexity of X, by James’ charac-
+terisation of strictly convex Banach spaces there exists a unique x ∈ S with
+∥a∥∗ = ⟨a,x⟩ = ∥a∥∗∥x∥
+hence, by the definition of J, we must have a = Jx.
+Take y ∈ H (J(x)), that is ⟨Jx,y⟩ ≤ 0. Hence we have
+−
+∥x−0∥ = ⟨Jx,x⟩ ≤ ⟨Jx,x−y⟩ ≤ ∥Jx∥∗∥x−y∥ = ∥x−y∥.
+8
+
+[PAGE 9]
+This shows that x ∈ H (Jx)◦ and by the homogeneitty of J that
+−
+{tx : t ≥ 0} = cone{x} = [0,x ⊂ H (Jx)◦.
+−
+From the smoothness of H (Jx), S +x and its homothetic images with center 0 are the
+−
+only spheres tangent to H (Jx). Hence H (Jx)◦ = [0,x.
+− −
+A similae reasoning yields that H (J(x))◦ = [0,−x and completes the proof.
++
+Theorem 4. The metric projection on the hyperplane of the uniformly smooth and uni-
+formly convex Banach space is linear.
+Proof. The proof is the immediate consequence of Proposition 3 and of item(ii) of Lemma
+2.
+5 The polar of the convex cone
+Proposition 4. Each closed convex cone K is the intersection of hypercones. If
+Π := {x ∈ S : K ⊂ H (Jx)},
+K −
+then
+K◦ = ∪ [0,x = coneΠ .
+x∈ΠK K
+Proof. The first assertion is the particular case of the assertion from Banach space geom-
+etry that in the uniformly convex and uniformly smooth Banach space every nonempty
+closed convex set is the intersection of closed halfspaces .
+Since K ⊂ H (Jx), ∀ x ∈ Π , from the fact that ◦ is obviously antitonic set-mapping,
+− K
+it follows that
+K◦ ⊃ ∪ [0,x.
+x∈ΠK
+Suppose that y ∈ K◦. We can suppose ∥y∥ = 1. Then the hyperplane with the normal
+Jy supports K at 0, and hence K ⊂ H (Jy). This shows that y ∈ Π and completes the
+− K
+proof.
+6 The proof of Theorem 1
+We follow in the proof the scheme : (i) ⇒ (ii) ⇒ (iii) ⇒ (iv) ⇒ (v) ⇒ (i) and (i) ⇔ (vi).
+Proof. The implication (i) ⇒ (ii) is obvious.
+(ii) ⇒ (iii).
+Take the bidimensional subspace D = span{a, b} ⊂ X∗ with a, b ∈ S∗ linearly inde-
+pendent elements.
+From (ii) the metric projection P onto the vector space V = ker{a, b} is linear. Since
+V
+P and I − P are mutually polar by Theorem 3, using Propsition 2 we conclude that
+V V
+9
+
+[PAGE 10]
+V◦ = (I −P )X is a bidimensional vector space (it is in fact the subspace generated by
+V
+the set {J−1a,J−1b}.).
+Observe that the set of normals to V is the set C = D∩S∗. Hence with
+Π := {J∗−1(c) ∈ S : V ⊂ H (c)}, c ∈ C
+V −
+we have
+V◦ = ∪ [0,.J∗−1(c) = (I −P )X
+J∗−1(c)∈ΠV V
+by Proposition 4. This means that
+{J∗−1(c) : c ∈ C} ⊂ V◦,
+and since V◦ is a vector space and J∗−1 is homogeneous that is
+spanJ∗−1(C) = J∗−1(D) ⊂ V◦,
+that shws that (iii) holds.
+The implication (iii)⇒(iv) is Corollary 3 in [11].
+(iv) ⇒ (v) is the content of Proposition 4 in [11].
+(v) ⇒ (i), The closed vector space V ⊂ X is a closed convex cone. Since kerP =
+V
+(I −P )X = V◦ is convex and P is homogeneus it follows that V◦ is a vector space and
+V V
+by Proposition 2 we have that P is linear.
+V
+Finally, the equivalence (i) ⇔ (v) is the classical result in [12].
+Remark 2. The theoren contains the following implicite results:
+(i) In the uniformly convex and uniformly smooth Banach space of dimension ≥ 3 the
+metric projection on subspaces are linear if and only if the polars of convex cones
+are convex. Each one of these conditions characterizes inner product spaces.
+(ii) In the uniformly smooth and uniformly convex Banach space of dimension ≥ 3 the
+normalized duality mapping maps bidimensional subspaces in bidimensional ones if
+and only if it is linear. This property characterizes inner product spaces,
+References
+[1] I. Cioranescu Geometry of Banach spaces, duality mappings and nonlinear problems.
+Springer Verlag, 2012.
+[2] K. Deimling Nonlinear Functional Analysis. Springer Verlag, 1985.
+[3] A. Domokos and M. M. Marsh Projection onto cones in- Banach spaces. Fixed Point
+Theory 19, 1-12, 2018.
+10
+
+[PAGE 11]
+[4] S. S. Dragomir Semi-inner products and applications. Nova Sc ience Publishers Inc.
+Haupage NY, 2004.
+[5] O. P. Ferreira and S. Z. N´emeth Generalized projections onto convex sets. J, Glob.
+Optim. 52, 831-842, 2012.
+[6] O. P. Ferreira and S. Z. N´emeth Generalized isotone projection cones. Optimization, 62,
+1087-1098, 2012.
+[7] A. A. Khan and J. Li Approximating properties of the metric and generalized metruic pro-
+jections in uniformly convex and uniformly smooth Banach spaces. arXiv: 2303.03587v1
+[math.OC] 2023.
+[8] A. A. Khan and J. Li Characterization of the metric and generalized metric projections
+on subspaces of Banach spaces. Joourn. Math. Anal. Appl. 531, 127865 2824.
+[9] A. A. Khan , D. Kong and J. Li Dual and generalized dual cones in Banach spaces.
+Optimization Letters 19, 389-412, 2025.
+[10] A. B. N´emeth and S. Z. N´emeth About the kernel of strongly quasiconvex function
+generated projections. arXiv: 2504.20773v1 [math,FA] 29Apr.2025.
+[11] A. B. N´emeth In which Banach space is the polar of every convex cone convex. arXiv:
+2507.22739v1 [math,FA], 2025.
+[12] I. Singer Best approximation in normed linear spaces by elements of linear subspaces.
+Springer-Verlag, Berlin , Heidelberg, 1970.
+[13] E. Zarantonello. Projections on Convex Sets in Hilbert Spaces and Spectral Theory
+Contribution to Nonlinear Functonal Analysis, University of Wisconsin-Modison, 1971.
+11

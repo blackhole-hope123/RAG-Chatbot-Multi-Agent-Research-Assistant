@@ -14,4 +14,4 @@ requests
 rank_bm25
 nltk
 python-dotenv
-bm25-okapi
+openai

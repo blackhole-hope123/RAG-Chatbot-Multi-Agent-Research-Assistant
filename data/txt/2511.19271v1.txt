@@ -1,0 +1,1504 @@
+[PAGE 1]
+Normalized solutions for the nonlinear
+Schro¨dinger equation with trapping potential
+Junwei Yu
+November 25, 2025
+Abstract
+Westudytheexistenceandmultiplicityofpositivenormalizedsolutionswithprescribed
+L2-normfortheSobolevcriticalSchro¨dingerequation
+
+
+−∆U+V(x)U=λU+|U|2∗−2U inRN,
+(cid:90)
+
+U2dx=ρ2,
+RN
+where N ≥ 3, V ≥ 0 is a trapping potential, λ ∈ R and 2∗ = 2N . Our first result is
+N−2
+that the existence of local minimum solutions for ρ ∈ (0,ρ∗), for some suitable ρ∗ > 0,
+under appropriate assumptions on the potential. These solutions correspond to ground
+states. Oursecondresultconcernstheexistenceofmountainpasssolutions,underthesame
+assumptions.
+AMS-SubjectClassification. 35J20,35B33,35Q55,35Q89,35J61.
+Keywords. EnergycriticalSchro¨dingerequations,constrainedcriticalpoints,solitarywaves,normalizedsolutions,
+trappingpotential.
+1 Introduction
+Inthispaper,westudytheexistenceandmultiplicityofstandingwavesofprescribed L2-norm
+fortheevolutiveSobolevcriticalSchro¨dingerequation
+iΦ +∆Φ−V(x)Φ+|Φ|2∗−2Φ =0, (t,x) ∈R×RN, (1.1)
+t
+where Φ = Φ(t,x) : R×RN → C, denotes the wave function, V is a (real valued) potential,
+N ≥3and2∗ = 2N istheSobolevcriticalexponent.
+N−2
+Werecallthatstandingwavesto(1.1)aresolutionsoftheform
+Φ(t,x) = e −iλtU(x), (t,x) ∈R×RN,
+whereU isarealfunctionand λ ∈R. Thisansatzleadstotheellipticproblem
+−∆U+V(x)U = λU+|U|2∗−2U U in H1(RN), λ ∈R.
+Such equations appear in various physical phenomena, including nonlinear optics and the
+theory of Bose-Einstein condensation. To study the existence and qualitative properties of
+1
+5202
+voN
+42
+]PA.htam[
+1v17291.1152:viXra
+
+[PAGE 2]
+solutions,oneofthemostpowerfultoolsisthevariationalmethod,whichallowsustointerpret
+thesolutionsascriticalpointsofsuitablefunctionalsassociatedwiththeequation.
+There are mainly two variational approaches that have been developed in this framework.
+The first one considers the parameter λ fixed and aims to find the critical points of the corre-
+spondingactionfunctional A : H1(RN) →R,definedby
+λ
+A (U) = 1(cid:90) (cid:0) |∇U|2+(V−λ)|U|2(cid:1) − 1 (cid:90) |U|p.
+λ 2 RN p RN
+as in [3]. The second approach, following [6], treats λ as an unknown parameter and focus
+insteadontheenergyfunctional E : Q →R,definedby
+ρ
+E(U) = 1(cid:90) |∇U|2dx+ 1(cid:90) V(x)U2dx− 1 (cid:90) |U|2∗ dx
+2 RN 2 RN 2∗ RN
+constrainedtothe L2-sphere
+(cid:26) (cid:90) (cid:27)
+Q = U ∈ H1(RN) : U2 = ρ2 ,
+ρ
+RN
+where λ appears as a Lagrange multiplier. Under the assumptions imposed on the potential
+V(x) and the mass ρ, these two approaches lead to distinct existence and multiplicity results,
+each requiring delicate analytical techniques. In this paper, we adopt the second method, as
+providesinformationontheorbitalstabilityoftheassociatedstandingwaves: localminimizers
+usually give rise to orbitally stable sets, whereas saddle points should correspond to unstable
+solitons.
+LetV =0,weconsiderthefreepurepowerenergy E : Q →R,definedby
+0 ρ
+E (U) = 1(cid:90) |∇U|2dx− 1 (cid:90) |U|2∗ dx,
+0 2 RN 2∗ RN
+constrainedto Q . Definethescaling
+ρ
+R+ ∋ h (cid:55)→U (x) := hN/2U(hx) ∈ Q ,
+h ρ
+oneobtains
+E (U ) =
+h2 (cid:90)
+|∇U|2dx−
+h2∗ (cid:90)
+|U|2∗ dx,
+0 h 2 RN p RN
+whichyieldsE hasamountainpassgeometryonQ . Ingeneral,themountainpassgeometry
+0 ρ
+may give rise to two types of critical points. More precisely, such geometry provides Palais-
+Smale sequences at two distinct energy levels: a mountain pass level and a local minimum
+level. Actually, local minimizing sequences are not necessarily Palais-Smale sequences, but
+onecanapplyEkeland’svariationalprincipletoconstructanewPalais-Smalesequenceatthe
+localminimumlevel.
+ForE onQ ,thesequenceassociatedtothelocalminimumlevelalwaysconvergesweakly
+0 ρ
+inH1(RN)to0,andhencedoesnotyieldanormalizedsolution. Ontheotherhand,themoun-
+tainpasssolutionexistsonlyindimension N ≥5,sincethescaledAubin-Talentifunctionsare
+notin L2(RN) for N =3,4.
+It is natural to expect that the mountain pass geometry can be extended to perturbations
+of E , such as those involving combined nonlinearities, different domains, non-constant po-
+0
+tentials or more general nonlinearities. Consequently, under these perturbations, two natural
+2
+
+[PAGE 3]
+questions arise: does a local minimizer exist? And does a mountain pass solution exist, even
+indimensions N =3,4?
+Indeed, in some cases in the literature it has been proved that the answers to the above
+questions are positive. In the Sobolev critical case, the perturbation which is given by com-
+bined nonlinearities, was first introduced by Soave [25]. Soave proved the existence of a local
+minimizer and left the existence of a mountain-pass solution as an open question. Later, the
+problemwassolvedbyJeanjeanandLe[13]for N ≥4andbyWeiandWu[30]for N =3. For
+relatedresultsintheSobolevcriticalcase,wereferthereadertostudiesonboundeddomains
+[7,23,26],onsystems[18],andonpotentials[29].
+Notice that the Sobolev subcritical case has been investigated much more. Since the sem-
+inal work of Jeanjean [11], the analysis of normalized solutions to Schro¨dinger equations has
+attracted considerable attention in the last ten years. While below we provide a more de-
+tailed discussion of the literature concerning different types of perturbations, from this gen-
+eral perspective we mention here only a few recent works, and refer the interested reader
+to the references therein for further contributions: e.g. equations on bounded domains(step
+welltrappingpotential)[16,21];aboutcombinednonlinearities[24];equationswithpotentials
+[2,15];equationsonmetricgraphs[1,8,4,19,20];equationsonproductspace[28,22].
+In the present paper, we deal with the perturbation: V is a trapping potential. Therefore,
+weconsidertheproblem
+
+
+−∆U+V(x)U = λU+|U|2∗−2U inRN,
+(cid:90) (1.2)
+ U2dx = ρ2,
+RN
+in the unknown (U,λ) ∈ H1(RN)×R, where ρ > 0, N ≥ 3, 2∗ := 2N is the Sobolev critical
+N−2
+exponent, and V : Rn → R is a non-negative locally Lipschitz trapping potential in the sense
+thatforeachx ∈Rn,thereexistsaneighborhoodB(x )ofx andaconstantL >0(depending
+0 0 0
+on B(x ))suchthat
+0
+|V(x)−V(y)| ≤ L|x−y|, ∀x,y ∈ B(x ), (1.3)
+0
+and
+V ≥0 and lim V(x) = +∞. (1.4)
+|x|→∞
+Throughout the whole paper, we shall always assume that V satisfies (1.3), (1.4), and in
+addition,thereexistsaconstantC >0suchthat
+−2V(x) ≤ ∇V(x)·x ≤CV(x). (1.5)
+Inthispaper,wewillfindsolutionsofequation(1.2),thus,theassociatedfunctionalshould
+bewelldefined. Weintroducetheenergyspace
+(cid:26) (cid:90) (cid:16) (cid:17) (cid:27)
+H := U ∈ H1(RN) : |∇U|2+(V+1)U2 dx < +∞ , (1.6)
+RN
+endowedwiththenorm
+(cid:90) (cid:16) (cid:17)
+∥U∥2 = |∇U|2+(V+1)U2 dx. (1.7)
+H
+RN
+Then, solutions of (1.2) correspond to critical points of the energy functional E : H → R,
+definedby
+E(U) = 1(cid:90) |∇U|2dx+ 1(cid:90) V(x)U2dx− 1 (cid:90) |U|2∗ dx
+2 RN 2 RN 2∗ RN
+3
+
+[PAGE 4]
+constrainedtothe L2−sphere
+(cid:26) (cid:90) (cid:27)
+M = U ∈ H : U2 = ρ2 ,
+ρ
+RN
+wherethenumber λ playingtheroleofaLagrangemultiplier.
+Tostateourresultsweneedthefollowingdefinition.
+Definition 1.1. We say that U is a normalized ground state of (1.2) if U is a critical point of
+0 0
+E constrainedto M ,i.e. itsolves(1.2),and
+ρ
+E(U 0 ) =inf{E(U):U ∈ M ρ , ∇ M ρ E(U) =0}.
+Theorem 1.2. Let N ≥ 3 and assume that (1.3), (1.4) and (1.5) hold. Then there exists ρ∗ > 0 such
+that,forevery0< ρ < ρ∗,(1.2)hasapositivesolution,whichcorrespondstoalocalminimizerofEon
+M ,andwhichis,inaddition,agroundstate.
+ρ
+Theorem1.3. Let N ≥3andassumethat(1.3),(1.4)and(1.5)hold. Moreover,if N ≥6,assumealso
+V(0) =0. (1.8)
+Thenthereexistsρ∗ >0suchthat,forevery0< ρ < ρ∗,(1.2)hasasecondpositivesolution,whichis
+atamountainpasslevel EonM .
+ρ
+Remark1.4. SinceV isalocallyLipschitzpotentialwithV ≥0,thestrongmaximumprinciple
+implies that the non-negative solutions obtained in Lemma 4.2 and 5.5 are in fact strictly
+positive.
+Remark 1.5. A typical example satisfying assumptions (1.3)-(1.5) is the polynomial-type po-
+tential
+V(x) = |x|α,
+forany α >0. Moreover,theassumption(1.8)isalsosatisfied.
+Remark1.6. Wewillseethattheassumption(1.8)canbeweakened. ByLemma5.2,weobtain
+that
+2s2
+∥V∥ L∞(BR (0)) < s+1 λ µ , (1.9)
+where s → 1+ definedinLemma5.2, λ > 0denotestheLagrangemultiplierassociatedwith
+µ
+thegroundstate u introducedinSection4, R >0canbechosenarbitrarilysmall.
+µ
+Remark1.7. Theassumption(1.9)maynotbeoptimalfortheproofofthemountain-passlevel.
+We can employ alternative estimation methods, as in [23]. By [23, Lemma 3.7.], we obtain a
+differentestimate,for0< ρ < ρ∗∗ ≤ ρ∗, N ≥4and
+1
+∥V∥ L∞(BR (0)) <
+N
+λ 1 +h(ρ),
+where λ is the first eigenvalue defined in (3.2), h(ρ) → 0 as ρ → 0. However, this approach
+1
+failsinthecase N =3. Sincein N =3,itrequirestheadditionalassumption
+4
+λ (B (0)) < λ ,
+1 R 1
+3
+whichinturnimpliesthat R mustbesufficientlylarge. ThiswouldrequireV tobesmallona
+largeball,whichisnotadesirableassumption.
+4
+
+[PAGE 5]
+Remark1.8. Withthehelpoftheleft-handsideofassumption(1.5),wecandeterminethesign
+of λ. Moreover, an interesting question to consider is what would happen in the absence of
+thiscondition.
+In this case, the local minimizer u obtained in Theorem 1.2 may not be a ground state.
+µ
+Moreprecisely, Lemma 2.3may nolongerhold. It followsthat Lemma5.2fails. However, the
+energy level can still be estimated using the method described in Remark 1.7. By applying
+Struwe’smonotonicitytrick(anontrivialadaptationof[12]),weobtainthedesiredresultona
+setofpositivemeasure.
+Remark 1.9. The main difficulties in our analysis are the following. First, the boundedness
+of the Palais-Smale sequences is nontrivial due to the normalization constraint. Second, the
+compactness of the Palais-Smale sequences is delicate because of the presence of the Sobolev
+criticalexponent2∗.
+To overcome these difficulties, we employ two main tools. For the first issue, we use a
+scalingtechniqueintroducedin[11]. Forthesecond,wefollowtheideain[27,Ch.III,Thm.3.1]
+and develop the following approach to analyze the loss of compactness: if a bounded Palais-
+Smale sequence does not converge strongly, the corresponding critical levels jumps of a fixed
+quantity.
+Thepaperisorganizedasfollows: InSection2,wefirstintroduceachangeofvariablesthat
+movestheparameterfromtheconstrainttotheequation(andtotheenergy). Wethenpresent
+several preliminary results, focusing in particular on the estimate of λ and the compactness
+properties of Palais-Smale sequences; Section 3 is devoted to the description of the mountain
+pass geometry and the introduction of two distinct candidate critical levels of E; finally, we
+proveourmainresultsinSections4(Theorem1.2)and5(Theorems1.3).
+2 Notation and preliminary results
+Forconvenienceofcalculationweapplythetransformation
+u =
+1
+U, µ =
+ρ2∗−2
+>0, (2.1)
+ρ
+toconvertproblem(1.2)intothefollowingone,whichalsoincorporatesthesigncondition:
+(cid:40) −∆u+V(x)u = λu+µ|u|2∗−2u inRN,
+(2.2)
+(cid:82)
+u ≥0, u2dx =1..
+RN
+Thus, the solutions of (2.2) correspond to critical points of the energy functional E : H → R,
+µ
+definedby
+E (u) = 1(cid:90) |∇u|2dx+ 1(cid:90) V(x)u2dx− µ (cid:90) |u|2∗ dx (2.3)
+µ 2 RN 2 RN 2∗ RN
+constrainedtothe L2-sphere
+(cid:26) (cid:90) (cid:27)
+M:= M = u ∈ H : u2 =1 .
+1
+RN
+Since U = ρu and u ∈ M, we have U ∈ M . It follows that, once the existence of a
+ρ
+local minimizer, a ground state, and a mountain pass solution for E over M is established,
+µ
+Theorems1.2and1.3canbederivedbythechangeofvariablein(2.1).
+5
+
+[PAGE 6]
+Fromthedefinitionof H,wehavethecompactembedding
+H (cid:44)→ Lp(RN) for2≤ p <2 ∗ . (2.4)
+By (1.3) and (1.4), we introduce the the first eigenvalue λ > 0 and the first eigenfunction
+1
+φ >0, ∥φ ∥2 =1with φ ∈ H, φ ∈C2,β(RN) forevery0< β <1,oftheproblem
+1 1 2 1 1
+−∆φ +V(x)φ = λ φ , (2.5)
+1 1 1 1
+(see[17,endofSection1]).
+First,wehavethefollowingclassicalPohozaevidentity.
+Lemma2.1. Ifusolves
+(cid:40) −∆u+V(x)u = λu+µ|u|2∗−2u inRN,
+(cid:82)
+u ≥0, u2dx =1.
+RN
+WehaveusatisfiesthefollowingPohozaevidentity
+(cid:90)
+|∇u|2dx−
+1(cid:90)
+∇V(x)·xu2dx = µ
+(cid:90)
+|u|2∗ dx (2.6)
+RN 2 RN RN
+Wethenestablishanestimateforthevalueof λ.
+Lemma2.2. Let(u,λ) ∈ H×Rbeasolutionof (2.2),whereuisnontrivialandnon-negative. Then
+0≤ λ < λ .
+1
+Proof. Bytaking φ and u astestfunctionsin(2.2)and(2.5),respectively,wededuce
+1
+(cid:90) (cid:90) (cid:90) (cid:90)
+∇u·∇φ dx+ V(x)uφ dx = λ uφ dx+µ
+|u|2∗−2uφ
+dx,
+1 1 1 1
+RN RN RN RN
+(cid:90) (cid:90) (cid:90)
+∇u·∇φ dx+ V(x)uφ dx = λ uφ dx,
+1 1 1 1
+RN RN RN
+whichmeansthat
+(cid:90) (cid:90)
+(λ −λ) uψ dx = µ
+|u|2∗−2uψ
+dx.
+1 1 1
+RN RN
+Recallingthatboth u and ψ arestrictlypositiveinRN,and µ >0,weobtainthat λ < λ .
+1 1
+Ontheotherhand,by(2.6)and(2.2),wehave
+(cid:90) 1(cid:90) (cid:90)
+λ u2dx = ∇V(x)·xu2dx+ V(x)u2dx.
+RN 2 RN RN
+Theresultisstraightforwardunderassumptionassumption(1.5)and ∥u∥ =1.
+2
+AsanimmediateconsequenceofLemma2.2,itfollowsthat E isboundedfrombelow.
+µ
+Lemma2.3. Letubeasolutionof (2.2). Then
+1 (cid:16) (cid:17)
+E (u) ≥ ∥u∥2 −1 .
+µ N H
+6
+
+[PAGE 7]
+Proof. ByLemma2.2,weknowthat λ ≥0. Since u solves(2.2),wehave
+E µ (u) = 1 2 ∥u∥2 H − 1 2 − 2 µ ∗ ∥u∥2 2 ∗ ∗
+1 1 1 (cid:16) (cid:17) 1
+= ∥u∥2 − − ∥u∥2 −1 + λ
+2 H 2 2∗ H 2∗
+1 (cid:16) (cid:17) 1 1 (cid:16) (cid:17)
+= ∥u∥2 −1 + λ ≥ ∥u∥2 −1 ,
+N H 2∗ N H
+andthelemmafollows.
+From (1.5) and Gro¨nwall’s inequality, we have the following lemma concerning the poten-
+tialitem.
+Lemma2.4. Foreveryh >0,thereexistsC(h) >0suchthat
+(cid:90) (cid:90)
+V(hx)u2dx <C(h) V(x)u2dx.
+RN RN
+Proof. Recall(1.5),whichyields
+−2V(x) ≤ ∇V(x)·x ≤CV(x).
+First,let h ≥1. ApplyingGro¨nwall’sinequalitytothemap h (cid:55)→V(hx),weobtain
+∂ (cid:16) (cid:17)
+h −CV(hx) = −Ch −C−1V(hx)+h −C∇V(hx)·x ≤0,
+∂h
+whichimpliesthat
+V(hx) ≤ hCV(x).
+Similarly,for0< h <1,wehave
+V(hx) ≤ h −2V(x),
+whichcompletestheproof.
+Moreover,werecallthefollowingconcentration-compactnessresultfrom[9,14].
+Lemma2.5. Let(u ) beaboundedsequencein D1,2(RN),anddefine
+n n
+ 
+(cid:90) thereexists(n k ) k ⊂N, (α k ) k ⊂R, (x k ) k ⊂RN, with
+m(u) =sup  RN |u|2∗ : α − k N/2∗ u nk (cid:18)·− α x k (cid:19) ⇀ u  .
+k
+Then,m(u) =0ifandonlyifu →0stronglyin L2∗ (RN).
+n
+To proceed with the analysis of the convergence of Palais-Smale sequences, we turn to the
+followingresult,whichisavariantof[27,Ch. III,Thm. 3.1].
+Lemma2.6. Let(u ,λ ) beaboundedPalais-Smalesequencefor E onMandassumethat
+n n n µ
+∥u −
+n
+∥
+H
+→0.
+Then, up to subsequences, there exist u0 ∈ H, u0 ≥ 0 and λ0 ∈ R such that u ⇀ u0 weakly in H,
+n
+λ → λ0 >0and
+n
+−∆u0+V(x)u0 = µ(u0)2∗−1+λ0u0.
+Moreover,onlyoneofthetwofollowingholds:
+7
+
+[PAGE 8]
+1. u → u0 stronglyinH,
+n
+2. u ⇀ u0 inH(butnotstrongly),and
+n
+E µ (u n ) ≥ E µ (u0)+ 1 SN/2µ1−N 2 +o(1), as n → +∞. (2.7)
+N
+Proof. Since (u n ) n is bounded in H and ∥u− n ∥ H → 0, there exist u0 ≥ 0 such that u n ⇀ 0
+weaklyin H. Asrecalledin(2.4),duetothecompactembedding,wehave
+u → u0 in L2(RN).
+n
+Setting u = u −u0,wehave
+1,n n
+u ⇀0 weaklyin H and stronglyin Lp(RN) p ∈ [2,2 ∗).
+1,n
+BytheBrezis-Lieblemma,wehave
+∥∇u
+n
+∥2
+2
+= ∥∇u0∥2
+2
++∥∇u
+1,n
+∥2
+2
++o(1), ∥u
+n
+∥2
+2
+∗
+∗
+= ∥u0∥2
+2
+∗
+∗
++∥u
+1,n
+∥2
+2
+∗
+∗
++o(1),
+and
+(cid:90) (cid:90) (cid:90)
+V(x)u2dx = V(x)(u0)2dx+ V(x)u2 dx+o(1),
+RN
+n
+RN RN
+1,n
+whichyieldthat
+E (u ) = E (u0)+E (u )+o(1). (2.8)
+µ n µ µ 1,n
+Now,bythedefinationoftheenergyspaceHandthenorm(see(1.6)and(1.7)),(u ) satisfies
+1,n n
+∥u 1,n ∥2 H = µ∥u 1,n ∥2 2 ∗ ∗ +o(1). (2.9)
+Thus, if u → 0 in H, we are in case 1. If not, we we are left to show that case 2 holds. We
+1,n
+assume that there exists a suitable positive constant δ such that ∥u 1,n ∥ H ≥ δ. By (2.9), we
+obtainthatthereexistsaconstant δ >0suchthat
+1
+∥u 1,n ∥ 2∗ ≥ δ 1 >0.
+ByLemma2.5thereexistsequences (α ) , (x ) ,andanon-trivial u1 ∈ H suchthat
+n n n n
+u˜ = α −N 2 −2 u
+(cid:18)·−x
+n
+(cid:19)
+⇀ u1 weaklyin H.
+1,n n 1,n
+α
+n
+Withoutlossofgenerality,aftertranslatingwemayassume x =0;moreover,directcomputa-
+n
+tionsshowthat
+∥∇u˜ 1,n ∥2 2 = ∥∇u 1,n ∥2 2 , ∥u˜ 1,n ∥2 2 ∗ ∗ = ∥u 1,n ∥2 2 ∗ ∗, and ∥u˜ 1,n ∥2 2 = α2 n ∥u 1,n ∥2 2 . (2.10)
+Therefore,uptosubsequences,wehavetwodifferentcases.
+Case1: α ̸→ ∞. From u ∈ H,(2.4)and(2.10),wehave
+n 1,n
+∥u˜ ∥2 = α2∥u ∥2 →0, as n → +∞,
+1,n 2 n 1,n 2
+which implies that u˜ → 0 strongly in L2(RN). Thus, we can deduce that u1 = 0 a.e. in RN,
+1,n
+acontradictionwiththefactthat u1 isnontrivial.
+8
+
+[PAGE 9]
+Case 2: α → ∞. Without loss of generality, we may assume that α > 1 for large n. For
+n n
+every ψ(x) ∈C ∞(RN),wedefine
+0
+φ (y) = ψ(α y).
+n n
+Hence, φ (x) ∈C ∞(RN) and
+n 0
+∥φ ∥2 = α −N∥ψ∥2, ∥∇φ ∥2 = α2−N∥∇ψ∥2.
+n 2 n 2 n 2 n 2
+By(2.9)and φ (x) ∈C ∞(RN),wehave,as n → +∞,
+n 0
+(cid:90) (cid:90) (cid:90) (cid:16) (cid:17)
+∇u ∇φ dx−µ |u |2∗−2u φ dx = λ0−V(x) u φ dx+o(∥φ ∥ ).
+RN
+1,n n
+RN
+1,n 1,n n
+RN
+1,n n n H1
+Fromthis,weobtainthat
+(cid:90) (cid:90)
+∇u˜ (x)∇ψ(x)dx−µ |u˜
+(x)|2∗−2u˜
+(x)ψ(x)dx
+1,n 1,n 1,n
+RN RN
+=α n
+N
+2
+−1 (cid:20)(cid:90)
+∇u 1,n ∇φ n dx−µ
+(cid:90)
+|u 1,n
+|2∗−2u
+1,n φ n dx
+(cid:21)
+(2.11)
+RN RN
+=α N 2 −1 (cid:90) (cid:16) λ0−V(x) (cid:17) u φ dx+o(∥φ ∥ ).
+n
+RN
+1,n n n H1
+SinceV ∈C0,1(RN),ψ(x) ∈C ∞(RN),and(u ) isaboundedsequencein H,itfollowsfrom
+loc 0 1,n n
+theHo¨lderinequalitythatthereexistsaconstantC >0suchthat
+1
+(cid:90) (cid:18)(cid:90) (cid:19)1 2 (cid:18)(cid:90) (cid:19)1 2
+V(x)u (x)φ (x)dx ≤ V(x)u2 (x)dx V(x)φ2(x)dx
+RN
+1,n n
+RN
+1,n
+RN
+n
+= α
+−N
+2
+(cid:18)(cid:90)
+V(x)u2 (x)dx
+(cid:19)1
+2
+(cid:18)(cid:90)
+V
+(cid:18)
+x
+(cid:19)
+ψ2(x)dx
+(cid:19)
+2
+1
+n RN 1,n RN α n
+−N
+≤ α 2C .
+n 1
+Therefore,by(2.11),wehave
+(cid:12)(cid:90) (cid:90) (cid:12)
+(cid:12)
+(cid:12) ∇u˜ 1,n ∇ψdx−µ |u˜ 1,n
+|2∗−2u˜
+1,n ψdx
+(cid:12)
+(cid:12)
+(cid:12) RN RN (cid:12)
+≤ α N 2 −1
+(cid:34)
+λ0∥u ∥ ∥φ ∥ +
+(cid:18)(cid:90)
+V(x)u2 (x)dx
+(cid:19)1
+2
+(cid:18)(cid:90)
+V(x)φ2(x)dx
+(cid:19)1
+2 +o(∥φ ∥ )
+(cid:35)
+n 1,n 2 n 2
+RN
+1,n
+RN
+n n H1
+(cid:16) (cid:17)
+≤Cλ0α −1+C α −1+o ∥∇ψ∥ +α −1∥ψ∥ →0,
+n 1 n 2 n 2
+as α → +∞. Thus,weobtainthat u˜ satisfies
+n 1,n
+(cid:90) (cid:90)
+|∇u˜ |2dx−µ |u˜ |2∗ dx = o(1), and −∆u1 = µ|u1|2∗−2u1. (2.12)
+1,n 1,n
+RN RN
+Hence,combining(2.12)andtheSobolevinequality,wehave
+(cid:18) (cid:19)
+1
+2
+∥∇u˜
+1,n
+∥2
+2
+−
+2
+µ
+∗
+∥u˜
+1,n
+∥2
+2
+∗
+∗
+= 1
+2
+−
+2
+1
+∗
+∥∇u˜
+1,n
+∥2
+2
++o(1)
+= N 1 ∥∇u˜ 1,n ∥2 2 +o(1) ≥ N 1 ∥∇u1∥2 2 +o(1) ≥ N 1 S N 2µ1−N 2 +o(1).
+9
+
+[PAGE 10]
+Then,byV ≥0,wehave
+E µ (u 1,n ) = 1 2 ∥∇u˜ 1,n ∥2 2 − 2 µ ∗ ∥u˜ 1,n ∥2 2 ∗ ∗ + 2 1(cid:90) V(x)u2 1,n dx ≥ N 1 S N 2µ1−N 2 +o(1),
+which,togetherwith(2.8),yields(2.7).
+3 Mountain pass geometry
+Inordertoinvestigatethegeometricstructureof E ,wedefinethesets
+µ
+(cid:110) (cid:111) (cid:110) (cid:111)
+B = u ∈ M : ∥u∥2 < α and U = u ∈ M : α−ε ≤ ∥u∥2 ≤ α , (3.1)
+α H α H
+where ε > 0 is a sufficiently small fixed constant. Recall (2.5), we have the first eigenvalue
+λ > 0 and the first eigenfunction φ > 0, ∥φ ∥2 = 1 with φ ∈ M, φ ∈ C2,β(RN) for every
+1 1 1 2 1 1
+0< β <1oftheproblem
+−∆φ +V(x)φ = λ φ , (3.2)
+1 1 1 1
+whichimpliesthat B isnon-emptyifandonlyif α ≥ λ +1.
+α 1
+Then,wefindthe E possessesthefollowingmountainpassstructure.
+µ
+Lemma3.1. Assumethat
+(cid:32) (cid:33) 2
+SN/2 N−2
+µ < (3.3)
+N(λ +1)
+1
+Letusdefine
+α¯ =
+SN/2µ1−N
+2 +1. (3.4)
+Then
+0<infE ≤ E(φ ) < E ∗ ,
+µ 1
+B
+α¯
+where
+E ∗ =min{E(u): u ∈ U }.
+α¯
+Proof. From(3.2),wehave
+E µ (φ 1 ) = 1 2 (cid:16) ∥φ 1 ∥2 H −1 (cid:17) − 2 µ ∗ ∥φ 1 ∥2 2 ∗ ∗ = 1 2 λ 1 − 2 µ ∗ ∥φ 1 ∥2 2 ∗ ∗ ≤ 1 2 λ 1 . (3.5)
+Then,combining(3.3),(3.4)and(3.5),wehave
+E ∗ ≥ E µ (u) ≥ 1 2 (cid:16) ∥u∥2 H −1 (cid:17) − 2 µ ∗ ∥u∥2 2 ∗ ∗
+1(cid:16) (cid:17) µ (cid:16)
+(cid:17)2∗
+≥ ∥u∥2 −1 − ∥u∥2 −1 2
+2 H 2∗S2∗/2 H
+(cid:18) (cid:19)
+≥
+1
+−
+ε SN/2µ1−N
+2 −
+1
+>
+1
+λ 1 ,
+N 2 2 2
+whichyieldsthat
+1
+E ∗ > λ ≥ E(φ ) ≥infE >0.
+1 1 µ
+2 B
+α¯
+10
+
+[PAGE 11]
+Motivated by the previous lemma, we introduce two energy levels, depending on µ: one
+associatedwithalocalminimizer,andtheotherwithamountainpass. Bothlevelsareregarded
+ascandidatecriticalpointsforE (asdefinedin(2.3)),whoseactualcriticalitywillbediscussed
+µ
+inthefollowingsections.
+First,weintroducetheenergylevelassociatedwithacandidatelocalminimumas
+m =infE . (3.6)
+µ µ
+B
+α¯
+ByLemma3.1,wehave
+m
+µ
+<
+1 SN/2µ1−N
+2. (3.7)
+N
+Ontheotherhand,aftertakingintoaccountthecandidatelocalminimum,weturntoasecond
+candidatecriticalvalueofmountainpasstype. ByLemma3.1,any w ∈ U satisfies
+α
+E µ (w) >
+1 SN/2µ1−N
+2 (3.8)
+N
+which provides the necessary energy separation from the local minimum, ensuring that any
+continuous path starting in the interior of the ball B and leaving its closure (i.e., entering
+α
+the exterior region H\B ) must pass through a point on the sphere U with energy strictly
+α α
+exceeding
+1SN/2µ1−N
+2. Consequently, this condition provides the mountain pass geometry
+N
+requiredtodefinethecorrespondingcriticalvalue.
+To this end, we need to select two functions w ,w in M, serving as endpoints for the
+1 2
+mountainpass,satisfyingthefollowingproperties:
+∥w
+1
+∥2
+H
+< α, E
+µ
+(w
+1
+) <
+N
+1 SN/2µ1−N 2, (3.9)
+and
+∥w ∥2 > α, E (w ) ≤0. (3.10)
+2 H µ 2
+Under the assumption (3.3), it follows from Lemma 3.1 that we may choose w = φ , and
+1 1
+consequently,wehave
+∥φ
+1
+∥2
+H
+= λ
+1
+< α, E
+µ
+(φ
+1
+) <
+N
+1 SN/2µ1−N 2. (3.11)
+where λ and φ definedin(3.2). Hence,(3.9)isestablished.
+1 1
+Ontheotherhand,condition(3.10)canbeeasilyrealized. Forevery u ∈ M and h >0,we
+definethescaling
+N
+u
+h
+(x) := h⋆u(x) = h2u(hx), (3.12)
+sothatbyLemma2.4,thefunctional
+E (u ) =
+h2 (cid:90)
+|∇u|2dx+
+1(cid:90)
+V
+(cid:16)x(cid:17)
+u2dx−
+µh2∗ (cid:90)
+|u|2∗ dx (3.13)
+µ h 2 RN 2 RN h 2∗ RN
+is well defined. Then, the following lemma ensures that the scaled function remains in the
+constraint M andcanserveastherightendpointofthemountainpass(see(3.10)).
+Lemma3.2. Letu ∈ Mbefixed. Foreveryh >0,wehaveu ∈ Mand
+h
+∥∇u ∥ → +∞ and E (u ) → −∞ as h → +∞.
+h 2 µ h
+11
+
+[PAGE 12]
+Proof. It follows from (3.12) that ∥u ∥2 = ∥u∥2. Then, by u ∈ H and Lemma 2.4, there exist
+h 2 2
+constantsC(h) >0suchthat,forevery h >0,wehave
+(cid:90) (cid:90)
+V(hx)u2dx <C(h) V(x)u2dx < ∞,
+RN RN
+whichyieldsthat u ∈ M.
+h
+Moreover,from(3.13),wehave
+E (u) =
+h2 (cid:90)
+|∇u|2dx+
+1(cid:90)
+V
+(cid:16)x(cid:17)
+u2dx−
+µh2∗ (cid:90)
+|u|2∗ dx → −∞,
+µ 2 RN 2 RN h 2∗ RN
+as h → +∞. Thisconcludestheproof.
+Now,letw = φ bechosenastheleftendpoint. Startingfromthispoint,thescaling(3.12)
+0 1
+togetherwithLemma3.2allowsustofind h >0suchthat
+1
+∥w ∥2 > α, E (w ) ≤0, (3.14)
+h1 H µ h1
+whichsatisfies(3.10). Moreover,ourpathpassesthroughthesetU (seethedefinitionin(3.1)),
+α
+thussatisfying(3.8). Then,wedefineinastandardwaythemountainpassvalue
+c := inf sup E (γ(t)), where Γ := {γ ∈C([0,1],M) : γ(0) = w ,γ(1) = w }. (3.15)
+µ γ∈Γ
+t∈[0,1]
+µ 0 h1
+From (3.8), we immediately deduce that any path in Γ must pass through the set U , and,
+α
+moreover,by(3.7)and(3.8),weobtain
+m µ <
+1 SN/2µ1−N
+2 < c µ ,
+N
+whichyields,inparticular,thatc ̸= m ;hence,ifwedemonstratethatbothareindeedcritical
+µ µ
+levels,problem(1.2)admitstwodistinctsolutions.
+4 Ground state solution (proof of Theorem 1.2)
+This section is devoted to the proof of Theorem 1.2. Throughout the section, we assume that
+assumptions(1.3)-(1.5)aresatisfied. Wefirstaimtoprovetheexistenceofthelocalminimizer.
+Under Lemma 2.3, we then show that the local minimizer is the ground state, in the sense of
+Definition1.1.
+First,Lemma3.1ensuresthatm canberegardedasacandidatelocalminimum(see(3.6)).
+µ
+Thefollowinglemmaprovidesanestimatefortheenergylevel m .
+µ
+Lemma4.1. UndertheassumptionsofLemma3.1,wehave
+1
+λ
+1
+≤ m
+µ
+<
+1 SN/2µ1−N
+2. (4.1)
+N N
+Proof. AsadirectconsequenceofLemma3.1,weobtain
+m
+µ
+≤ E(φ
+1
+) <
+1 SN/2µ1−N
+2.
+N
+12
+
+[PAGE 13]
+ByLemma2.2,wehave λ ≥0. Then,combining(2.2)and(2.3),weobtain
+m ≥ E (u) = 1(cid:90) |∇u|2dx+ 1(cid:90) V(x)u2dx− µ (cid:90) |u|2∗ dx
+µ µ 2 RN 2 RN 2∗ RN
+1 (cid:16) (cid:17) λ 1 (cid:16) (cid:17) 1
+= ∥u∥2 −1 + ∥u∥2 ≥ ∥u∥2 −1 ≥ λ .
+N H 2∗ 2 N H N 1
+Thiscompletestheproof.
+Combining this lemma with Lemma 2.6, we naturally obtain the conclusion that m is
+µ
+indeedalocalminimum.
+Lemma 4.2. Assume that the hypotheses of Theorem 1.2 hold. Then, for every 0 < µ < µ∗, the
+infimumm isachieved,thatis,thereexistsu ∈ Hsuchthat
+µ µ
+E (u ) = m .
+µ µ µ
+Inparticular,u isalocalminimizerof E .
+µ µ
+Proof. ByLemma3.1,whichprovidestheMountainpassgeometricstructure,wecanconstruct
+a minimizing sequence (v ) ⊂ B for m . Since both E and B are even, we may assume
+n n α µ µ α
+withoutlossofgeneralitythatv ≥0foralln. Moreover,Lemma3.1ensuresthatthegradients
+n
+of v areuniformlybounded,thatis,
+n
+∥∇v n ∥2 2 ≤ α¯ = SN/2µ1−N 2 forall n.
+Then, applying Ekeland’s variational principle, we can construct a Palais-Smale sequence
+(u ) ⊂ B for E atthelevel m suchthat
+n n α µ µ
+∥u n −v n ∥ H →0 as n → +∞,
+andconsequently,
+E µ (u n ) → m µ , ∇ ME µ (u n ) →0 ∥u − n ∥ H →0.
+Moreover,since (u ) isboundedin H,theassociatedLagrangemultipliers
+n n
+(cid:90) (cid:90)
+λ := |∇u |2+V(x)u2dx−µ |u |2∗ dx
+n n n n
+RN RN
+are also bounded. Hence, the assumptions of Lemma 2.6 are satisfied, and we can apply it.
+Since (u ) isboundedin H,thereexists u0 ∈ H suchthat,uptoasubsequence,
+n n
+u ⇀ u0 in H, u → u0 stronglyin L2(RN), and u → u0 a.e. RN.
+n n n
+To conclude the proof, we show that u → u0 strongly in H, which implies that m is
+n µ
+attained. We argue by contradiction, assuming that u ⇀ u0 in H but that the convergence is
+n
+notstrong. Then,by(2.7)and(4.1),wehave
+E µ (u0)+ 1 SN/2µ1−N 2 ≤ m µ < 1 SN/2µ1−N 2,
+N N
+whichimpliesthat E (u0) <0. However,since u → u0 stronglyin L2(RN),wehave ∥u0∥ =
+µ n 2
+1,whichimpliesthat u0 isnontrivial. Inviewofthedefinitionof m ,itfollowsthat
+µ
+1
+E (u0) ≥ m ≥ λ >0,
+µ µ 1
+N
+whichis acontradiction. Hence, u → u0 stronglyin H, sothat u attainsthe localminimum
+n µ
+of E .
+µ
+13
+
+[PAGE 14]
+FromLemmas2.3and3.1,itfollowsthatif u ∈/ B isasolutionof(2.2),then
+α¯
+E µ (u) ≥
+1 SN/2µ1−N
+2 > m µ .
+N
+Thisimpliesthatthelocalminimizer u ∈ B isagroundstate.
+µ α¯
+5 Mountain pass solution (proof of Theorems 1.3)
+Inthissection,weproveTheorem1.3. Throughoutthissection,weassumeN ≥3andassump-
+tions (1.3)-(1.5) are satisfied. In the case N ≥ 6, all other assumptions remain the same, but
+we consider the potential satisfies (1.8). In this case, under this assumption and V is locally
+Lipschitz potential, the potential can be suitably small on a small ball centered at the origin,
+whichimplies
+∥V∥ L∞(BR (0)) < LR, (5.1)
+where Risapositiveconstant. Themainstrategyforprovingthetheoremisasfollows,partly
+followingtheapproachin[13,29,30].
+To begin with, by the mountain pass geometry (see Lemma 3.1) and Lemma 3.2, we can
+construct an associated Palais-Smale sequence using the classical method introduced by Jean-
+jeanin[11].
+Then,byatheoremfromGhoussoub’sbook[10,Thm. 4.1]andtheproofstrategyfrom[15,
+Proposition3.4.],weconstructaboundedpositivePalais–Smalesequence.
+Finally, by combining Lemma 2.6 with the estimates on the energy level, we recover com-
+pactnessandtherebyobtainthedesiredconclusion.
+Atthefirststep,wedefine
+E˜ µ (u,h) := E µ (e N 2 hu(ehx)), forall (u,h) ∈ M×R, (5.2)
+Γ˜ := {γ˜ ∈C([0,1],M×R) : γ˜(0) = (w ,0),γ˜(1) = (w ,0)} (5.3)
+0 h1
+and
+c˜ := inf sup E˜ (γ˜(t)) (5.4)
+µ µ
+γ˜∈Γ˜
+t∈[0,1]
+(recallthedefinitionof w = φ in(3.11)and w in(3.14)).
+0 1 h1
+Lemma5.1([29,Lemma5.1.]). Wehave
+c˜ = c .
+µ µ
+Inordertoestimatetheenergyassociatedwiththemountainpass,weconsiderthefollow-
+ing classical function. Let N ≥ 3. We denote by U the Aubin-Talenti function centered at the
+ε
+origin:
+ε(N−2)/2
+U (x) := , x ∈RN,
+ε (ε2+|x|2)(N−2)/2
+where ε > 0 is a sufficiently small fixed constant. Let R > 0 and let η ∈ C ∞(RN), 0 ≤ η ≤ 1,
+0
+beacut-offfunctionsatisfying
+η =1 inaneighborhoodof0, η =0 in Bc(0).
+R
+Wedefine
+14
+
+[PAGE 15]
+N−2
+η[N(N−2)ε2] 4
+u (x) = . (5.5)
+ε [ε2+|x|2]N
+2
+−2
+Using the estimates provided by Struwe [27, page 179] (or those by Brezis and Nirenberg,
+[5,eqs. (1.13),(1.29)]),wehave
+∥∇u ∥2 = SN/2+O(εN−2),
+ε 2
+∥u
+ε
+∥2
+2
+∗
+∗
+= SN/2+O(εN),
+  cε2+O(εN−2), if N ≥5, (5.6)
+∥u ε ∥2 2 = cε2|lnε|+O(ε2), if N =4,
+cε+O(ε2),
+if N =3,
+where c denotesastrictlypositiveconstant(dependingon N). Also,wehave
+  c 1 εN−N 2 −2p+o(εN−N 2 −2p), if N N −2 < p <2∗,
+∥U ε ∥p p = c 1 ε N 2|lnε|+O(ε N 2), if p = N N −2 , (5.7)
+ c 1 ε N 2 −2p+o(ε N 2 −2p), if1≤ p < N N −2 .
+where c denotesastrictlypositiveconstant(dependingon N,p).
+1
+Recall Lemma 4.2, we denote u is a ground state found in Section 4 for m with the
+µ µ
+Lagrange multiplier λ > 0. For N ≥ 6, we assume the assumption (1.8) holds. Hence, we
+µ
+havethefollowingestimateformountainpasslevel c .
+µ
+Lemma5.2. UndertheassumptionsofTheorem1.3. Wehave
+c
+µ
+< m
+µ
++
+1 SN/2µ1−N
+2. (5.8)
+N
+Proof. We recall the localized Aubin–Talenti function u , as defined in (5.5), together with the
+ε
+estimates established in (5.6) and (5.7). Then, we define W = u +tu , where t ≥ 0. We
+t,ε µ ε
+define s = ∥W ∥ >0and
+t,ε 2
+W˜ t,ε = s N 2 −2 W t,ε (sx).
+Thus,
+W˜ = u˜ +tu˜ , with ∥W˜ ∥ =1.
+t,ε µ ε t,ε 2
+Moreover,wehave
+(cid:90)
+s2 = ∥u +tu ∥2 =1+t2∥u ∥2+2t u u dx, (5.9)
+µ ε 2 ε 2 µ ε
+R3
+and
+s2−1 1 (cid:26) (cid:90) (cid:27)
+s−1= = t2∥u ∥2+2t u u dx . (5.10)
+s+1 s+1 ε 2 R3 µ ε
+Subsequently, we consider the relationship between c and E (W˜ ). Fix ε and let t → 0, it is
+µ µ t,ε
+evidentthat
+W˜ → u , and E (u ) <0, ∥∇u .∥ ≤ R¯
+t,ε µ µ µ µ 2
+Similarly,when t → +∞,wehave
+E (W˜ ) → −∞ with ∥∇W˜ ∥ → +∞.
+µ t,ε t,ε 2
+15
+
+[PAGE 16]
+Thus,wecantake t (ε) ≪1and t (ε) ≫1suchthat
+1 2
+c ≤ max E (W˜ ).
+µ µ t,ε
+t1 (ε)≤t≤t2 (ε)
+Case1. N =3,4,5. Since 3 ≤ N ≤ 5, we have
+(1+t)2∗
+≥
+1+t2∗ +2∗t+2∗t2∗−1
+for every
+t ≥0. Thus,bydirectcomputation,wehave
+1(cid:90) (cid:90) t2 (cid:90)
+E (W˜ ) ≤ |∇u˜ |2dx+t ∇u˜ ·∇u˜ dx+ |∇u˜ |2dx
+µ t,ε µ µ ε ε
+2 RN RN 2 RN
+1(cid:90) (cid:90) t2 (cid:90)
++ V(x)u˜2dx+t V(x)u˜ ·u˜ dx+ V(x)u˜2dx
+2 RN µ RN µ ε 2 RN ε
+−
+µ (cid:90) u˜2∗
+dx−
+µt2∗ (cid:90) u˜2∗
+dx−µt
+(cid:90) u˜2∗−1u˜ dx−µt2∗−1 (cid:90)
+u˜
+u˜2∗−1dx.
+2∗ RN µ 2∗ RN ε RN µ ε RN µ ε
+Then,followingthesamestepsasin[29,Lemma5.4.],weobtain
+E µ (W˜ t,ε ) ≤m µ + 1 S N 2µ1−N 2 +O(εN−2)+I+II+III,
+N
+where
+(cid:90)
+I :=E (u˜ )−E (u )+tλ s2 u˜ u˜ dx,
+µ µ µ µ µ µ ε
+RN
+(cid:90) (cid:104) (cid:105)
+II :=t V(x)−s2V(sx) u˜ ·u˜ dx,
+µ ε
+RN
+III :=
+t2 (cid:90)
+Vu˜2dx−µt2∗
+(cid:90)
+u˜
+u˜2∗−1dx.
+2 RN ε RN µ ε
+Tobegin,weestimate I. Wehave
+(cid:90) (cid:16) (cid:16)x(cid:17) (cid:17)
+E (u˜ )−E (u ) = s −2V −V(x) u2dx
+µ µ µ µ RN s µ
+(cid:90) (cid:90) s(cid:104) (cid:16)x(cid:17) (cid:16)x(cid:17) (cid:16)x(cid:17)(cid:105)
+= u2(x) −2z −3V −z −3∇V · dzdx
+RN µ 1 z z z
+(cid:90) s (cid:18)(cid:90) (cid:104) (cid:16)x(cid:17) (cid:16)x(cid:17) (cid:16)x(cid:17)(cid:105) (cid:16)x(cid:17)(cid:19)
+= zN−3 u2(x) −2z −3V −z −3∇V · d dz
+1 RN µ z z z z
+(cid:90) s(cid:90)
+= − zN−3u2(zx)[2V(x)+∇V(x)·x]dxdz.
+µ
+1 RN
+ByLemma2.1andsince u isagroundstate,weknow u satisfies(2.6). Consequently,
+µ µ
+(cid:90) 1(cid:90) (cid:90)
+λ u2dx = ∇V(x)·xu2 dx+ V(x)u2dx.
+µ RN µ 2 RN µ RN µ
+Then,wehave
+(cid:90) s(cid:18)(cid:90) (cid:16) (cid:17) (cid:19)
+E (u˜ )−E (u ) = u2(x)−zN−3u2(zx) [2V(x)+∇V(x)·x]dx−λ dz.
+µ µ µ µ µ µ µ
+1 R3
+Recall that the definition of s (5.9), we have s → 1+ as ε → 0+. Since z ∈ [1,s], we have that,
+for ε small,forevery δ >0,thereexists σ >0independentof z,suchthat
+(cid:12) (cid:12) (cid:12) (cid:90) (cid:16) u2(x)−zN−3u2(zx) (cid:17) [2V(x)+∇V(x)·x]dx (cid:12) (cid:12) (cid:12) < δ.
+(cid:12) R3\Bσ µ µ (cid:12)
+16
+
+[PAGE 17]
+Ontheotherhand,by(1.3)and(1.5),thereexistsC >0suchthat
+1
+(cid:12) (cid:12) (cid:12) (cid:90) (cid:16) u2(x)−zN−3u2(zx) (cid:17) [2V(x)+∇V(x)·x]dx (cid:12) (cid:12) (cid:12)
+(cid:12) Bσ µ µ (cid:12)
+(cid:90) (cid:12) (cid:12)
+≤C 1 ∥V∥ L∞(Bσ )
+Bσ
+(cid:12) (cid:12) u2 µ (x)−zN−3u2 µ (zx)(cid:12) (cid:12) dx →0 + ,
+as z →1+. Thisyieldsthat,for ε >0sufficientlysmall,wehave
+(cid:12) (cid:12) (cid:12) (cid:90) (cid:16) u2(x)−zN−3u2(zx) (cid:17) [2V(x)+∇V(x)·x]dx (cid:12) (cid:12) (cid:12) ≤ δ.
+(cid:12) Bσ µ µ (cid:12)
+Combiningtheaboveestimates,andsince δ >0isarbitrary,wededucethat
+(cid:90) s
+E (u˜ )−E (u ) ≤ (3δ−λ )dz = −λ (s−1)+o(|s−1|).
+µ µ µ µ µ µ
+1
+Therefore,by(5.10),wehave
+(cid:90)
+I = E (u˜ )−E (u )+tλ s2 u˜ u˜ dx
+µ µ µ µ µ µ ε
+RN
+1 (cid:26) (cid:90) (cid:27) (cid:90)
+≤ −λ t2∥u ∥2+2t u u dx +tλ u u dx+o(|s−1|)
+µ s+1 ε 2 R3 µ ε µ RN µ ε
+= −λ
+t2∥u
+ε
+∥2
+2 +
+s−1
+λ t
+(cid:90)
+u u dx+o(|s−1|)
+µ s+1 s+1 µ RN µ ε
+s−1 (cid:90) N−2
+≤ s+1 λ µ t RN u µ u ε dx+o(|s−1|) = o(ε 2 ).
+Then,weturntotheestimateof II. By(1.3),weobtain
+(cid:90) (cid:104) (cid:105) (cid:90) (cid:12) (cid:12)
+II = V(x)−s2V(sx) u˜ u˜ dx = (cid:12)V(x)−V(sx)+V(sx)−s2V(sx)(cid:12)u˜ u˜ dx
+µ ε (cid:12) (cid:12) µ ε
+RN RN
+(cid:90) (cid:90)
+≤ L|(1−s)x|u˜ U˜ dx+|1−s2| |V(sx)|u˜ U˜ dx
+µ ε µ ε
+BR BR
+(cid:90) (cid:90)
+≤ (s−1)LR u˜ U˜ dx+(s2−1) |V(sx)|u˜ U˜ dx
+µ ε µ ε
+BR BR
+N−2
+= o(ε 2 ).
+Finally,wedealwith III. From(5.6),wehave
+(cid:90) RN V(x)u˜2 ε dx = s −2 (cid:90) BR V (cid:16)x s (cid:17) U ε 2dx ≤ s −2∥V∥ L∞(BR ) (cid:90) BR U ε 2dx = o(ε N 2 −2 ).
+By(5.7)andadirectcomputation,weobtain
+(cid:90)
+−µt2∗−1 u˜ µ u˜2 ε ∗−1dx ≤ −C 1 ε N 2 −2 +o(ε N 2 −2 ),
+RN
+whereC isassociatedwiththeinfimumof u intheball B . Therefore,
+1 µ R
+N−2 N−2
+III ≤ −C 1 ε 2 +o(ε 2 ).
+17
+
+[PAGE 18]
+Inconclusion,combiningthepreviousestimatesyields(5.8).
+Case2. N ≥6. Following the procedure of Case 1, we proceed to estimate I, II, and III.
+Recallthat
+E µ (W˜ t,ε ) ≤ m µ + 1 S N 2µ1−N 2 +O(εN−2)+I+II+III,
+N
+where I,II arethesameasStep1. However,since N
+≥6,wehave(1+t)2∗ ≥1+2∗t+t2∗
+for
+every t ≥0,whichleadsto
+t2 (cid:90)
+III = Vu˜2dx.
+2 RN ε
+First,wehave
+I ≤ −λ
+t2∥u
+ε
+∥2
+2 +
+s−1
+λ t
+(cid:90)
+u u dx+o(|s−1|) = −λ
+t2∥u
+ε
+∥2
+2 +o(ε2).
+µ s+1 s+1 µ RN µ ε µ s+1
+Similarly,for II,wehave
+II = o(ε N 2 −2 ) = o(ε2).
+Itremainstoconsider III,forwhichweobtain
+t2 (cid:90) s−2t2
+III = 2 RN V(x)u˜2 ε dx ≤ 2 ∥V∥ L∞(BR (0)) ∥u ε ∥2 2 .
+From(5.1)andtheestimatesof I, II,and III,wededucethat,for R >0sufficientlysmall,
+E µ (W˜ t,ε ) ≤ m µ + N 1 S N 2µ1−N 2 + (cid:18) s− 2 2 ∥V∥ L∞(BR (0)) −λ µ s+ 1 1 (cid:19) t2∥u ε ∥2 2 +o(ε2)
+≤ m µ + 1 S N 2µ1−N 2 −O(ε2),
+N
+whichyields(5.8).
+Now, we recall a result from Ghoussoub’s book [10, Thm. 4.1], which plays a crucial role
+intheproofofLemma5.4.
+Lemma5.3([10,Thm. 4.1]). LetXbeaHilbertmanifoldandletE ∈C1(X,R)beagivenfunctional.
+µ
+LetK ⊂ X becompactandconsiderasubset
+Γ ⊂ {γ ⊂ X : γiscompact, K ⊂ γ}
+whichisinvariantwithrespecttodeformationsleavingK fixed. Assumethat
+maxE (u) < c := infmaxE (u).
+µ µ µ
+u∈K γ∈Γ u∈γ
+Let(γ ) ⊂ Γbeasequencesuchthat
+n n
+maxE (u) → c asn → +∞.
+µ µ
+u∈γn
+Thenthereexistsasequence(v ) ⊂ X suchthat,asn → +∞,
+n n
+1. E (v ) → c ,
+µ n µ
+2. ∥∇ E (v )∥ →0,
+X µ n
+18
+
+[PAGE 19]
+3. dist(v ,γ ) →0.
+n n
+In the following lemma, we construct a bounded Palais–Smale sequence of “almost posi-
+tive”functions. Theprooffollowstheapproachof[15,Proposition3.4].
+Lemma5.4. ThereexistsaPalais-Smalesequence(v ) forE constrainedonXatthelevelc ,namely
+n n µ µ
+E
+µ
+(v
+n
+) → c
+µ
+, ∇ HE
+µ
+(v
+n
+) →0, as n → +∞, (5.11)
+suchthat
+∥∇v n ∥2 2 −µ∥v n ∥2 2 ∗ ∗ − 2
+1(cid:90)
+RN ∇V(x)·xv2 n dx →0, as n → ∞, (5.12)
+lim ∥(v )−∥ =0. (5.13)
+n→+∞ n 2
+Moreover,underthesameconditionsinTheorem1.2,thesequence(v ) isboundedandtheassociated
+n n
+Lagrangemultipliersλ areboundedtoo.
+n
+Proof. Our first step is to construct a Palais–Smale sequence that is almost everywhere non-
+negative. In order to apply Lemma 5.3 to E˜ (recall (5.2)), we first verify the assumptions in
+µ
+Lemma5.3. From(3.15),let ξ ∈ Γ besuchthat
+n
+max E (ξ ) → c , as n → +∞.
+µ n µ
+t∈[0,1]
+Since E andH areeven,wecantakeξ ≥0inRN foreveryt ∈ [0,1]andn ∈N. Recall(5.2),
+µ n
+(5.3),(5.4)andLemma5.1,wehave
+K = {(w ,0),(w ,0)}, Γ = Γ˜, X := H×R, γ = {(ξ (t),0): t ∈ [0,1]},
+0 h1 n n
+and
+max E (γ ) → c˜ , as n → +∞.
+µ n µ
+t∈[0,1]
+Therefore,byLemma(5.3),weobtainthatthereexistsasequence (u ,h ) ∈ X×Rsuchthat
+n n n
+E˜
+µ
+(u
+n
+,h
+n
+) → c˜
+µ
+, ∥∇ ME˜
+µ
+(u
+n
+,h
+n
+)∥ →0 ∥(u
+n
+,h
+n
+)−(ξ
+n
+,0)∥ →0, forsome t
+n
+∈ [0,1].
+Then,wedefine
+v n (x) = e N 2 h u n (ehx). (5.14)
+By c˜ = c and ξ ≥0,weobtainthat (v ) satisfies(5.11)and(5.13). Then,differentiating E˜
+µ µ n n n µ
+withrespectto h,weobtain(5.12).
+OursecondstepistoshowthatthePalais-SmalesequenceandthecorrespondingLagrange
+multipliers λ arebounded. For (v ) definedin(5.14),weset
+n n n
+(cid:90) (cid:90)
+a
+n
+= ∥∇v
+n
+∥2
+2
+, b
+n
+= V(x)v2
+n
+dx, d
+n
+= ∇V(x)·xv2
+n
+dx, e
+n
+= ∥v
+n
+∥2
+2
+∗ ∗.
+RN RN
+From(5.11)and(5.12),wededucethat
+2µ
+a +b − e =2c +o(1), (5.15)
+n n 2∗ n µ
+a +b = λ +µe +o(1)((a +1)1/2), (5.16)
+n n n n n
+19
+
+[PAGE 20]
+1
+a − d −µe = o(1). (5.17)
+n n n
+2
+Combining(5.15)and(5.17),weobtain
+2µ 1
+e = −b − d +2c +o(1) <2c +o(1),
+n n n µ µ
+N 2
+whichyields ∥v
+∥2∗
+= e isbounded. Then,by(5.15),wehave
+n 2∗ n
+2µ (cid:18) N−2 (cid:19)
+a +b = e +2c +o(1) < 2c +2c +o(1) = Nc +o(1),
+n n 2∗ n µ 2 µ µ µ
+which implies that ∥v ∥2 = a +b +1 is bounded. Finally, by (5.16) and since a , b and e
+n H n n n n n
+arebounded,weobtain λ isbounded.
+n
+FromthislemmatogetherwithLemmas2.6and5.2,itfollowsnaturallythatc isindeeda
+µ
+mountain-passlevel.
+Lemma 5.5. Assume that the hypotheses of Theorem 1.3 hold. Then, for every 0 < µ < µ∗, the
+mountain-passlevelc isachieved,thatis,thereexistsv ∈ Msuchthat
+µ µ
+E (v ) = c .
+µ µ µ
+Inparticular,v isamountain-passsolutionof E .
+µ µ
+Proof. FromLemma5.4,wecanconstructapositiveboundedPalais-Smalesequence(v ) and
+n n
+the associated Lagrange multiplier λ is also bounded. Since (v ) is bounded in H, there
+n n n
+exists v0 ∈ H suchthat,uptoasubsequence,
+v ⇀ v0 in H, v → v0 stronglyin L2(RN), and v → v0 a.e. inRN.
+n n n
+Toconcludetheproof,itremainstoshowthatv → v0 stronglyinH,whichimpliesthatc
+n µ
+is attained. We argue by contradiction, assuming that v ⇀ v0 in H but that the convergence
+n
+isnotstrong. By(5.13),weareinapositiontoapplyLemma2.6.
+Recall Lemma 5.2, we obtain the estimates for the mountain-pass energy level. More pre-
+cisely,undertheassumptionsofTheorem1.3,thefollowingestimateholds:
+c
+µ
+< m
+µ
++
+1 SN/2µ1−N
+2,
+N
+where m isagroundstate. ByLemma2.6,wehavecase2holds,whichmeans
+µ
+c
+µ
+≥ E
+µ
+(v0)+ 1 SN/2µ1−N 2.
+N
+However,since m isagroundstate,itfollowsnaturallythat
+µ
+E (v0) ≥ m ,
+µ µ
+whichisacontradiction. Hence,for N ≥3, v → v0 stronglyin H,sothat c isachieved.
+n µ
+Acknowledgments. Work partially supported by: PRIN-20227HX33Z “Pattern formation
+in nonlinear phenomena” - funded by the European Union-Next Generation EU, Miss. 4-
+Comp. 1-CUPD53D23005690006;theMURgrantDipartimentodiEccellenza2023-2027.
+WethankProf. GianmariaVerziniforvaluablediscussionsandguidance.
+DataAvailability. Datasharingnotapplicabletothisarticleasnodatasetsweregenerated
+oranalyzedduringthecurrentstudy.
+Disclosurestatement. Theauthorsreporttherearenocompetingintereststodeclare.
+20
+
+[PAGE 21]
+References
+[1] R. Adami, F. Boni, and S. Dovetta. Competing nonlinearities in NLS equations as source
+ofthresholdphenomenaonstargraphs. J.Funct.Anal.,283(1):PaperNo.109483,34,2022.
+[2] T.Bartsch,R.Molle,M.Rizzi,andG.Verzini. Normalizedsolutionsofmasssupercritical
+Schro¨dingerequationswithpotential.Comm.PartialDifferentialEquations,46(9):1729–1756,
+2021.
+[3] H. Berestycki and P.-L. Lions. Nonlinear scalar field equations. I. Existence of a ground
+state. Arch.RationalMech.Anal.,82(4):313–345,1983.
+[4] J. Borthwick, X. Chang, L. Jeanjean, and N. Soave. Normalized solutions of L2-
+supercritical NLS equations on noncompact metric graphs with localized nonlinearities.
+Nonlinearity,36(7):3776–3795,2023.
+[5] H. Bre´zis and L. Nirenberg. Positive solutions of nonlinear elliptic equations involving
+criticalSobolevexponents. Comm.PureAppl.Math.,36(4):437–477,1983.
+[6] T. Cazenave and P.-L. Lions. Orbital stability of standing waves for some nonlinear
+Schro¨dingerequations. Comm.Math.Phys.,85(4):549–561,1982.
+[7] X. Chang, M. Liu, and D. Yan. Positive normalized solutions of schro¨dinger equations
+withsobolevcriticalgrowthinboundeddomains,2025. arXiv:2505.07578.
+[8] S.Dovetta,E.Serra,andP.Tilli. Uniquenessandnon-uniquenessofprescribedmassNLS
+groundstatesonmetricgraphs. Adv.Math.,374:107352,41,2020.
+[9] P. Ge´rard. Description du de´faut de compacite´ de l’injection de Sobolev. ESAIM Control
+Optim.Calc.Var.,3:213–233,1998.
+[10] N.Ghoussoub. Dualityandperturbationmethodsincriticalpointtheory,volume107ofCam-
+bridge Tracts in Mathematics. Cambridge University Press, Cambridge, 1993. With appen-
+dicesbyDavidRobinson.
+[11] L.Jeanjean. Existenceofsolutionswithprescribednormforsemilinearellipticequations.
+NonlinearAnal.,28(10):1633–1659,1997.
+[12] L. Jeanjean. On the existence of bounded Palais-Smale sequences and application to a
+Landesman-Lazer-type problem set on RN. Proc. Roy. Soc. Edinburgh Sect. A, 129(4):787–
+809,1999.
+[13] L.JeanjeanandT.T.Le. MultiplenormalizedsolutionsforaSobolevcriticalSchro¨dinger
+equation. Math.Ann.,384(1-2):101–134,2022.
+[14] M.Lewin. Describinglackofcompactnessinsobolevspaces. VariationalMethodsinQuan-
+tum Mechanics, unpublished lecture notes for a Master course given at the University of Cergy-
+Pontoise,31,2010.
+[15] R.Molle,G.Riey,andG.Verzini. NormalizedsolutionstomasssupercriticalSchro¨dinger
+equationswithnegativepotential. J.DifferentialEquations,333:302–331,2022.
+[16] B. Noris, H. Tavares, and G. Verzini. Existence and orbital stability of the ground states
+withprescribedmassfortheL2-criticalandsupercriticalNLSonboundeddomains. Anal.
+PDE,7(8):1807–1838,2014.
+21
+
+[PAGE 22]
+[17] B. Noris, H. Tavares, and G. Verzini. Stable solitary waves with prescribed L2-mass
+for the cubic Schro¨dinger system with trapping potentials. Discrete Contin. Dyn. Syst.,
+35(12):6085–6112,2015.
+[18] B. Noris, H. Tavares, and G. Verzini. Normalized solutions for nonlinear Schro¨dinger
+systemsonboundeddomains. Nonlinearity,32(3):1044–1072,2019.
+[19] D.PierottiandN.Soave. GroundstatesfortheNLSequationwithcombinednonlineari-
+tiesonnoncompactmetricgraphs. SIAMJ.Math.Anal.,54(1):768–790,2022.
+[20] D. Pierotti, N. Soave, and G. Verzini. Local minimizers in absence of ground states for
+thecriticalNLSenergyonmetricgraphs. Proc.Roy.Soc.EdinburghSect.A,151(2):705–733,
+2021.
+[21] D. Pierotti and G. Verzini. Normalized bound states for the nonlinear Schro¨dinger equa-
+tioninboundeddomains. Calc.Var.PartialDifferentialEquations,56(5):Art.133,27,2017.
+[22] D. Pierotti, G. Verzini, and J. Yu. Energy local minimizers for the nonlinear schro¨dinger
+equationonproductspaces,2025. arXiv:2506.22371.
+[23] D. Pierotti, G. Verzini, and J. Yu. Normalized Solutions for Sobolev Critical Schro¨dinger
+EquationsonBoundedDomains. SIAMJ.Math.Anal.,57(1):262–285,2025.
+[24] N.Soave. NormalizedgroundstatesfortheNLSequationwithcombinednonlinearities.
+J.DifferentialEquations,269(9):6941–6987,2020.
+[25] N.Soave. NormalizedgroundstatesfortheNLSequationwithcombinednonlinearities:
+theSobolevcriticalcase. J.Funct.Anal.,279(6):108610,43,2020.
+[26] L.SongandW.Zou. Twopositivenormalizedsolutionsonstar-shapedboundeddomains
+tothebre´zis-nirenbergproblem,i: Existence,2024. arXiv:2404.11204.
+[27] M.Struwe. Variationalmethods. Springer-Verlag,Berlin,fourthedition,2008. Applications
+tononlinearpartialdifferentialequationsandHamiltoniansystems.
+[28] S. Terracini, N. Tzvetkov, and N. Visciglia. The nonlinear Schro¨dinger equation ground
+statesonproductspaces. Anal.PDE,7(1):73–96,2014.
+[29] G. Verzini and J. Yu. Normalized solutions for the nonlinear Schro¨dinger equation with
+potential: thepurelySobolevcriticalcase,2025. arXiv:2505.05357.
+[30] J. Wei and Y. Wu. Normalized solutions for Schro¨dinger equations with critical Sobolev
+exponentandmixednonlinearities. J.Funct.Anal.,283(6):PaperNo.109574,46,2022.
+junwei.yu@polimi.it
+DipartimentodiMatematica,PolitecnicodiMilano
+piazzaLeonardodaVinci32,20133Milano,Italy.
+22
