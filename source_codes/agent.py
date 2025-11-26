@@ -28,7 +28,7 @@ def build_context(hits: List[dict]):
         parts.append(f"[{h['chunk_id']}]\n{h['text']}")
     return "\n\n".join(parts)
 
-def call_llm(prompt, model="gpt-4o-mini", temperature=0.2):
+def call_llm(prompt, model="gpt-3.5-turbo", temperature=0.2):
     response = client.chat.completions.create(
         model=model,
         messages=[{"role": "user", "content": prompt}],
