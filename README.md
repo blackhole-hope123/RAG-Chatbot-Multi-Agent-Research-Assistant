@@ -1,5 +1,5 @@
 # RAG Research Assistant
-An Retrieval-Augmented Generation (RAG) + multi-agent research assistant that lets users upload PDF papers, retrieve relevant sections, and receive accurate, citation-backed answers using an agent-based LLM workflow.
+A Retrieval-Augmented Generation (RAG) + multi-agent research assistant that lets users upload PDF papers, retrieve relevant sections, and receive accurate, citation-backed answers using an agent-based LLM workflow.
 
 ## Quickstart
 1. `python -m venv venv && source venv/bin/activate`
