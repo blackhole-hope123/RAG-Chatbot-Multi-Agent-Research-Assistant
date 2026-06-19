@@ -14,6 +14,7 @@ def get_retriever():
 
 retriever = get_retriever()
 
+
 with st.sidebar:
     st.header("Settings")
     topk = st.slider("Top-k results", 1, 12, 6)
